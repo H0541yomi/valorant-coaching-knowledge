@@ -1,0 +1,2973 @@
+[
+ [
+  114,
+  1152,
+  "Taking time to aim without avoiding fights",
+  [
+   "Jump-spot when the objective is information.",
+   "Prepare to fire on a timing peek if an enemy appears.",
+   "Keep accepting suitable fights while slowing down the first shot."
+  ],
+  [
+   "W160",
+   "W029"
+  ],
+  "Compare suitable fights accepted and shots rushed separately."
+ ],
+ [
+  116,
+  852,
+  "Fade \u00b7 setting up the next review",
+  [
+   "Balance game and microphone audio.",
+   "Reduce graphics load if the recording stutters.",
+   "Prepare and call a reveal that gives a teammate a favorable duel."
+  ],
+  [
+   "W162",
+   "W163"
+  ],
+  "Verify one recorded fight is readable, then compare recon placement to teammate contact."
+ ],
+ [
+  117,
+  1805,
+  "Low pre-aim and rushed trading",
+  [
+   "Use a protected minimap check as second player.",
+   "Set head height before exposure.",
+   "Confirm the target before firing."
+  ],
+  [
+   "W052",
+   "W164"
+  ],
+  "Check the first bullet and opening crosshair height in five comparable rifle engagements."
+ ],
+ [
+  122,
+  1366,
+  "Post-plant structure",
+  [
+   "Call positions as the spike goes down.",
+   "Clip hard post-plants with map and site.",
+   "Compare the same situations in expert play."
+  ],
+  [
+   "W166",
+   "W167"
+  ],
+  "Ask what changed between a good position and a good timing."
+ ],
+ [
+  127,
+  1822,
+  "Sova \u00b7 arranging follow-up",
+  [
+   "Call the drone early and name who will follow.",
+   "Call the recon target and explain how a teammate can use it."
+  ],
+  [
+   "W170"
+  ],
+  "Check whether the named teammate had time to act on each scan."
+ ],
+ [
+  138,
+  1676,
+  "Mechanics under pressure",
+  [
+   "Compare technique across deathmatch and ranked.",
+   "Reduce mid-round directing while working on committed fights."
+  ],
+  [
+   "W175",
+   "W022"
+  ],
+  "Match several duels by weapon and range, then compare first bursts."
+ ],
+ [
+  156,
+  1897,
+  "Raze \u00b7 preparation and supported aggression",
+  [
+   "Practice double satchels before using them in ranked.",
+   "Connect the next call to the enemy tendency you observed.",
+   "Test more assertive angles with a second defender."
+  ],
+  [
+   "W182",
+   "W183",
+   "W184"
+  ],
+  "Review landing quality, the read behind the call and actual support at first contact."
+ ],
+ [
+  166,
+  1750,
+  "Coordinating with the team",
+  [
+   "Check economy and opposing ultimates before choosing a defensive setup.",
+   "Call a double swing before contact instead of hoping for a trade."
+  ],
+  [
+   "W201",
+   "W202"
+  ],
+  "Compare opportunities for coordinated duels with the ones actually attempted."
+ ],
+ [
+  170,
+  1970,
+  "Reading repeated plays",
+  [
+   "From the third round, call one likely opponent pattern using weapons, ultimates and past positions.",
+   "Focus on the immediate threat while holding first contact."
+  ],
+  [
+   "W189",
+   "W134"
+  ],
+  "Check whether the player predicted the threat early enough to hold it deliberately."
+ ],
+ [
+  176,
+  1633,
+  "Duelist \u00b7 predictable practice routes",
+  [
+   "Select one entry route per hit for practice.",
+   "Act on grenade displacement.",
+   "Rotate quickly enough to influence the site hold."
+  ],
+  [
+   "W191",
+   "W211",
+   "W046"
+  ],
+  "Review where a changed defensive setup required breaking the practiced route."
+ ],
+ [
+  180,
+  1226,
+  "Omen \u00b7 multiple controllers",
+  [
+   "Assign different smoke jobs across the team.",
+   "Check the buy and ultimates before calling.",
+   "Threaten a slow lurk or fake instead of always grouping."
+  ],
+  [
+   "W193",
+   "W044"
+  ],
+  "Track redundant smoke overlap and whether opposing rotations still arrive unopposed."
+ ],
+ [
+  187,
+  1911,
+  "Jett \u00b7 arriving before the flash",
+  [
+   "Name the dash destination and paired utility before the barrier drops.",
+   "Slow the first exposure to match the actual support cast."
+  ],
+  [
+   "W196"
+  ],
+  "Count entries exposed before the ability took effect."
+ ],
+ [
+  202,
+  1820,
+  "Lurk timing",
+  [
+   "Call the team into space you have secured.",
+   "Review each low-impact round for the first safe chance to speed up."
+  ],
+  [
+   "W199",
+   "W200"
+  ],
+  "Distinguish missed timings from routes that required waiting."
+ ],
+ [
+  211,
+  1273,
+  "Anti-eco attacks and defensive Operator positioning",
+  [
+   "Fake pressure to move a stack before committing.",
+   "Scout close shotgun positions with a drone or dog.",
+   "Relocate after showing the Operator on defense."
+  ],
+  [
+   "W209",
+   "W210"
+  ],
+  "Compare first rifle losses on save rounds and repeated fights from a revealed position."
+ ],
+ [
+  246,
+  1931,
+  "Choosing the next fight",
+  [
+   "After a kill, get safe and check the minimap.",
+   "Tell the entry when you stop following.",
+   "Spend only the utility needed to preserve space."
+  ],
+  [
+   "W215",
+   "W233",
+   "W234"
+  ],
+  "Review the second engagement, the entry\u2019s available support and what utility remained."
+ ],
+ [
+  102,
+  1765,
+  "Raze \u00b7 converting opening information",
+  [
+   "Plan a forward satchel route instead of reserving both for retreat.",
+   "Predict defensive setups and update the likely gap from the first contact."
+  ],
+  [
+   "W244",
+   "W245"
+  ],
+  "Check how quickly new information turns into contested ground."
+ ],
+ [
+  221,
+  1535,
+  "Jett \u00b7 surviving long enough for support",
+  [
+   "Smoke promptly after a kill when exposed.",
+   "Make yourself a moving target while an ally trades.",
+   "Agree on one buy-phase plan before barriers fall."
+  ],
+  [
+   "W169",
+   "W265",
+   "W266"
+  ],
+  "Check the time available to trade and whether the team began with conflicting plans."
+ ],
+ [
+  289,
+  1119,
+  "Anticipated duels and map priorities",
+  [
+   "Settle the first shot in fights you can predict.",
+   "Plan around important space and study where strong players contest it."
+  ],
+  [
+   "W337",
+   "W345"
+  ],
+  "Separate predictable misses from surprise fights and check for a pre-round objective."
+ ],
+ [
+  307,
+  2690,
+  "Ascent \u00b7 preserving an advantage",
+  [
+   "Plan the opening with the team.",
+   "Distinguish space you still need from ground you only need to hold.",
+   "Stop taking solo post-plant fights when up players."
+  ],
+  [
+   "W313",
+   "W338"
+  ],
+  "For each death with a lead, identify the new ground gained and the available trade."
+ ],
+ [
+  312,
+  1397,
+  "Breaking the immediate crouch spray habit",
+  [
+   "Review automatic crouch sprays across comparable fights.",
+   "Bring a five-day practice record to the next review."
+  ],
+  [
+   "W317",
+   "W339"
+  ],
+  "Check whether first-burst accuracy and mobility changed in ranked."
+ ],
+ [
+  313,
+  1683,
+  "Initiator \u00b7 preparing the duelist\u2019s fight",
+  [
+   "Track enemy positions and rotations to enable the entry.",
+   "Describe your defensive plan in relation to the full formation.",
+   "Make tactical calls without sounding annoyed."
+  ],
+  [
+   "W340",
+   "W341"
+  ],
+  "Compare buy-phase intent with first utility, teammate contact and audible tone."
+ ],
+ [
+  339,
+  1320,
+  "Astra \u00b7 disguising the destination",
+  [
+   "Pause a pro VOD before expected fights and predict how the duel unfolds.",
+   "Start more spread out and accelerate on contact.",
+   "Sell more fakes using vision denial."
+  ],
+  [
+   "W337",
+   "W342"
+  ],
+  "Compare initial spacing and visual cues between a hit and a fake."
+ ],
+ [
+  340,
+  1797,
+  "Keeping a large lead",
+  [
+   "Call post-plant coordination when teammates stay quiet.",
+   "Avoid gambles that require opponents to make a mistake.",
+   "Prepare a defensive rush response before contact."
+  ],
+  [
+   "W338",
+   "W343"
+  ],
+  "Look for isolated deaths while ahead and improvised rush responses."
+ ],
+ [
+  348,
+  1516,
+  "Gekko \u00b7 converting utility into shared fights",
+  [
+   "Study Mosh and Dizzy usage in strong Gekko VODs.",
+   "Prepare map-specific utility even when examples are scarce.",
+   "Seek more two-versus-one fights."
+  ],
+  [
+   "W344",
+   "W334"
+  ],
+  "Count casts with a concrete purpose and fights an ally could immediately join."
+ ],
+ [
+  373,
+  1176,
+  "Raze \u00b7 varying defensive setups",
+  [
+   "Bring setup diagrams with the original VOD links.",
+   "When possible, use Boom Bot first and save the grenade for confirmed contact.",
+   "Call a paired play as the spike goes down."
+  ],
+  [
+   "W363",
+   "W346",
+   "W364"
+  ],
+  "Review setup variety, grenade targets and the first coordinated action after planting."
+ ],
+ [
+  374,
+  1630,
+  "Studying attacks and matching the buy",
+  [
+   "Record how strong teams call hits on each site.",
+   "Note the economy and available ultimates.",
+   "Match the team buy and call a play it can afford."
+  ],
+  [
+   "W345"
+  ],
+  "Compare the resources each proposed hit requires with what the team bought."
+ ],
+ [
+  12,
+  3174,
+  "Calling on attack",
+  [
+   "Adapt the call to observed defensive patterns.",
+   "Address the relevant agent first and say what to do or what you cover."
+  ],
+  [
+   "W152"
+  ],
+  "Replay attack calls without the minimap and check whether the intended player and action are clear."
+ ],
+ [
+  18,
+  2452,
+  "Omen \u00b7 ready before contact",
+  [
+   "Have the weapon ready and aim at expected head height before peeking.",
+   "Compare execute smoke and flash timing to the reference player.",
+   "Compare post-plant position and the next reposition."
+  ],
+  [
+   "W402",
+   "W403"
+  ],
+  "Match equivalent hits on the first entry frame and inspect utility and positioning."
+ ],
+ [
+  30,
+  565,
+  "Haven \u00b7 dividing the read between two players",
+  [
+   "Assign one player to identify specific site anchors and anti-rush abilities.",
+   "Assign the other to track recon, contested lanes and rotation speed.",
+   "Use the combined read to choose the next hit."
+  ],
+  [
+   "W414",
+   "W220"
+  ],
+  "Check whether the call accounts for both site contact and reinforcements."
+ ],
+ [
+  97,
+  1560,
+  "Turning available abilities into fights",
+  [
+   "Involve utility in at least half of eligible fights.",
+   "Call planned team utility at least a second before release.",
+   "Name the intended follow-up."
+  ],
+  [
+   "W404",
+   "W405"
+  ],
+  "Score eligible fights plus one with utility or minus one without. Skip empty kits and inspect whether each use helped."
+ ],
+ [
+  101,
+  1414,
+  "Icebox \u00b7 timing a lurk and helping after the plant",
+  [
+   "Watch for missed Mid recon and advance earlier when safe.",
+   "Call an ally into an aggressive play on weak buys.",
+   "Fight with teammates after the plant."
+  ],
+  [
+   "W406",
+   "W407",
+   "W128"
+  ],
+  "Check the under-Tube timing and whether the first post-plant engagement was tradeable."
+ ],
+ [
+  108,
+  1490,
+  "Converting good aim into better duels",
+  [
+   "Cut unnecessary dry long-range fights and predictable holds.",
+   "Study less obvious defensive angles.",
+   "Keep calling and adapt when teammates do not follow."
+  ],
+  [
+   "W408",
+   "W409"
+  ],
+  "Classify the player\u2019s first fights by range and support, then compare the plan with actual ally movement."
+ ],
+ [
+  113,
+  997,
+  "Omen \u00b7 forward teleports",
+  [
+   "Use a teleport for an unexpected post-plant angle.",
+   "Test more aggressive space on weak buys, including a covered Upper teleport on Lotus B."
+  ],
+  [
+   "W410",
+   "W143"
+  ],
+  "Check what the landing threatens and whether entry support was present."
+ ],
+ [
+  115,
+  1999,
+  "Preparing for an optional fight",
+  [
+   "Ask whether the next duel favors you before swinging.",
+   "Give a short cue to mark focused preparation before an optional duel.",
+   "Keep pace on mandatory entries."
+  ],
+  [
+   "W411",
+   "W161"
+  ],
+  "Compare the timing of deliberate peeks with the nearest available support."
+ ],
+ [
+  119,
+  1706,
+  "Copying a full round",
+  [
+   "Study the reference player\u2019s actual routes and willingness to take risks.",
+   "Bring three rounds that reproduce the full approach, including uncomfortable decisions."
+  ],
+  [
+   "W165"
+  ],
+  "Mute audio and compare the three rounds to the reference at the first consequential choice."
+ ],
+ [
+  126,
+  1880,
+  "Viper \u00b7 risk by buy",
+  [
+   "Call around economy and ultimates.",
+   "On weak buys try a contact explosion or early lurk.",
+   "For this review, attempt three to five defensive flanks."
+  ],
+  [
+   "W415"
+  ],
+  "Check the count and whether each gamble could realistically create an opening."
+ ],
+ [
+  128,
+  1875,
+  "Matching the opening and mid-round plan",
+  [
+   "Reproduce the reference player\u2019s first ten seconds on both sides.",
+   "Match the team\u2019s hold or retake decision.",
+   "Stop spending time on highly unlikely threats."
+  ],
+  [
+   "W171",
+   "W416",
+   "W417"
+  ],
+  "Compare arrival times and list any important fights missed during a low-probability clear."
+ ],
+ [
+  132,
+  1591,
+  "Cypher \u00b7 planning for a rush",
+  [
+   "Use camera or jump checks before risky dry swings.",
+   "Prepare a rush response with a route to survive the first kill.",
+   "Take favorable duels when they appear."
+  ],
+  [
+   "W172",
+   "W418"
+  ],
+  "Freeze before contact and reconstruct the intended second action."
+ ],
+ [
+  134,
+  1601,
+  "Support \u00b7 staying with the fastest teammate",
+  [
+   "Avoid volunteering for distant flank duty by default.",
+   "Stay immediately behind the first player.",
+   "Move ahead only when the trade has clear value after ability use."
+  ],
+  [
+   "W173",
+   "W419"
+  ],
+  "Check remaining cooldowns and the distance to the entry at each first contact."
+ ],
+ [
+  139,
+  1321,
+  "Changing risk with the buy",
+  [
+   "Keep the patient approach when favored by economy.",
+   "Take smaller favorable openings on even or weaker buys.",
+   "This student was assigned two deathmatches per ranked game and a 50 percent win target over twenty deathmatches."
+  ],
+  [
+   "W176"
+  ],
+  "Report the practice results separately from whether the player accepted advantageous ranked fights."
+ ],
+ [
+  148,
+  1533,
+  "Omen \u00b7 reaching the retake",
+  [
+   "Experiment with unexpected retake teleports.",
+   "Place support smokes in response to the route a teammate needs during a rush."
+  ],
+  [
+   "W179",
+   "W410"
+  ],
+  "Replay the ally\u2019s sightline and identify the newly safe crossing."
+ ],
+ [
+  155,
+  1522,
+  "Testing a cautious read",
+  [
+   "Take specific notes on reference VODs and bring matching examples.",
+   "Experiment with fights you usually decline and review the result."
+  ],
+  [
+   "W420"
+  ],
+  "Identify which declined fights were favorable from the information available at the time."
+ ],
+ [
+  160,
+  1526,
+  "Jett \u00b7 turning picks into space",
+  [
+   "Check both buys before choosing a weapon and avoid excessive team snipers.",
+   "Practice preparing dash promptly after a kill opens space.",
+   "Look for useful vertical options."
+  ],
+  [
+   "W186",
+   "W421"
+  ],
+  "Check each opening kill for an actionable window and whether the team could retake with its weapons."
+ ],
+ [
+  165,
+  1188,
+  "Phoenix on Ascent",
+  [
+   "Find a high-level Phoenix specialist with repeated Ascent matches and take attack and defense notes.",
+   "If a usable reference is unavailable, consider a different agent on this map."
+  ],
+  [
+   "W422"
+  ],
+  "Check each site hit for a purposeful ability and a teammate ready to use the opening."
+ ],
+ [
+  172,
+  996,
+  "Resetting movement every round",
+  [
+   "Slow down to prepare deliberate peeks.",
+   "Keep crouch bound and use three buy-phase crouches as a reminder.",
+   "Practice burst fights without automatic crouch spraying."
+  ],
+  [
+   "W423"
+  ],
+  "Grade the technique during real contact separately from compliance with the reminder."
+ ],
+ [
+  189,
+  1273,
+  "Measuring the first flick",
+  [
+   "Start the movement correction sooner.",
+   "Measure the initial flick past a distant bot in frames.",
+   "Convert those frames to time before comparing recordings."
+  ],
+  [
+   "W197",
+   "W425"
+  ],
+  "Use the same bot distance and report the median time across several attempts."
+ ],
+ [
+  206,
+  1504,
+  "Midrange burst timing",
+  [
+   "Practice in deathmatch with a longer gap between bursts.",
+   "Reduce movement inaccuracy on medium and long engagements."
+  ],
+  [
+   "W206",
+   "W207"
+  ],
+  "Compare the graph scale and opening bullet of each burst across matched fights."
+ ],
+ [
+  210,
+  905,
+  "Matching peek speed to the corner",
+  [
+   "When closer to the corner, pre-aim first and move laterally at speed.",
+   "When farther away, set head height slightly off the corner and clear quietly."
+  ],
+  [
+   "W208",
+   "W428"
+  ],
+  "Recreate each distance relationship in a custom lobby and review the first exposed frame."
+ ],
+ [
+  220,
+  1434,
+  "Selling map pressure",
+  [
+   "Take meaningful ground without always forcing the hit.",
+   "Use a few deliberate rushes to vary pace.",
+   "Call defensive contests before moving."
+  ],
+  [
+   "W430",
+   "W431"
+  ],
+  "Check which pressure drew a rotation and whether teammates understood each proactive push."
+ ],
+ [
+  18,
+  2452,
+  "Be fight-ready and match utility to the next position",
+  [
+   "Be scoped or gun-ready with crosshair at head height before every swing.",
+   "Match site-execute and post-plant smokes and flashes to your next position."
+  ],
+  [
+   "W462",
+   "W463"
+  ],
+  "Check readiness at each peek and where each utility landed."
+ ],
+ [
+  97,
+  1579,
+  "Use utility in fights and call it",
+  [
+   "Involve utility in at least half of engagements when abilities are up.",
+   "Call utility one full second before throwing and say how to play off it."
+  ],
+  [
+   "W464",
+   "W465"
+  ],
+  "Score engagements plus or minus one for utility use; total must be at least zero."
+ ],
+ [
+  108,
+  1490,
+  "Take only strong fights",
+  [
+   "Avoid long-range fights and high-ping angles.",
+   "Peek with intent to kill and play trickier defensive angles.",
+   "Focus on your own play instead of teammates."
+  ],
+  [
+   "W469",
+   "W470"
+  ],
+  "Check range and angle quality of each started fight."
+ ],
+ [
+  126,
+  1961,
+  "Economy-driven aggression",
+  [
+   "Call attack plans from the economy.",
+   "Lurk three to five defense rounds.",
+   "Lurk on attack when the enemy cannot buy twice."
+  ],
+  [
+   "W472",
+   "W473",
+   "W474"
+  ],
+  "Count flank rounds and match each to the economy state."
+ ],
+ [
+  129,
+  1437,
+  "Play the smoke role",
+  [
+   "Stop playing a second duelist on a controller.",
+   "Use smokes and vision denial before taking space alone."
+  ],
+  [
+   "W475"
+  ],
+  "Count smokes thrown and flank frequency."
+ ],
+ [
+  142,
+  1717,
+  "Commit once the hit begins",
+  [
+   "Make hit and cancel calls in the mid round.",
+   "Do not slow the team once the hit has started."
+  ],
+  [
+   "W476"
+  ],
+  "Check call timing relative to first contact."
+ ],
+ [
+  145,
+  1540,
+  "Match aim practice to match play",
+  [
+   "Aim in matches the way you practice in the trainer.",
+   "Review deathmatch against trainer technique."
+  ],
+  [
+   "W478"
+  ],
+  "Compare deathmatch fights to the trainer approach."
+ ],
+ [
+  155,
+  1564,
+  "Take more engagements",
+  [
+   "Take more fights than feels comfortable.",
+   "Adjust which fights to take based on results."
+  ],
+  [
+   "W479"
+  ],
+  "Review avoided fights for favorability."
+ ],
+ [
+  165,
+  1196,
+  "Use the agent kit",
+  [
+   "Raise ability use per site hit above 0.3.",
+   "Study a top player on the same agent and map."
+  ],
+  [
+   "W481"
+  ],
+  "Count abilities used per site hit."
+ ],
+ [
+  169,
+  1432,
+  "Mechanics over macro",
+  [
+   "Shift focus to gunfight intensity.",
+   "Hold angles at head height; stop crouch spraying."
+  ],
+  [
+   "W482",
+   "W483"
+  ],
+  "Check crosshair height and crouch spraying per fight."
+ ],
+ [
+  172,
+  1015,
+  "Movement and crouch trigger",
+  [
+   "Peek as if the enemy has an Operator.",
+   "Use technique with no crouch spraying.",
+   "Crouch exactly three times each pre-round."
+  ],
+  [
+   "W484",
+   "W485"
+  ],
+  "Count pre-round crouches and review peek movement."
+ ],
+ [
+  179,
+  1039,
+  "Target confirmation",
+  [
+   "Do not fire until sure you are on the head.",
+   "Stop rushed shots."
+  ],
+  [
+   "W486"
+  ],
+  "Check shots fired before the crosshair settled."
+ ],
+ [
+  196,
+  1548,
+  "Mini-map first",
+  [
+   "Build mini-map awareness before more strategy."
+  ],
+  [
+   "W487"
+  ],
+  "Check mini-map reads per round."
+ ],
+ [
+  274,
+  1559,
+  "Get the second kill",
+  [
+   "After a kill, set up a second kill with smokes, teammate contacts or knives.",
+   "Do not swing as fast as possible."
+  ],
+  [
+   "W489",
+   "W490"
+  ],
+  "Check the option chosen after each kill."
+ ],
+ [
+  11,
+  4075,
+  "Deathmatch focus: faster snaps, no W, dead zone",
+  [
+   "After each kill snap faster to the next likely threat",
+   "Avoid holding W when entering engagements",
+   "Dead zone your first shot to vary pacing"
+  ],
+  [
+   "W529",
+   "W535",
+   "W534"
+  ],
+  "In next Deathmatch footage, see a fast turn after kills, no forward key held when peeking, and a stop-and-change-direction before the first bullet"
+ ],
+ [
+  11,
+  6646,
+  "Treat every round as new and fight with head height aim",
+  [
+   "Treat each round as a new round and ignore the score, earlier rounds and teammates",
+   "Walk with the knife out and bring the gun out at a corner at head height, then aim for the head first",
+   "Use the flash and fight instead of playing scared"
+  ],
+  [
+   "W551",
+   "W552"
+  ],
+  "Look at per-game headshot percentage and round-start behaviour in the next ranked VOD to see consistent fights instead of timid play"
+ ],
+ [
+  11,
+  13859,
+  "Silent peek and 3 seconds of aggression after a kill",
+  [
+   "Start rounds with no noise and push or control space deliberately",
+   "Peek close angles with a silent ad peek, not a shift peek",
+   "After each kill play 3 seconds of loud aggressive pushing with a timer that resets on another kill, then go quiet again"
+  ],
+  [
+   "W584",
+   "W585",
+   "W586"
+  ],
+  "In the next VOD look at the keyboard overlay for shift during close peeks and count the aggressive 3 seconds after each kill"
+ ],
+ [
+  11,
+  21527,
+  "Say the plan out loud before each round",
+  [
+   "On defense name the first fight you expect and how you will fight it if they push the site",
+   "On attack name the angles you will clear",
+   "Care only about your next fight, not teammates or their utility"
+  ],
+  [
+   "W614",
+   "W610"
+  ],
+  "In the next VOD, check for a stated pre-round fight plan and whether the first fight matches it"
+ ],
+ [
+  11,
+  22745,
+  "Step wider after your first burst and commit",
+  [
+   "When holding an angle, shoot two bullets then take the first step wider",
+   "Stay in the fight until you kill one and dismiss, never run before a kill",
+   "Be second in line when entering with a smoke and take the first engagement before the choke"
+  ],
+  [
+   "W621",
+   "W619",
+   "W620"
+  ],
+  "In the next VOD, check that every held fight has a step wider after the first burst and no retreat before a kill"
+ ],
+ [
+  11,
+  23145,
+  "Bring a VOD that shows ego and play bodyguard not lurker",
+  [
+   "Bring a VOD where you show some ego, calling an enemy bad at something and dueling them",
+   "Play as the bodyguard, not a lurker, and take the first fight on attack before the choke",
+   "If there is no first fight before the choke, go second"
+  ],
+  [
+   "W623",
+   "W620"
+  ],
+  "Next VOD: look for a moment where the player picks a specific enemy weakness and duels them, and for early attack fights taken before the choke"
+ ],
+ [
+  11,
+  25138,
+  "Cross move and bodyguard aptitude scoring",
+  [
+   "Keep the crosshair on a corner at head height, using the knife when there is no threat, and peek angles correctly",
+   "On attack go first to the choke, then second out onto the site with your gun out",
+   "Aim for a passing grade across a week of ranked games"
+  ],
+  [
+   "W631",
+   "W632"
+  ],
+  "Score each ranked VOD: percentage of time crosshair on corner at head height, percentage of angles peeked correctly, and percentage of attack rounds where the bodyguard pattern was followed"
+ ],
+ [
+  11,
+  28500,
+  "Attack score over 70 and defense second fight",
+  [
+   "On attack score the cross move plus bodyguard aptitude formula and aim for over 70",
+   "On defense focus on the quality of the second fight, finding the next fight without a head-on duel",
+   "Plan in the pre-round and execute in the mid round"
+  ],
+  [
+   "W631",
+   "W632",
+   "W644",
+   "W645"
+  ],
+  "Compute the attack score from the VOD and check the second kill attempt on defense rounds"
+ ],
+ [
+  11,
+  35584,
+  "Defense playbook: central, rotate on noise, head height",
+  [
+   "Start somewhere central on defense",
+   "Rotate fast off noise, no flanking",
+   "Keep the crosshair at head height with the gun out"
+  ],
+  [
+   "W668",
+   "W669"
+  ],
+  "On defense in the next VOD check the start position, the time to rotate after the first noise, and the crosshair height during rotation"
+ ],
+ [
+  11,
+  39254,
+  "Commit to fights, head height, follow the aggressive player",
+  [
+   "On defense aim at head height before the fight starts and commit to the fight without running",
+   "On attack take the first fights before the choke and follow the most aggressive player",
+   "Stand still when you shoot and do not worry about hitting the shots"
+  ],
+  [
+   "W677",
+   "W678",
+   "W679"
+  ],
+  "In the next VOD check that defense fights are committed to with no movement inaccuracy and the player follows the most aggressive teammate in post-plant"
+ ],
+ [
+  11,
+  42914,
+  "Aim for the head and commit to every fight",
+  [
+   "Aim for the head and be willing to whiff at head height",
+   "Commit to your gunfights; do not run or move while shooting",
+   "As Reyna disengage only by killing one and dismissing"
+  ],
+  [
+   "W681",
+   "W682"
+  ],
+  "In the next ranked VOD verify head height crosshair at peeks, no movement while shooting, and no disengaging before a kill"
+ ],
+ [
+  17,
+  1085,
+  "JPC Brimstone notes",
+  [
+   "Check the flank less on offense",
+   "Rotate faster on defense and play B more than C",
+   "Die first more often on retakes"
+  ],
+  [
+   "W686",
+   "W687",
+   "W688"
+  ],
+  "On offense count flank checks; on defense compare rotation times; on retakes check that Brimstone is not last alive with all abilities used."
+ ],
+ [
+  214,
+  1551,
+  "Defense holds and Raze impact notes",
+  [
+   "Establish strong holds against a rush on each site and each map; watch pro VODs",
+   "Make greedier, faster assumptions and play fast rotate against rushing teams",
+   "On attack go out onto the site with teammate utility or satchels with strong timing"
+  ],
+  [
+   "W722",
+   "W721",
+   "W717",
+   "W720"
+  ],
+  "On defense check holds against rushes, Raze rotation speed, and early info; on attack look for entries that use teammate utility."
+ ],
+ [
+  271,
+  1667,
+  "Omen creativity and calls",
+  [
+   "Do not call default without naming where each player goes",
+   "Use creative utility with Omen instead of default smokes and flashes",
+   "Stand out from fill controllers by using the dynamic kit to increase win rate"
+  ],
+  [
+   "W734",
+   "W741",
+   "W742"
+  ],
+  "Check whether default calls name positions and whether Omen utility uses creative plays beyond default smokes."
+ ],
+ [
+  527,
+  1513,
+  "Darshan first week bootcamp",
+  [
+   "Do the movement flick bot drill on medium averaging at least 20 by Wednesday",
+   "Do the shooting error graph drill with a metronome up to 100 BPM by Friday",
+   "Play deathmatch and two to three ranked games a day on Reyna, taking every fight with the technique"
+  ],
+  [
+   "W748",
+   "W751",
+   "W756"
+  ],
+  "Check that fights show movement before shooting, bursts while strafing, and that practice follows the 45 minute block."
+ ],
+ [
+  546,
+  1268,
+  "Omni Yoru notes",
+  [
+   "Clean up post plants and play quietly when the bomb is down",
+   "Be more aware of teleporter rotations between lurk and team",
+   "Buy the Operator on defense"
+  ],
+  [
+   "W762",
+   "W761",
+   "W771"
+  ],
+  "Check post plant discipline, teleporter use between lurk and team, and the defense buy."
+ ],
+ [
+  633,
+  674,
+  "Brimstone utility cleanup",
+  [
+   "Fix utility usage; use smokes less often on defense and study professional players",
+   "Clean up planning and stay focused on the game instead of autopilot",
+   "Ask for buys so you can get full utility"
+  ],
+  [
+   "W786",
+   "W787",
+   "W783"
+  ],
+  "Check that defensive smokes are not thrown instantly and that buy requests are made."
+ ],
+ [
+  17,
+  7432,
+  "Wire trap pattern",
+  [
+   "Swing off a teammate's contact at about 90 degrees instead of peeking first",
+   "Use smokes to set up crossfires with teammates",
+   "Drill the pattern each night on stream"
+  ],
+  [
+   "W823",
+   "W825",
+   "W826"
+  ],
+  "In the next games count how often the player swings off a holding teammate and uses smokes to help teammate fights."
+ ],
+ [
+  17,
+  13791,
+  "Slow down and smoke yourself",
+  [
+   "Slow the game down and stop rushing",
+   "Pick an angle and sit still",
+   "Smoke yourself off when in a panic"
+  ],
+  [
+   "W857",
+   "W845",
+   "W844"
+  ],
+  "Check pacing, crosshair discipline and use of self smokes under pressure."
+ ],
+ [
+  33,
+  246,
+  "Follow the aggressive teammate and check the mini map",
+  [
+   "Take the choke first, then go out second behind your most aggressive teammate",
+   "Look at the mini map every time you reload or move out and kill enemies you see on it",
+   "Never solo-aggress, do something together with the team"
+  ],
+  [
+   "W865",
+   "W869",
+   "W871"
+  ],
+  "In the next VOD, check that the player leaves the choke after a teammate, stays in line of sight with an ally during fights, and does not push alone"
+ ],
+ [
+  356,
+  164,
+  "Head-aim technique homework",
+  [
+   "Aim for the head on every bullet and lift the crosshair for the second burst if you hit the body",
+   "Do not tap body shots at about 10 meters with a pistol",
+   "Slow down and confirm the target before shooting"
+  ],
+  [
+   "W889",
+   "W891",
+   "W892"
+  ],
+  "In the next VOD, check that the crosshair is at head height on first bursts, no body shot tapping at mid range, and shots are not fired while the crosshair is still moving"
+ ],
+ [
+  409,
+  1007,
+  "Aggression rounds",
+  [
+   "On attack rounds 4 and 8 play entry Omen and teleport into your own smoke on site",
+   "Throw a less obvious smoke near the exit and teleport into it",
+   "Push space aggressively in at least three but no more than six defensive rounds"
+  ],
+  [
+   "W901",
+   "W902",
+   "W903"
+  ],
+  "In the next VOD, check rounds 4 and 8 on attack for an Omen teleport into the smoke, and count the aggressive defense rounds, which should be between three and six"
+ ],
+ [
+  446,
+  1824,
+  "Crosshair discipline focus points",
+  [
+   "Whenever the gun is out keep the crosshair at head height on the far wall of the most threatening corner",
+   "If you want to look elsewhere pull out the knife",
+   "Practice navigating with the mini map while keeping the crosshair at head height"
+  ],
+  [
+   "W915",
+   "W910",
+   "W909"
+  ],
+  "In the next VOD, check that on every gun-out movement the crosshair is at head height on the corner, and knife is out when the player does not think there is a threat"
+ ],
+ [
+  533,
+  1394,
+  "Stop panicking and commit",
+  [
+   "Look at the mini map for about 500 ms, make a fast assumption about where the next fight is, and commit your crosshair there",
+   "Trust your duelist or Sage to clear angles and do not recheck them",
+   "Play faster on defense and fight when the enemy pushes"
+  ],
+  [
+   "W929",
+   "W928",
+   "W926"
+  ],
+  "In the next VOD, check that after each mini map look the player holds one position without flicking between spots, and that they do not stop to clear angles teammates have just cleared"
+ ],
+ [
+  596,
+  2172,
+  "Calm ranked gunfights",
+  [
+   "Lock Reyna all week and take every fight",
+   "Be calm in each fight: aim for the head and take your time, regardless of the result",
+   "Stop rushing body shot sprays when surprised"
+  ],
+  [
+   "W932",
+   "W951",
+   "W953"
+  ],
+  "Check that fights in the next VOD look like deathmatch fights, with calm headshot aim, and note how calm the player is rather than the result"
+ ],
+ [
+  20,
+  13206,
+  "See red and trust intuition",
+  [
+   "Dial up the aggression and imagine you are watching Xander when you reach a crossroads",
+   "Do not overthink or study the enemy comp or flashes, trust your subconscious",
+   "Commit to the read that the enemy is coming and fight"
+  ],
+  [
+   "W1041",
+   "W1042",
+   "W1040",
+   "W1037"
+  ],
+  "In the next VOD, check that the player fights actively at crossroads without hesitation, does not use utility to avoid fair duels, and does not stop to think mid round"
+ ],
+ [
+  352,
+  1775,
+  "Practice drill correctly and find fair duels",
+  [
+   "Only do the medium aim-drill when aiming with your movement and compare your slow-motion footage against his baseline video",
+   "Pick only fair or better one-versus-one duels and leave the site if none exists",
+   "Peek fast near corners and slowly when far, and dodge with an over-aim strafe when surprised"
+  ],
+  [
+   "W1043",
+   "W1045",
+   "W1053",
+   "W1050"
+  ],
+  "Next VOD shows fewer unfair peeks into multiple enemies or weapon disadvantages, lateral dodge strafes on surprise, and peek speed that varies with distance from the corner"
+ ],
+ [
+  391,
+  1311,
+  "Commit to high-odds decisions and spend utility",
+  [
+   "Commit to a high-odds play in post-plants and stop second-guessing it",
+   "Use utility when the odds are about 70 percent instead of waiting for certainty",
+   "Only change a decision when new information appears"
+  ],
+  [
+   "W1071",
+   "W1072",
+   "W1080"
+  ],
+  "In the next VOD, post-plant positions stay committed until new info appears, utility is used on probable fights, and no dry swinging into multiple enemies"
+ ],
+ [
+  397,
+  1418,
+  "Anchor for plus one and lurk with Viper",
+  [
+   "As a site anchor, gain a plus-one: play for retake only after killing one, or use utility so you can get two",
+   "Match your teammates' intentions on defense rather than leaving them to play for retake",
+   "On attack with double controller Viper, lurk rather than playing with the team"
+  ],
+  [
+   "W1089",
+   "W1084",
+   "W1098"
+  ],
+  "On defense the anchor stays and gets a kill before rotating, matches teammates' holds, and on attack the Viper lurks in several rounds"
+ ],
+ [
+  399,
+  163,
+  "Call every ability and enemy mid-round",
+  [
+   "Call every ability you throw and every enemy you see during the round",
+   "On defense track which sites the enemy hits successfully and unsuccessfully",
+   "Practice by holding push-to-talk and calling in deathmatch"
+  ],
+  [
+   "W1099",
+   "W1100",
+   "W1101"
+  ],
+  "Next VOD has live calls for each utility throw and each enemy contact, and defense positioning reflects the sites the enemy hits"
+ ],
+ [
+  464,
+  967,
+  "Unswing after a kill and call plans earlier",
+  [
+   "Take two to three seconds to unswing and think after a kill",
+   "Call your plan earlier in the pre-round"
+  ],
+  [
+   "W1108",
+   "W1106"
+  ],
+  "After kills the player tucks or relaxes for a moment before the next fight, and shot calls come before the last few seconds"
+ ],
+ [
+  564,
+  1494,
+  "Adapt to the enemy and keep confidence in fights",
+  [
+   "Notice enemy patterns and make an adaptive call in the pre-round instead of the same setup",
+   "Stop thinking your aim sucks; take fights with confidence",
+   "Do not play only utility-first in a one-dimensional way"
+  ],
+  [
+   "W1132",
+   "W1133",
+   "W1120"
+  ],
+  "Next VOD has pre-round calls that respond to the enemy's repeated plays and the player takes duels instead of only using utility"
+ ],
+ [
+  576,
+  98,
+  "One main role and one alternate role",
+  [
+   "Pick one main role and one alternate role and only play those"
+  ],
+  [
+   "W1135"
+  ],
+  "Match history for the next VOD shows only the chosen roles"
+ ],
+ [
+  40,
+  338,
+  "Cross move and bodyguard homework",
+  [
+   "On attack go first to the choke and then go out second behind the entry agent every round",
+   "Keep your crosshair on the corner at head height and swing each peek on the correct angle",
+   "Score yourself on both for a week of ranked and aim for a passing grade"
+  ],
+  [
+   "W1174",
+   "W1176",
+   "W1177"
+  ],
+  "In next VOD, count attack rounds where the player goes out second and the share of time the crosshair sits on the corner at head height, and the share of peeks swung correctly."
+ ],
+ [
+  440,
+  1926,
+  "Fix hindsight comms and rotate faster",
+  [
+   "No hindsight comms: say let's try X this round instead of we should have done X",
+   "Rotate on defense far faster and greedier after the first info",
+   "Take favorable one versus one duels instead of avoiding them"
+  ],
+  [
+   "W1208",
+   "W1217",
+   "W1218"
+  ],
+  "In next VOD listen for hindsight phrases after losses, measure how fast defense rotations start after info versus the clock, and count favorable duels that were taken or avoided."
+ ],
+ [
+  510,
+  1706,
+  "Killjoy prep and anger control",
+  [
+   "Watch the FNS Killjoy Haven and Pearl VODs and copy ideas",
+   "Use creative util setups that catch enemies off guard",
+   "Direct anger at yourself instead of at teammates after mistakes"
+  ],
+  [
+   "W1238",
+   "W1235",
+   "W1237"
+  ],
+  "In next VOD check whether the Killjoy util placement includes unusual or prepared setups from the reviewed VODs and whether post-round comms include no blame toward teammates."
+ ],
+ [
+  623,
+  23,
+  "Entry versus first contact",
+  [
+   "Let the first-contact agent take the first fight and play second in line as the Jett",
+   "Stop walking through smokes and walls; wait for enemies to come through",
+   "Post up properly for hard retakes"
+  ],
+  [
+   "W1239",
+   "W1244"
+  ],
+  "In next VOD count rounds where the Jett takes the first fight at the start of a take and how often the player walks through their own smoke or wall."
+ ],
+ [
+  22,
+  917,
+  "Fast corner rounding",
+  [
+   "Play your games and round corners fast: walk up close to the corner and swing wide",
+   "Do not take tiny baby steps that expose your shoulder",
+   "Do not worry about perfect slicing yet"
+  ],
+  [
+   "W1261",
+   "W1262"
+  ],
+  "In next VOD, look at how the player rounds corners: close to the wall and swinging wide, with no shoulder exposed in tiny steps."
+ ],
+ [
+  22,
+  4544,
+  "Lock Reyna and take calm fights",
+  [
+   "Lock Reyna all week and take fights",
+   "Care about being calm in the fight, not the result",
+   "Use the same head-focused approach as in deathmatch"
+  ],
+  [
+   "W1282",
+   "W1283",
+   "W1288"
+  ],
+  "Next VOD: check that Reyna is played every game, that fights are taken calmly with head shots, and that the movement accuracy graph is clean."
+ ],
+ [
+  22,
+  5741,
+  "More aggression and more flashes",
+  [
+   "Keep running aggressive Reyna for another week",
+   "Use flashes way more",
+   "Take showers control when defending A on Bind"
+  ],
+  [
+   "W1300",
+   "W1306"
+  ],
+  "In next VOD count how many flashes are used per round and whether the player stays aggressive."
+ ],
+ [
+  22,
+  10200,
+  "Crosshair at head height and lateral movement",
+  [
+   "Keep the crosshair at head height on a likely angle at all times, even in pre-round, and send a VOD where it never droops",
+   "Continue the deathmatch drill: expose danger by moving laterally and avoid W keying with the gun out",
+   "Mix up the play style instead of always flanking and pressuring mid"
+  ],
+  [
+   "W1339",
+   "W1340",
+   "W1349"
+  ],
+  "In next VOD, check the crosshair height at all times, how often the player walks W with the gun out near danger, and whether the player varies between lurking, mid pressure and going with the team."
+ ],
+ [
+  50,
+  901,
+  "Commit to quick plans",
+  [
+   "Make a single quick call in the mid round and commit to it, instead of stalling or overthinking",
+   "When you cancel an execute, name a concrete next step such as taking mid or reclearing a main",
+   "On defense use more explosive utility and commit to gunfights"
+  ],
+  [
+   "W1356",
+   "W1360",
+   "W1361"
+  ],
+  "In the next VOD, measure how fast the mid-round call is made after the opening fight and whether a cancelled execute is followed by a concrete new action"
+ ],
+ [
+  283,
+  2618,
+  "Aim technique and map space",
+  [
+   "Aim smoothly onto targets with an under-flick and a controlled slowdown instead of flicking and shooting immediately",
+   "Contain moving targets by flicking slightly past them",
+   "Take map space and make a concrete plan against enemy rushes instead of playing too passively"
+  ],
+  [
+   "W1385",
+   "W1386",
+   "W1405",
+   "W1407"
+  ],
+  "In the next VOD check first-shot accuracy against moving enemies, and whether the team contests space and has a clear call for rushes"
+ ],
+ [
+  355,
+  1894,
+  "Haven attack and OP discipline",
+  [
+   "Hold your site with the Operator instead of rotating early when your team has three on the other site",
+   "On attack play slower, make reads on enemy positions and give detailed jobs in fake calls",
+   "Trust teammates more instead of being results oriented"
+  ],
+  [
+   "W1420",
+   "W1417",
+   "W1413"
+  ],
+  "In the next VOD check where the Operator player is when the enemy commits, and whether attack calls name jobs for each player"
+ ],
+ [
+  365,
+  1633,
+  "Lurk pressure and coordination",
+  [
+   "Establish lurk pressure much more with the Omen",
+   "Coordinate post plants and defense holds with teammates",
+   "Check the mini-map to coordinate before using smokes and flashes"
+  ],
+  [
+   "W1434",
+   "W1442",
+   "W1446"
+  ],
+  "In the next VOD check whether the Omen creates lurk pressure and whether holds and post plants have clear calls before smokes are used"
+ ],
+ [
+  404,
+  1055,
+  "Convert advantages and pre-round routine",
+  [
+   "Convert advantages cleanly and do not leave easy ways for the enemy to come back",
+   "Use teleport plays only when they are worth it",
+   "Build a pre-round routine so comms come early"
+  ],
+  [
+   "W1452",
+   "W1453",
+   "W1454"
+  ],
+  "In the next VOD check how often the Omen teleports and what happens, and when the first pre-round call comes"
+ ],
+ [
+  626,
+  637,
+  "Practice and defense aggression",
+  [
+   "Do a 30 minute daily aim routine: 10 minutes range and 20 minutes deathmatch",
+   "On Chamber defense without an Operator push aggressively with the teleport",
+   "Do not rush sites as a blob of five and split instead"
+  ],
+  [
+   "W1504",
+   "W1505",
+   "W1507"
+  ],
+  "In the next VOD check whether the student has practiced, whether Chamber teleports forward on defense and how many rounds are five-man rushes"
+ ],
+ [
+  330,
+  1225,
+  "Hold angles wider and take good fights",
+  [
+   "Hold your crosshair further from the corner than feels comfortable.",
+   "Take every 60/40 or better gunfight instead of staying passive.",
+   "Stop committing to instant sprays so often."
+  ],
+  [
+   "W1533",
+   "W1544",
+   "W1545"
+  ],
+  "In the next VOD, look at where the crosshair sits relative to the corner when an enemy peeks, whether the player takes clearly favorable fights, and how often they spray instantly."
+ ],
+ [
+  332,
+  1688,
+  "Lead retakes and have a plan",
+  [
+   "On retakes, call at least one piece of utility and lead teammates out.",
+   "On attack, be more vocal about what utility you need to take space.",
+   "Have a clear plan for the most likely enemy play, including what you do when stunned."
+  ],
+  [
+   "W1549",
+   "W1558",
+   "W1559"
+  ],
+  "In the next VOD, check whether the player calls utility before retakes and entries, goes out with the team, and has a defined plan after a stun instead of dry peeking."
+ ],
+ [
+  367,
+  1294,
+  "Technique over kills",
+  [
+   "Focus on gunfight technique, not on getting the kill.",
+   "Move between shots and slow down your burst.",
+   "Practice aim-and-move on easy bots until you score over 20, then try medium."
+  ],
+  [
+   "W1560",
+   "W1565",
+   "W1566"
+  ],
+  "In the next VOD, check that the player shoots slower with movement between shots and does not spray quickly, and that aim practice follows the easy-to-medium plan."
+ ],
+ [
+  408,
+  1429,
+  "Phoenix defensive flashes and orbs",
+  [
+   "On defense, use trap flashes that enemies walk into and use about 1.5 flashes per round to learn its value.",
+   "On attack, structure your calls around getting an orb in at least half of the rounds."
+  ],
+  [
+   "W1583",
+   "W1588"
+  ],
+  "In the next VOD, count how many defensive trap flashes the player uses per round and in how many attack rounds they plan to get the orb."
+ ],
+ [
+  449,
+  2389,
+  "Checkmate thinking, less late retakes, faster satchels",
+  [
+   "When a kill gives you a plus two advantage, pause and think aloud before acting.",
+   "On defense play less for late retakes; flood or flank earlier.",
+   "On attack as Raze satchel immediately and play fast and aggressive."
+  ],
+  [
+   "W1589",
+   "W1599",
+   "W1603"
+  ],
+  "In the next VOD, check whether the player stops and speaks out loud after plus two kills, how often they are stuck in late retakes, and whether they satchel in at once."
+ ],
+ [
+  617,
+  799,
+  "Corner discipline and deathmatch headshots",
+  [
+   "Round corners with fast movement when you are close to them and swing wide.",
+   "Be conscious of how far you are from a corner and later add slicing the angle from further back.",
+   "In deathmatch only shoot for headshots."
+  ],
+  [
+   "W1617",
+   "W1621",
+   "W1622"
+  ],
+  "In the next VOD, check whether the player swings quickly around close corners instead of baby stepping, and whether DM shows head-only shooting."
+ ],
+ [
+  646,
+  425,
+  "Take gunfights with confidence",
+  [
+   "Stop panicking in the first gunfight and tap or aim for the head instead of crouch spraying.",
+   "Play around the weapon you hold and do not take bad long-range fights with a Classic."
+  ],
+  [
+   "W1627",
+   "W1628",
+   "W1630"
+  ],
+  "In the next VOD, check whether the first gunfight of a round looks calm and controlled instead of panicked and sprayed, and whether weapon choice matches the fights taken."
+ ],
+ [
+  42,
+  342,
+  "Trick the viewer with your gameplay",
+  [
+   "Take a 3K or 4K clip from the viewer stream and a 3K or 4K clip of your own gameplay, crop both the same way and strip the audio, so Woohoojin cannot tell which is which",
+   "Play trickier, less predictable plays like the higher-rated players"
+  ],
+  [
+   "W1643"
+  ],
+  "Next VOD should show plays that are varied and not obviously defaults, and the clip challenge is submitted"
+ ],
+ [
+  171,
+  278,
+  "Patience on unaware enemies",
+  [
+   "When an enemy is not looking at you, stay still and take the extra moment to aim at the head instead of crouch spraying",
+   "Focus on this single habit in deathmatch and in ranked",
+   "Track your monthly aim training averages instead of high scores"
+  ],
+  [
+   "W1660",
+   "W1663",
+   "W1664"
+  ],
+  "In the next VOD, look at fights against enemies who are not aiming at the player and see whether the player stands still and gets the first shot head height instead of crouch spraying"
+ ],
+ [
+  344,
+  2390,
+  "Adapt by round four",
+  [
+   "By round four, say in comms what the enemy does and what the team will do instead, in the form their X does Y so let us do Z",
+   "Do not run the same attack playbook every round"
+  ],
+  [
+   "W1710"
+  ],
+  "Look at rounds 4 and later in the next VOD for a spoken adaptation call and a changed attack"
+ ],
+ [
+  426,
+  2880,
+  "Fracture KAY/O notes",
+  [
+   "Be much bossier in mid rounds and coordinate teammate utility for arcade pre-round",
+   "Stop swinging fights without using the flash",
+   "Buy the shotgun more often for tower and hold the rope with a small crouch instead of arcade"
+  ],
+  [
+   "W1718",
+   "W1719",
+   "W1723"
+  ],
+  "In the next KAY/O VOD, check that the player calls out utility and plays, uses the flash before swinging, and holds the rope with a crouch and shotgun"
+ ],
+ [
+  470,
+  2573,
+  "Stop trying to be the cool player",
+  [
+   "Take the safe correct fight instead of hunting for spray transfers",
+   "Use the neon wall more to cover and buy time",
+   "Find one round you cost your team each game and fix it"
+  ],
+  [
+   "W1756",
+   "W1752",
+   "W1749"
+  ],
+  "In the next VOD, check that Neon uses the wall before fights, waits for fights to come to him, and the player can name one mistake round per game"
+ ],
+ [
+  471,
+  1530,
+  "Smoke after kills and more post-plant aggression",
+  [
+   "After every kill throw a smoke as an instinct, and cover threats on entry with a Cloudburst",
+   "Dial post-plant aggression up to maximum unless numbers are close and teammates are stalling",
+   "Hold the OP after an early pick"
+  ],
+  [
+   "W1757",
+   "W1759",
+   "W1773"
+  ],
+  "In the next VOD, look for a smoke thrown after each kill, entry covered by smoke, and active post-plant plays with good numbers"
+ ],
+ [
+  1,
+  1480,
+  "Drill the pro entry sequence",
+  [
+   "Write the pro entry as unambiguous numbered steps (peeks, movement direction, utility order) and drill it in a custom until every step flows with zero delay",
+   "Copy the second pro execute the same way, with correct order and pathing",
+   "Make flicks fast and over-aiming, with no wasted swipes"
+  ],
+  [
+   "W1788",
+   "W1792",
+   "W1795",
+   "W1797"
+  ],
+  "Next VOD: the entry should match the written steps in order with fluid timing and a fast over-flick when swung, accuracy errors are acceptable."
+ ],
+ [
+  280,
+  997,
+  "Fight alongside teammates and fix gunfights",
+  [
+   "Stop going for crazy lineups while teammates are fighting, throw your utility and fight with them",
+   "Focus almost exclusively on gunfight technique and confidence in fights you know are coming"
+  ],
+  [
+   "W1800",
+   "W1804",
+   "W1805"
+  ],
+  "Next VOD: fewer standing lineup throws during active fights and calmer aimed fights on angles the team has called."
+ ],
+ [
+  411,
+  4753,
+  "Creative Omen plays and pre-round economy check",
+  [
+   "Establish a few more creative Omen plays per map for site attacks and retakes with creative utility",
+   "Consider economic-disadvantage rounds already lost and play like you have nothing to lose",
+   "Build a pre-round routine that checks enemy economy and ops and makes simple calls from it"
+  ],
+  [
+   "W1810",
+   "W1811",
+   "W1821",
+   "W1828"
+  ],
+  "Next VOD: unusual utility on eco rounds, retake plans using creative utility, and the player checks the scoreboard economy during the buy phase before calls."
+ ],
+ [
+  457,
+  2344,
+  "Play Viper weak side, default wall, rat on offense",
+  [
+   "Defend the weak side and anchor and control it with Viper, instead of playing strong side like a Brimstone",
+   "Place Viper utility pre-round and put it up for the team from anywhere; default the wall",
+   "Rat and lurk much more on offense, watch Nats for how to be sneaky"
+  ],
+  [
+   "W1859",
+   "W1860",
+   "W1861"
+  ],
+  "Next VOD: Viper stands on the weak site on defense with a pre-round default wall, and lurks or plays alone on offense."
+ ],
+ [
+  573,
+  1274,
+  "Head-level crosshair and lateral movement drill",
+  [
+   "Keep your crosshair ready at head height for a possible peek at all times, including the pre-round, and send a VOD this week showing it",
+   "Play Deathmatch focusing on exposing danger only with lateral A and D movement and almost no W with the gun out"
+  ],
+  [
+   "W1874",
+   "W1875",
+   "W1876"
+  ],
+  "Next VOD: crosshair at head height on a likely angle all the time and angle exposure with A/D movement, not forward W walks."
+ ],
+ [
+  118,
+  1391,
+  "Push with speed then careful aggression",
+  [
+   "Start each attack round against the barrier and push fast for the first 3 to 4 seconds",
+   "After 3 to 4 seconds hold shift, stay silent and keep pushing instead of holding or backing up",
+   "After a kill heal or dismiss then flash and fight more instead of backing up, and stop support flashing teammates"
+  ],
+  [
+   "W1925",
+   "W1926",
+   "W1927",
+   "W1929"
+  ],
+  "Count rounds where the player starts against the barrier, whether movement goes silent after 3 to 4 seconds while still moving forward, and that no early support flashes are thrown."
+ ],
+ [
+  181,
+  1133,
+  "Stop wasting utility without info",
+  [
+   "Do not burn utility on defense without information and avoid lazy grenades"
+  ],
+  [
+   "W1963"
+  ],
+  "In the next VOD count how many abilities are used in the first 15 seconds of defense rounds with no enemy information and no contact."
+ ],
+ [
+  278,
+  1923,
+  "Be ready, call early, coordinate holds",
+  [
+   "Do not shoot until you are genuinely on the head and stop insta crouch spraying body shots",
+   "On attack call plays much sooner and with round confidence",
+   "Stop moving around for unpredictability and coordinate defensive holds with teammates"
+  ],
+  [
+   "W1985",
+   "W1971",
+   "W1979"
+  ],
+  "In the next VOD check the time of the first strategy call on attack rounds, the number of body shot crouch sprays, and whether defensive holds are coordinated with teammates."
+ ],
+ [
+  345,
+  1447,
+  "Remove bad habits and over-rotation",
+  [
+   "Stop wiggling when holding with the Operator",
+   "Do not buy an attack-side Operator without a clear read on how it will convert into kills",
+   "Stop over-rotating on defense and do not take peeks that lose to a half competent enemy"
+  ],
+  [
+   "W2012",
+   "W2011",
+   "W2008"
+  ],
+  "In the next VOD check for wiggling movement while holding, the reason for each attack-side Operator buy, and the rotation timing compared to real information on defense."
+ ],
+ [
+  379,
+  990,
+  "Make a rush plan in the pre-round",
+  [
+   "On defense, state in the pre-round call what you will do if the enemy rushes",
+   "Speak with more energy and urgency in the comms"
+  ],
+  [
+   "W2018",
+   "W2022"
+  ],
+  "In the next VOD listen to the pre-round call on each defense round for a specific response to a rush and listen to the energy of calls in fights."
+ ],
+ [
+  516,
+  2130,
+  "Discipline: stay ready, calm and fair fights",
+  [
+   "Stay ready for an enemy at all times with a consciously ready crosshair",
+   "Do not use utility to run away from fair fights",
+   "Stay calm in fights and avoid rushing under pressure"
+  ],
+  [
+   "W2051",
+   "W2047",
+   "W2043"
+  ],
+  "In the next VOD check how quickly the player reacts when peeked, whether utility is used to dodge fair fights, and whether the player stays calm after a lost round."
+ ],
+ [
+  354,
+  2158,
+  "Follow pro blueprints and support teammates",
+  [
+   "Study how pros play your agent on each map and copy their pre-round plans, smokes and plant setups instead of freestyling",
+   "Check what each smoke gives the enemy team before you throw it, and keep your own team connected around it",
+   "Be more vocal in supporting teammates and follow their calls"
+  ],
+  [
+   "W2086",
+   "W2081",
+   "W2091",
+   "W2079"
+  ],
+  "In the next VOD, check that pre-round setups match pro defaults, smokes do not create a flash zone for the enemy, and voice comms include supportive calls and compliance with teammate calls."
+ ],
+ [
+  398,
+  1320,
+  "Take space with info and teammate utility",
+  [
+   "Avoid dry peeking unknown space when you have equal or advantaged numbers; wait for info collectors to give you information",
+   "Be far more vocal about asking teammates to use their utility to take space",
+   "Keep your pacing but increase the level of coordination"
+  ],
+  [
+   "W2107",
+   "W2106",
+   "W2100",
+   "W2105"
+  ],
+  "In the next VOD, count dry peeks into unknown space and see whether the player asked for teammate utility before taking space."
+ ],
+ [
+  443,
+  2669,
+  "Rotate faster, smooth movement and Molly practice",
+  [
+   "Rotate faster when nothing is seen at your site early in the round",
+   "Drill peeks and swings in a custom game until they look smooth, and practice throwing Mollies so they stop landing short",
+   "Get comfortable with bunny hops when crossing open lines"
+  ],
+  [
+   "W2126",
+   "W2121",
+   "W2123",
+   "W2124"
+  ],
+  "In the next VOD, check rotation timing on early quiet rounds, smoothness of peeks, Molly landing spots, and use of bunny hops through exposed lines."
+ ],
+ [
+  453,
+  53,
+  "Lurk three rounds and contest map control",
+  [
+   "Play at least three aggressive lurk rounds on attack",
+   "Contest map control more aggressively and push forward more often with teammates or from great angles",
+   "Use smokes to post up teammates on great angles and take space with them"
+  ],
+  [
+   "W2128",
+   "W2136",
+   "W2135",
+   "W2142"
+  ],
+  "In the next VOD, count the lurk rounds on attack, how many early map control pushes were made, and whether smokes were used to take space with teammates."
+ ],
+ [
+  459,
+  83,
+  "Take only fights with favorable odds",
+  [
+   "Evaluate each fight you take on its odds and merit and make sure the average is above 50 percent",
+   "Pick fights at a range or position where your gun or utility is better than theirs",
+   "Stop taking ego fights and improve the quality of every engagement"
+  ],
+  [
+   "W2145",
+   "W2150",
+   "W2167",
+   "W2163"
+  ],
+  "In the next VOD, list the fights the player chooses and see whether each was better than 50 percent on merit, with gun range and angle in mind."
+ ],
+ [
+  542,
+  301,
+  "Entry rounds, Operator and Stinger notes",
+  [
+   "Take more entry rounds with high energy and smokes to cover yourself, and do not run to the strong side every round",
+   "Be disciplined about what you peek and play the Operator more instead of hiding",
+   "Buy the Stinger rather than the Sheriff"
+  ],
+  [
+   "W2201",
+   "W2196",
+   "W2206",
+   "W2188"
+  ],
+  "In the next VOD, count entry rounds, check that the team does not go to the same strong side each round, and see whether Stinger and Operator buys increased."
+ ],
+ [
+  545,
+  1972,
+  "Move until on target and keep distance from corners",
+  [
+   "Do the Bot 100 range drill: shoot, start moving to the other side and only stop when your crosshair is on the bot",
+   "Stay away from corners and swing wide for angle advantage instead of baby steps",
+   "Check the mini-map after kills and keep moving until on target"
+  ],
+  [
+   "W2210",
+   "W2211",
+   "W2224",
+   "W2209"
+  ],
+  "In the next VOD, check whether fights show continuous movement until the crosshair is on the enemy and whether the player stays away from corners and checks the mini map."
+ ],
+ [
+  563,
+  686,
+  "Play for your agent's win condition (Phoenix orbs)",
+  [
+   "Build every round around capturing orbs and hog them instead of ignoring them",
+   "Use your ultimate about eight times a game: on offense with no info is fine, on defense only on a retake or with a lot of noise",
+   "Pick defense positions where the orb is easy to contest, such as dish on Fracture"
+  ],
+  [
+   "W2232",
+   "W2233",
+   "W2238",
+   "W2240"
+  ],
+  "In the next VOD, count ultimates per game and how often Phoenix takes orbs and plays where the orb is easy to contest."
+ ],
+ [
+  630,
+  10,
+  "Aggressive Omen teleports and lurking",
+  [
+   "Use the teleport aggressively after you and the team execute on a site",
+   "Consider lurking more",
+   "Never go a half without a teleport"
+  ],
+  [
+   "W2241",
+   "W2244"
+  ],
+  "In the next VOD, count teleports per half and whether the Omen used them to lurk or get behind the enemy after executes."
+ ],
+ [
+  648,
+  0,
+  "One-month Gold routine",
+  [
+   "Practice 30 minutes every day: the over aim and under aim bot drills, flick drills, then Deathmatch gunfight hygiene",
+   "Average two ranked games a day on Reyna with no crouch spray",
+   "Buy the Vandal, not the Phantom"
+  ],
+  [
+   "W2248",
+   "W2251",
+   "W2252",
+   "W2247"
+  ],
+  "Video proof of 30 minute daily practice and ranked games on Reyna for one month."
+ ],
+ [
+  657,
+  436,
+  "Plan aggression and stop overusing one ways",
+  [
+   "On rounds 4, 6 and 8 get way more aggressive than you are comfortable getting",
+   "Stop overusing one way smokes and ask whether slowing the enemy gains you the round",
+   "Play to hold or retake instead of only stalling"
+  ],
+  [
+   "W2258",
+   "W2261",
+   "W2262"
+  ],
+  "In the next VOD, check rounds 4, 6 and 8 for aggression, count the one ways, and see which defense mode was used."
+ ],
+ [
+  35,
+  1001,
+  "Stop slow lineups, stay aware, fix peeking",
+  [
+   "Stop doing double slow lineup site hits where you watch your team take the site from far away and just hope it works",
+   "Keep the one-way walls and Brim angle setups but do not commit so hard to them that you lose awareness of the whole round",
+   "Fix your peeking movement, which he says is so bad he would review it in slow motion"
+  ],
+  [
+   "W2270",
+   "W2271",
+   "W2272"
+  ],
+  "Check the next VOD for double slows aimed at unconfirmed positions, for awareness (mini map checks) during the setups, and for how the player peeks"
+ ],
+ [
+  261,
+  1423,
+  "Break down the bot drill into parts",
+  [
+   "Practice with no clicking, walking opposite to the bot spawn and flicking back to the center before the next bot spawns",
+   "Add the aim motion with an instant first flick, then reset to the center with a fast single movement",
+   "After one week, add the shots back and come back with footage"
+  ],
+  [
+   "W2297",
+   "W2301",
+   "W2302",
+   "W2303",
+   "W2305"
+  ],
+  "In the next practice footage, check that the player moves away instantly when a bot spawns and resets to the center in one motion"
+ ],
+ [
+  309,
+  1706,
+  "Positive comms and real post plants",
+  [
+   "At the end of every round get close to the microphone and say a loud, positive let's go",
+   "Stop blaming teammates; ask what confused them instead",
+   "Coordinate with one teammate and play the post plant for real"
+  ],
+  [
+   "W2326",
+   "W2319",
+   "W2327"
+  ],
+  "Listen to comms after each round for a positive call, and check the post plant positions for coordination"
+ ],
+ [
+  415,
+  4133,
+  "Kovaak routine and pre-round routine",
+  [
+   "Play the playlist (target switching with a keyboard shoot bind, Bean click at about 85 percent accuracy by timing in front of the targets, smooth bot lagging smoothly, pressure aiming with ten targets) then 30 minutes of deathmatch",
+   "Keep the aim trainer VODs and review them against the written descriptions in the sheet",
+   "Do the pre-round routine every round (deep breath, economy, teammate positions, plan called) and repeat the metric next week"
+  ],
+  [
+   "W2333",
+   "W2337",
+   "W2338",
+   "W2339",
+   "W2340",
+   "W2341"
+  ],
+  "Check the sheet for recorded aim training VODs and scores against target scores, and the next game VOD for the routine every round"
+ ],
+ [
+  422,
+  1383,
+  "Fix sensitivity and patient aim",
+  [
+   "Lower the sensitivity so a full swipe makes at most one 360",
+   "Practice smooth patient aiming in deathmatch and do not click until you think you are on the enemy's head"
+  ],
+  [
+   "W2348",
+   "W2349",
+   "W2351"
+  ],
+  "Test a full mouse swipe for the number of 360 turns, and in deathmatch footage check that the crosshair arrives at the head before the click"
+ ],
+ [
+  437,
+  2544,
+  "Hold with three, explode on eco, peek with confidence",
+  [
+   "Defend with three players holding a site and sometimes let the enemy push into you instead of overextending",
+   "Use contact explodes on economic disadvantages, with fakes against teams that fast rotate and more diversity in attacks",
+   "Fix the laziness in peeks: expect enemies and peek with confidence"
+  ],
+  [
+   "W2352",
+   "W2368",
+   "W2367",
+   "W2371"
+  ],
+  "Check defense setups for three players holding sites, eco rounds for contact explodes, and peeks for the forward walking and hesitation"
+ ],
+ [
+  499,
+  2276,
+  "Do not overthink, see red, trust your subconscious",
+  [
+   "Do not overthink: do not study team comps or plan how to dodge flashes during rounds, trust your subconscious",
+   "See red and play aggressively: imagine you are watching a Xander VOD and ego swing at crossroads",
+   "Commit to fights when you know they are coming into your off angle"
+  ],
+  [
+   "W2383",
+   "W2388",
+   "W2389",
+   "W2386"
+  ],
+  "Look at the next VOD for aggressive duels and committed off angle fights, and for fewer timid or utility-only plays"
+ ],
+ [
+  503,
+  1809,
+  "Play fewer games and care about each round",
+  [
+   "Play far fewer games per day and only try your hardest ones",
+   "Care about wins and let losses hurt by putting full effort into each round"
+  ],
+  [
+   "W2390",
+   "W2404"
+  ],
+  "Check the match tracker for the number of games per day and whether the player tries in every round of the VOD"
+ ],
+ [
+  551,
+  1128,
+  "Smoke after a pick and do not force aggression",
+  [
+   "After a pick or when low health, smoke yourself off and consider your options",
+   "When you do not know how to get aggressive, hold a safe angle and think instead of pushing; clip it and study pros",
+   "Plan your solo moves before the round"
+  ],
+  [
+   "W2445",
+   "W2448",
+   "W2454"
+  ],
+  "Look at the next VOD for smoke use after picks or panic and for pushes made without a plan"
+ ],
+ [
+  588,
+  1170,
+  "More aggression and more flashes",
+  [
+   "Be even more aggressive in pushes",
+   "Use your flashes far more, such as flashing into the space and swinging",
+   "Run it back for another week"
+  ],
+  [
+   "W2456",
+   "W2461"
+  ],
+  "Count flashes used per round and early pushes in the next VOD"
+ ],
+ [
+  638,
+  551,
+  "Offense practice and post gunfight hygiene",
+  [
+   "Put in server time to practice Jett entry mechanics (dashes, updrafts) on Icebox offense",
+   "Reposition after gunfights more explosively, vertically and creatively"
+  ],
+  [
+   "W2470",
+   "W2471"
+  ],
+  "In the next VOD check missed dashes and updrafts in entries, and the movement right after each gunfight"
+ ],
+ [
+  282,
+  1261,
+  "Clean up gunfight basics",
+  [
+   "Do not press fire until the crosshair is on the head, and stop rushing shots",
+   "Keep the crosshair at head height after kills and flashes instead of dropping to the floor",
+   "Look at the mini map whenever you cannot fire (reload, knife out, utility)"
+  ],
+  [
+   "W2513",
+   "W2515",
+   "W2511"
+  ],
+  "In the next VOD, the first bullet of each gunfight lands on head height, no pistol crouch spray, and the player checks the mini map during reloads."
+ ],
+ [
+  435,
+  1042,
+  "Peeks and crosshair height",
+  [
+   "Far from an angle shift peek, close to an angle slice the pie in a couple of slices",
+   "Keep your crosshair at head height when holding",
+   "When an enemy is known to be around the corner, crouch hold head height and spray instead of swinging out"
+  ],
+  [
+   "W2540",
+   "W2541",
+   "W2542"
+  ],
+  "In the next VOD, check that the player slices the pie when close to a corner, keeps crosshair at head height, and holds angles instead of swinging into multiple angles."
+ ],
+ [
+  5,
+  2846,
+  "Mix-ups, scrims and clutch prep",
+  [
+   "Try a pace mix-up or slow round when attack is not working",
+   "Scrim with people at your level who will give constructive feedback",
+   "Prepare a preset clutch plan for each site and use your smoke in clutches"
+  ],
+  [
+   "W2586",
+   "W2587",
+   "W2581"
+  ],
+  "In the next VOD look for slow or fake rounds on attack, and for clutches where the smoke was used with a planned route."
+ ],
+ [
+  51,
+  1053,
+  "Head height and range benchmark",
+  [
+   "Aim at head height in ranked games",
+   "Check the damage list after each round and hold yourself accountable for body shots",
+   "Get the range drill to 20 on medium"
+  ],
+  [
+   "W2595",
+   "W2592"
+  ],
+  "In the next VOD count body shots after each round and check the range benchmark score."
+ ],
+ [
+  360,
+  1695,
+  "High-ego first duel and hold after the kill",
+  [
+   "Hunt the first duel straight up with high ego instead of using a sneaky off angle",
+   "After the first kill hold an angle and let enemies swing into you instead of swinging into more than one",
+   "Keep the crosshair at head height on likely corners, including pre-rounds"
+  ],
+  [
+   "W2604",
+   "W2606",
+   "W2601"
+  ],
+  "In the next VOD check the first duel of each round, what the player does right after the first kill, and the crosshair height in pre-rounds."
+ ],
+ [
+  370,
+  1842,
+  "Time recon for the team and play with them",
+  [
+   "Time recon and utility to support your duelist's actual timing",
+   "Save recon for retakes and holds instead of burning it early on defense",
+   "Play with the team and role play more with teammates instead of going alone"
+  ],
+  [
+   "W2610",
+   "W2619",
+   "W2618"
+  ],
+  "In the next VOD check when recon is thrown versus when the duelist enters, how often recon is still available for retakes, and whether the player stays near teammates."
+ ],
+ [
+  400,
+  1503,
+  "Save a dog, speak up about utility",
+  [
+   "Avoid using both dogs for site hits and keep one for supporting teammates",
+   "Be vocal about what utility you will throw and how teammates should play around it",
+   "Be more mindful of teammates taking untraded fights around you"
+  ],
+  [
+   "W2621",
+   "W2628",
+   "W2627"
+  ],
+  "In the next VOD count how often both dogs are used for info and listen for calls before each ability."
+ ],
+ [
+  450,
+  1730,
+  "Swing off teammates at 90 degrees",
+  [
+   "Look for the 90 degree perpendicular setup and swing off your teammate instead of peeking first",
+   "Use smoke to make your teammate's fight a fight you can join",
+   "Wait for teammate utility and check the mini-map after a teammate dies"
+  ],
+  [
+   "W2647",
+   "W2651",
+   "W2648"
+  ],
+  "In the next VOD look for fights where the player and a teammate form a crossfire and where the player peeks alone."
+ ],
+ [
+  627,
+  403,
+  "Use free abilities early, play proactive, and talk",
+  [
+   "Use rechargeable abilities early in defense rounds (hold only on pistol when expecting a rush)",
+   "Play proactive and coordinate with at least one teammate instead of contesting solo",
+   "Talk and call a basic plan even when teammates are silent"
+  ],
+  [
+   "W2667",
+   "W2671",
+   "W2672"
+  ],
+  "In the next VOD count rounds where the initiator throws rechargeable abilities early, rounds with a teammate pulled along when taking space, and plans called before attack rounds."
+ ],
+ [
+  521,
+  744,
+  "Visible pre-round routine, smokes, and discipline",
+  [
+   "Pick a visible pre-round routine (such as shooting heads or wiggling the crosshair) and do it every round",
+   "Use smokes and shotguns more as Jett",
+   "Stop changing angles for no reason and take only good 50-50 duels"
+  ],
+  [
+   "W2677",
+   "W2681",
+   "W2679"
+  ],
+  "In the next VOD check that a visible routine happens before each round and that Jett uses smokes and avoids unnecessary angle changes."
+ ],
+ [
+  530,
+  1574,
+  "Fewer angles and better routing",
+  [
+   "Use the orb and crossing so fights come one at a time with a single danger",
+   "Fix routing so you expose fewer threats at once",
+   "Hold more aggressive initial positions"
+  ],
+  [
+   "W2691",
+   "W2699",
+   "W2689"
+  ],
+  "In the next VOD count how many enemy angles the player exposes on each peek and whether routes go through single-threat spots."
+ ],
+ [
+  4,
+  3009,
+  "Build a Yoru playbook for every map",
+  [
+   "For every map, make a playbook with attack plays for each bomb site: teleport spots, flash spots and passive positions, using screenshots on a map",
+   "Keep the playbook on a second monitor and review it between rounds, playing only plays that are in it",
+   "Add any new play only after watching a VOD and writing it into the playbook"
+  ],
+  [
+   "W2715",
+   "W2716",
+   "W2712"
+  ],
+  "In the next VOD, check that the player runs specific rehearsed teleport and flash plays on bomb sites and plays from planned passive spots instead of random corners."
+ ],
+ [
+  455,
+  1059,
+  "Use your Phoenix utility more",
+  [
+   "Use your utility on at least four rounds on defense",
+   "On offense get direct kills as a result of your flashes",
+   "Use your ultimate at least three times in the game"
+  ],
+  [
+   "W2756",
+   "W2757"
+  ],
+  "Count the flashes thrown per half, kills directly from flashes on attack, and the number of ultimates used in the next VOD against the targets."
+ ],
+ [
+  480,
+  2106,
+  "Flashes for kills, team lurk pattern, push with the squad",
+  [
+   "Use your flashes much more for kills when enemies are in open space; use ground or wall bounce flashes on defense for random spots",
+   "Be more dedicated to the teamwork-lurk-teamwork pattern with your Yoru teleports",
+   "Be far more aggressive: push with your team, cover the flank less, fight at the site with the most noise and rotate less"
+  ],
+  [
+   "W2758",
+   "W2764",
+   "W2765",
+   "W2767"
+  ],
+  "Count flashes used that produce kills, check the Yoru role swaps with the teleport, and see whether the duelist pushes with the team on noisy sites instead of covering the flank."
+ ],
+ [
+  592,
+  1035,
+  "Jett ego: take fights and learn entries",
+  [
+   "Be greedy for fights as Jett, trust teammates to trade, and take the entry fight instead of playing safe",
+   "Watch professional Jett players such as TenZ, Herrick and Mixwell in solo queue and take notes on their entries",
+   "Hold dash until you are confident of value instead of priming it automatically"
+  ],
+  [
+   "W2812",
+   "W2813",
+   "W2819",
+   "W2820",
+   "W2821"
+  ],
+  "In the next VOD, count how many times Jett takes the first fight on attack and whether dash is used to take or escape a fight instead of wasted early."
+ ],
+ [
+  369,
+  1628,
+  "Pre-round plans and attack study",
+  [
+   "Make a pre-round plan every round that answers what the team does if they crash the site",
+   "Study how professional players attack each map and write down common attack patterns",
+   "Split sites more rather than five-stacking one site on Ascent"
+  ],
+  [
+   "W2856",
+   "W2849",
+   "W2854"
+  ],
+  "In the next VOD, check for a spoken pre-round plan for a rush each defense round, split attacks, and notes on pro attack patterns."
+ ],
+ [
+  372,
+  1958,
+  "Enemy reads and playing around the Operator",
+  [
+   "Build a plan against likely enemy rushes in each defensive pre-round",
+   "Play around your Operator more vocally to give them a strong line",
+   "Have a read on the enemy team by round five: who peeks aggressively, how fast they rotate, and what space they contest, and stop testing space solo"
+  ],
+  [
+   "W2878",
+   "W2880",
+   "W2870"
+  ],
+  "In the next VOD, listen for a rush plan on defense, calls that set up the Operator, and a spoken read on the enemy team by round five."
+ ],
+ [
+  388,
+  1309,
+  "Call enemy locations and stop dry swinging",
+  [
+   "Call all enemy locations you see, even while fighting",
+   "After getting a kill, do not dry swing into another fight for at least five seconds",
+   "Coordinate your ultimate with your initiator utility such as Breach"
+  ],
+  [
+   "W2895",
+   "W2888",
+   "W2883"
+  ],
+  "In the next VOD, check for spoken enemy callouts, no immediate dry swing within five seconds of a kill, and ultimate use paired with initiator utility."
+ ],
+ [
+  419,
+  3086,
+  "Trap utility setups and more practice",
+  [
+   "Build trap utility setups on defense and offense, including post plants, where a teammate pixel peeks and you stun for the swing",
+   "Play more deathmatch to improve speed",
+   "Play more ranked games before expecting a rank jump"
+  ],
+  [
+   "W2898",
+   "W2897"
+  ],
+  "In the next VOD, count stun or flash plays that lead to a kill after a teammate pixel peek and check deathmatch practice."
+ ],
+ [
+  468,
+  1324,
+  "Defense prep and joining team fights",
+  [
+   "Prepare a defensive playbook for each map and position close to the most likely threats",
+   "Join the team in a mid-round fight before returning to a lurk",
+   "Fight for the most contested area of the map such as mid on Split"
+  ],
+  [
+   "W2920",
+   "W2919",
+   "W2917"
+  ],
+  "In the next VOD, check for prepared defensive setups, positions near enemy pushes, and lurker joins during team fights."
+ ],
+ [
+  566,
+  1479,
+  "Mix up play and keep drilling movement and crosshair",
+  [
+   "Stop flanking and pressuring mid every round, mix up play and go with teammates",
+   "Keep working on movement",
+   "Continue the deathmatch drill for crosshair placement"
+  ],
+  [
+   "W2986",
+   "W2991"
+  ],
+  "In the next VOD, check for less repeated flanking or mid pressure, going with teammates, and improved crosshair height in duels."
+ ],
+ [
+  567,
+  1038,
+  "Friendly comms with clear plans",
+  [
+   "Hype teammates for good plays and vent only while not holding push to talk",
+   "Give a short clear plan and name specific requests in the pre-round and mid-round"
+  ],
+  [
+   "W3002",
+   "W2995"
+  ],
+  "In the next VOD, listen for positive comms after teammate plays and clear plans before rounds."
+ ],
+ [
+  568,
+  1413,
+  "Write questions and study pros",
+  [
+   "Alt-tab to a notepad after situations where you had no good answer and write the question",
+   "Watch pro VODs on the same map and agent to answer each question"
+  ],
+  [
+   "W3018",
+   "W3005"
+  ],
+  "In the next VOD, ask for the notes file and check whether the player holds B with the pro-style angle."
+ ],
+ [
+  570,
+  85,
+  "Effort, pre-round coordination and crosshair placement",
+  [
+   "Start offense rounds at the barrier and try hard at the start of each round",
+   "Coordinate in the pre-round and adjust to a weak composition",
+   "Keep good crosshair placement even when you do not feel there is a threat"
+  ],
+  [
+   "W3019",
+   "W3025",
+   "W3027"
+  ],
+  "In the next VOD, check round starts at the barrier, pre-round coordination, and crosshair height away from threats; three strikes for missing notes."
+ ],
+ [
+  316,
+  1778,
+  "Control space instead of contesting it",
+  [
+   "On defense, control space and avoid contesting space",
+   "Contest or take space less, and with utility when you do",
+   "Make reads from what this enemy team actually did in earlier rounds"
+  ],
+  [
+   "W3050",
+   "W3061"
+  ],
+  "In the next VOD, count how often the player walks forward into new space on defense without utility and how often reads follow the enemy's past rounds."
+ ],
+ [
+  479,
+  2211,
+  "Pace and starting positions",
+  [
+   "Be much greedier with pacing and rotations, rotate faster",
+   "Use more lurks and flanks",
+   "Watch Pro VODs for starting positions, and do not play garage on Jett"
+  ],
+  [
+   "W3086",
+   "W3092",
+   "W3083"
+  ],
+  "In the next VOD, count how fast rotations happen after the mini-map shows info and where Jett starts on defense."
+ ],
+ [
+  508,
+  941,
+  "Plan fakes and be aggressive with smokes",
+  [
+   "Plan explicit fakes with instant fake smokes",
+   "Route aggressively once smokes are down until the bomb is planted",
+   "Use more contact setups on defense, swinging off teammates"
+  ],
+  [
+   "W3104",
+   "W3105",
+   "W3106"
+  ],
+  "In the next VOD, look for fake smokes before hits, aggressive routes after smokes, and defense swings off teammate contact."
+ ],
+ [
+  515,
+  3344,
+  "Faster decisions and map knowledge",
+  [
+   "Watch pro Jett VODs on each map and note where they route",
+   "On eco rounds, call quick plays and do not start with a full W key",
+   "Make decisions faster with greedy assumptions from pacing, enemy placement and earlier rounds"
+  ],
+  [
+   "W3129",
+   "W3130",
+   "W3132"
+  ],
+  "In the next VOD, check the first five seconds of rounds and whether decisions after seeing an enemy are made quickly based on assumptions."
+ ],
+ [
+  540,
+  871,
+  "Nearsight kills and flash planning",
+  [
+   "In the next open VOD, get at least four kills on targets you have nearsighted",
+   "Plan your flashes more and use them with confidence"
+  ],
+  [
+   "W3145",
+   "W3149"
+  ],
+  "Count kills on nearsighted enemies and whether flashes are planned and followed by a push."
+ ],
+ [
+  559,
+  1959,
+  "Play ranked like Swift Play and post cool clips",
+  [
+   "Treat ranked like Swift Play: take fights and play aggressively, with OPs on offense",
+   "Post clips in the Discord Clips channel of games where you played cool; a good one earns a gifted sub"
+  ],
+  [
+   "W3212",
+   "W3213"
+  ],
+  "In the next VOD, check the player taking fights and relaxed play, and the clips posted in Discord."
+ ],
+ [
+  652,
+  415,
+  "Omen offense timing and pro study",
+  [
+   "Stay closer to teammates during hits",
+   "Learn smoke order and flashes from pro Haven Omen VODs",
+   "Copy pro Omen defensive setups"
+  ],
+  [
+   "W3248",
+   "W3249",
+   "W3251"
+  ],
+  "In the next VOD, check how close the Omen is to the team when hitting and if smokes and flashes land in pro order."
+ ],
+ [
+  431,
+  20,
+  "Earlier review notes for Immortal rank up",
+  [
+   "Stop stopping before aiming in gunfights",
+   "Be more aggressive with defense utility to take early space and make enemies play slower and rotate faster",
+   "Stop wasting offense utility on low value and plan the value before throwing"
+  ],
+  [
+   "W3319",
+   "W3320",
+   "W3321"
+  ],
+  "In the next VOD, check defense rounds for utility used to take early space, offense for utility with a clear purpose and fights for movement into the aim."
+ ],
+ [
+  406,
+  1366,
+  "Initiator focus points",
+  [
+   "Play initiator closer to fifty fifty support and frag by contesting space and playing alone more",
+   "Learn more lineups so utility is consistent and peek with the gun out as the utility lands",
+   "Call more five man rushes with fancy utility rollouts"
+  ],
+  [
+   "W3309",
+   "W3310",
+   "W3311"
+  ],
+  "Next VOD: count self-initiated fights as initiator, check whether the gun is out when utility lands and whether coordinated rushes are called."
+ ],
+ [
+  461,
+  2153,
+  "Defense utility and Killjoy notes",
+  [
+   "Stop using utility to delay on defense; use it to kill or stay alive",
+   "Use the turret more to cover the flank",
+   "Use Molly and Nanoswarm less to clear unknown space"
+  ],
+  [
+   "W3337",
+   "W3346",
+   "W3341"
+  ],
+  "Next VOD: check each defense utility for a kill or survival effect, turret placement on flanks and Molly thrown at unknown space."
+ ],
+ [
+  486,
+  1162,
+  "Crosshair height habit",
+  [
+   "Keep your crosshair at head height all the time until it is subconscious, especially on flat angles"
+  ],
+  [
+   "W3351"
+  ],
+  "In the next VOD, peeks on flat angles must show the crosshair at head height; if low, it is not good enough."
+ ],
+ [
+  493,
+  1107,
+  "Bait and play off teammates",
+  [
+   "Bait a bit more and play off teammates because you cannot trust them",
+   "Keep the aggression and the utility use unchanged"
+  ],
+  [
+   "W3353",
+   "W3356"
+  ],
+  "Next VOD: check post-plant crossfires and baiting off teammate fights."
+ ],
+ [
+  520,
+  3900,
+  "Darshan homework",
+  [
+   "Practice air strafing until it is smooth",
+   "Do the Aim Labs drills spider shot 180, angle shot and arc shot",
+   "Hold the crosshair at head height all the time and use the mini-map light switch"
+  ],
+  [
+   "W3358",
+   "W3360",
+   "W3372",
+   "W3364"
+  ],
+  "Next VOD: check the air strafe and 180 turns, crosshair at head height with the knife out, and the glance at the mini-map in safe moments."
+ ],
+ [
+  528,
+  1864,
+  "Neon routing homework",
+  [
+   "Watch the VOD back and study pro Neon routing and stun placements on this map",
+   "Make a list of comfortable routes and the stuns for each and send a screenshot for the next review"
+  ],
+  [
+   "W3395",
+   "W3396"
+  ],
+  "Next VOD review: compare the routes and stuns against the submitted screenshot."
+ ]
+]

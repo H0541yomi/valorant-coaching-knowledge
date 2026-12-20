@@ -1,0 +1,2942 @@
+{
+"0": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Eggster/Fang VOD review, no player rank stated"
+},
+"1": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Eggster entries analysis, no player rank"
+},
+"2": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Review technique video, no rank shown"
+},
+"3": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Eggster entry comparison, no rank"
+},
+"4": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Fang VOD, no rank stated"
+},
+"5": {
+"rank": "Radiant",
+"source": "title",
+"confidence": "high",
+"note": "Title says Ranked 14 Radiant; Radiant icon on thumbnail"
+},
+"6": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Ascendant line is from a viewer comment; unclear who coached"
+},
+"7": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Jett advice, no rank given"
+},
+"8": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Tiffae coaching, rank not stated"
+},
+"9": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Tiffae coaching, rank not stated"
+},
+"10": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Tiffae bootcamp, rank not stated"
+},
+"11": {
+"rank": "multiple",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Many viewer entries; e.g. Gold 3 radish, Bronze 2 to Silver 2"
+},
+"12": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Stream announcing VOD review raffle"
+},
+"13": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Fang VOD, no rank stated"
+},
+"14": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Viewer VOD, no rank given"
+},
+"15": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Split guide with pro player Cavern"
+},
+"17": {
+"rank": "multiple",
+"source": "description",
+"confidence": "medium",
+"note": "JPC episodes 15-20, Platinum icon to Diamond"
+},
+"18": {
+"rank": "Diamond",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Caption says mistakes keep you in Diamond"
+},
+"19": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "1v3 advice, no rank shown"
+},
+"20": {
+"rank": "multiple",
+"source": "description",
+"confidence": "high",
+"note": "JPC Gold to Diamond, episodes 8-14"
+},
+"22": {
+"rank": "multiple",
+"source": "caption_intro",
+"confidence": "high",
+"note": "JPC Silver to Diamond, episodes 1-7"
+},
+"24": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Haven guide with high radiant Cavern"
+},
+"27": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Fall-death contest, no coached player"
+},
+"29": {
+"rank": "Gold",
+"source": "title",
+"confidence": "medium",
+"note": "Title names a Gold player vs Diamonds"
+},
+"30": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Haven strategy guide"
+},
+"31": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant icon likely reference pro, not player"
+},
+"32": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Woohoojin plays on console"
+},
+"33": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Turnip VOD, no rank shown"
+},
+"35": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Platinum mention is about a teammate habit"
+},
+"36": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Duo play with LilGrizzly, no coached player"
+},
+"37": {
+"rank": "Gold",
+"source": "title",
+"confidence": "high",
+"note": "Title and thumbnail both Gold"
+},
+"40": {
+"rank": "Silver",
+"source": "title",
+"confidence": "high",
+"note": "Title says silver player; silver icon"
+},
+"41": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Sentinel off-angle advice, no rank"
+},
+"42": {
+"rank": "Platinum",
+"source": "title",
+"confidence": "high",
+"note": "Plat Kaiser vs Radiants; thumbnail Platinum icon"
+},
+"44": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Teal icon only; coach mentions JPC"
+},
+"45": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Confidence coaching, no rank shown"
+},
+"46": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "100T team review, no rank stated"
+},
+"47": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Two rank icons in thumbnail, unclear whose; no rank in text"
+},
+"49": {
+"rank": "Platinum",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Kaiser Impact introduced as ex-hardstuck Silver, current Platinum player"
+},
+"50": {
+"rank": "Diamond",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Viewer's Breach Diamond 3 level; KO/Gecko Plat 3; Diamond 1-2 MMR"
+},
+"51": {
+"rank": "Silver",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Gabe Kunda before icon Silver, after Gold; road to Gold series"
+},
+"53": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Low rated team, faint grey icon, no tier stated"
+},
+"54": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Duo coaching eco strategy; no rank evidence"
+},
+"62": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Sova Sunset guide"
+},
+"66": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Woohoojin plays on his own alt account"
+},
+"68": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Gameplay with chat banter"
+},
+"76": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Ranked gameplay, coaching teammates in match"
+},
+"78": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Lineup guide"
+},
+"81": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review, no rank stated"
+},
+"82": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro Raze breakdown, no coached player"
+},
+"84": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Duo ranked gameplay with JeyG"
+},
+"86": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review, no rank stated"
+},
+"88": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Own ranked gameplay copying Zekken"
+},
+"93": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Gameplay, no coached player"
+},
+"99": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Students VOD, no rank stated"
+},
+"104": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Aim drill concept video"
+},
+"107": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Clove guide; Ascendant 3 is coach's own"
+},
+"108": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Duo VOD review, no rank stated"
+},
+"109": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review, no rank stated"
+},
+"110": {
+"rank": "Ascendant 3",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Student Sonis at new peak Ascendant 3, episode 7"
+},
+"112": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review; silver chatter remark is generic"
+},
+"114": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Immortal mention is hypothetical advice"
+},
+"115": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Analysis of pro locking in"
+},
+"116": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Fade spot guide"
+},
+"118": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Student described as lower rated, no rank given"
+},
+"120": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant in title is a concept, not player rank"
+},
+"121": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Near Immortal 3 mention unclear whose rank"
+},
+"122": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review, no rank stated"
+},
+"124": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Silver remark about enemies, not player"
+},
+"125": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Viper ult review, no rank stated"
+},
+"126": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review, no rank stated"
+},
+"127": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review, no rank stated"
+},
+"129": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Guide on playing against Reyna, own gameplay"
+},
+"130": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro match reaction"
+},
+"133": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro match reaction"
+},
+"135": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Deathmatch guide"
+},
+"137": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Woohoojin's own Radiant gameplay, no coached player"
+},
+"140": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro match reaction"
+},
+"143": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Subscriber team event, silver mention is joke context"
+},
+"144": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Map guide"
+},
+"145": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Coached VOD, no player rank stated"
+},
+"146": {
+"rank": "Radiant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "VOD of fake ananas, leaderboard rank 66, peak 1100 RR"
+},
+"149": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Gameplay/guide, no coached player"
+},
+"152": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Aim drill guide"
+},
+"154": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Coached VOD on Bind, no rank stated"
+},
+"157": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Own gameplay story, no coached player"
+},
+"167": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Aim advice, only generic lower-rated mention"
+},
+"168": {
+"rank": "Immortal",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Viewer says Immortal 160 RR, wants Immortal 3 by Monday"
+},
+"173": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Own deathmatch demo, not coaching a player"
+},
+"174": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Gameplay clip analysis, no coached player"
+},
+"177": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Streamer Cypher VOD, rank not stated"
+},
+"180": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Guide on smokes"
+},
+"181": {
+"rank": "Ascendant 3",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Poov Immortal rank-up stream; Ascendant 3 99/100 shown in thumbnail"
+},
+"186": {
+"rank": "Gold",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Gold icon plus one note equals Diamond; reached Diamond after"
+},
+"187": {
+"rank": "Ascendant 2",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Jett player described as Ascendant 2 grinder in tracker"
+},
+"189": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Aim guide with viewer footage comparison, no rank"
+},
+"190": {
+"rank": "Radiant",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Fake ananas peak 1100 RR EU, currently 900 RR; rank not named"
+},
+"191": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Own ranked gameplay"
+},
+"193": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review, rank mentions are not about coached player"
+},
+"194": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro match analysis"
+},
+"199": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Pro player Asuna's game review"
+},
+"200": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Guess jobs from setups, Radiant icon decoration"
+},
+"201": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Own gameplay clip"
+},
+"204": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Coached VOD, Immortal mention generic"
+},
+"209": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro player Tenz analysis"
+},
+"214": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Coached VOD, rank not stated"
+},
+"218": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Cypher camera guide"
+},
+"219": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Own gameplay montage"
+},
+"220": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review, no player rank stated"
+},
+"221": {
+"rank": "Immortal 3",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Chatter told \"you were Immortal one and now Immortal three\""
+},
+"223": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Pro match analysis, no coached player"
+},
+"227": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Aim-training VOD, no rank stated"
+},
+"228": {
+"rank": "Immortal",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Plateau talk implies Immortal 2-3 player; not explicit"
+},
+"229": {
+"rank": "Diamond",
+"source": "caption_intro",
+"confidence": "low",
+"note": "\"why is this guy Diamond\" said to the player"
+},
+"231": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Only generic \"every player in Diamond\" remark, not about player"
+},
+"232": {
+"rank": "Gold 2",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Intro lists \"Michael Kaiser 15-year-old rank gold two\""
+},
+"233": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Watching high Radiant pro gameplay, no coached player"
+},
+"234": {
+"rank": "Immortal",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Smokes main GT 89 \"first time you've hit Immortal\""
+},
+"235": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Guide on Radiant play, no coached player"
+},
+"236": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Coach's own Raze gameplay"
+},
+"237": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Keybind guide"
+},
+"238": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Team VOD review; Gold 3 mention is old chatter history"
+},
+"240": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Platinum mention is a timed-out chatter, not player"
+},
+"241": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Duo gameplay and teaching session with doai"
+},
+"242": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Talk about 300-hour requirement, no coached player"
+},
+"243": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Pro analysis video"
+},
+"245": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review, no rank stated"
+},
+"247": {
+"rank": "Diamond 2",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Killer Angel listed Platinum 2 to Diamond 2 improvement"
+},
+"250": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Guide style VOD, no rank stated"
+},
+"254": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Eye tracker viewer VOD, no rank stated"
+},
+"255": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Mindset commentary, no player rank"
+},
+"256": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Coach's own gameplay scoreboard"
+},
+"257": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review, no rank stated"
+},
+"258": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "low",
+"note": "Flash positioning guide"
+},
+"259": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "low",
+"note": "Coach's own gameplay with muted teammates"
+},
+"260": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Breeze guide"
+},
+"261": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Practice guide, rank icons are decoration"
+},
+"263": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Haven macro review, no rank stated"
+},
+"264": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "low",
+"note": "Coach's own Raze gameplay"
+},
+"266": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Plant positioning review, no rank stated"
+},
+"267": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Duelist review, no rank stated"
+},
+"268": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Raze to Radiant series, coach's own gameplay"
+},
+"270": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Util calling VOD, no rank stated"
+},
+"271": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "One-way lineup review, no rank stated"
+},
+"272": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant mention is about lobbies, not the player"
+},
+"273": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"275": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"276": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Immortal mention is about a past achievement, unclear"
+},
+"278": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant mention generic"
+},
+"279": {
+"rank": "Immortal",
+"source": "title",
+"confidence": "medium",
+"note": "Title says player hit Immortal after coaching advice"
+},
+"280": {
+"rank": "Platinum 3",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Intro reads submission: Fade Haven Platinum three"
+},
+"281": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"282": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Gun and agent guide, no coached player"
+},
+"283": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Aim advice, no rank evidence"
+},
+"286": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Lotus smoke guide"
+},
+"289": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Ascendant 3 is hypothetical address to viewers"
+},
+"290": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Diamond and Radiant icons look decorative"
+},
+"292": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"293": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant mentions generic; no player rank"
+},
+"294": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Ascent strat guide"
+},
+"295": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"296": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "low",
+"note": "Flash lineup guide, no coached player"
+},
+"297": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"298": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"299": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Student lineup, rank not stated"
+},
+"300": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Eggsterr gameplay stream"
+},
+"301": {
+"rank": "Gold",
+"source": "title",
+"confidence": "medium",
+"note": "Title and thumbnail Gold icon; Woohoojin says not a gold player"
+},
+"303": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant mention generic"
+},
+"304": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Streamer on phone, rank icon unclear if his"
+},
+"306": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Woohoojin own placement gameplay"
+},
+"307": {
+"rank": "Radiant",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Thumbnail stat card shows Radiant 842 RR for the player"
+},
+"308": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"309": {
+"rank": "Platinum",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Woohoojin tells the player: you're in Platinum"
+},
+"310": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Pro Derrek map video, no coached player"
+},
+"311": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant icon likely decorative"
+},
+"312": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Aim training guide with before/after meme"
+},
+"313": {
+"rank": "Immortal",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Immortal-looking icon only; title Radiant is hypothetical"
+},
+"314": {
+"rank": "Platinum 1",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Title Platinum; VOD player Plat 1, later climbed to Ascendant"
+},
+"315": {
+"rank": "Diamond 2",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Woohoojin reads submission: Diamond two, Ascent, Fade"
+},
+"316": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Silver drone is ability, no rank evidence"
+},
+"317": {
+"rank": "Platinum",
+"source": "thumbnail",
+"confidence": "low",
+"note": "teal Platinum-like icon beside player's playbook quote; no text confirmation"
+},
+"318": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "low",
+"note": "IQ test quiz format, no coached player"
+},
+"319": {
+"rank": "Diamond 3",
+"source": "caption_intro",
+"confidence": "low",
+"note": "intro garbled \"Pearl Diamond three\"; possibly player intro"
+},
+"320": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "brown icon likely practice-tool rank, not Valorant rank clearly"
+},
+"321": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "no rank evidence"
+},
+"322": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "viewer clips fun day Friday; Silver players is a meme"
+},
+"323": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Immortal-like icon with +300RR is a joke"
+},
+"324": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "no rank evidence"
+},
+"326": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "only aspirational radiant mention"
+},
+"327": {
+"rank": "Platinum",
+"source": "thumbnail",
+"confidence": "low",
+"note": "teal Platinum-like icon beside player quote; team comms review"
+},
+"328": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Asuna tech reaction, no coached player"
+},
+"330": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "guide; below-radiant line is generic"
+},
+"331": {
+"rank": "Platinum",
+"source": "caption_intro",
+"confidence": "high",
+"note": "title Platinum demons; says \"we're in Platinum\"; Platinum icon"
+},
+"332": {
+"rank": "Gold",
+"source": "caption_intro",
+"confidence": "low",
+"note": "\"stay in Gold\" said about player and viewers generally"
+},
+"333": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "viewer lineup contest, no rank"
+},
+"334": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Immortal mention is Woohoojin's own play"
+},
+"335": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "pro player highlight reaction"
+},
+"336": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "no evidence"
+},
+"337": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant icon is the enemy pro, student rank not shown"
+},
+"338": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "guide about pro positioning"
+},
+"339": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "no rank evidence"
+},
+"340": {
+"rank": "Immortal",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Immortal icon and text; caption says close to radiant"
+},
+"341": {
+"rank": "Diamond",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Diamond icon with \"my team won't listen\"; Radiant icon is coach"
+},
+"342": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "no rank evidence"
+},
+"343": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "viewer clips; Immortal lobbies about enemies"
+},
+"344": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "radiant lobbies mention is about the play"
+},
+"345": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Silver refers to the enemy in the clip"
+},
+"346": {
+"rank": "Silver",
+"source": "title",
+"confidence": "low",
+"note": "title says strategy unstoppable in Silver; Silver icon"
+},
+"347": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "no rank evidence"
+},
+"348": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "no rank evidence"
+},
+"349": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant and Diamond icons shown, relation to player unclear"
+},
+"350": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "viewer clips compilation"
+},
+"351": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "pro play reaction, Radiant icon is pro"
+},
+"352": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "before/after drill ranks, not clearly player's rank"
+},
+"353": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "game theory skit"
+},
+"354": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "call-making content, no rank"
+},
+"355": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "VOD review, no rank evidence"
+},
+"356": {
+"rank": "Ascendant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Woohoojin calls reviewed player ascendant rated; thumbnail icons are noob/pro meme"
+},
+"357": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Challenge submissions video, no rank stated"
+},
+"358": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"359": {
+"rank": "Platinum",
+"source": "title",
+"confidence": "low",
+"note": "Title says Platinum who became Radiant; unclear which applies"
+},
+"360": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Caption rank mentions are hypothetical comparisons"
+},
+"361": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"362": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence; Radiants in title is generic"
+},
+"364": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Strategy submissions segment, no single coached player"
+},
+"365": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant icon only as decoration, no player rank"
+},
+"366": {
+"rank": "Immortal",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Caption: climbed from Ascendant to Immortal, player now Immortal"
+},
+"367": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Silver 1 is a chat tracker segment, not the coached player"
+},
+"368": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Voltaic collab aim training playlists"
+},
+"369": {
+"rank": "Immortal 3",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Caption says even staying Immortal 3 is tough; implied player rank"
+},
+"370": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Crosshair lineup guide"
+},
+"371": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"372": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"373": {
+"rank": "unknown",
+"source": "none",
+"confidence": "medium",
+"note": "Immortal in title is aspirational; player below Immortal"
+},
+"374": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"375": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "low",
+"note": "Woohoojin gameplay as enemy IGL, no coached player"
+},
+"376": {
+"rank": "Platinum 3",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Caption: you are Platinum 3 at time of VOD, now Diamond 2"
+},
+"378": {
+"rank": "Platinum",
+"source": "title",
+"confidence": "medium",
+"note": "Multiple viewer submissions all described as Platinum in title"
+},
+"379": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"380": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"381": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Climbing guide talk, no coached player"
+},
+"382": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Immortal three mention unclear whose rank"
+},
+"383": {
+"rank": "Immortal 2",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Viewer climbed Iron to Immortal; peak rating shows Immortal 2"
+},
+"384": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"385": {
+"rank": "multiple",
+"source": "none",
+"confidence": "low",
+"note": "Fun Friday tier 3 viewer submissions; ranks not stated"
+},
+"386": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Sentinel main talk, no rank evidence"
+},
+"387": {
+"rank": "Ascendant",
+"source": "title",
+"confidence": "medium",
+"note": "Title Clueless Ascendant; thumbnail Ascendant icon"
+},
+"388": {
+"rank": "Diamond",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Diamond icon beside how do I stop text"
+},
+"389": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro playbook video, no coached player"
+},
+"391": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant icon likely coach, no player rank"
+},
+"392": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Funday Friday segment, no coached player"
+},
+"393": {
+"rank": "Platinum",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Platinum icon vs Radiant; caption says teammates Platinum"
+},
+"394": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Platinum icon is noob/pro illustration; no player rank stated"
+},
+"395": {
+"rank": "Diamond",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Purple Diamond icon; caption says viewer was Diamond 2 then hit Ascendant"
+},
+"396": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "TenZ Yoru winrate analysis, no coached player"
+},
+"397": {
+"rank": "Ascendant",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Green Ascendant icon; viewer was Gold 3 in earlier review"
+},
+"398": {
+"rank": "Diamond",
+"source": "title",
+"confidence": "medium",
+"note": "Title says this diamond; purple icon agrees"
+},
+"399": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Comm drill; Radiant icon is coach decoration; Diamond to Ascendant is past note"
+},
+"400": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant icon decoration; silver mention is hypothetical"
+},
+"401": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Purple icon unclear; best silver you can be is hypothetical"
+},
+"402": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Phantom vs Vandal comparison, no coached player"
+},
+"403": {
+"rank": "Diamond 2",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Viewer Riddick Diamond 2 per caption; Diamond icon on thumbnail"
+},
+"404": {
+"rank": "Immortal",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Red icon with enemy-team text; caption Immortal 3 is hypothetical"
+},
+"405": {
+"rank": "Bronze",
+"source": "title",
+"confidence": "medium",
+"note": "Bronze team title and bronze icon"
+},
+"406": {
+"rank": "Ascendant",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Green Ascendant icon only"
+},
+"407": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Brimstone nerf discussion, no coached player"
+},
+"408": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Student progression Diamond to Ascendant to Immortal; current rank unclear"
+},
+"409": {
+"rank": "Gold",
+"source": "title",
+"confidence": "high",
+"note": "Title smartest Gold player; caption says recently hit gold"
+},
+"410": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Title teases rank but never stated in intro"
+},
+"411": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Immortal 3 mentioned as general experience, not the player"
+},
+"412": {
+"rank": "Diamond",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Purple Diamond icon next to viewer quote"
+},
+"413": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Meme thumbnail, no coached player"
+},
+"414": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Viper orb guide"
+},
+"415": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Aim training routine guide"
+},
+"416": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Aiming guide"
+},
+"417": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Teal icon and silver mentions conflict and are general"
+},
+"418": {
+"rank": "Platinum",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Teal icon only; caption says gold and below, conflicting"
+},
+"419": {
+"rank": "Gold",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Gold-looking shield icon only"
+},
+"421": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro analysis of ZT0L"
+},
+"422": {
+"rank": "Platinum",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Teal icon beside viewer quote about edpi"
+},
+"423": {
+"rank": "Diamond",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "JPC after hours; Diamond was easy, aiming for Immortal"
+},
+"424": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Bind guide"
+},
+"425": {
+"rank": "Bronze",
+"source": "title",
+"confidence": "medium",
+"note": "Bronze viewers smurf match; Bronze icon"
+},
+"426": {
+"rank": "Immortal",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Woohoojin himself reviewed by Fakeananas; 80RR Immortal icon"
+},
+"427": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro analysis of nAts"
+},
+"428": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Boomer to Diamond ep 21; JPC current rank not stated"
+},
+"429": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Plant guide comparing rank styles"
+},
+"430": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Coach's own stream gameplay; Immortal icon decorative"
+},
+"431": {
+"rank": "Ascendant",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Rank-up game into Immortal implies Ascendant; thumbnail shows Diamond to Immortal over 2 months"
+},
+"432": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Teammate comms review; no rank shown"
+},
+"433": {
+"rank": "Diamond",
+"source": "title",
+"confidence": "medium",
+"note": "Title says Diamond player; Radiant icon is coach's"
+},
+"434": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Breach/killjoy tech explanation, no coached player"
+},
+"435": {
+"rank": "Bronze",
+"source": "title",
+"confidence": "medium",
+"note": "Title says Bronze players; bronze icon in thumbnail"
+},
+"436": {
+"rank": "Platinum",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Boomer to Diamond finale; Platinum icon to Diamond, 87RR"
+},
+"437": {
+"rank": "Immortal 1",
+"source": "caption_intro",
+"confidence": "high",
+"note": "Woohoojin says you're an Immortal one player"
+},
+"438": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Purple icon beside friend banana is ambiguous"
+},
+"439": {
+"rank": "Silver",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Silver viewer nervous recording; plays ranked live"
+},
+"440": {
+"rank": "Immortal",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Immortal favorite rank to review; red icon in thumbnail"
+},
+"441": {
+"rank": "Diamond",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Purple Diamond icon with +300 RR; student follow-up"
+},
+"442": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Showmatch Immortal teams vs Radiant squad"
+},
+"443": {
+"rank": "Platinum 3",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Boomer to Diamond ep19; he's Platinum three"
+},
+"444": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Deathmatch drill; Radiant icon is coach's"
+},
+"446": {
+"rank": "Diamond",
+"source": "title",
+"confidence": "medium",
+"note": "Title names Diamond; purple icon in thumbnail"
+},
+"447": {
+"rank": "Immortal",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Immortal icon versus Radiant pro comparison; weak"
+},
+"448": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro analysis of nAts"
+},
+"449": {
+"rank": "Radiant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "JG first player coached to Radiant, now top 100 coaching"
+},
+"450": {
+"rank": "Platinum",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Boomer to Diamond ep18; Platinum icon, Diamond target"
+},
+"451": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"452": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Pro player Curry demo; Radiant icon is coach's"
+},
+"453": {
+"rank": "Ascendant",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Green icon on thumbnail; title says not Immortal yet"
+},
+"454": {
+"rank": "Platinum",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Chatter has Platinum icon; bio says plat soon"
+},
+"455": {
+"rank": "Diamond",
+"source": "title",
+"confidence": "medium",
+"note": "Title Diamond player; caption mentions Ascendant challenge account"
+},
+"456": {
+"rank": "Immortal",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Was Diamond 2 at start; now Immortal icon"
+},
+"457": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"458": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Derrek Sova pro analysis"
+},
+"459": {
+"rank": "Immortal",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Mellow; thumbnail Immortal to Radiant; rank at advice time uncertain"
+},
+"460": {
+"rank": "Platinum 2",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "McFly: Platinum two; Bronze in thumbnail is joke"
+},
+"461": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"463": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "No rank evidence"
+},
+"464": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Stream with viewers; no rank evidence"
+},
+"465": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant icon is coach's; no player rank"
+},
+"466": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Boomer to Diamond ep17; no rank shown here"
+},
+"467": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "f0rsaken pro analysis"
+},
+"468": {
+"rank": "Ascendant 2",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Says ascendant 2 near stream start; ambiguous"
+},
+"470": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Guide on habits to reach Radiant; thumbnail icon is coach's"
+},
+"471": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Short VOD review; no player rank shown"
+},
+"472": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Semi pro team VOD; no rank stated"
+},
+"474": {
+"rank": "Platinum 3",
+"source": "title",
+"confidence": "high",
+"note": "Title says JPC is plat 3; Boomer to Diamond episode"
+},
+"475": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro analysis of Jinggg"
+},
+"476": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Wallhack experiment, no coached player"
+},
+"478": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Guide on studying pros"
+},
+"479": {
+"rank": "Ascendant 3",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Woohoojin says high ascendant, ascendant three"
+},
+"480": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Pattern guide, no coached player"
+},
+"481": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Guide on speed vs Radiant players"
+},
+"482": {
+"rank": "Platinum 2",
+"source": "caption_intro",
+"confidence": "high",
+"note": "Caption: \"we're Platinum two\" for Polaris"
+},
+"483": {
+"rank": "Platinum",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Teal Platinum icon on thumbnail, no text confirmation"
+},
+"484": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro analysis of s0m"
+},
+"485": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Sova lineup guide"
+},
+"486": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Aim technique guide"
+},
+"487": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Pathing debate, no coached player rank"
+},
+"488": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Short review snippet; no rank given"
+},
+"489": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Minimap trick guide"
+},
+"490": {
+"rank": "Radiant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Road to Top 100; coaching JG, a Radiant player"
+},
+"491": {
+"rank": "Immortal",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Carl was Ascendant 3, now Immortal; thumbnail Immortal icon"
+},
+"492": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Sova pro analysis stream"
+},
+"493": {
+"rank": "Platinum 3",
+"source": "caption_intro",
+"confidence": "high",
+"note": "Platinum three Breach player; teal icon thumbnail"
+},
+"494": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Guide on peeking speed"
+},
+"495": {
+"rank": "Diamond 3",
+"source": "caption_intro",
+"confidence": "high",
+"note": "Diamond 3 Viper review"
+},
+"496": {
+"rank": "Ascendant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Was Diamond 3, rank up to green rank (Ascendant)"
+},
+"497": {
+"rank": "Radiant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Road to Top 100 ep 8; coaching JG, Radiant"
+},
+"498": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Was Gold earlier; current rank unclear, maybe Platinum"
+},
+"499": {
+"rank": "Platinum 1",
+"source": "thumbnail",
+"confidence": "high",
+"note": "JPC Platinum 1 rating shown; Boomer to Diamond ep 14"
+},
+"500": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro analysis of nAts"
+},
+"501": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Announcement about paid coaching"
+},
+"502": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Aim drill guide"
+},
+"503": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Pro wallbangs guide"
+},
+"504": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Background gameplay audio, no coaching"
+},
+"505": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Bounty experiment, no coached player"
+},
+"506": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Routine guide to reach Gold"
+},
+"507": {
+"rank": "Radiant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Road to Top 100 ep 7; coaching JG, Radiant"
+},
+"508": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Pro game analysis, no coached player; Radiant icon decoration"
+},
+"509": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro analysis of nAts and Sick"
+},
+"510": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Concept lesson clip, no coached player"
+},
+"511": {
+"rank": "Ascendant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Caption says average ascendant hard stuck; thumbnail shows Ascendant icons"
+},
+"512": {
+"rank": "Ascendant 2",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Omen Ascent VOD; says we are in ascendant two"
+},
+"513": {
+"rank": "unknown",
+"source": "none",
+"confidence": "none",
+"note": "Darshan coaching ep 3; rank not stated (ep 2 was Platinum 3)"
+},
+"514": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Movement guide, no coached player"
+},
+"515": {
+"rank": "Immortal",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Guest jettdaddy; Woohoojin says Immortal players stuck before Radiant"
+},
+"516": {
+"rank": "Platinum 1",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "JPC Boomer to Diamond; thumbnail rating Platinum 1"
+},
+"517": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Lotus guide"
+},
+"518": {
+"rank": "unknown",
+"source": "none",
+"confidence": "none",
+"note": "VOD review; only vague gold remark in captions"
+},
+"519": {
+"rank": "unknown",
+"source": "none",
+"confidence": "none",
+"note": "Student Lee VOD review; rank not stated"
+},
+"520": {
+"rank": "Platinum 3",
+"source": "caption_intro",
+"confidence": "high",
+"note": "Darshan coaching ep 2; Woohoojin says we are plat three"
+},
+"521": {
+"rank": "Radiant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Road to Top 100; JG coached to Radiant, thumbnail Radiant icon"
+},
+"523": {
+"rank": "Diamond 3",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Cusp of Diamond 3 and Ascendant; Raze player"
+},
+"524": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Movement guide"
+},
+"526": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Jett smoke lineup guide"
+},
+"527": {
+"rank": "Silver 1",
+"source": "caption_intro",
+"confidence": "high",
+"note": "Darshan day one starting rank Silver 1"
+},
+"528": {
+"rank": "Radiant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Road to Top 100 ep 5; Radiant player coached"
+},
+"529": {
+"rank": "Diamond 3",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Hovering between Ascendant 1 and Diamond 3"
+},
+"530": {
+"rank": "unknown",
+"source": "none",
+"confidence": "none",
+"note": "JPC Boomer to Diamond ep 12; rank not stated"
+},
+"532": {
+"rank": "Gold",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Fringe of Gold, silver lobby; thumbnail icons are meme"
+},
+"533": {
+"rank": "unknown",
+"source": "none",
+"confidence": "none",
+"note": "Viper Split VOD; no player rank"
+},
+"534": {
+"rank": "unknown",
+"source": "none",
+"confidence": "none",
+"note": "Split VOD; no player rank"
+},
+"535": {
+"rank": "Radiant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Road to Top 100 ep 4; Radiant player coached"
+},
+"536": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Flash guide"
+},
+"537": {
+"rank": "unknown",
+"source": "none",
+"confidence": "none",
+"note": "JPC Boomer to Diamond ep 11; garbled rank mention"
+},
+"538": {
+"rank": "Platinum 1",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Neon Ascent; Woohoojin calls player Platinum 1"
+},
+"539": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "low",
+"note": "Bronze smurf style gameplay with guests, no coached player"
+},
+"540": {
+"rank": "Gold 3",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "We are gold three player Fracture Omen"
+},
+"541": {
+"rank": "Platinum 3",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Raffle winner went Gold 1 to Platinum 3"
+},
+"542": {
+"rank": "Radiant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Road to Top 100 ep 3; Radiant player coached"
+},
+"543": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Crosshair discussion, no coached player"
+},
+"544": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Pro analysis perk demo"
+},
+"545": {
+"rank": "unknown",
+"source": "none",
+"confidence": "none",
+"note": "JPC Boomer to Diamond ep 10; rank not stated"
+},
+"546": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Best solo agent discussion"
+},
+"547": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Cooking meme video, no rank evidence for reviewed player"
+},
+"548": {
+"rank": "Diamond 3",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "VOD intro says \"we are diamond three\"; Radiant icon is decoration"
+},
+"549": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant reaction-time lesson, no player rank stated"
+},
+"550": {
+"rank": "Radiant",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Road to Top 100 coaching of radiant-level players; icon only"
+},
+"551": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Pearl VOD player peaked Immortal 100RR, current rank unclear"
+},
+"552": {
+"rank": "Gold",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Boomer to Diamond ep 9; JPC called a gold player"
+},
+"554": {
+"rank": "Ascendant",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Green icon 99/100; caption says student was Diamond 2 earlier"
+},
+"555": {
+"rank": "Ascendant",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Green Ascendant icon on thumbnail; caption mentions ascendant"
+},
+"556": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Note-taking lesson; Platinum/Diamond only hypothetical example"
+},
+"557": {
+"rank": "Radiant",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Road to Top 100 ep 1; Woohoojin says the player was radiant"
+},
+"558": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Split map guide"
+},
+"559": {
+"rank": "Gold 3",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Boomer to Diamond ep 8; mentions gold three duelist, likely JPC"
+},
+"560": {
+"rank": "Immortal",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Woohoojin says \"you're Immortal\" to the reviewed player"
+},
+"562": {
+"rank": "Diamond",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Purple Diamond icon on player figure; no text"
+},
+"563": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Phoenix VOD; no player rank stated"
+},
+"564": {
+"rank": "Diamond 1",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "\"our Diamond one demotion game\" Pearl VOD"
+},
+"565": {
+"rank": "Diamond 1",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Garbled caption \"diamond diamond you hear one\"; likely Diamond 1"
+},
+"566": {
+"rank": "Gold 3",
+"source": "thumbnail",
+"confidence": "high",
+"note": "Thumbnail text GOLD 3 82/100; Boomer to Diamond ep 7"
+},
+"567": {
+"rank": "Ascendant",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Green icons on thumbnail; caption says trying to get Immortal"
+},
+"568": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Zach is close to ascendant; exact current rank not stated"
+},
+"570": {
+"rank": "Ascendant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Student was Diamond before, now ascendant"
+},
+"571": {
+"rank": "Diamond",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Icebox \"Platinum 2 to Diamond look at us Diamond\""
+},
+"572": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Concept lesson on learning, no coached player"
+},
+"573": {
+"rank": "Gold",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Boomer to Diamond ep 6; JPC gold in low plat lobby"
+},
+"575": {
+"rank": "Diamond",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Diamond icons; caption says \"your enemies are diamond too\""
+},
+"576": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Flow state concept video, no coached player"
+},
+"577": {
+"rank": "Immortal 2",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "\"your Immortal 2 intuition\" said to reviewed player"
+},
+"578": {
+"rank": "Platinum",
+"source": "caption_intro",
+"confidence": "low",
+"note": "Viewer \"ranked up to Platinum\"; Immortal 3 mention is another student"
+},
+"579": {
+"rank": "Ascendant",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Nardan around \"your rank ascendant too\""
+},
+"580": {
+"rank": "Gold 2",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "\"congratulations on gold two\"; Boomer to Diamond ep 5"
+},
+"581": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Pro study lesson with VOD; no player rank stated"
+},
+"582": {
+"rank": "Diamond",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "\"this is diamond... every time we watch a diamond VOD\""
+},
+"585": {
+"rank": "Ascendant 1",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "\"We are ascendant one\" in VOD"
+},
+"587": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Only hypothetical silver/platinum mentions"
+},
+"588": {
+"rank": "Silver 3",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Boomer to Diamond ep 4; \"hello silver three\", silver thumbnail"
+},
+"589": {
+"rank": "Diamond 2",
+"source": "caption_intro",
+"confidence": "low",
+"note": "\"if we're Diamond 2 right now\"; weak context"
+},
+"591": {
+"rank": "Diamond 2",
+"source": "title",
+"confidence": "high",
+"note": "Title and caption both say Diamond 2 Brimstone"
+},
+"592": {
+"rank": "Platinum 2",
+"source": "title",
+"confidence": "high",
+"note": "Title says Platinum 2 Jett; teal icons on thumbnail"
+},
+"594": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "low",
+"note": "Lineup tricks video, no coached player seen"
+},
+"595": {
+"rank": "Platinum 2",
+"source": "caption_intro",
+"confidence": "high",
+"note": "Title Platinum Viper; caption \"we are Platinum two\""
+},
+"596": {
+"rank": "Silver",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Boomer to Diamond series; JPC silver per ep1; ranked icon silver"
+},
+"597": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Clip analysis of counter strafe guide"
+},
+"598": {
+"rank": "Diamond",
+"source": "title",
+"confidence": "high",
+"note": "Title Diamond Sova; purple icon thumbnail"
+},
+"599": {
+"rank": "Ascendant",
+"source": "title",
+"confidence": "high",
+"note": "Title Ascendant Cypher; green icon thumbnail"
+},
+"601": {
+"rank": "Diamond",
+"source": "title",
+"confidence": "high",
+"note": "Title Diamond Fade; Radiant icon is aspirational"
+},
+"602": {
+"rank": "Silver",
+"source": "title",
+"confidence": "low",
+"note": "Boomer to Diamond ep2; JPC silver per ep1, not restated"
+},
+"603": {
+"rank": "Platinum",
+"source": "title",
+"confidence": "high",
+"note": "Title Platinum Brimstone; teal icon thumbnail"
+},
+"604": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Radiant Intuition Explained series, no coached player"
+},
+"605": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Omen Haven guide, no coached player"
+},
+"606": {
+"rank": "Ascendant",
+"source": "title",
+"confidence": "high",
+"note": "Title Ascendant Jett; caption guesses ascendant or lower"
+},
+"607": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "medium",
+"note": "Stats discussion; guess-the-rank game, JPC silver mentioned"
+},
+"608": {
+"rank": "Gold",
+"source": "thumbnail",
+"confidence": "low",
+"note": "Gold icon beside \"I always get one tapped\"; no text"
+},
+"609": {
+"rank": "Gold",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Caption: three Golds, we are one of them; gold icon"
+},
+"611": {
+"rank": "Diamond",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Diamond icon on thumbnail; caption says Diamond too"
+},
+"613": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Radiant Intuition Explained series intro"
+},
+"616": {
+"rank": "Platinum 2",
+"source": "title",
+"confidence": "high",
+"note": "Title Viper Platinum 2 Icebox"
+},
+"617": {
+"rank": "Silver",
+"source": "title",
+"confidence": "high",
+"note": "40 year old Silver JPC coached to Diamond"
+},
+"618": {
+"rank": "Diamond 3",
+"source": "title",
+"confidence": "high",
+"note": "Title Viper Diamond 3 Breeze"
+},
+"620": {
+"rank": "Diamond 1",
+"source": "title",
+"confidence": "high",
+"note": "Title Diamond 1 Fade Pearl; caption confirms"
+},
+"621": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "How-to VOD review guide"
+},
+"622": {
+"rank": "Gold",
+"source": "thumbnail",
+"confidence": "medium",
+"note": "Gold icon thumbnail; caption \"gold too\" maybe Gold 2"
+},
+"623": {
+"rank": "Platinum 2",
+"source": "title",
+"confidence": "high",
+"note": "Title Platinum 2 Jett"
+},
+"624": {
+"rank": "Gold 3",
+"source": "title",
+"confidence": "high",
+"note": "Title Gold 3 Viper; caption says gold three"
+},
+"626": {
+"rank": "Gold 2",
+"source": "title",
+"confidence": "high",
+"note": "Title Gold 2 Chamber Fracture"
+},
+"627": {
+"rank": "Diamond 3",
+"source": "title",
+"confidence": "high",
+"note": "Title Diamond 3 Fade Ascent"
+},
+"628": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Radiant Viper Pearl guide"
+},
+"630": {
+"rank": "Diamond 2",
+"source": "title",
+"confidence": "high",
+"note": "Title Diamond 2 Omen Fracture"
+},
+"631": {
+"rank": "Gold 3",
+"source": "title",
+"confidence": "high",
+"note": "Title Gold 3 Brimstone Bind; gold icon"
+},
+"632": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Coach's own Bronze to Radiant story"
+},
+"633": {
+"rank": "Ascendant 3",
+"source": "title",
+"confidence": "high",
+"note": "Title Ascendant 3 Brimstone Bind"
+},
+"634": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Mechanics training guide"
+},
+"635": {
+"rank": "Immortal 3",
+"source": "title",
+"confidence": "high",
+"note": "Title Immortal 3 Jett Ascent; caption confirms"
+},
+"636": {
+"rank": "Platinum",
+"source": "title",
+"confidence": "medium",
+"note": "Title says Platinum Raze; thumbnail platinum icon"
+},
+"637": {
+"rank": "Diamond",
+"source": "title",
+"confidence": "medium",
+"note": "Title says Diamond Viper; thumbnail diamond icon"
+},
+"638": {
+"rank": "Ascendant 1",
+"source": "title",
+"confidence": "high",
+"note": "Title names Ascendant 1; climbed from Diamond over reviews"
+},
+"639": {
+"rank": "Diamond 3",
+"source": "title",
+"confidence": "high",
+"note": "Title names Fade Diamond 3; caption agrees"
+},
+"640": {
+"rank": "Gold 2",
+"source": "title",
+"confidence": "high",
+"note": "Title and caption both say Gold 2"
+},
+"642": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Woohoojin shows own Viper gameplay, no coached player"
+},
+"643": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Woohoojin shows own Viper gameplay, no coached player"
+},
+"644": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Mental/confidence talk, no coached player"
+},
+"645": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Woohoojin shows own Viper gameplay, no coached player"
+},
+"646": {
+"rank": "Diamond 2",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Title says Diamond; caption says Diamond two"
+},
+"648": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Guide on reaching Gold, no coached player"
+},
+"649": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Guide using high Radiant lobby example, no coached player"
+},
+"650": {
+"rank": "Gold",
+"source": "title",
+"confidence": "medium",
+"note": "Title says Gold Omen; caption mentions gold team"
+},
+"652": {
+"rank": "Platinum 2",
+"source": "title",
+"confidence": "high",
+"note": "Title names Platinum 2 Omen"
+},
+"653": {
+"rank": "unknown",
+"source": "none",
+"confidence": "low",
+"note": "Radiant lobby but player's own rank never stated"
+},
+"655": {
+"rank": "Gold 1",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Title Gold; caption says VOD review for gold one"
+},
+"656": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Guide on thinking like a Radiant, no coached player"
+},
+"657": {
+"rank": "Ascendant",
+"source": "title",
+"confidence": "medium",
+"note": "Title says Ascendant Omen"
+},
+"658": {
+"rank": "Immortal 2",
+"source": "title",
+"confidence": "high",
+"note": "Title and caption both say Immortal 2"
+},
+"659": {
+"rank": "not_applicable",
+"source": "none",
+"confidence": "high",
+"note": "Guide on gunfight hygiene, no coached player"
+},
+"660": {
+"rank": "Diamond 1",
+"source": "caption_intro",
+"confidence": "medium",
+"note": "Title Diamond Jett; caption says Diamond one"
+},
+"661": {
+"rank": "Ascendant",
+"source": "title",
+"confidence": "medium",
+"note": "Title Ascendant Neon; student rose from Silver"
+}
+}

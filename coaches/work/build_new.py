@@ -1,0 +1,84 @@
+"""Builds per-coach rules.jsonl for bonkar, Dopai and CHARLATAN from the merged pipe-format file coaches/work/rules.
+
+Purpose: turn reviewer output (9 pipe fields per rule, plus RANK/NONE lines) into the same kind of source-linked JSONL records the Woohoojin library uses.
+Run from the project root: python3 coaches/work/build_new.py
+"""
+import csv
+import json
+from pathlib import Path
+
+MAPS = {'Ascent', 'Bind', 'Breeze', 'Fracture', 'Haven', 'Icebox', 'Lotus', 'Pearl', 'Split', 'Sunset', 'Abyss', 'Corrode', 'Summit'}
+COACH_PREFIX = {'bonkar': 'B', 'dopai': 'D', 'charlatan': 'C'}
+videos = [json.loads(line) for line in open('coaches/work/videos.jsonl')]
+
+
+def video_rank(video_number, rank_lines):
+    """Pick the best known rank for a video: spoken coached-player rank first, then title/description rank from the inventory, else unknown."""
+    for seconds, rank, who in rank_lines.get(video_number, []):
+        if who in ('coached player', 'viewer'):
+            return {'player_rank': rank, 'rank_source': 'transcript', 'rank_subject': who}
+    video = videos[video_number]
+    if video['player_rank'] != 'unknown':
+        return {'player_rank': video['player_rank'], 'rank_source': video['rank_source'], 'rank_subject': 'unverified'}
+    for seconds, rank, who in rank_lines.get(video_number, []):
+        return {'player_rank': rank, 'rank_source': 'transcript', 'rank_subject': who}
+    return {'player_rank': 'unknown', 'rank_source': 'none', 'rank_subject': 'unknown'}
+
+
+def update_coverage(coach, reviewed_ids, none_ids):
+    """Mark each video row in coaches/<coach>/coverage.csv as reviewed, reviewed_no_coaching, or leave it as it was (not_reviewed or no_captions)."""
+    path = Path('coaches/%s/coverage.csv' % coach)
+    rows = list(csv.DictReader(open(path, encoding='utf-8')))
+    for row in rows:
+        if row['video_id'] in reviewed_ids:
+            row['review_status'] = 'reviewed'
+        elif row['video_id'] in none_ids:
+            row['review_status'] = 'reviewed_no_coaching'
+    with open(path, 'w', encoding='utf-8', newline='') as handle:
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0].keys()))
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def main():
+    """Read coaches/work/rules, normalize categories, write coaches/<coach>/rules.jsonl and print counts."""
+    rank_lines = {}
+    none_videos = set()
+    rules_by_coach = {coach: [] for coach in COACH_PREFIX}
+    for line in open('coaches/work/rules', encoding='utf-8'):
+        line = line.rstrip('\n')
+        if not line.strip() or line.startswith(('SET|', '#')):
+            continue
+        if line.startswith('NONE|'):
+            none_videos.add(int(line.split('|')[1]))
+            continue
+        parts = line.split('|')
+        if parts[0] == 'RANK':
+            rank_lines.setdefault(int(parts[1]), []).append((int(parts[2]), parts[3], parts[4]))
+            continue
+        video_number, seconds, category, situation, action, reason, vod_check, exception, screen = parts
+        video_number, seconds = int(video_number), int(seconds)
+        if '/' not in category and category.split(' ')[0] in MAPS and len(category.split(' ')) > 1:
+            category = category.split(' ')[0] + '/' + category.split(' ', 1)[1]
+        map_name, _, topic = category.partition('/') if '/' in category else (None, '', category)
+        video = videos[video_number]
+        rules_by_coach[video['coach']].append({
+            'coach': video['coach'], 'scope': 'map' if map_name else 'general', 'map': map_name, 'topic': topic,
+            'when': situation, 'action': action, 'why': reason, 'vod_check': vod_check, 'exception': exception,
+            'screen_needed': screen != 'no', 'screen_note': screen[6:] if screen != 'no' else '',
+            'source': {'video_id': video['id'], 'title': video['title'], 'seconds': seconds,
+                       'url': 'https://www.youtube.com/watch?v=%s&t=%ds' % (video['id'], seconds), 'evidence': 'caption_passage', 'upload_date': video['date']},
+            '_video_number': video_number,
+        })
+    for coach, rules in rules_by_coach.items():
+        with open('coaches/%s/rules.jsonl' % coach, 'w', encoding='utf-8') as handle:
+            for index, rule in enumerate(rules, 1):
+                rule['id'] = '%s%04d' % (COACH_PREFIX[coach], index)
+                rule.update(video_rank(rule.pop('_video_number'), rank_lines))
+                handle.write(json.dumps(rule, ensure_ascii=False) + '\n')
+        update_coverage(coach, {rule['source']['video_id'] for rule in rules}, {videos[number]['id'] for number in none_videos if videos[number]['coach'] == coach})
+        print(coach, len(rules), 'rules,', sum(rule['screen_needed'] for rule in rules), 'need screen check')
+
+
+if __name__ == '__main__':
+    main()

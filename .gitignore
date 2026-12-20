@@ -1,0 +1,14 @@
+work/subs/
+work/meta/
+work/frames/
+work/ocr/
+work/panels/
+work/scan/
+coaches/*/captions/
+coaches/*/supplemental/
+coaches/tools/cache/
+coaches/tools/listings/
+*.zip
+*.log
+__pycache__/
+.DS_Store
