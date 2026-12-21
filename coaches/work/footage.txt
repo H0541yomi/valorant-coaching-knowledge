@@ -1001,3 +1001,1079 @@ D0280|clarified|Summit, B Site at 1:25 with a Classic in hand and a deep blue an
 D0289|clarified|Google Doc with Split notes: Very patient defense half, playing mid and A heaven patiently, not going for fast rotates unless it is a clear rush, giving up mid and holding mail and B heaven.|On footage look for defenders staying at mail and heaven and rotating only on a clear rush, with mid space given up.
 D0291|clarified|Split buy phase (timer 0:06, score 11 to 6) with Raze holding an orange grenade and a blue-pink barrier ahead, two allies and an enemy portrait in view; an earlier frame shows the scoreboard.|Check at round start that the Raze throws the grenade at rafters while jumping through it before the barrier drops and follows with two satchels.
 D0292|unclear|-|-
+C2016|clarified|Split full tactical map open in Omen smoke placement UI showing his smoke target circle near A screens/back site and his own position at Mid Bottom while an enemy icon is revealed near A site|Check on the tactical map whether the Omen places a smoke to block the enemy sightline for a teammate retake rather than solo teleporting.
+C2023|unclear|-|-
+C2751|unclear|-|-
+C2752|clarified|Ascent A site viewed from the entry stairs showing a cyan Sage wall placed along the left side of the stairs/lane partially blocking the left-side angle while an Omen smoke sits in front of the central doorway ahead|Check whether a teammate Sage wall sits along the entry lane edge blocking teammates' sightlines or movement into A site.
+C2754|clarified|Ascent A site entry looking toward the green boxes and stairs with a purple Omen smoke placed far to the left against the pillar/archway wall, leaving the central doorway and right side uncovered|Check whether a smoke protrudes too far to one side of an archway or doorway and leaves an exposed sightline on the opposite side.
+C2759|unclear|-|-
+C2760|unclear|-|-
+C0360|unclear|-|-
+C0361|unclear|-|-
+C0363|unclear|-|-
+D0001|unclear|-|-
+D0010|unclear|-|-
+D1544|clarified|Zoomed-in Icebox minimap with red hand-drawn arrows tracing a rotation path from A site up through the mid/tube area to a teammate marker near mid|Check on the minimap whether a player rotating from A toward mid clears the mid/lurk lane instead of moving straight through unassisted.
+D1547|unclear|-|-
+B0149|unclear|-|-
+B0150|unclear|-|-
+B0153|unclear|-|-
+B0158|unclear|-|-
+B0160|clarified|Map blueprint showing defender-side lanes with white hand-drawn curved arrows indicating forward movement out from spawn/lower site toward mid and a second site lane|Check on the minimap at round start whether defenders push forward down mid/lanes instead of sitting passively near spawn.
+D1850|clarified|Ascent attacker side spawn courtyard looking toward the corner ahead while the player stands close to the right brick wall with the red crosshair resting on the right wall edge|Check whether the player hugs a side wall before peeking instead of positioning between the walls for a horizontal peek.
+D1852|clarified|Ascent B site during buy phase (1:38) showing Sova standing near the back/site corner with his Recon Bolt bow drawn aiming upward over the wall/roof toward the B lane|Check where the Sova stands when aiming a recon dart and whether he can follow up on it quickly after releasing.
+D1857|clarified|Ascent B site (1:33) showing Sova with melee knife out in the B site stairs/lane while minimap shows teammates on the other side/mid area|Check whether the rotating player moves with teammates toward the fight on the minimap instead of hesitating in B site with knife out.
+D1860|unclear|-|-
+D1423|unclear|-|-
+C0550|unclear|-|-
+C0551|unclear|-|-
+C2980|unclear|-|-
+C2157|unclear|-|-
+C2164|unclear|-|-
+D1640|clarified|B site post-plant with a purple smoke covering the left entry archway/doorway and the POV player approaching the smoke edge with utility out while a teammate stands to the right in the open|Check whether the defender fires into the smoke before approaching or entering it with utility/body exposed.
+C3681|unclear|-|-
+C3682|unclear|-|-
+C3687|clarified|Haven B site holding an Operator through the doorway toward mid/courtyard with a red bullet tracer and headshot kill icon visible near the left side of the doorway|Check whether the player repeats the same held angle/peek line through the doorway with stance variation.
+C3688|unclear|-|-
+C3690|unclear|-|-
+D1451|unclear|-|-
+D1091|clarified|Bind A Lamps buy phase (0:17) with the TAB scoreboard open displaying both teams' credits, ultimate status, loadouts, and K/D/A|Check the TAB scoreboard credits during buy phase to see whether the enemy can afford an Operator or key ultimates before choosing an aggressive peek.
+D1096|unclear|-|-
+D1099|unclear|-|-
+D1102|clarified|Bind B Long showing Raze holding a Vandal while a Boombot is deployed on the ground ahead to the left heading toward the B Long corner|Check whether Raze deploys the Boombot to clear/zone a threatening side angle in B Long before peeking out.
+C2289|unclear|-|-
+C2295|unclear|-|-
+C3558|clarified|Practice range showing Sage placing a cyan wall behind a row of spawned bots with some bots standing above the wall line and several standing below/in front of it|Check whether warm-up footage alternates targets positioned above and below a wall line while strafing.
+C3559|unclear|-|-
+C3560|clarified|Practice range sky view titled Stage 4 showing flying target drones at close and medium distances with the player aiming a Vandal at them|Check whether the player practices tracking and bursting moving drone targets at multiple distances.
+C3561|unclear|-|-
+C3563|unclear|-|-
+C3564|unclear|-|-
+C3565|unclear|-|-
+C1517|unclear|-|-
+C1529|clarified|Bind A site showing the player near green box holding a Classic watching a teammate Phoenix run forward toward Lamps while the minimap shows the opposite flank lane/showers area unguarded|Check the minimap after a site hold to see whether the player turns to cover unguarded gaps instead of stacking behind a teammate.
+C1530|clarified|Bind B Window scoped in with an Outlaw holding a tight pixel angle right along the vertical edge of the orange wall looking toward B site/doorway with crosshair near the wall edge|Check when scoped in on a tight pixel angle whether the crosshair sits close to the vertical wall edge at the expected target height.
+D1108|unclear|-|-
+D1112|unclear|-|-
+D1114|unclear|-|-
+C0857|unclear|-|-
+D0483|unclear|-|-
+D0482|unclear|-|-
+D0487|unclear|-|-
+D0489|unclear|-|-
+D0491|unclear|-|-
+C0164|unclear|-|-
+C0168|clarified|Ascent Mid Bottom in a replay view showing Omen holding a Ghost near the archway looking toward Mid Courtyard with yellow enemy outlines ahead beyond the wall|Check whether the defender takes a risky mid-archway duel in round one with no escape tool available.
+C0169|unclear|-|-
+C0171|clarified|Ascent Mid Bottom showing Omen holding a Ghost tucked directly inside/at the edge of a large purple smoke placed at the archway|Check whether the defender starts near a smoke/cover position that allows repositioning rather than standing trapped in the open.
+C0173|clarified|Ascent Mid Bottom (1:17) showing a large purple Omen smoke placed off the right side inside the archway wall, leaving a clear gap on the left edge near the wall with yellow enemy outlines behind the wall|Check smoke placement against archway walls for gaps along the opposite edge where enemies can peek or slip through.
+C0176|clarified|Ascent A Tree (1:12) with a yellow hand-drawn circle on the minimap around A Short/Tree and Omen standing back near the cover wall with yellow enemy outlines ahead behind the wall|Check whether the Omen holds behind cover near A Tree/Short and waits for enemy contact before using Paranoia.
+C0177|unclear|-|-
+C0178|unclear|-|-
+C0179|unclear|-|-
+C0181|unclear|-|-
+C0185|unclear|-|-
+C3572|unclear|-|-
+C0028|clarified|Sunset B Market (1:24) showing the player inside the Market doorway peeking out directly into the wide Mid Courtyard sightline with subtitle noting an aggressive peek from market to mid|Check whether the player takes an early aggressive peek from the Market doorway toward mid instead of sitting passively.
+C0029|unclear|-|-
+C0030|clarified|Sunset map blueprint diagram with a yellow circle over B site and B Main, a Cypher portrait on B site, and red tripwire/camera icons connected by lines across B Main choke and market entry|Check on pre-round info or minimap where the enemy Cypher setup is placed so the team avoids executing straight into double trips.
+C0035|unclear|-|-
+C0037|unclear|-|-
+C0040|clarified|Lotus A Main (0:53) showing Chamber deploying/holding his glowing yellow teleport anchor on the left floor facing the site entrance while explaining using teleport to scout in a 2v2|Check whether Chamber places a teleport anchor to scout enemies/angles in a low-player post-plant or retake scenario.
+C0045|unclear|-|-
+C0047|unclear|-|-
+D1044|unclear|-|-
+D1047|unclear|-|-
+D1050|unclear|-|-
+D1052|unclear|-|-
+D1053|clarified|Haven A site (1:39) showing Sova standing at the back-right corner holding a fully charged bow aiming toward the A Long alleyway|Check whether Sova positions at the back corner of A site with a charged dart ready to fire down A Long on enemy contact.
+D1054|unclear|-|-
+C3604|clarified|Ascent B site (1:40) showing a player holding a Ghost pistol facing the elevated wooden/plaster wall ledge on B site to demonstrate reachable ledge height|Check whether Jett combines jump with Updraft when trying to reach an elevated site ledge like this B site wall.
+C3611|unclear|-|-
+C3613|unclear|-|-
+D1157|unclear|-|-
+D1158|clarified|Mid Bottom on Ascent with red lines drawn over the stairs and wall leading up toward Mid and the left archway, while the kill feed shows an opening pick on the team.|Check whether a late player in Mid Bottom takes the drawn stair/mid route to cut rotations rather than walking alone into site.
+D1160|unclear|-|-
+D1161|unclear|-|-
+D1162|unclear|-|-
+C1291|clarified|Zoomed-in minimap of Ascent A site showing a white Tejo stealth drone icon placed right in the middle of A site with teammate arrows staged outside A Main.|Check the minimap for the stealth drone detonating inside A site while teammates are positioned to spam revealed targets through walls or smokes.
+C1295|unclear|-|-
+D1751|unclear|-|-
+D1756|clarified|Split A Rope during a retake looking down the zipline at a teammate below near A Main entrance, with the minimap showing teammates converging on A site.|Check whether the player on A Rope communicates status (reload, low HP, or moving with teammate) while watching the teammate visible below.
+D0902|unclear|-|-
+C3271|clarified|Ascent A site looking toward the green crate in front of the wall with blue Jett smokes on the left and right edges and an enemy Jett perched exposed on top of the crate.|Check whether the player smokes the held elevated/Operator angle on the crate or site choke before dashing into the smoke.
+D0169|clarified|Pro match VOD (LOUD vs VIT) on Haven A Garden next to the big green boxes while the minimap shows defenders split between A site and mid/connector.|Check the minimap to confirm whether the A Garden defender delays around the green boxes while a teammate rotates in to flank.
+D0171|unclear|-|-
+D0174|clarified|Zoomed-in minimap of Summit with a yellow circle marking a mid-to-B connector area and red arrows/lines tracing defender movement paths between B site and mid.|Check the minimap after utility is spent to verify the defender rotates out of the original choke toward a new connector or off-angle spot.
+D0186|unclear|-|-
+C0129|unclear|-|-
+C0130|unclear|-|-
+C0131|unclear|-|-
+C0135|unclear|-|-
+C0136|unclear|-|-
+C0138|unclear|-|-
+C0139|unclear|-|-
+C0141|unclear|-|-
+D1789|unclear|-|-
+D1790|unclear|-|-
+D1794|unclear|-|-
+D1006|unclear|-|-
+D1471|unclear|-|-
+C2956|unclear|-|-
+C0721|clarified|Split A site behind a large purple smoke blocking the doorway angle while the player holds a Sheriff and the minimap shows nearby positions in A site.|Check whether the player uses the smoke/wall to block off one opponent while pushing to isolate the other enemy on A site.
+C0724|unclear|-|-
+D1714|unclear|-|-
+D0452|unclear|-|-
+D0450|clarified|Split B Garage at the start of the round with Fade holding the Prowler equipped and aimed into the close Garage choke toward B site.|Check whether Fade casts the Prowler into close B Garage space first before throwing Haunt deep onto site.
+D0451|unclear|-|-
+D0458|clarified|Split with Fade aiming skyward to throw a Haunt orb over the overhang while the minimap shows attackers still grouped back behind the entrance rather than scaling onto site.|Check the minimap right before Haunt is thrown to confirm whether teammates are actively scaling into the site or still sitting far behind the choke.
+D0461|clarified|Split A Main with Fade holding the Haunt orb aimed high over the A Main entrance wall toward the site buildings.|Check the distance on the minimap between Fade's throw spot in A Main and the landing area to verify she can swing and fight off her own reveal.
+C0874|clarified|Haven behind a dark Omen smoke/wall with a green teammate silhouette visible standing beside the corner angle ahead of the player.|Check whether the player moves up past the smoke edge to stay in direct refrag range of the teammate silhouette holding the corner ahead.
+C0879|unclear|-|-
+C0882|unclear|-|-
+C0884|unclear|-|-
+C0873|unclear|-|-
+C0887|clarified|Haven Garage looking out toward the double doors and C/window doorway with the minimap showing teammate spread across the map.|Check the minimap when teammates leave C Long or adjacent sites to see whether the Garage player shifts attention to jump spot C Long or falls back toward a teammate.
+C0889|unclear|-|-
+C0892|clarified|Haven C Site in Omen's smoke-placement view putting a default smoke bubble directly on the C Long entrance choke.|Check whether Omen places the smoke on the main choke (C Long) so defenders can group up and fight one choke together rather than splitting.
+D0658|unclear|-|-
+D0659|unclear|-|-
+D0661|unclear|-|-
+D0662|unclear|-|-
+D0663|unclear|-|-
+D0664|unclear|-|-
+D0665|unclear|-|-
+D0666|unclear|-|-
+D0669|clarified|Ascent screen tinted purple by an Omen nearsight/blind with Jett pulling out her Blade Storm knives instead of panic-dashing or smoking.|Check whether the blinded duelist equips knives or holds steady utility rather than panic-using dash or smoke while nearsighted.
+D0670|unclear|-|-
+D1441|unclear|-|-
+D1442|unclear|-|-
+D1443|clarified|Haven A Site scoped in with an Operator holding the narrow common gap between the big site wall/box and the stairs toward A Main.|Check whether the defender stays scoped on this common A Site box angle into enemy flashes/recon instead of crossing off to play late.
+D1444|unclear|-|-
+D1445|unclear|-|-
+D1447|unclear|-|-
+D1846|unclear|-|-
+D1847|unclear|-|-
+D0073|unclear|-|-
+D0074|unclear|-|-
+D0075|clarified|Corrode full-screen tactical map overlay showing Mid Top, Mid Bottom, A Link, B Link, A Site, and B Site callouts clearly.|Check on the minimap whether attackers take Corrode mid in staged sections (stopping around Mid Bottom/Mid Top with utility) before committing toward A Link.
+D0076|clarified|Corrode B Link standing right next to a striped red-and-white smoke blocking the corridor ahead.|Check whether the player waits for the smoke blocking the corridor edge to fade before clearing rather than flashing blind out of it.
+D0077|unclear|-|-
+D0078|clarified|Corrode Mid Top looking down the long corridor toward Mid/Link with an enemy silhouette visible down the hallway.|Check whether attackers throw wall/smoke utility deep across this Mid Top corridor and clear it in sections rather than dry-swinging the full hallway.
+D0083|unclear|-|-
+D0084|unclear|-|-
+C3364|clarified|Instructional frame showing text 'USE LEFT CLICK ON 0 - 5 METERS' while holding a Bucky aimed straight at close wooden planks/wall.|Check the engagement range and crosshair position relative to the wall edge when Bucky left-click is fired, flagging fights outside close 0-5m range.
+C3372|unclear|-|-
+C3374|clarified|Split B Tower holding a Bucky right beside the wall edge looking out toward the site drop.|Check whether the B Tower defender uses jump-peeks around that wall edge when firing the Bucky at enemies coming through tower/heaven.
+C1432|clarified|Paused YouTube VOD of Icebox A site with a red arrow drawn across the site pointing from the elevated box area toward the opposite window/wall angle.|Check whether Omen moves up onto the elevated box/space on A site along the indicated sightline so teammates can scale forward behind him.
+C0476|unclear|-|-
+C0479|unclear|-|-
+C0493|unclear|-|-
+C1303|unclear|-|-
+C1304|unclear|-|-
+B0443|clarified|Valoplant strategy board of Ascent B site with X marks over the choke/entry angles and a white arrow showing the Jett dash path onto B site next to the back box.|Check whether Jett dashes along that B site entry path and stays alive creating space for teammates to flood out behind her instead of dying alone.
+B0446|unclear|-|-
+B0456|clarified|Zoomed-in Valoplant diagram of Ascent B site showing the Jett icon tucked behind the back-left corner box on site.|Check the corner position behind the B site box on minimap/footage to verify whether Jett throws smoke to break recon line of sight.
+B0459|clarified|Ascent Mid Pillar looking toward mid/market while the minimap shows the Sova teammate positioned far away on the opposite side of mid.|Check the minimap distance between the player at Mid Pillar and the teammate in mid to verify whether they swing together in trade range.
+D1887|unclear|-|-
+D1888|clarified|Haven Mid Window with the player pre-aiming a Vandal at the wooden window frame/wall edge before stepping out.|Check whether the player places the crosshair onto the upcoming window/angle before strafing out rather than moving the crosshair mid-peek.
+D1889|clarified|Ascent Mid Cubby holding a Vandal with crosshair placed at head height on the corner edge of the wall looking toward Mid Top.|Check whether crosshair sits at head height on the wall edge while moving passively and shifts through the wall right before committing to peek.
+C2652|unclear|-|-
+C2656|unclear|-|-
+C2657|unclear|-|-
+C0002|unclear|-|-
+C0010|clarified|Shows a player holding a rifle beside a corner archway with the crosshair resting on the wall a small gap away from the angle edge before swinging.|Check whether the player places the crosshair a short gap away from the wall corner on the wall itself before swinging out rather than hugging the edge.
+C0019|clarified|Shows a scoped rifle view aimed down a narrow gap where a doorway corner and a stone wall edge line up near a visible defender.|Check whether the player positions so the near wall edge and the deeper doorway corner align into one sightline before taking the duel.
+D0090|unclear|-|-
+D0091|unclear|-|-
+D0092|clarified|Shows Bind B site from the corner with a purple utility ability icon visible on the left edge of the screen while an enemy stands visible across the site near the wall.|Check on Bind B site whether the attacker activates the pull utility on entry and combines it with the dash landing rather than stopping in cover.
+D0093|unclear|-|-
+D0094|unclear|-|-
+D0096|unclear|-|-
+D0097|unclear|-|-
+D0098|unclear|-|-
+D0100|unclear|-|-
+D0102|unclear|-|-
+C2190|clarified|Shows Haven C site with an attacker entering in the open near the default box while a teammate is airborne on the left and the entry area has no smoke cover.|Check on Haven C site entries whether Jett dashes into the open around the default box without smoking first or flicking to clear both sides of the box.
+C2191|clarified|Shows a player planting the spike behind a vending machine on A Site while the minimap in the top-left displays active player icons around the site.|Check whether the player tracks enemy icons on the minimap while behind cover on A Site instead of keeping attention locked solely on the plant.
+C2192|clarified|Shows Split B Site looking upward from low ground as two enemy agents appear on the elevated rafters above while the spike is planted.|Check on Split B Site when outnumbered and two enemies are visible on the elevated rafters whether the player holds patiently behind cover instead of peeking up into both.
+C2194|unclear|-|-
+D1474|unclear|-|-
+D1478|unclear|-|-
+C2148|unclear|-|-
+C2151|unclear|-|-
+C2153|clarified|Shows Reyna on Icebox A Rope with the Empress ultimate active while the spike is planted and no enemies are visible nearby.|Check whether Reyna activates Empress far from enemies on A Rope or while isolated from an immediate gunfight.
+C2154|clarified|Shows an attacker on Lotus pushing out with a rifle into the open green mound area alongside teammates after a kill notification.|Check on Lotus whether the attacker steps out to claim space in the open area confidently with teammate support instead of hesitating behind the corner.
+C2155|unclear|-|-
+D1331|clarified|Shows the Valorant Practice Range with several stationary green bots lined up horizontally across the lane in front of the player.|Check in Practice Range drills whether the crosshair moves smoothly in a straight horizontal path from bot to bot or overshoots and jitters on each target.
+C2118|clarified|Shows a player inside Haven Mid Window holding a rifle toward the doorway after the spike carrier is killed, with a teammate outline visible through the wall ahead.|Check from Haven Mid Window in outnumbered rounds whether the player seeks an isolated fight first instead of immediately pushing straight toward the dropped spike.
+D0030|unclear|-|-
+D0366|unclear|-|-
+D0367|clarified|Shows a coach-annotated B Site doorway with a yellow X marking the corner gap on the left side of the entry while the player aims straight ahead with a rifle.|Check on the B Site doorway whether the player holds the crosshair gapped off the corner edge where an enemy swings rather than hugging or drifting past the doorway.
+D0374|unclear|-|-
+D0376|unclear|-|-
+D0382|unclear|-|-
+D0384|unclear|-|-
+D1766|unclear|-|-
+D1769|unclear|-|-
+D1772|clarified|Shows the minimap in the top-left with teammate icons split across different areas of the map while the scoreboard overlay is open after a death.|Check the minimap when the player dies to see whether the player held a separate lane alone while multiple teammates grouped together on the other site.
+D1773|unclear|-|-
+D1814|unclear|-|-
+D1822|unclear|-|-
+D1824|clarified|Shows an enlarged minimap diagram with red circles highlighting two teammates on separate positions and a red arrow indicating the rotation path from the left site area toward mid.|Check the minimap when a teammate flanks or plays far forward to see whether the player rotates along the highlighted connector path to support the fight instead of holding passively.
+D1825|clarified|Shows A Site looking at a doorway filled with a smoke circled in red, a red mark on the minimap showing the close corner position, and the kill feed circled at the top-right.|Check when fighting toward a smoked doorway from the marked corner whether the player backs up for a wider angle or jump peeks instead of repeatedly jiggling tightly from the close edge.
+D1827|clarified|Shows B Link looking past a corner where an enemy smoke sits on the ground straight ahead, with a red circle highlighting the corner edge beside the smoke.|Check when an enemy smoke lands at the B Link entrance while down a player whether the player immediately uses utility around the highlighted edge or smoke instead of holding passively.
+D1830|clarified|Shows B Site from the open floor looking toward the elevated generator platform and side doorway while the minimap displays teammate positions around the site.|Check on B Site when falling back after a fight whether the player retreats toward the elevated platform or teammate setup indicated on the minimap instead of drifting into an unguarded corner.
+D1832|clarified|Shows B Site near the elevated box edge with a smoke covering the left side entrance and the player holding a knife while repositioning across the site.|Check after an Operator shot from B Site whether the player immediately repositions toward the box or another angle instead of re-peeking the smoked entrance.
+D1833|clarified|Shows a scoped Operator view on a peeking enemy with a red circle near the upper chest and head and a red arrow pointing downward toward the lower body.|Check in scoped Operator holds whether the player keeps the crosshair elevated at chest or head height and flicks slightly downward as the enemy peeks rather than tracking low toward the legs.
+D1835|clarified|Shows A Hall mid-shot with an Operator as a blue bullet tracer exits toward a yellow-highlighted enemy and a red arrow annotation marks the offset near the target.|Check at the exact frame an Operator shot fires whether the player is still moving when shooting, causing the tracer to drift off the enemy silhouette.
+D1838|clarified|Shows Jett in A Hall throwing a smoke orb right across the doorway directly in front of her, cutting off the view toward the teammate silhouettes visible beyond.|Check when Jett throws a smoke near the A Hall doorway whether the smoke lands between Jett and the trailing teammate, blocking trade potential.
+C1119|clarified|Shows a live gunfight with enemy tracers crossing the right side and a keyboard and mouse cam in the bottom-right corner.|Check during gunfights whether the player stops moving before shooting, matching hand cam inputs, instead of firing while still strafing.
+C2697|unclear|-|-
+C2698|clarified|Shows Omen's smoke-placement view from Haven A Long hovering a blue smoke sphere directly over the box and elevated platform area of A Site.|Check from Haven A Long whether Omen aligns the smoke sphere directly on top of the box or elevated platform rather than placing it flat on the ground.
+C2700|unclear|-|-
+C2702|unclear|-|-
+C1993|clarified|Shows an attacker tucked inside the tight corner cubby beside the A Site doorway with a teammate outline visible above on the elevated rafters after the spike is planted.|Check in post-plant rounds on A Site whether the player hides inside the corner cubby beside the doorway rather than standing exposed in the open lane below the rafters.
+D1724|clarified|Shows the player in Ascent B Main facing the corner near the wooden crates and metal shutter with the rifle aimed toward the wall edge.|Check while clearing Ascent B Main whether the player walks silently up to the corner while keeping the crosshair aimed at the wall edge before swinging out.
+D1727|clarified|Shows the player in Ascent Mid Link facing the open corridor and blue-trimmed doorway panels leading out toward mid.|Check when taking the Ascent Mid Link opening at round start whether the player jump peeks past the doorway edge to bait shots instead of dry-walking into the angle.
+D1728|clarified|Shows Jett in Ascent A Lobby moving around the blue-trimmed corner pillar with a knife out to look past the edge.|Check in Ascent A Lobby whether the player jump peeks past the corner pillar quickly to spot off angles before committing to a rifle peek.
+D1729|clarified|Shows the player positioned very close to the wall edge of the Ascent Mid Link metal door frame before swinging out.|Check when positioned this close to the Mid Link door frame whether the player jiggles to bait a shot and then wide-swings quickly past the corner instead of stopping tightly on the edge.
+D1731|clarified|Shows the player standing beside a blue-trimmed wall panel in Ascent A Rafters facing the vertical edge toward the brick walkway.|Check on Ascent A Rafters against a held corner whether the player keeps balanced distance from the wall edge and takes a dedicated peek instead of hugging the panel or over-committing to a wide swing.
+D1734|clarified|Shows the player peeking past the left metal door panel in Ascent Mid Link while aiming out toward the open courtyard and far stairs.|Check when approaching the Ascent Mid Link exit whether the player hugs closer to the door panel wall while clearing the far courtyard angles incrementally.
+D1735|clarified|Shows the player firing right next to the blue-trimmed wall edge in Ascent A Rafters while looking down the narrow brick corridor.|Check when fighting tightly off the Ascent A Rafters wall edge whether the player backs up for a better pre-aim, crouch-peeks, or wide-swings instead of taking a slow tight duel on the edge.
+D1342|unclear|-|-
+C0683|clarified|Shows an attacker tucked close against the side of a large orange metal container on A Site with a rifle aimed down the gap toward the open site.|Check on A Site post-plant whether the player plays tucked tight against the large orange container off angle rather than standing exposed where enemies can shoot from behind.
+C0686|unclear|-|-
+C0698|unclear|-|-
+B0049|clarified|Shows a top-down Haven map diagram with a purple smoke marker placed at the A-side choke point while player icons are positioned at A, B, and C.|Check on the minimap whether the controller places and times the choke smoke as the entry player commits toward the site to isolate fights.
+B0050|unclear|-|-
+B0051|unclear|-|-
+B0058|unclear|-|-
+B0059|unclear|-|-
+B0061|unclear|-|-
+B0062|clarified|Shows a top-down map diagram with a white hand-drawn circle emphasizing the B site entrance and interior area.|Check on the minimap around the circled B site area whether the smoke lands ahead of advancing enemies rather than behind them after they have already passed the choke.
+D1658|unclear|-|-
+B0026|clarified|Shows a top-down map diagram zoomed on A Site with an agent icon positioned right at the lower entrance doorway rather than deeper inside the site.|Check on the minimap when rotating into A Site first whether the player stops immediately at the entrance doorway shown or continues deeper to leave space for trailing rotators.
+B0028|unclear|-|-
+B0029|clarified|Shows a top-down map diagram of C Site with an agent icon near the site entrance and the cursor highlighting the far upper corner beside the site.|Check on C Site entries whether the player pulls or angles the flash toward the upper corner highlighted by the cursor relative to the entrance position.
+B0030|clarified|Shows a top-down map diagram centered on B Site with an agent icon in the corridor behind the site and the cursor pointing down to the bottom outer lane.|Check from the corridor behind B Site whether the player uses the ultimate range along the highlighted lane to chase targets as a duelist dives in.
+D0750|clarified|Shows Neon sprinting with the blue and yellow speed border active straight into a green-lit room with a square box ahead near the doorway.|Check whether Neon enters the doorway area with her sprint speed boost active to clear past the box quickly instead of walking through.
+D0752|clarified|Shows a player on A Site holding a purple orb utility near the white corridor wall looking down the main lane beside the boxes toward the elevated lane.|Check before committing down the A Site lane whether the player coordinates utility timing with a teammate positioned on the elevated area to break enemy shields together.
+D0753|unclear|-|-
+D0757|clarified|Shows an attacker holding a rifle behind a narrow pillar situated inside a lane formed by two blue Neon walls.|Check when pushing through a Neon wall lane whether the duelist pauses to clear and use cover behind the pillar instead of running blindly out the end of the wall.
+D0758|clarified|Shows an attacker on Icebox B Site holding a rifle back along the snowy approach lane beside a green Viper wall before pushing past the corner.|Check on Icebox B Site whether the duelist pauses back along the approach lane beside the green wall for drone info before swinging past the corner.
+D0759|clarified|Shows the player holding a Vandal on Icebox B Site standing next to the white box and vertical rope beside a green Viper wall.|Check on Icebox B Site whether the player pauses at the white box and rope corner while utility clears before shifting up and clearing the elevated angle and far lane.
+D0760|clarified|Shows Haven A Site from the doorway corner with a player holding a rifle while enemy fire utility burns across the open site on the right and teammates hold behind.|Check when attacking Haven A Site into active enemy utility whether the duelist holds the doorway corner and waits for teammates before committing an entry dash.
+D0761|clarified|Shows a Haven doorway where the player holds a rifle looking right at the edge of a blue and purple smoke blocking the entrance with an enemy silhouette visible at the smoke edge.|Check after drone or teammate info whether the player moves up close to the doorway edge and follows the info past the smoke instead of peeking dry from far back.
+D0764|unclear|-|-
+D0804|unclear|-|-
+C3584|clarified|Shows Raze in Split B Link during buy phase holding the Boom Bot facing the barrier wall and doorway corner ahead.|Check when Raze deploys the Boom Bot near the Split B Link doorway whether she stands safely behind the wall corner and bounces it off the wall rather than peeking into sight.
+C3585|clarified|Shows a player in Split Mid Bottom aiming directly toward two visible teammates positioned near the mid corner while the rest of the lane remains open.|Check in Split Mid Bottom whether the player turns their crosshair toward a teammate fight instead of keeping it aimed at the angles where enemies can actually peek.
+D1073|unclear|-|-
+D1076|unclear|-|-
+D1935|unclear|-|-
+D1938|clarified|On Ascent A Site (minimap shows A Site label), Jett holds Bladestorm knives with Dash available looking past the central stall toward a brown/orange smoke blocking the archway/choke.|When taking space on A Site as Jett with Dash available and a smoke placed at the archway, check whether Jett uses updraft to peek over the smoke and dashes back instead of burning Dash before contact.
+D1939|clarified|Jett stands in the tight recessed corner/doorway next to A Site looking toward the main courtyard and green wall, with Dash already activated (timer bar visible) and Fade on the enemy team icons at top.|Against an enemy Fade, check whether a defender takes the tight recessed doorway/corner position overlooking A Site where a Fade Prowler (dog) easily clears the spot.
+D1940|clarified|On Ascent B Main (label top left), Jett stands beside the tall grey wall looking toward the courtyard after getting a kill, with the SIGNATURE ABILITY CHARGED prompt at top and the minimap showing the B Main to site path.|After Jett dashes and gets a kill or takes a fight in B Main, check whether she leaves the wall position and rotates around toward the site rather than holding the same spot.
+D1942|clarified|On Ascent A Main (label top left) early in the round (1:38), Jett stands tight against the left wall holding a Vandal before peeking out into the open choke, with Dash and smokes available on the HUD.|Before peeking a common choke like A Main as Jett, check whether she drops a smoke at her feet and activates Dash to swing wide and dash back safely instead of dry-peeking.
+C1865|unclear|-|-
+C1870|clarified|On B Site (minimap top left), Yoru holds a Shorty behind the left edge of a pillar/wall as a blue flash effect fades, with an enemy standing close ahead inside the spike plant area (white boundary line on floor).|When Yoru flashes and exits his ultimate against a close enemy inside the plant zone, check that he engages from the closer wall edge and lands within Shorty range.
+C1874|clarified|On B Site (minimap top left) inside the circular room with teal pillars, Yoru holds a Vandal facing the far corner crates with 26 seconds left on the clock and the spike planted.|In a post-plant numbers advantage on B Site as Yoru, check whether his teleport is placed as a fake/misdirection toward one exit while he holds or plays from the opposite side.
+C1883|unclear|-|-
+D1919|unclear|-|-
+D1920|clarified|On Breeze Mid Top (label top left), the player peeks from inside the concrete arch tunnel with a Phantom while the coach draws a red line along the left edge of the archway leading down toward Mid.|When retaking through the Mid Top arch tunnel against a Chamber, check whether utility (wall, orb, or molly) is used to pressure the archway line before committing to the dry peek.
+D1922|unclear|-|-
+B0244|clarified|On Breeze A Pyramids (label top left), Jett sits inside/behind a green Viper wall with a purple orb nearby, holding a Classic while the minimap shows teammates clustered behind near the entrance.|On attack as Jett pushed onto the A Site pyramids, check the minimap for how far behind teammates are and whether Jett pauses at cover until teammates move up and peek together.
+B0246|clarified|In a custom demo at Breeze A Shop (label top left), the player stands at the doorway facing an enemy Jett standing just outside near the pyramid edge, demonstrating close-range fight spacing.|When holding a doorway like A Shop with a shotgun, check whether the player stands close enough that enemies enter within short shotgun range and aims lower rather than at head height.
+B0249|clarified|With the spike planted on A Site, Jett holds a Phantom behind the angled metal box/ramp with Dash active, aiming toward the choke/wall edge where a body lies.|When Jett holds an angle on a known enemy path with Dash active during post-plant, check whether she actively spams the expected peek spot and keeps moving instead of standing still waiting.
+B0252|unclear|-|-
+B0254|clarified|In Breeze Mid Top (label top left), the player peeks around the left wall of the stone tunnel with a Phantom while two enemies stand far down the hallway and a red hit indicator shows the player just took damage (77 HP).|When peeking into a long hallway like Mid Top, check whether the player commits with faster, wider steps past the wall edge rather than slow tiny steps that allow easy headshots.
+B0258|unclear|-|-
+B0259|unclear|-|-
+B0260|clarified|A custom view in a narrow stone alleyway looks out toward an open courtyard where an enemy stands near the far corner aiming across the exit lane.|When exiting a smoked choke or alleyway, check whether the player moves out at an angle across the lane instead of walking straight down the enemy's crosshair line.
+D1688|unclear|-|-
+D1691|clarified|The enlarged minimap shows Split with A site/main circled in red and teammates distributed across Mid and B, illustrating lane coverage across the map.|On the minimap as Cypher on defense, check whether traps/trips cover the opposite lane (such as A) while teammates position toward Mid and B.
+D1695|clarified|An overhead view of Split B Site (label top left) shows the wooden boxes, main entrance lane, central pillar, and the upper rafters/heaven walkway overlooking the site.|Check whether Cypher's tripwire on B Site covers the upper heaven/walkway or split lane rather than duplicating the area already watched by the camera.
+D1696|clarified|On the overhead view of Split B Site, the coach draws a red arrow on the minimap pointing across the B approach/heaven area into B Site, highlighting the lane that needs utility coverage.|Check on the minimap whether Cypher has a tripwire covering the B split/approach lane pointed out on the map instead of leaving it solely to teammates holding B heaven.
+C1905|unclear|-|-
+B0084|clarified|In Haven A Garden (label top left), Waylay approaches the doorway corner with a Classic pistol while standing well back from the wooden door frame.|Before jumping and swinging a tight doorway corner like A Garden as Waylay, check how close the player stands to the corner edge before jumping rather than starting far back.
+B0086|clarified|In Haven Mid Courtyard (label top left) with the spike planted, Waylay runs across the open courtyard with her knife out looking toward the wooden crate corner.|When Waylay dashes out of a courtyard corner or site choke, check whether she angles her dash upward to fall into the fight rather than dashing horizontally in a straight line.
+B0087|clarified|On Haven (minimap top left shows A, B, C sites), Waylay stands at the central mid doorway holding a Stinger overlooking the dark room behind the arch at 1:40 (start of round).|On defense at round start on Haven, check whether Waylay drops her teleport anchor near mid before walking to flank or assist a teammate holding another lane.
+B0088|unclear|-|-
+B0091|clarified|On Haven A Long (label top left) with her knife out against the right wall, the minimap clearly shows the player's footsteps sound circle radiating into A Long.|When crossing an open lane like A Long with the minimap sound circle visible, check whether the player alternates short bursts of running and walking rather than slow-walking the entire open area.
+B0093|clarified|On Haven C Long (label top left), Waylay stands along the lane holding a Phantom with her Refract timer bar active, looking down the straight corridor toward the site box.|After jumping or using movement down a long lane like C Long, check whether the player waits to fire until landing or falling straight instead of spraying mid-air before crosshair reaches head level.
+B0094|unclear|-|-
+B0098|unclear|-|-
+C2128|clarified|In B Link (label top left), an enemy stands clearly in the open in front of the player beside green crates while the player's crosshair lags behind and low, next to the coach gesturing by POINTS.|Check whether the player's crosshair takes noticeably long to travel onto a visible enemy standing in the open after first contact.
+C2129|unclear|-|-
+C2131|unclear|-|-
+C2133|unclear|-|-
+C1649|unclear|-|-
+C1655|unclear|-|-
+C1658|unclear|-|-
+C1665|unclear|-|-
+B0265|clarified|The enlarged Fracture minimap shows teammates grouped on the right side approaching A while one solo player works the opposite left lane near B.|On the minimap when teammates push one side of the map, check whether the solo player on the opposite lane advances to threaten space and gather info instead of waiting far back in spawn.
+B0269|unclear|-|-
+B0275|unclear|-|-
+C3404|unclear|-|-
+C2300|unclear|-|-
+C2309|unclear|-|-
+C2314|clarified|On Icebox (snowy outdoor site with yellow box and orange container/rafter), Omen has both hands raised casting an ability while aiming up toward the elevated container position, captioned up there on that position.|On an eco defense round on Icebox, check whether the player pushes up aggressively toward that elevated box/angle with a Shorty and flash/blind to surprise attackers.
+C3445|unclear|-|-
+C3457|unclear|-|-
+C3470|clarified|In a custom game on Haven B Window (label top left), Raze stands right inside the dark wooden doorway facing out toward B Site/wall edge, showing the window choke area.|When attacking through a tight window choke like B Window with a controller on the team, check whether the player calls for smokes around the window exits before pushing out.
+C3474|clarified|On Bind B Site (label top left), Raze stands inside the site facing the thin wall structure and wooden doorway on the left next to the green radianite crate and metal container.|When fighting around the thin doorway walls on Bind B Site with a medium- or high-penetration weapon, check whether the player attempts wallbangs when hearing enemies behind the surface.
+C3496|unclear|-|-
+D0405|unclear|-|-
+D0406|clarified|On Lotus C Site, Iso takes a Vandal duel with Double Tap already glowing/active (purple energy effect and DOUBLE TAP indicator on HUD) while shooting directly at an enemy down the corridor.|During Iso duels, check whether the shield pop is channeled during the swing or right after initial shots rather than well beforehand, leaving the shield timing visible to the enemy.
+D0408|clarified|On Sunset Mid Top, the player holds a Vandal overlooking the sunlit archway and open mid lane at medium-to-long range (a play button icon is centered over the lane).|In medium-to-long range fights through open archways like Sunset Mid Top, check whether the player fires controlled taps/bursts (or crouch-taps) rather than holding a full spray.
+D0409|unclear|-|-
+C1157|clarified|On Ascent (minimap shows Ascent layout), an Omen smoke fills the curved stone archway choke, extending slightly outward with no gap along the right stone wall edge.|Check smokes placed inside Ascent archways to verify they extend slightly flush past the frame with no side gap that allows enemies to jiggle peek through.
+B0344|clarified|On a blue wireframe map diagram (with site A labeled on the right), the coach moves the cursor over the Killjoy icon positioned at the bottom mid/approach area to illustrate a mid positioning/lineup.|When Killjoy takes mid control using a Nanoswarm molotov, check whether she throws it from a covered approach position behind the mid choke before swinging out.
+B0346|unclear|-|-
+B0347|unclear|-|-
+B0352|clarified|On the enlarged Pearl minimap (labeled Mid Doors, Mid Plaza, Mid Shops, B Link, B Club, B Site, B Tower, B Tunnel), the coach hovers the mouse cursor over Mid Doors while showing the B Link/B Site angle.|After getting initial info around B Link or Mid Doors, check on the minimap whether the player peels back/left toward the teammate side to spot the next angle rather than overcommitting alone into Mid Doors.
+B0353|unclear|-|-
+B0355|clarified|The enlarged Pearl minimap shows Killjoy's utility icons (turret and alarm bot) and their overlapping activation/range circles placed around B Site while teammates spread toward Mid and A.|On the minimap during Killjoy defense setups, check whether the turret and alarm bot are separated to watch distinct lanes around B Site rather than stacked on the exact same angle.
+D1588|unclear|-|-
+C2866|clarified|On Haven A Lobby (label top left), a light-blue Jett Cloudburst smoke hovers right in the exit doorway directly in front of the player before leaving the lobby.|Check whether a smoke is placed right on the lobby exit line the team is actively pushing through (which alerts enemies or forces blind pushes) rather than being saved or used elsewhere as a fake.
+C2869|unclear|-|-
+C2886|clarified|On Haven C Site (label top left), Jett scopes in with an Operator holding the open C Long corridor slightly off-angle between the beige pillar on the left and the far wall corner on the right.|When holding C Long on Haven as Jett with an Operator, check whether she positions slightly back from the corner edge in an off-angle so she can spot jumping enemies early and dash diagonally toward site safety.
+C2888|clarified|On Haven C Site (label top left), Jett stands directly beside the light-blue/white edge cover holding an Operator overlooking the open courtyard toward the green box and wooden platform.|When Jett holds an Operator angle beside cover on Haven C Site, check her distance from the wall edge and ensure her dash path goes back toward cover rather than out into the open.
+C2955|clarified|On Bind near B Site (minimap top left shows B Site location), the player holds a Vandal behind the right edge of a white stone archway looking toward the open corridor where a teammate stands behind the arch.|Check whether a passive defender on Bind B Site holds a recessed off-angle beside the stone archway rather than standing exposed in the standard common angle.
+D1510|unclear|-|-
+D1133|clarified|Inside Bind A Bath (Showers, label top left) at 1:13 remaining (27 seconds elapsed), the player stands behind a teammate (Omen) holding a Phantom and has not yet cleared the front doorway corner.|On attack into Bind A Bath (Showers), check the round timer when the duelist reaches the first doorway: verify they clear quickly as first contact (jump peek/AD peek/flash) instead of still waiting behind a teammate around 1:13.
+D1140|clarified|On Bind B Site (label top left), the player faces the open sandy courtyard and an enemy near the back pillar while the coach places a broom graphic on the ground near the corner to illustrate sweeping angles cleanly.|When clearing close angles like the Bind B Site corner, check whether the player sweeps the crosshair cleanly across each angle with intentional wide/crouch peeks instead of walking blindly around the corner spraying.
+C1226|unclear|-|-
+C1227|clarified|On Ascent A Main, the coach overlays the LIGHT SPEED ability card stating that Fire dashes twice, Alt Fire dashes once, and only the first dash can go upward (300 credits).|Check whether Waylay uses double dash (Fire) when needing space or single dash (Alt Fire) to close short gaps, and uses the vertical option only on the first dash rather than wasting the full kit.
+C3036|unclear|-|-
+C2236|unclear|-|-
+B0231|clarified|On Fracture B Arcade (label top left), the spike is planted on B Site (red indicator on minimap) while Astra holds a Vandal overlooking the lane near a faded smoke, with three stars available on the HUD.|In a post-plant situation around B Site/Arcade as Astra, check whether she keeps stars placed on the spike/angles and activates smokes/utility while a teammate stays close to fight anyone tapping the bomb.
+B0233|clarified|A green lane on Fracture (ROBOTICS DEPARTMENT doorway) shows a single purple Astra star resting on the ground near the angled corner box to threaten a choke.|When Astra holds space ahead of a choke with a star already placed on the ground near the corner box, check whether she waits patiently and monitors the minimap instead of dry-peeking into an Operator.
+B0234|clarified|On Fracture B Arcade (label top left), Astra watches the lane past the green R-08 wall corner with an active star positioned on the floor along the enemy approach edge.|When an enemy repeatedly lurks through a lane like Fracture B Arcade, check whether Astra keeps a star placed on that choke to threaten a smoke/pull on repeated rounds.
+B0238|clarified|On Fracture A Hall (label top left) at 1:30, Astra still holds all five unused stars while looking out the doorway toward her teammate positioned down the right side (A Door callout nearby).|When teammates push out of Fracture A Hall, check the delay before Astra deploys stars/smokes from her full stack of five and whether she moves forward alongside the entry pack.
+B0241|unclear|-|-
+D0877|clarified|On Haven C Site (label top left) with the spike planted, Reyna triggers Dismiss immediately after a headshot while facing toward the C Long/spawn angle where a second enemy appears in the distance.|During Reyna's Dismiss in a post-plant clutch on Haven C Site, check whether the player swings their camera to check the flank/far angle before cancelling and repositions rather than blindly re-fighting from the same spot.
+D0878|clarified|On Haven C Site (label top left), Reyna holds a Vandal with only 5 bullets in the mag aiming directly at a Killjoy Alarmbot on the ground in the open between stacked crates (left) and the tarped default box (right), with a dropped gun visible beside her.|In a low-ammo 1v2 on Haven C Site when facing a Killjoy Alarmbot, check whether the player destroys the bot, grabs the nearby dropped rifle, and pre-fires the expected swing angle beside the boxes.
+D0879|clarified|On Haven C Site (label top left), Reyna holds a Vandal right beside the tall pillar facing the tarped C Site default box where the last enemy could be hiding.|When finishing a clutch against an enemy hiding behind the C Site default box, check whether the player jiggles and pre-fires from the pillar corner to bait crosshair movement before wide-swinging.
+D0882|clarified|In Haven A Link (label top left) at low HP (30 HP), the player holds a Vandal facing squarely into the wide B doorway leading onto B Site with 45 seconds remaining.|When clutching at low HP near doorways like Haven A Link into B Site, check whether the player isolates one angle at a time with precise pre-aimed peeks instead of wide swinging into multiple lines.
+D0884|clarified|On Bind A Site (label top left), the player carries the spike next to a large purple smoke resting beside the truck toward the U-Haul/Lamps side with 56 seconds left.|During a smoke clutch on Bind A Site, check whether the player places smokes across multiple lanes (such as truck/lamps/spawn) to mask their plant timing and keep an extra smoke available if needed.
+D0885|clarified|With the spike planted (red timer at top), the player holds a Guardian back inside Bind A Lobby (label top left) hugging the right corner wall overlooking the A Short lane.|In a post-plant clutch on Bind, check whether the player repositions (wraps) back out toward A Lobby/A Short after planting so enemies check the wrong last-known site position.
+D0887|clarified|Close-up view inside the dark blue/purple smoke UI showing the R placement toggle indicator at the bottom and a small diamond/point marker centered inside the smoke area above a sharp horizontal floor/edge seam.|When peeking out of a self-placed smoke using the edge/one-way timing, check that the player times their peek for the exact moment the smoke fully blooms/pops rather than peeking early while the travel indicator is still visible.
+D1380|clarified|Inside Split near B (pink B painted on the wall and Split minimap top left), the player pushes straight toward the open window/doorway angle with a Vandal at 1:24 without stopping to deploy flash/utility first.|When entering a site choke like Split B with continuous movement, check whether utility/flashes are actively used to clear corners; if no utility is used, check whether the player pauses to isolate and clear angles one by one.
+D1381|unclear|-|-
+D1382|unclear|-|-
+C2384|unclear|-|-
+C2386|unclear|-|-
+C2387|clarified|Icebox B site alley between tall green containers with text overlay "PRECISION OF YOUR CROSSHAIR PLACEMENT MATTERS A LOT!" and crosshair aimed slightly above the lower crate ledge beside the tall container.|When teleporting up onto elevated Icebox B containers, check whether the crosshair is placed slightly above the top ledge rather than into the vertical wall below.
+C2389|clarified|Omen inside Bind B Window holding a Judge, positioned behind the right-side archway wall facing the doorway with a blue ability visual in the opening.|Check whether the Omen holds a close-range shotgun like the Judge behind the solid wall edge of a doorway (such as Bind B Window) instead of standing inside an exposed smoke.
+C2391|unclear|-|-
+C2392|unclear|-|-
+C1756|unclear|-|-
+C1757|unclear|-|-
+C1764|unclear|-|-
+C1765|clarified|Player inside Bind B Window (hookah) at 1:12 holding the interior angle next to the wooden corner while a Cypher ultimate uploads and a teammate outline is visible through the wall.|Check the minimap and top-left callout in early-round frames (around 1:10-1:40) for whether the player positions inside B Window (hookah) or A Showers and takes early fights there.
+C1766|clarified|Player in Bind A Lamps holding a Shorty (2/6) close to the right-side corner wall, angled diagonally down the doorway with the crosshair positioned tight against the wall edge.|When a player holds a Shorty in close quarters like Bind A Lamps, check whether they stand slightly off the wall at a diagonal with the crosshair tight on the wall edge ready to two-tap.
+C1771|clarified|Player inside a purple smoke/flash screen with 0:16 left on the round clock holding a Vandal, showing the end-of-round time pressure when pushing out of smoke.|When a Yoru player is inside or near smoke with low round time (e.g., under 20 seconds on the clock), check whether they immediately flash out to clear angles rather than waiting passively in the smoke.
+C1776|clarified|Tactical map open on Bind at 1:40 showing Yoru in A/Defender area with a blue teleport/utility icon placed near B site (B Window/back site area).|Compare Yoru's teleport placement on the minimap across consecutive defense rounds after repeated attacks on one site to see if he repositions it deeper toward CT/spawn or tower.
+D1736|unclear|-|-
+D1738|unclear|-|-
+D1739|unclear|-|-
+D1743|unclear|-|-
+D1745|unclear|-|-
+D1864|unclear|-|-
+D1866|unclear|-|-
+D1867|unclear|-|-
+D1868|unclear|-|-
+D1869|clarified|Breeze minimap with a red line drawn curving through the mid/archway area, while the player stands inside Defender Side Archway facing out toward the site.|Check whether the player retreats to a covered corner/cubby angle before peeking rather than swinging from the exposed doorway with openings on both sides.
+D0603|unclear|-|-
+D0604|unclear|-|-
+D0611|unclear|-|-
+D0801|unclear|-|-
+C2422|clarified|Kovaak's Tile Frenzy Mini scenario with three red square targets, text overlay "VERTICAL + HORIZONTAL FLICKS (FUN WARM-UP FOR TRAINING)", "FOV = 60", and a hand/mouse cam in the bottom right.|In the training footage or hand cam, verify the player moves smoothly in a straight line between consecutive red targets without curved arcs or micro-jitter.
+C2423|clarified|Kovaak's Valorant Small Flicks scenario with multiple red targets on a grid wall and a bottom-right hand/mouse cam showing hand position on the mousepad.|Use the hand/mouse cam to check whether the player uses the full mousepad and minimizes mouse lift-offs while transitioning between targets.
+C2145|unclear|-|-
+C2146|clarified|Close-up of the in-game chat box showing the automated callout line "(Broadcast) Jett spotted an ENEMY in A".|Check the bottom-left chat box when a teammate spots a Yoru clone for an automated tactical callout message ("<Agent> spotted an ENEMY in <area>") to distinguish the fake clone from the real Yoru.
+D1905|unclear|-|-
+D1906|unclear|-|-
+D1360|unclear|-|-
+D1361|unclear|-|-
+D1607|clarified|Ascent tactical map diagram with a large blue/purple circle highlighting the Mid area (courtyard/market/tree), a Sova icon placed at the bottom of the map (B side), and a Killjoy icon on the right.|Check the minimap at roughly 15-25 seconds into defense rounds to verify whether the initiator rotates off their initial main hold into the highlighted Mid/market/tree area to gather info and support.
+D1613|clarified|Close-up of the Ascent minimap with a yellow circle over A site/A Main and a red squiggly arrow/path drawn from Mid through Market toward B site, showing the rotation/pinch read.|When an A-side scan finds no enemies, check the minimap for whether defenders rotate off A through Mid/Market toward B to stack or pinch.
+D1614|clarified|Fade standing elevated on top of the generator on Ascent A Site at 1:32 facing the A Main archway, with the Haunt/eye indicator ready on the archway.|Check whether a non-repositioning agent like Fade anchors elevated one-and-done spots such as Ascent A Site top generator where she cannot dash or teleport out after first contact.
+D1615|clarified|Fade tucked behind the box/brick cover on Ascent A Site at 1:19 as an enemy smoke and flame wall cut across the A Main archway.|During an A split on Ascent, check on screen or the minimap whether the defender repositions to cover near the boxes to play off the smoke instead of retreating all the way into the back corner.
+C2476|unclear|-|-
+C2479|unclear|-|-
+C2480|unclear|-|-
+C2488|unclear|-|-
+C2490|unclear|-|-
+D0296|unclear|-|-
+D0302|unclear|-|-
+D0294|unclear|-|-
+D0306|unclear|-|-
+D0298|unclear|-|-
+D0209|unclear|-|-
+D0210|unclear|-|-
+D0225|unclear|-|-
+C0733|unclear|-|-
+C0913|unclear|-|-
+C0914|unclear|-|-
+C0915|clarified|In-game INTERCEPTOR tooltip ("FIRE to place at projected location. RE-USE to activate. Once active, it will destroy any utility that would BOUNCE off a player and/or be destroyed naturally by gunfire. Enemies can destroy the Interceptor.") overlaid on gameplay showing an active Interceptor destroying an incoming blue projectile.|Check whether the Veto places the Interceptor tucked out of sight near a choke before enemy utility arrives and activates it as projectiles bounce in, rather than leaving it exposed to gunfire.
+C0916|clarified|ValoPlant map diagram of Lotus showing a purple ability marker tucked just behind a doorway corner cover at an entrance.|Check whether the attacker places the Interceptor tucked behind entrance corner cover on the minimap/POV before pushing through to take space.
+C0917|unclear|-|-
+C0918|clarified|Gameplay of Veto's EVOLUTION ultimate active (1:37, blue glowing effect on the player and "EVOLUTION" meter above the health bar) holding a Vandal with the Spike in an attacker choke.|When the Veto ultimate ("EVOLUTION") bar is active above the health HUD, check whether the player uses it to push through enemy utility and take consecutive duels rather than playing passively.
+C1705|clarified|Yoru at Breeze A Pyramids (1:07) with caption "if enemies end up at stairs or behind the yellow crates."|In post-plant or execute frames around elevated positions like Breeze A Pyramids/stairs, check whether the Yoru tracks remaining teleport charges and fakes before committing to a duel.
+C1711|clarified|Yoru on Ascent B Site after spike plant (3-4, 95 HP) facing the boathouse/lane area during a retake.|During an Ascent B retake after spike plant, check whether the Yoru uses flashes and fake teleports around stairs/boathouse to manipulate enemy positioning before peeking.
+D0499|unclear|-|-
+D0500|unclear|-|-
+D0501|unclear|-|-
+D0502|clarified|Player in Ascent A Link at 1:11 (71 HP) with the minimap visible in the top-left showing teammate positions and spotted enemy indicators across A site/A Main.|During safe run-up moments like rotating through A Link, check whether the player pauses to check spotted enemy icons on the minimap and pre-aims the nearest threat before swinging.
+C3006|unclear|-|-
+D0388|clarified|Jett in Lotus A Link at 1:23 with dash primed ("PRESS AGAIN TO DASH"), marked/decayed status indicators on screen, holding a Vandal facing the archway corner.|When Jett has dash primed near a known enemy corner (such as Lotus A Link), check whether she pairs a smoke with her dash to break crosshair placement instead of dry-swinging.
+D0387|unclear|-|-
+D0390|unclear|-|-
+D0393|unclear|-|-
+D0392|clarified|Jett at A Cave (1:18) with Blade Storm knives active (5 remaining) and dash primed ("PRESS AGAIN TO DASH") facing through an archway toward mid/site.|When Jett has Blade Storm knives active with dash primed, check whether she jumps immediately after whiffing her initial knives to stay hard to hit before repositioning.
+D0398|unclear|-|-
+D0399|unclear|-|-
+D0400|unclear|-|-
+C2896|unclear|-|-
+B0360|clarified|Blue wireframe tactical map showing an orange circle and white dashed arrows on the choke/entry leading into A site, with three attacker icons stacked at the choke above it.|When defending against a multi-duelist dive at a site choke (as marked by the orange circle), check whether Chamber's trip is placed inside that choke to slow and isolate the first entry.
+B0361|clarified|Blue wireframe tactical map with a yellow circle highlighting A site and a marker placed on the forward side of A site where the coach is discussing Chamber teleport placement.|Across defense rounds against dive agents, check on the minimap whether Chamber varies his teleport marker across forward A-site angles rather than keeping it in the same passive spot, and check the buy HUD for a Shorty.
+B0362|clarified|Zoomed-in minimap with a red mark at B Main/choke, a white circle highlighting the adjacent defender angle, and a green arrow drawn from the A-side choke pointing forward toward attacker space.|On the minimap during early defense rounds, check whether the player steps forward to take early extremity peeks for info while their trip covers the choke behind them.
+B0375|clarified|Third-person view of a defender holding an Operator inside an archway next to a green Viper wall cutting across a wooden box on the left.|After an enemy fires an Operator near an archway or smoke wall, check whether the player pre-aims the left-side repositioning angle adjacent to the cover/wall edge.
+D0733|unclear|-|-
+D0736|clarified|Player in a close/mid-range angle holding a Sheriff with the crosshair positioned near the left wall corner edge facing an opponent behind a blue dome/orb.|Check the horizontal gap between the player's crosshair and the wall corner edge relative to the target's distance (tighter for long range, slightly wider for close-to-mid range).
+D0743|unclear|-|-
+C1956|clarified|Operator scope view at Fracture B Arcade (1:38) holding a tight vertical gap next to the green wall edge, with text overlay "ALWAYS place your crosshair".|When holding a tight Operator angle like Fracture B Arcade, check whether the scope crosshair is placed at torso height and shifted horizontally toward the end edge of the enemy's peek rather than directly on the near wall.
+C1957|unclear|-|-
+C1959|unclear|-|-
+C1963|clarified|Jett positioned at Fracture B Generator (1:22) with dash primed ("PRESS AGAIN TO DASH") and Blade Storm knives active (5 remaining) overlooking B site green boxes after scoring a kill.|When Jett plays defensive elevated/off angles like Fracture B Generator, check whether the "PRESS AGAIN TO DASH" bar is pre-activated before any likely fight and before deaths.
+C1965|unclear|-|-
+B0198|unclear|-|-
+B0201|unclear|-|-
+B0207|unclear|-|-
+D1952|unclear|-|-
+D1956|unclear|-|-
+D1959|unclear|-|-
+C0083|unclear|-|-
+C0094|unclear|-|-
+C0095|unclear|-|-
+C1601|clarified|Ascent A Tree with Chamber holding a Trademark card; a deployed blue Trademark sits on the floor in the center-left path toward the archway and a blue teleport anchor sits near the left wall.|In Ascent A Tree, verify whether the Chamber Trademark is placed inside the archway floor path with a fallback anchor near the room wall.
+C1603|unclear|-|-
+C1606|unclear|-|-
+C2260|unclear|-|-
+C2261|unclear|-|-
+C2262|unclear|-|-
+C2263|unclear|-|-
+C2265|unclear|-|-
+C0151|unclear|-|-
+C0152|clarified|Sage holds the Barrier Orb placement preview angled diagonally out from a right-hand corner wall along the floor toward a doorway/hallway; caption describes this as the Sage outplay wall placement.|Look for Sage angling her wall preview diagonally from a corner edge to create a hide spot blocking the hallway lane.
+C0153|clarified|First-person ADS view holding a very narrow angle tightly along a vertical wall edge aimed toward a green-lit doorway ahead; caption says to narrow the angle as tight as reaction time allows.|Check whether the defender holds ADS tightly flush to the vertical corner edge aimed at the single narrow gap toward the doorway.
+C1389|unclear|-|-
+C1390|unclear|-|-
+D1311|clarified|Pearl A Main post-plant with spike planted; a purple Astra ultimate wall divides the site diagonally directly in front of the attackers clustered inside A Main.|Check whether attackers are grouped behind a dividing Astra wall inside A Main on a post-plant instead of spreading out for space.
+D1314|clarified|Pearl B Site at 1:16 with Fade standing back near the wall poster holding a knife; a red circle drawn on the HUD highlights Fade's unused abilities.|At mid-round check the defender Fade's HUD utility bar and position to see whether all abilities remain unused while sitting back on site.
+D0813|unclear|-|-
+D0816|unclear|-|-
+D0818|unclear|-|-
+D0639|unclear|-|-
+D0640|unclear|-|-
+D0641|unclear|-|-
+D0649|unclear|-|-
+D0652|unclear|-|-
+C2497|unclear|-|-
+B0132|clarified|Split A site with Clove's purple smoke placement map open; the white target circle sits at the A Main choke with teammate icons visible on the map.|Check on Clove's smoke map whether the target circle lands directly on the A Main choke in line with where teammates are positioned.
+B0136|clarified|Split B Site at 1:40 with Clove holding a pistol standing right behind a teammate near the outer edge of a purple smoke.|Check how closely the player hugs the edge of their own purple smoke when positioned behind a teammate holding the lane.
+B0137|unclear|-|-
+B0140|unclear|-|-
+B0145|unclear|-|-
+C0277|unclear|-|-
+C0281|unclear|-|-
+C0284|unclear|-|-
+C0291|unclear|-|-
+C0311|unclear|-|-
+C3064|unclear|-|-
+C3067|clarified|Split B Site at 1:39; the top-left minimap is zoomed in and cropped so only B site and part of mid are visible while A site and the far side of the map are cut off.|Inspect the player's top-left minimap to verify whether the whole map is visible or whether it is zoomed in and cutting off the opposite site.
+C3093|unclear|-|-
+C3095|unclear|-|-
+C3096|unclear|-|-
+B0100|unclear|-|-
+B0102|clarified|2D top-down tactical map diagram of A site showing a purple smoke circle placed by the cursor in the doorway choke leading onto site.|Check on the minimap or tactical view whether the smoke sits directly in the site doorway choke rather than leaving close-range space.
+B0105|unclear|-|-
+B0107|unclear|-|-
+B0110|clarified|Icebox A Site post-plant; Phoenix stands far back in the angled metal corridor holding a Vandal while a teammate is far ahead around the corner near the fighting.|Measure the physical gap between Phoenix and the front teammate around the corner when contact begins to spot untradeable spacing.
+C2555|unclear|-|-
+D1679|clarified|Fracture A Door at 1:29; the player stands alone holding a Ghost while the minimap shows teammates grouped on the opposite side of the map.|Check the minimap when the player steps through A Door to confirm whether teammates are nearby or grouped on the far side of the map.
+D1683|unclear|-|-
+C1683|clarified|Icebox at 1:09; Chamber holds a sniper rifle behind the yellow container while teammate Omen pushes past a tan smoke on the left side, with the smoke layout visible on the minimap.|Check the minimap smoke layout and whether teammate Omen is pushing solo near the left-side smoke instead of coordinating with the team.
+C1687|unclear|-|-
+C1695|unclear|-|-
+D0421|unclear|-|-
+D0422|unclear|-|-
+D0423|unclear|-|-
+C3256|unclear|-|-
+C3257|unclear|-|-
+C3260|unclear|-|-
+C3262|unclear|-|-
+D1894|unclear|-|-
+C0629|unclear|-|-
+C2579|clarified|Inside a tented wooden window room overlooking a courtyard/site; the player holds a pistol aimed straight out the doorway opening after a teammate death notification in the feed.|Check whether the player keeps crosshair on the window doorway opening facing the site rather than turning away to watch behind.
+B0016|unclear|-|-
+B0019|unclear|-|-
+B0021|clarified|Sunset B Trophy at 1:10 with Clove's smoke placement map open over B Main and B Site; a teammate icon is visible right next to the smoke cursor in B Main.|Check on Clove's smoke map whether the smoke is placed directly next to the fighting teammate icon in B Main instead of a distant default spot.
+B0004|unclear|-|-
+B0007|clarified|2D tactical map of Bind B site showing a yellow highlight circle around B site and white arrows pointing from the site and topside approach paths toward B.|Check whether Chamber scales along the topside push path shown toward B site alongside teammates rather than playing separately.
+B0013|unclear|-|-
+B0014|clarified|2D tactical map of Bind with red and yellow highlight circles and white arrows showing movement paths near the right/center site area.|Check the minimap position to see whether the lurker holds the highlighted space near the site edge instead of overextending deep.
+C3660|unclear|-|-
+C3665|unclear|-|-
+C3671|unclear|-|-
+C3672|unclear|-|-
+C3674|unclear|-|-
+B0163|unclear|-|-
+B0167|unclear|-|-
+B0169|unclear|-|-
+B0170|clarified|Sunset A Alley at 1:40; Fade holds her Haunt orb ready to throw upward toward the wooden double-stack crate and doorway corner labeled KNG.|Check whether Fade lines up and throws a high Haunt over the double-stack crate near the KNG doorway rather than jiggling the box directly.
+B0172|clarified|Sunset at 1:40; Fade holds a knife looking up at a deployed Haunt eye perched on top of the flat rooftop ledge overlooking the site lane.|Check whether Fade's Haunt lands on top of the elevated rooftop ledge overlooking the site entry lane.
+B0173|unclear|-|-
+B0174|clarified|Sunset at 1:24; Fade stands at a corner holding a knife in hand peeking toward the archway and pillar lane.|Verify which item (knife versus ability or gun) the player has equipped while peeking around the corner edge.
+B0176|unclear|-|-
+B0177|unclear|-|-
+B0179|unclear|-|-
+B0180|unclear|-|-
+B0181|unclear|-|-
+B0183|unclear|-|-
+B0185|unclear|-|-
+B0186|unclear|-|-
+B0189|clarified|Fade holds Seize tether ready to throw while aiming at an upper wall/corner landmark near A site on Sunset.|Check whether Fade pulls out Seize and aims at a repeatable wall or trim landmark when clearing a risky A-site corner instead of peeking both sides dry.
+C2062|clarified|Omen on pistol round defense on Haven stands inside/behind an Omen smoke in A Short looking down toward the archway, cutting the sightline.|On pistol round defense at Haven A Short, check whether Omen deploys a smoke inside Short to close distance and another smoke to cut off the left sightline before clearing the right side.
+C1488|clarified|Icebox gameplay as Viper with her green poison wall up beside a metal wall on A site; minimap shows the player positioned near the site wall/pipes in a clutch-timer round (1:05).|On Icebox as Viper in a late-round clutch, check whether the player keeps the green wall between herself and enemies and moves quietly toward elevated angles like ropes instead of running into the open.
+D0032|unclear|-|-
+D0034|clarified|Gameplay on Sunset near A Elbow/Main with a SECURITY sign on the wall; a large purple Omen blind (Paranoia) is traveling right across the screen past the defender's position.|On defense near Sunset A Elbow, check whether the player backs off or tucks behind cover to dodge incoming Omen Paranoia instead of standing in its path.
+D0035|unclear|-|-
+D0036|unclear|-|-
+D0039|unclear|-|-
+D0040|unclear|-|-
+D0041|clarified|Sova stands tucked at the A Elbow corner on Sunset (1:40) holding a Phantom with a clear sightline toward the A site exit/line.|On Sunset defense from A Elbow, check whether Sova waits for his recon dart pulses before swinging out of the Elbow corner to take the A line.
+D0042|unclear|-|-
+D0045|clarified|Sova in B Main at round start (1:40) with a recon bolt drawn, next to the orange TICKETS booth and minimap showing the B-site approach.|Check whether Sova fires a practiced recon bolt setup from B Main (rather than improvising) as part of a fast B execute.
+D0046|unclear|-|-
+D0049|unclear|-|-
+D0053|unclear|-|-
+D0059|unclear|-|-
+D0063|unclear|-|-
+D0065|unclear|-|-
+D0066|unclear|-|-
+B0417|unclear|-|-
+B0419|clarified|Skye stands near Split A Ramp/Heaven (1:13) holding her Guiding Light flash in both hands, ready to flash forward with teammates visible on the minimap behind her.|Check whether Skye keeps throwing Guiding Light flashes or Trailblazer dogs while pushing up Split A Ramp with her team instead of pausing after one piece of utility.
+B0439|clarified|Top-down tactical map diagram showing a player icon and the coach's cursor positioned right on the corridor angle leading up from A site.|On defense in a 5v4, check whether the player steps forward to hold the forward angle shown on the diagram instead of falling back passively to site.
+D0535|unclear|-|-
+C0196|unclear|-|-
+C0198|unclear|-|-
+C0199|clarified|Defender holds an Outlaw in a tight doorway/ledge overlooking a narrow corridor at the start of the round (1:38), with the minimap showing mid/center area positioning.|When holding a numbers or economy advantage with an Outlaw, check whether the player holds a standard safe angle rather than committing to an exposed or gimmicky mid angle at round start.
+C0201|unclear|-|-
+C0204|unclear|-|-
+C0209|clarified|Jett holds an Operator at an open back-angle overlooking the courtyard entrance (1:31), with a teammate visible through the left wall.|When holding an angle with an Operator as Jett, check whether she takes a position where she can dash out of smoke for a follow-up shot instead of standing passively far back.
+C0212|unclear|-|-
+C0214|unclear|-|-
+C0217|unclear|-|-
+C0219|unclear|-|-
+C0223|unclear|-|-
+C0226|unclear|-|-
+C2226|unclear|-|-
+C2229|unclear|-|-
+C2234|unclear|-|-
+C1342|clarified|Yoru stands on Breeze A Switch stairs (0:28) holding a Vandal overlooking the orange box and green Viper wall/utility on A site.|When at a numbers disadvantage on Breeze A post-plant against Viper utility, check whether Yoru uses his teleport/outplay utility from angles like A Switch instead of holding passively.
+C0367|unclear|-|-
+C0390|clarified|Scoped Operator view from Fracture B Canteen toward a ramp and smoked lane during a post-plant clutch (SPIKE PLANTED), with on-screen caption noting baiting the Reyna in Arcade.|In a 1v2 post-plant on Fracture B, check whether the player holds a scoped line from cover (such as B Canteen) to isolate the Arcade/lane enemy before swinging the site enemy.
+D1037|clarified|Viper on Breeze B Site (1:04) holds an angle beside a metal box looking at the wooden archway/double doors immediately after a kill appears in the killfeed.|Immediately after getting a pick on Breeze B Site, check whether the player jiggle-peeks back into cover beside the box rather than wide-swinging into potential trade fire.
+D1038|unclear|-|-
+C1631|unclear|-|-
+C1557|unclear|-|-
+C1561|unclear|-|-
+C1571|unclear|-|-
+D1246|clarified|Attacking player on Bind A Short stands on top of a wooden box beside a black smoke, with a red coach drawing pointing at the box/ledge position (1:34).|On Bind A attack, check whether the duelist enters A Short/U-Haul first to create space instead of standing passively on top of the wooden box outside the smoke.
+C2450|unclear|-|-
+D0823|unclear|-|-
+D0826|clarified|Pro-match Icebox A Site footage (Taking Risks) shows Jett scoped with an Operator holding her ground against an enemy peeking past the ice wall and utility (1:29).|On Icebox A defense amid utility chaos, check whether Jett stays scoped to secure the first pick before using her dash to escape.
+D0827|clarified|Icebox B Yellow footage (Taking Risks) shows the defender playing from cover beside the yellow container, peeking a sliver of B site toward the green Viper wall.|On Icebox B defense after an initial engagement, check whether the defender stays alive near cover like B Yellow using small peeks instead of over-swinging.
+D0828|clarified|Pro-match Icebox B Yellow footage (Taking Risks) shows Jett holding an Operator tight against the yellow container edge during a mid-round fight (0:59).|On Icebox B defense with Jett holding B Yellow, check whether she repeeks from the container edge for a second pick rather than immediately retreating off site.
+D0830|unclear|-|-
+D0831|clarified|Pro-match Icebox footage (Repositioning) shows Cryo rotating through B Tube (1:08) after enemies cluster on B on the minimap.|After an Operator player shows presence on Icebox B, check on the minimap whether they rotate quickly through Tube/Mid to reposition on the opposite site.
+D0833|clarified|Support player positioned behind ALLY KILLJOY in a hallway (B Hall), holding the angle off her contact with a Phantom while utility scans ahead.|Check whether a smoke or support player stays slightly behind a teammate's contact in narrow corridors like B Hall to trade rather than peeking first.
+D1801|clarified|Icebox Mid Pallet frame with a red curved line drawn by the coach from the wall edge to the crosshair/bullet marks on the corner, illustrating the arcing peek path.|When peeking a corner where an enemy sound was heard, check whether the crosshair sweeps straight out horizontally instead of curving along the wall edge.
+D1805|clarified|Icebox B Yellow frame showing the player holding tight against the yellow container corner right as a teammate dies in the killfeed (top-right).|When hugging cover like B Yellow on Icebox, check whether the player swings in response to the teammate's shots rather than waiting until the killfeed death notification appears.
+C2715|clarified|Zoomed-in Split minimap showing three teammates clustered around Mid while the defending Omen is positioned separately on the far A flank.|Before flanking on defense, check the minimap for allied pressure (such as three teammates holding Mid) and smokes forcing enemy commitment rather than flanking alone.
+C2717|clarified|Player at Split A Back holds a Vandal aimed steadily at one doorway/stair angle while an alternate higher angle sits nearby on screen.|When watching multiple possible enemy routes in a clutch (such as stairs vs. an alternate ledge), check whether the crosshair stays steadily pre-aimed on the single most likely route instead of flicking back and forth.
+D1416|unclear|-|-
+D1417|clarified|Fade rotates through Haven A Link (1:35) with knife out while the minimap and green silhouettes show teammate positions splitting apart.|Early in the round in connectors like Haven A Link, check on the minimap whether the initiator stays paired close enough to trade the teammate instead of rotating away with knife out.
+D1496|unclear|-|-
+D1498|unclear|-|-
+C3532|clarified|Valorant Crosshair settings screen showing the Inner Lines sliders alongside Movement Error and Firing Error toggles (currently set to Off).|When reviewing a beginner's crosshair settings, check whether Movement Error and Firing Error are turned On so the player can see shot accuracy feedback.
+D1350|unclear|-|-
+D1351|unclear|-|-
+D1196|unclear|-|-
+D1616|unclear|-|-
+D1617|clarified|Enlarged Split minimap with a red line drawn through the A/Mid connector area tracing the contested space/route between A site and Mid.|When an enemy lurker is spotted on a jump peek along the contested route, check whether the player smokes, flashes, and fights for that space rather than retreating down the lane.
+B0381|clarified|Gameplay on B Site (1:03) facing a purple-and-white Clove smoke in the open with space visible along its right side.|After gaining a numbers advantage near a fading smoke on B Site, check whether the player crosses along the safer right edge of the smoke instead of running wide to the left.
+B0383|clarified|Player stands in A Tower (1:20) holding a Stinger overlooking a purple smoke below, with the minimap circling the A Tower area right as a teammate trades/dies in the killfeed.|On an eco push from A Tower when a teammate takes contact near the smoke, check whether the player flashes and peeks together with the teammate instead of retreating.
+B0385|clarified|Third-person death frame in a narrow hallway showing the enemy standing ahead while bullet impact holes mark the walls around the doorway.|After losing a close-to-mid-range Stinger duel, check the replay/bullet impacts to verify whether shots missed onto surrounding walls before blaming utility or flashes.
+B0386|unclear|-|-
+B0389|clarified|Player stands tucked directly against the vertical metal wall edge at A Main, with bullet impact holes visible right on the doorway corner next to them.|Check the player's distance from the doorway edge in A Main; standing tight against the corner leaves them exposed early instead of backing off for better angle geometry.
+B0392|clarified|Post-plant frame on B Site showing the player holding an exposed corner beside the green container while a teammate silhouette sits on the left side of the exit lane.|After planting on B Site, check whether the player holds a deliberate off-angle or crossfire with their teammate rather than standing in a predictable exposed corner.
+B0394|unclear|-|-
+C0056|clarified|Gameplay on Corrode A Site (1:00) near the CT connector archway, with on-screen caption noting the team was pushed back into CT by enemies.|When enemies execute Corrode A and split between site and elbow, check whether the defender commits their ultimate to clear the site group before the spike is planted.
+C0067|unclear|-|-
+C0071|unclear|-|-
+C0072|unclear|-|-
+D0432|clarified|Jett stands hugging the close dark wall edge beside the A Site doorway after plant, with the minimap showing player positions around the choke.|When Jett enters or plays a smoke choke on A Site, check whether she hugs the close wall edge rather than standing against the back wall.
+D0434|unclear|-|-
+D0435|unclear|-|-
+D0437|unclear|-|-
+D0438|clarified|Shows Ascent A Site during spike plant with paused footage; on the minimap teammates are spread across site and main/tree while purple smokes block off choke angles.|Check the minimap during the plant to see whether teammates occupy separated site angles around the smokes rather than stacking in one spot.
+D0441|unclear|-|-
+D1014|unclear|-|-
+D1018|unclear|-|-
+D1019|clarified|Shows Lotus A Site right after spike plant with a purple smoke blocking the right-side choke exit and the player holding from the left corner while minimap shows teammate positions on site.|Check on the minimap after plant whether the first player in moves deep toward drop control rather than holding close near the front site boxes behind the smoke.
+C1838|unclear|-|-
+D1979|unclear|-|-
+D1980|unclear|-|-
+D1981|unclear|-|-
+D1456|unclear|-|-
+D1459|unclear|-|-
+D1396|unclear|-|-
+D1398|unclear|-|-
+D0124|unclear|-|-
+D0133|unclear|-|-
+D1533|clarified|Shows a retake on Split B Site with the spike planted near default, a downed player on the floor, and a teammate moving past the site entrance while the player holds behind cover with a pistol.|Check during retakes whether the player holds a back corner cover angle to wait for a teammate fight rather than pushing directly onto the spike alone.
+D1535|clarified|Shows a Sage ice wall placed at an angle on stairs with red coach annotations highlighting the wall tip and the floor gap created in front of it.|Check where the Sage places the wall relative to the stairs or choke and whether any deliberate gap leaves room for both teams to play behind the wall.
+D1538|unclear|-|-
+D0955|clarified|Shows Split Mid Bottom with an Omen purple smoke blocking the left side and Raze paint shells utility trailing across mid toward the box.|Check on the minimap and screen whether a player takes a solo peek into mid off a single Omen smoke without teammate flash support.
+D0957|clarified|Shows Split B site with a large red arrow pointing at the B Main choke on the minimap where players are clustered while the POV holds a smoke near site.|Check on the minimap and POV whether the player stays alert for backside angles when clearing or holding heaven/site rather than strafing open toward B Main.
+D0958|clarified|Shows Split A Main immediately after a kill in the killfeed (1:32 left) with a smoke blocking the exit and the Raze positioned behind a teammate at the doorway.|Check after an early entry kill how quickly the Raze satchels forward through the main choke toward site or heaven rather than stalling behind teammates.
+D0960|unclear|-|-
+D0962|unclear|-|-
+D0963|clarified|Shows Bind A Lamps immediately after a kill in the killfeed with the spike planted and PRESS X ULT READY on screen as the Raze stays behind Lamps cover instead of pushing forward.|Check after getting a kill with Raze ultimate ready whether the player backs behind cover (such as Lamps or Hookah) to pop the ultimate rather than pushing forward into the open.
+C1274|unclear|-|-
+C1275|clarified|Shows Tejo throwing his Special Delivery grenade/stun projectile in Bind B Long near the corner wall.|Check whether Tejo follows up his recon or stun throw with separated rockets to flush enemies out of cover through the choke.
+C1276|unclear|-|-
+C1277|clarified|Shows Tejo using his recon drone in Haven C Long, approaching a smoke/wall at the site choke with the drone duration indicator active at the bottom.|Check whether Tejo drones down the choke to reveal Sentinel setups and utility before spending salvo or entering.
+C1281|clarified|Shows Tejo deploying his utility/ultimate from Fracture Attacker Side Bridge toward the site choke, with ground-targeted explosions visible downrange.|Check the direction and timing of Tejo ultimate casts relative to teammates so the blast covers common site positions without cutting off his team path.
+C1286|clarified|Shows a Haven minimap diagram with Jett and Tejo taking Mid, placing Tejo stun marker on the left (Window/Mid) and two Guided Salvo rocket circles on the right side of Mid.|Check whether Tejo places stun and salvo markers together across Mid choke points to support aggressive teammates taking Mid control.
+C1287|unclear|-|-
+C1288|unclear|-|-
+C1289|unclear|-|-
+D1407|clarified|Shows Lotus A Site immediately after the player gets a kill (skull icon above HUD) while standing exposed in mid-site with a purple smoke blocking the choke exit and gunfire coming from the smoke edge.|Check in the seconds after a kill whether the player immediately repositions out of mid-site toward cover or keeps standing open in front of the smoke.
+D1410|unclear|-|-
+D1411|clarified|Shows a zoomed-in Lotus minimap with a red outline and red X marks highlighting the A Rubble area outside A site on defense.|Check on the minimap whether defenders use utility or contest the outlined A Rubble area outside A site rather than giving it up for free.
+D1413|unclear|-|-
+C1936|unclear|-|-
+C1938|unclear|-|-
+C1941|clarified|Shows Fracture B Arcade during post-plant with the player holding a Classic beneath B Tower wall, looking directly toward the tower flank route.|Check during Fracture B post-plant whether the Omen places a smoke on Tower to conceal location while watching or covering the Arcade flank.
+D0846|unclear|-|-
+D0848|unclear|-|-
+D0849|unclear|-|-
+D0850|unclear|-|-
+D0851|unclear|-|-
+D0853|unclear|-|-
+C0787|unclear|-|-
+C0795|unclear|-|-
+C0798|unclear|-|-
+C0799|unclear|-|-
+C0800|unclear|-|-
+D0195|unclear|-|-
+D0198|clarified|Shows Phoenix inside Haven C Garage standing beside the doorway frame with his curveball flash hand raised toward the wall edge to curve the flash out the door.|Check where Phoenix positions his crosshair relative to the wall edge when throwing a curveball around a doorway so the flash pops just outside the corner.
+D0205|unclear|-|-
+C2639|unclear|-|-
+C2640|unclear|-|-
+C2643|unclear|-|-
+D0310|unclear|-|-
+D0311|clarified|Shows Abyss B Tower with a Jett smoke placed directly in the center lane in front of the player to cut off the angle while striped smokes cover the left and right lanes.|Check whether the player throws a smoke to break line-of-sight on an uncomfortable angle before stepping forward instead of dry-swinging into it.
+D0312|unclear|-|-
+D0313|unclear|-|-
+D0316|clarified|Shows Phoenix on Haven A Site with a curveball flash equipped and its low curved trajectory arc aimed right at the front wall edge rather than high overhead.|Check the height of Phoenix curveball arc in close-range fights to ensure the flash pops at enemy eye level rather than high above their head.
+D0317|unclear|-|-
+D0319|unclear|-|-
+D0322|clarified|Shows Haven B Site with Phoenix molotov burning on the ground across the entrance corner path before pushing out.|Check whether Phoenix deploys his molly or wall to clear the hidden corner or smoke before committing a flash and swinging onto site.
+D0324|unclear|-|-
+D0325|unclear|-|-
+C0259|unclear|-|-
+C0269|clarified|Shows a player with knife equipped standing right at the edge of an elevated metal box platform, looking down toward the floor drop zone.|Check when a player holds an elevated spot whether they equip the knife immediately after a shot and drop off the edge toward cover rather than staying committed on top.
+C0271|unclear|-|-
+C2043|unclear|-|-
+C2047|unclear|-|-
+C2054|unclear|-|-
+C2059|unclear|-|-
+C2061|unclear|-|-
+C0417|unclear|-|-
+C0421|clarified|Shows Jett positioned on top of a site box with Blade Storm knives active behind a green smoke or wall.|Check after getting a pick post-plant whether the player resets onto elevated box cover to wait for a refrag rather than taking unnecessary forward fights.
+C0428|unclear|-|-
+C0434|unclear|-|-
+C3616|clarified|Shows a desk handcam overlay in the bottom-left corner with the keyboard angled and spaced far to the left of the mousepad, leaving wide room on both sides for mouse flicks.|Check during wide flicks or from a desk camera whether the player runs out of mousepad space toward the keyboard.
+C3618|clarified|Shows Split B Lobby with an active orange explosion at the doorway and the player aiming a Vandal at head-to-body height just past the blast edge where a player is crossing.|Check where the player keeps their crosshair height relative to cover or explosions when pre-aiming a known enemy behind utility.
+C3619|clarified|Shows Split B Lobby mid-gunfight (17 bullets left) with the enemy stepping back near the doorway corner and the player crosshair positioned around upper torso/head height during the burst.|Check mid-fight after taking a hit whether the player pulls the mouse back down to head level instead of continuing to spray high.
+C3623|unclear|-|-
+C3624|clarified|Shows Split A Main looking straight toward the choke entrance as a Molotov/ability arcs into the doorway while the player prepares to clear angles down the corridor.|Check whether the player throws utility like a Molotov into possible hiding spots and pre-peeks each remaining corner in order before swinging wide onto site.
+C3626|clarified|Shows Split A Screens during post-plant with the player holding a Vandal at head level tight against the wall corner facing the incoming doorway.|Check during post-plant holds whether the player keeps the crosshair tight to the wall at head height for walking enemies and shifts it wider if hearing footsteps running.
+C3627|clarified|Shows Split A Tower during post-plant with the player holding a rifle ADSed from elevated cover beside the wooden wall, covering the open lane below.|Check whether the spike is planted in a spot covered from elevated or off-site angles like A Tower rather than forcing defenders to stand on site.
+C3630|unclear|-|-
+D1873|clarified|Shows Bind A Short during post-plant with the player positioned beside the truck cover overlooking both the site boxes and the right-side lamps entry lane.|Check in clutches when enemies push from two sides whether the player takes the first fight behind cover on one side and immediately rotates to the opposite angle after the kill.
+D1874|clarified|Shows Bind A Lamps during a post-plant clutch immediately after a kill in the killfeed (6 bullets left), with the player holding from inside the Lamps doorway toward site.|Check after getting a kill in a clutch whether the player ducks into an off-site spot like Lamps and waits for a spike tap instead of insta-peeking.
+D1876|unclear|-|-
+D0266|unclear|-|-
+B0318|clarified|Tactical map diagram of Bind showing a white circle and drawn arrow around the corner leading into A site from the right side.|Check whether the Skye flash is held until a teammate takes contact around that A site entrance corner rather than thrown early into the known spot.
+B0322|clarified|First-person view down an indoor corridor with an orange marker placed on the far wall beyond the doorway corner, marking the flash position relative to the hallway angle.|Check whether the flash is positioned deep enough past the doorway corner so enemies pushed by it swing into the teammate holding the hallway.
+B0323|clarified|Static view of a corner outside a sandstone window opening onto a site courtyard with sightlines split on either side of the wall corner.|Check whether the Skye flash pops before the wall corner or curves deeper around it to match the specific side (window/left vs courtyard/right) the team needs info on.
+B0328|unclear|-|-
+B0330|clarified|Tactical map diagram of Bind zoomed onto A site with a white circle and arrow marking the corner beside A site and the path leading out of the entrance lane.|Check whether the defender holds that corner beside A site for chip damage and times the slowing ult and flash as enemies push out of the entrance lane.
+D1300|unclear|-|-
+D1305|unclear|-|-
+D1653|unclear|-|-
+C1004|clarified|Static view looking up a stairwell with a Chamber Trademark trap placed centered at the base of the stairs and a Chamber standing at the top doorway.|Check whether Chamber places the Trademark at the stair base to lock off that rotation route while holding the alternate escape angle.
+C1013|unclear|-|-
+C1014|unclear|-|-
+C1017|unclear|-|-
+B0068|unclear|-|-
+B0069|clarified|First-person view in A Main (Lotus) looking through the arched doorway with utility deployed through the choke and a green trail on the floor.|Check whether the player sends the Prowler through the arched A Main doorway and follows up when an enemy shoots or looks at it.
+B0080|unclear|-|-
+B0081|clarified|First-person view on A Site (Lotus) showing an enemy isolated near the far archway corner while the player has knives/ult ready facing them.|Check whether the player commits with ult/weapon to kill the isolated enemy near the far archway corner instead of rotating away.
+D0945|unclear|-|-
+D1365|clarified|First-person view looking from B Pillars (Lotus) toward the B main entrance doorway and first side angle.|Check whether the entry player jump-peeks the first doorway angle at B Pillars or gets teammate utility before swinging into it.
+D1367|clarified|First-person view at A Root (Lotus) with Jett dash active ("PRESS E TO DASH" prompt visible) next to the cover rock looking toward the A doorway angle.|Check whether Jett activates dash before taking the early duel at A Root and dashes back to safety if enemy grenade utility arrives.
+C3022|unclear|-|-
+C3204|clarified|First-person view on B Site (Split) looking straight into the B Main garage hallway from near the center of the opening rather than tucked against either side wall.|Check whether Jett stands near the center of the B Main opening while dash is available instead of hugging one side wall.
+C3212|unclear|-|-
+D0672|unclear|-|-
+D0674|clarified|First-person view in A Main (Lotus) approaching a smoke placed ahead on the right side of the lane.|Check whether the player times a teleport into the smoke ahead after clearing with no resistance to catch rotating defenders.
+D0678|unclear|-|-
+C2365|clarified|Instructional screenshot captioned "STRAFE TO REDUCE ANGLE PERCEPTION DISADVANTAGE!" showing a player beside a wall corner with crosshair placed near the edge before strafing out.|Check whether the player keeps the crosshair pre-placed at the wall edge while strafing away from the corner as they approach each angle.
+C2371|clarified|Instructional screenshot captioned "USING A + D TO MOVE FAST FROM AN ANGLE! (CLEARING ENEMIES' POSITIONS ONE BY ONE)" showing a player positioned back from a corner wall clearing angles in an outdoor lane.|Check whether the player stays far from the corner wall and uses tight A+D shoulder peeks to clear each angle one by one instead of wide-swinging blindly.
+C2372|clarified|Instructional screenshot captioned "SHIFTING AND CLEARING ANGLES WITH A + D MOVEMENT! (REVEALING ENEMIES' POSITIONS SILENTLY)" showing a player peeking around a wall corner with crosshair aligned near the edge.|Check whether the player uses short silent A+D taps to clear the corner without producing footsteps and keeps the crosshair pre-aligned at the edge.
+C2376|unclear|-|-
+C2379|clarified|Instructional graphic with keyboard/mouse input overlay (W and A pressed) captioned "YOU CAN REACH ELEVATED POSITIONS WITH BUNNY HOP, AIR-STRAFING AND CROUCH BOOST MECHANIC!" showing movement over stairs.|Check whether the player uses crouch-jumps or air-strafes cleanly to climb elevated steps/ledges without wasting abilities.
+C2380|clarified|Instructional graphic with keyboard/mouse input overlay (W pressed) captioned "IF YOU PROPERLY POSITION UNDERNEATH AND TIME YOUR SATCHELS WITH RAZE, YOU CAN TRAVEL FARTHER & FASTER!" showing Raze beside a wooden crate preparing a satchel.|Check whether Raze positions underneath/beside the satchel and times the detonation during the swing for full speed.
+B0398|clarified|First-person view in B Main standing inside/beside a pink-and-white Clove smoke with a teammate ahead and an ability cast forward.|Check whether the defender throws the trap past the near corner inside the Clove smoke and considers teleporting into the smoke for a forward angle.
+B0400|unclear|-|-
+B0404|clarified|Tactical map diagram showing a smoke/utility circle placed over mid and white drawn markings indicating a position/path on the right-side (A approach) lane.|Check whether the player places the TP off the barrier to move toward mid/smoke early instead of shuffling passively.
+B0405|clarified|Static view of an archway lane with a circular utility marker placed deep on the ground near the far box corner along the approach.|Check whether the defender places the TP deeper behind the approach box corner so they can contest forward space while keeping a safe exit.
+C2950|unclear|-|-
+D1295|clarified|First-person view at A Door (Lotus) aiming toward the right-side stone doorway with a yellow target/flash marker shown at the doorway opening.|Check whether the player curves the Phoenix flash around the active enemy doorway opening rather than flashing an empty angle.
+C2959|unclear|-|-
+C2960|clarified|First-person view holding tight on the right edge of a doorway directly facing a smoke that blocks the opening without clearing the side corners.|Check whether the player clears the corners beside the doorway and smoke rather than standing still facing the smoke.
+C0122|unclear|-|-
+C0125|clarified|First-person view in A Garden looking at a Sage wall placed across the corridor opening to block vision down the lane.|Check whether Sage places the wall across the corridor opening after taking an early pick or blocking the execute.
+C1034|unclear|-|-
+D1986|unclear|-|-
+D1987|unclear|-|-
+D1991|unclear|-|-
+D1992|unclear|-|-
+D1993|clarified|First-person view on Breeze showing Reyna throwing her purple Leer flash past the right-side corner wall toward the lane where an enemy icon appears on the minimap.|Check whether Reyna steps up and throws the Leer flash toward the wider lane where enemies are spotted on the minimap rather than flashing a close empty corner.
+D1995|clarified|First-person view behind the left A Pyramid on Breeze with the spike planted, healing active, and sightlines opening toward the right side of site and back orange container.|Check whether the clutcher alternates between opposite sides of the pyramid cover after each kill/heal instead of staying pinned on one side.
+D1996|clarified|First-person view looking down A Hall (Breeze) toward the far doorway and stairs/connector angle.|Check whether the player aims the Leer flash high toward the stairs/door fight they want to isolate rather than throwing it blindly.
+D1997|clarified|First-person view at A Metal Doors (Breeze) looking down the open metal doorway corridor with the flank line visible.|Check whether the solo defender pauses at A Metal Doors to play their life for 1-2 seconds after a kill instead of immediately pushing down the open hall.
+D1998|clarified|First-person view in A Hall (Breeze) firing down the corridor while teammates are positioned on site on the minimap.|Check whether the A Hall player times their door push/pinch with the teammates executing on site on the minimap.
+D2000|clarified|First-person view inside the arched B Elbow tunnel (Breeze) looking straight out the far archway toward an enemy silhouette positioned at the exit.|Check whether the player clearing out of B Elbow checks both the nearer edge and the deeper archway opening where the enemy silhouette stands.
+D2002|unclear|-|-
+C1459|unclear|-|-
+C1470|clarified|Paused view on B Site (Ascent) after spike plant showing players positioned on the B stairs, market/window ledge, and lower site.|Check whether the retaking Cypher scouts the stairs, window, and site lanes with camera/cage before crossing and refragging from cover.
+D2018|unclear|-|-
+D2020|clarified|First-person view near Defender Side Spawn corner (Fracture) immediately engaging and killing an enemy Omen walking in the open lane.|Check whether the player shoots immediately on the first peek around the corner instead of stepping back and re-peeking unnecessarily.
+D2022|clarified|First-person view peeking shallowly from A Gate (Fracture) across the dish area toward a red-outlined enemy standing in the far opening.|Check whether the player uses a shallow peek from the A Gate doorframe to minimize exposure time against the pre-aiming enemy across dish.
+D2023|clarified|First-person view at the A Dish wall corner (Fracture) with a red drawn arrow highlighting bullet impacts at the edge of cover.|Check whether the player confirms the enemy position in the open at A Dish and then commits to a wide swing off the corner.
+D2025|unclear|-|-
+D0137|unclear|-|-
+D0140|unclear|-|-
+D0141|clarified|First-person view facing a round smoke blocking the corridor ahead with a red warning circle around it.|Check whether the player throws the pull ability as the smoke begins to fade rather than waiting until the smoke completely clears.
+D0142|unclear|-|-
+D0144|clarified|First-person view labeled "Dopai POV" on B Site showing a glowing purple utility orb positioned close in front of the wall beside the player.|Check whether the player stands back from the wall and curves the flash toward the swing target instead of letting it pop right beside the wall.
+D0145|clarified|First-person view moving directly into a pink-and-white smoke with a teammate silhouette positioned right inside the smoke.|Check whether the player dashes into the teammate smoke for cover rather than entering open space.
+D0147|unclear|-|-
+D0148|unclear|-|-
+D0335|unclear|-|-
+D0334|unclear|-|-
+D0336|unclear|-|-
+D0338|clarified|Clove smoke placement map open over Haven showing A Site, A Short, A Long, and a teammate Killjoy positioned on A Site.|Check whether the controller places a deep A Short smoke on Haven when two attackers are spotted crossing so Killjoy and a second defender can hold short.
+D0344|unclear|-|-
+D0346|unclear|-|-
+D0349|unclear|-|-
+D0350|clarified|Paused first-person view at Mid Tile looking toward the mid doorway with two teammates visible just ahead holding near the corner.|Check whether the trailing player swings immediately off the contact timing of the two teammates near the Mid Tile doorway instead of waiting.
+D0351|unclear|-|-
+D0352|unclear|-|-
+D0353|unclear|-|-
+D0354|unclear|-|-
+D0359|clarified|First-person view at A Main showing a yellow ring drawn on the minimap highlighting the contested area/wall zone and a pink-and-white utility wall/smoke ahead down the lane.|Check whether defenders avoid over-stacking the contested wall zone shown in the minimap ring and instead spread to take space elsewhere.
+D0362|clarified|First-person view on B Site showing teammates spread across the mid/link line on the wall silhouettes behind cover.|Check whether defenders maintain info or passive setups along the mid/link line rather than giving it up completely.
+D0356|unclear|-|-
+C2205|unclear|-|-
+C2214|clarified|Omen smoke placement map open over Ascent displaying all map lanes (A Short/Tree, A Main, Mid, B Main) for monitoring teammate smoke needs.|Check whether Omen checks the smoke map/minimap to drop timely support smokes (including one-ways for short) where teammates need them.
+C2215|clarified|First-person view on A Site (Ascent) looking toward the generator/box area with an Omen smoke placed at the left archway entrance and a teammate positioned on the right.|Check whether Omen waits to coordinate with the teammate on the right using smoke/flash/fake TP toward generator rather than swinging a 50-50 fight alone.
+D1025|clarified|First-person view in Mid Market (Ascent) scoped in with an Operator holding the archway corner, captioned "The Most Movement Speed".|Check whether the player scopes in as they peek (or pre-scopes then double-zooms) with the Operator around narrow archway angles like Mid Market.
+D1026|clarified|First-person view in B Main (Ascent) showing the weak-side defender holding behind the wall corner peering out through the B Main archway.|Check whether the weak-side defender holds safely behind the B Main wall corner until teammates on the strong side get info or make contact.
+D1027|clarified|First-person view inside B Main (Ascent) looking past the shutter wall toward the corner before the main archway peek.|Check whether the player clears the nearer shutter-wall corner inside B Main before taking the main peek out of the archway.
+D1028|clarified|Jett holds an Operator on Ascent A site right beside a smoke covering the choke toward A Main, aiming at an enemy Killjoy glow near the doorway with 4 bullets left in the magazine.|After firing an Operator shot from the Ascent A site angle next to the smoke, check whether the Jett immediately drops a smoke on the choke and crosses back or dashes out instead of holding in place.
+D1029|clarified|ValoPlant strategy board for Ascent Defense shows a red dashed arrow curving from the B/Mid side through defender spawn toward A Heaven/Rafters rather than going to Tree.|Check the minimap rotation route of an Operator defender coming from Mid or B toward A to confirm whether they take the Heaven/Rafters path shown on the diagram instead of Tree.
+D1030|unclear|-|-
+D1035|clarified|Spectator view on Ascent A site shows Jett crouched behind the wooden boxes right next to the green generator box (top gen), with the A Main entrance and minimap visible.|Check whether Jett times her entry dash onto the Ascent A site generator/box area before teammate smoke or drone utility pops.
+C1180|unclear|-|-
+C1186|clarified|Zoomed-in minimap of Ascent A site shows a teal Sage wall sealing the upper entrance and two allied icons positioned on opposite edges of the yellow A site zone with a sightline between them.|Check the minimap during the push to see whether the player repositions across A site to maintain a supporting sightline with the aggressive teammate.
+D1167|unclear|-|-
+D1170|unclear|-|-
+D1180|clarified|Breeze B site during a spike plant with a curved Harbor wall/tunnel ahead, an enemy stepping out of the tunnel edge, and the on-screen movement key overlay lighting up S and D simultaneously during the gunfight.|Check the player's movement input or diagonal drift when peeking around a close wall into a Harbor tunnel to verify they are not holding S and D together.
+C2941|unclear|-|-
+C2583|clarified|Valorant Accessibility settings menu with the Enemy Highlight Color dropdown open and Yellow (Deuteranopia) highlighted.|Check the footage enemy outline color to confirm yellow highlights are enabled for visibility against abilities and dark corners.
+D1515|unclear|-|-
+D1516|unclear|-|-
+D1517|unclear|-|-
+D1519|unclear|-|-
+D0226|clarified|Abyss A Security view shows the player holding a Vandal at an angle slightly wide off the wall corner with the crosshair aimed low toward the doorway where blue enemy utility/movement appears near the ground.|When Neon movement or utility approaches a doorway like Abyss A Security, check whether the crosshair sits wide of the corner and slightly lower toward the slide path.
+D0227|clarified|Abyss B Site behind a wooden cover crate shows a round smoke orb resting beside the left edge of the box/wall directly in front of the player.|Check whether Jett places her smoke directly on or beside the cover edge she is holding on site rather than looking straight down at her feet.
+D0229|clarified|Abyss B Site post-plant holding a Vandal toward the far doorway as a visible bullet tracer streaks past from the right across the player's previous position.|Look for a post-kill tuck followed by a re-swing timed directly to enemy bullet tracers spamming the player's last known position.
+D0233|unclear|-|-
+D0236|clarified|Abyss B Main shows a blue Neon wall slicing vertically across the lane with the player positioned right beside the left edge/gap of the wall.|Check whether the Neon leaves a side gap next to the wall and peeks from that corner edge on timing before tucking back.
+C0569|clarified|Split A Main/Ramps area shows a Jett Cloudburst smoke projectile flying horizontally from right to left across the choke opening toward the corner.|Check the smoke placement angle and timing across the choke on Split A attack to verify it covers the elbow angle while teammates scale forward.
+C0587|clarified|Close-up view of a Sage ice wall blocking a corridor doorway with a narrow vertical headshot angle gap visible directly above the top edge of the wall frame.|When clearing past your own Sage wall, check whether the player pre-aims the headshot level gap right above the top of the wall instead of turning away from it.
+C0591|clarified|ValoPlant strategy board of Split shows a purple Omen Paranoia rectangle projecting up a narrow corridor/choke with a red circle marking the right pocket/corner area at the bottom.|Check where Omen stands to launch Paranoia down the corridor relative to the marked corner pocket and how Jett dashes or peeks afterward.
+C0594|clarified|Paused YouTube VOD on Split B Tower shows a player overlooking B site from the elevated B Tower window opening next to rafters.|Check whether a retaking Jett drops down from Split B Tower into site with dash rather than walking exposed across rafters.
+C0598|unclear|-|-
+C0516|clarified|Haven C Site behind the green site box shows Omen holding an angle next to a purple/pink smoke covering the left entry lane.|Check the player's position relative to the smoke and teammate on site to verify they can swing or refrag within half a second if the teammate dies.
+C0522|unclear|-|-
+C0523|unclear|-|-
+C0534|unclear|-|-
+C0535|clarified|Haven C Site from the CT/spawn side corner shows Omen pulling out his Paranoia orb ready to throw around the wall edge toward site cover.|Check whether the retaking Omen throws Paranoia from CT cover and steps behind the wall to isolate one angle at a time rather than swinging exposed.
+C0537|unclear|-|-
+C3715|unclear|-|-
+D0713|unclear|-|-
+D0714|unclear|-|-
+D0715|unclear|-|-
+D0716|unclear|-|-
+D0722|clarified|Haven C Main shows Yoru pulling out his flash orb tucked behind the corner wall facing toward the C entry lane.|Check whether the defending Yoru plays tucked at the corner wall with a flash ready to punish enemies running down C.
+D0724|unclear|-|-
+D0725|unclear|-|-
+D0728|clarified|Split A Tower shows Yoru launching his Gatecrash TP orb out down the stairs toward A site from cover beside the tower pillar.|Check whether the retaking Yoru sends his TP orb out of Split A Tower down toward site and tracks its travel path before taking it.
+D0730|unclear|-|-
+D0731|clarified|Full-screen minimap of Split shows attacking and defending player icons converging on A site from both A Main/Ramp and the heaven/CT side in a pinch layout.|Check the minimap during the Split A hit to verify Yoru's TP pulls defender attention on one side while the teammate scales in from the opposite angle.
+D1185|unclear|-|-
+D1190|clarified|Close-up view inside/against a large blue-gray smoke sitting directly over the defuse spot while an ally is defusing.|Check whether a Jett smoke is placed directly on top of the spike spot instead of higher as a one-way smoke.
+C2855|clarified|Ascent B Main shows the player actively shooting an enemy Killjoy utility next to the shutter door with the crosshair aimed downward at the gadget.|Watch the player's crosshair immediately after the Killjoy utility breaks to verify it resets back up to where an enemy could peek instead of lingering low.
+C2858|unclear|-|-
+B0116|clarified|Sunset B Main inside Sova's Owl Drone view shows the drone aiming straight toward a Cypher cage/archway while an allied Reyna stands just below near the entrance.|Check on screen whether Sova uses the drone immediately through the cage while keeping pace near teammates rather than stalling far behind.
+B0117|unclear|-|-
+B0118|clarified|Whiteboard diagram over the Sunset B minimap shows white pathing arrows branching out from B Main/ramp into multiple angles on site.|Check where Sova stands near the base of the ramp/main entrance when droning so teammates can trade if an enemy swings into the open.
+B0120|unclear|-|-
+B0121|unclear|-|-
+B0122|clarified|Sunset Mid Courtyard during Buy Phase (0:06) shows Sova inside his Owl Drone HUD with his ultimate bar fully charged at the bottom of the screen.|Check the bottom HUD across rounds to count how long the player sits on a fully charged ultimate without planning or calling a play with it.
+B0126|clarified|Enlarged dark-blue minimap diagram of Sunset B side shows overlapping purple smoke circles on the left side of the map while the Sova icon sits back near bottom/mid.|Check the minimap for smoked teammates whose vision cones vanish, and observe whether the rotating player moves closer with utility ready instead of running away with knife out.
+B0127|unclear|-|-
+C0766|clarified|Split-screen view of Bind A site compares holding the right side of the box/truck cover on the left with ADSing past the crate edge toward the far opening on the right.|Check whether teammates clearing the same area split onto different cover angles like the two shown instead of aiming at the exact same line.
+C0767|clarified|Elevated wooden-floored room looking through a narrow doorway crack with the crosshair held at head height right on the vertical gap edge.|Before an enemy appears on a passive hold with no audio cues, check whether the crosshair sits high at the probable peek edge rather than down at stairs level.
+C0769|clarified|Hallway leading toward stacked boxes and a doorway shows the player hugging the right wall while keeping the crosshair off the wall surface aimed toward the open angle ahead.|While moving forward along a wall to clear a doorway, check that the crosshair stays slightly off the wall edge at the expected enemy position instead of clipping into the wall.
+C0770|clarified|Overhead map slide displays on-screen green text reading Use every cover, Clear angles 1 by 1, Use efficient paths above a lane lined with boxes and pillars.|Check whether the player paths from box to box clearing one angle at a time rather than stepping out exposed to multiple lanes at once.
+C0771|unclear|-|-
+C1782|clarified|Split Omen VOD review shows the player scoped in with an Operator holding mid/vents with the minimap visible in the top-left corner displaying teammate positions.|Check the minimap teammate positions and callouts before scoped deaths to verify whether the player was holding an angle that ignored known enemy presence.
+C1795|unclear|-|-
+C1812|unclear|-|-
+C1818|unclear|-|-
+C1819|unclear|-|-
+C1824|clarified|Split Mid Vent view shows the two vertical yellow zip lines dropping down the shaft with a player silhouette visible beside the vent wall.|When enemies pressure Split vents/zip lines, check whether the defender smokes their back and holds the vertical yellow zip line path rather than peeking blindly from above.
+C1827|clarified|Split Omen VOD review shows Omen holding his Paranoia orb next to the doorway/wall overlooking the corridor with an allied silhouette visible near the site edge on the minimap.|Check the minimap spacing between Omen and teammates on B/mid to verify whether Omen uses Paranoia and repositions to support fights instead of staying isolated.
+C1828|unclear|-|-
+D0790|clarified|Bind A Lobby with text overlay This Guy shows an enemy crouched low in the arched doorway ahead during a gunfight.|Watch whether the peeking player crouches on contact into the doorway angle to drop head height and disrupt the defender's pre-aim.
+D0791|clarified|Side-by-side illustration with a bright green horizontal line drawn at standing head level contrasts a crouching Jett below the line against a standing agent on the line.|In strafe gunfights, check whether the player's head model taps below standing head height between bursts instead of staying stationary or holding crouch.
+D0793|unclear|-|-
+D0794|unclear|-|-
+D2052|unclear|-|-
+D2054|unclear|-|-
+D2055|unclear|-|-
+D2056|clarified|Breeze A Pyramids shows a blue-white Jett Cloudburst smoke covering the left half of the screen with an open gap along its right edge looking toward the palm tree and boxes.|Check whether Jett peeks the open right-hand gap along the outside edge of a non-flush smoke instead of walking straight through the smoke.
+D2057|clarified|Breeze A Site shows the ALLY PLANTING banner as the player faces a Jett smoke intersecting a green Viper Toxic Screen wall right on top of the plant zone.|During the pistol post-plant around the smoke and Viper wall, check whether the player swings with a teammate or utility rather than taking an isolated dry fight.
+D2058|unclear|-|-
+D2060|clarified|Breeze A Pyramids at round start (1:35) shows Jett with her dash bar active right behind the safe pyramid cover on site facing toward A Main.|Check whether the defending Jett activates dash from safe cover only to take info or a fight toward the choke rather than letting it expire unused.
+D2061|unclear|-|-
+D2064|clarified|Full-screen Breeze minimap overlay shows labeled mid callout regions including Mid Doors, Mid Nest, Mid Pillar, and Mid Cannon around the central lane.|Check the sequence in which a player peeks through the labeled Breeze mid angles, verifying they clear both deep and close spots rather than skipping angles.
+D1321|unclear|-|-
+D1322|unclear|-|-
+D1326|clarified|Haven B Site during Buy Phase (0:04) shows Jett standing flush against the doorway barrier wall with an allied silhouette visible on the right side through the wall.|Check Jett's starting distance off the wall and side relative to her Fade teammate so she plays wider instead of hugging the wall barrier.
+C0919|unclear|-|-
+C1410|unclear|-|-
+C1416|unclear|-|-
+C1421|clarified|Ascent B Main near the brick wall shows a large yellow Killjoy Lockdown radius circle covering B site on the minimap while an enemy Killjoy peeks near the doorway.|Check the minimap Lockdown placement circle to confirm it is not positioned where enemies can easily spam or destroy it from high-penetration angles.
+C0599|unclear|-|-
+D1256|clarified|ValoPlant strategy board labeled Lotus shows Jett and enemy icons placed around A Site near the main doorway/drop with a red marker indicating the rotation line.|Check whether Jett places her smoke on the enemy rotation line between A Site and heaven/drop before updrafting over the barrier to secure the weapon or entry.
+D1257|unclear|-|-
+D1258|unclear|-|-
+D1259|unclear|-|-
+D1260|clarified|In-game Lotus B Site view during a live round (1:09) showing the minimap with teammate markers and a smoke at the far side of site as a kill appears in the kill feed|At the moment a fight appears in the kill feed or on the minimap, check whether the player pushes into the smoked or contested area while the teammate is actively fighting rather than waiting until after the fight ends
+C1084|unclear|-|-
+C1085|unclear|-|-
+C1087|clarified|Zoomed-in Haven minimap highlighting A Long and the boxes/corners near A site with agent and Yoru ability icons positioned around A and B|On Haven defense, check the minimap early in the round to verify Yoru has a teleport positioned to rotate or escape away from A Long and a clone icon pre-placed on the default bait spot behind cover
+C1091|clarified|First-person view of Yoru activating his ultimate on A Site behind cover boxes during a post-plant situation with the spike planted and the minimap showing site angles|When Yoru activates his ultimate during a post-plant clutch, check whether he moves from a single-angle corner to a box or cover position with multiple angles and leaves a reset teleport on the spike side
+C1093|clarified|Top-down tactical map diagram showing Haven C and B sites with a Yoru icon in the approach, a Chamber icon defending the choke, and two utility marker icons placed ahead toward the enemy-held area|Check on the minimap whether Yoru places an aggressive teleport marker toward the enemy-held main area and uses utility or clone pressure before swinging out of the choke
+C3544|unclear|-|-
+C0508|unclear|-|-
+D1672|unclear|-|-
+D2011|clarified|In-game Fracture A Drop view looking down toward the ramp and site area with an orange-green smoke visible ahead and the minimap showing team positions|When the team is stalled behind a choke or smoke on Fracture, check whether the player uses their ultimate or splits to take an individual fight toward the open site area instead of stacking together
+D0990|unclear|-|-
+D0991|unclear|-|-
+C2342|clarified|Scoped Operator view from afar holding a tight gap toward Haven mid window, showing the window frame and box below while keeping distance behind the corner wall|When holding an angle near a corner or window, check that the player stands well back from the near wall so the sightline peeks past the edge without hugging cover
+C2344|clarified|In-game Haven site view with text overlay about uncommon off-angle positions players usually do not hold, showing the elevated tarp-covered box and green doorway area|Check on defense whether the player holds unexpected elevated or off-angle positions such as beside or on site boxes rather than standard default corners, with a clear path to retreat
+C2345|unclear|-|-
+C2349|unclear|-|-
+C2355|unclear|-|-
+C2358|unclear|-|-
+C2360|unclear|-|-
+C2710|unclear|-|-
+D1220|clarified|In-game Breeze A Pyramids view during a plant (1:07) with a horizontal bullet tracer crossing the screen while the player's crosshair sits away from the enemy line|When an enemy appears during an engagement, check the frame-to-frame crosshair path for slow dragging across the screen instead of a crisp initial flick toward the target
+D1337|clarified|In-game Fracture A Gate view peeking around orange rock cover with an enemy shot tracer lined up directly down the narrow corridor at head height beside the player's crosshair|During a peek around a tight corner or rock edge, check whether the crosshair stays near head level close to the enemy line while counter-strafing to finish the kill
+C2977|unclear|-|-
+B0289|clarified|Overhead minimap of Bind with green arrows drawn from B and A defender spots showing escape and rotation paths toward spawn and across the map|On defense when teammates are spread thin, check on the minimap whether the anchor defender has a clear unblocked retreat path back toward spawn or CT before taking contact
+B0293|clarified|In-game Bind A Lamps view with the minimap in the top-left showing a drawn green rectangle around the defenders' rotation side and teammate icons split across the map|Compare round-start minimap positions across multiple defense rounds to check whether the team repeatedly defaults to the same split instead of shifting to a 4-1 or heavier stack
+C1317|unclear|-|-
+C1318|clarified|Scoped Operator view on Fracture Reactor A aimed tightly down a narrow doorway corridor framed by metal walls and site cover|Against a tight scoped Operator angle like this, check whether the peeking player swings wide across the gap instead of slow-peeking right against the doorframe
+C1321|clarified|In-game Fracture A Site view late in the round (0:23) looking toward the green site boxes with orange paint utility residue on the ground denying the box angle|In a low-time clutch, check whether the player uses utility to block or pressure one box angle before committing to the other side or faking the spike plant
+C1330|unclear|-|-
+C2919|unclear|-|-
+D1433|unclear|-|-
+D1440|unclear|-|-
+D0594|unclear|-|-
+C2040|clarified|In-game Bind B Site view facing the Hookah window with a smoke placed inside Hookah and a teammate silhouette on the left while the player holds the angle with a rifle|When contesting Hookah on Bind as Jett, check whether dash is pre-activated before first contact and whether the player dashes sideways to change angle after the first shot or kill
+C2041|clarified|In-game view beside an orange wall corner showing an enemy Harbor facing sideways toward another direction in the open street while a teammate dies in the kill feed|Check whether the player swings from cover onto the enemy while the enemy's back or side is turned toward fighting teammates rather than peeking while the enemy is watching the player's angle
+C1504|unclear|-|-
+C1505|unclear|-|-
+C1507|unclear|-|-
+C1514|clarified|In-game Split Defender Side Spawn view looking down the narrow lane toward the corner exit with a rifle (0:49) so only one main angle is exposed ahead|In a 1v1 defense clutch, check whether the player positions near a corner like this to isolate one lane at a time instead of standing exposed to multiple angles simultaneously
+C2249|unclear|-|-
+C3312|unclear|-|-
+C3313|unclear|-|-
+C3315|clarified|Custom server view on Split B Site facing into the B Main corridor at head height with no bots or enemies, illustrating the empty-map angle-clearing practice setup|During angle-clearing practice, check whether the player maintains horizontal head-height crosshair placement while stepping past each doorway edge and corner
+C2516|unclear|-|-
+C2518|unclear|-|-
+C2522|clarified|First-person Omen view behind a covered box on site looking toward a purple smoke positioned in the side lane corner gap next to the building wall|Check whether the Omen places an aggressive forward smoke covering the gap or box angle rather than a passive default smoke, creating space to teleport into or swing out of
+C2523|unclear|-|-
+D1022|unclear|-|-
+D1970|clarified|In-game Pearl B Screen view (1:38) with an orange rectangle highlighting the area near the pillar corner where enemies peek or break utility|When Chamber has a trip placed near a choke or doorway, check whether he holds the highlighted peek angle ready to punish the enemy who swings out to shoot the trip
+D1972|clarified|In-game Pearl B Site view (1:21) showing a Jett smoke covering the corner pillar with a teammate silhouette inside it while Chamber holds his rifle aimed at the smoke edge|After a teammate dashes away into a smoke or after getting kills on an anti-flash setup, check whether the player holds patiently until the smoke fades instead of greedily swinging out
+D1490|clarified|In-game Lotus A Root view (1:30) right after round start showing Jett holding a Sheriff at the corner facing an enemy smoke in the choke ahead|Check Jett's position and dash activation in the first seconds of offense rounds to verify she takes space toward the choke instead of hanging back behind teammates
+D1492|clarified|In-game Lotus A Main view (1:24) highlighting the stacked wooden cover boxes on the right side with a teammate silhouette positioned behind them|On defense pistol rounds or against incoming flashes, check whether Jett anchors behind solid un-wallbangable box cover and waits out the flash before using dash to swing
+D1924|unclear|-|-
+D1925|clarified|In-game Haven C Long view (1:40) showing the player standing very close to the flat corner wall right at the angle edge|Check whether the player hugs the near wall like this before peeking (exposing shoulder and gun barrel first) rather than backing up or swinging wide
+D1927|clarified|In-game Haven C Long view (1:40) showing the player positioned farther back from the corner wall with open space behind and a wider direct sightline toward the lane|When peeking down a lane against an SMG or tight holder, check whether the player steps back from the wall to peek halfway at distance instead of hugging the corner
+C0902|unclear|-|-
+C0904|unclear|-|-
+C0907|unclear|-|-
+D1061|unclear|-|-
+D1062|unclear|-|-
+D1233|clarified|In-game Haven Garage doorway view with a red curved arrow drawn on the ground curving left from the corridor around the doorframe toward the angle|Check whether the player hugs cover while approaching the doorway and peeks around the corner in small staged steps along the arrow path instead of walking straight out into the open
+D1235|unclear|-|-
+D1237|unclear|-|-
+D1238|clarified|In-game view tucked deep into the back corner beside the white covered box facing across the site toward the crates and lane|Check on defense whether the player commits to this deep corner spot with no rotate path when enemies can rush in, instead of playing a position with a retreat or fall-back angle
+C2440|unclear|-|-
+C2447|unclear|-|-
+C2448|clarified|In-game Haven Garage view showing the player holding an off angle tucked beside the wooden wall pillar directly facing the closed double doors|Check whether the defender stands in this exposed off angle facing the double doors where multiple enemies can push and trade together instead of playing safer cover or using utility
+D1626|clarified|Top-down tactical diagram of Haven showing the mid garage and site entrances marked with red lines and a yellow-highlighted area at the bottom approach|Check on the minimap whether the initiator uses a flash or recon utility before walking past the highlighted choke points against an aggressive duelist
+D1627|clarified|In-game Haven view of Skye equipping her green Guiding Light flash inside a doorway corridor with a yellow mark on the minimap highlighting the short site area|On Haven short pushes, check whether Skye opens with Trailblazer to clear and bite the choke area highlighted on the minimap rather than spending her flash first
+D1631|unclear|-|-
+D1634|clarified|In-game Haven A Site view showing Skye standing in the open next to the crate facing the site approach with a rifle out and no cover between her and the choke|Check whether the initiator holds behind solid box or wall cover with her flash ready when enemies push onto site rather than standing exposed in the open lane
+C0831|unclear|-|-
+C0836|unclear|-|-
+C0839|unclear|-|-
+C0840|unclear|-|-
+C3638|unclear|-|-
+C3642|unclear|-|-
+C3644|unclear|-|-
+C3647|clarified|Scoped Operator view in The Range aimed through an arched doorway with overlay text about keeping the scope closer when enemies shift around corners and the crosshair set close to the inner corner edge|Compare where the sniper places the vertical crosshair line relative to the wall edge against fast rushes (slightly farther off the wall) versus slow shift-peeks (closer to the edge)
+C3137|unclear|-|-
+C3147|clarified|In-game Split B Garage view (1:20) showing a Raze grenade sitting directly on the ground in the open lane just before the wooden site box|Check whether the Raze grenade lands directly on the floor at the target choke or box spot shown so enemies are forced off the angle rather than bouncing past it
+C3152|unclear|-|-
+C3158|unclear|-|-
+C3163|clarified|Defender on Split B Rafters aims an Operator directly at an enemy Omen's red teleport marker materializing on the site below.|When an enemy Omen teleports below Split B Rafters, check that the defender destroys the teleport marker first and then shifts the crosshair off it toward the incoming push lane.
+D0523|clarified|Player in Lotus B Pillars holds a Vandal down the lane toward the archway as an enemy is visible at the corner and the player takes damage mid-peek.|At Lotus B Pillars looking down the lane, check whether the player holds the angle cleanly or swings at the same instant the enemy peeks and takes first damage.
+B0210|unclear|-|-
+B0211|unclear|-|-
+B0215|unclear|-|-
+B0216|unclear|-|-
+B0220|unclear|-|-
+B0223|clarified|Top-down blueprint diagram of Haven has a white oval drawn across the Garage door doorway choke and an arrow leading toward B site.|On Haven defense, check whether the controller places a single smoke directly on the Garage door choke shown in the diagram rather than using multiple smokes there.
+C1735|unclear|-|-
+C1737|clarified|Zoomed-in Sunset minimap highlights A site with one defender isolated on A while three teammates are positioned toward mid and B side.|On Sunset when holding a numbers advantage against an eco or half-buy, check the minimap for a lone defender staying on A site where elbow and short converge instead of grouping with teammates for a retake.
+C1744|clarified|Sunset A elbow and A main show the player facing an enemy firing from the corner near a green Viper wall cutting off the site.|After being revealed in Sunset A elbow, check whether the player stays peeking the corner against the enemy instead of backing off toward site behind cover or team utility.
+C1746|unclear|-|-
+C1749|unclear|-|-
+C1752|unclear|-|-
+D1213|unclear|-|-
+D1210|unclear|-|-
+C2237|clarified|Player in Lotus A Main holds a Vandal crosshair at head level down the lane while a teammate's utility moves toward the corner ahead.|On Lotus A Main approach, check whether the player keeps the crosshair at head height on the upcoming corner angle while following clearing utility.
+C2238|unclear|-|-
+C2240|unclear|-|-
+C2241|clarified|Player holds a Ghost pushed forward onto the right side of Haven A site past the site boxes while the ALLY PLANTING banner is active and teammates are behind.|On a Haven pistol round with a Ghost while an ally is planting, check whether the player overextends deep past the site boxes alone instead of holding with the planting teammates.
+C2242|clarified|Zoomed-in Split minimap shows the spike carrier and a teammate grouped near A Ramps and A Main while another player icon is positioned separately toward mid.|On Split, check the minimap for the spike carrier staying grouped with teammates near the spike when an enemy pushes behind instead of separating solo toward mid or sewers.
+C2324|unclear|-|-
+C2326|unclear|-|-
+C2332|unclear|-|-
+C2338|unclear|-|-
+C2339|unclear|-|-
+B0035|unclear|-|-
+B0037|unclear|-|-
+B0040|clarified|Paused Sunset attack frame shows teammates staged together behind the choke corridor before entering the site ahead, looking toward the first exposed angle.|When Omen supports an entry teammate stepping out of the Sunset choke corridor, check that Omen throws Paranoia toward the first angle before dropping the second smoke so the entry can clear into site safely.
+B0042|unclear|-|-
+B0046|unclear|-|-
+C0235|clarified|Player in A Tower holds a Vandal toward the doorway opening with the subtitle indicating they may fake having left Tower.|After using a teleport away from A Tower, check whether the player stays near the Tower or vents drop spot to punish an enemy dropping in rather than leaving the area immediately.
+C0238|clarified|Chamber Trademark trip sits on the floor directly inside the doorway opening at the entrance to Split Sewers (labeled on the left wall) while the player holds a pistol.|On a Split attack execute with Chamber, check that the Trademark trip is placed across the Sewers doorway choke to catch flanks and lurks.
+C0246|clarified|Top-down diagram of C site shows an Omen icon and a yellow double-headed arrow pointing between the left cover pocket and the adjacent C site edge.|When Omen plays a disadvantaged fight on C site, check whether the player uses shrouded-step fakes or repositions between the left cover pocket and the site edge shown by the arrow to force isolated 1v1s.
+C0251|unclear|-|-
+C0252|clarified|Defender on Ascent stands near the low ledge facing straight into the arched A Main entrance doorway with a subtitle referencing rounds when you cannot stop enemy executes.|Against big enemy execute ultimates, check whether Chamber plays an aggressive off-angle facing the A Main entrance doorway with a teleport ready to escape after one kill instead of anchoring passively deep on site.
+C0253|unclear|-|-
+D1962|clarified|Chamber on Icebox B Yellow faces down the lane toward the crane and green containers with a teammate visible ahead along the white container box.|On Icebox B site around Yellow, check whether Chamber pushes forward up the lane with the teammate visible ahead instead of teleporting backward when the push begins.
+D1968|clarified|Chamber on Icebox B Yellow scopes in with his ultimate Operator holding the lane past the green KNG box, while the minimap circles the forward position near the mid and B connector area.|With Chamber's Operator on Icebox B Yellow, check whether the player moves up past Yellow to hold the forward lane circled on the minimap alongside pushing teammates instead of staying passive behind cover.
+D1899|unclear|-|-
+D1950|clarified|Sova in Icebox Attacker Side Spawn during buy phase aims his Recon Bolt bow upward in preparation for an instant starting dart.|When Sova prepares an instant deep dart in Icebox Attacker Spawn during buy phase, check whether teammates are staged to rush off it and the play is called before the barrier drops.
+C1356|clarified|Chamber's Trademark trip sits on the ground directly in the center of Haven C Lobby entrance during buy phase with the recall prompt visible.|On Haven C side, check whether Chamber's Trademark trip is placed where it remains active and hard to smoke or walk past while the player supports back site or post-plant.
+C1361|clarified|Top-down tactical diagram of Lotus shows four agent icons grouped near A site, one icon near C side, and three yellow warning markers around the B-to-C and rotating-door lanes.|On Lotus, check whether the player tracks start-of-round audio cues around the rotating-door lanes marked on the diagram to deduce where enemies are absent or pushing.
+D0109|unclear|-|-
+D0111|unclear|-|-
+D1600|unclear|-|-
+C2832|clarified|Defender inside Ascent A Tree looks directly at the arched doorway leading out toward A site with the open garden escape adjacent.|When holding Ascent A Tree or A Short, check whether the defender keeps the garden and doorway escape route open rather than getting trapped in the corner when flashed.
+C2839|unclear|-|-
+C2840|clarified|Defender on Ascent A Site stands next to the Generator corner facing the predictable angle toward A Main during buy phase.|On Ascent A Site, check whether the defender avoids holding statically from the common A Main-facing corner and instead jiggle peeks, smokes, and repositions toward Generator or rafters.
+C2841|clarified|Defender on Ascent A Site stands next to the long blue box looking directly toward the back archway and the closed corner behind site and under rafters.|After getting pushed on Ascent A Site, check whether the defender retreats out of the dead-end spots behind the site box or under rafters instead of getting pinned there.
+C0814|unclear|-|-
+C0815|clarified|Player in Bind Showers stands next to the horizontal tiled wall peeking out the doorway corner with a green target silhouette ahead and crosshair aligned with the wall tile lines.|When peeking out of Bind Showers, check whether the player pre-aligns the crosshair with the horizontal wall tile line or object height before clearing the doorway corner.
+D0469|clarified|Player at Breeze A Pyramids moves with knife out toward the orange box and spawn side after two kills, while the minimap circles the A spawn connector area in yellow.|On Breeze A site after winning the initial kills, check whether the player pulls a gun and shift-walks rather than sprinting with a knife out into the circled A spawn connector area.
+D0471|unclear|-|-
+D0472|clarified|Clove on Breeze B Site hugs the stone site wall with a Vandal displaying 0 bullets left in the magazine (0/50).|When fighting around smoke on Breeze B Site before scaling back site, check whether the magazine count hits zero and forces a reload before clearing the site.
+D0474|unclear|-|-
+D0475|clarified|Clove and Viper push onto Breeze A Site past the green Viper wall toward the pyramids after an opening kill, with teammates bunched at the A entry.|After an opening kill on Breeze A Site, check whether attackers push through the Viper wall into the open pyramid and site space needed for the plant rather than stalling behind the choke.
+D0478|clarified|Clove in Breeze A Lobby approaches the Shop doorway behind a teammate outlined at the entrance with the minimap showing teammates grouped inside A Lobby and Shop.|On Breeze A Lobby when a drone or teammate clears the close Shop doorway ahead, check whether the player skips re-checking that cleared corner and pre-aims the next uncleared angle.
+D0479|clarified|Clove walks alone up the stairs inside Breeze B Window with a knife out while the minimap shows the rest of the team positioned separately away from Window.|On Breeze, check whether a player pushes alone into B Window (as shown by the callout and minimap) instead of escorting the bomb carrier with teammates.
+D0480|unclear|-|-
+D2030|unclear|-|-
+D2034|unclear|-|-
+D2035|clarified|Jett tucks inside the narrow corner lane on Haven A Site with the dash timer bar (PRESS AGAIN TO DASH) active, facing out toward a smoke blocking the site entrance ahead.|On Haven A Site with Jett's dash active after an early kill, check whether she holds the tucked corner and uses the dash to disengage instead of re-peeking dry.
+D0273|unclear|-|-
+D0274|clarified|Jett moves down the Haven A Short corridor under the string lights with dash active, crosshair held tightly toward the arched exit doorway where an outside angle could expose her.|When pushing down Haven A Short toward the arched doorway, check whether the player shift-walks to stay silent, uses recon info before clearing, and peeks tightly along the doorframe instead of swinging wide into outside angles.
+D0275|unclear|-|-
+D0276|unclear|-|-
+D0277|clarified|Defender with a Sheriff at the start of a round on Summit stands at the corner wall inside A Link near the open lane intersection before attackers split.|When attackers split two lanes on Summit (such as A Link and A Main), check whether the defender commits to fighting one lane with teammates instead of exposing themselves to both angles simultaneously.
+D0279|unclear|-|-
+D0281|clarified|Reyna mid-duel on Summit inside the lane past the green boxes has 21 rounds left in the Vandal and decay/ability effects on screen while aiming through the archway at an enemy ahead.|During close-to-mid range duels through doorways like this Summit lane, check whether the player micro-adjusts and commits to a roughly 4-bullet spray instead of needlessly burst-strafing.
+D0282|clarified|Reyna on Summit holds close against the right wall corner edge aiming tightly down the doorway opening while a Reyna blind sits low on the floor to the left.|When holding a doorway corner on Summit, check whether the player hugs a tight pixel angle that lets wide-swingers pass the crosshair instead of adjusting to a slightly wider off-angle.
+D0283|clarified|Reyna in a post-plant hold on Summit tucks behind the corner opposite the green boxes with Empress active, facing the arched doorway with a bullet impact mark on the adjacent wall.|During a post-plant hold on Summit near the archway and green boxes, check whether the player backs up and shifts angles repeatedly as smokes fade instead of staying in one pre-fireable spot.
+D0285|clarified|Reyna on Summit B Site pauses on the entry side of the site behind cover with utility active on the ground left and right, holding her crosshair toward the elevated site doorway ahead.|On a Summit B Site rush, check whether follow-up players pause behind entry utility to hold angles and wait for the entry to make space and gather info before accelerating onto site.
+D0635|clarified|First-person view in Mid Courtyard (Ascent minimap) holding a Sheriff; a green enemy silhouette sits behind the right-side wall while the player's green crosshair is placed out in the open lane to the left of the wall corner rather than into the wall.|Check that as the player steps out toward a corner with a known/expected enemy side, the crosshair stays off the wall face in the open gap rather than drifting into the wall texture.
+D0638|clarified|First-person view in Mid Courtyard (Ascent minimap) holding a Sheriff next to the curved left wall, aligned toward the narrow slice past the wooden crate corner on the right rather than swung wide into the lane.|Check whether the player pauses and exposes only a tight slice past the wall or crate edge when clearing space with time advantage, instead of wide-swinging into the open lane.
+C2274|unclear|-|-
+C2277|unclear|-|-
+C2279|clarified|Omen Dark Cover placement UI on B Site (Fracture minimap) showing the glowing blue smoke targeting orb positioned elevated against the site area rather than flat on the ground.|Check on the minimap and in-game view whether the Omen places the smoke orb at an elevated ledge/height to form a one-way gap and waits behind it before stepping out.
+B0297|unclear|-|-
+B0301|clarified|Full-screen tactical minimap of Breeze with Viper's green poison orb icon placed on the left entrance near A lobby and a green Toxic Screen wall line drawn horizontally across B site past the right edge.|Compare the minimap Viper orb circle and Toxic Screen wall line positions to verify the orb lands deeper toward the enemy lobby entrance instead of close to the defender side.
+B0302|clarified|In-game view labeled "Viper breeze 4/10 Mid Top" (Breeze minimap) showing Viper aiming Snake Bite (molly) high above the stone brick wall beside a tan box toward the pillar/site area.|Check whether the Viper sets up and arcs a retake Snake Bite over cover toward the pillar side to flush defenders out rather than holding it unused.
+B0308|unclear|-|-
+B0309|clarified|In-game view on Breeze B Site (HUD and minimap) in buy phase (0:07); the green Viper Toxic Screen wall line is visible on the minimap angled along the right entrance of B Site while the player holds the left wall with a Phantom.|Check the green wall line on the minimap during buy phase to confirm it shifts far enough left to seal off the angled opening instead of leaving a gap.
+B0311|unclear|-|-
+D1296|clarified|Raze POV on B Site carrying the spike (spike icon on right) with a Classic, looking straight through an open stone archway where an enemy is visible while the top-right kill feed shows multiple recent eliminations and the signature ability charged banner appears.|Check whether the player moves directly through an open site archway with the spike after kill-feed eliminations open the site, instead of hesitating or missing the opening.
+D1297|clarified|Raze moving onto A Site during a retake with the "ALLY DEFUSING" banner visible and a Blast Pack satchel detonation/spark effect appearing near the left wall corner ahead.|Check during retakes whether the Raze uses a Blast Pack/double satchel entry into an off-angle near the wall corner while the defuse is active.
+C3109|unclear|-|-
+C3112|unclear|-|-
+C3118|clarified|Close-up first-person view on Bind A Site (HUD and minimap) next to a tall green radianite box, showing the distinct angled green panels and flat metal/wood faces of the box up close.|Check which face/panel of a site box the player attempts to shoot through and whether it matches a penetrable side rather than wasting bullets on a solid face.
+C3119|unclear|-|-
+C2015|unclear|-|-
