@@ -1,6 +1,6 @@
 # bonkar · Videos tab
 
-**Research only.** 26 unique uploads, 26 caption files, 0 missing, 3,861 saved segments and 425 unverified windows. Rule extraction done for every upload with captions: see rules.jsonl. Statuses in coverage.csv are reviewed or reviewed_no_coaching.
+**Inventory, captions and extracted rules.** 26 unique uploads, 26 caption files, 0 missing, 3,861 saved segments and 425 unverified windows. Rule extraction done for every upload with captions: see rules.jsonl. Statuses in coverage.csv are reviewed or reviewed_no_coaching.
 
 - [UCqMnR2hKOyWHp-YCiHD4fPA / videos](https://www.youtube.com/channel/UCqMnR2hKOyWHp-YCiHD4fPA/videos) · 26
 

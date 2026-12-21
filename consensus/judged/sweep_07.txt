@@ -1,0 +1,84 @@
+GROUP|S07|W1233|W2375,C3395|Watch back your own VODs and replays instead of trusting memory; others add pros and guides, phone camera if PC cannot record.
+GROUP|S07|C1581|C1110|Work on a set of skill pillars and find the missing ones; nine skill sets versus seven pillars.
+GROUP|S07|W1541|C0972,D0564|Find recurring mistakes and bad habits and apply a specific fix; others give a keybind example and say to fix the weakest area first.
+GROUP|S07|W2715|W2820,W2441|Watch strong players and take notes on their repeatable plays and playbook, then copy them; examples differ.
+GROUP|S07|W3132|W3110|Make fast greedy assumptions about the enemy from what you have seen and act on them.
+GROUP|S07|W491|C2439|Infer enemy plan from composition, economy and earlier rounds; charlatan adds ultimate status and utility as indicators.
+GROUP|S07|W3095|C1750|Pay attention to how fast the enemy rotates mid-round.
+GROUP|S07|W960|W653,W1869,W668,W1567,D0989,W961|Play central and rotate fast on noise or contact, ideally with knife out; some add map specifics.
+GROUP|S07|D1312|W2417,W3204,D1276|Rotate immediately with knife out once you have info; do not hesitate.
+GROUP|S07|D1466|D1742,W3220|Commit to your rotation or plan and do not swing back and forth.
+GROUP|S07|D0678|D0679,D0719|After rotating or over-rotating, do a mid-round reclear or push for info instead of rotating back.
+GROUP|S07|D0830|W2295,D1354,C3646|Reposition after each Operator shot or pick rather than holding the same angle; C3646 is general repositioning each round.
+GROUP|S07|C2850|C2982,C2680|Do not flank; take the shortest fastest route together with teammates.
+GROUP|S07|C3205|D1844,W1855,C3031|Retake or rotate together with teammates and do not enter alone or split.
+GROUP|S07|C2713|C0387,C2052,W3357|Stay close to teammates so you can refrag and trade each other.
+GROUP|S07|C0535|C0147,C2045,W1842,W3273|Approach the retake or route so you fight one angle at a time, not many angles at once.
+GROUP|S07|C0217|W2549|Drop in silently holding shift and clear the drop angle before fighting.
+GROUP|S07|W2036|W2310|Do not jump or peek out of the smoke into the whole enemy team during a retake; play with the team.
+GROUP|S07|W978|B0460,D1412|Tap or fake the defuse (or smoke and tap) to bait the attacker out and kill them.
+GROUP|S07|W934|W1269|Push through the enemy smoke with confidence using flash or teleport; identical advice.
+GROUP|S07|C1157|D1409|Do not leave a gap in your smoke; a gap smoke is bad.
+GROUP|S07|W1823|D0150|Throw your smoke close enough to play inside or around it.
+GROUP|S07|W2520|W357,B0018|Throw the smoke deeper into the enemy side or site rather than close to the choke.
+GROUP|S07|D1519|W3338,W3140|Do not throw smokes without a reason because it tells the enemy you leave or invites a rotation.
+GROUP|S07|W3138|W3139|Do not smoke off main at round start out of fear; let them push you.
+GROUP|S07|D1941|W126|Save a smoke or charge for the retake.
+GROUP|S07|C1453|W757|After smoking or before crossing, wait a few seconds so the enemy wastes bullets.
+GROUP|S07|W781|W3340|Make sure the smoke is fully down before anyone swings or peeks.
+GROUP|S07|D0887|C2201|One-way smoke technique: drag it to the floor and throw close so it deploys quickly.
+GROUP|S07|W2114|C0020|Hold the edge or side of the smoke, not the middle.
+GROUP|S07|C2597|C0609,C1265|Keep equip spike on a different key from plant or defuse or use.
+GROUP|S07|C1255|C2503,C2495|Disable mouse acceleration and pointer precision, keep raw input buffer on, invert off, and scope multipliers at one.
+GROUP|S07|C0619|C3599,C3526|Stick with one sensitivity and settings and do not change them often.
+GROUP|S07|C3594|C2496,C3723|Convert sensitivity from another game with a calculator or equation instead of copying; numbers differ.
+GROUP|S07|C2499|C0622|If you need several mouse lifts for a turn, raise sensitivity.
+GROUP|S07|C1046|C0601|Native versus stretched or lower resolution tradeoffs; identical advice.
+GROUP|S07|D1588|W927|Keep the minimap rotating or centered on the player.
+GROUP|S07|C1270|C3504|Turn off stat and performance overlays except FPS or shooting error.
+GROUP|S07|C2589|C3731|Keep keybinds reachable with the left hand around WASD.
+GROUP|S07|C0605|C2585,C2587|Always show inventory and enable bullet tracers; C0605 also says corpses off.
+GROUP|S07|W3052|W3050|Hold or control the space you have and do not walk forward to take more.
+GROUP|S07|C3298|C2259|Use a 144 Hz monitor, 150 plus FPS and a good mouse.
+CONFLICT|S07|C2596,C1261,C3730|Jump on mouse wheel down versus wheel up.
+CONFLICT|S07|C0605,C2586|Show corpses off versus corpses on.
+CONFLICT|S07|C3735,C1269,C0602|Remove FPS limiter versus cap at 20 above refresh versus cap at refresh rate.
+CONFLICT|S07|W989,C2496|eDPI up to about 300 versus 200 to 640 range.
+CONFLICT|S07|C3734,W1941|Stay on native resolution versus stretched is fine.
+CONFLICT|S07|W2114,W1825|Hold the smoke edge versus avoid center and edges because they are sprayed.
+CONFLICT|S07|B0062,D1409|Use a gap smoke versus do not rely on a gap smoke.
+CONFLICT|S07|W2008,W3362|Do not rotate on a hunch versus rotate if not seen in five seconds.
+CONFLICT|S07|W942,C2038|Ignore the anchor and rotate fast versus anchor the other site.
+CONFLICT|S07|C2982,W1914,W836|Do not flank in solo queue versus flank to pressure.
+CONFLICT|S07|W2790,W1842|Take the shorter route versus the safer route even if longer.
+CONFLICT|S07|W3273,C3205|Retake by flanking versus do not split the retake.
+CONFLICT|S07|W598,D0693|Normal deathmatch only versus team deathmatch allowed.
+CONFLICT|S07|C2661,D1602|Treat deathmatch like a real round versus deathmatch is only a warm-up.
+GROUP|S07|W2647|W823,W2066,W2112,W2147,W1853,W2195,W984|Position off the teammate's angle and swing off their contact instead of peeking first.
+GROUP|S07|W1840|C0897,D0181,C1568,W1153,D0152,W3369|Let the teammate fight first, then take the second fight and trade or refrag immediately.
+GROUP|S07|B0110|W1145,W1062,W1314,W1126,C1558,D1710,W2818|Stay very close to your teammate so you can trade; W1062 gives about one to one and a half meters.
+GROUP|S07|C2936|C3070,C3155,C2901,C3091,C3269,C2897,C1840|Never split from allies; stay with at least one teammate so the enemy cannot pick you apart in duels.
+GROUP|S07|C2978|C3210,C0403,W798,W1014,C0106|Do not fight or push alone; play with a teammate.
+GROUP|S07|W871|W865,C2288,C1564,C2325,W2964,C1832,D1280|Follow and support the most aggressive teammate and go in with them.
+GROUP|S07|W2891|D1620,W2649,W1966,W437,W1799|Do not stand and watch a teammate die; swing with them and trade.
+GROUP|S07|W665|W649,W3293,W3177,W1320,W674|Follow the first player out or entering the fight closely and trade them.
+GROUP|S07|W663|W1945|Run toward the fight and trade accepting damage instead of backing off.
+GROUP|S07|C0550|W2100,W2875|Avoid 50/50 and dry fights; get teammates, utility or a trade first.
+GROUP|S07|C0516|C1857,C1489|Check whether a teammate can die without you being able to refrag, and position or hold an angle accordingly.
+GROUP|S07|W2778|W2833,C3047,W3377|Confirm the teammate can actually trade or follow you before going first.
+GROUP|S07|C1133|C1942,C0435,C0401,C2678,C0436,C1187|Play on refrag potential; stay where you can refrag teammates.
+GROUP|S07|C2280|C1960,C1680,C1377,W3230|Prioritize supporting the fights your teammates take.
+GROUP|S07|C2218|W2889|Use flashes to help a teammate in a gunfight and then swing together.
+GROUP|S07|C0551|C2354,C2767,W2817,W201,W1456|Double peek or swing together from different angles so a trade is available.
+GROUP|S07|W969|W3209|Wait in the smoke, swing after the teammate takes contact and bait the enemy; identical advice.
+GROUP|S07|D1533|W1425|Hold a corner as bait while the teammate takes contact, then punish the clearing enemy.
+GROUP|S07|C2974|C2999|Stop baiting teammates; commit to aggressive entries together.
+GROUP|S07|C1978|C3069,C2085|Play together patiently and close the round on retake potential instead of hunting alone.
+GROUP|S07|C2872|C2742,C1716|Stay with and support the spike carrier or the group in most danger.
+GROUP|S07|W651|W3365,W052|Look at the minimap while trading and pre-aim the revealed enemy.
+GROUP|S07|W675|W867|Position so your ally and the enemy are both visible on screen.
+GROUP|S07|D1863|D0267,C3272|Stay grouped with the team and play together instead of spreading out.
+CONFLICT|S07|C3276,W984,C2974|Be the bait while the ally refrags versus be the trader not the bait versus stop baiting teammates.
+CONFLICT|S07|W2996,W1605|Do not put the 1 HP player in front versus let the lowest-health players take first contact.
+CONFLICT|S07|W2180,W2926|Keep pushing after your kill versus do not swing after the kill until a teammate helps.
+CONFLICT|S07|C2014,C0233|Value your own life over teammates versus fine to die in a refrag if teammates get the kill.

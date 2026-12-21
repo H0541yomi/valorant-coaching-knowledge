@@ -1,0 +1,87 @@
+GROUP|S02|D1449|B0351,B0372,C3450,D0070,B0448|Change defensive position or starting spot every round so the enemy cannot predict you; others add reads-based or path variants.
+GROUP|S02|D0751|D0402|Same 80/20 rule: fast rotate about 80 percent, extreme position about 20 percent.
+GROUP|S02|C1900|C1868|Stop caring about map control, play together and fight on refrag potential.
+GROUP|S02|C1041|C0274,C1097,C1503,C1984,C3168|Use safe angles, utility and stalling to avoid forced 50/50 fights and wait for teammates to retake.
+GROUP|S02|B0220|D1151,D0071|Prefer off angles over common angles on defense; D0071 adds flashing or breaking the angle with a teammate.
+GROUP|S02|W641|W1844,D1148|After a kill reposition to a different off angle instead of staying; D1148 allows tucking with a flash instead.
+GROUP|S02|C3273|C3270|Check the corners and sides behind you where you can be killed from before committing.
+GROUP|S02|D0043|D0002|Re-clear or walk up after leaving a site to make sure no enemy is re-hitting or lurking there.
+GROUP|S02|C2801|C2776,C2818|Shorty and Classic first-round defense strategy in a narrow choke; others add site and money details.
+GROUP|S02|C2807|C3039,C3640,W2011|Do not buy the Operator on attack without a specific read; it fits defense.
+GROUP|S02|W3122|W1303,B0114,C0759|Buy heavy armor against weak enemy guns or anti-eco rounds; W3122 adds light armor against full buys.
+GROUP|S02|B0245|W1571|Keep light armor unless you are rich enough to upgrade; thresholds differ.
+GROUP|S02|C1977|W1965,C1785,C2166,C1116|Prefer the Stinger over the Spectre as the cheaper anti-eco or bonus weapon.
+GROUP|S02|W593|C2848|Prefer Sheriff or Judge with light armor over Ghost with heavy armor on cheap rounds.
+GROUP|S02|C0502|C0761,C0758,C0501|Prefer the Bandit over the Sheriff to save credits; use it at 0 to 30 meters.
+GROUP|S02|C0764|C0503|Pair the Bandit as the secondary with Judge or sniper instead of a Sheriff.
+GROUP|S02|C3284|C3410,C2703,C2676,C3714|Pick Vandal for long range and Phantom for close range based on position and map distance.
+GROUP|S02|C3281|C3357|Default to the Phantom about 80 percent of the time; C3357 lists when to use the Vandal.
+GROUP|S02|C1995|C1991,C1958|Keep the Shorty as your secondary weapon whenever you can afford it.
+GROUP|S02|C1649|D1675,C2116|Judge is a very strong defense and half-buy weapon.
+GROUP|S02|C0760|C2924|Bucky or Shorty on defense as an eco weapon, not on attack.
+GROUP|S02|C1643|C0526|Avoid the Outlaw except on long-range maps like Breeze.
+GROUP|S02|W846|C3166,C3577,C0211|Save the weapon instead of dying with it or taking low-odds clutches.
+GROUP|S02|W1851|C3590,D0129|Check the enemy credits on the scoreboard or buy screen to predict their buy and plan yours.
+GROUP|S02|W2886|C3578,C3393,W180|Check and coordinate the team economy before buying.
+GROUP|S02|C3698|C3576|Know the loss bonus and kill credit numbers to decide save, force or full buy.
+GROUP|S02|W1332|W3266|Pick up dropped Phantom or Vandal instead of staying on a weaker gun.
+GROUP|S02|W2149|W1234|Pick up or take the dropped gun to deny it to the enemy.
+GROUP|S02|C2270|C2298,C1877,C1404,C0533,C3135|On eco rounds aim to damage enemy economy and trade for kills; winning the round is a bonus.
+GROUP|S02|C0788|C1088|Play kamikaze with a low-buy weapon to trade yourself for kills.
+GROUP|S02|C3156|C3092,C3186|Let allies take the fight and bait to protect your own expensive loadout.
+GROUP|S02|W2885|C1551,C1189|Treat pistol and bonus rounds as important as full buys.
+GROUP|S02|C2132|W1363|Invest fully on the pistol round instead of saving credits.
+GROUP|S02|B0101|B0164|Prioritize the big gun over utility; B0101 adds the bonus-round reasoning.
+GROUP|S02|C2806|C2810,C1762,D0965|Armor first, gun second, utility third; do not sacrifice armor for utility.
+GROUP|S02|C3663|C3375,C3645|Marshal one-shots unarmored enemies, so buy it when enemies lack armor.
+GROUP|S02|C2637|C2812,C1455|Use the Bulldog ADS burst at long range instead of close-range fighting.
+GROUP|S02|C3286|C3136,C3376|Do not buy the Guardian (and Stinger per C3286 and C3136).
+GROUP|S02|C0988|C1115,C1860,C0727,C1552,C1039|Master many weapons and pick by situation rather than relying on one or two.
+GROUP|S02|C0967|C1720|Choose the weapon by map, strategy and economy.
+GROUP|S02|W1220|W1857|Buy a Frenzy rather than a Ghost on cheap rounds.
+GROUP|S02|W1284|C1733|With a Sheriff take long-range fights and avoid close ones.
+GROUP|S02|W2759|W2754|On eco stack a site and ambush with a flash or recon tag instead of walking up.
+GROUP|S02|W1117|W3116,W2368,W3130,W3115|Make contact quietly and then explode with full commitment; no footsteps beforehand.
+GROUP|S02|W1882|W1367,W1125|Call wild or creative plans on eco rounds instead of default or linear setups.
+GROUP|S02|W122|W2096|Take high-risk plays on weaker buys and play standard when your guns are stronger.
+GROUP|S02|W3150|W3226,W1892,B0340|Stay with a teammate or the group and trade instead of playing or flanking alone.
+GROUP|S02|B0284|D1693,B0282|Stay grouped on defense instead of spreading across the map.
+GROUP|S02|D1906|D1907|Take an info play or rotate rather than sitting on the same site.
+GROUP|S02|C2281|C2285|Enemies avoid the site that just failed, so position accordingly.
+GROUP|S02|C1502|W1010,B0371|Start defense more aggressively toward main areas to get early info.
+GROUP|S02|C1386|B0219|Regen shield on defense anti-eco rounds, not on attack.
+GROUP|S02|W279|W495|Save the last flash for a concrete fight rather than info.
+GROUP|S02|W889|W890,W486,W1270|Put the crosshair on the head before shooting and aim for headshots.
+GROUP|S02|W1110|D1681|Keep moving between shots instead of stationary or crouch spraying.
+GROUP|S02|W2552|W1545|Avoid habitual instant sprays; use controlled shots.
+GROUP|S02|W1385|W1803|Aim with one smooth decelerating motion instead of many small swipes.
+GROUP|S02|D1246|D1255,D0862|Duelist should take space forward with teammate support instead of waiting.
+GROUP|S02|C1816|C2037|Do not fight alone for the site; keep numbers and retake together.
+GROUP|S02|C3582|C3581|Do not force with Stinger and light shield; either save or force with Sheriff and heavy shield.
+CONFLICT|S02|C2715,C2883,D1261,D1953|C2715 and C2883 say do not flank on defense; D1261 and D1953 say flank.
+CONFLICT|S02|C0199,C0087,B0220,D1151|C0199 and C0087 say hold standard angles; B0220 and D1151 prefer off angles.
+CONFLICT|S02|D1001,D0810,D1935,C3370|D1001 and D0810 say play aggressively; D1935 and C3370 say stall or play passive.
+CONFLICT|S02|C3591,D0087,B0245|C3591 always buys heavy shield on full buys; D0087 and B0245 prefer light shields.
+CONFLICT|S02|D1839,C3581,C3582|D1839 forces round two with Stinger and light armor; C3581 and C3582 say not to.
+CONFLICT|S02|C3286,C1977,W1965|C3286 says never buy the Stinger; C1977 and W1965 recommend it.
+CONFLICT|S02|C3721,W3304,W354|C3721 uses Phantom on attack and Vandal on defense; W3304 and W354 say the opposite.
+CONFLICT|S02|C3281,C2712|C3281 defaults to Phantom; C2712 prefers Vandal.
+CONFLICT|S02|C1995,C1991,C3653,C0586|C1995 and C1991 keep Shorty always; C3653 and C0586 limit or avoid it.
+CONFLICT|S02|W593,C2848,C2805,C2799|W593 and C2848 buy Sheriff; C2805 and C2799 avoid it.
+CONFLICT|S02|C1467,C0526|C1467 says always use the Outlaw; C0526 says avoid it except on long-range maps.
+CONFLICT|S02|C3536,C3376|C3536 buys Guardian on defense; C3376 says do not buy it.
+CONFLICT|S02|C2013,C2049|C2013 says play together; C2049 says no need to play together.
+CONFLICT|S02|C1650,C2270|C1650 wins with fewest casualties; C2270 says winning the round is only a bonus.
+CONFLICT|S02|W907,C2806,C2810,D0965|W907 says utility over armor; the others put armor first.
+CONFLICT|S02|C2820,W592|C2820 follows the team economy; W592 says do not match the team buy.
+CONFLICT|S02|C2132,D0307|C2132 invests fully on the pistol round; D0307 skips the smoke to save money.
+CONFLICT|S02|C1785,C0988|C1785 sticks with one rifle; C0988 says master all weapons.
+CONFLICT|S02|C2196,C0967,C1720|C2196 chooses by personal comfort; C0967 and C1720 by map and strategy.
+CONFLICT|S02|B0284,B0282,B0025|B0284 and B0282 stay grouped; B0025 plays one player per area.
+CONFLICT|S02|C2735,D0806|C2735 says avoid a middle style; D0806 plays balanced.
+CONFLICT|S02|C0296,W889,W1270|C0296 aims for the body when it kills; W889 and W1270 always aim for the head.
+CONFLICT|S02|C3647,C1530|C3647 keeps the crosshair away from the wall; C1530 places it near the wall.
+CONFLICT|S02|C2027,C1338|C2027 says never hunt frags; C1338 says hunt kills against saving players.
+CONFLICT|S02|W3067,D1255|W3067 takes space only synced with a teammate; D1255 says any forward aggression beats sitting.
+CONFLICT|S02|C1509,C3039|C1509 says master the Operator; C3039 says not worth buying on attack.
+CONFLICT|S02|D0070,D0019|D0070 avoids the spot enemy attacked last round; D0019 moves to the site they keep attacking.

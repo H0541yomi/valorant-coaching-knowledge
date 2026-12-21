@@ -1,0 +1,3680 @@
+{
+"-7OpZp41POQ": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Guide; coach own gameplay and settings, no coached player"
+},
+"-FBxPAc-l_s": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=160",
+"note": "Generic guide; tracker stats screen unattributed, no coached player"
+},
+"-PMsUtM21m8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Analysis of Zekken gameplay, no coached player"
+},
+"-UWHi--JfzQ": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30,80,160",
+"note": "Tool/guide video, no coached player"
+},
+"-XBrv95oi_Q": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Coach own gameplay guide"
+},
+"-Xe4CZwQCB8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Coach streaming own gameplay strat"
+},
+"-Zjavc5twzM": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30,80,160",
+"note": "Map guide with coach gameplay"
+},
+"-nQctwasgrk": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6,30,80,160",
+"note": "Coach own gameplay; Diamond only in title, no on-screen rank"
+},
+"-pJBET3P4E0": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Aim trainer guide"
+},
+"-xDly_9FAzs": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Movement guide with memes; no coached player"
+},
+"0EDL5ljsKqY": {
+"rank": "unknown",
+"confidence": "none",
+"where": "none",
+"note": "Coach webcam only; no player rank legible"
+},
+"0KdoNfglVgs": {
+"rank": "unknown",
+"confidence": "none",
+"where": "none",
+"note": "Stream webcam; mentions vod review but no rank shown"
+},
+"0OFCMVi8uDc": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6,30,80,160",
+"note": "Coach own gameplay with webcam"
+},
+"0PThH7Egols": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80",
+"note": "Coach own gameplay guide"
+},
+"0VAyOPHI-Fc": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6,30,80,160",
+"note": "Coach own gameplay; decorative purple overlay icon"
+},
+"0q_AxntJ5EM": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Generic guide gameplay clips"
+},
+"1DSAHGHgeQs": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=30,80,160",
+"note": "Coach own solo queue gameplay"
+},
+"1HUYJqLFTh8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Agent guide; coach own gameplay, Radiant students mentioned generally"
+},
+"1IgegXmdFM8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Map knowledge guide"
+},
+"1TLQ0KxNynA": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Coach own gameplay and talk"
+},
+"1V7E9LmGUfE": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Talking-head mindset video, no coached player"
+},
+"1ZcaoJPM2AM": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30,80,160",
+"note": "Movement guide"
+},
+"1i8hMy15N4I": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6,30,80,160",
+"note": "Coach own gameplay; decorative purple overlay icon"
+},
+"1nw1d6QyHlU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=30,80,160",
+"note": "Coach own gameplay; small green icon is decorative overlay"
+},
+"2L5yDFmPOTU": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30,80,160",
+"note": "Aim training guide"
+},
+"2VmISuTTk-0": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Coach own gameplay and webcam"
+},
+"2kAEFIfT9eQ": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Coach own gameplay mindset video"
+},
+"2l2xO0OVVDE": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Coach stream/talk about Harbor"
+},
+"3J4GD4qpoDQ": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30,80,160",
+"note": "Guide episode with gameplay"
+},
+"3MWMVwZpwc4": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Operator guide with coach gameplay"
+},
+"3Z0zMM5HPlU": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30,80,160",
+"note": "Slides lecture on mindset, no coached player"
+},
+"3ioJCY4zvHE": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach commentary over own gameplay; no coached player or rank shown"
+},
+"3jeJ4rnsrdE": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Tips guide, coach facecam and gameplay; no rank graphics"
+},
+"3u0u41lrNlg": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach reacting to pro aim footage; no coached player rank"
+},
+"41hEUqAje2M": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Tejo mechanics guide, no coached player"
+},
+"42jeh-COyvM": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Intro and gameplay; no rank visible, coached player unclear"
+},
+"4SowqAxC8VI": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own Radiant climb; no student rank shown"
+},
+"4_MxQM5pSnw": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Omen guide over coach own gameplay"
+},
+"4owfRoyjmQc": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Pro VCT spray analysis, no coached player"
+},
+"4rZBWufIzDM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Jett fun video with handcam; no coached player"
+},
+"4u4g7nC2v0o": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Pro player analysis; no coached player rank"
+},
+"5F14jf4YZvg": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Jett nerf commentary; no coached player"
+},
+"5YadCiGL8a0": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Pro gameplay review, no coached player rank"
+},
+"5_shk-Frm0E": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Warden gun news video, no coached player"
+},
+"5nZg5Lh08FQ": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Deathmatch discussion, no coached player"
+},
+"6B1Uy4_Jvlk": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach lessons from own climb; no student rank"
+},
+"6KCqieAaog8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach talking to camera only"
+},
+"6PKBSSCDk3A": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Fracture map guide with notes doc"
+},
+"6QmdXcRYGbg": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach talking, Radiant strategy lecture, no student"
+},
+"6W_9fm_a2gA": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Title says Iron to Radiant but coach own gameplay; no rank graphic"
+},
+"79lUKMUr5iM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Pro Sato tracker profile; no coached player"
+},
+"7A6J_FbIjbE": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Corrode guide, coach facecam and tracker"
+},
+"7ns98FCcmM0": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay vs pros; no student rank"
+},
+"7sUXn9QxuAI": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Omen utility guide, coach gameplay"
+},
+"7y7GiOdIYqc": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Role and agent guide, no coached player"
+},
+"86l_y3ClAEM": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Climbing guide with coach gameplay; no student rank"
+},
+"86x8gC11YX4": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach own Radiant Omen gameplay"
+},
+"8A7RXJuZGEM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Peeking guide with pro gameplay, no student rank"
+},
+"8HHhbDrB-pk": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach own gameplay, crosshair video"
+},
+"8JNiUu61CzU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay and act rank screen; coach rank excluded"
+},
+"8Maxc5y4mnU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Radiant plans guide, no coached player"
+},
+"8NPtvXaYf0U": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Pro Canezerra analysis, no coached player"
+},
+"8gxaSB846CM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay with playbook, no coached player"
+},
+"8izgCs5zBss": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Weapon guide gameplay, no coached player"
+},
+"90E_PtZSP4k": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Training tips guide, no coached player"
+},
+"9AUCZxJajXM": {
+"rank": "Radiant",
+"confidence": "low",
+"where": "t=6s",
+"note": "Video about Zander; leaderboard of Radiant players shown"
+},
+"9Xqin7Ll33E": {
+"rank": "Radiant",
+"confidence": "medium",
+"where": "t=30s",
+"note": "Video about Primmie; tracker shows Radiant icon and RR"
+},
+"9ZKAxsxvJRs": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Map guide with coach gameplay"
+},
+"9mFOklqFZD8": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent tier list guide, no coached player"
+},
+"9q5F31dkMcw": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent review, no coached player"
+},
+"9ymJ-SYyXTA": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Aim guide, no coached player"
+},
+"AVaJA6AF9W4": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Tip video with own gameplay"
+},
+"Aa3raOUyF_k": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Guide with own gameplay"
+},
+"Aci3fKRYDss": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent ability explainer"
+},
+"AcwskuUQiMY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Crosshair placement guide"
+},
+"AfK1xHiw4AU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Equipment guide"
+},
+"AgR9y4iW7pM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent guide with gameplay"
+},
+"AnHDMOUjZ4c": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own Radiant gameplay, no coached player"
+},
+"Aq3PxQmPpFQ": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Mistakes guide, no coached player"
+},
+"BAVrfOjXJf8": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay commentary"
+},
+"BDR8KM3rppA": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay, Radiants talk"
+},
+"BEuD-PM-s0E": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Own gameplay tip video"
+},
+"BPYXC6ukhJQ": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach talking and own gameplay"
+},
+"BTnKBXHtz8g": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Aiming habits guide, gameplay"
+},
+"CA6KUWDrBmo": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent guide with own gameplay"
+},
+"CRtYSGo58ro": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach talking over a document"
+},
+"Cagm2HwctlE": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Student video, no rank visible, blurry"
+},
+"CfasYzRF3pU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay"
+},
+"CjHExk7pDhM": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Reviewing a clip, no rank visible"
+},
+"CnKVedWBhmg": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Own gameplay and warmup guide"
+},
+"CwiZZRZ3CNc": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=160s",
+"note": "Coach own stats shown, no coached player"
+},
+"D0_AsJaJp78": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay"
+},
+"D1OXDk_L1p0": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Patch notes rundown"
+},
+"DBgZodaOp18": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach's own gameplay and tips, no coached player"
+},
+"DHhP1a9Jnx4": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach's own smokes guide with gameplay, no coached player"
+},
+"DPs8Hr_9hk4": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Own gameplay peeking guide, no coached player"
+},
+"E6AkRw4gXgk": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent analysis commentary, no coached player"
+},
+"EIzFCL5OIWE": {
+"rank": "unknown",
+"confidence": "low",
+"where": "t=6",
+"note": "Video about Curry; leaderboard shown but no readable rank tier"
+},
+"EMsSMiWZirM": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent guide with coach gameplay, no coached player"
+},
+"EOb8U5UykqM": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Own gameplay and commentary, no rank shown"
+},
+"Ezr7goLIIWY": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Aim training opinion video, no coached player"
+},
+"F0g-DjYiBpM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Reviewing pro VOD of Hush, no rank graphic"
+},
+"F44Hmze0JJM": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Map update commentary, no coached player"
+},
+"F45TP9dwn6M": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Pro player analysis, no rank shown"
+},
+"FDzY4JgaCFk": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Pro player analysis, no rank shown"
+},
+"FI1SZjWa_uU": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Beginner guide with coach gameplay, no coached player"
+},
+"FMmImcPmCwM": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Warm-up routine, own gameplay"
+},
+"FMtbEyMAPgc": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Slide-based aim guide, no coached player"
+},
+"FVpUjynvIIM": {
+"rank": "unknown",
+"confidence": "low",
+"where": "t=30",
+"note": "Own tracker profile shown but rank icon unreadable"
+},
+"FX97HzcIK8M": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent tips gameplay, no coached player"
+},
+"FZESsnkwUyw": {
+"rank": "unknown",
+"confidence": "low",
+"where": "t=6,t=30,t=80",
+"note": "Student rank overlay present but text too blurry to read"
+},
+"G21fpG0YyYQ": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Pro gameplay breakdown, no rank shown"
+},
+"G8F8xBkzxqU": {
+"rank": "Platinum 2",
+"confidence": "high",
+"where": "t=30,t=80,t=160",
+"note": "Overlay reads STUDENT RANK: PLAT II with teal icon"
+},
+"GWDJKCFvKxA": {
+"rank": "unknown",
+"confidence": "medium",
+"where": "t=30",
+"note": "Guess-the-rank video; player named but rank not shown"
+},
+"G_z15C815K4": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Patch notes rundown, no coached player"
+},
+"GohSIImSI2A": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Own Raze gameplay commentary, no coached player"
+},
+"Gwk4iWt2Lz8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent tier list, no coached player"
+},
+"H5rIeJfPyWw": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Own gameplay tips, no coached player"
+},
+"HNJK6VvMTfU": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Own gameplay leadership guide, no coached player"
+},
+"HXVGvWKUde4": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Talking about smurfing, no coached player"
+},
+"I47MHKqJP6Q": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach's own rank story, no coached player"
+},
+"I6DKqv-MU1E": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Ranked system explainer, no coached player"
+},
+"I6HNdGmUZpc": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach's own ranked gameplay, no coached player"
+},
+"IFrfVgdTCuI": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Own gameplay peeking mistakes guide"
+},
+"IFsid15K8_M": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30,80",
+"note": "Coach talking-head guide on every map, no coached player"
+},
+"IL27y7SCxag": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Keybind settings guide, own gameplay"
+},
+"IilYj9LiyFc": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6-160",
+"note": "Challenge video of coach own gameplay, no coached player"
+},
+"IuZMVqZwUMU": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30,80",
+"note": "Coach guide with facecam, no coached player"
+},
+"J-pvVjs80MY": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6,30",
+"note": "Agent guide with disclaimer, no coached player"
+},
+"JC-Si4D2CLc": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Settings walkthrough, no coached player"
+},
+"JRTzNE_x9Ag": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6,80,160",
+"note": "Coach own Radiant gameplay, not a coached player"
+},
+"Je8MdcVy3R4": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6-160",
+"note": "Coach own gameplay with facecam, no rank shown"
+},
+"JoifUxOXMeg": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30-160",
+"note": "Comedy skit with coach, no coached player"
+},
+"JqbHh3ymnjk": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Waylay agent guide by coach"
+},
+"K-k73ZPWZJ8": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=30-160",
+"note": "Coach talking guide and gameplay, no coached player"
+},
+"K0b-ZMuewoE": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Skins reaction video, no coached player"
+},
+"K564rPGovDI": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6-160",
+"note": "Coach own Radiant gameplay, not a coached player"
+},
+"K5B-UiKDRK8": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6-160",
+"note": "Coach own gameplay with scoreboard, no rank readable"
+},
+"KGkdfsYGM7g": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Controller guide with commentary, no coached player"
+},
+"KSNDoKUxJZA": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6-160",
+"note": "Solo queue tips guide, no coached player"
+},
+"KYKA8gKX4IE": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6-160",
+"note": "Coach own clutch gameplay breakdown"
+},
+"KZVpKlDWqSQ": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6-160",
+"note": "Pro player analysis video, no rank shown"
+},
+"KfykW05Hv-g": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30-160",
+"note": "Omen guide by coach"
+},
+"LFBhg5bewds": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=6-160",
+"note": "Teamwork guide with coach own gameplay"
+},
+"LQ9BBahlJf0": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30-160",
+"note": "Agent tier list talk, no coached player"
+},
+"La2t_T8FSp8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Coach process guide with own clips"
+},
+"LcoFo97mQnc": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "none",
+"note": "Title says EG C0M Sova on ASC; title only, pro player"
+},
+"LiUqJu_zels": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Aim discussion by coach, no coached player"
+},
+"LqbMQs-8vCA": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30-160",
+"note": "Aim training guide by coach"
+},
+"LvtAUkpDErw": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Win more games guide by coach"
+},
+"Lw0YrgHR130": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Ascent map guide by coach"
+},
+"LxHsVBKTNlM": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Coach own Jett gameplay guide"
+},
+"M-dZx7ogq9w": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Coach own Jett gameplay guide"
+},
+"M6iEWKWTyYE": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Coach story about own Radiant climb"
+},
+"ML6mBNlpQLU": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=6-160",
+"note": "Coach talking about own story"
+},
+"MYuaV1J27ds": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach guide talk with discord promo and own gameplay"
+},
+"MoEXe_WT9sk": {
+"rank": "not_applicable",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay clips, no rank text; no coached player evident"
+},
+"ND3PSK3J5rU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay with facecam, no rank shown"
+},
+"NWkB8Hy5mIo": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Initiator guide with maps and facecam"
+},
+"NcrC6_HyDsI": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own stream gameplay and stats site, no coached player"
+},
+"NuJFx6mO--A": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach talking, gameplay; guide video"
+},
+"O-NAgcyvp-A": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=30",
+"note": "Tracker table with act ranks, but mindset guide not a review"
+},
+"O0-CzuKVM20": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "New agent news and lineup tool, no coached player"
+},
+"O0NHjEM_7Nw": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Own gameplay agent guide with captions"
+},
+"O0tQlVvgfY8": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay and reacting to clip"
+},
+"OCZzGhbsm70": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent abilities explainer, no coached player"
+},
+"OJQflviB_Cg": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Talking head opinion video, no rank"
+},
+"OKQX67j19Nc": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Interview footage, no rank graphics visible"
+},
+"ObUHdKJ1pHc": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Title says Iron 1 but frames show no rank graphics"
+},
+"OmA9kBLaHvY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Aim training guide, no coached player"
+},
+"Ow_EWy6Pm18": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay with facecam, no rank shown"
+},
+"Oyj2-TUmMT4": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Talking head motivational, no rank"
+},
+"P5PBXsgdyFo": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Own Jett gameplay guide, no coached player"
+},
+"PCEk4vvxsRM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own Radiant gameplay and talking"
+},
+"PDqm8s_QVmk": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Pro play analysis, no coached player"
+},
+"PLFnUw1a6uY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Aim skills guide with pro and gameplay clips"
+},
+"POLsXpgnQ18": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent opinion guide with coach gameplay"
+},
+"PP1s7Avr1kE": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Windows optimisation tutorial, no player"
+},
+"PPBPIqBsHlg": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Aim lab warmup, no coached player"
+},
+"PnZc2MgcVY8": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Title mentions Gold; frames show no rank overlay"
+},
+"Q91Ab72MDKY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own clutch gameplay and sponsor ad"
+},
+"QG67ouQ9Siw": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Patch notes agent tier list talk"
+},
+"QLUEV6ilvqA": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Talking head agent guide"
+},
+"QRM9zWwXBiM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay and talking"
+},
+"Q_rNgBLaF38": {
+"rank": "unknown",
+"confidence": "low",
+"where": "t=80",
+"note": "Gameplay review with scoreboard, no legible rank"
+},
+"QjnKWknfuDc": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Beta placement matches by coach, no rank legible"
+},
+"Qs2F7NUe9U0": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach gameplay/guide with webcam, no coached player"
+},
+"QvbCSsYPlmY": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Analysis of pro player Mada, no rank graphic"
+},
+"QxtfkSMwcGA": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Sensitivity guide, coach's own gameplay"
+},
+"QypKrewbdzA": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Tier list talking head"
+},
+"RGUzSmbVXYc": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent choice guide, talking head"
+},
+"RNbf9yZGPyQ": {
+"rank": "Gold 2",
+"confidence": "high",
+"where": "t=80,t=160",
+"note": "Overlay STUDENT RANK: GOLD II"
+},
+"RSCIWg9-I-Y": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Radiant game sense review, no rank overlay readable"
+},
+"RXB_FOpM9pI": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Patch notes video"
+},
+"RdOdbMg6bTU": {
+"rank": "Gold 3",
+"confidence": "high",
+"where": "t=160",
+"note": "Overlay STUDENT RANK: GOLD III"
+},
+"SFeke4vk_4s": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Positioning guide, coach gameplay"
+},
+"SKQjNTkBhLk": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay with webcam, no rank"
+},
+"SM5oIHrVSZg": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own ranked gameplay and memes"
+},
+"SMJ_OAb_Im0": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay, no rank shown"
+},
+"SOC18QRrhF8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent tier list"
+},
+"Sc87x_OeTMs": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach tips talking head, no coached player"
+},
+"SzOjvgNIhec": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Aim lab guide"
+},
+"T2F8VHnU6K8": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Reacting to streamer gameplay, no rank visible"
+},
+"T6_6qaHMkg8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Crouch guide with discord promo"
+},
+"TCphGrvROT8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Role guide, map tool screens"
+},
+"TOFSAVqvQf4": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent opinion video"
+},
+"TVNi0A89ikY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=30",
+"note": "Radiant act rank screen is coach own gameplay"
+},
+"TeoC2MGbtqQ": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Crosshair placement guide"
+},
+"ToKzQ7LPT9U": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Sensitivity guide"
+},
+"TtBKqS2EtRQ": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Aim training guide"
+},
+"TxtkVY_2Mcw": {
+"rank": "Immortal 2",
+"confidence": "medium",
+"where": "t=80,t=160",
+"note": "Overlay STUDENT RANK: IMM II"
+},
+"TxzDk5OOZY4": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay, no coached player"
+},
+"UAUG-s9l-xI": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Guide with gameplay, no rank shown"
+},
+"UDhH5lRQ4uU": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "News/patch commentary"
+},
+"U_3kxeyZKtk": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Improvement guide"
+},
+"V3xMAt-2lH4": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own Radiant movement gameplay"
+},
+"VElG1bDpHXY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Reaction to coach's own sova line"
+},
+"VWFuejxhC5Y": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach aim-lab routine, no coached player"
+},
+"VZUogw_4XB8": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "80,160",
+"note": "Coach own stream; purple icon is overlay, not coached player"
+},
+"VrBTFfxtIXk": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach guide on peeking, no coached player"
+},
+"VsE5WXqw8YM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own deathmatch gameplay"
+},
+"VvAhr2R1uLo": {
+"rank": "Gold",
+"confidence": "medium",
+"where": "80,160",
+"note": "Title says Gold player; yellow chevron icon top right"
+},
+"W7IhSxkFSIs": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay guide"
+},
+"WFTYlL0pdLQ": {
+"rank": "Radiant",
+"confidence": "low",
+"where": "none",
+"note": "Title only: Radiant player clutches; no icon visible"
+},
+"WLCkjs-rKGo": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Tips and tricks guide, no coached player"
+},
+"WwZsyv9-wZc": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Tips guide, no coached player"
+},
+"X7I36-PP54w": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "6,160",
+"note": "Coach own gameplay; red icon is coach overlay"
+},
+"X7lJ3hPUEoY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent tier list guide"
+},
+"XAWvzThmC3A": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Crosshair settings guide"
+},
+"XDWupzsOk3w": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Pro player gameplay review, no rank shown"
+},
+"XK3oUsySayM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay and talk"
+},
+"XLber5VoScE": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own Omen gameplay"
+},
+"XMvbXNlxtiA": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay guide on rotating"
+},
+"XQ35ZlaKdKY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Aim training guide, no coached player"
+},
+"XmOpGORtJKQ": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Settings guide, no coached player"
+},
+"Xshj1VHShZU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay; purple icon is coach overlay"
+},
+"Y28D9vMRG9w": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Pro nAts strategy; no rank legible"
+},
+"Y8BTkpr3mto": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Rifles guide, no coached player"
+},
+"YHYTJjWUKOo": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay, no coached player"
+},
+"YLFEUBnAkNQ": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach talk on going pro"
+},
+"YMryVozNwpA": {
+"rank": "Radiant",
+"confidence": "low",
+"where": "30",
+"note": "Radiant icon beside flag clip about Hush; title says Radiants"
+},
+"Yfq58dRyET4": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own Jett gameplay guide"
+},
+"Yh9Z5TpD5o8": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own Chamber gameplay"
+},
+"YnePM6xAmuo": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay; green icon is coach overlay"
+},
+"ZNdk6zOocTI": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay; green icon is coach overlay"
+},
+"ZZLYHLBvdhg": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay; green icon is coach overlay"
+},
+"Zfy97B5NKaQ": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Reviewing s0m gameplay; no rank visible"
+},
+"ZtF8yXKXhhs": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Blurry, no rank visible"
+},
+"Zu-jzCQrHXM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own gameplay commentary, no coached player"
+},
+"_DAxdH_Tvw4": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own gameplay guide, no coached player"
+},
+"_Jn0wqRc2_M": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Pro gamer setup/posture guide, no coached player"
+},
+"_KkClw25al0": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach map guide with own gameplay"
+},
+"_WCe2oeW8jE": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent guide, coach own gameplay"
+},
+"_acCceSAVVQ": {
+"rank": "not_applicable",
+"confidence": "low",
+"where": "none",
+"note": "Coach webcam; title says Radiant plays in Iron, no rank graphic"
+},
+"_e_cAjYf-e0": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Pro player playstyle guide, no coached player"
+},
+"_xvyKfVPiTU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Map guide, coach own gameplay"
+},
+"a4eUaDvEu8o": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Talking head about game problems"
+},
+"a9WDIlelKTA": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "FPS settings guide, no player"
+},
+"aS8FeCaj6nk": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Talking head challenge video"
+},
+"abBqd5pVFkg": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Talking head, no coached player"
+},
+"ajpBlCMbUSk": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach reacting to pro content, no coached player"
+},
+"arixCCowiFA": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay with facecam"
+},
+"aw_RZZrQCwc": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Talking head about ranked anxiety"
+},
+"bi70mNmQiOk": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own Radiant Jett guide, no coached player"
+},
+"c2z3voOWFhw": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach story about own Radiant climb"
+},
+"cFP36YoqA2s": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Talking head, no coached player"
+},
+"cIlwQMSyf7s": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Talking head advice video"
+},
+"cJa2ttFF-0k": {
+"rank": "not_applicable",
+"confidence": "low",
+"where": "none",
+"note": "Coach own promo game; Immortal 3 only in title"
+},
+"ccTzfO8Fir0": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Reaction to new skin bundle"
+},
+"cdzT-USLh-4": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent guide with coach gameplay"
+},
+"d2jl_tEzdHI": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Map guide, coach own gameplay"
+},
+"dKQZhWNVY3g": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Aim mechanic guide, no coached player"
+},
+"dL6SSjexLNA": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Review of other players; tracker page unreadable, no rank visible"
+},
+"dLU0Gin7UZc": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Angle holding guide, coach and pro clips"
+},
+"dXG4ktC_geA": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent execute guide, coach own gameplay"
+},
+"deubJqUmstA": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay and elo explainer"
+},
+"dzKWTpbT8zI": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent tier list, no coached player"
+},
+"eHt7Uf1dRMg": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Beginner guide, coach in mask"
+},
+"eO5S36LWQDY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Clutch guide with coach own gameplay"
+},
+"emZleioO_bk": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay with webcam; no rank graphic visible"
+},
+"es1GmY9qj1Y": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Motivational aim guide, no coached player"
+},
+"fO3cvj5anng": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Coach reacting to YouTube video; no rank shown"
+},
+"fOKtxYsdI5o": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Q&A video, no coached player"
+},
+"fWa_xoA7CpQ": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay review with small webcam; no rank visible"
+},
+"faGL3vgG1OU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Tutorial episode with scoreboard; no coached player"
+},
+"fw_VbMbTi8w": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent strategy guide, coach own gameplay"
+},
+"gPuV7yso3_Q": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay guide"
+},
+"gaZJVSsCRuE": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Tips video with coach own gameplay"
+},
+"gd3tfLKboUc": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Weapon guide, no coached player"
+},
+"guOfPRpbnxI": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay review; no rank visible"
+},
+"guOppZwDyaU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own rank-up journey montage"
+},
+"hYQxnBo8prI": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach doing aim lab challenge"
+},
+"hcXBI5jq7nQ": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Reviewing Canezerra gameplay; no rank shown"
+},
+"hsvuudeE4Rs": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Movement guide, no coached player"
+},
+"i01S9LOpDBk": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Sensitivity guide; coach own tracker stats"
+},
+"iBPoZodPL_0": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent guide with coach gameplay"
+},
+"iM9Qtuupfqk": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Tips video, coach own gameplay"
+},
+"iacixBvujUc": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "none",
+"note": "Rank only from title: Noted hardstuck Immortal; no on-screen graphic"
+},
+"ibdzEGPZGi4": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Clip review of pro plays, no coached player"
+},
+"iq-cplwRuvw": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Tips video, no coached player"
+},
+"iqSRkjkdqww": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Guide with gameplay, no coached player"
+},
+"j2Gijc_i_E0": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Reviewing another player's gameplay; no rank shown"
+},
+"j7EPxWKHQhc": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay on alt account"
+},
+"jAlyI5eTqFw": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Reviewing haeyoday game; no rank shown"
+},
+"jfes-JTJlGE": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Settings tutorial, no coached player"
+},
+"jsLPKxu6cYo": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Weapon comparison guide"
+},
+"k0AIashRnao": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own smurf journey"
+},
+"kAPXKMw_jq0": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Guide; tracker shows Ascendant 3 likely coach own"
+},
+"kCJXV4z34vo": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent guide, no coached player"
+},
+"kV_tEPPXveE": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Tips list video, no coached player"
+},
+"kVz5yH3q6s8": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=160",
+"note": "Settings guide; Radiant pro settings title is promo, no coached player"
+},
+"kZPU6preE0Y": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay/angle lesson, no student rank shown"
+},
+"kdSSkEKO3gs": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach talking over range footage, no coached player"
+},
+"kfwmxAVeMbA": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Strategy guide with meme and gameplay, no student"
+},
+"kh55yys7CXU": {
+"rank": "not_applicable",
+"confidence": "low",
+"where": "none",
+"note": "Coach own solo-queue gameplay, no rank graphic"
+},
+"kj1cg7LF_qE": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=30",
+"note": "Coach own Radiant gameplay, not a coached player"
+},
+"lQXeS_mr2EQ": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Q&A stream clip, no coached player"
+},
+"lSxYHTNABuo": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Split map guide, no coached player"
+},
+"m9rGUkt0F34": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Weapon comparison guide, no coached player"
+},
+"mMG3-b_o9Uk": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Analysis of pro Eggsterr, no rank graphic visible"
+},
+"mO1Ovjtq3SM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Concept video with pro clips, no coached player"
+},
+"m_yvo2SNdPU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay; Iron 1 only in title, not on-screen"
+},
+"mfNPJjN-yqw": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach own gameplay; Diamond only in title"
+},
+"mnUp90kWAmw": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach explaining mistakes with own VOD, no student rank"
+},
+"mpMme_QWRRM": {
+"rank": "not_applicable",
+"confidence": "low",
+"where": "none",
+"note": "Coach own gameplay with HUD icon, not a coached player"
+},
+"n7P6n0pUz6k": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Agent tier list guide, no coached player"
+},
+"n9fvJRHIC_4": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Talking head about flow state"
+},
+"nn1svoLim5s": {
+"rank": "Immortal 1",
+"confidence": "high",
+"where": "t=80",
+"note": "Overlay STUDENT RANK: IMM I"
+},
+"o-Hf7_6wmLs": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Aim training guide with sponsor, no coached player"
+},
+"o6R95gblskQ": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Pro player analysis, no coached student"
+},
+"oawcrXibcdo": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Jett guide with gameplay, no student rank"
+},
+"ocClvZm6LWg": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "VOD review, only small green HUD icon, unclear"
+},
+"ofZ6CnPIykM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "t=80",
+"note": "Mechanics guide; tracker shown is example player not coached"
+},
+"ogh9zScC_TY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Pistol tutorial, no coached player"
+},
+"opqP4DwAn_g": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Reviewing mistakes with streamer cam, no rank visible"
+},
+"otNRjR4GU9k": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Settings guide, no coached player"
+},
+"p-4p7qK7GGs": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Patch analysis, no coached player"
+},
+"p5rwq73ra9c": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Duelist guide with coach gameplay, no student rank"
+},
+"pESRU2RoZ_I": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Yoru guide with coach gameplay"
+},
+"pV0w5ldGHvU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Per-rank advice guide, ranks mentioned are generic"
+},
+"pV42YSjfyqY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "ADS vs hipfire guide, no coached player"
+},
+"pb8juULzc94": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own gameplay commentary, no coached player"
+},
+"pc9AXMW6zso": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Meta update talk, no coached player"
+},
+"pefnbebcs9k": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Map guide, coach's own gameplay"
+},
+"phGxtEKfgN8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent guide with coach gameplay"
+},
+"pmkYrCQLuAo": {
+"rank": "Radiant",
+"confidence": "medium",
+"where": "t=6",
+"note": "Zekken stats screen showing Radiant ended rank 1; video about Zekken"
+},
+"q5ZYUnfQVok": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Positioning guide, channel promo and gameplay"
+},
+"q6p1aky0bac": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own gameplay with facecam"
+},
+"qBwy3Mjm51A": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Coaching style talk, no rank graphic visible"
+},
+"qK9bRN1pgzE": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Pro player gameplay, no rank shown"
+},
+"qOUJ3xisNT8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Settings guide; tracker screenshot is demo only"
+},
+"qRc-T3Gp2ng": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Aim tips guide, coach's own gameplay"
+},
+"qeiU3TRycTM": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach's own solo queue gameplay"
+},
+"qj0FHPDN_-c": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Team coaching talk, no rank graphic visible"
+},
+"r7CpRhWRTrk": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach discussing a pro player's play, no rank shown"
+},
+"rLqzLSHdF5c": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own gameplay in Bronze, title only"
+},
+"rSI5QE5WJk0": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach's own ranked gameplay"
+},
+"rYH3coMTgm8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach's own climb, title only"
+},
+"rZhm-3uJTYU": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach reacting to pro tips video"
+},
+"r_OnMptwFXM": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach's own aim warmup"
+},
+"rk_CeQ-3TJU": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Guide with coach gameplay"
+},
+"rvRABXGw3AU": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "t=30",
+"note": "Coach's own match; Ascendant 1 is coach's rank"
+},
+"rwKn8h8aAJo": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Aim routine, coach's own"
+},
+"rzo7zepGNNI": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Guide with coach gameplay"
+},
+"rzs6l0oXkbU": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Guide with coach gameplay and clips"
+},
+"s187345Kato": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Aim guide, coach's own gameplay"
+},
+"s5VN_PJc6d4": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent guide, coach talking and promos"
+},
+"s7QWG4mf4G8": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Movement guide, coach's own gameplay"
+},
+"szs83DJmp5M": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Coach's own placement matches"
+},
+"szxVIUErtFo": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Aim tips guide"
+},
+"t4W-8A-68ho": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Agent guide, coach's own gameplay"
+},
+"tBezO1R1cQg": {
+"rank": "not_applicable",
+"confidence": "high",
+"where": "none",
+"note": "Aim challenge, coach's own"
+},
+"tBpGVYVX2pg": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own aim-training gameplay with webcam; no coached player"
+},
+"tHinNdWvBnA": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach reacting to patch notes; no coached player"
+},
+"tIBfQHYeboM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own stream VOD; Radiant only in title"
+},
+"tKJS43x3yjc": {
+"rank": "unknown",
+"confidence": "low",
+"where": "t=6",
+"note": "Tiny webcam profile text unreadable; no clear rank icon"
+},
+"tUqEKlUeytE": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30,160",
+"note": "Purple rank icon beside minimap in reviewed VOD; icon only"
+},
+"tWxLQ_oTSjs": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach talking head economy guide"
+},
+"tpJaIuAomzU": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach guide with gameplay clips; no coached player"
+},
+"tw-FMyHXdfw": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Frames only 2, extremely blurry"
+},
+"u5FqZwCHf2Y": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own gameplay in Immortal lobby; no coached player"
+},
+"uBuq57_NiN4": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,160",
+"note": "Purple icon top-left and beside minimap; icon only"
+},
+"uQfTxh69Ypg": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own solo queue gameplay and scoreboards"
+},
+"v-aDu4QPNoM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Sniper guide, coach gameplay"
+},
+"vnO2qwPUPqA": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "VOD review overlay, no rank visible"
+},
+"wFcLvgeuHPM": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Title mentions Immortal and Radiant; no rank graphic seen"
+},
+"wK1Xd_nfB7k": {
+"rank": "Gold 2",
+"confidence": "medium",
+"where": "t=80",
+"note": "Student rank overlay in small tile reads GOLD 2, blurry"
+},
+"wj2HLmNW080": {
+"rank": "Gold",
+"confidence": "low",
+"where": "t=6,30,160",
+"note": "Gold-looking icon beside minimap in reviewed VOD"
+},
+"wqu1BRFmQQA": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own Radiant promo game; rank only in title"
+},
+"x0eVg8vwQ6s": {
+"rank": "Iron 1",
+"confidence": "low",
+"where": "none",
+"note": "Title only; coach's own Iron 1 account climb, no on-screen rank"
+},
+"xLT4gFU6YY4": {
+"rank": "multiple",
+"confidence": "medium",
+"where": "t=30,80",
+"note": "Rank-guessing format with several players, rank reveal not shown"
+},
+"xTS9uBlZryg": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own Radiant gameplay positioning guide"
+},
+"xgddw9VaGjs": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach guide with gameplay; no coached player"
+},
+"xrb-u_7_Y9I": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Aim training guide, coach's own gameplay"
+},
+"y0YYsEfy5uY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach's own gameplay tips video"
+},
+"y3RkfBYOp9M": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Talking head only"
+},
+"ytEh5thK5Uw": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Purple icon left of webcam; icon only, may be coach's account"
+},
+"yv9wfYyxLuM": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "VOD review, no rank legible"
+},
+"z4ir4e66Vzg": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Talking head motivational video"
+},
+"zBNbIDTYnks": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach talking head guide"
+},
+"zCgQKoMpVFY": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach guide on Phantom; no coached player"
+},
+"zVoAmdKQayM": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Coach aim guide with montage clips"
+},
+"zbHcLnGBN9I": {
+"rank": "not_applicable",
+"confidence": "medium",
+"where": "none",
+"note": "Strategy tool and coach gameplay"
+},
+"ze8hjbrOI-U": {
+"rank": "Immortal 1",
+"confidence": "high",
+"where": "t=30",
+"note": "Discord post titled Immo 1 Clove Breeze Attack, student VOD"
+},
+"UEVNxQBOhmk": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Fang tracker profile at t=160 but rank icon unreadable"
+},
+"Ez-MGBx2V-s": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay review and notes text, no rank shown"
+},
+"BVmbOLHG244": {
+"rank": "not_applicable",
+"confidence": "low",
+"where": "t=30,t=80",
+"note": "Whiteboard guide steps, no coached player shown"
+},
+"9Optug2yfj8": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Review gameplay with captions, no rank graphic"
+},
+"XQj3LtKpNfs": {
+"rank": "Ascendant 1",
+"confidence": "medium",
+"where": "t=160",
+"note": "Tracker profile header reads ASCENDANT 1; video is Hooj x Fang"
+},
+"fwNPxjx47Xg": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Bottom ASCENDANT overlay is stream banner, not player rank"
+},
+"0EDe79bzgr8": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay and map; no rank shown"
+},
+"DiE5O4gwBIU": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Map strategy with Tiffae cam; no rank visible"
+},
+"23vb1hky1M0": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Tiffae review; no rank graphic visible"
+},
+"YiDucsJeSIc": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Tiffae spreadsheets; no rank graphic"
+},
+"UE3u6V7vQik": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Review clips with captions; no rank graphic"
+},
+"obspv94ExfU": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "VOD gameplay only"
+},
+"utSPucu6cSo": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "VOD gameplay and drawn math, no rank"
+},
+"LAQJsNfoXbI": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Live VOD review captions only"
+},
+"mIf6sqEH7uE": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Live VOD review captions only"
+},
+"zAoXJgipe0g": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Discord and gameplay, no rank"
+},
+"Y19pv9W4Wo8": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay clips only"
+},
+"N94WODYrWl4": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay clips only"
+},
+"rsOLI7w6N6I": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay and meme, no rank"
+},
+"Ox70VIknkGo": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Custom vs 5 stack title card, no rank"
+},
+"rUzpQTiSi4A": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay and map tool, no rank"
+},
+"SpBfGhz3ECM": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Discord and gameplay, no rank"
+},
+"dcUdmJpRac8": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Map plans and starting card, no rank"
+},
+"Qw-O8T3cHjI": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay and Discord, no rank"
+},
+"jm4eJRSKKpE": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Bottom ASCENDANT and 2W IMMORTAL are stream overlay"
+},
+"VFQ5H8Uptdw": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay only"
+},
+"lm-Eng5lBgE": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay and map tool, no rank"
+},
+"TLE_7Lu7Ook": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay and YouTube page, no rank"
+},
+"zSsq2hvKb6o": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay only"
+},
+"gRgfpzSWddA": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Tracker page unreadable, no rank legible"
+},
+"WH-g2F3qQY0": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Gameplay and map tool, no rank"
+},
+"s9CAD6UXU0A": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"ctrl3PhP0bU": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"uSa0ZnGtJgc": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"4nfx6OmxxCs": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=80,160",
+"note": "blurry clip filename text reads Ascendant 1.x"
+},
+"RM1BKe4PSuM": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"yfQnPKgADck": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"Ql19A44au7s": {
+"rank": "Ascendant 3",
+"confidence": "low",
+"where": "t=6,160",
+"note": "clip filename Ascendant3_Omen_Lotus, blurry"
+},
+"t9UGClVsh0g": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"1o93e9bh3S8": {
+"rank": "Ascendant 3",
+"confidence": "low",
+"where": "t=30,80",
+"note": "blurry clip label Pillar Lotus Ascendant 3"
+},
+"7rf5oBmWr4M": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"PMLsZYYAqJE": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"kEsO9paRsNY": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"JxDPg1F5IfU": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"vTIDjv-OX7I": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"0XlMN_dsJ6Y": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"aXf_QekNrPA": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"c9glPS_puk0": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"ulw954XslsI": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"aQ4L3DFIb2I": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"qep21MV9QlM": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"x2jWLdEhUd4": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30",
+"note": "blurry clip label Bind Lotus Diamond 2"
+},
+"z8_tnYD9hLc": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"wln7NXFn16s": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,80",
+"note": "blurry clip label date Diamond 2 Lotus"
+},
+"NE1X2KjP9Wg": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"zxUNyfypErA": {
+"rank": "Ascendant 2",
+"confidence": "low",
+"where": "t=6",
+"note": "blurry clip label Sunset Bind Ascendant 2"
+},
+"-SqvdpkAWUY": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"cGoqADSykfo": {
+"rank": "Ascendant 2",
+"confidence": "low",
+"where": "t=6,30",
+"note": "blurry clip label Ascend 2"
+},
+"DWjOEmFdBY0": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"y7svPs1ZvQ4": {
+"rank": "Ascendant 2",
+"confidence": "low",
+"where": "t=30,160",
+"note": "clip label Brimstone Split Ascendant 2"
+},
+"pRb1zNvUldI": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"12OZHDOp4O8": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank visible in frames"
+},
+"gBrxodae3Ao": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"1kg3_gTUZfE": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"p2Z5DJOAbbs": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"_YRTBeyhau0": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"A7cR05mf-7A": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"PMXGWjhEX1M": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"Us0zEVbfYhI": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"aKrVwMpuLmA": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"tAn0zdxSiYk": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"z7IB4I5-Og4": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"-uQmHbDzLK4": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"9TmtEBA81aQ": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"qejf4t66muY": {
+"rank": "Diamond",
+"confidence": "medium",
+"where": "t=30,t=160",
+"note": "VOD title bar reads Suva | Ascent | Diamond; tier digit blurry"
+},
+"LEeXWGKfwQY": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"ioYNLXamYAE": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"BX0QK8gpQpw": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"xbELlTvmY2k": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"BeJeW5RhJUw": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"0Lso3pGrxe0": {
+"rank": "Ascendant 3",
+"confidence": "medium",
+"where": "t=30,t=80",
+"note": "VOD title bar reads Sage, Asc3; blurry"
+},
+"KkpUdKDU8Gw": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"2vXfUoMwI4s": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"uQP1Dg9zYSo": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"iO6UF1xWgNw": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"0ONSYyzGHhY": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"JOqLLnNrHiE": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30",
+"note": "VOD title bar reads Fracture Diamond plus blurry digit"
+},
+"conZGvOFvvI": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"x4cZpT1THoY": {
+"rank": "Diamond 3",
+"confidence": "medium",
+"where": "t=6,t=80",
+"note": "VOD title bar reads Jett | Pearl | Diamond 3"
+},
+"-5YWWp0HIU8": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"JipByQrA-gU": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"Ef8MotGIJIA": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"MNeppxTANFc": {
+"rank": "unknown",
+"confidence": "high",
+"where": "none",
+"note": "no rank graphic visible in frames"
+},
+"D4LpkYENlL8": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Streamer gameplay and memes, no student overlay or rank"
+},
+"AL5u7pUriF4": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "No student name or rank overlay visible"
+},
+"eg7Z36Xznec": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Only giftcard overlay, no student rank shown"
+},
+"DnQF2q4NRIQ": {
+"rank": "Gold",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Overlay name VERGO with gold shield icon, tier unreadable"
+},
+"56Y66d4Xli8": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=6,30,80",
+"note": "Overlay name ARK4NGEL with teal icon, tier unreadable"
+},
+"fboIfTXG7eg": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Overlay name NOBI with teal icon, tier unreadable"
+},
+"FghJLzmSs0w": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Giftcard overlay only, no student rank"
+},
+"MT776BQCdyM": {
+"rank": "Radiant",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Overlay POLISHBOT pale gold icon; tier text unreadable"
+},
+"Ae6a3359y8k": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Overlay YEBOISLAYS with magenta Immortal-like icon"
+},
+"S-uP5eeIndA": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "t=80,160",
+"note": "Overlay LEAF with crimson star icon; title mentions Radiant"
+},
+"7ewfGGi7z8c": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Overlay POVEL with purple icon"
+},
+"HHZL7OwcDsA": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=30,160",
+"note": "Overlay ELO SNATCHER with teal icon"
+},
+"VB1FvgNfj3A": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "No student overlay visible, only title mentions Immortal lobbies"
+},
+"Q5L3CYM4o14": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "No student overlay or rank visible"
+},
+"IcjjW5wOMpI": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "t=30,80",
+"note": "Overlay RUI with magenta Immortal-like icon"
+},
+"sr7MKteUgCY": {
+"rank": "Silver",
+"confidence": "low",
+"where": "t=30",
+"note": "Overlay BELISR with white-grey diamond icon"
+},
+"iofYtnxjxas": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Overlay SAFFRONRICE with purple icon"
+},
+"7OHp5ryk99Y": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Overlay ONESWIFTYBOII with purple icon"
+},
+"iFxJpo1vu6w": {
+"rank": "Diamond",
+"confidence": "medium",
+"where": "t=30,80,160",
+"note": "Overlay HIGHOCTANE purple icon next to RANK: label"
+},
+"7wW05tTLaiE": {
+"rank": "not_applicable",
+"confidence": "low",
+"where": "t=6,30,80",
+"note": "Funday Friday and T3 inhouses, viewer games, no single student"
+},
+"XCk2qiYOCKc": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Drill video, no student overlay or rank visible"
+},
+"10mUnrhmp7s": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Overlay SHAQARONI with green icon"
+},
+"8fjNs0E2rmM": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Overlay JIRO with magenta star icon"
+},
+"AV0qqr-FFu0": {
+"rank": "not_applicable",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Funday Friday challenge, no coached student"
+},
+"RAG9Ne3obrI": {
+"rank": "Radiant",
+"confidence": "low",
+"where": "t=30,160",
+"note": "Overlay NRG S0M pale gold icon; pro analysis video"
+},
+"Qmlp-4iglAs": {
+"rank": "Platinum",
+"confidence": "medium",
+"where": "t=30,80",
+"note": "Overlay ANII teal icon; title says Platinum"
+},
+"fxmV2g5yUgw": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Overlay FANG with purple icon"
+},
+"Ej3HW_oArV0": {
+"rank": "multiple",
+"confidence": "low",
+"where": "t=30,160",
+"note": "Overlay JEFFORDS green icon t=30, teal icon t=160"
+},
+"2nAiONbUnpc": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Overlay SHUNITSU teal icon; Radiants in title are opponents"
+},
+"hiRdpzHIpME": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,160",
+"note": "Overlay ELIXOS with purple icon"
+},
+"3p5oBK9TdCc": {
+"rank": "Silver",
+"confidence": "low",
+"where": "t=30,160",
+"note": "Overlay ZAIRCE with white-grey diamond icon"
+},
+"W5d1sfPCUcY": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "t=30,160",
+"note": "THE GALAXER overlay crimson icon, tier not legible"
+},
+"EbEk5sXbOOM": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "T3 CHAT MODE overlay, no player rank icon"
+},
+"5z_4FOrPEO4": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,160",
+"note": "VALPS_Z overlay purple icon, tier not legible"
+},
+"LKCoTT7Geco": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "t=30,80",
+"note": "RUFFLZ overlay crimson icon, tier not legible"
+},
+"FJF8bDe2eXs": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30",
+"note": "THECRIMSONVIPER overlay purple icon, tier not legible"
+},
+"Cd_RRi6iQEQ": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "XARROW overlay purple icon, tier not legible"
+},
+"Lh0Nq8Yg2wI": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "BARIKADER overlay green icon, tier not legible"
+},
+"ctQkXxSCsY8": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "t=6,80,160",
+"note": "DEKIMUSTDIE overlay crimson star icon, tier not legible"
+},
+"JIpPbhUzBmI": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "t=6,30",
+"note": "REIZZ overlay crimson spiky icon, tier not legible"
+},
+"rUzzLd3ll_A": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "DETECTIVER7 overlay purple icon, tier not legible"
+},
+"FDLudhAQ8Fw": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "XIPHOIDSKEWER overlay purple icon, tier not legible"
+},
+"r-s0jk0m_yc": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30",
+"note": "AFONCAR overlay purple icon, tier not legible"
+},
+"ur4znljqKzE": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=6,30",
+"note": "SALGON157 overlay teal icon, tier not legible"
+},
+"Om2tiT9n0Gc": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=6,30",
+"note": "REIZZ overlay green icon, tier not legible"
+},
+"BMQfMUqX7Wc": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "AUSTIN overlay purple icon, tier not legible"
+},
+"5B8dh6SBoPg": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=6,160",
+"note": "SANSHINE overlay green icon, tier not legible"
+},
+"YYs5_-ijcoU": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "LEEKER overlay green icon, tier not legible"
+},
+"jDLE5QX0NQ4": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30",
+"note": "ORANGELIST overlay purple icon, tier not legible"
+},
+"NY4WBM1Ujwc": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "t=6,160",
+"note": "GLOW overlay crimson icon, tier not legible"
+},
+"AK_PaFQ-O34": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=6,160",
+"note": "PEEKABOO overlay pale green icon, tier not legible"
+},
+"KECIw5NEOck": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=160",
+"note": "FANG overlay green icon, earlier tiles blank"
+},
+"ZmXcGPaGc34": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "RANK: label with purple icon, tier not legible"
+},
+"DuGFgQVcuwM": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "t=6,160",
+"note": "MYROL overlay crimson icon, tier not legible"
+},
+"Pmup1zkqs0c": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "ICEBIRD overlay purple icon, tier not legible"
+},
+"USaBR66Jm14": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Blurry name, teal icon, tier not legible"
+},
+"xl7DqcjDa5I": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=6,160",
+"note": "WOLVESARROW overlay teal icon, tier not legible"
+},
+"Cid14pZ-Ztc": {
+"rank": "Radiant",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "WOODROW overlay blurry pale gold icon"
+},
+"h65j2UglIJ0": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "MR CAT MAN overlay teal icon, tier not legible"
+},
+"OtNx5LlWv0c": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "FAKEANANAS name only, no rank icon legible"
+},
+"zcIIQNmwx34": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=30,160",
+"note": "JPC 82RR overlay teal icon, tier not legible"
+},
+"8FgzmwJhUAo": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=6,30,160",
+"note": "Blurry SHINE/HALF overlay, teal icon, tier not legible"
+},
+"_4XRAe7sLmU": {
+"rank": "Gold 3",
+"confidence": "medium",
+"where": "t=160",
+"note": "Gold icon on stream overlay plus on-screen text \"Jett Gold 3 Pearl vod\""
+},
+"IJeoyb0Y9Us": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "No rank icon or text visible"
+},
+"Dt77UpzLihQ": {
+"rank": "multiple",
+"confidence": "low",
+"where": "t=30,160",
+"note": "Gold icon at t=30, purple Diamond-like \"RANK:\" icon at t=160"
+},
+"yh2y35jZa-Q": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Small purple \"RANK:\" icon only, blurry"
+},
+"q3LeI3KLupo": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Pink-purple overlay icon only, no tier"
+},
+"Gaq0DDphpJg": {
+"rank": "Diamond 1",
+"confidence": "medium",
+"where": "t=30,160",
+"note": "Text \"Omen Haven Diamond 1\" blurry; purple overlay icon"
+},
+"s3BjGQo8URs": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Purple overlay icon only"
+},
+"DD9DUBq5wu8": {
+"rank": "Diamond 3",
+"confidence": "medium",
+"where": "t=30",
+"note": "Text \"Lotus Diamond 3 Hardstuck\"; overlay icon green, conflicting"
+},
+"N42Tc8ipz-E": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,160",
+"note": "Pink-purple overlay icon only"
+},
+"H10xa0GmjPc": {
+"rank": "not_applicable",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Strategy board concept video; only teal leftover overlay icon"
+},
+"zS_z4BUh6p8": {
+"rank": "not_applicable",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "Theory guide with YouTube clips; green overlay icon only"
+},
+"rZes3hpwMZE": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=80,160",
+"note": "Purple overlay icon only"
+},
+"7hWS-26YL_Q": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Purple overlay icon only"
+},
+"PiMEHt4AWQE": {
+"rank": "not_applicable",
+"confidence": "low",
+"where": "t=30,160",
+"note": "Concept guide, strategy drawing; teal icon not clearly a student"
+},
+"bF_u_ZFAdtE": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,160",
+"note": "Pink-purple overlay icon only"
+},
+"c1a2BMAOx5U": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=30,80",
+"note": "Purple overlay icon only"
+},
+"ex4jIdBNk7s": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Webcam gameplay, no rank graphics"
+},
+"E8OAiSDTcHU": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Small purple banner icon only"
+},
+"MYaj5iXhEwo": {
+"rank": "multiple",
+"confidence": "medium",
+"where": "t=30,80,160",
+"note": "Gold 3 Jett clip at t=80, purple icon other clips"
+},
+"Puhu52wqEkA": {
+"rank": "Gold",
+"confidence": "low",
+"where": "t=80",
+"note": "Gold icon on same Jett clip as Gold 3 video"
+},
+"Ecde0z-XjNg": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Aim guide gameplay, only tiny banner icon"
+},
+"7AyKVIz_qJU": {
+"rank": "Gold",
+"confidence": "low",
+"where": "t=80",
+"note": "Gold icon on Jett clip, student video"
+},
+"1IjI3CLw2wE": {
+"rank": "Gold",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Gold icon top right, blurry"
+},
+"Tj8LSNr7WFk": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=6,30",
+"note": "Green overlay icon only"
+},
+"lrvoL8EwK4I": {
+"rank": "multiple",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Green icon, teal icon, tracker text Diamond 1; conflicting"
+},
+"Zxgudnl0abU": {
+"rank": "multiple",
+"confidence": "low",
+"where": "t=6,80,160",
+"note": "Green icon on some clips, gold icon on Jett clip"
+},
+"6-AqPbQjBEU": {
+"rank": "Gold",
+"confidence": "low",
+"where": "t=30,80",
+"note": "Gold icon left of minimap only"
+},
+"oIs5Mt19GMY": {
+"rank": "Gold",
+"confidence": "low",
+"where": "t=6,30,160",
+"note": "Gold icon top right, blurry"
+},
+"j01wsPa1kek": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "Raffle card and tracker, no rank icon"
+},
+"26z6PL2ZZZk": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=6,30,160",
+"note": "Purple icon; title text mentions hardstuck, tier unreadable"
+},
+"5yyqEbIvsBk": {
+"rank": "Gold",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "Gold icon left side only"
+},
+"0gzcFBvH8o0": {
+"rank": "Gold 1",
+"confidence": "high",
+"where": "t=160",
+"note": "GOLD 1 rank screen plus gold icon in all tiles"
+},
+"NvrWNmZB1Bo": {
+"rank": "Silver",
+"confidence": "low",
+"where": "t=30,80,160",
+"note": "white-grey student icon; t=6 shows odd pink star"
+},
+"ussRBM9lNh8": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=30,80",
+"note": "green icon, VOD label tier illegible"
+},
+"gn9Wr2-o8q8": {
+"rank": "Radiant",
+"confidence": "low",
+"where": "t=80,160",
+"note": "pale cream-gold icon top right, blurry"
+},
+"1ZU2rv9NZxE": {
+"rank": "Ascendant 3",
+"confidence": "high",
+"where": "t=6,160",
+"note": "label Ascendant 3 Jett Pearl, green icon"
+},
+"W1QYroFp3PU": {
+"rank": "Silver",
+"confidence": "low",
+"where": "t=6",
+"note": "grey-white icon bottom left only"
+},
+"iB590Rdw_Ko": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "green icon all tiles, tier not legible"
+},
+"Zke5g3Y3Lwc": {
+"rank": "Diamond",
+"confidence": "low",
+"where": "t=160",
+"note": "purple icon on rank tracker page"
+},
+"gjn-FMuW8RM": {
+"rank": "Gold",
+"confidence": "medium",
+"where": "t=30",
+"note": "clear gold shield icon, no tier"
+},
+"Lw4js1vMkF4": {
+"rank": "Diamond",
+"confidence": "medium",
+"where": "t=6,30,80,160",
+"note": "purple icon consistent all tiles"
+},
+"XrIrxWoQKsE": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=80",
+"note": "teal icon, other tiles blank or blurry"
+},
+"z1vPliORRE0": {
+"rank": "Ascendant",
+"confidence": "low",
+"where": "t=160",
+"note": "dull green icon, blurry"
+},
+"mJrTY6AwLfM": {
+"rank": "Ascendant",
+"confidence": "high",
+"where": "t=30,160",
+"note": "label JETT FRACTURE ASCENDANT, green icon"
+},
+"1jBoLIFpZI0": {
+"rank": "Diamond",
+"confidence": "high",
+"where": "t=30,80,160",
+"note": "label Green Ascent Diamond, purple icon"
+},
+"1OSmn1kZ48c": {
+"rank": "Diamond",
+"confidence": "medium",
+"where": "t=6,30,80,160",
+"note": "purple icon consistent, no tier"
+},
+"c_3FWi_dYj0": {
+"rank": "Platinum",
+"confidence": "low",
+"where": "t=6,160",
+"note": "teal hex icon, blurry"
+},
+"c386L7DL75s": {
+"rank": "Platinum",
+"confidence": "medium",
+"where": "t=30,80,160",
+"note": "teal hex icon consistent, no tier"
+},
+"6GGar-Vbwe4": {
+"rank": "Immortal",
+"confidence": "low",
+"where": "t=80,160",
+"note": "magenta-red star icon, no tier"
+},
+"G0lLTBhEqiQ": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank icon or text visible"
+},
+"eqzK87rsZNk": {
+"rank": "Silver",
+"confidence": "low",
+"where": "t=6,80,160",
+"note": "grey-white icon bottom left, no tier"
+},
+"7nXZI4lC2Gc": {
+"rank": "Silver",
+"confidence": "low",
+"where": "t=160",
+"note": "grey-white icon with chevrons, tier unclear"
+},
+"a-ZSlOYSPLQ": {
+"rank": "unknown",
+"confidence": "low",
+"where": "none",
+"note": "no rank icon or text visible"
+},
+"pU1wA0PaxWk": {
+"rank": "unknown",
+"confidence": "low",
+"where": "t=6,30,80,160",
+"note": "STUDENT POV RANK overlay icon is blank grey"
+}
+}

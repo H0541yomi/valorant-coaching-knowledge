@@ -1,0 +1,76 @@
+GROUP|0|B0039|B0143,B0303|Same advice to keep moving while peeking; B0143 adds wide swings and heal-tuck, B0303 adds jumping the corner when enemy searches.
+GROUP|5|C3582|C3586|Both say after losing two rounds, save or half buy Sheriff plus heavy shield to afford a full buy in round 4; C3586 adds the 2800 credit amounts.
+GROUP|5|C3581|C3593|Both say after losing round 1, save or force only Sheriff plus heavy shield; C3593 adds attacking together as five.
+CONFLICT|5|B0114,B0245,D0087|B0114 says buy full shields against Stingers and Spectres, D0087 says buy light shields against a full buy enemy to save money, B0245 says do not upgrade light to full unless maxed; economy and enemy weapon decide.
+CONFLICT|5|C1762,C3582,C3586|C1762 says buy rifle plus heavy shield in round 3 after losing round 2, C3582 and C3586 say save or half buy in round 3 after two losses; depends on how much money you have and what the enemy bought.
+GROUP|7|B0299|C0370,C2711|All say on high ping wide swing and take the fight instead of holding angles; C0370 and C2711 give the peeker advantage reason without a ping number.
+GROUP|11|B0219|B0296,C1387|All say buy the regen shield because you can fall back and regenerate; B0219 limits it to defense, C1387 adds the safer angle holding case.
+GROUP|13|D1449|B0224|Both say do not play the same defense position every round because the enemy adapts.
+GROUP|17|B0304|B0305|Both say delay your peek and let the teammate go first; B0305 adds mini-map awareness.
+GROUP|19|B0422|B0327|Both say practice faster Skye pop flashes around corners.
+GROUP|21|D1653|B0354|Both say defuse from the far left edge so the enemy sprays the wrong spot; B0354 adds committing to the defuse.
+GROUP|24|C3074|B0391|Both say do not lazy clear corners, check them properly.
+GROUP|27|C1404|C0286|Both say on eco rounds aim to damage the enemy economy rather than win the round; C1404 adds trade for kills and risky plays are fine.
+GROUP|27|C1524|C1784|Both give a 0.95 to 1 kill-death target on eco rounds; C1524 adds trade yourself, C1784 adds Shorty on controllers.
+GROUP|29|B0462|C0049|Both say train flicks in Aim Lab or Kovaak's.
+GROUP|30|C0814|C0003|Both describe the same drill of reviewing bad crosshair fights and recreating them with Yoru clones; C0003 adds a Guardian-only deathmatch recording.
+GROUP|33|C0765|C0016,C1112,C2335|All say keep the crosshair on the most probable angle at all times; C1112 adds height by weapon and health, C2335 and C0765 stress rotations.
+GROUP|34|C0264|C0017|Both say place the crosshair wider and on the opposite side of the peek; C0264 adds per-peek-type placement.
+GROUP|35|C0265|C0018|Both say gamble the crosshair on the single most probable angle (50/50 rule); C0265 adds relying on peripheral vision and flicks.
+GROUP|36|C0019|C0272|Both say align multiple angles into one position so only vertical micro corrections are needed.
+GROUP|37|C0776|C0023|Both say gather info with a jump spot before taking a fight across several angles.
+GROUP|39|C1244|C0036,C0244,C1037|All say attack C on Lotus three rounds in a row as five; C1244 and C0036 add fake in round four, C0244 adds smoke detail.
+GROUP|42|C0400|C0048|Both say if you lost info or control of an area expect enemies there and be ready.
+GROUP|43|C0133|C0052|Both say Hush should use dash for one-and-done or fast peeks to reset.
+GROUP|44|C0409|C0063,C0393|All say take tree control first when attacking A on Lotus; C0393 adds covering the drop, C0409 adds dash for rubble.
+GROUP|50|C1989|C0110,C0218,C1721|All say swap the Operator for an automatic weapon in retakes or small-number fights; C1989 and C1721 keep it only at very low HP.
+GROUP|51|C0116|C1851,C2084,C2117|All say never surrender and play every match to the end; C2084 and C2117 add attitude and no trolling.
+GROUP|55|C0150|C1666|Both say in a 1v2 clutch separate the enemies into 1v1 fights before they connect.
+GROUP|56|C2359|C0371,C1990|All say hold angles as tight as reaction time allows; C1990 adds hold wider with high ping or slow monitor.
+GROUP|57|C1504|C0155,C1452,C1622|All say support the most aggressive teammate who is most likely to die and play the refrag; C1622 and C0155 are post-plant, C1452 and C1622 mention Raze.
+GROUP|58|C0194|C0156|Both say use the Bandit as an eco weapon at 600 credits.
+GROUP|60|C0164|C0188|Identical advice for a 3v2 with 58 seconds: slow down, push through main as three, bring the teammate back.
+GROUP|62|C0728|C0182|Both say learn fundamentals first, then become efficient at them; C0728 lists the fundamentals in order.
+GROUP|63|C1401|C1454,C1805|All say use the 20 second rule: cut the noise then re-hit rather than keep pushing or rotating; C1454 adds a 70 percent figure, C1805 adds hold B main.
+GROUP|64|C0561|C0718|Both say lead and navigate teammates in the first four attack rounds.
+GROUP|64|C1405|C1791,C2749|All say use the first four rounds to learn enemy tendencies and where they play; C1405 adds counter in rounds four to eight.
+GROUP|65|C0231|C1864|Both list the same four factors for reaction time to hold tight pixel angles; C0231 is more detailed.
+GROUP|71|C1003|C0294|Both say lurk only when you are 100 percent sure it works; C1003 adds a 5 percent of rounds figure.
+GROUP|72|C3638|C0304|Both say swap the Operator for an automatic weapon in 1v1 or 2v1; C0304 adds full HP condition.
+GROUP|73|C0766|C0309|Both say cover the angle your teammates are not covering when pushing together.
+GROUP|75|C0458|C0318|Both say learn lineups to destroy the three Summit switches through smokes.
+GROUP|76|C0319|C0467|Both say fight for mid control on Summit when five-man executes fail.
+GROUP|77|C0488|C0329|Both say treat Summit defense as a fast rotation map; C0488 adds the A, B, mid priority.
+GROUP|82|C0394|C0582|Both say in post-plant play as aggressively as your most aggressive teammate; C0582 adds the win condition alternative.
+GROUP|85|C2037|C0430|Both say do not try to hold a site alone in the first round; C2037 adds make numbers and retake.
+GROUP|88|C0864|C0648|Both say do not main Deadlock in solo queue until Immortal 3; C0864 adds Sage and secondary sentinel use.
+GROUP|91|C0877|C0834,C0519|All say defend Haven with A first and garage in round two; C0834 and C0877 add C then B and later rounds, C0519 is round-limited.
+GROUP|91|C0893|C0540,C0842|All say attack Haven with A and C first and B as last resort; C0893 and C0842 add sentinel and Cypher adjustments.
+GROUP|92|C0878|C0521|Both give the round one Omen Haven defense buy with Classic and Shorty; C0878 adds smoke use for allies.
+GROUP|93|C0544|C1143|Both say a bad play that worked is still a bad play; C1143 bundles other advice.
+GROUP|94|C0716|C0565|Both give Split attack priority A, B, mid as five; C0716 adds Sage and fake in round four.
+GROUP|95|C0570|C1528|Both say take Classic fights only within about 20 meters; C0570 adds strafing and two-bullet limit, C1528 adds what to do at range.
+GROUP|96|C2633|C0611,C1266,C2598,C3495|All say put push to talk on a keyboard key not a mouse button; C0611 and C1266 add mute key, C2598 allows ADS hold on mouse.
+GROUP|97|C0615|C1271|Both say stereo not mono and consider HRTF with voice over ducking; C1271 notes the coach does not use HRTF.
+GROUP|97|C2607|C2925|Both say keep HRTF off and use stereo; C2607 adds EQ mix.
+CONFLICT|97|C0615,C1271,C2607,C2925|C0615 and C1271 say turn on or consider HRTF, C2607 and C2925 say keep HRTF off; HRTF may only help cheap headphones.
+GROUP|98|C2495|C0618,C2613,C3722|All say turn off Windows pointer precision and mouse acceleration; C0618 allows a three week test, C3722 adds DPI choice.
+GROUP|98|C2494|C2614|Both say DPI at 800 or above and polling rate 1000 Hz.
+GROUP|98|C2503|C3726|Both say keep scope multiplier at 1 and inverted mouse off.
+CONFLICT|98|C0617,C1255,C2494,C3722|DPI advice differs: C0617 says above 1600 with polling up to 8K if PC handles it, C1255 says 800 or higher with polling max 2000, C2494 says 800 or above with 1000 Hz, C3722 says any DPI (400 used).
+GROUP|99|C0619|C1252|Both say stay on one sensitivity for a long period; C1252 adds avoid mouse acceleration.
+CONFLICT|100|C0621,C1254|Two procedures to find sensitivity: C0621 uses three weeks per setting over nine weeks, C1254 uses about a month each; both test 20 percent steps.
+GROUP|101|C0622|C2501|Both say do not change sensitivity after one bad game; C0622 lists when changing is justified.
+CONFLICT|102|C0625,C0805|C0625 says sit as close to the monitor as possible, C0805 says sit far enough to see the whole screen with only eye movement because close costs peripheral vision.
+GROUP|103|C1581|C1054|Both list the same nine skill sets to improve; C1054 adds do not blame others.
+GROUP|103|C1055|C0740,C1583|All say focus by elo: Iron to Diamond 3 knowledge and mechanics, Ascendant to Immortal 2 team play and mentality, Immortal 3 up adaptiveness.
+GROUP|104|C1584|C0636,C1057,C1920|All say team composition matters little below Immortal 3 if you have a good controller; C1584 and C1920 add master two agents.
+GROUP|104|C1058|C1395,C1142|All say master two agents plus two alternates up to Immortal 3; C1142 adds never fill and learn a controller.
+GROUP|105|C1577|C0639,C0859,C1056|All say main versatile self-sustainable agents with solo carry potential covering about 90 percent of scenarios.
+GROUP|105|C1591|C1082|Both say newcomers below Ascendant should main movement and flash agents rated B tier or above; C1591 lists agents.
+GROUP|108|C3591|C0709|Both say buy the heavy shield on full buys; C3591 allows light in round one or saving.
+CONFLICT|96|C3732,C2633,C3495|C3732 says put push to talk on a mouse side button to talk while shooting, C2633 and C3495 say never put it on a mouse button because it hurts aim.
+GROUP|111|C1339|C0749,C0974,C1141,C2010,C2101|All say about 40 percent of games are out of your control so aim for roughly a 55 to 60 percent win rate.
+GROUP|111|C1331|C0743,C1594|All say about 40 percent of games are out of your control but the rest come from your own mistakes, so self-reflect.
+CONFLICT|74|C0317,C0463|Both plan three same-site executes then a fake in round four on Summit but C0317 says push B and C0463 says push A.
+CONFLICT|31|C0006,C1959,C1985|Headshot rate guidance differs: C0006 gives 20 percent overall and 35 percent with rifles, C1959 says above 25 percent with rifles is enough, C1985 says never above 20 overall and 26 to 30 with rifles worked.

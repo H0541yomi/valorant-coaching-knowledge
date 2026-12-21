@@ -1,0 +1,57 @@
+GROUP|S05|W1142|W3420,D1395,W3147,W2826,W3292|Judge play by process and quality of the play, not the result or rank; D1395 gives a checklist metric, W3147 and W3292 reframe the win condition.
+GROUP|S05|C2255|C0116,C1996|Never surrender and play to the last round; C1996 adds keep leading and playing for the comeback.
+GROUP|S05|W2145|W1735|Only take fights that are at least 50 percent on average.
+GROUP|S05|C2976|C2907,W692,W3092|Play faster and more aggressively, take space and force the action instead of waiting passively; W3092 adds solo queue and Radiant framing.
+GROUP|S05|B0426|B0438,B0424|Actively look for fights every round instead of waiting in the same place.
+GROUP|S05|B0440|W2226,W1154|Deliberately overshoot with aggression first, then dial back to find the right level.
+GROUP|S05|W1349|B0427,W1643,W2586,W2584,D1585|Vary play style, pace, starts and routes so you are not predictable.
+GROUP|S05|B0235|B0141,C0966|Make one plan every round with the team on the same page and commit to it.
+GROUP|S05|W1081|W645,W2259,W2389|Plan in the pre-round, then trust intuition and commit to the decision mid-round.
+GROUP|S05|C1852|W957|Do not be afraid of or over-respect opponents, even at higher elo.
+GROUP|S05|B0057|W3312|Play with confidence; confident play beats timid play and over-confidence is easier to fix than fear.
+GROUP|S05|C2561|D1333,C0407,W1942,D0430,C2961,C1340,D1549|Raw aim is a small part of winning; work on positioning, game sense, utility and decision making too.
+GROUP|S05|C1331|C1032|About 40 percent of games are out of your control but the rest you could have played better; C1032 adds judging by impact.
+GROUP|S05|C2329|C2777,C2138,B0052|Keep repeating what works until it stops working or enemies adapt, then analyze.
+GROUP|S05|W1909|B0403,W1380,W1120,W1471,C0208,C2716,C1327|Track enemy habits and positions from earlier rounds, assume they repeat, and build your plan and reads on that.
+GROUP|S05|W1589|W2562,C1648|Slow down and think before acting instead of auto-pushing or rushing decisions.
+GROUP|S05|B0411|B0139|Play gun rounds with the same aggression as eco or pistol rounds.
+GROUP|S05|C1312|W3059|Stop forcing kills; play for the objective and closing the round.
+GROUP|S05|B0097|D0671,D1083|Take the timing right away; do not wait for a perfect moment or hesitate.
+GROUP|S05|W790|W795,W1272|Take duels without fear of losing; back yourself with ego and confidence.
+GROUP|S05|W3194|D0825|Take risks and get rid of fear instead of playing scared.
+GROUP|S05|C1811|C1411,B0454|Adapt or stop repeating a play that keeps failing or gets punished; C1811 gives the two and three fail rule.
+GROUP|S05|W2457|W1293|Treat the game as casual fun with no stakes and try things like a knife kill.
+GROUP|S05|C2086|C2800,C1966|The first three to four rounds are the most important; try hard and have a plan.
+GROUP|S05|C2305|C2017,C0585,W1993,W511,W2822,W497,C2769|Check and use the mini-map often to see teammates and enemies and adapt.
+GROUP|S05|C3553|C1724|Keep communication positive and non-toxic even while losing.
+GROUP|S05|W3342|W3079,W2918,W1091,W3289,W1323,W868|When you cannot shoot (reloading, knife out, not first in line) look at the mini-map instead of the crosshair.
+GROUP|S05|W3080|W2600,W1671|While holding an angle keep the crosshair on it and do not look at the mini-map.
+GROUP|S05|C3067|C0603,D1269,W2169,W1856,C2584|Set mini-map settings so you can see the whole map including the other site.
+GROUP|S05|W2620|W1413|Place all enemies on the mini-map from earlier rounds and known info and commit to a read.
+GROUP|S05|W2612|C0554|Track enemy habits across rounds, optionally write them down, and exploit them.
+GROUP|S05|W1812|W700|Enemy formation is a chain or string of limited length so a far flanker means the rest are near.
+GROUP|S05|C1757|C1522,C1396|KAST around 75 percent is good; below that avoid pointless deaths and play team and refrag.
+GROUP|S05|W2729|D1792|Use mini-map and teammate info to refrag instead of swinging blind again.
+GROUP|S05|W770|D1307,W2462|Move silently so enemies do not know when you are coming.
+GROUP|S05|W2124|W2129,W2343,W3359|Bunny hop and air strafe across open space or around corners instead of running straight.
+GROUP|S05|C2652|C2653|Do not crouch at the start of a fight; spray standing first and crouch mid-spray to cut spread.
+GROUP|S05|W2062|W2063,W533,D1234|Do not hold forward to close in on an angle; move sideways or diagonally so the enemy cannot head-on peek you.
+GROUP|S05|C0361|W311|Cross enemy aim along the path perpendicular to their line of sight.
+GROUP|S05|C0357|C0358|Practice dead zoning to shoot at zero velocity; C0358 adds not to ignore counter strafing.
+GROUP|S05|W3056|W2983|With the Operator stay still when holding and do not wiggle.
+GROUP|S05|D1832|W2982,W3054|After an Operator shot reposition or rotate immediately instead of holding the same spot.
+GROUP|S05|W031|W535|Slice the pie and expose one angle at a time instead of walking forward.
+GROUP|S05|D1929|W330,W585|Make fast committed peeks instead of slow shift-peeking close angles.
+GROUP|S05|D1888|W147,D0997|Move the crosshair to the next angle before peeking it and keep aim in sync with movement.
+GROUP|S05|B0111|W3201,W964,W1222,W2103,W1375|Join the fight or help teammates immediately instead of staying back or waiting.
+GROUP|S05|W2512|D0004|Glance at the mini-map for the side you are about to expose or peek before doing it.
+CONFLICT|S05|W3417,W2404,D1931|Play more games versus play fewer games with a cap.
+CONFLICT|S05|C0555,D1470,D1737|Doing nothing and staying safe can be best versus prefer an aggressive attempt over doing nothing.
+CONFLICT|S05|C1944,C3378|Take the draw in overtime versus play the overtime instead of voting for a draw.
+CONFLICT|S05|W3059,C1312,W1278|Stop hunting kills and play the objective versus take every fight yourself instead of playing for post-plant.
+CONFLICT|S05|D0501,W3080,W2600|Glance at the mini-map in the middle of combat versus never glance at it while holding or fighting.
+CONFLICT|S05|C2652,C2653,W484|Crouch mid-spray to cut spread versus do not crouch spray.
+CONFLICT|S05|C0359,W2062|Never use W plus A or D versus walk diagonally to un-swing the angle.
+CONFLICT|S05|W2145,W2167|Take fights at 50 percent or better versus only 60 to 40 and never 50-50.
+CONFLICT|S05|W3092,W2040|Play fast and aggressive versus slow your pace down and wait for them.
+CONFLICT|S05|D1621,C1128,W2822|Focus on your screen not the mini-map versus keep eyes on the mini-map about half the time.

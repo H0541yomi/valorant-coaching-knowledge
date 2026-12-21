@@ -1,0 +1,86 @@
+GROUP|S04|D0790|D1730|identical advice: crouch peek to change head level and throw off pre-aim; D1730 adds isolating the fight
+GROUP|S04|C2634|C1011|identical advice: use ADS for precision; C2634 adds hip fire when no benefit and the unscope technique
+GROUP|S04|C2704|C3184|identical advice: use smokes or dashes to close the gap to enemies; C2704 adds practicing kill distances
+GROUP|S04|D0985|D0139|take dry duels with mechanics first, use utility afterwards instead of dumping it up front
+GROUP|S04|C1408|W998|identical advice: jump spot for info first, then take the fight
+GROUP|S04|D0003|W640|peek or swing when the enemy is distracted or looking away
+GROUP|S04|D1643|C1497,B0357|vary lurks so the enemy cannot predict you; B0357 varies speed, D1643 adds lurk less on pistol
+GROUP|S04|D1009|B0010,C2983,C1320|do not lurk too much, play with the team and trade on site
+GROUP|S04|D0192|D0286|double or fake lurk to pull defenders while the team hits
+GROUP|S04|C1003|C1359|lurk only when team play is not working or you have a read; C1359 lists more triggers
+GROUP|S04|W2500|D1761|lurk value is delaying rotations and pinning defenders, not kills
+GROUP|S04|W2583|W977,W2805|assume the opponent plays correctly; W2805 adds finding their deviations later
+GROUP|S04|W2115|W1447|assume the enemy has a reason and you are the one missing something, not that they are bad
+GROUP|S04|D0562|C1339|accept variance and that some fights are out of your control
+GROUP|S04|C0039|C1856,C1040|adapt your style to teammates, enemies and situation instead of one fixed plan
+GROUP|S04|W2321|D1635|adapt to what teammates commit to and play off them
+GROUP|S04|W3160|D0607|accept more aggression and risk instead of only correct play
+GROUP|S04|D1472|D1592,D1353|ask yourself why you play or grind and commit accordingly
+GROUP|S04|W2607|W2604|hunt the first duel with high ego then play smart afterwards
+GROUP|S04|W583|W654|keep pushing and hunting after a kill; W654 adds heated mindset
+GROUP|S04|W1108|D1141|pause after a kill to reset and relax before the next angle or fight
+GROUP|S04|W1264|W1906,W2540|peek slowly or shift when far from the corner, use big steps or pre-aim and slice when close
+GROUP|S04|D0638|D1109|clear angles in small short peeks and be ready to stop on each
+GROUP|S04|W2367|W203|mentally rehearse or visualize the enemy and your first movement before you peek
+GROUP|S04|D1631|D1545|initiators should not lurk while the team needs their utility
+GROUP|S04|C0778|C1418,C1797,C1462,C0400|clear every angle yourself and expect enemies anywhere; C1462 says do not trust teammate recon
+GROUP|S04|W932|W521|do not rush the shot, hold fire until the crosshair is settled on the head
+GROUP|S04|W828|D0569,W1831|do not blame teammates, find what you personally could do better
+GROUP|S04|W1525|W2770,W1550|judge a decision by its quality not by the outcome
+GROUP|S04|W2244|W553,D0766,W580|start aggressive because dialing aggression down is easier than building it up
+GROUP|S04|C1829|C3386,C0747|do not surrender or give up on the match
+GROUP|S04|C2736|C2257,C1726|play on several accounts to disconnect from rank and results
+GROUP|S04|W3199|W1388,W3198,D0840,W525|ignore or hide enemy ranks and names and treat each fight as winnable
+GROUP|S04|W709|C3334,W1710,B0294|do not repeat the same plays or setups every round, be less predictable
+GROUP|S04|W1877|W2796,D1461|fix sleep and health habits outside the game
+GROUP|S04|C3486|C3304,C1939,C3502|do not queue ranked when tired, tilted or unmotivated
+GROUP|S04|W3196|W1280,W2376|fight in ranked rounds the way you fight in deathmatch
+GROUP|S04|W2333|W2677,W2539,D1378|use a consistent pre-round routine to get into performance mode
+GROUP|S04|D1722|W2975|have a concrete plan every round instead of autopilot
+GROUP|S04|W1080|W740,B0090|commit to one decision and only change it on new info
+GROUP|S04|W1169|W615,D0341|commit fully to the fight after peeking instead of leaving after the first shots
+GROUP|S04|D1720|W563,W545|be the aggressor or peeker instead of passively holding
+GROUP|S04|D1848|D1957|play together as a group and trade instead of solo plays
+GROUP|S04|D1401|D1473|be kind to yourself after mistakes or a bad day
+GROUP|S04|C2507|C1550,C3501,C0963|do not rely on or expect things from teammates, control your own outcome
+GROUP|S04|D0420|D0556|do not isolate when struggling, ask others for help
+GROUP|S04|C0924|C0964|get out of your comfort zone and try new settings or styles
+GROUP|S04|C3007|C3236|do not chase trainer scores, aim to improve in real games
+GROUP|S04|W2184|W572,W1291,W1935,W1923,D0942|focus on movement, aim and fight fundamentals before strategy
+GROUP|S04|D0191|D0014|do not overheat or chase more fights after a successful kill or site
+GROUP|S04|W2561|W2625|do not play greedy when ahead, take the safe option or spend utility for info
+GROUP|S04|W2107|W1046|do not dry peek, take fights with utility or team info
+GROUP|S04|B0155|B0178|follow your instinct and intuition
+GROUP|S04|B0393|B0333|decide instantly and act once you know what to do
+GROUP|S04|W2400|C1394,C0779|expect rank dips and non-linear progress
+GROUP|S04|C1380|D0117,C2720|do not rage or be toxic, stay in control
+GROUP|S04|C0380|D1713,C3615|value round impact and conversion over kill counts
+GROUP|S04|B0209|B0146|be fully present and make a plan in the pistol round
+GROUP|S04|B0458|B0410|play snappy, active and instinctive and have fun
+GROUP|S04|B0022|B0159|do not smoke everywhere every round, vary your role
+GROUP|S04|W3261|D1393,D1712|find your weakest area or limiting factor and work on it
+GROUP|S04|C0118|W1224|hide or fake your location so the enemy death cam does not reveal you
+GROUP|S04|C3399|D0899|build a public name or brand for visibility
+GROUP|S04|C0961|C1549,C0750|network with other players on the way to going pro
+GROUP|S04|W600|W603,D0372,W599|be ready for the fight before it happens with a plan for it
+GROUP|S04|C1885|C1923,C1902,C1974|compensate for teammates mistakes and play around them
+GROUP|S04|D0497|D0495,D0517|act and do the work instead of waiting for perfect
+GROUP|S04|W1134|W3107|commit fully and put in real effort
+CONFLICT|S04|W1254,W473,C1855|lurk every round vs lurk 3 to 5 rounds vs lurk about 10 percent
+CONFLICT|S04|W583,W654,W2454,W1255,D0191|push after a kill vs pull back and stay hidden after a kill
+CONFLICT|S04|D1686,B0300,D1330|bursts instead of taps vs tap fire instead of bursting
+CONFLICT|S04|D0791,B0300|do not hold crouch vs crouch and hold
+CONFLICT|S04|D0393,D1735|swing close to the wall vs swinging close to the wall is death
+CONFLICT|S04|W1341,C1829,C3386|accept some games are not winnable vs never give up
+CONFLICT|S04|W652,W2613,W709,B0294|do not worry about being predictable vs be less predictable
+CONFLICT|S04|C1560,W1710|repeat same execute 2 to 3 times vs do not run the same playbook every round
+CONFLICT|S04|D1187,W2456,W2043|go through the smoke and fight vs do not push into smoke
+CONFLICT|S04|W2107,W1046,D2015,D0985|do not dry peek vs take dry fights
+CONFLICT|S04|B0155,W596|follow intuition vs ignore intuition and push
+CONFLICT|S04|W2383,D1722,W2975|play on autopilot vs do not autopilot
+CONFLICT|S04|C3020,D1848|be a one-man army vs do everything as a group
+CONFLICT|S04|W597,C0382|do not cover the flank vs assume they are flanking behind you
+CONFLICT|S04|C0400,W1707|check every corner vs do not clear low-odds corners
+CONFLICT|S04|W2713,D1420|careful when down numbers vs aggress when down numbers
+CONFLICT|S04|D0843,C0924|stay on one set of settings vs test settings
+CONFLICT|S04|W652,C3500|do not over-respect opponents vs treat every opponent as a pro

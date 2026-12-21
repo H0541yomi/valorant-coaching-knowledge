@@ -10,6 +10,11 @@ from pathlib import Path
 MAPS = {'Ascent', 'Bind', 'Breeze', 'Fracture', 'Haven', 'Icebox', 'Lotus', 'Pearl', 'Split', 'Sunset', 'Abyss', 'Corrode', 'Summit'}
 COACH_PREFIX = {'bonkar': 'B', 'dopai': 'D', 'charlatan': 'C'}
 videos = [json.loads(line) for line in open('coaches/work/videos.jsonl')]
+VIDEO_READS = json.load(open('work/ranks_video.json'))
+FOOTAGE = {}
+for _line in open('coaches/work/footage.txt', encoding='utf-8'):
+    _parts = _line.rstrip('\n').split('|')
+    FOOTAGE[_parts[0]] = _parts
 
 
 def video_rank(video_number, rank_lines):
@@ -18,11 +23,33 @@ def video_rank(video_number, rank_lines):
         if who in ('coached player', 'viewer'):
             return {'player_rank': rank, 'rank_source': 'transcript', 'rank_subject': who}
     video = videos[video_number]
+    graphic = VIDEO_READS.get(video['id'])
+    if graphic and graphic['rank'] not in ('unknown', 'not_applicable', 'multiple') and graphic['confidence'] in ('high', 'medium'):
+        return {'player_rank': graphic['rank'], 'rank_source': 'video_graphic', 'rank_subject': 'coached player'}
     if video['player_rank'] != 'unknown':
         return {'player_rank': video['player_rank'], 'rank_source': video['rank_source'], 'rank_subject': 'unverified'}
     for seconds, rank, who in rank_lines.get(video_number, []):
         return {'player_rank': rank, 'rank_source': 'transcript', 'rank_subject': who}
+    if graphic and graphic['rank'] in ('not_applicable', 'multiple'):
+        return {'player_rank': graphic['rank'], 'rank_source': 'video_graphic', 'rank_subject': graphic['rank']}
+    if graphic and graphic['rank'] != 'unknown':
+        return {'player_rank': 'unknown', 'rank_source': 'video_graphic', 'rank_subject': 'unknown', 'rank_candidate': graphic['rank']}
     return {'player_rank': 'unknown', 'rank_source': 'none', 'rank_subject': 'unknown'}
+
+
+def apply_footage(rule):
+    """Record the footage review result on a rule: clarified rules get the frame description, the improved visual check and a frame link and no longer need a screen check; reviewed-but-unclear ones are marked so; the rest stay unreviewed."""
+    result = FOOTAGE.get(rule['id'])
+    if not result:
+        rule['screen_status'] = 'not_reviewed' if rule['screen_needed'] else 'not_needed'
+        return
+    rule['screen_status'] = 'clarified' if result[1] == 'clarified' else 'unclear_after_review'
+    if result[1] == 'clarified':
+        rule['screen_needed'] = False
+        rule['frame_shows'] = result[2]
+        rule['vod_check_visual'] = result[3]
+        rule['frame_url'] = '%s&t=%ds' % (rule['source']['url'].split('&t=')[0], rule['source']['seconds'] + 4)
+        rule['frame_basis'] = 'one 320x180 storyboard still taken 4 seconds after the passage start'
 
 
 def update_coverage(coach, reviewed_ids, none_ids):
@@ -75,6 +102,7 @@ def main():
             for index, rule in enumerate(rules, 1):
                 rule['id'] = '%s%04d' % (COACH_PREFIX[coach], index)
                 rule.update(video_rank(rule.pop('_video_number'), rank_lines))
+                apply_footage(rule)
                 handle.write(json.dumps(rule, ensure_ascii=False) + '\n')
         update_coverage(coach, {rule['source']['video_id'] for rule in rules}, {videos[number]['id'] for number in none_videos if videos[number]['coach'] == coach})
         print(coach, len(rules), 'rules,', sum(rule['screen_needed'] for rule in rules), 'need screen check')

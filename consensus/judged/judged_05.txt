@@ -1,0 +1,114 @@
+GROUP|567|W1237|W3313,D1387,C1031|Do not blame teammates or team; take responsibility and ask what you could have done differently; C1031 adds ego and rank-stall framing
+GROUP|571|C3011|W3360|Practice Spider Shot 180 for continuous 180 swipes
+GROUP|574|W462|W402|Be scoped, weapon ready and crosshair at head height before exposing the angle
+GROUP|576|C0603|C1256,C3728|Mini-map setup: see whole map, vision cones on, region names on; differ on rotating versus fixed preference
+CONFLICT|576|C1256,C3728|C1256 says fixed and centered if map awareness is bad; C3728 and C0603 favor rotating; both stated as personal preference
+GROUP|577|W2715|W480|Study a strong player on your agent and take notes of their plays
+GROUP|578|W483|D1231,D1325|Keep crosshair at head height when holding or pre-aiming; low crosshair loses the first shot
+GROUP|578|W3335|W2542|Crouch and hold the angle then spray as the enemy comes out; W3335 adds ADS and a Recon or flash exception
+GROUP|579|W2333|W1821|Build a fixed pre-round routine checking economy and enemy info before making a plan
+GROUP|580|W492|W506|Check economy and enemy or orb status before calling the pre-round strat
+GROUP|581|C0296|C0008|Take body shots when they kill a low health enemy; C0008 adds low self HP case
+GROUP|581|D0804|D0327|Jett knives: three body shots instead of headshots; D0804 adds damage and movement detail
+GROUP|585|W3316|W858|Practice mechanics every day and compare week to week below Gold
+GROUP|585|W528|W2252,D1182|Lock Reyna while below Gold; W2252 adds two games a day and no crouch spray; D1182 adds lowering sensitivity
+GROUP|588|W2537|W534|Make the first bullet a dead zone then burst; W534 adds pacing variation
+GROUP|589|W3351|W538,W544|Keep crosshair at level head height by default even with knife out; W544 allows raising for higher angles
+GROUP|590|W2515|W542|Return crosshair to head height immediately after a kill
+GROUP|591|W1926|W567|After first 3 to 4 seconds push with shift held toward the enemy; do not stop or back away
+GROUP|594|W594|W591|Keep 3300 for next full buy using the fixed list of buys; W594 gives the checklist order
+CONFLICT|595|W598,D0803|W598 says use normal deathmatch not team deathmatch; D0803 says play deathmatch then team deathmatch for multifrags
+GROUP|596|W1177|W632|Go first until the choke then second out on site behind entry; W632 adds scoring percentage
+GROUP|597|W927|W3155,W650|Keep mini-map player centered so you can aim with it
+GROUP|597|D0504|B0380|Rotate on, player centered off, zoom 0.9 to see whole map; D0504 adds size and vision cones
+CONFLICT|597|W927,W3155,W650,D1588,B0380,D0504|W927 W3155 W650 D1588 keep player centered on; B0380 and D0504 turn it off to show the whole map; choose by whether you aim from the mini-map
+GROUP|598|W864|W660|Run up knife out and fight alongside the teammate instead of routing behind; W864 adds numbers condition
+GROUP|599|W1348|W2989|Use teammate gunfire as the trigger to check the minimap
+GROUP|600|W871|W676|Follow the most aggressive teammate and act together; do not solo push
+GROUP|601|W1303|W683|Buy heavy armor when enemy has weak guns or is on eco; W683 adds telling the rich teammate
+GROUP|601|W1571|W2160|Light armor unless credits after buying exceed about 6000; W2160 adds Shorty and Raze chip detail
+GROUP|602|W705|W1063|Copy lineups and details from high ranked players instead of inventing your own
+GROUP|604|W1261|W1621|Close to a corner swing out fast without shift walking; no baby steps
+GROUP|604|W2211|W986|Back away from corners and prefer an over-swing to baby steps
+GROUP|604|W748|W2209,C2485|Keep moving until crosshair is on target then stop and shoot
+GROUP|607|W2923|W791|Rank advantages: fight-suited gun first then off angle then peekers advantage
+GROUP|607|W816|W2947|Prefer holding an off angle over peeking; peekers advantage only applies in very equal fights
+GROUP|609|W795|W2925|Take the aim duel without fear against a stronger player
+GROUP|610|W796|W2928,W2931|Commit to crouch spray at mid range once you feel you tagged; W2931 says feel is enough without hit marker
+CONFLICT|610|W2843,W2931,W796|W2843 says confirm the first shot tagged before committing; W2931 and W796 say commit on feel without confirmation
+GROUP|610|W813|W2946,W2012,C2682|Hold angles still without small wiggles; W2012 and C2682 add Operator accuracy reason
+GROUP|610|B0250|D0407|Never stand still while holding an angle; keep moving or strafe
+CONFLICT|610|W813,W2946,W2012,C2682,W1263,B0250,D0407|W813 W2946 W2012 C2682 say stand still without wiggles when holding; W1263 B0250 D0407 say never stand still and keep moving; wiggle may suit weaker aim and stillness suits Operator holds
+GROUP|611|W797|W2929|Make bursting the default gunfight approach and crouch spray only when it fits
+GROUP|611|W3206|W966|Use utility only when needed and underuse rather than overuse
+GROUP|612|W798|W2930|Take starting positions with a teammate so a death is traded
+GROUP|613|W2934|W799|Brimstone on Fracture attack: use Arcade or A split and avoid Dish without a flash or movement
+GROUP|614|W801|W2936|Start Fracture attack with the team and do not stand alone on Dish side
+GROUP|615|W802|W2937|Avoid forward momentum when peeked in a corridor; stop or use utility first
+GROUP|616|W2941|W807|Keep pressuring an enemy weak link until they change something
+GROUP|617|W2926|W810|Do not swing after a kill; let a teammate help
+GROUP|618|W2944|W811|Shallower contact takes first shot; deeper-seeing player swings after
+GROUP|619|W812|W2945,W2413|Do not assume solo teammates swing off your contact; swing off theirs unless they call
+GROUP|619|W3084|W821,D0944|Swing off a teammate contact or utility to take the trade
+GROUP|619|W3085|W3371,D0006|Stand close to the wall when swinging off a teammate to expose angles fast; D0006 adds backing up to isolate a duel
+GROUP|620|W2949|W818|Swing right before the enemy swings
+GROUP|621|W2950|W819|Icebox defense: drop down crouch against wall and commit to the spray when they peek mid
+GROUP|622|W2951|W820|Crouch and rat in an off angle to pick off the lone likely peeker
+GROUP|623|W1829|W822|Play about five games a day to reach Radiant
+GROUP|624|W2651|W825|Use smokes to reshape the battlefield so peeks become 2v1; W2651 adds Operator exception
+GROUP|625|W2114|W827|Hold the smoke edge where they will peek out not the center
+GROUP|626|W2119|W830|Shoot an enemy Raze in the back during her ult to save the teammate
+GROUP|627|W2120|W831|Swap to sidearm and headshot an enemy who is landing from a drop
+GROUP|628|W2121|W832|Drill swing and peek in a custom game for ten minutes until smooth
+GROUP|629|W2122|W833|Back up from a shotgun user and throw a Molly then push behind them
+GROUP|630|W834|W2123|Practice Molly throws until they land where you aim
+GROUP|631|W2124|W835|Bunny hop across open lines instead of running straight
+GROUP|632|W1978|W1762,W840|Trust a teammate call and act on it; W840 adds pre-aim; W1762 adds low HP exception
+GROUP|634|W3318|W859|Visualize the fight outcome and take it if you picture winning more than losing
+GROUP|636|W2918|W3172,W2273,W3282|Look at the mini-map while reloading
+GROUP|636|W1034|W2378|Do not peek while reloading; use the mini-map
+GROUP|636|W1323|W3364|Mini-map and crosshair light switch mode rather than glancing
+CONFLICT|636|W868,W1034,W2378|W868 says keep walking forward toward the enemy while reloading; W1034 and W2378 say finish the reload and do not peek
+GROUP|637|C0501|C0507|Bandit one taps at 0 to 30 meters against light shield on early rounds
+GROUP|637|C1300|C1273|Tejo on attack buy drone over stun if you cannot afford both
+CONFLICT|637|C1284,C1300|C1284 says buy stun before drone on defense; C1300 says drone is generally stronger though special delivery is slightly more useful on defense
+GROUP|639|W908|W913|Fix crosshair distance from head height to win duels at high elo
+GROUP|640|W999|W910,W2223|Knife out when no threat expected; gun out only with crosshair ready
+GROUP|641|W1339|W1111,W2541,C2973,W915,W1231,W2219|Keep the crosshair at head height while moving and holding; others add far wall corner, mini-map or corner distance detail
+GROUP|642|W2511|W924|Look at mini-map when the weapon cannot fire
+GROUP|644|C0607|W933,W1268,C1047,C1258|Do not raise network buffering above minimum unless connection is bad; C1258 says never use it
+GROUP|645|W1270|W935|Aim for the head and do not rush body shots against higher elo players
+GROUP|646|W938|W1273|Do not reload the rifle in the open in front of an enemy; use the pistol
+GROUP|647|W1275|W939|Keep running the same hit when the enemy rotates slowly; W1275 adds change plan if they adapt
+GROUP|648|W1278|W940|Take the fights yourself in low elo and keep pushing for frags
+GROUP|648|W947|W1285|Check your back once while pushed up and shift walk; W1285 adds reloading near-empty gun
+GROUP|649|W1279|W941|Take the fight yourself instead of hiding and trusting teammates
+GROUP|650|C2763|W944|Stop moving while firing bursts
+GROUP|651|W1283|W945|Commit to the first fight with headshots only and no body shots
+GROUP|652|W1284|W946|Prefer long range fights with the Sheriff and avoid close ones
+GROUP|653|W1288|W951|Aim calmly for the head at unexpected enemies instead of rushed body shots
+GROUP|654|W1289|W952|Be quieter when exposed to more angles; loud is fine with one threat
+GROUP|655|W3196|W955|Do not peek nervously careful in ranked
+GROUP|656|W956|W3197|Back away from a close corner then peek with snappy crosshair movement
+GROUP|657|W3199|W958|Ignore enemy ranks on the loading screen
+GROUP|658|W959|W3200|Fixed end-of-round ritual: nice try then economy, basic strat and prepare
+GROUP|658|W1221|W2090|Say nice try and support a teammate who lost a fight instead of blaming
+GROUP|659|W963|W3203|Controller or Sentinel should take fights in solo queue
+GROUP|660|W967|W3207|Keep the crosshair out at the angle not stuck in the wall when slow peeking
+GROUP|661|W970|W3210|Hold and re-swing carefully to isolate one of two enemies instead of giving up space
+GROUP|662|W3212|W972|Treat ranked like Swift Play and take fights confidently
+GROUP|663|W3213|W973|Set your goal on playing cool and taking fights not on rank
+GROUP|664|W2210|W987|Range drill: keep moving until the crosshair is on the bot then stop and shoot
+GROUP|665|W988|W2228|Solo queue to climb because friends average your rank
+GROUP|665|C3144|C2620|Prefer Jett, Omen and Raze for solo queue
+GROUP|665|C3230|C2920,C3351|Pick Jett in solo queue for her second-chance mobility
+CONFLICT|665|C3084,C3300,D1080,C3144|C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+GROUP|666|W989|W2229|Keep eDPI between about 150 and 300
+GROUP|666|C0804|C1253,C0620|Keep eDPI between 160 and 360; C0620 recommends 200 to 280 and C1253 starts at 260
+GROUP|666|C3528|C3595|Beginner start at 400 DPI with sensitivity 0.5 to 0.65 and adjust
+CONFLICT|666|W989,W2229,C0804,C2496|Maximum eDPI differs: about 300 for W989 and W2229; 360 for C0804; 640 for C2496
+GROUP|668|W2227|W992|Play two games a day with daily mechanics and focus on individual aspects
+GROUP|669|W2217|W993|Push through doors away from the corner and clear both sides before coming out
+GROUP|670|W2218|W994|When surprised move until the crosshair is on target then shoot
+GROUP|671|W2220|W995|Expect a refrag after a kill and reload behind cover
+GROUP|672|W2221|W996|Avoid flimsy close cover and use a strong wall

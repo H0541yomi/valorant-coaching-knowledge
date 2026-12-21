@@ -1,0 +1,48 @@
+GROUP|S13|C0783|C0928|Corrode attack: B default priority; C0783 adds A second, mid third and the test-with-fakes order.
+GROUP|S13|C0819|C0948|Corrode defense: prioritize mid control and refrags over site control; C0819 adds starting in mid and committing only on a sure read.
+GROUP|S13|C0939|C0930|Corrode attack: take elbow control instead of pushing A short; C0939 adds smoke front and late lurk.
+GROUP|S13|D0107|D0154|Corrode attack: go mid with the stair smoke most rounds; D0154 adds vary with contacts and do not scale hard.
+GROUP|S13|C2267|C0300,C2158,D2008,C1240,C1940|Fracture attack: send the majority through Arcade with a B main lurker or split; counts vary (4-1 to 5-0) and C1940 adds never push B tower from ropes in round one or eco.
+GROUP|S13|W2196|W2190|Fracture attack: do not repeat the same side or A main pressure every round, vary it.
+GROUP|S13|W2932|W2940|Fracture: hold from an angle where your back is covered or push into one threat, do not stand idle in the middle.
+GROUP|S13|D2014|D2013,D2009|Fracture attack vs Breach: spread out and hold map control, do not group; D2014 adds waiting about 10 seconds and breaking the stun timing.
+GROUP|S13|D0539|D1397|Fracture rotation: flood to the attacked site early and aggressively; D0539 adds smoke choices.
+GROUP|S13|W2245|D0553|Fracture post-plant: plant in the open and not in the corner where you get stuck; D0553 adds backing up to see main.
+GROUP|S13|W722|W2676,W1729,W084|Haven defense: double up on A short with a high-low setup; W1729 adds only needing one lane, W084 adds denying one arm of the split.
+GROUP|S13|W1590|C2880|Haven attack: go fast or fake heavily, do not play a half-hearted slow push.
+GROUP|S13|W3193|W148,W085|Haven attack: use fakes or pressure elsewhere to pull defenders away, then hit the weakened site.
+GROUP|S13|W1229|W1328,C2992,C0893|Haven attack: B is the last-resort or rarely hit site, prefer A and C; C2992 is absolute, C0893 adds the fallback order.
+GROUP|S13|C2462|C1350,C0877,C1483|Haven defense: default to A site; C2462 adds A is hardest to retake but adapt in solo queue, C0877 adds C second and B third, C1483 adds the round-one read.
+GROUP|S13|C3000|C2957|Haven defense: keep at least two players on the defended site.
+GROUP|S13|C3122|C2984|Haven defense: ping the spot and spray or shoot through the wall or door to delay or kill the push.
+GROUP|S13|C0053|C0528,C0088,C0230|Haven defense: hold the tight window off angle for a free pick then reset; C0088 and C0230 add Chamber teleport and Trademark details.
+GROUP|S13|C0097|C0729|Haven defense: use the off angle for repeated peeks (shoot, drop down, re-engage) instead of spending the teleport; C0729 adds Jett dash use.
+GROUP|S13|C2468|C2481|Haven smokes: place the smoke so enemies are disadvantaged peeking through it, not a smoke that gives them cover or many angles; C2468 adds the high one-way.
+GROUP|S13|C0898|C2997|Haven post-plant: play from on top of the box.
+GROUP|S13|C2461|C2890|Haven rotations: do not over-rotate, rotate only on real indicators such as deaths or a choke breach.
+GROUP|S13|W1497|C1351|Haven defense: do not play passively, contest or hold map control with info; C1351 adds a tight safe angle for an initial pick.
+GROUP|S13|C2863|C2864|Haven Jett attack: do not take the A short peek, let allies clear or peek and trade.
+GROUP|S13|C2882|C3280,C2958,C2163|Haven defense: Shorty plus Classic bait setup at A short, with a partner baiting; C2163 and C2882 add the weapon-juggle detail.
+GROUP|S13|C2867|C2991,C2987|Haven Jett attack: use a first smoke for cover and a second smoke on the box to dash into the site.
+GROUP|S13|W3083|D1277|Haven Jett defense: avoid garage, play top side B, grass or front B; flash agents suit garage better.
+GROUP|S13|C1242|W1426,W1415|Haven attack vs Killjoy or Sentinel: find and break the turret and utility, then reset.
+GROUP|S13|W3243|C2486|Haven Omen attack: teleport forward at round start to close the gap or beat mid contest.
+GROUP|S13|C2465|C2432,C2554|Haven Omen attack: smoke the top of the site and teleport on top of your own smoke to pick enemies from that angle.
+GROUP|S13|D1485|D1596,W719,C0520|Haven defense: start centralized and be a fast rotator or flood player to the attacked site instead of holding one site.
+GROUP|S13|W1724|W1725,W1730|Haven Sova defense: land recon darts where the enemy cannot shoot them (high, around corners, anti-rush).
+GROUP|S13|C1675|C1490,C3019|Icebox attack: A site first, B second, mid last; C1490 and C1675 add testing in the first four to six rounds.
+GROUP|S13|C1476|C2684,C1691|Icebox defense: A site is the default priority; C1476 adds B second, mid to punish and eco reads.
+GROUP|S13|C1688|C1673,C1175,C1023|Icebox attack: fight from above (generator, pipes, belt) to support teammates instead of dropping down or overstacking.
+GROUP|S13|C1679|C1677|Icebox attack: pre-aim the top position when pushing from belt and wait for utility or contact.
+GROUP|S13|C1174|C1426|Icebox attack: clear each angle in sequence with crosshair placement.
+GROUP|S13|C1173|C1678|Icebox attack: path through belt rather than the left side or short.
+GROUP|S13|C1167|C1170,W2025|Icebox defense: spam the screen, tube and other walls with penetration to clear angles.
+GROUP|S13|C2670|C2672|Icebox defense: hold from the top of the rafters or tower, not the back of the site below.
+GROUP|S13|W549|W589,W557,W452|Icebox defense: rope up on timer zero and contest pipes early, before the attackers arrive; W589 adds rope technique.
+GROUP|S13|C1006|C1692|Icebox Chamber defense: hide on tower with a teleport set up and surprise one enemy, then teleport away.
+CONFLICT|S13|B0266,W1505,D2009|Fracture: Bonkar says a five-man hit from one choke is fine; Woohoojin and Dopai say do not group or blob five on one site.
+CONFLICT|S13|W1477,C2464|Haven attack: Woohoojin says do not go A as five without control elsewhere; Charlatan says rush all five through one choke to A with no default or split.
+CONFLICT|S13|D0248,C2992|Haven attack: Dopai says just go B; Charlatan says avoid attacking B.
+CONFLICT|S13|W1479,W1590,C2880|Haven attack: Woohoojin says play slow and keep map control most rounds; others say go fast or fake and do not play slow.
+CONFLICT|S13|C1494,C1681,W1327|Icebox attack: Charlatan says ignore or avoid mid; Woohoojin says threaten the mid lurk a lot.
+CONFLICT|S13|C2668,W556,W562|Icebox defense: Charlatan says be passive and hold from the site; Woohoojin says be aggressive early and do not fall back.

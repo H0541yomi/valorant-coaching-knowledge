@@ -1,0 +1,72 @@
+GROUP|227|C2820|C2771|Same follow-the-team-economy advice; C2771 adds buying Specter and heavy shield with spare money
+GROUP|228|C3131|C2775|Same Split first-round defense with Shorty and baiting ally; C3131 adds Raze detail and fallback plan
+GROUP|231|C2882|C2802|Same Haven first-round A defense with a short bait; C2882 adds Jett buy and drop-weapon trick
+GROUP|232|C2804|C2862|Both say attack A on Haven in round one; different reasons and Jett buy detail
+GROUP|234|C3114|C2865|Same: watch the mini-map while jump peeking
+GROUP|235|C3326|C3360,C3354|Same advice to save Raze ultimate for small clutches, plants and site entries; C3354 also adds clearing every angle with utility
+GROUP|237|C2930|C3194|Same: learn game sense outside ranked via VOD review, customs, aim trainers; C3194 adds review questions
+GROUP|239|C3013|C2969|Same: move and close the gap in the Ninja Shot task; C3013 adds the Judge reason
+CONFLICT|240|C2977,C3022|First-round defense: C2977 plays A site, C3022 plays three on B; map or setup unspecified
+GROUP|241|C2984|C2995|identical advice
+GROUP|242|C2993|C2996|identical advice
+GROUP|248|C3173|C3291|Same: review why you won rounds, not only mistakes; C3291 adds repeating good plays
+GROUP|249|C3199|C3217|Same: hold a normal rifle or Judge or Bucky and not the Jett ultimate in late fights; C3199 adds 4v1 advice
+GROUP|250|C3355|C3229|Both: Reyna in solo queue is a selfish fragger that needs good aim
+GROUP|251|C3243|C3265|Same: keep non-gaming activities and dopamine sources to avoid burnout
+GROUP|252|C3254|C3401|Same: prefer scrims or organized games over unrated
+CONFLICT|253|C3362,C3650|C3362 says stop and crouch before pistol shots; C3650 says pistols are accurate while moving so run and gun; both patch dependent
+GROUP|256|C3375|C3377|Same: Marshal one-shots unarmored enemies on eco or round-two buys
+CONFLICT|258|C3419,C3545|Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+GROUP|259|C3428|C3434|Same: Sage wall boost on Ascent B, clear angles, smoke and enter; C3434 says mid control not required
+GROUP|262|C3564|C3693|Same: counter horizontal spray drift opposite to the barrel movement; C3693 adds first 5 to 8 bullets accurate
+GROUP|263|C3578|C3587|Same: take the lead on team economy calls
+GROUP|268|D1112|D1117|Both: avoid common angles and play the off angle instead
+GROUP|268|C2657|C0423|Both: do not hold common positions still, jiggle or go in and out; C2657 has Chamber exception
+GROUP|272|D0139|D0149|Same: take dry duels first and use utility afterward to snowball
+GROUP|275|D0633|D0157|Same dead zone tap when caught off guard; D0633 adds changing direction after each shot
+CONFLICT|275|D0575,D0157,D0633|D0575 says keep strafing and shoot instead of a dead zone stop; D0157 and D0633 say dead zone tap when caught off guard
+GROUP|276|D0159|D0221|Both: avoid on-site A post-plant on Abyss, play off site; D0159 specifies A main
+GROUP|278|D0471|D0505,D0321|Same hard peek (stop ahead of time) instead of wide swing then react; D0505 off mini-map info, D0321 Phoenix after flash
+GROUP|279|D0637|D0206|Same: hard bots, dash in, insta flick and spray drill
+GROUP|279|D0636|D0683|Same: insta flick then spray at close range without hit confirm; D0683 adds flash peek
+CONFLICT|280|D0233,D0998|D0233 traces the angle with tight crosshair while walking up; D0998 keeps crosshair in the wall when actively peeking; moving expecting a peek vs taking the peek
+GROUP|284|C0229|C0115|Same Chamber round-two Marshal with Trademark plan to buy the Operator in round four; C0229 adds Bandit save and defense
+CONFLICT|286|D0369,D0396,C0326|On Summit defense D0369 says do not break the mid door every rotation, D0396 says close the door, C0326 says always destroy the doors
+CONFLICT|286|C0320,C0321,C0466,C0485|C0320 and C0321 leave bottom mid open on attack, C0466 and C0485 destroy the switch or break doors with lineups; depends on split call
+GROUP|286|C0466|C0485|Same Summit attack mid plan: smoke bottom mid, clear short, break doors with lineup; C0466 adds closing the choke before executing
+GROUP|287|D0670|D0394|Same: use smoke to isolate angles and dash out; D0394 adds Jett smoke placements
+GROUP|289|C2736|C2721,C3340|Same: use several accounts so rank is not precious and confidence stays up
+GROUP|289|C2720|D0419|Same: do not tie self-worth to rank
+GROUP|291|D0443|D0446|Same Phoenix B plan: clear close with flash and wall then work into the site
+GROUP|295|D1317|D0558,C0616|Same: stop constantly changing sensitivity or setup and train instead
+GROUP|296|D0751|D0685,D0580|Same fast rotate on first sign of life; D0751 adds the 80/20 split, D0580 adds attacker plant win rate reason
+GROUP|297|D0625|D0628|Same: fight mid on Split when you hear them; D0628 adds info reason
+GROUP|299|D0635|D0815|Same: keep a buffer between crosshair and wall while peeking
+GROUP|300|D1068|D0686|Same: use lower sensitivity in VALORANT for control
+CONFLICT|302|D1067,D0771,D1851,C3527,C3596|D1067 and D0771 say lower sensitivity (cap about 40 cm per 360), C3527 says do not go too low for movement agents and fast peeks, C3596 chooses by playstyle
+GROUP|302|D1174|D1341,D1851|Same: player has very high sensitivity so lower it; D1851 says not the main issue
+GROUP|303|C2561|C2560,D0774|Same: raw aim is only about 20 percent so train positioning, placement and game sense
+GROUP|303|C1111|C1188|Same: win about 80 percent of rounds through game knowledge up to Immortal 3
+GROUP|303|C2382|C2246|Same: spend at least 50 percent more time on non-aim skills than on aim
+CONFLICT|305|D1204,D1991|D1204 says pause after pre-aiming before peeking; D1991 says preaim later to cut the pause; depends on whether enemy peeks
+GROUP|306|D0794|D0789|Same smoke entry technique; D0794 adds face-checking when following teammate utility
+CONFLICT|308|C2658,C2949,C3266|C2658 says claw grip is best, C2949 and C3266 say grip does not matter, use what is comfortable
+GROUP|308|D0801|D1071|Both: use arm and wrist together and not just one
+GROUP|309|D0802|D0837|Same: ramp routine as warmup and Voltaic benchmarks as playlist
+GROUP|312|D1074|D0839|Same: train static technique slowly like learning an instrument using the B pill scenario
+CONFLICT|313|D0841,D0907|D0841 says burst at mid range, D0907 says spray at close to mid and burst or tap only at long range
+GROUP|315|D0873|D0875|Same Lotus plan: run C instead of forcing A fights
+GROUP|317|D0915|D0918|Same Gekko retake: protect Wingman and use it for the defuse
+GROUP|318|D1072|D0977,D0922|Same: benchmark yourself with Voltaic to find weak areas; D0922 adds deathmatch reps
+GROUP|322|C3268|C3104|Same: wait and stay with teammates in late-round fights
+GROUP|324|C1950|D0961,C2028|Same: treat every round as winnable including eco rounds
+GROUP|324|C1515|C1872|Same: Yoru ultimate on eco or half-buy rounds to get a free weapon
+GROUP|327|C0263|C0012,C0013|Same: predict enemy peeks from match patterns, audio, utility and rank tendencies
+GROUP|330|D1030|D1221|Same: Jett re-smokes after dashing away to hold the space
+GROUP|331|D1051|D1057|Same: copy pro positions, good position lets you use utility or an off angle
+GROUP|333|C3080|C3029,C2641|Same: do not ADS at close or medium range; C2641 limits to Vandal and Phantom sprays
+GROUP|333|C2639|C2243|Same: ADS Vandal at long range for first-shot accuracy; C2639 adds no full spray
+GROUP|333|C0758|C0498|Same: buy Bandit on close and medium range maps
+GROUP|335|D1475|D1092|Same: do not jump peek just for info
+GROUP|337|D1108|D1111|Same: short peek early angles then wide swing once angles are narrowed
+GROUP|338|D1120|C2316|Same: spend less time on aim training and more on game fundamentals

@@ -1,0 +1,72 @@
+GROUP|S03|W571|W1922,B0133,W2032,W576|Do not shift-walk peek; peek fast at full speed (W576 adds Ferrari peek with jump option, W1922 adds counter-strafe AD movement).
+GROUP|S03|W2163|W3074,W2366,W2951,W2052|Hold an off angle (crouched) and let the enemy come instead of peeking; W2052 adds low HP and one-tap.
+GROUP|S03|W2923|W2140,W816,W2952|Off-angle or better gun advantage beats peeker's advantage; do not rely on peeker's advantage alone.
+GROUP|S03|C3530|W863,W3161|Commit fully to the chosen fight; do not strafe, jump or run away mid-duel.
+GROUP|S03|C0919|C3633,W2543,C2798,D1313,C3518|Stop moving before pulling the trigger; stand still to shoot.
+GROUP|S03|C1120|C1595,C0776,W1092,W1774,C1682,C0681|Jump spot for info before swinging or dry peeking.
+GROUP|S03|C2364|C3679,C3699,W1141,W1052,D1144,W1158,B0041|Do not run into corners with W; strafe with A and D and stop to clear.
+GROUP|S03|C3209|D1263,C2780,C3102|Clear and expose one angle at a time (slice the pie).
+GROUP|S03|W2513|W1985,W2349,D1684,W2346,W892,C0287,W1288|Do not fire until the crosshair is genuinely on the head; do not rush the shot.
+GROUP|S03|C0038|C0388,C1458,W2171|Prioritize precision over speed.
+GROUP|S03|W1247|W891,W509|Aim for the head; no body shots or body taps.
+GROUP|S03|W685|W1034,W1870,C0883|Reload before peeking or fighting when it is safe; never peek reloading.
+GROUP|S03|W938|C3649,W2314|Swap to the pistol and finish the enemy instead of reloading in front of him.
+GROUP|S03|W2220|W1822|Reload behind cover, not in the open.
+GROUP|S03|C1318|C1740,D1168,W2358,W3089|Take a wider, decisive swing instead of tight jiggles or tiny steps.
+GROUP|S03|D1448|W2887,W2202|Flash or stun before swinging or taking the duel.
+GROUP|S03|W2044|W1252,W3058,W755,W802|Do not walk or run straight at the enemy; strafe and avoid forward momentum.
+GROUP|S03|B0252|C2831,B0257|Do not hug the wall and walk out slowly; stand back and build speed or see them first.
+GROUP|S03|C2359|C2830|Hold the angle as tight and narrow as possible.
+GROUP|S03|D0282|D1279|Do not hold a pixel or crack angle where swingers get past; play an off angle.
+GROUP|S03|D0336|W3035|Use a pixel angle only for info or utility, not to fight.
+GROUP|S03|B0078|B0268,W2593|Keep the gun in hand and take duels; abilities are secondary.
+GROUP|S03|D0044|W3157|Take part in team fights and fire your gun.
+GROUP|S03|W1839|D0820,C2975|Isolate one-versus-one fights so enemies come one at a time.
+GROUP|S03|C2168|C1439,C0813,W1373,C2923,W2471|Reposition or change the peek after each kill or gunfight.
+GROUP|S03|D0900|D1985,D0203|Build good spray control.
+GROUP|S03|D1706|C0504,D0844,W517|Fire two-bullet bursts while strafing between bursts.
+GROUP|S03|D0281|D0156,D0729|Commit to a 3-4 bullet controlled spray after the first flick instead of bursting again.
+GROUP|S03|W2843|W796|Confirm you tagged the enemy, then commit to the crouch spray.
+GROUP|S03|W2035|W2014|The Operator is bad at peeking; get posted up or bait instead of peeking with it.
+GROUP|S03|C1210|W1770|Against an enemy Operator, bait the first shot with a jump spot or shoulder peek instead of dry peeking.
+GROUP|S03|W1167|C0050,W2789,W2453|Stay unscoped while holding or peeking; scope only to take the shot.
+GROUP|S03|C3544|C3080|Do not ADS at close range or while clearing corners.
+GROUP|S03|W3084|B0452,B0304,W1647,W1128|Swing or peek off a teammate's contact instead of alone.
+GROUP|S03|B0428|W1358|Swing together with a teammate.
+GROUP|S03|W2099|B0324,W2031|Do not fight alone; stay with the team and take the fight when teammates join.
+GROUP|S03|B0250|W574,W1263|Do not stand still while holding an angle; keep moving or peeking in and out.
+GROUP|S03|W2046|W1030,W1025,W813,D1521|Hold an off angle stationary or crouched until the first shot, no wiggling.
+GROUP|S03|C3313|C2399,C0364,W2841|Crouch only when it helps; do not crouch every gunfight.
+GROUP|S03|D1233|D1232,D1799,D1332|Step up to the corner in small steps, pre-aiming and peeking one angle at a time.
+GROUP|S03|D0829|D0946,C1371,B0457|Dodge the enemy recon or utility first, then take the fight.
+GROUP|S03|W950|W1847|Do not unpeek or turn away; stay in the fight and keep the crosshair on target.
+GROUP|S03|C1559|W2256,W3031,W1045|Choose fights and distance that suit your weapon against theirs.
+GROUP|S03|W2045|C3588|Stinger only at close range.
+GROUP|S03|C3682|C0011|Know the peek types and choose by situation.
+GROUP|S03|C3681|C3418|Counter-strafe by tapping the opposite key to stop, then shoot.
+GROUP|S03|D1172|D1212|Sensitivity looks too high; lower it for aim control.
+GROUP|S03|B0171|B0261|Decide how you take the angle before reaching it.
+GROUP|S03|C2717|W1079|Pick one likely angle and hold it instead of switching between angles.
+GROUP|S03|W1873|W1338|Pick one angle to swing and use A and D strafe, not a 90 degree turn.
+GROUP|S03|C0241|C2768,C3409|Go for one taps or head shots when confident instead of spraying or chip damage.
+GROUP|S03|D0094|W2302,W2251|Overflick past the target then use opposite movement to bring the crosshair back.
+CONFLICT|S03|C2366,C3681,C3418|Charlatan says do not counter-strafe in Valorant; others teach counter-strafing by tapping the opposite key.
+CONFLICT|S03|B0250,W1263,W813,W2046,D1521|Never stand still holding an angle versus hold still or crouched with no wiggle until first shot.
+CONFLICT|S03|W1627,W1830,W638|Do not crouch spray versus commit to a crouch hold and spray.
+CONFLICT|S03|C0038,W1796,D0636|Precision over speed versus flick or instant spray favoring speed over accuracy.
+CONFLICT|S03|C0301,W891,W1247|Go for body shots versus never body shots and aim only for the head.
+CONFLICT|S03|C2378,D1727,D1734|Avoid jump peeking in most cases versus jump peek to bait or clear off angles.
+CONFLICT|S03|W2392,C3636|Always shoot through walls at possible enemies versus do not fire through walls mindlessly.
+CONFLICT|S03|W3183,D0283|Do not swing on a reload noise (bait) versus listen for reload sounds to decide when to go wide.
+CONFLICT|S03|W1957,W2032|Shift walk with gun out versus do not shift walk, make noise and run.
+CONFLICT|S03|W3085,B0252,C2831,D1233|Get close to the wall or corner before swinging versus stand back from the wall.
+CONFLICT|S03|C1318,D0195,W531|Take a wider swing versus peek tight and do not swing wide.
+CONFLICT|S03|C2359,D1176,D0209|Hold the angle tight and narrow versus hold wider.
+CONFLICT|S03|D1515,D1112|Hold a normal angle instead of a crack angle versus avoid holding common angles and play off angle.
+CONFLICT|S03|C1439,D0828|Change position after each kill versus repeek with a jump peek for the second kill.
+CONFLICT|S03|D0200,D0844,D1706|Burst strafing is dead, just spray versus burst in two bullets with micro steps.
+CONFLICT|S03|D0841,D0907|Burst at mid range versus spray at close to mid range.
+CONFLICT|S03|W2906,W2140|Wide peeker generally has the advantage over off-angle holder versus off-angle advantage beats peeker's advantage.
+CONFLICT|S03|W3401,W3368|Use a dedicated daddy peek instead of gambling versus do not daddy peek, jiggle or jump spot first.
+CONFLICT|S03|W1257,W2358,D1168|Peek slowly in tiny steps from far away versus tiny steps are how you die, swing wide.
+CONFLICT|S03|W3387,W1167|Hold ADS at head height versus stay unscoped while holding.

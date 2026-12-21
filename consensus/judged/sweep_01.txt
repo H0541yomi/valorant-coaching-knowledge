@@ -1,0 +1,94 @@
+GROUP|S01|W465|W405,W1585,D1344,D1347,W1370,W3141|Call your flash or utility to teammates before throwing; others add the follow-up detail or pre-round planning.
+GROUP|S01|W1103|W1101,W2507|Call the utility out loud as you throw it, even if already mentioned pre-round.
+GROUP|S01|D1719|D0357,W1356,W1971|Decide the plan or site quickly, call it with confidence and commit.
+GROUP|S01|B0287|W1972|Command with decisive calls instead of asking or suggesting.
+GROUP|S01|W1417|W2598,W734,C3403,W1140|Give a specific plan with each player's job and position, not just the site name.
+GROUP|S01|D0755|D1573,W1895,W1648|Ask teammates for basic utility in pre-round or round start, not mid-round.
+GROUP|S01|W3234|W3181,W1316|Set up team play pre-round; do not call plays mid-round while the fight is happening.
+GROUP|S01|W2641|W2895,D1843,C1106,C3497,D1777|Call every enemy sighting with exact location immediately.
+GROUP|S01|W1276|W2736|Keep helping from the dead state with callouts and tracking enemy positions.
+GROUP|S01|W1978|W3065|Trust the call and act on it fully and fast.
+GROUP|S01|W1199|W2079,W2585|Follow the agreed call instead of taking your own fight or acting early.
+GROUP|S01|C2258|D0656,W2089,W2815|Do not argue or flame teammates; defuse and move on.
+GROUP|S01|W2992|W3000,D0375,D1198,W152|Ask a named teammate or agent for the specific utility or action you need.
+GROUP|S01|W2307|W3329|Name the exact position instead of saying here or on ping.
+GROUP|S01|B0017|B0420,D1841,D0982,W3133,B0401|Have a simple pre-round plan, call it, and adjust; imperfect beats none.
+GROUP|S01|W1204|W1106|Make the plan call with enough time left, not in the last seconds.
+GROUP|S01|W1333|W1864|Call plays quickly and efficiently without being rude.
+GROUP|S01|W2580|W2311,W2995,W3026|Keep calls short, clear and decisive.
+GROUP|S01|W2022|W2997,W3299|Speak with energy and clear diction; volume is not what makes people listen.
+GROUP|S01|C2954|B0283|Communication is the most important team skill.
+GROUP|S01|W2672|B0162|Be the one who talks first and starts comms; it pulls others in.
+GROUP|S01|C1493|C2466|Tell teammates what to do in round one when they listen best.
+GROUP|S01|C3483|C0561,C2943,C3394,C2953|Take the leadership role and tell teammates where to be and what to do.
+GROUP|S01|C1844|C2080|Only give callouts you are certain about; no false info.
+GROUP|S01|W3187|W2802|Say no noise or exactly what you mean instead of just saying contact.
+GROUP|S01|W2744|B0212,W036|Do not micromanage teammates; give short team-level calls.
+GROUP|S01|W470|B0449|Keep calling but do not depend on or expect things from teammates.
+GROUP|S01|C2729|W1936|Do not rely on team comms or coordination in solo queue; be a capable individual.
+GROUP|S01|B0066|W3002,B0067|Keep a positive, hyped tone in comms.
+GROUP|S01|W1207|W1208,W774|Give forward-looking directions; do not dwell on the last round or past mistakes mid-round.
+GROUP|S01|W2719|W568,W1221|Do not criticize or give unsolicited advice on teammates' mistakes.
+GROUP|S01|D1526|B0009,W1467,C3208|Tell teammates which angle you left or hold, or that you are flanking.
+GROUP|S01|W3069|W2627|Tell the teammate where you are going or are before you move so they can peek with you.
+GROUP|S01|D1740|W2830,W1714|Report the result of your clear, scan or kill to teammates.
+GROUP|S01|C3049|C2895|Count the enemies and call numbers and positions to teammates.
+GROUP|S01|W1977|W1209|Give the reason or purpose with the call.
+GROUP|S01|W1666|W185|Finish talking before taking the fight and go quiet to focus.
+GROUP|S01|W1931|W2673|Stay quiet and do not narrate or ping while pushing or dashing.
+GROUP|S01|W1989|W3068,D1820|Make calls specific and directed, not vague like chill or just wait.
+GROUP|S01|D0598|D0052|Sync with a teammate: fight when they fight and fall back when they fall back.
+GROUP|S01|D1433|D1183,D1173,W1533,W1912,W3087,W2603,W1260|Hold the crosshair wider than feels natural (away from the corner) at head height.
+GROUP|S01|W1534|W1535|Place the crosshair wider so fewer fast swings run past it.
+GROUP|S01|D0635|D0814,D1682,D0668,D0453,W967|Keep the crosshair away from the wall edge rather than inside it.
+GROUP|S01|W1051|W1308,W1267|Stand back from the corner instead of tucked or hugging it to keep angle advantage.
+GROUP|S01|C0001|C3667,W2515,W908,W3351,W1874,W1339|Keep the crosshair at head height at all times until automatic, even after kills or minimap checks.
+GROUP|S01|W541|W2554|Head height is level with your eyes parallel to the ground at any distance on flat angles.
+GROUP|S01|W909|W1176|Keep the crosshair on the corner you will expose at head height all the time.
+GROUP|S01|W999|W543,W3383,W2574|Gun out means crosshair ready on threat; use knife only when no contact expected.
+GROUP|S01|C2576|C3555,W1871,C2433,C0765,C2745|Keep the crosshair on the angle an enemy can appear from right now, never on ground or sky.
+GROUP|S01|W2308|W1980,C2347|Pre-place the crosshair where the enemy will appear so you only need to click.
+GROUP|S01|C1444|C0768|Place the crosshair toward the furthest enemy peek position to react on the first pixel.
+GROUP|S01|C0264|C0015,W2006,W2320|Jump spot peek: crosshair close to the wall at or slightly above head height; W2006 and W2320 say head height without the above.
+GROUP|S01|W1112|C2581,C2577,D1671,W635|Clear angles one by one with the crosshair on the angle being cleared, not parked in the middle.
+GROUP|S01|C0265|C2578,C0119,W601|Gamble the crosshair on the one most likely angle and commit; C2578 adds never gamble fully.
+GROUP|S01|C0766|W3180|Cover the angle your teammates are not covering.
+GROUP|S01|C3660|C3733,C3026|Use a bright, highly visible crosshair color such as green or cyan.
+GROUP|S01|C3532|C2456|Use movement and firing error indicators while learning, then turn them off.
+GROUP|S01|C2450|C1267,C2455|Keep the crosshair clean and small so it does not block vision.
+GROUP|S01|C2451|C2460|Keep several crosshairs for different maps, agents or weapons.
+GROUP|S01|C0613|C2458|Use a dot or small crosshair for ADS.
+GROUP|S01|D1663|D1589|Dopai uses a simple box crosshair.
+GROUP|S01|W899|W1537|Hold tight only on an on angle or expected tight peek; otherwise hold wider or off angle.
+GROUP|S01|C0767|C0021,C0005|Place the crosshair at the highest possible position or slightly higher rather than lower.
+GROUP|S01|W134|W131,W041|Check the minimap in a safe pause, tucked behind cover, between threats.
+GROUP|S01|D1873|D1872,D1875|Clutch: fight behind a wall or box, kill one side then immediately switch to the other.
+GROUP|S01|C0150|C0195,C1326|Kill the known or isolated enemy before the rest connect or rotate.
+GROUP|S01|C1904|C2178,C1906|In a clutch isolate enemies into 1v1 duels and play slower.
+GROUP|S01|C0146|C0026,C0059,C1859|Clutch: keep your location secret by changing route, positions or using fake flashes.
+GROUP|S01|C0144|C0315|Do not panic in a clutch; pause and reassess.
+GROUP|S01|W3143|W3219|Many fights called 50-50 are worse; estimate odds honestly and consider re-flanking.
+GROUP|S01|W1597|W416,W064,W433|Match or explicitly agree on teammates' defensive intent before committing.
+GROUP|S01|W1499|W3037|Do not play defense on autopilot; plan the setup in detail each round.
+GROUP|S01|W069|W109,W198|Diagnose the underlying decisions or shot types before prescribing more aim training.
+GROUP|S01|W066|W051|Pick one or two weakest focus points and recheck them in the next VOD.
+GROUP|S01|D0104|D0121|Slow the attack down and walk or take pressure together instead of running in.
+CONFLICT|S01|C2080,W1276,W2736|C2080 says dead players should not speak; the others say give comms from the dead state.
+CONFLICT|S01|W1192,W130|Clear every angle even when sure it is empty versus knowingly bypass low-probability threats for speed.
+CONFLICT|S01|W3372,W1533,D1433|Crosshair a centimeter from the corner versus further from the corner and wider.
+CONFLICT|S01|D0635,D0813,C0010,C2365|Keep crosshair out of the wall versus pre-aim with it inside the wall.
+CONFLICT|S01|D0998,D0233,D0453,D0668|Trace the angle edge versus keep crosshair in the wall or on the gap during the peek.
+CONFLICT|S01|W2397,W2730|Hold the far back wall versus aim at the close wall where you heard them.
+CONFLICT|S01|W1248,C0007,C3565|Never aim at the neck versus aim at neck level for certain weapons or ranges.
+CONFLICT|S01|C1981,W681|Spray the body instead of headshot one-taps versus peek with intent to hit head only.
+CONFLICT|S01|W1232,C0265,C0119|Track the edge instead of pre-aiming one spot versus gamble on one spot only.
+CONFLICT|S01|W3219,W3233|Do not take 50-50 fights versus take a decent 50-50 even when up in numbers.
+CONFLICT|S01|B0455,C0144,C1322|Move instantly without standing thinking versus pause, reassess and take your time in a clutch.
+CONFLICT|S01|D0881,D1054,D0880|Burn time and do not rush versus push tempo and speed up in a clutch.
+CONFLICT|S01|W1928,C3405|Do not hold and wait versus wait behind smokes before pushing.
+CONFLICT|S01|W1004,W775|Anchor harder and rotate less versus move toward the pressured site instead of anchoring.
+CONFLICT|S01|W1499,W884,W1527|Change the defensive setup often versus rarely deviate from a template or standard setup.
+CONFLICT|S01|C1917,W2744,B0212,W1895|Micromanage teammates somewhat versus do not micromanage them.
+CONFLICT|S01|W1709,W1977,W1209|Give only the conclusion without explanation versus give the reason with the call.
+CONFLICT|S01|W1469,W1100,C3497|Tone down calls to the important ones versus call every ability, enemy and piece of info.
+CONFLICT|S01|C1865,W1051|Hug the wall behind you versus stand back from the wall and do not hug it.

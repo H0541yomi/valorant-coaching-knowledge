@@ -1,0 +1,93 @@
+GROUP|S00|C0990|C0635,C2927,C3345,D1932|limit to one or two mastered agents; C0635 and C3345 add alternates or pro/VOD study, D1932 says one role
+GROUP|S00|C1058|C1584|same two-then-three agent pool by Immortal rank; C1584 adds composition matters little
+GROUP|S00|C0440|C3390,C3383,D0780,D1081,C0641|pick agents by own playstyle and comfort, not meta; C0641 adds 50 hour trial, C3390 500 hours
+GROUP|S00|C1577|C1919,C2506|pick agents that put you in many different situations so you develop
+GROUP|S00|C2618|C3220|main self-sufficient agents that do not rely on teammates
+GROUP|S00|W2445|W1824|make smoking yourself the panic reflex
+GROUP|S00|W481|C3297|watch top or pro players on the agent and copy their usage
+GROUP|S00|C1036|C0224,C2470,C1035,C2520|repeat same site/pattern three rounds then change drastically in round four; C2520 and C1035 add details
+GROUP|S00|D0255|D0164|identical advice: same opener utility, finish on a different site
+GROUP|S00|D1041|W3094,W057|vary tempo between rush and slow rounds to disrupt reads
+GROUP|S00|W1517|W1532,W1658,C3621,W3118|fake one site then hit the other; details differ on fake tools
+GROUP|S00|C3513|C3314,C1747|clear angles one by one; C1747 adds jump spot first
+GROUP|S00|C1909|C1773|jump spot, push back with utility, then cut the pie when clearing
+GROUP|S00|C1206|C3460|clear every angle and fight before planting
+GROUP|S00|D0583|D0418,D1137,D1282,D1152,B0256,D1205|stay with the pack and execute and trade together; some add pace or space details
+GROUP|S00|D1513|B0063|attack as a grouped default such as 1-3-1 or 4-1 and not solo
+GROUP|S00|C1399|C1759,C2266,C0786,W3311|call fast five-man pushes on one objective, especially early rounds
+GROUP|S00|D0302|D0473,D0048|commit to the chosen play or execute and do not cancel or change mind
+GROUP|S00|D1890|D1845,C3407,D1749|take map control first, decide or execute site afterwards
+GROUP|S00|D1336|D0824|play for an opening pick or contact kill at round start
+GROUP|S00|W1748|W1732|when enemy stacks a site cancel and hit the other site
+GROUP|S00|W2528|W1070,W2614,W3047|gather info on how enemy holds early and adapt plan to exploit it
+GROUP|S00|C0574|C0578|expect enemy adaptation by round five or six and change your plan
+GROUP|S00|D0466|D0602,C3278|prepare execute plans and routings per site before the game
+GROUP|S00|D0045|D0468|decide utility and smoke order before the round and stick to it
+GROUP|S00|D1133|D0589,C3195,C3182|speed up pace: take contact earlier and do not hold or crouch slowly for a long time
+GROUP|S00|B0310|B0345|ignore the bomb and look for kills and space instead of planting
+GROUP|S00|C1867|C2057|isolate enemies into one-versus-one fights
+GROUP|S00|C3406|C3408|bait enemy abilities by faking or waiting then execute
+GROUP|S00|W236|W444|reset behind cover and regroup before another duel
+GROUP|S00|C2148|W2765|follow the noise and commit with teammates who are fighting
+GROUP|S00|C0054|C0061,C0060|after dropping the displacement spam the centre of the pool
+GROUP|S00|C0136|C0137|drop displacement, reactivate, pull enemies into a wall to stun
+GROUP|S00|W2973|D1660|after a kill dash or smoke back then re-peek to refrag
+GROUP|S00|D1068|D1174,D1877,D1067,D0771,D2019,C0413|lower your sensitivity; D1067 gives cm per 360 cap, D1877 and C0413 give numbers
+GROUP|S00|D1065|D1069|start low sensitivity and raise gradually as skill improves
+GROUP|S00|D0560|C3319,D1119,C2493|do not keep changing sensitivity; train instead
+GROUP|S00|D1064|D1066|do not chase a perfect sensitivity or copy someone else's
+GROUP|S00|C3264|C2946,C0805|keep both feet flat on the floor and sit upright
+GROUP|S00|C3263|C2947|keep a fixed support point for elbow or forearm on the desk
+GROUP|S00|C2659|C3318|use a 144 Hz or higher monitor; C3318 adds posture and fps
+GROUP|S00|C3235|C3303,C3009,C3255|warm up 10 to 15 minutes at moderate effort focused on accuracy
+GROUP|S00|D0031|D1880|daily 20 to 30 minute aim routine; D1880 ends with deathmatches before ranked
+GROUP|S00|D1072|D0800|benchmark with Voltaic VALORANT benchmarks
+GROUP|S00|C2161|C2051,C0231|train the brain to react to enemy outline colour; C0231 lists more factors
+GROUP|S00|D1073|D1901,D1934,D1881|flick in two parts: initial flick then micro adjustment
+GROUP|S00|D1077|C2568|move to next target or micro adjust, do not spam clicks
+GROUP|S00|D1078|D1886|react to target movement and do not predict it
+GROUP|S00|D0091|D1075,D0155|lead a moving target and intercept it instead of flicking to current position
+GROUP|S00|D0508|D0740|spawn all bots and sweep crosshair slowly left and right with low tension
+GROUP|S00|D0902|D0742|spray at a wall at head height and cancel when it drifts
+GROUP|S00|D0684|D0682,D1207|train micro adjustments; D0684 and D0682 add spray control or transfers
+GROUP|S00|C3316|C3308,D0798,C2396,C2565|find your weakest aim skill and train that specifically
+GROUP|S00|C2395|C1027|train with focus and intent, not on autopilot
+GROUP|S00|C3051|C2418,C3052|match in-game sensitivity and settings in Aim Lab; C3052 says keep Valorant sens
+GROUP|S00|C3302|C3348,C3415,B0462,C1212,C2417,C2528|use Aim Lab or Kovaak's to build reflexes, flicks and tracking; C2528 says only a supplement
+GROUP|S00|D1883|D0973,C2099|aim training is secondary to game skill and peeking
+GROUP|S00|C2626|C1316,C3388|raw mechanical aim matters, up to Diamond per C2626 and C3388
+GROUP|S00|C0006|C1985|do not obsess over headshot percentage
+GROUP|S00|D1603|D0734,C2398|deathmatch without sound; D1603 and D0734 add Sheriff only
+GROUP|S00|D0510|D0511,D0507|hit confirm each shot, tap first bullet
+GROUP|S00|C2403|C2397,B0262|practise deathmatch and range the way you play ranked: clear angles, take space, move
+GROUP|S00|C0614|C0921|temporary crosshair movement error as training aid only
+GROUP|S00|D0096|C0623|reset mouse to centre of pad during downtime before fights
+GROUP|S00|D0799|C0807|learn to use all areas of the mouse pad
+GROUP|S00|D0801|C3668,C0624,C2534|use arm for big movement and wrist or fingers for fine correction
+GROUP|S00|C3011|C3239,C2428|practise 180 degree flicks and swipes
+GROUP|S00|D0906|C2571|vs strafing bots hold fire until accurate
+GROUP|S00|C3010|C2539|fire a short burst of three instead of one tap at moving target
+GROUP|S00|D1157|D1079|technique comes first in aim
+GROUP|S00|C3312|C3344,C3296|check movement and engagement before blaming raw aim
+GROUP|S00|D0732|D0931|train full gunfight: peeking, crosshair placement, angle holding
+GROUP|S00|C3556|C3661|warm up in the in-game practice range
+GROUP|S00|C2426|C2569|anchor point in the middle and return crosshair after each shot
+GROUP|S00|D1331|D1898,D1882,C0626|stay relaxed and smooth, no tension in grip or arm
+CONFLICT|S00|C3391,C0637|duelist called easiest carry versus hardest carry role
+CONFLICT|S00|C2524,D1081,C3383|play the strongest meta agent versus ignore meta and pick by fit
+CONFLICT|S00|W2377,W2439|hold ultimate for info versus just use it
+CONFLICT|S00|W1435,W637|keep hitting same site versus switch after they stack
+CONFLICT|S00|D0385,W2411,D0350,B0098|wait for teammates before swinging versus swing instantly off contact
+CONFLICT|S00|W3045,W1690,C3623|send lurker more often versus keep team together
+CONFLICT|S00|D0009,D0469,W980|shift walk the whole way versus do not shift walk after smokes
+CONFLICT|S00|C1034,C3035|repeat a failed play versus do not repeat a failed push
+CONFLICT|S00|D1174,D1877,D0560,C3319,C2493|lower sensitivity versus never change it
+CONFLICT|S00|D1174,C3012|lower sensitivity versus raise it for comfortable 180 turns
+CONFLICT|S00|C3052,C2421,D1069|keep game sensitivity in Aim Lab versus use different sensitivities
+CONFLICT|S00|D1883,D0973,C2626,C1316|aim training matters little versus raw aim is crucial
+CONFLICT|S00|C2658,C3266,C2949|claw grip is best versus grip does not matter
+CONFLICT|S00|C3014,D1881,C0803,C3255|speed first versus precision first
+CONFLICT|S00|D1078,D1886,D0091,D1075|react without predicting versus lead the target
+CONFLICT|S00|D0511,C3010,C2539|taps only versus bursts of three
+CONFLICT|S00|D1133,D1152,D0105,D0377|speed up pace versus slow rounds down
+CONFLICT|S00|B0310,C3153|ignore the bomb versus play with and protect it

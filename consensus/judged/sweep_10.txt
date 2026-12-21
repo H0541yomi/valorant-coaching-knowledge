@@ -1,0 +1,51 @@
+GROUP|S10|W3231|W2821|identical advice; be greedy and take aggressive fights as Jett
+GROUP|S10|D2034|D1923|identical advice; smoke away from the box so enemies cannot step into it
+GROUP|S10|W1161|W3129,C3292|study pro play on the same agent and map and copy peeks, routes and fight handling
+GROUP|S10|C0510|C1846|destroy enemy Killjoy nanoswarms before entering or taking the spike; C0510 adds lineups and post-plant clearing
+GROUP|S10|C3150|C1908|use Raze grenade or C4 to destroy the Killjoy ultimate device; C1908 adds pushing with Sage
+GROUP|S10|W1235|W2634|react to the turret sound and shoot immediately from a held head-height crosshair
+GROUP|S10|W3346|W011|identical advice; use the turret to cover the flank
+GROUP|S10|D1177|D1169,W107|play close to your utility and swing off its trigger instead of playing far back
+GROUP|S10|C2043|C2033|read enemy ultimate status to predict where they will go; different map examples
+GROUP|S10|W3394|W3390|play Neon fast and take initiative
+GROUP|S10|D0210|D0212|take space with utility, jump spots and jiggles; D0210 adds dart and stun detail
+GROUP|S10|B0150|D1224,W2415|peek or swing off a teammate's contact instead of playing alone; W2415 adds checking the mini-map for who to swing off
+GROUP|S10|C2274|C2617|do not teleport into a smoke an enemy could be standing in; C2274 adds the cubby workaround
+GROUP|S10|C2389|C0172,C1626|build cubby smoke positions in corners behind walls and step in and out instead of standing in the open
+GROUP|S10|W727|C2294,W2738|aim one-way smokes so they do not land too high; each gives a different aiming reference
+GROUP|S10|C2469|C2222|throw first the smoke covering the first angle teammates peek, second smoke covers next angle
+GROUP|S10|C0515|C0452|do not use teleport just to land behind enemies; use smart setups instead
+GROUP|S10|C2383|C2385|jump, click and strafe while teleporting; C2385 adds timing at 17 to 19 meters
+GROUP|S10|C2388|C2696,C2699|forward-moving cast makes Paranoia faster and backward slower; choose by situation
+GROUP|S10|C0185|C0186,C2787,C2202|pistol or first-round Omen buy is classic, light shield, two shrouded steps and smokes; C2202 adds no paranoia in round one
+GROUP|S10|C1876|C2475,C1826|carry a Shorty as secondary with Omen and movement agents; C1826 adds Split full buys
+GROUP|S10|C2391|C2701|Omen ultimate can pick up the spike; C2391 adds weapon pickup and cancel technique
+GROUP|S10|C2490|C2758|use Omen ultimate as recon at high positions to find enemies and cancel if seen
+GROUP|S10|C1592|B0032,C0657,C2514|play Omen as a full agent mixing support and aggression, not pure support
+GROUP|S10|C1083|C0975|test an agent for about 50 hours before deciding if it suits you
+GROUP|S10|C2004|C2077|Omen is not the best solo controller on Pearl; C2004 adds Breeze and secondary-controller advice
+GROUP|S10|W1453|W1436|do not waste Omen teleports as a habit or threat; use only when worth it
+GROUP|S10|W1798|W2855|identical advice; match teammates' intentions and fight alongside them instead of hiding in smoke
+GROUP|S10|C2515|C2334|use one-way smokes to delay the enemy push
+GROUP|S10|C1535|C2223|check the mini-map about half of the time, especially after kills
+GROUP|S10|W2650|W824|check the mini-map right after a teammate dies or an enemy is tagged and route out watching the likely flank
+GROUP|S10|C2319|W3244|throw smokes while moving with the team so you arrive together
+GROUP|S10|W901|W936|smoke a less obvious side spot and teleport into it to play aggressively
+GROUP|S10|W2232|W2233,W1588|plan Phoenix rounds and attacks around winning ultimate orbs
+GROUP|S10|W3071|W1737,W1587,W1107,D0417,D0531,W3007|play around the enemy Phoenix flash: expect it, stay behind cover or out of the flash zone, then punish
+GROUP|S10|W2134|W2265|stay close to the teammate so you can trade instantly; W2265 adds utility timing
+GROUP|S10|C3137|C3139,W1960|send the boombot to clear as many angles as possible and push with it
+GROUP|S10|W2560|W1547|detonate a satchel under a peeking enemy to throw off their aim
+GROUP|S10|D0640|D0288|throw satchel forward after a kill to keep taking space
+GROUP|S10|W1595|D1097|after throwing the Raze grenade commit and take the fight
+GROUP|S10|C1836|C0659|Raze is best on claustrophobic maps like Lotus and Split; C0659 says avoid big maps
+GROUP|S10|C1891|C1831|Raze utility is for pressure, recon, clearing and easier gunfights
+GROUP|S10|C2886|C2093|play unpredictable off angles other players do not use
+CONFLICT|S10|C2274,C2857|do not teleport into any smoke versus use safe spots such as inside smokes
+CONFLICT|S10|C2336,C2994,C1746|save smokes for one-way setups or deficits versus use both smokes to engage
+CONFLICT|S10|W1453,W2241,W916|use teleport only when worth it versus teleport much more often
+CONFLICT|S10|W2994,C2363|plant in a corner versus plant in an open area with one-way smokes
+CONFLICT|S10|D0198,D1600|aim crosshair into the wall for the flash versus look away from the wall
+CONFLICT|S10|D0073,D1601|hold the flash and use it off timing versus use flashes early
+CONFLICT|S10|D1292,D0199|calmly find first target after flash versus insta flick and spray after flash
+CONFLICT|S10|W1593,D0640,D0288|keep satchel to escape after a kill versus satchel forward after a kill to take space

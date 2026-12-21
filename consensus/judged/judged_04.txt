@@ -1,0 +1,71 @@
+CONFLICT|452|W1367,C3183|Creative play on eco versus slow calm angle hold; creative suits coordinated team eco, slow hold suits a lone bad-gun player
+GROUP|453|C1614|C1611|Both say Chamber uses teleport to close Ascent doors safely and teleports away; C1614 adds the Jett does not need to dash
+CONFLICT|459|W1459,D1839,D0235,C2915|Save with cheap buy for round three versus force or full armor buy on round two after pistol loss; force may hold if spike was planted or opponents weak
+GROUP|459|C3135|C3159|Both say on a pistol or eco round play together to take enemy guns and armor for economy damage
+GROUP|460|W3242|W1486|Both say Omen smoke CT and leave the cubby to fight with team; W3242 adds smoke order
+GROUP|462|W1491|W3191|Both say smoke and hold backside on Haven C defense; W3191 adds Judge reason and rush teams
+GROUP|463|W1729|W1495|Both say hold A short with a buddy high low against A rush; W1495 adds one-way smoke
+GROUP|464|W1502|W2517|Both say do not hold tight angle close to corner when enemy is far
+GROUP|471|W2167|W1544|Both say take 60/40 or better fights; W2167 adds avoid 50-50s
+GROUP|472|C2529|C2419|Both say about one hour of aim training daily after last game with 30 min in-game routine plus 30 to 40 min Aim Lab or Kovaak; C2419 adds routine change every two to three months
+GROUP|472|C3303|C3245|Both say 10 to 15 minute aim warm-up before sessions plus separate 30 to 60 minute training by that day's weakness
+GROUP|472|C1756|C1521|Both say play at least three games per day
+GROUP|475|W2520|W1607|Both say place defensive smoke slightly deeper than the choke; W2520 adds the cubby tradeoff
+GROUP|476|C3421|C3327|Both say use Raze blast pack mainly for mobility rather than damage; C3327 adds destroying sentinel abilities
+GROUP|478|W1625|D2021|Both say keep crosshair on where enemy will appear not on the wall while peeking or jiggling
+GROUP|478|D1850|D1000|Both say stand in the middle between two walls when peeking instead of hugging a wall
+GROUP|479|C3331|C0383,C3274,C1009|All say with a numbers advantage stay and play together and trade instead of playing alone
+GROUP|480|C0533|W1640|Both say on eco or bonus rounds play for kills and exit frags and survive instead of trying to win; W1640 is 2v4 and rank dependent
+CONFLICT|480|C0533,W1640,C0830|C0533 and W1640 say save the weapon and take exits while C0830 says do not save the weapon and keep killing; differ by how many enemies can be killed safely
+GROUP|482|W1651|D0854,W1653|All say smoke the deep one-way then dump utility in front and take the orb on Sunset A defense
+GROUP|484|C3236|C3246,C3307|All say do not stress over aim trainer scores or leaderboards; C3246 adds accuracy first then speed
+GROUP|485|D1218|D1937,D1033|All say pop the Jett dash before the fight so it is active or refreshed; D1033 adds exception for no expected fight
+CONFLICT|485|D1218,W1685,D1831|D1218 says always pop dash before peeking while W1685 and D1831 say do not prime it every time; priming only when fight is expected or at higher ranks
+GROUP|488|W2442|W1763,W3119,W2960|All say take a fight when win odds of the fight exceed odds of winning the round; W2442 and W1763 add above 50 percent
+GROUP|488|W1735|W3228|Both say take only 50-50 or better fights; W3228 adds do not fight at low health
+CONFLICT|488|W3233,C0550,W730|W3233 says take a decent 50-50 even when up in numbers while C0550 and W730 say avoid 50-50 and stack odds; solo queue with teammate nearby versus coordinated play or Reyna
+GROUP|490|W2888|W1754|Both say after a kill with your position known do not swing again immediately, wait or reset; W2888 adds abilities and teleport
+GROUP|492|W1775|W3348|Both say use strafing movement in gunfights instead of standing still
+GROUP|493|W2943|W809|Both say keep moving away to unswing a Breach flash while the gun comes out
+GROUP|495|W1823|D1587|Both say place your smoke close to where you play
+GROUP|496|C3410|C3521|Both say Vandal for mid and long range and Phantom for close range; C3521 adds crouch with Vandal
+GROUP|496|C3357|C3342|Both prefer the Phantom for most fights; C3357 gives 80 percent and Vandal exceptions
+GROUP|496|C3003|W3046|Both say pick Phantom for close range defense; W3046 adds conversion data
+CONFLICT|496|C3342,C3357,C2823,C2676|Phantom preferred in most fights versus Vandal for light shield or Icebox medium long defense; depends on range and shield
+GROUP|497|W1331|W1863|Both say do not call a guessed flank when enemy is on economic disadvantage, call only if seen; W1331 is Killjoy turret specific
+GROUP|498|W1874|W2601|Both say keep crosshair at head height on likely angle at all times including pre-round
+CONFLICT|499|C0602,C2600,C3735,C1269|Cap FPS near refresh rate for drops or weak PCs versus no cap unless overheating versus remove limiter or cap 20 above refresh; depends on PC strength and stability
+CONFLICT|501|C0759,C1386,C3001|Always heavy shield on anti-eco versus regen shield on defense anti-eco versus Vandal with light shield; depends on attack or defense and budget
+GROUP|501|C1467|C0192|Both say buy the Outlaw in anti-eco rounds; C0192 adds heavy shield and damage numbers
+GROUP|508|W2195|W2653|Both say be the player who swings off a teammate instead of peeking first
+GROUP|509|C2587|C1259,W2204|All say keep bullet tracers on to control spray
+GROUP|509|C0606|C1257|Both say choose hand model opposite to dominant eye
+GROUP|511|W2239|W2969|Both say hold shift when grabbing the Fracture rope with no forward momentum for quiet fast drop
+GROUP|512|W2242|W2657|Both say aim at head height on the back wall not lower; W2657 adds keep gun out
+GROUP|514|C3302|D0972|Both say aim trainers give far more reps in less time than in-game practice
+GROUP|514|C1212|C0062|Both say train reaction time for holding angles with Aim Lab and Kovaak
+GROUP|516|C2596|C3492|Both say bind jump to mouse wheel down not up to avoid accidental jumps
+CONFLICT|516|C3730,C2596,C3492|C3730 binds jump to scroll up while the others say scroll down; personal preference, down avoids accidents while shooting
+GROUP|516|C3416|C2592,C3491|All say keep run as default movement and use hold shift to walk; C3416 gives percentages
+GROUP|517|W2339|D1902,D1884|All say aim for about 85 percent accuracy in speed or micro drills; D1884 says above 90 when chasing high scores
+GROUP|518|W2360|C1457|Both say set Cypher trip so it cannot be crouched under or jumped over; C1457 adds testing in custom server
+GROUP|519|C0395|C0073,C2186,C2444|All say use your ultimate to secure the round instead of saving it for a perfect moment
+GROUP|519|C1855|C1807|Both say lurk or flank only about 10 percent of rounds to avoid predictability
+GROUP|520|D1390|W2390|Both say play fewer games per day and avoid playing tired or tilted; D1390 gives game blocks and breaks
+GROUP|526|C2932|W2524|Both say do not over-rotate to a site where teammates already hold; contain your own site
+GROUP|529|C3154|W2563|Both say practice Raze satchel movement in a custom server
+CONFLICT|532|W2581,D1511|Use the smoke in the clutch versus save it for the bomb; early smoke to block angles and plan versus keep for defuse or plant cover when smoke covers bomb
+GROUP|537|W3342|W2655|Both say look at the mini-map when you cannot shoot (reloading or behind cover); W2655 adds do not walk out of smoke blind
+GROUP|539|W2689|W2690|Both say orb up and cross so you face a single angle at a time; W2690 is the 1v3 clutch case
+GROUP|540|W2778|B0264|Both say be close enough to trade when teammate entry goes first
+GROUP|541|C2593|C1262,C0610,C2725,C3490,C3685,C2594,C3097|All say use hold instead of toggle for crouch walk and scope or ADS
+GROUP|542|W3018|W2810|Both say write down questions during play then study pro VODs to answer them
+GROUP|544|W2827|B0416|Both say with a Classic on an unaware or blinded enemy use left click not the right click burst
+CONFLICT|548|C0358,D1023|C0358 says spend most time mastering dead zoning while D1023 says keep it simple and do not force dead zoning; advanced mechanic versus basic two bullet strafe
+GROUP|549|C2659|W2927,C2734|All say do not play ranked on 60 Hz, use a higher refresh rate monitor; C2734 says 144 minimum and 240 best
+GROUP|549|C2609|C1048|Both say make sure the monitor runs at its maximum refresh rate in Windows; C1048 adds DisplayPort cable
+GROUP|551|W3074|W2948|Both say hold an off angle crouched instead of swinging into fights
+GROUP|555|W3076|W3003|Both say tap the defuse to fake and fight with a teammate instead of sticking it right away; W3003 adds over 20 seconds left
+GROUP|560|W3240|W3384|Both say take a fight when its win odds exceed odds of winning the round or are above about 50 percent
+GROUP|561|D1391|W3249,D0782,D0024|All say watch pro VODs for your agent and map to learn setups and order; D0024 adds building a playbook for all maps
+GROUP|563|B0312|B0356,B0044|All say a player with strong game sense but weak mechanics should prioritize movement and aim

@@ -1,0 +1,1003 @@
+C2267|unclear|-|-
+C2268|clarified|The Omen buy menu is open, with the ability list showing Shrouded Step at a full stack and a Sheriff in the loadout panel, so it is the round-start buy.|At round start check the Omen buy screen shows Shrouded Step at full (two charges) plus the smokes and Frenzy, then check smokes are thrown as soon as the round timer begins.
+C2269|unclear|-|-
+C2272|clarified|The whole screen has a purple tint, which looks like the player standing inside an Omen dark cover or mid-teleport, with the ability bar at the bottom.|Look for the Omen standing in or arriving at purple smoke, and check that a wall or box is next to the arrival spot and that no flash was thrown beforehand.
+C2273|unclear|-|-
+B0295|unclear|-|-
+C3122|unclear|-|-
+C3123|unclear|-|-
+C2020|clarified|A top-down tactical map of Split with the B site highlighted green; two dark circular zones sit near the B area and an agent icon with a red marker is next to them.|Look for two smoke circles around Split B (one over the box, one for B tower) and an Omen position beside them before the teleport and entry.
+C2022|unclear|-|-
+D0445|unclear|-|-
+D0447|unclear|-|-
+D0443|unclear|-|-
+D0442|unclear|-|-
+D0448|unclear|-|-
+C3426|unclear|-|-
+C3427|unclear|-|-
+C3428|unclear|-|-
+C3429|unclear|-|-
+C3430|unclear|-|-
+C3431|clarified|Close-up of a dark ribbed metal structure with a small glowing light, which looks like the reactor the coach mentions; the player has a knife or weapon out beside it.|Look for the defender standing behind the dark reactor structure on the A long side rather than in an open corner, with an escape route behind it.
+C3432|unclear|-|-
+C3433|unclear|-|-
+D1278|unclear|-|-
+C2746|unclear|-|-
+C2756|clarified|A dark navy sphere (smoke) sits at the left of a narrow street lane on Ascent with buildings and sky ahead, shown as the smoke for the area allies engage first.|Look for a dark navy smoke sphere blocking the lane at the front of mid, placed slightly deeper than the entry point, with allies entering right after it.
+C2755|clarified|A dark smoke sphere hangs under the striped red awnings of the Ascent market area while the player aims a scoped weapon toward it.|Look for the smoke at the market awnings and check from which single side enemies can peek the player, and whether enemies can stand inside the smoke.
+C2773|unclear|-|-
+C2774|unclear|-|-
+D1574|unclear|-|-
+D1575|unclear|-|-
+D1577|unclear|-|-
+D1854|clarified|The scene is dark with cyan ring and arc effects around the player's feet and a small green silhouette marker on the minimap, consistent with shock-dart style utility being fired during the retake.|Look in the retake for each shock dart hitting an empty spot with no damage dealt, and whether the arrows come from a fixed lineup or are thrown at random.
+D1858|unclear|-|-
+D1859|clarified|Orange flames burn at the far end of a lane on Ascent with pulsing blue-purple marks along the floor, while the player holds a weapon at the near end.|Look for fire or scan pulses landing on the lane and whether the defender steps back out of the angle in the first second afterward.
+D1422|unclear|-|-
+D1424|unclear|-|-
+D1426|unclear|-|-
+D1427|clarified|A large orange-brown smoke fills the screen with two green ally outlines visible beside the player, who is holding a grenade-style ability.|Look for two or more teammates standing together in or right behind the A main smoke at the same moment, and whether anyone holds the sides instead.
+D1636|unclear|-|-
+D1637|clarified|A full-screen Lotus map diagram with a pink curved line drawn through the central links, site C marked at the left and another site marker at the upper right.|Look at which side link of Lotus the attackers enter first and how many players go to each link compared with the defenders on that side.
+D1638|unclear|-|-
+D1639|unclear|-|-
+D1641|unclear|-|-
+D1642|clarified|The minimap is enlarged to fill the screen, showing the Lotus layout with two red enemy markers near the upper-left area and a teal ally marker beside them.|Look at the minimap during the retake for red markers arriving from two sides, and whether the post-plant players cover both the door and the second angle.
+D1644|unclear|-|-
+D1084|unclear|-|-
+D1087|unclear|-|-
+D1094|unclear|-|-
+D1100|unclear|-|-
+D1101|unclear|-|-
+C2282|unclear|-|-
+C2283|unclear|-|-
+C2284|unclear|-|-
+C2290|clarified|A bright green fuzzy sphere (Viper poison cloud) sits on the floor seen from above beside yellow container-style boxes on Icebox.|Look for the green poison cloud already on the ground at the defense spot within the first seconds of the round, and whether it is then activated.
+C2291|clarified|The screen is purple-tinted with a blue circle outline in the middle, which looks like the Omen smoke-aiming view on Bind with a spot being chosen.|Look for the purple Omen aiming view and where the circle lands relative to the cubby, and whether the Omen's own sight line is blocked by that smoke.
+C2292|clarified|BUY PHASE banner over a purple-tinted Omen aiming view with a blue circle and pink-lit boxes in the distance on Bind.|Look for the Omen aiming a smoke near the truck right at round start, and for footstep noise while he walks to the teleport spot.
+C2293|unclear|-|-
+C1526|clarified|A strategy-board app showing the Bind layout with a drawn sequence labelled 1 to B and 2 to B then A, yellow circles around the two site areas at the top and a red scribble at the lower left.|Look at the round-one defense: Omen smoke on B around 7 to 10 seconds, then whether the team follows the 1 then 2 sequence drawn on the board.
+C1518|unclear|-|-
+C1539|unclear|-|-
+C1545|clarified|The player holds out both hands with a blue sphere showing the Bind map between them, which is the Omen ultimate map view.|Look for the blue map sphere in the Omen's hands, then check whether he actually teleports and fights or backs out after placing it.
+C1546|unclear|-|-
+D0486|unclear|-|-
+D0490|unclear|-|-
+D0493|unclear|-|-
+C0165|unclear|-|-
+C0175|clarified|A tactical map of Ascent with a yellow outline around the area labelled A Tree, and yellow and green dots clustered around the A site and its approaches.|Look on the map for one defender alone on A and the yellow-outlined A main and short lanes both open to enemies at the same time.
+C0190|unclear|-|-
+C3600|unclear|-|-
+C3601|unclear|-|-
+C3602|unclear|-|-
+C3603|clarified|A Cypher camera (round dark body with cyan smiley eyes) is visible from above, mounted on a ledge looking down at a staircase on Split.|Look for the camera at an elevated, hard-to-shoot spot with the stairs or lane in its view, and check whether enemies can easily shoot it from the ground.
+C3606|unclear|-|-
+C3607|unclear|-|-
+C3608|clarified|A cyan crystal-like barrier (Sage wall) fills the lower left while the view looks down at an upper-level structure on Split.|Look for the Sage wall placed at the rafters or A upper area and whether it is used for information when no other source is present.
+C3609|unclear|-|-
+C3610|unclear|-|-
+C3612|unclear|-|-
+D1153|unclear|-|-
+D1154|unclear|-|-
+D1156|unclear|-|-
+C1294|unclear|-|-
+D1746|unclear|-|-
+D1750|unclear|-|-
+D1757|unclear|-|-
+C2078|clarified|The purple-tinted Omen smoke-aiming view shows a blue dome outline marking the smoke radius above the Pearl site, with a translucent panel to its left.|Look for the Omen aiming view and where the blue dome sits: it should cover the front of the Heaven (upper) area, not land far past the site entrance.
+C2079|clarified|A Pearl map graphic titled my default Omen smokes on B site Pearl, with the B site highlighted green and two dark circular smoke blobs at its upper right side.|Look for two Omen smokes on the upper-right part of Pearl B (the dark circles shown) and check that the player stays out of the open and near the one-way smokes after the plant.
+C2082|unclear|-|-
+C2091|unclear|-|-
+D0176|clarified|A pro-match Haven C site with the coach's yellow circle drawn around a green Viper poison cloud on the floor next to stacked crates, a purple smoke at the right and more green Viper utility at the left edge.|Look for green and purple utility on the C site floor and check which angles it covers and where an attacker can still hold unaffected.
+D0177|unclear|-|-
+D0178|clarified|A pro-match Haven C site view showing a bright green sphere (Viper orb) in the centre beside a large purple smoke at left, with the player holding a green and gold rifle.|Look for where the green orb lands on C and whether enemies standing in it are hit while the purple smoke blocks the attacker lane.
+D0183|unclear|-|-
+D1791|unclear|-|-
+D1002|unclear|-|-
+D1004|unclear|-|-
+D1007|unclear|-|-
+D1008|unclear|-|-
+D0536|clarified|A strategy board with the Fracture layout showing a large solid yellow circle on a green-shaded central zone, a dashed yellow circle in the upper area and a red circle at the right side.|Look at round start for who stands in each circled zone (canteen, arcade, tower, drop) and whether early smoke utility is on A main.
+D0538|unclear|-|-
+D0537|unclear|-|-
+D0539|unclear|-|-
+D0541|unclear|-|-
+D0542|unclear|-|-
+D0543|unclear|-|-
+D0544|unclear|-|-
+D0545|unclear|-|-
+D0546|unclear|-|-
+D0548|unclear|-|-
+D0549|clarified|A large pink and white striped smoke sphere fills most of the view directly in front of the player, who holds out a knife hand and an ability hand.|Look for whether the attackers step into contact while the smoke sphere is up or wait for it to fade, and whether defenders are dumping utility in the same moment.
+D0550|clarified|Two pastel pink and purple striped smoke spheres sit side by side in a passage on Fracture while the player holds an SMG behind them.|Look for two smokes landing side by side in the lane and compare their depth with how much space the team already controls before the smokes.
+D0551|clarified|One large pink and purple striped smoke sphere fills a doorway-style passage ahead while the player holds a rifle at the left.|Look at how far into the passage the smoke lands: a deeper smoke that hides the far side of the sands area versus one right at the entrance.
+D0552|unclear|-|-
+D0554|unclear|-|-
+D1463|unclear|-|-
+D1464|unclear|-|-
+D1465|unclear|-|-
+D1468|unclear|-|-
+C0701|unclear|-|-
+C0702|unclear|-|-
+C0705|unclear|-|-
+C0706|unclear|-|-
+C0710|unclear|-|-
+C0711|unclear|-|-
+C0717|clarified|The Neon player has one hand raised with a cyan and yellow glow, and a thin cyan energy strip runs along the left screen edge, which looks like a Neon wall or sprint ability just cast.|Look at round start for the Neon wall or sprint ability going down and which lane she takes into A, and whether she enters ahead of the team.
+C0720|clarified|The player's hand glows cyan and thin glowing cyan strips run down both the left and right screen edges, which looks like Neon's Fast Lane walls just cast, in front of a plain wall on Split.|Look for the two parallel cyan walls going up and whether the Neon runs in alongside teammates or far ahead of them.
+D0454|unclear|-|-
+D0449|unclear|-|-
+C0872|unclear|-|-
+C0878|unclear|-|-
+C0881|clarified|A strategy board drawing on the Haven page in green marker reads 1 then PRES and 2 then SPRE(AD), with a small site corner at the right.|In round one check whether the player pressures forward (PRES), and in round two whether he is spread out to a different spot than round one.
+C0885|unclear|-|-
+C0894|unclear|-|-
+C0896|unclear|-|-
+C0898|clarified|A red spike-planted banner is at the top of a Haven C site view with a large dark purple smoke in the archway ahead, two green-lit crates on both sides and the player holding a gold rifle.|Look for the post-plant Omen or defender smoke sitting in the arch, and where the player stands relative to the two green crates.
+C0927|unclear|-|-
+C0931|unclear|-|-
+C0932|unclear|-|-
+C0933|unclear|-|-
+C0934|unclear|-|-
+C0935|clarified|A strategy board zoomed on the Corrode B site with a pale green loop scribbled at the left-centre of the site, with the B label beside it.|Look in the post-plant for where on the B site players hold, and whether the plant spot is at the circled left-centre area and anyone covers city or tower.
+C0937|unclear|-|-
+C0938|unclear|-|-
+C0939|clarified|A big dark purple Omen smoke dome fills the view directly ahead in a stone alley while the player stands with the knife and an ability hand out.|Look for the dark purple smoke at the elbow lane in the opening seconds and check that the team takes elbow control before moving to short.
+C0940|clarified|A dark purple smoke sphere sits in the narrow passage ahead near an arched opening, with the player holding knife and ability hands.|Look for players stepping into the A site entry past this smoke without any recon or another smoke while unsure where enemies are.
+C0941|unclear|-|-
+C0942|unclear|-|-
+C0943|unclear|-|-
+C0944|clarified|The Omen smoke-aiming view is on: a purple-tinted overhead of the map with a blue circle outline marking the smoke spot near a lit structure on the right.|Look for the Omen aiming view in mid and where the circle lands, and what weapons the team holds in that eco or half-buy round.
+C0945|unclear|-|-
+C0947|clarified|A strategy board with the Corrode layout and green marker circles around a left-centre area labelled 1+2 and a lower-right area labelled 1+2, with a note in between.|Look at where defenders stand at round start compared with the two circled zones, and whether main and mid are given up with no info and the team rotates late.
+C0950|unclear|-|-
+C0951|unclear|-|-
+C0952|unclear|-|-
+C0953|unclear|-|-
+C0954|unclear|-|-
+C0955|unclear|-|-
+C0956|unclear|-|-
+C0957|unclear|-|-
+C2405|clarified|The Omen smoke-aiming view is on: a purple overhead with a large blue circle and a small pinkish structure inside it, with a video caption saying one-way smokes are great for delaying pushes, map control and wasting enemy utility.|Look for the Omen smoke circle landing on the A main lane just before or as teammates enter or enemies push, not several seconds earlier.
+C2406|clarified|A video caption says smokes are much better when enemies use a lot of flash or recon abilities; a small dark purple smoke sits far down an alley beyond a green-marked crate at the near left.|Look for the smoke placed close to where teammates are playing on A site, generator or short, and not in empty space away from them.
+C2407|clarified|The player lies or crouches on an elevated yellow crate while a large dark purple smoke sphere rises at the right edge of the view.|Look at whether the smoke top sits above the player's elevated head height so enemies cannot see over it.
+C2409|clarified|A big dark purple smoke fills the left-centre of the view in the lane with a caption saying the smoke splits the enemy from A main and the A short area.|Look for the smoke landing between the enemy and the teammates at the time the enemy flash goes off, cutting A main from A short.
+C2410|clarified|A dark purple smoke sits in the arched passage ahead of the courtyard, with a yellow stone arch at the left and a caption saying to use these setups on attack as well.|Look for the smoke placed at the arch or pole area on A before the plant or push, and where the player stands relative to it.
+C2412|unclear|-|-
+C2413|clarified|A dark purple smoke sphere hangs high on the wall opening of a shaded covered passage, above floor level, with an old lantern at its right.|Look at the B main smoke placement and height against the enemy agents' abilities such as flash or recon.
+C2415|clarified|A large dark purple smoke sphere fills the upper left with a red building and sky behind it, and a wooden stair or box with a green-lit item at the lower right.|Look for the retake smokes blocking sight to the boathouse side and whether teammates move while the smoke is still up.
+C2416|clarified|Omen purple smoke sphere filling an archway or alley between buildings on an Ascent-looking street, Omen hands visible, coach face cam in corner|Check that an Omen smoke sphere sits in the market-side passage (dark purple dome filling the archway); one-way variant: smoke sits high so the player can stand below it and see out, and no enemy peeks the market through it
+C1979|clarified|Coach looking straight down a long wooden staircase with railings on a Lotus-looking site, minimap and rifle in view, face cam in corner|Look for the last defender standing at one fixed spot that sees only one lane or stair line (the wooden stair/tower area) instead of in the open on site; check that the player stays still and does not cross between sites after the spike info
+C1983|clarified|Practice range with target dummies, a Sheriff-style pistol in hand, on-screen caption saying he wants to apply as much damage as possible and a damage counter near 1078|Look for the Sheriff holder swapping angles between shots and landing one or two body shots before re-peeking, instead of holding one angle and only aiming for the head; this frame is a range demo, not a live round
+C1988|unclear|-|-
+D0072|unclear|-|-
+D0079|unclear|-|-
+D0086|unclear|-|-
+D0089|unclear|-|-
+D1225|unclear|-|-
+D1226|unclear|-|-
+D1227|unclear|-|-
+D1229|clarified|Browser strategy board for Split showing a top-down map with player icons and a sequence panel, coach face cam bottom left|Use as a diagram of the pro's Split plan: look in footage for the Raze starting on A ramp, jump peeking, then rotating to mid ropes when nothing is seen; the map board shows the intended icon positions
+D1230|unclear|-|-
+C3373|clarified|Caption reading you always need to have some kind of cover when shooting with Bucky over a close-range shot beside a wall or box edge|Check the Bucky player fires from behind a box or wall corner (partly hidden body, only gun edge exposed) and not from open ground at distance
+D1284|clarified|Pre-round view on Pearl holding a revolver-style pistol at a stepped corridor ending in a wooden door, Astra purple ability icon in the ability bar, spawn phase|At round start on Pearl defense look for the Astra opening the star placement menu and placing stars at mid door and A main, with the star count in the ability bar dropping by two and one star kept unplaced
+D1290|clarified|Pearl corridor filled with thick grey smoke with a doorway visible at the far end, likely a smoke ability covering the area|Look for grey smoke covering the flower side and a dugout area being sucked (smoke pulled away) rather than smoked; check the dugout is not covered by a static smoke when the A split starts
+C1425|unclear|-|-
+C1427|clarified|Omen at round start on Icebox holding a dark gold pistol in a yellow and tan panelled room, minimap and ability bar visible, no smoke placed yet|Check buy: gold sidearm bought with shrouded steps and two smokes in the ability bar; then look for one smoke on the main cover position and one on top of the A nest before the player moves up inside the smoke
+C1428|unclear|-|-
+C1430|unclear|-|-
+C1431|unclear|-|-
+C1436|clarified|First-person view inside or beside a purple Omen smoke on Icebox, pistol out, minimap in the corner|Look for the Omen standing on top of the tube in the corner and leaving after about 2 to 3 seconds once revealed; check smoke sphere on the boiler and player position in the minimap near tube and kitchen
+C1442|unclear|-|-
+C1443|unclear|-|-
+C0457|unclear|-|-
+C0458|clarified|First-person with knife out facing a large closed double door in a Summit street with a wooden counter in front of it, pre-round or early round|Look for the team standing in front of or behind a closed double door at the spawn exit; check whether defenders start behind the doors (door closed between player and the lane) versus forward of them
+C0459|unclear|-|-
+C0460|unclear|-|-
+C0461|unclear|-|-
+C0465|clarified|Summit strategy board in a browser with a top-down map, a yellow line drawn across the upper middle area and the A site label on the right, coach face cam on left|Look for a player holding A short control first and a lurker moving through the mid window on the minimap; the yellow line marks the intended mid route on the board
+C0466|clarified|Summit strategy board with yellow arrows drawn through the center and upper-left lanes of the map|Look for smoke at bottom mid, the short being cleared, and the team gathered at the choke before the execute; the arrows show the 1-3-1 mid pathing on the board
+C0469|clarified|Summit strategy board with red lines drawn along the left side and a red arc along the right side of the map for the split routes|On the minimap look for one or two players taking A main while three or four move through mid toward A, with a controller smoke on bottom mid
+C0470|clarified|Summit strategy board with red circles around a mid-top area and a lower-right area near A and red arrows between them for smoke and fight positions|Look for two smoke spots: bottom mid and the other choke, with attackers fighting forward through those two chokes before the doors close
+C0472|unclear|-|-
+C0475|unclear|-|-
+C0477|clarified|Summit strategy board with a thin white line drawn up the left side of the map near the B label and a cursor at the lower left, ability icons along the bottom|Look for post-plant utility thrown from A main toward the site (grenade or molly lineups) while players fight forward and do not sit passive after planting
+C0478|unclear|-|-
+C0480|unclear|-|-
+C0481|unclear|-|-
+C0482|unclear|-|-
+C0484|unclear|-|-
+C0486|unclear|-|-
+C0487|unclear|-|-
+C0489|unclear|-|-
+C0490|unclear|-|-
+C0491|unclear|-|-
+C1305|clarified|Tejo targeting overlay: a large circular map of Bind with player markers on the lobby and site areas in the center of the screen, hand raised at the right|Look for the Tejo opening the circular map overlay and placing missile strikes on common defender angles in A site after the drone scout; check stun placement near the lamps follows the missiles before the team enters A
+C2654|unclear|-|-
+C2708|unclear|-|-
+C3275|unclear|-|-
+D0095|unclear|-|-
+C2195|unclear|-|-
+C2150|unclear|-|-
+C2112|unclear|-|-
+C2113|unclear|-|-
+C2119|clarified|Omen smoke placement view on Haven: blue sphere ring with a distance readout over a purple-tinted map render, ability bar below|Look for Omen aiming his smoke sphere (blue ring with distance bar) toward long and also a single tower smoke on A before the execute; check how many smokes are thrown and whether Omen moves up rather than standing still
+C2123|unclear|-|-
+C2124|unclear|-|-
+C2125|clarified|On-screen caption 2 key things to remember with an Omen character model standing in a Bind corridor, minimap and ability bar below|Check smoke order on a B push: city one-way smoke thrown first when the window teammate is the most aggressive, then the elbow smoke; look at which angle the first teammate engages and which smoke goes down first
+C2126|clarified|First-person on Bind with an automatic gun held, a large purple Omen smoke on the right edge and a teammate icon on the left of the screen, record shown as 4-0-0|Look for the player waiting inside or beside the purple smoke aimed at elbow (not stepping out to a 50-50), with the Sage teammate told not to fire; check that the enemy Sage has to push into the smoke
+D0369|unclear|-|-
+D0370|unclear|-|-
+D0371|unclear|-|-
+D0378|clarified|Clove smoke targeting map open as a pink-purple ring over the screen showing the Sunset layout with a green highlighted zone near the middle|Check the smoke is placed on A main as a one-way only after a short pause and listening for Sova dart, Neon run or Neon wall sounds; look for the map ring opening late rather than instantly at round start
+D0380|clarified|Clove map-targeting ring (pink-purple circle over the Sunset layout) open in first person with a stream window and face cam in the corner|Look for the Clove smoke landing in front of the attackers market smoke on B (smoke ring aimed at the B market area) and the player moving to that push with the option to jump up to back site
+D1763|unclear|-|-
+D1764|unclear|-|-
+D1765|unclear|-|-
+D1770|unclear|-|-
+C2668|unclear|-|-
+C2670|unclear|-|-
+C2674|unclear|-|-
+C2675|unclear|-|-
+C2689|unclear|-|-
+C2691|unclear|-|-
+D1809|unclear|-|-
+D1811|unclear|-|-
+D1812|unclear|-|-
+D1816|unclear|-|-
+D1817|unclear|-|-
+D1818|clarified|Icebox round start with the BUY PHASE banner visible and a red-orange agent model (Raze style) in the foreground at spawn, minimap in the top left|During buy phase and the first seconds check the Raze route: running through lower and bouncing the boombot off a wall for aggro, not heading to Nest with the rope and a random grenade
+D1821|unclear|-|-
+D1828|unclear|-|-
+D1829|unclear|-|-
+C1123|unclear|-|-
+C1130|unclear|-|-
+C1994|unclear|-|-
+C1998|clarified|First-person inside a large purple Omen smoke dome on Ascent with a rifle, minimap in the corner and a timer near 1:11|Look for the defender on B site using a smoke as cover and either splitting the stairs and Speedway pushers apart or slipping out toward CT through it; check the smoke sits between the two pushing lanes and the player leaves before being trapped
+C2001|clarified|Omen hand raised with a teal targeting ring (smoke aim indicator) in a narrow Bind alley with barrels and crates, minimap in the corner|Look for the primary default smoke ring aimed at the short choke to make a small one-way, and check the smoke is not the third retake smoke; on the minimap see which of the three short smoke spots is used
+C2007|unclear|-|-
+C0668|clarified|Omen smoke aiming mode over a purple map render: blue targeting ring on a Breeze area during the buy phase (Italian client text), minimap and chat on the left|Check the one-way aim point in A main: the ring should be set higher to see the enemy feet or lower for the walk-in sneaky smoke; look at ring height above the ground before the throw
+C0672|clarified|Zoomed strategy board of a Breeze area with two dark circles marking positions and a site letter on the left, coach face cam at bottom|Look for the player clearing main areas one at a time and checking the four early peeks (B main, elbow, doors, A main) rather than walking through; on the board the two circles mark the positions to check
+C0673|unclear|-|-
+C0675|unclear|-|-
+C0676|unclear|-|-
+C0677|clarified|Omen smoke aim mode over a purple map view with a large blue sphere ring above the terrain and minimap at top left|Check the second smoke is thrown into the air so it covers teammates as it falls, then Omen teleports up into it; on the minimap the smoke should land over the A site and Omen should hold an off angle looking at back site
+C0678|unclear|-|-
+C0682|clarified|Omen holding the Paranoia ability (blue glowing ring in hand) facing a plain wall on Breeze, minimap at top left|Look for the Omen with Paranoia equipped and thrown into the back site right after A main is cleared, so one angle is isolated; check he clears the back site before other priorities
+C0690|clarified|Buy menu open showing the weapon grid and the ability slots along the bottom, the stat panel at right|Look at the buy: check the sidearm slot and that two smoke charges and one Shrouded Step are chosen with no extra items before the round starts on Breeze defense
+C0693|unclear|-|-
+C0694|clarified|First-person inside a purple Omen smoke on Breeze with a gold pistol and two enemy figures outlined in yellow standing in the open ahead, minimap at top left|After the one-way is up, look for the Omen closing distance on enemies as they move into the smoke and trading quickly, and check for a second enemy on the right side of the slow peek
+C0695|unclear|-|-
+C0696|clarified|Omen smoke aiming view over the purple map render on Breeze: a blue sphere ring over an elevated platform area, minimap at top left|Look for the smoke ring placed to push enemies back from A main and not over the link area; check smoke is not a cover for enemies passing through the link
+D1656|unclear|-|-
+C0751|unclear|-|-
+C0752|clarified|Overview of the reworked Breeze A site showing an orange crate with white lettering in the foreground beside two stone pillar-like structures, comparison label in the lower left|Look for a non-movement agent holding from on top of or directly behind the orange crate as their main hold on A site; only Jett, Neon or Omen teleport should use it as an off angle
+C0753|clarified|Same reworked Breeze A site view with yellow outlines drawn around the back-side cover and the stone pillars to show crossfire corners|Look for two defenders positioned at different back-side corners covering each other (crossfire, double bait or double tower) rather than one defender alone at the back; yellow outlines mark the corners
+C0754|clarified|Overhead view of reworked Breeze mid with a yellow outline around a round stone structure near the lower left, houses and bridge around it, label at the bottom|Look for a non-movement agent peeking top mid from the bottom with no jump to the high ground; on the minimap check whether he is exposed to the doors while doing so
+C0755|unclear|-|-
+C0756|unclear|-|-
+D0746|clarified|Round start on Lotus with the buy-phase banner in Korean, a misty view of the arena and the ability bar|Check the buy phase: the duelist states the early fight and asks for the one-way in comms before the barrier drops, then fights neutral space at the extremity (A rubble or C mound) right after barrier
+C3580|clarified|First-person on Split mid with a pistol out on a striped crossing floor, buildings and a tower ahead, small face cam in corner|Look for two players in Split mid where one pulls out an ability before the corners are checked: crosshair should sit on the next corner while holding; check whether the flash is used before or after each corner is cleared
+D1912|unclear|-|-
+D1913|unclear|-|-
+D1916|unclear|-|-
+D1918|unclear|-|-
+D1689|unclear|-|-
+C1893|clarified|First-person on Bind with a caption take space or reposition and a hand holding a Satchel in a courtyard of orange-red buildings and arches|Look for Raze holding the satchel hugging the wall and activating it about 4 meters from the enemy, then a second satchel to go behind truck; check she takes space or repositions after the peek rather than standing still
+C1898|clarified|First-person on Lotus A beside a wooden wall and an arch with a hand holding a small throwable ability, minimap at top left|Look for Raze utility order on A: boombot for waterfall drop, grenade behind the pillar, then one or two satchels from this wall side toward the double boxes or the back site
+C1914|clarified|Sunset first-person near the blue INFO booth with caption in the first 3 rounds on this map, minimap, round record 3-1-0 and a rifle|Look for the team hitting the same site for the first three rounds with all five players together, then a fake, split or different execute in round four; check the site pick pattern across the first rounds on the scoreboard and minimap
+C1915|clarified|Zoomed strategy board of Sunset with two small icons placed on the map: a winged icon on the left and an eye (camera) icon on the right of center|Look for recon or camera utility (Cypher camera, Skye flash or hawk, Sova dart) placed before anyone walks into B main or A elbow; check no teammate dies in B main before the execute and elbow is taken first
+C1916|clarified|First-person on Sunset with a stucco bell tower, palm trees and a low adobe wall ahead, a rifle in hand, minimap at top left and round record 3-1-0|Look for the attack team contesting mid and market control (top mid area near the tower and wall) with a smoke on top mid requested from the controller when five-man executes stop working
+C1651|unclear|-|-
+C1661|clarified|Ascent strategy board with yellow circles around a left-side area near B and around the right-side A site, caption with enemies on bombsite|Look for Raze avoiding fights in main areas and instead going onto the bomb site (A) to close the gap, with the grenade dropped on site and two satchel positions used; check on the minimap she is not fighting in the main lanes
+B0263|unclear|-|-
+C2297|unclear|-|-
+C2299|unclear|-|-
+C2303|unclear|-|-
+C2306|unclear|-|-
+C2308|clarified|Orange-lit narrow Bind corridor with a green ally silhouette at the left and a red figure further ahead, minimap at top left|Look for Omen using the teleporter while Shrouded Step is active (footstep sound masked) and check whether enemies delay toward B after hearing it; the ally silhouette marks a teammate near the truck play
+C2310|clarified|First-person on Bind with a gold pistol and a vertical green glowing structure at the left of a corridor, minimap and a caption in the lower part|Look for Omen using two smokes then a flash then a teleport into the cubby to fight at close range; check on the minimap that the enemy position matches earlier rounds
+C2312|unclear|-|-
+C2313|unclear|-|-
+C2315|unclear|-|-
+C3449|unclear|-|-
+C3451|clarified|Low camera view along a Haven corridor with stacked wooden boxes at the left and doors at the far end, a lying figure with a knife at the lower right, small hand cam inset|Look for the defender holding from a lower or odd spot beside the boxes or the doors (crouch spot or lower stair) rather than a standing head-height spot; check whether enemies pre-aim the height
+C3452|unclear|-|-
+C3453|clarified|Buy menu open on a weapon grid with the shield armor option highlighted, a hand cam inset at the lower left|Check the buy before defending B on Haven: Classic and light armor chosen so the Raze can afford grenade and satchel utility; then check the grenade and satchel are used on the push route before the fight
+C3454|unclear|-|-
+C3464|unclear|-|-
+C3465|unclear|-|-
+C3466|unclear|-|-
+C3468|clarified|First-person with a knife in an orange room on Bind with a teal-green glow pattern across the floor and a small object near the far wall, hand cam inset|Look for the satchel being thrown first at the teleporter doors and the grenade, Boom Bot or ultimate thrown through only after the doors open; check the glow and doors open before the second ability is thrown
+C3472|unclear|-|-
+C3473|clarified|Raze holding the Boom Bot (yellow-green hexagonal bot) in hand, facing a blue-grey wall and building corner on Bind, hand cam inset|Look for the Boom Bot thrown at the stone so it bounces into long, then the player checking what it reveals before clearing angles; check a grenade is also thrown toward the window angle as teammates come from window
+C3477|clarified|Pistol out on Split looking up a flight of stairs toward a steel and concrete overhead structure with a blue panel, hand cam inset|Look for a satchel jump up to the overhead rafter structure timed with teammates entering A site, and the Raze landing above to fire down; check the jump is not made before the team commits
+C3481|unclear|-|-
+C3480|unclear|-|-
+C0320|clarified|Summit strategy board with two yellow ovals drawn near the top right of the map between mid and the A label, B label on the left|Look for the bottom mid doors left intact during the mid fight (switch not shot early), with a player going inside bottom mid before the doors are destroyed later
+C0321|unclear|-|-
+C0322|unclear|-|-
+C0324|clarified|Summit B-side wall with the B sign and a dark purple cloaked agent figure at a doorway next to the player, gold rifle in hand|Look for the player holding the left crouch spot on B and any enemy dropping through not being cleared; check the drop is cleared first and the player drops silently by holding shift
+C0325|unclear|-|-
+C0326|unclear|-|-
+C0327|unclear|-|-
+C0328|unclear|-|-
+C0330|unclear|-|-
+C0332|unclear|-|-
+C0333|unclear|-|-
+C0334|unclear|-|-
+C0335|unclear|-|-
+C0336|clarified|Knife out in an indoor Breeze room with a large rectangular opening on the right showing a blue-toned outdoor area and a pipe along the ceiling, minimap at top left|Look for the window peek taken only with a teleport, dash or flash, with a second player standing directly behind within trade range; check no solo window peek without utility
+C0338|clarified|Sunny Breeze view along an open lane toward a stone tower with a dish, a dark wall edge at right and a gold rifle drawn|At barrier drop check the rifle (Operator or Vandal) is bought, knife is out during the run, doors are opened and the crosshair is placed on top mid before the first contact
+C0339|clarified|Same sunny Breeze lane and stone tower view with the player swapping a gold weapon at a wall edge|Look for the fast peek before the smoke is thrown: one teammate peeks the smoke position first while the controller delays the smoke until the spot is checked
+C0341|unclear|-|-
+C0342|unclear|-|-
+C0343|unclear|-|-
+C0345|unclear|-|-
+C0347|unclear|-|-
+C0348|unclear|-|-
+C0349|unclear|-|-
+C0350|unclear|-|-
+C0352|clarified|A door with cyan arrow-shaped light strips and a green-lit wall control panel beside it is in view, apparently shut|Look for the Sunset mid door (cyan arrow lights) closed versus open at the moments the defender is not fighting mid, rotating B to A, or retaking B through market; note whether a door-control panel is next to the defender.
+C0353|unclear|-|-
+C0354|unclear|-|-
+C0355|unclear|-|-
+D0404|clarified|Wide stairs running up toward a blue door on Lotus, seen from a defender with a curved blade in hand|Watch whether the rotating defender climbs the wide stairs toward the blue door or takes the heaven route onto site, and whether they are spammed or smoked while on the stairs.
+D0413|unclear|-|-
+D0411|unclear|-|-
+D0412|unclear|-|-
+D0414|unclear|-|-
+D0415|unclear|-|-
+C1150|unclear|-|-
+C1151|unclear|-|-
+C1152|unclear|-|-
+C1153|unclear|-|-
+C1154|clarified|Astra astral view: top-down purple cosmic map with a large blue targeting sphere, minimap visible|Look for Astra in astral/star-placement view during a B-site defense and whether stars or smokes land behind the stuck teammate and connect to the enemy push smoke.
+C1155|unclear|-|-
+C1156|unclear|-|-
+C1158|clarified|Strategy board of Ascent A site with a green arrow curving up into A from the lower lane and a small marker dot|Check that the attacker enters A along the arrowed lane into the two safe positions rather than from the right side, with cover (Jett smoke or Cipher cage) if they do use the right.
+C1159|clarified|Coach is inside or beside a large blue translucent sphere (Astra-style astral targeting or smoke) with a purple map surface under it|Look for a defender standing inside the A default smoke with feet hidden and an attacker who clears or sprays into it; check the player is not visible below the smoke edge.
+C1160|clarified|Ascent stairs rising along a brick wall with an orange wall to the right, coach holding curved blades, minimap top left|Check the B-site defender watches the stairs with crosshair held there and uses box off angles, versus standing in view of the stairs.
+C1161|clarified|Strategy board of Icebox with green arrows curving upward from the lower center and a straight green line at right|Check whether the defense has a mid, tube and kitchen setup and info before the first contact, e.g. a trademark in kitchen and a Killjoy setup on tube and mid.
+C1162|clarified|Steep look downward from an elevated mid position onto a lower floor with another character model visible below, minimap top left|Look for a mid defender holding the high off angle then dropping down with the knife out to reset, rather than staying exposed on the same angle.
+C1163|clarified|Coach on Icebox A holding an Operator, standing near a box and metal wall edge|Check the A defender holds an Operator or Outlaw from a high position or box edge covering the belt, and sees over enemy and teammate utility.
+C1164|unclear|-|-
+C1165|clarified|Coach with a white-gold shotgun near a wall with yellow floor lines; callout text above the minimap appears to read A Rope|Check the player starts at the spot closest to the ropes and is already at the barrier at round start (Jett updraft or Omen aim-line teleport) rather than a step back.
+C1166|clarified|Dark purple smoke sphere in an Icebox corridor with a thin red-orange line (apparent tripwire) crossing it; coach holds a shotgun|Look for a one-way smoke where enemies can only push through one gap, with a defender at the off angle holding a shotgun (Bucky, Shorty or Judge) for the moment they step through.
+C1167|unclear|-|-
+C1168|unclear|-|-
+C1169|unclear|-|-
+C1171|clarified|Close dark purple dome smoke (Omen-style) in the foreground and a glowing blue inset window in the lower right|Check the smoke lands on mid or tube with no gap on the left or right, and that attackers later use it to flank or backstab.
+C1172|clarified|Icebox wall and box with a large letter A marked on it, minimap top left|Check the A execute uses the main A smoke (and for B the back-site CT smoke); look for the A-marked box area as the smoke landing zone and confirm no gaps.
+C1173|clarified|Coach holds an Operator in front of a wall with orange diamond logos on Icebox, minimap top left|Check the attacker does not enter A main from the left side and goes through the belt; note whether an Operator on defense is being countered.
+C1174|unclear|-|-
+C1176|unclear|-|-
+C2863|unclear|-|-
+C2867|unclear|-|-
+C2870|unclear|-|-
+C2875|unclear|-|-
+C2881|unclear|-|-
+C2882|unclear|-|-
+C2885|unclear|-|-
+C2887|unclear|-|-
+C2891|unclear|-|-
+D1506|unclear|-|-
+D1125|clarified|Bind lane with a roller shutter door on the right; a WASD and shift key overlay is shown bottom left, a pink item sits on the ground ahead|Use the key overlay: look for shift held with W pressed continuously toward the corner, i.e. a straight shift walk into one expected angle with no check of other angles.
+D1128|clarified|Outdoor lane with palm trees and wooden balconies with yellow crates; coach holds a rifle; WASD key overlay visible|Use the key overlay: look for W held straight up the lane versus strafing, jiggling and tucking behind cover, especially into a flash agent.
+D1130|unclear|-|-
+D1132|unclear|-|-
+D1150|unclear|-|-
+C1229|clarified|Waylay ability animation: glowing green energy hands filling the screen on Lotus, minimap top left|Check that the Waylay is using abilities (dash, refract, jiggle peek) to take space; look for the green ability effect and where she ends up after.
+D1208|unclear|-|-
+B0227|unclear|-|-
+B0228|clarified|Large enlarged top-down Fracture map filling the left of the screen with small player markers|Look for the map or astral view open during a defense, and whether Astra picks up the star and moves toward the flank route with the Waylay teammate.
+B0232|clarified|Fracture A site with a large letter A on the wall and a red-orange circular ground effect on the floor, coach holding a bladed rifle|Check utility zone on the A site floor (red-orange ring) combined with Astra stars: look for stun, suck and smoke landing on the site as the team pushes with the Waylay ultimate.
+B0236|unclear|-|-
+B0240|clarified|Astra astral view over a purple cosmic map of Fracture with the minimap in the corner|Check where the Astra smoke lands relative to the Tower exit: look for the smoke placed shallow so enemies run out into open angles.
+D0695|unclear|-|-
+D0696|unclear|-|-
+D0697|unclear|-|-
+D0698|clarified|A Viper green toxic wall is visible at the left edge on Icebox with snowy ground and a large metal structure|Look for the green wall being toggled down or up during the retake and a molly or shock dart landing behind it, with the Viper keeping fuel.
+D0699|clarified|A large Viper green toxic wall fills the right half of the screen next to a grey container on Icebox|Check the wall is dropped when attackers enter A (with molly) and the player then runs out to retake or flood, rather than popping it early.
+D0700|unclear|-|-
+D0701|unclear|-|-
+D0702|unclear|-|-
+D0703|unclear|-|-
+D0704|unclear|-|-
+D0705|clarified|Ascent stairs with a bright pink translucent dome ahead near the top, coach holding a red and black patterned rifle|Check the sentinel walks up mid with a smoke or molly placed ahead (pink dome) and clears pizza, wide swinging cat and mid rather than holding passive.
+D0706|unclear|-|-
+D0707|unclear|-|-
+D0709|clarified|Player holding a rifle beside a pale brick wall while a large dark purple smoke fills the left side|Check the post plant player stays in A main beside the smoke with mollies into the smoke to stop a flood out.
+D0710|unclear|-|-
+D0711|clarified|Pro broadcast of a PRX Split round with 0:39 left; the minimap is enlarged and a scoreboard is shown|On the broadcast map look for one player holding the ramp while a teammate pushes, with the round clock and player dots showing who is alive.
+D0712|clarified|Pro broadcast overtime round at 13-13 with 0:57 left; minimap and loadout lists visible and the player in an outdoor Split alley|Check the lurker waits outside B at an overtime round start until pressure appears on A, then goes mail; use the minimap dots to see where teammates are.
+C1760|unclear|-|-
+C1763|clarified|Bind outdoor view over sandy terrain toward a domed building; coach wearing Yoru gloves and no gun in hand|Look for a flash (sky flash or Yoru flash) thrown first and a jump spot before peeking, with the player not peeking the angle clean.
+C1770|clarified|Yoru gloves in hand, a doorway arch with a distant player figure beyond on Bind|Check the Yoru flash is thrown first and the teleport lands inside the site after the flash pops, not behind the team.
+C1774|clarified|Strategy board of Bind with the B site highlighted and a short green arrow near the right edge|Look for the Yoru dropping the teleport toward A back area about eight seconds before the end of the buy and not placing it CT in round one; the board shows only the rough zone.
+D1248|unclear|-|-
+D1249|clarified|Sova bow with blue glowing energy effects against a brown Ascent wall|Look for a Sova recon or scan blue effect over the window area and B main and check the player decides rotate or hold based on it.
+D1250|unclear|-|-
+D1252|clarified|Sova holding the orange gold bow, aiming along a rooftop and skyline on Ascent|Check the crosshair height at release: dart aimed a bit lower lands in the intended spot; compare where the dart ends relative to the aim point.
+D1551|unclear|-|-
+D1552|unclear|-|-
+D1553|unclear|-|-
+D1554|unclear|-|-
+D1557|unclear|-|-
+D1558|unclear|-|-
+D1560|clarified|Raze holding the orange and teal Boom Bot in an Ascent alley|Check the Boom Bot is sent toward A main from the start, or Raze takes A main with an instant satchel, and whether an Operator is posted there.
+D1561|unclear|-|-
+D1562|unclear|-|-
+D1563|unclear|-|-
+D1564|unclear|-|-
+D1565|unclear|-|-
+D1566|unclear|-|-
+D1567|unclear|-|-
+D1568|unclear|-|-
+D1569|unclear|-|-
+D1570|clarified|Raze holding the green paint grenade in hand, looking down an Ascent street with doors and shutters|Look for the grenade being thrown on the tiles player or a Boom Bot sent up the steps before peeking market.
+C2136|unclear|-|-
+C2144|unclear|-|-
+C2103|clarified|Close view of a wooden surface (likely the wooden box on Pearl A main) with a green silhouette of a player crouched on the wall plane|Look for the attacker clearing right behind the wooden box and an updraft or recon used to scout it before the team passes.
+C1234|unclear|-|-
+C1235|unclear|-|-
+C1236|unclear|-|-
+C1237|unclear|-|-
+C1238|clarified|Strategy board of Bind with red scribbled marks at the top left and a green outline running along the left, bottom and right sides|Look for a fast B long push with a smoke on window and CT, then elbow control; the board shows the intended outer route on B long.
+C1239|unclear|-|-
+C1241|unclear|-|-
+C1242|unclear|-|-
+C1245|unclear|-|-
+C1246|clarified|Strategy board of Pearl with a yellow circle drawn around the central area, A at the right and B at the left|Look for the smoke at the circled crossing spot so teammates (Astra, Jet) cross the open B long area covered.
+C1247|unclear|-|-
+C1249|unclear|-|-
+C1250|unclear|-|-
+D1903|unclear|-|-
+D1909|unclear|-|-
+D1910|unclear|-|-
+D1911|unclear|-|-
+D1608|unclear|-|-
+D1609|unclear|-|-
+C2465|unclear|-|-
+C2468|unclear|-|-
+C2484|unclear|-|-
+C2487|clarified|Dark purple Omen smoke filling an archway at the top of stone steps on Haven|Check the smoke sits at the B entrance doorway before the team goes up the steps and that the team pushes together into the site instead of fighting at the entrance.
+D0299|unclear|-|-
+D0303|unclear|-|-
+D0208|unclear|-|-
+D0213|unclear|-|-
+D0222|unclear|-|-
+D0224|unclear|-|-
+C0731|unclear|-|-
+C0735|unclear|-|-
+C1706|clarified|Zoomed top-down diagram of a Breeze site on a green background with player icons, a blue ring and a yellow diagonal line near an A tag|Look for the clone placed behind a box in front of the Yoru and the teleport sent toward A, then the flash with the clone as the enemy pushes back site.
+D0389|clarified|Fast brown motion-blur streaks and a ring ability indicator at the bottom centre on Lotus, consistent with a dash|Look for the Jett dash that ends behind the box on A, ending in cover for a normal scale after the entry.
+D0395|unclear|-|-
+D0396|unclear|-|-
+D0397|unclear|-|-
+C3040|unclear|-|-
+C3043|unclear|-|-
+C3044|unclear|-|-
+C3046|unclear|-|-
+C2789|unclear|-|-
+C2790|clarified|Omen teleport targeting view: purple tinted screen with a blue targeting circle on a distant ledge on Ascent|Check the Omen Shrouded Step lands in or near the stairs smoke (not on a wrong spot) and that the minimap is read before teleporting.
+C2794|unclear|-|-
+C2795|unclear|-|-
+C2796|unclear|-|-
+D0856|unclear|-|-
+D0857|unclear|-|-
+D0858|clarified|Raze holding the orange and teal Boom Bot with a large dark purple smoke dome directly ahead on Sunset|Check the grenade goes left, the Boom Bot goes toward pillar, and the market smoke (dark purple dome) is watched so nobody runs out.
+D0859|clarified|A defeated agent lying in a narrow Sunset corridor with the combat report panel at the right|Look for the death at A elbow without a trade and the combat report panel; check whether a double satchel or contact into a set defender preceded it.
+D0860|unclear|-|-
+D0861|unclear|-|-
+D0863|unclear|-|-
+D0864|unclear|-|-
+D0867|unclear|-|-
+D0869|clarified|Raze holding the orange grenade with enemy agents visible across the site, one on a ledge and one on the ground, on Lotus|Check the Raze has the grenade out and throws it to the correct side (right or rubble) when enemies are seen, rather than dry swinging.
+D0871|unclear|-|-
+D0872|unclear|-|-
+D0874|clarified|Raze holding a blue blade (knife out) with a large white smoke dome and a purple smoke beyond on Lotus|Look for the Raze with the knife out running up onto the new boxes on top of C, or satchel up, then holding a late peek from cover.
+C1955|clarified|Video slide with a Fracture map outline and the text 70% of time they will call for|Use the slide as source for the stat: the slide says 70 percent while the rule text says 90 percent, so treat the figure as roughly 70 percent; check the defense repositions off tower when enemies have AOE ultimates and expects a B push.
+C1968|unclear|-|-
+B0194|unclear|-|-
+B0196|unclear|-|-
+B0197|clarified|Full screen top-down map of Breeze with A at left and B at lower right and large circular range rings near the lower left|Look for the Sova position relative to the bridge and the rings (dart range): check the Sova falls back before throwing the dart high toward the angle.
+D1958|unclear|-|-
+C0089|unclear|-|-
+C0091|unclear|-|-
+C0097|unclear|-|-
+C1593|unclear|-|-
+C1598|clarified|Buy phase at an Ascent round start with the minimap showing Ascent; the player is holding a card-like item beside a crate and portable toilet at spawn.|Look at the buy phase of the first defense round on Ascent: check what was bought (shorty, light shield, classic, Head Hunter), whether the shorty is dropped, and where the player heads afterward (short vs main).
+C1604|clarified|First-person on an Ascent street with the pizzeria sign (B main area) and a thrown ability leaving curved light trails from the hand.|Look for the defender positioning on or near B main (pizzeria sign) in rounds where the enemy Killjoy ultimate is up, plus utility thrown toward B main; check whether the scoreboard is opened at round start.
+C1607|clarified|A browser strategy-planner board showing the Ascent layout (A label upper right) with the agent picker row; it is a planning diagram rather than gameplay.|Gameplay cue is a B retake: the player walks to B site with teammates, keeps the teleport unspent until the site fight, and uses the trademark to scout B main before moving out.
+C1614|unclear|-|-
+C1616|unclear|-|-
+C2264|clarified|Bind minimap with a large spherical dome (smoke-like bubble) around a character standing inside it, as an illustration of smoking yourself.|Look for Omen on Bind defense throwing a dark smoke on his own position near the window and standing inside it when enemies push, then repositioning with Shrouded Step after kills.
+D0642|clarified|A Split first-person VOD with a coloured smoke filling a doorway/opening on the left of the view while a rifle is held; coach is watching a replay.|Look at mid on Split when a smoke goes up: check whether the defender aims at or fires through the left edge of the smoke where the gap shows on the minimap.
+D0644|clarified|Same Split replay: first-person looking through an opening at a green smoke or zone in a room beyond, with a rifle at the right.|Look at the moment mid is taken with utility: check whether the defender holds a hidden position and fires at the smoke gap as the slow or utility fades, timed with a teammate's noise on another side.
+D0646|clarified|Abyss replay with Yoru holding his blue teleport orb in hand in front of a flat wall surface.|Look for Yoru throwing the blue teleport orb past a tripwire on the flank route (heaven or B) on Abyss, or shooting the trap first before teleporting.
+D0647|unclear|-|-
+D0648|unclear|-|-
+D0650|clarified|Sunset replay with a scoreboard overlay and Yoru-style blue energy on both hands, a bright flash effect in front.|Look for Yoru on Sunset A main throwing the teleport toward the B-side edge and flashing, then using the teleport back to teammates or the site.
+D0651|clarified|Sunset strategy planner board with a dotted route line drawn through the map; not gameplay.|Gameplay cue: Yoru's teleport placed at the A main edge toward B during the A main take.
+D0653|unclear|-|-
+C3222|unclear|-|-
+C0288|clarified|Fracture schematic with a yellow rectangle on the sand region just left of the central corridor near the A label, captioned that the sand area must be cleared first.|Look at an A retake on Fracture: check whether defenders clear the highlighted sand area (between A site and mid) with the drone before committing onto A.
+C0298|clarified|Zoomed Lotus minimap with A site labelled in the upper left, a yellow circle on a lane entrance and a marker near it, captioned about stopping enemies from scaling out of a chokepoint.|Look for the team contesting the lane entrance near the circled choke on Lotus early, with utility used to split enemies before they come out.
+C3059|unclear|-|-
+C3062|unclear|-|-
+C3076|unclear|-|-
+C3098|unclear|-|-
+C2556|clarified|Title card reading "Angle holding rule of alignment (overexposure)" over a Breeze scene with the player hugging a wall edge and aiming along a lane toward a wooden-roofed structure.|Look for the defender standing tucked behind the wall edge so only one narrow slice of the lane is visible; check that bottom mid, top mid and B elbow are not all in view at once.
+C2557|clarified|First-person on Breeze at B site beside stacked green-patterned crates, a dragon mural wall straight ahead, a blade ability out.|Look for the B holder standing at the crate edge so the elbow line and the window line sit on one crosshair line, rather than being exposed to the open left wall.
+C1676|clarified|Icebox minimap is up; player stands in a long lane with ice-blue scenery and a yellow floor line, holding a card-shaped ability item.|Look at the first attack round on Icebox: check what is equipped and where the card-shaped ability (trademark) lands on the route to A; does it sit where enemies must destroy it to pass.
+C1679|unclear|-|-
+C1688|unclear|-|-
+C1689|unclear|-|-
+C1693|clarified|Icebox first-person in front of stacked orange and green containers with an ability card equipped and a small blue marker on the floor ahead.|Look at where the Chamber teleport marker sits on B site: check whether it is placed close to the wall or container edge rather than in open floor.
+C1698|clarified|Strategy planner board of Icebox with the B label at top left and a yellow circle on a spot to the left of centre in the B area, marking a placement point.|Look across several Icebox B defense rounds for teleport placement varying between box-top, tight pixel angle and behind boxes; check the marked spot is not the only one used.
+D0426|clarified|First-person on Summit in an open hall with a green-lit door and stairs on the left and a closed door ahead at right; early round timer.|Look at a fast rotation on Summit: check whether the player goes through the door when no door break was heard, or takes the link route after hearing the door.
+D0428|clarified|Neon on Summit holding her hands with cyan-blue energy in front of a tall stack of green crates, with teal ally silhouettes on the left side.|Look for Neon throwing her wall, then repositioning to the site after it, while fighting from one repeated spot near the green crate stack.
+D0427|clarified|Neon on Summit holding a rifle at an archway in a hall; round timer shows 1:30 (early round), the abilities bar is Neon's.|Look at a Neon defender behind a one-way smoke: check whether the crosshair is on the near wall edge only and whether the player jiggles out far enough to be seen through the smoke.
+D1891|unclear|-|-
+B0165|unclear|-|-
+C2065|unclear|-|-
+C2066|clarified|Overhead Haven map (A upper left, B centre) with agent icons placed on A, B and in the lower C area plus yellow markers on lanes; diagram not gameplay.|Look for Omen on C site throwing one smoke at the front and standing on a second smoke between platform and default, plus an early smoke over A main choke.
+C2069|unclear|-|-
+C2072|unclear|-|-
+C2073|clarified|Buy phase on Bind attacker side with Bind minimap; player has a knife out in a corner room with a bright sky window.|Look at the first attack round buy: classic, light shield, two teleports and two smokes bought; then check for smokes on the truck and site middle on the push.
+C2075|unclear|-|-
+C1478|clarified|Viper first-person on Icebox with a thin green toxin wall visible beyond a ledge in front of her, a blade ability out.|Look for a thin green wall up while Viper hides looking at it and lets enemies pass before firing; check toxin remaining and the Molotov placed on the belt for teammates.
+C1479|unclear|-|-
+C1480|unclear|-|-
+C1481|unclear|-|-
+C1482|unclear|-|-
+C1484|clarified|Icebox strategy planner with a long curved yellow arrow from the B side on the left looping across to A on the right, ending in an arrowhead into A.|Look at the rotation path after a B retake call: check whether defenders rotate B to A along that long route and where the Molotov is thrown if a default plant is heard near A.
+C1487|unclear|-|-
+C1496|unclear|-|-
+D0058|unclear|-|-
+D0060|clarified|Bind street view with a green crate at left and a glowing green ability orb in the middle distance, a teammate face cam inset.|Look at the tunnel fight: check that utility goes out as soon as hookah contact happens and that the player takes the teleporter right after, rather than waiting for a scan.
+D0068|unclear|-|-
+D0528|unclear|-|-
+D0530|unclear|-|-
+D0532|unclear|-|-
+D0533|unclear|-|-
+D0534|unclear|-|-
+C1352|clarified|Yoru on Haven holding the blue spiked teleport orb, a tan wall at left and a green-trimmed crate across the yard ahead.|Look for a teleport thrown into an easy corner of the site on the A retake with a flash sent at it, and enemies turning toward the fake teleport sound before being blinded.
+C0373|unclear|-|-
+C0375|clarified|Haven buy phase with a card-shaped ability (trademark) held, a street and wooden building ahead; caption says first round on Haven.|Look at the Haven defense round one: check buy of Bandit or Head Hunter, and that the trademark is placed on B main and the teleport on top of the box on A.
+C0376|clarified|Haven first-person looking through a pale arched doorway into a narrow passage, caption reads "In A short", knife out.|Look for the player pre-aiming at the first angle revealed beyond the arch on the A short peek, and switching to A long when teammates have left the site.
+C0385|unclear|-|-
+C0386|unclear|-|-
+C0391|unclear|-|-
+C0396|clarified|Zoomed Lotus tactical map around A with two agent portraits close to the site; caption asks whether he repositioned somewhere.|Look for the lone defender in a Lotus clutch opening the rotating doors to fake position, and check whether the enemy Breach guesses wrong.
+C0402|clarified|Sunset corridor with a storefront sign and a grey cover box at the left, rifle with blue trim held, caption that no one is properly clearing that angle.|Look for a defender holding a passive corner behind cover at the Sunset B approach, shooting enemies pushing B and baiting the Iso ultimate.
+C1619|unclear|-|-
+C1620|clarified|Lotus strategy planner zoomed on A site with two purple circle markers in the site, likely smoke or paranoia placements.|Look at Lotus A or C defense without a Sentinel: check for one-way smokes and paranoia thrown at the marked areas of the site, and whether the player adapts to aggression.
+C1621|clarified|Lotus strategy planner with purple smoke-colour markers and a green blob drawn in the right-centre of the map; a planning diagram, not gameplay.|Look for the Omen on Lotus C site holding one of the three one-way smoke spots, teleporting on or behind the box, and using paranoia to split enemies.
+C1623|clarified|Lotus planner with C and B labelled and two yellow circles with check marks drawn between them, plus two agent icons placed near C and at the top.|Look for B setups with a trip, cubby smoke and one-way smokes, and for the player smoking deep against Killjoy lockdown and trading into the ultimate.
+C1625|unclear|-|-
+C1629|clarified|Lotus planner with a hand-drawn circle around the B label and a percentage-style number written inside, matching the claim that enemies push B most of the time.|Look at round two on Lotus defense after a won round 1: check for an Outlaw buy with shield, a start on B holding the pixel angle to B main, and smoke plus paranoia thrown to stop the push.
+C1632|clarified|Scoped view (sniper) looking down a long Lotus corridor toward double doors with a blue ability marker on the ground in the distance; VOD review label visible.|Look for the retaker holding long-range angles through the scope from the Tower side rather than closing distance, and not pushing before the Omen smoke has recharged.
+C1640|clarified|Lotus planner with the map empty and a small handwritten number 3 at lower left, seemingly counting the repeated C attacks.|Look at the first four or five attack rounds on Lotus: count how many go to C and A; check the Omen buy and the jump-spot, smoke, jump-spot, teleport sequence on entry.
+C1642|unclear|-|-
+C1644|unclear|-|-
+C3702|unclear|-|-
+C3703|unclear|-|-
+C3704|clarified|Bind first-person aiming up at the sky with an orange circular targeting reticle (a Brimstone-style ultimate marker) over buildings.|Look for the orange ultimate circle placed on the lamps/truck and connector area before the A execute, with a molotov and smoke also thrown before the team enters from short and bathrooms.
+C3706|unclear|-|-
+C3707|unclear|-|-
+C3708|clarified|Haven first-person facing an ornate wooden doorway with a teal Sage wall outline in the opening and a gun held at centre.|Look for a Sage wall placed across the C short doorway, one or two shots taken from behind it, and a retreat through the window afterward.
+C3710|unclear|-|-
+C3711|unclear|-|-
+C3712|clarified|Bind first-person facing a diamond-lattice teleporter door with both hands raised holding glowing blue orbs.|Look for a grenade thrown through the teleporter so the doors open and the blast lands in B window, with enemies at B window turning around.
+C3713|clarified|Small letterboxed Haven view of the garage rooftop with a teal wall segment standing on the roof edge and green vines on the building, knife in hand.|Look for a Sage wall placed on the garage roof so the Jett can double-jump up, with the Jett holding an Operator angle to mid and A long.
+C1556|unclear|-|-
+C1562|unclear|-|-
+D1240|clarified|Bind sand-coloured ground with a player body upside down in mid-air, a teammate face cam inset and a hand/weapon at lower right, consistent with a Raze satchel entry that was killed.|Look at Raze satchel entries into Bind A: check whether the player lands in front of long control with a single satchel or goes deeper with a double satchel, and from which angle the death happens.
+D1243|unclear|-|-
+D1245|clarified|Bind VOD with coach-drawn red arrows near a large purple dome smoke and an orange ability streak at the top of the view; two face cam insets.|Look for the Raze using the satchel in time with the Skye dog or holding the spawn smoke (satchel up), instead of leaving it unused after the grenade throw.
+D1247|unclear|-|-
+D1802|unclear|-|-
+D1803|unclear|-|-
+D1806|unclear|-|-
+C2714|unclear|-|-
+C2718|unclear|-|-
+D1415|unclear|-|-
+D1419|unclear|-|-
+D0151|unclear|-|-
+D0159|unclear|-|-
+D1494|unclear|-|-
+D1192|unclear|-|-
+D1195|unclear|-|-
+D1197|unclear|-|-
+D1622|unclear|-|-
+C0053|clarified|Haven buy phase on defense with a red-framed doorway and wooden building ahead; caption says the first defense round on Haven is played with only the Sheriff.|Look at the Haven round one defense buy: Sheriff bought with no abilities, then the player heads to the window and holds the tight pixel angle for a free pick before dropping back.
+C0074|clarified|Corrode first-person holding a golden rifle with the crosshair on a far corner, caption reads "when you're playing on A site alone from the elbow", a small enemy marker at the far right.|Look for the Hush holding a fixed pixel angle from the A elbow with the crosshair parked on the far short corner, ready to take a free kill if enemies focus the short.
+C0076|clarified|Bind yellow-lit hallway with a rainbow-skinned rifle held, caption says waiting to see where the next gunfight will happen, round clock shows about 1:12.|Look at Bind A post-plant: check whether the attacker stays at lamps and jump spots the backsite, rather than leaving lamps open.
+C0079|unclear|-|-
+C0081|clarified|Bind first-person with a rifle raised next to a grey rock-like wall (looks like a teammate Phoenix wall) and green ability markers; caption says the Phoenix used a wall so aggression stopped.|Look at Bind defense when teammates fight at showers: check whether the player swings with them or holds back after a teammate wall goes up and lets them die alone.
+C2172|unclear|-|-
+C2187|clarified|Ascent first-person facing an arched entrance with a large pale-blue smoke filling the right half of the screen, a pistol held, round counter 4-0-0.|Look for the Jett dashing into the smoke and clearing left then right with flicks during the dash, then peeking again when the dash resets.
+C1207|clarified|Buy menu abilities panel showing Trademark (200) and Head Hunter (100) with Judge and Vandal above, a Chamber buy screen.|Look at the Bind defense round one buy: classic, shorty, three Head Hunters and trademark; then check teleport inside the tube and a shorty dropped on site.
+C1208|unclear|-|-
+C1211|unclear|-|-
+C1217|unclear|-|-
+C1221|unclear|-|-
+D1016|unclear|-|-
+C1837|clarified|Lotus map overview (A lower left, B centre, C right) with a green marker crossed out in red in the upper-left lane area, caption says due to lack of utility and better guns.|Look at Lotus defense round one: check that the Raze is on A site and not contesting A main early, holding stairs from tight and off angles instead of pushing the main lane.
+C1841|clarified|Lotus map overview with A, B and C labelled and two agent portraits clustered just above B in the centre; map-only diagram.|Look at a Lotus retake: check that the retaker clears angles and rotating-door positions one at a time before tapping the spike, instead of running straight at the spike.
+C1843|unclear|-|-
+C1847|clarified|Haven callout diagram with labels B Site, B Box, A Tunnel, A Heaven, A Link, A Short, Towers, A Long, Mid Courtyard and B Lobby, and agent icons placed near A Heaven and towers.|Look at a Haven first attack round with five on A: nade thrown onto the back site, double satchel under the tower area (Towers), and entry through A Long as with other agents.
+D1978|unclear|-|-
+D1983|unclear|-|-
+D1399|unclear|-|-
+D0119|clarified|Sunset map overlay from a streamer POV with the label Mid Courtyard (the top mid area) and the player icon near the centre.|Look at a Sunset pistol round: attackers contest Mid Courtyard (top mid) while B main wall is active, rather than going into the walled B main.
+D0122|unclear|-|-
+D0123|unclear|-|-
+D0126|clarified|Sunset market area with the Cracked Breakfast sign and a large purple door panel in front of the view; player holds a red camouflage rifle.|Look at when the market door gets closed by the defender: check if it is closed straight away or left open until the retake.
+D0130|unclear|-|-
+D0131|unclear|-|-
+D0132|unclear|-|-
+D0135|unclear|-|-
+D1531|unclear|-|-
+D1532|unclear|-|-
+D0966|unclear|-|-
+D0967|unclear|-|-
+D0968|clarified|Bind strategy planner with red scribbled arrows along several lanes of the map; text overlay reads "you have a".|Look for attackers taking showers or hookah as default focus and using utility to take map control on the lanes marked on the planner.
+C1282|clarified|Zoomed Lotus map with a filled red rectangle over a back-site area, two agent portraits near it and circular ability icons below, suggesting coverage zones.|Look for the attacker placing the area ultimate from the tower over the whole back site, followed by rocket (salvo) hits on the two revealed enemy spots combined with the stun.
+C1285|clarified|Zoomed Bind map with the B site label at the bottom, an agent portrait in a lane above B and a dashed yellow line running up and left from it.|Look at Bind defense round one: shorty dropped on the left, the player holding the angle with the classic first, then switching to shorty and using the salvo as enemies reach the start of the choke.
+D1403|unclear|-|-
+D1404|unclear|-|-
+D1406|unclear|-|-
+D1408|unclear|-|-
+C1937|unclear|-|-
+C1946|clarified|Haven map with B and C labelled, faint purple circles over C site and above it, an Omen icon near the bottom left, and caption saying to place a one-way smoke on top of the site.|Look at an Omen Haven C retake: default smoke on top of C long, one-way smoke over the site, paranoia mid-site, then teleport into the smoke and teleport again to outplay.
+C1947|unclear|-|-
+C2778|unclear|-|-
+C0782|unclear|-|-
+C0785|clarified|Omen purple overlay view with a blue ring reticle over a block-shaped structure, the in-game smoke or Shrouded Step placement mode on a Corrode site.|Look for the Omen placing the first smoke on the first cover, a high one-way smoke over back site and B tower, then Shrouded Step used to fake or scout while the minimap is checked.
+C0789|clarified|Corrode first-person beside a wall column with a large pink-and-white striped smoke sphere already deployed on the right and an orange-skull weapon held.|Look at an eco-round attack on Corrode: A is chosen, smokes on elbow and short, and four players work A short rather than walking elbow into close-range fights.
+C0790|unclear|-|-
+C0793|clarified|Corrode round-start frame with knife out in a lane and on-screen text saying early information in the main areas is important for faster rotations.|Look at the first seconds of a Corrode defense round: the player jump-spots or peeks the main lane for info, then rotates toward B at once if the lane is empty.
+D1428|unclear|-|-
+D1429|unclear|-|-
+D1430|unclear|-|-
+D1431|unclear|-|-
+D1432|clarified|Raze holding the cluster grenade orb (orange pattern) close to the camera with the Lotus minimap at upper left.|Look at Raze attack on Lotus C: grenade thrown to Bend or back right, and double satchel from top Mound combined with the rocket.
+D0188|unclear|-|-
+D0190|unclear|-|-
+D0194|clarified|Whole screen is flooded bright blue (the player is flashed by an enemy blind) with a face cam and chat overlay.|Look for a defender being blinded after a teammate dashes in, and check whether the player instead opens the rotating door to dodge the flash and join the fight.
+D0196|clarified|Omen-style targeting overlay: a purple ring showing the Lotus map in front of two raised hands, the smoke placement view.|Look for the rotating player from C placing a smoke on A site while a teammate is still alive on A, delaying the plant until the rotation arrives.
+D0201|clarified|Haven first-person with an orange flame stream thrown from the hand over green-panelled crates and a wooden wall, a Phoenix-style molly.|Look at where the molly lands on entries during a Haven site execute and whether it deals damage or forces enemies out of the entry.
+D0204|unclear|-|-
+C2993|clarified|Jett in first person with both hands raised in the ability-equipped pose, facing a dark wooden wall or roof structure on Haven, round timer bar at top; no visible smoke or updraft effect yet|Look for Jett with hands-out ability pose before the buy phase ends, standing at an elevated or roof-edge position on Haven; then check for a smoke on the window area and a glide afterward, or a Sage wall with Jett double updraft
+C2988|unclear|-|-
+C2989|unclear|-|-
+C2990|clarified|Jett with ability-equipped hands looking down a long Haven corridor lined with pale walls and pillars, minimap and webcam overlay visible|Look for Jett holding a smoke or updraft ability (not a gun) before entering the garage lane; flag any plain gun peek into the lane with no smoke
+D1500|clarified|Phoenix in first person holding a fireball ability (Hot Hands or Curveball glow in hand) next to a wall edge with a large blue-tinted glass roof or window on Pearl; minimap at top left|Look for Phoenix on Pearl B side holding molly or flash while staying behind the wall edge instead of stepping wide; check that a flash or molly comes before the fight
+D1501|unclear|-|-
+D1503|unclear|-|-
+D1504|clarified|Phoenix hand raised in a flash-throw pose in a narrow grey stone corridor with greenery on the right, minimap top left; matches an up-close flash in a main corridor on Pearl|Look for Phoenix running up a narrow corridor with the flash hand raised and popping the flash very close to the corner; check the orb pickup and a follow-up take of Dugout
+D1505|unclear|-|-
+C2642|unclear|-|-
+D0309|clarified|Player on Abyss holding a scoped sniper rifle in an open mid-style area with crates and a wall, webcam overlay and chat panel on screen|Look for the player holding a scoped sniper in mid on Abyss and staying there while the A hit is stalled, not walking off to the post position
+D0314|clarified|Abyss first person with a rifle out, player near an edge or ledge with a large purple-and-white smoke cloud filling the right side of the frame and a small fire or spark effect in the distance|Look for a smoke already down over the mid site area before the Jett enters, and note whether the Jett enters from the lower floor level or from the upper level; check the smoke is down before any enemy contact
+D0315|unclear|-|-
+D0318|clarified|Haven first person with rifle held low, standing in front of a door frame with lit green edge strips and a wooden wall; this is a door area where the player can cross between doors|Look for the player jumping while crossing the open gap between the lit Haven doors during a fight, instead of walking or standing still in the doorway
+D0320|unclear|-|-
+D0323|unclear|-|-
+D0326|clarified|Jett first person on Ascent next to a stack of cyan-green crates, with a small blue-white swirl at the left of the frame that looks like the start of a Jett smoke or dash effect|Look for Jett dash and an immediate smoke thrown in the same moment next to the crates; check whether a Clove can trade after the kill or the smoke blocks the line
+D0329|unclear|-|-
+D0330|unclear|-|-
+D0331|clarified|Jett on Ascent with cyan-gloved hands in an ability throw pose and white motion streaks across the screen, which looks like an active dash or updraft, with the minimap visible|Look for Jett throwing smokes and then moving forward with visible speed streaks while a Neon is alongside; check whether the dash is still available afterwards
+D0333|unclear|-|-
+C0268|clarified|Different streamer on Haven inside an interior room with a cork board and gold weapon, with a subtitle on screen reading which makes them too predictable|Look at the same site across several rounds and flag if the defender takes the identical elevated position every round, versus changing between double tower, hide-and-peek and off-angle setups
+C0273|unclear|-|-
+C0275|clarified|Scoped-in sniper view on Split with a vertical pillar in the centre and two teal-highlighted enemy silhouettes on the tan floor near it; round timer and kill info at top|Look for the player holding an angle by a pillar on Split B site and note when enemies appear at the pillar; check whether the player steps through close hold, tight hold, then a pillar 1v1 and dips out if teammates are not close
+C2540|unclear|-|-
+C2542|unclear|-|-
+C2543|unclear|-|-
+C2544|unclear|-|-
+C2547|unclear|-|-
+C2550|clarified|Omen in shrouded step targeting mode on Bind: a blue circle marks the teleport landing spot in a purple-tinted view of blocky map geometry, with ability bar and minimap visible|Look for Omen with the blue teleport ring placed on the upper spot after smokes and flash, then check he teleports up and drops down immediately to hit the enemy in lamps
+C2551|unclear|-|-
+C2552|unclear|-|-
+C2553|clarified|Omen in shrouded step targeting mode on Icebox: a blue circle marks the landing spot over purple-tinted blocky map geometry, minimap visible|Look for the teleport ring being placed on a cubby-style spot next to the smoke (not inside the smoke) on Icebox B; check the CT smoke and tower-side smoke are already down and the flash has gone before the teleport
+C2044|clarified|Slide showing a top-down Ascent map with the B site area highlighted in lighter teal and the text If your getting hard pushed|Look at Ascent B defence when pushed: check for a smoke at the choke point or stairs and, if the enemy has smoked CT, whether the two smokes are connected for an escape lane
+C0408|unclear|-|-
+C0409|unclear|-|-
+C0410|clarified|Lotus first person with a purple pistol out, standing very close to a rotating door: a teal stone ring with a glowing yellow centre fills the middle of the screen|Look for the player standing right against the rotating door with a gun out; check whether he hits the switch, backs away, jiggle peeks and clears the angle before the doors close
+C0415|unclear|-|-
+C0424|unclear|-|-
+C0426|unclear|-|-
+C0431|clarified|Browser strategy board showing a top-down Lotus map with a C label near the upper left of the map, agent icon row at the bottom; no drawn routes or smokes visible yet|Check the Lotus defence round where the attackers hit C: look for a one-way smoke on C long being thrown by a teammate and a Chamber who dashes to bait then teleports away and survives
+C0433|clarified|Lotus teal corridor with a stone door frame with a glowing blue vertical strip at the right and an orange-lit room visible through the opening, gold rifle held at the lower right|Look for the player in the teal B main corridor beside the rotating doors; check that B main has been checked deeper first and that the doors are only opened once most enemies are seen on C
+C0438|clarified|Lotus first person looking down a long teal hall toward a closed ornate door with glowing teal symbols, rifle held at the right|Look for the player at the far end of B main facing the doors from distance and clearing the hall before opening them, as part of an early plan, not as a late improvised flank
+C0439|clarified|Lotus teal corridor with the rotating door edge and glowing blue strip at the right and an open gap on the left showing an orange-lit area; rifle held low|Look for the player standing back from the doors with the gap open, taking fights through the opening and only then moving in to clear angles, instead of fighting beside the door frame
+C2909|unclear|-|-
+C2910|unclear|-|-
+D0245|unclear|-|-
+D0246|unclear|-|-
+D0249|unclear|-|-
+D0256|clarified|Haven first person in a narrow sandy alley with Sova hands raised in an ability-use pose and a small green ring on the ground a few metres ahead|Look for Sova using drone or dart early in the round on Haven A approach and an enemy being tagged on the minimap before the team rushes; check the player runs the tagged enemy down
+D0259|unclear|-|-
+D0260|unclear|-|-
+D0263|clarified|Ascent first person with Sova hands and a large map overlay open in the middle of the screen; the coloured ping markers cannot be made out at this resolution|Look for Sova on Ascent mid with the map open or utility thrown: a smoke on the red-ping spot and a scan dart on the blue-ping spot, then check the library peak and the walk-down are covered before the team fights
+D0264|unclear|-|-
+D1775|clarified|Lotus screen covered by a leafy green border over a dark green top-down interior with minimap top left, consistent with a controlled Skye dog view|Look for the initiator sending the dog towards spawn when the team is already on site, and a teammate holding spawn; check each flash and dog use leads to a fight or control change
+D1778|unclear|-|-
+D1781|unclear|-|-
+D1784|unclear|-|-
+D1785|unclear|-|-
+D1302|clarified|Replay of a Fracture ground-level area with overgrown green concrete buildings, a rifle held at right and a red hand-drawn arrow pointing down at a spot on the ground ahead on the left|Look for the Raze sending the boom bot first into the tower-side entry while teammates are close behind, and the grenade thrown before the team peeks; check the team is not waiting out of line of sight
+D1648|unclear|-|-
+D1649|unclear|-|-
+D1650|unclear|-|-
+D1652|clarified|Viper hands out in a Pearl B-side view with a bright green wall segment lying across the lower part of the frame against a red-brown wall and teal roof|Look for whether the Viper wall is already up at round start or saved; check whether it is used later (for example when rotating from B to mid to block off art or A) instead of being thrown pre-round every round
+C3505|unclear|-|-
+C3506|unclear|-|-
+C3508|unclear|-|-
+C3509|unclear|-|-
+C3510|clarified|Split first person with knife out looking down into a blue-grey corner where grated vent panels cover the floor or ledge, minimap top left, small keyboard cam at the bottom left|Look for how many players go up the ropes (one or two) versus gather at A main and ramps; check a Sage wall or smoke is down before the rope entry
+C3511|unclear|-|-
+C3512|unclear|-|-
+C0998|unclear|-|-
+C1006|unclear|-|-
+C1018|clarified|Chamber in buy phase on Split looking along a narrow alley with a card-shaped deployable held in the right hand and the left hand raised|Look at where the Chamber places traps in the opening seconds on Split: on the A or B tower choke points first, and only on the bomb site if no one guards those two chokes
+C1020|clarified|Chamber with a gold and red pistol in a brick-walled corridor on Ascent with an arched opening to a sunlit area and a small green marker on the ground beyond the arch, which could be the teleport anchor|Look for Chamber holding a pistol near the short entrance with the teleport anchor already placed; check he pops out to kill when enemies run to close the doors, then teleports back and resets
+C1021|unclear|-|-
+C3048|clarified|Omen in teleport targeting mode with a blue circle placed over a view of crates and box shapes on a purple-tinted map, seen from an elevated angle|Look at where the Omen places the teleport ring and smokes on Bind A: check that smokes cover truck and the bomb site and not heaven, and that the teleport lands behind the defenders
+D0947|clarified|Bind first person with rifle held low and a tall green translucent wall effect standing across the far end of a stair run beside wooden crates and a red-lit building|Look for a wall and a smoke both landing on short at round start on Bind, and whether the Deadlock throws her barrier while the Brimstone smoke goes down
+D1368|clarified|Lotus first person with a pistol held and a rubble field of grey stones ahead in a narrow lane leading to a red tree in the distance; face cam and sub-goal panel on the left|Look at the round type (pistol round with shorty or classic), count the smokes placed close to the site, and check whether Jett updrafts over the smoke to take the duel rather than letting enemies approach under cover
+D1370|clarified|Lotus first person with Jett hands and a melee blade out in front of a moss-covered rock formation and wooden structure|Look for Jett dashing with updraft onto the box or rubble right as the Skye flash pops, and measure how fast the first shot follows the flash; flag a plain dash that lets enemies post on her
+D1372|clarified|Lotus screen blinded by a large grey-black flash effect with a faint gun silhouette at the bottom of the screen|Look for the moment after the dash-entry where the team stays on site, and check the Neon pushes spawn while others hold Halls instead of checking the flank; check the Neon dash goes on blind timing
+D1373|unclear|-|-
+D1374|unclear|-|-
+C3174|clarified|Pre-match Split loading screen with the map in the middle and the five agent portraits of each team on the left and right|Check the loading screen for the Jett and Omen on the attacking team, then in round one look for the Jett buy (shorty, shield, updraft, cloudburst) and a smoke on A ramp or rafters before the updraft
+C3189|unclear|-|-
+C3190|clarified|Split first person with a white rifle at right, a pale blue translucent dome sitting on the ground beside a stairwell in a red-brown building area, minimap at top left|Look for where the Jett stands after the plant on Split: not holding B long, and check for a smoke dome near the stairs that blocks enemy sight lines to her post-plant position
+C3200|clarified|Split buy phase with a long dark shotgun barrel filling the middle of the screen, minimap top left|Check the buy phase: shotgun bought with light shield and two smokes in round two, and in the round look for the Jett at the rafters or angle with an ally baiting; check whether the shorty is kept for the next round
+C3202|clarified|Split first person holding a white scoped rifle (Marshal style) next to a corner with a large dark purple smoke sphere ahead and an orange wall beyond|Look for the defender holding the site angle with a scoped rifle next to an enemy Omen smoke on Split; flag it, and check instead whether a close shorty angle is used against the mid push
+C0104|unclear|-|-
+C0114|unclear|-|-
+C0121|unclear|-|-
+D1988|unclear|-|-
+C1450|clarified|Ascent first person with a blue-and-black deployable device in the hand (Cypher-style gadget) on a street between cream wooden walls, ability bar at the bottom|Look at the round-one buy with Classic and shield and the first utility thrown or set: a trip wire on the flank or lurk route, a camera set to scout the site, and cages used when entering with teammates
+C1451|clarified|Ascent view with a stack of cyan-green crates in a street, a large pink-and-white striped smoke sphere hanging ahead and an enemy agent in pink standing next to the crates|Look for the team walking into a one-way smoke on Ascent A and a cage thrown to let teammates cross it, with a second cage covering; check that early knife and reveal abilities are dodged
+C1460|unclear|-|-
+C1461|clarified|Elevated Ascent view with no weapon or hands visible, cyan crate stack in a courtyard with an iron railing, tiled roof at right and minimap at top left, which looks like a camera feed|Look for the Cypher camera placed overlooking the site and the camera view on screen with enemies revealed in the logs or on site; check it is placed where enemies played in previous rounds
+C1465|clarified|Cypher on Ascent holding a tripwire with a blue beam running from a small device on a wall to a point across an archway, with a tunnel beyond|Look for a tripwire beam set across an archway or the usual attacker path on A site, and check the Cypher is positioned passively inside the smoke after placing it
+C1466|clarified|Cypher on Ascent holding a tripwire with a blue beam running across a street opening beside an orange-lit building, ability bar showing cages and trip|Look for a tripwire beam stretched across a street opening toward B main or the push route, and check a camera is placed for A main and A short in round two
+C1468|unclear|-|-
+D2016|unclear|-|-
+C2199|clarified|Browser strategy board with a top-down Ascent map, several yellow rectangles drawn around areas in the upper part of the map and an A label at the right|Look for flank-watch utility on Ascent (Chamber trip, Killjoy alarm bot, Cypher tripwire) on the unwatched routes, and flag a defender being hit from a route with none placed
+C2200|clarified|Omen first person on Ascent with a blue triangular marker and a small prompt text on the ground ahead of the feet, gold weapon at the lower right; this resembles a weapon pickup prompt|Look for the Omen dropping a shotgun on the ground and picking it back up in the opening seconds on defence, then standing in the cubby inside his smoke with a teammate baiting in front
+C2203|unclear|-|-
+C2207|unclear|-|-
+C2209|unclear|-|-
+C2212|unclear|-|-
+C1177|unclear|-|-
+C1182|clarified|Top-down Ascent map diagram with an agent portrait in a highlighted block at the lower left, a green arrow pointing up from it to a long yellow-circled area at the upper left of the map|Look for the player clearing the main lane behind the team (the circled main area on the side being swarmed) before moving on to other objectives, instead of ignoring it while teammates push the site
+C1183|clarified|Top-down Ascent map diagram: the player's portrait in a highlighted room with a green arrow pointing down to a circled enemy portrait, a second enemy portrait to the upper right with a red dashed path leading into the room, and a yellow door marker between them|Look for a post-plant defender taking the off angle against the tower peek instead of the standard angle, with the doors still intact so only one angle needs watching
+C1190|unclear|-|-
+C1200|unclear|-|-
+D1525|unclear|-|-
+D0230|clarified|Abyss first person with a rifle held at a teal wall corner and a large pink-and-white striped smoke sphere just beyond the corner on the right|Look for Jett standing at the wall edge next to an already-placed smoke on Abyss, then check the order: wide swing to the ledge, drone check, smoke, updraft dash, close left and close right cleared before going to top site
+D0231|unclear|-|-
+D0232|unclear|-|-
+C0567|unclear|-|-
+C0568|unclear|-|-
+C0571|unclear|-|-
+C0573|unclear|-|-
+C0580|unclear|-|-
+C0583|unclear|-|-
+C0592|clarified|Split game with the scoreboard open over the view, listing both teams, with a small combat report panel at the right and Jett hands visible at the bottom|Look for the player opening the scoreboard during the round to read enemy ultimate status and round history, then check the B defence setup (barrier dropped at round start, semi-aggressive peek in the beam area) in the fourth round
+D0613|unclear|-|-
+D0615|unclear|-|-
+D0617|unclear|-|-
+D0618|unclear|-|-
+D0619|unclear|-|-
+D0620|unclear|-|-
+D0621|clarified|Slide with a teal top-down Split map and the title A Execute in the middle, no drawn markers yet|Look for a five-man A execute on Split with two standard smokes and the heaven smoke placed shallow, not deep
+D0622|clarified|Split first person with a yellow rifle at the bottom right and a wide pink-purple smoke band curving across the screen against a pale wall|Look for the team running across the barrier area as soon as the smoke lands (within about a second), and note any player waiting after the smoke is up
+D0623|unclear|-|-
+D0624|unclear|-|-
+D0625|unclear|-|-
+D0626|unclear|-|-
+D0629|unclear|-|-
+D0630|unclear|-|-
+D0631|unclear|-|-
+C0525|unclear|-|-
+C0531|unclear|-|-
+C0542|clarified|Haven first person with a gold pistol held, facing a pair of grey sliding doors with green light strips and a wooden barrel rack to the left; minimap top left|Look for the 2v2 post-plant players taking the garage-side doors first, with one locking garden and the other window, rather than walking into the open without info
+D0587|clarified|Bind first person in a narrow tan corridor covered in posters with an orange outlined gadget placement preview on the wall ahead, a Chamber-style ability bar and a subtitle line at the bottom|Look for the Chamber placing a trap in the corridor leading toward hookah on Bind and then holding the long angle with the Operator; check the teammates rotate through the teleporters to B
+D0588|unclear|-|-
+D0721|unclear|-|-
+D1268|unclear|-|-
+C2842|unclear|-|-
+C2843|clarified|Ascent view with a very large dark purple smoke sphere filling a tunnel or street ahead, cyan map blocks on the minimap top left, and an Omen-style purple-teal ability at the right|Look at where the Omen smokes in the mid area on Ascent: whether a smoke at the middling (mid link) delays the push, and whether he then teleports to the outer edge of the smoke rather than inside it
+C2844|unclear|-|-
+C2851|clarified|Omen in buy phase on Ascent with a blue placement ring over a purple-tinted hologram of nearby buildings, which looks like an ability aiming view|Look at the round-start smoke placement for Omen on defence: check it is the middling mid smoke and not a one-way in mid
+C2853|unclear|-|-
+C2859|unclear|-|-
+B0124|clarified|Large top-down Sunset map overlay with the A site on the left and B site on the right, several small teal icons in the middle and a faint circular range ring around the centre|Look at where the Sova starts on Sunset: in A positions or mid, with darts shoved or crossed, and check he does not fight from the wall-bangable box area
+B0125|unclear|-|-
+B0129|clarified|Top-down Sunset map with hand-drawn white circles around two spots on the left side and a larger blue circle around the centre-right of the map|Look for defenders reacting to a split by flanking or rotating between the circled positions, with Sova darts on those positions, especially with stall utility in Garage
+C1787|unclear|-|-
+C1789|clarified|Strategy board of Split with purple circles on the right side, yellow path lines running into that area, a green arc above and a red line at the lower left|Look for a five-man push to A tower with two smokes landing on the right-hand tower area, no teleport into the smoke, and count the kills traded on tower before choosing A or the route toward B
+C1790|unclear|-|-
+C1792|unclear|-|-
+C1796|unclear|-|-
+C1798|unclear|-|-
+C1800|unclear|-|-
+C1813|unclear|-|-
+C1814|unclear|-|-
+C1815|unclear|-|-
+C1817|clarified|Strategy board of Split with a B label near the upper left of the map and an A label at the right edge, with red handwritten notes at the upper left that are unreadable|Look at the rotation path between A and B: check the defender goes through CT and not through vents, and that the rotation starts at first contact
+C1820|clarified|Omen in buy phase on Split aiming a smoke: a large blue dome placement preview over a purple-tinted hologram of nearby geometry, minimap top left|Look at where the first Omen smoke lands: one of the two default smokes with a small gap, and check that the retake smoke and close choke smoke are placed deep
+C1822|clarified|Omen in buy phase on Split aiming a smoke: a smaller blue dome placement preview over purple blocks, with the dome partly above the map geometry, minimap top left|Look for the Omen smoke pre-placed at the start of the round to cover a ramp area and the one-way gap; check he pre-aims the one-way and flashes if a Jett dash is heard
+C1823|unclear|-|-
+D2051|unclear|-|-
+D2066|unclear|-|-
+D1668|unclear|-|-
+D1669|unclear|-|-
+C1400|unclear|-|-
+C1406|clarified|Strategy-planner board of Ascent with the A site highlighted and no routes or arrows drawn yet|In the first 15-20 seconds after a failed full push, look for the team splitting into two groups (1 and 4 to B through market and B main, or 2 and 3 to A) and holding at the choke before a fast execute, rather than all five taking the same lane again
+C1409|unclear|-|-
+C1415|clarified|Killjoy buy menu open at round start with the weapon grid, a shield slot and the ability row at the bottom visible|Open the round-one buy menu or scoreboard credits: look for Classic only, light shield and two Nanoswarms (A plan) or Shorty (B plan), and then the turret placed to see A main and A short or the market
+C1417|unclear|-|-
+C1419|clarified|Strategy-planner board zoomed on Ascent B site with the B region highlighted and no lines or icons drawn|Look for the defender with turret, alarm bot and Nanoswarms placed holding B main with a jiggle peek or tight angle (an information play) rather than standing back on site selling the area
+C1420|unclear|-|-
+C1089|unclear|-|-
+C1094|clarified|Appears to be Yoru in first person with blue energy glowing on both hands, pressed against a wall on Ascent with a corner above|Look for Yoru standing tucked beside a wall or box on A with the flash aimed up at the corner above the A main wall, throwing it as teammates enter, then teleporting in with them or sending the teleport as bait
+C1095|unclear|-|-
+C1096|unclear|-|-
+C1100|unclear|-|-
+C1107|unclear|-|-
+C2914|unclear|-|-
+D1677|unclear|-|-
+D1484|unclear|-|-
+D1486|unclear|-|-
+D1487|unclear|-|-
+D1488|unclear|-|-
+D1489|unclear|-|-
+D2003|unclear|-|-
+D2004|unclear|-|-
+D2007|clarified|First-person view tilted down at the floor with the Raze satchel (circled by a blue highlight ring) landing right at the player's feet on Fracture|At the moment of the satchel throw, check the crosshair is pointed almost straight down and the satchel lands at the feet; flag satchels that fly past the player before the detonate/jump
+D2010|unclear|-|-
+D2012|unclear|-|-
+D2014|unclear|-|-
+D0988|unclear|-|-
+D1216|unclear|-|-
+D0572|unclear|-|-
+D0576|unclear|-|-
+D0574|unclear|-|-
+D0577|unclear|-|-
+B0277|clarified|Bind tactics board with A and B labelled: a small white box is drawn on the A site and a large white oval circles the left, B-side area where the defenders stack|On the pistol round, check where the team first goes: look for the attackers taking space toward B first and then changing to a fast A hit with flash and dog once info shows only two defenders on A; the small box on A is probably U-Haul
+B0279|unclear|-|-
+B0286|clarified|Bind tactics board with a green Viper orb marked and circled on the left side of the map, at B long|Look for a Viper orb sitting in B long on the minimap and the enemy pushing behind it; the second time it appears, check whether a teammate calls the repeated pattern aloud
+C1310|unclear|-|-
+C1319|clarified|A Raze Boom Bot (hexagon body with yellow face) rolling down a narrow blue-grey walled lane on Bind, minimap visible|In the narrow B long lane, look for the boom bot or a grenade thrown ahead of the attackers to push enemies back, and for attackers waiting for the bot instead of sprinting in unsupported
+C1328|clarified|First-person view holding a shotgun-type weapon beside a tan wall on an Ascent lane, minimap visible|Look for the player holding a shotgun tucked beside the wall or cover on the far left of the lane, not in the common angle, at the moment the enemy push arrives
+C1334|clarified|Breeze first-person view down a wooden staircase and hallway with a green running-figure marker near the top; player has cyan ability props in both hands|Look for the defender standing at the spawn-side angle covering the stairs and making small left-right footsteps (strafe micro adjustments) with the Marshall instead of holding the common first-duel spot
+D1435|unclear|-|-
+D1436|unclear|-|-
+D1439|unclear|-|-
+C2032|unclear|-|-
+C2036|clarified|Appears to be Ascent mid with a large round wheel (the door switch) at the right edge and a green-black short-range weapon in hand|Look for the Jett holding the shorty in the A corner, and at the moment the door closes check whether she peeks when someone turns the wheel/switch rather than standing on site without a plan
+C1512|unclear|-|-
+D1716|clarified|Appears to show a dark smoke sphere at the end of a lane on Ascent beside teal-green crates, with a ramp/walkway in front of the player|Count players leaving spawn toward Catwalk at round start (should be three) and check that they hold Catwalk rather than rely on the mid smoke
+D1717|unclear|-|-
+D1974|unclear|-|-
+C0909|clarified|Coach is showing a top-down image of the updated Pearl B site layout on a browser or patch-notes page|Look at the post-update B site layout: where defenders and post-planters hold the extra room, and whether they use it for safe outplays and retakes
+C0908|unclear|-|-
+D1200|unclear|-|-
+C2803|unclear|-|-
+C2804|unclear|-|-
+C2819|clarified|Omen buy menu open with a weapon highlighted in the grid, a shield slot highlighted on the right and the four ability slots at the bottom|At the A execute buy, check the shield (heavy) and weapon (for example Judge if low on money) on the buy screen, then that two smokes and a Shrouded Step are bought and used
+C2431|unclear|-|-
+C2436|unclear|-|-
+C2437|unclear|-|-
+C2438|unclear|-|-
+C2442|unclear|-|-
+C2169|unclear|-|-
+D1633|unclear|-|-
+C0835|unclear|-|-
+C0844|unclear|-|-
+C0846|unclear|-|-
+C3131|unclear|-|-
+C3133|unclear|-|-
+C3134|unclear|-|-
+C3140|unclear|-|-
+C3141|unclear|-|-
+C3143|unclear|-|-
+C3167|unclear|-|-
+D0519|unclear|-|-
+D0520|unclear|-|-
+D0521|unclear|-|-
+D0518|unclear|-|-
+D0524|unclear|-|-
+D0525|unclear|-|-
+D0526|unclear|-|-
+C0816|unclear|-|-
+C0820|unclear|-|-
+C0821|unclear|-|-
+C0823|unclear|-|-
+C0827|unclear|-|-
+B0213|unclear|-|-
+B0218|unclear|-|-
+C1742|unclear|-|-
+C1751|unclear|-|-
+C2972|clarified|A dark purple smoke sphere fills the far end of a narrow brick-walled corridor with a wooden ceiling, with the player holding a gun in front|Look for a smoke dropped across the corridor so a dart sees nothing, then the defender stepping out of it with a shotgun at close range
+C2318|unclear|-|-
+C2320|unclear|-|-
+C2322|unclear|-|-
+C2328|clarified|Zoomed full-screen Pearl map graphic in blue with an orange character icon sitting in a narrow lane|Compare the orange icon position (likely the enemy Chamber hold) with where the attackers teleport and clear angles; look for no direct B main contest
+C2330|clarified|Full-screen text card reading: if a play or strategy works and wins rounds, do not stop doing it until the enemy team adapts to it|Look for whether the Omen repeats the same first-round setup (Frenzy with one-way smoke, or Classic/Shorty/light shield) over several rounds until the enemy adapts
+C2331|clarified|Pearl view with a dark purple smoke sitting in a gap between brown walls and the player holding a pistol low|Look at the smoke height in the gap: on a full buy it sits as a one-way up high; on an eco or half buy look for it dropped slightly lower, with the Omen walking into it to a cubby
+C2333|unclear|-|-
+B0033|clarified|First-person view down a sunny Sunset alley with a palm tree far ahead and a dark purple ability sphere at the right edge of the screen|Look for the Omen already out in the lobby area with the Paranoia aimed down the lane at round start rather than waiting back in spawn
+B0036|clarified|Planner map of Sunset with B site in teal at left and a white hand-drawn line running down the centre lane with an oval at the top|Look for the Omen tucked deeper in an off angle after the plant while an enemy comes through the market door, using teleport to reposition instead of peeking
+B0043|unclear|-|-
+C0232|unclear|-|-
+C0234|unclear|-|-
+C0245|clarified|Lotus view with a blue-white weapon in hand, sparks in the archway ahead and a caption that appears to say the enemies are pushing from the waterfall side|Look for the planter standing near the passive plant position with the Stinger, with the enemy coming from that waterfall side, then swapping to Ghost when the Stinger is empty
+C0247|clarified|Lotus jungle path with two agents in the foreground and a caption that appears to read: if you have Raze or Jett in your team composition|Look for the Omen teleport landing near the rubble with aggressive teammates (Raze or Jett) swinging with him
+C0249|unclear|-|-
+C0254|clarified|Operator-style circular scope view of an orange-lit lane on Ascent with a caption mentioning an enemy Phoenix flash|Look for a Chamber holding the far-left off angle, swinging out on the teleport after the enemy flash or drone, and making the numbers advantage
+D1961|unclear|-|-
+D1964|unclear|-|-
+D1965|unclear|-|-
+D1967|unclear|-|-
+D1969|unclear|-|-
+D1945|clarified|Sova first person with the recon bow held and a blue energy arrow charged, aimed along a metal container wall on Icebox|Look for Sova throwing from a fixed standing spot with a full-charge, one-bounce arrow and the scan revealing enemies; flag dry-peek arrows that give no scan
+D1946|clarified|Sova first person with the recon bow drawn and a glowing blue arrow, with small enemy figures in the lane beyond a grey wall on Icebox|After the dart scans an enemy, look for a drone thrown right away and teammates pushing behind the wall; flag scans with no follow-up
+D1948|unclear|-|-
+C1363|unclear|-|-
+C1368|unclear|-|-
+C1369|unclear|-|-
+C1373|clarified|Chamber buy menu on Split with the text overlay setup number one and the Chamber ability tile on the right|On the round-one buy screen look for Classic, Shorty, light shield and one Head Hunter, then the teleport placed into elbow; setup two is Classic, four Head Hunters and light shield with the teleport behind the box on tower
+C1374|clarified|BUY PHASE banner on Split with a caption reading and Light Shield, while the player holds a purple energy blade|Look at the pistol-round buy: Classic with a light shield plus Head Hunters, Shorty or a trip, and a trip placed on tower
+C1375|unclear|-|-
+D0106|unclear|-|-
+D0107|unclear|-|-
+D0108|unclear|-|-
+D0110|clarified|A large pink-white smoke dome sitting between sandstone walls on Corrode with the player holding a rifle just in front of it|Look for the top mid smoke on screen and defenders dumping utility into mid until the smoke fades, with three players top mid and one on A link
+D0112|unclear|-|-
+D0113|unclear|-|-
+D1597|unclear|-|-
+D1598|clarified|Phoenix first person with a wide band of flames burning across the floor ahead, a dark wall edge at left|Look at the order of Phoenix utility on the retake: check the wall is not placed between the molly and the defender who must run out wide
+D1599|unclear|-|-
+D1580|unclear|-|-
+D1581|unclear|-|-
+D2040|unclear|-|-
+D2041|clarified|Sage first person holding a glowing teal slow orb in the right hand, with a yellow container wall at left and stacked orange and green boxes ahead|Look for Sage throwing slows before the delay and swinging off a teammate's contact call, not early
+D2042|clarified|Sage first person looking up at the overhead beams and pipes of Icebox from beside a wall with a blue-white spark effect on the upper structure|Look for the standing spot against the wall, the crosshair on the top of the beam when the slow orb is thrown, and a backside slow thrown every time the team scales A
+D2044|unclear|-|-
+D2046|clarified|A large pale-mint flat slab (looks like the Sage wall) filling the right half of the view with the player holding a pale-blue weapon beside it on Icebox|Look at the wall shape: it should run straight across the lane at the gen, not diagonal, so attackers cannot get the Screens angle, and then check for a slow on the right side
+D2047|unclear|-|-
+D2049|unclear|-|-
+D2050|unclear|-|-
+C2828|unclear|-|-
+C2829|unclear|-|-
+C2834|unclear|-|-
+C2835|unclear|-|-
+C2836|unclear|-|-
+C3283|clarified|Open grassy dirt lane lined with Haven buildings seen from first person with a long black rifle|At C long, check the weapon the player holds in the long corridor fight (rifle such as Vandal) rather than a short-range gun
+D0467|unclear|-|-
+D2027|unclear|-|-
+D2028|unclear|-|-
+D2029|unclear|-|-
+D2031|unclear|-|-
+D2032|unclear|-|-
+D2033|unclear|-|-
+D2039|unclear|-|-
+D0270|unclear|-|-
+D0269|clarified|A pale lavender translucent smoke sphere on the ground beside a green box in front of a tan building on Haven, no player visible|Look for the Jett looking left and right while dashing, then landing inside the smoke sphere rather than in the open, with a teammate swinging out right after
+D0271|unclear|-|-
+D0272|unclear|-|-
+D0280|unclear|-|-
+D0289|unclear|-|-
+D0291|unclear|-|-
+D0292|unclear|-|-

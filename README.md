@@ -9,18 +9,21 @@ The knowledge comes from YouTube coaches. Each coach's videos are read and turne
 | Coach | Videos | Status |
 |---|---:|---|
 | [Woohoojin](coaching/README.md) | 662 | All transcripts reviewed. 3,420 rules. |
-| [bonkar](coaches/bonkar/README.md) (NRG head coach) | 26 | Reviewed. Rules in `coaches/bonkar/rules.jsonl`. |
-| [Dopai](coaches/dopai/README.md) | 264 with captions | Reviewed. Rules in `coaches/dopai/rules.jsonl`. |
-| [CHARLATAN](coaches/charlatan/README.md) (main channel only) | 406 with captions | **Half reviewed** (156 of 406 videos). See `AGENTS.md` for the remaining slices. |
+| [bonkar](coaches/bonkar/README.md) (NRG head coach) | 26 | Reviewed: 462 rules in `coaches/bonkar/rules.jsonl`. |
+| [Dopai](coaches/dopai/README.md) | 264 with captions | Reviewed: 2,067 rules in `coaches/dopai/rules.jsonl`. |
+| [CHARLATAN](coaches/charlatan/README.md) (main channel only) | 406 with captions | Reviewed: 3,736 rules in `coaches/charlatan/rules.jsonl`. |
 
 Rules are sorted into buckets: **general** play, **map**-specific, **agent**-specific, and **role** tags (duelist, dive duelist, flash initiator, recon initiator, initiator, sentinel, smokes). Each rule also records the rank of the coached player when it could be found (description, title, thumbnail or the coach's own words).
+
+`consensus/rules.jsonl` merges near-duplicate rules across all four coaches (9,685 rules became 7,604 records, with which coaches agree and where they conflict). Start there if you want one list.
 
 ## Where to look
 
 - `coaching/` – the finished Woohoojin library. Start at `coaching/README.md`. An agent that coaches VODs should read `coaching/agent.md`.
 - `coaches/` – the three other coaches: inventories, rules, coverage ledgers, and the pipeline in `coaches/work/`.
 - `work/` – the pipeline that produced the Woohoojin library.
-- `AGENTS.md` – **how to continue the work**: what is done, what is next, how each step runs.
+- `consensus/` – the merged library across coaches and the merge pipeline.
+- `AGENTS.md` – **how to continue the work**: what is done, what is open, how each step runs.
 
 ## Limits you should know
 

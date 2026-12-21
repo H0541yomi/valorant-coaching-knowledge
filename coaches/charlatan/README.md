@@ -1,6 +1,6 @@
 # CHARLATAN · Videos tab
 
-**Research only.** 420 unique uploads, 406 caption files, 14 missing, 48,161 saved segments and 4,742 unverified windows. Rule extraction is about half done (video indexes 290 to 445 of coaches/work/videos.jsonl): see rules.jsonl. Rows still marked not_reviewed in coverage.csv wait for review or have no captions.
+**Inventory, captions and extracted rules.** 420 unique uploads, 406 caption files, 14 missing, 48,161 saved segments and 4,742 unverified windows. Rule extraction is done for every upload with captions (14 uploads without captions were skipped): see rules.jsonl. Statuses in coverage.csv are reviewed, reviewed_no_coaching or not_reviewed (no captions).jsonl. Rows still marked not_reviewed in coverage.csv wait for review or have no captions.
 
 - [UC7BbRccnD432c3AADwFq1VQ / videos](https://www.youtube.com/channel/UC7BbRccnD432c3AADwFq1VQ/videos) · 420
 

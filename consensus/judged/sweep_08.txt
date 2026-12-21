@@ -1,0 +1,48 @@
+GROUP|S08|C3268|C1192,W1747|Wait for teammate before fighting; W1747 adds do not die since your life matters
+GROUP|S08|W2353|W2749|Trust the teammate call and take the fight with them
+GROUP|S08|W1963|D1542,W3321|Only throw utility with a reason, target and value; no lazy throws
+GROUP|S08|W3295|W2771,D1618,W2897|Throw flash only when an enemy is actually there to be blinded; no hope flashes
+GROUP|S08|W2971|W2426,W2868,D0290|Flash enemies caught in the open with no cover to run to
+GROUP|S08|C1777|W1723,C1569,D1400|Never swing or push without throwing a flash first
+GROUP|S08|B0072|B0307,W3296|Throw utility quickly and imperfectly rather than waiting for the perfect moment
+GROUP|S08|W2374|W1032|Decide in advance how you will dodge the flash; identical advice
+GROUP|S08|D1361|W2764|Bounce or curve the flash off a wall or high toss so it pops as you swing
+GROUP|S08|C2548|W1896|Smart ping the suspected enemy position and aim or pre-fire there
+GROUP|S08|C1734|B0175|Walls are thin so spam and wallbang through them and corners
+GROUP|S08|C3294|C3244,C1890|Review at least one VOD per day, regularly
+GROUP|S08|W882|D1171,W2619|Save some utility for the retake instead of using it all early
+GROUP|S08|D1396|C2276|Use flash and utility to set up the teammate who swings, not only for your own info
+GROUP|S08|W851|C1434|Pull out ability only when you know where and when you will use it
+GROUP|S08|D0111|C3078|Vary utility placement so the enemy cannot read your setup
+GROUP|S08|D0137|C0058|Prepare ability or flash and displacement before the fight
+GROUP|S08|C2176|C0260|Use jump spot mechanic to reveal enemy locations before committing
+GROUP|S08|W2087|C2519|Coordinate flash timing with the entry or duelist so it lands as they go
+GROUP|S08|C3116|C3117|Use smart pings to locate and shoot through walls and corners
+GROUP|S08|C0642|C0441|Astra is too team dependent and complex for solo queue until high elo
+GROUP|S08|C2902|C2510|Avoid immobile sentinel and controller agents as main at lower ranks
+GROUP|S08|W1761|W2191,W2763|Ask the Breach for the stun and go off it; W2763 generalizes to calling utility signals before the round
+GROUP|S08|W1554|D1823,W793,W2193|Anticipate Breach flash or stun and dodge it by position, going wide or looking away
+GROUP|S08|D1670|C0189|Use utility early in the round instead of holding it while teammates push
+GROUP|S08|W1994|W1887,W780,W1996|Brimstone gives spike away and goes first with stim after smokes
+GROUP|S08|B0238|B0239,D1010|Place smoke or star fast then run in with the team
+GROUP|S08|D0179|D0590|Do not call every death or trade-off a mistake in VOD review
+GROUP|S08|C0560|D1392,C1033|Review games critically by asking what decision or position could have been better
+GROUP|S08|D1391|D1298|Watch pro VODs on your own agent and take notes on small details
+GROUP|S08|D0162|D1687|Look for repeated patterns across games rather than single plays
+GROUP|S08|C1364|C0292,C0103,C0377,C0041|Chamber must place teleport before every fight; dying without it is the mistake
+GROUP|S08|C1365|C0828,C0817|Chamber takes one shot or burst then teleports to reset
+GROUP|S08|C1025|C1587|Chamber teleport is too slow in high elo; fine in low and medium elo
+GROUP|S08|C2512|C1925|Prefer movement based self sufficient agents for solo queue improvement
+GROUP|S08|W2863|W2862|Throw Brimstone molly before or at plant because it lands late
+GROUP|S08|D1714|D2017|Chamber should swing and commit instead of jiggling
+GROUP|S08|W3330|D1093|Hold molly or nade until the enemy commits then use it
+CONFLICT|S08|W1570,D1626|W1570 says do not flash out of smoke and dry swing; D1626 says flash before walking out
+CONFLICT|S08|B0049,W2261,W2258|B0049 uses one-way smoke to isolate entry; W2261 and W2258 say use normal smoke not one-way
+CONFLICT|S08|C0880,B0072|Precision over speed versus throw it quickly imperfectly
+CONFLICT|S08|C0395,W361,B0157|Use ult even in 2v2 and do not wait versus save ult unless it changes the round
+CONFLICT|S08|W577,C1572,W3298|Flash behind yourself versus flash in front of you
+CONFLICT|S08|D1080,C0441,C0642|Prefer Astra in solo queue versus avoid Astra in solo queue until high elo
+CONFLICT|S08|B0444,D1714|Jiggle and make yourself big versus swing instead of jiggling
+CONFLICT|S08|C0742,C3244|VOD review once per week versus at least once per day
+CONFLICT|S08|W3206,B0152|Better to underuse utility versus you almost never use abilities so use more
+CONFLICT|S08|C1434,W2876|Do not pull out ability until ready versus have grenade already pulled out

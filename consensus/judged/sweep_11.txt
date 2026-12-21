@@ -1,0 +1,52 @@
+GROUP|S11|C1833|C1185|identical advice: satchel to displace enemy for kills
+GROUP|S11|C2906|C3138,C3459|others stress clearing back corners with Boom Bot and grenade before entering; C3138 adds Ferrari peek
+GROUP|S11|W3252|C1204|buy light armor so credits cover both satchels
+GROUP|S11|W3267|D1301|use Raze utility before taking a duel instead of dry fighting
+GROUP|S11|W1964|W1958|peek tight and close off the boom bot, do not peek wide or late
+GROUP|S11|D0960|C1652|do not hold the ultimate too long; use it to create a numbers advantage
+GROUP|S11|C3584|C3145|bounce grenade off walls so you are not exposed
+GROUP|S11|W2055|W1007,B0135,W1902|stay with teammate and swing with them for a trade; W2055 and W1007 are identical text under different agents
+GROUP|S11|W555|W627|press dismiss or heal right after the kill; W627 adds deciding beforehand by enemy count
+GROUP|S11|C3439|C3381,C0454|only play Reyna if your aim is reliable; C0454 gives a 60 to 70 percent duel win threshold
+GROUP|S11|W625|W619|stay second in line behind the entry duelist
+GROUP|S11|W756|W953,W1282|lock Reyna for a week and focus on taking every fight; W756 adds a drill schedule
+GROUP|S11|D1895|W528|play Reyna to climb at lower ranks; rank threshold differs (Gold versus Diamond)
+GROUP|S11|C3101|B0221,B0390|break the enemy Sage wall; B0390 adds shoot multiple blocks to remove corners
+GROUP|S11|W1979|W3294|peek off teammate contact and stay next to the teammate
+GROUP|S11|C0811|C0362,D0847,C0922|range drill with Sage wall: peek bots one side at a time; C0922 adds bot counts and burst fire
+GROUP|S11|B0318|D1358|flash off a teammate contact and swing behind it; D1358 adds play closer on defense
+GROUP|S11|B0325|B0316|learn pop flash lineups in custom game and use them
+GROUP|S11|W1083|W2372|react to an enemy flash by looking away or moving out of the zone
+GROUP|S11|D1018|D0883|play anti-flash angles or jiggle against Skye flashes
+GROUP|S11|D1254|B0331,D1989|move forward and take space with the team; do not watch a teammate fight alone
+GROUP|S11|B0190|D0037|throw the dart only when teammates are ready to capitalize on the info
+GROUP|S11|C2838|C2911|use lineups mainly at round start and post-plant, otherwise play Sova by feel
+GROUP|S11|D0250|D0033|use the drone for a quick tag and cancel it
+GROUP|S11|D1943|W1067|buy the drone every round
+GROUP|S11|D0639|D1135,W1962|use revealed info (scan or dart) to pre-aim the enemy position before peeking
+GROUP|S11|D0951|D1309|use flashes for info and team space, not selfish peeks
+GROUP|S11|W1860|W2026|throw a default Viper wall every round so it does not telegraph your play
+GROUP|S11|W1244|W1253|do not walk or swing through your own Viper wall
+GROUP|S11|W703|W1852|practice one lineup until you can throw it consistently
+GROUP|S11|W3184|W1305|stand off common spam axes and do not stand directly on the orb or in your smoke
+GROUP|S11|W1249|W1251|throw Viper molly as attackers come in, not early to stall
+GROUP|S11|C0664|C1932,C3227|Viper needs a second controller and is weak solo except on Breeze; C3227 says avoid in solo queue
+GROUP|S11|C1753|C1861,C1704|build feel for teleport speed and trajectory instead of relying on many lineups
+GROUP|S11|C1355|C1702,W1579|use Yoru ultimate to reveal and open the site for a team push
+GROUP|S11|C1869|W1194|carry a Shorty when you have the Yoru ultimate
+GROUP|S11|W761|W2767|use teleport to switch between lurk and team roles
+GROUP|S11|D0134|D0723|throw an early Yoru TP for info
+GROUP|S11|C1109|C1858,C1931|Yoru is a high-rank pick requiring game knowledge, not for low elo
+GROUP|S11|W2573|W763,W2760|throw the flash before teleporting so enemies are blind on arrival
+CONFLICT|S11|C1821,C3101,B0221|C1821 says never destroy enemy Sage wall while controller alive; others say destroy it immediately
+CONFLICT|S11|C1926,W1282,D1895,W528|C1926 says avoid Reyna as a teaching agent; others recommend Reyna for learning fights or climbing
+CONFLICT|S11|W620,W625|W620 says Reyna takes first engagement; W625 says stay second in line behind entry duelist
+CONFLICT|S11|W626,D1309|W626 says flash only for yourself or with teammate utility; D1309 says flash for info and teammates, not selfish
+CONFLICT|S11|C0661,W1368|C0661 says learn 10 to 20 lineups per map; W1368 says learn only a few
+CONFLICT|S11|C1080,C1753,W2659|different recommended lineup counts for Yoru (9 to 10, 6 to 8, 1 to 2)
+CONFLICT|S11|C1284,C1300|Tejo first-round and economy: stun before drone versus drone over stun
+CONFLICT|S11|D1443,W1639,C0107|D1443 says tight angle never converts; others recommend holding tight angles
+CONFLICT|S11|W1369,C1416,W1787|W1369 says leave enemy recon dart intact; others say break the dart or drone
+CONFLICT|S11|B0297,D1917,W1860|B0297 says do not wall early; D1917 and W1860 say throw the wall early or pre-round
+CONFLICT|S11|C0905,W1618|C0905 says always shoot the Yoru clone first; W1618 says do not shoot the clone
+CONFLICT|S11|W3008,W1511|W3008 says commit to one main; W1511 says send players up both mains

@@ -1,6 +1,6 @@
 # Dopai · Videos tab
 
-**Research only.** 274 unique uploads, 264 caption files, 10 missing, 27,745 saved segments and 1,671 unverified windows. Rule extraction done for every upload with captions (10 uploads without captions were skipped): see rules.jsonl. Statuses in coverage.csv are reviewed, reviewed_no_coaching or not_reviewed (no captions).
+**Inventory, captions and extracted rules.** 274 unique uploads, 264 caption files, 10 missing, 27,745 saved segments and 1,671 unverified windows. Rule extraction done for every upload with captions (10 uploads without captions were skipped): see rules.jsonl. Statuses in coverage.csv are reviewed, reviewed_no_coaching or not_reviewed (no captions).
 
 - [UCBjL1GzlTwyaXoqa1Ka6wzQ / videos](https://www.youtube.com/channel/UCBjL1GzlTwyaXoqa1Ka6wzQ/videos) · 274
 

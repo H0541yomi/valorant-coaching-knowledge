@@ -1,0 +1,15 @@
+GROUP|S15|C0480|C0473|Both say expect Breach stun and start rounds slower; C0480 adds Omen paranoia and jump-spotting, C0473 adds pop flashes and one-way smokes.
+GROUP|S15|C0481|C0474|Both say jump spot, jiggle corners and check up/down angles on attack; C0481 adds Chamber/Jett Operator and pop flashes, C0474 adds the far left off angle.
+GROUP|S15|C0482|C0323|Both take deep back-site control with paranoia and flash, clear front then drop; C0482 adds a fallback with two smokes.
+GROUP|S15|C0325|C0483|Both plant where defuser can be covered from main with a one-way smoke and avoid the safe corner.
+GROUP|S15|C1914|C1745,C1553|All run five-man pushes early to test A and B, repeat one site about three rounds, then fake or switch (C1745 picks site by enemy Cipher, C1553 adds default B and mid test).
+GROUP|S15|C1565|C1729,C1730|All say Sunset defense is fast rotation: hold market and top mid control, rotate on first contact, play refrag; C1730 adds start in market and close doors.
+GROUP|S15|C1871|C1567|Both say Yoru starts at market, closes the doors and rotates fast; C1871 adds the early purchase, C1567 adds teleport to CT.
+GROUP|S15|C1751|C0346|Both say prioritize elbow control on attack; C1751 adds why it matters and the updraft fake.
+GROUP|S15|D0123|C0351|Both say smoke top mid every round; D0123 adds eye mid and the market reason.
+GROUP|S15|W1652|D0855|Both say rotate to mid or B early and come back to A later; W1652 ties it to not holding the one-way too long.
+CONFLICT|S15|C0316,C0317,C0462,C0463,C0469|Summit attack site priority: B first and repeated B pushes versus A as default site and A split.
+CONFLICT|S15|C0326,D0369|Summit defense: always destroy the doors versus do not break the door every time you rotate.
+CONFLICT|S15|D0379,C1729,C1565|Sunset defense: fast rotate style is less effective versus Sunset is a fast rotation map and rotate on first contact.
+CONFLICT|S15|D0126,C0352,C1871|Sunset door: do not close the door immediately versus close the mid or market doors at round start when not fighting for mid.
+CONFLICT|S15|W1651,D0653|Sunset early defense: dump utility in front of the one way versus do not util dump the early line.

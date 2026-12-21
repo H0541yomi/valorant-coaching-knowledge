@@ -1,0 +1,80 @@
+GROUP|343|D1369|D1211,D1264|All say avoid taking another fight at low HP; D1211 suggests baiting or swinging off a teammate, D1264 adds Cypher and rotation context
+GROUP|345|D1291|D1283|Same Astra Pearl A defense: jiggle entry, keep suck ready, take A control; D1283 adds A main control detail
+GROUP|347|D1311|D1316|Both: if no space on execute due to wall, take space or late lurk or wrap; D1311 adds do not play all five on one site
+CONFLICT|346|D1310,C2898|D1310 warms up with range bots about ten minutes with no deathmatch; C2898 uses one deathmatch only; both are single-coach personal warm-up approaches
+GROUP|348|D1313|C3678,C3717|Stop moving or counter-strafe before shooting instead of strafing while shooting; C3717 specific to Phantom and Vandal
+CONFLICT|348|D1313,D1706|D1313 says stop strafing while shooting single bullets; D1706 says keep moving but fire two-bullet bursts instead of single bullets
+GROUP|349|D1433|D1328|Hold the angle wider from the wall; D1433 adds head height and exceptions
+GROUP|351|D1398|D1359|Flash from close to the corner then swing; D1398 adds the extra second of walking reason
+GROUP|353|D1380|D1383|Use a flash when entering fast, otherwise slow down and clear angles
+GROUP|357|C0664|C0860,C0456|Viper solo only on Breeze and Icebox, otherwise pair with a second controller; C0860 adds Astra and elo limit, C0456 says have second controller or other plan
+CONFLICT|357|C3227,C0664|C3227 says avoid Viper in solo queue everywhere; C0664 allows solo Viper on Breeze and Icebox
+GROUP|358|C0651|D1482|Avoid Harbor in solo queue
+GROUP|359|C2583|C0600,C1251,C3525,C3727|All say use yellow enemy highlight color for best contrast; others add red as alternate and colorblind or personal preference caveats
+CONFLICT|359|C0600,C1251,C3525,C3727|Red and purple disagree: C0600 ranks red second and purple third, C1251 says avoid purple, C3525 allows red or purple, C3727 says purple too dark and red hidden by blood effects
+GROUP|360|C2597|D1590|Bind spike use and equip keys to different buttons so you can drop the spike on site
+CONFLICT|361|D1591,C2612|D1591 uses G-Sync and V-Sync on in driver with FPS cap; C2612 says always disable G-Sync or VSync for latency
+GROUP|363|D1632|D1661|Use utility early to take map control before entry
+GROUP|365|C3388|D1798|Below Diamond focus on mechanics and aim first, then game sense and utility above Diamond
+GROUP|366|D1799|D1804|Walk up, clear close side, then peek in one or two steps moving crosshair
+GROUP|367|D1882|D1900|Same centering scenario, follow target relaxed; D1882 says it smooths movement not tracking, D1900 says it trains tracking
+GROUP|369|D1932|C0989|Do not fill roles or agents you cannot play at high level
+CONFLICT|372|W004,C1453|W004 says run through the smoke crossing quickly; C1453 says wait two or three seconds before crossing so enemies waste bullets
+GROUP|376|C0366|W023|Record practice with an input overlay to spot key timing errors; C0366 adds dynamic crosshair and metronome
+GROUP|379|W088|W384|Icebox A retake from Rafters: time a high-low swing with the lower teammate
+GROUP|381|W1000|W2224|Hug a wall, quick mini-map look, gamble the angle
+GROUP|382|W2225|W1001|Plant in the open when low HP and stall with weird smokes hiding in smoke
+GROUP|384|W2054|W1006|Make an honest attempt at calling a strat and start small
+GROUP|385|W2692|W1012|Split Ropes Killjoy: alarm bot on stairs in front to spot mid, do not flank mid
+GROUP|386|W2693|W1013|Push and spray right after Molly lands on plant, take more risk on eco
+GROUP|387|W2695|W1015|Split Heaven: expect refrag when dropping for dead teammate's gun, jiggle and drop to the side with cover
+GROUP|388|W2040|W1019|Slow down against aggressive pushing team and punish, speed up only in explosive moments
+GROUP|389|W2041|W1020|Use videos to find a focus then practice it with intensity
+GROUP|390|W2042|W1021|Pearl Viper mid wall against teams contesting mid often
+GROUP|391|W2043|W1023|Do not push into a smoke under pressure from aggressive team, slow down
+GROUP|392|W2044|W1024|Do not walk forward at a swinging enemy; Molly them out or unswing diagonally then peek laterally
+CONFLICT|393|W2047,C2039|W2047 says take fair fights with your gun and use utility to make unfair fights; C2039 says never take fair fights
+GROUP|393|W2047|W1026|Use utility to make unfair fights favorable, not to avoid fair duels
+GROUP|394|W2048|W1027|Flick to widest dangerous angle after a kill and drill it in deathmatch
+GROUP|395|W2051|W1029|Stay ready at all times with crosshair, assume enemy until all data
+GROUP|396|W2373|W1031|Lotus: when stuck on A hit, play slow, control B, contest A with four
+GROUP|397|W2375|W1033|Watch your own VODs critically, use phone camera if PC cannot record
+GROUP|398|W2382|W1036|Icebox: ask a B rotator to pick up Boiler so the Boiler player reaches A faster
+GROUP|399|W2383|W1037,W3389|Play on autopilot during rounds and think between rounds; W3389 is a Neon example, W1037 adds follow teammates
+GROUP|400|W1038|W2384|Take the leap of faith and play the scary off angle when you know where they come from
+GROUP|401|W2387|W1040|Treat fights as duels and dial up aggression instead of map control safely
+GROUP|402|W1041|W2388|Imagine a Xander VOD and play aggressively at crossroads
+GROUP|403|W2389|W1042|Trust your intuition that enemy is coming and commit
+GROUP|404|W965|W3205|Swing wide and commit to kill the enemy shooting your teammate, no utility half swing
+GROUP|405|W1862|W1329|Use a diagonal peek instead of pure A or D, about 50 percent faster
+CONFLICT|405|W1052,W1862|W1052 says peek with pure left or right strafing and diagonal is slower by 0.7; W1862 and W1329 say diagonal peek is about 50 percent faster
+GROUP|406|W1059|W3328|Use callouts the whole team understands
+GROUP|408|W1597|W1084,W2143,W3127|Match teammate intentions: hold with a teammate who holds instead of playing alone; W3127 adds peek mid exceptions
+GROUP|408|W3177|W3379|Stay with a teammate who is ahead and be trade-ready instead of leaving him alone
+GROUP|411|W2053|W1008|Deathmatch with sound off, hold off angle crouched and one tap to learn crosshair distance from corner
+GROUP|412|W1110|W1503|Aim for head and move between shots instead of standing still
+GROUP|416|W1135|W2468|Stick to one main role or agent
+GROUP|417|C0809|W114|Overflick past bot then strafe back and tap; C0809 adds key release and kill targets
+GROUP|419|D1263|W1151|Clear or peek angles one at a time not all at once
+GROUP|421|W1158|W1903,W3350|Do not hold W with gun out; peek or move with A and D strafes instead
+GROUP|427|W1076|W1216|Hold the off angle with Dash primed against multiple enemies rather than swinging into them
+GROUP|431|W1262|W1622,W1623|Choose peek speed by distance to the corner; keep your distance at most double the enemy's
+GROUP|433|W2455|W1292|Fracture Reyna attack: play comfort zone shift walking Arcade or Dish
+GROUP|434|W1294|W2458|Reload when there is no danger rather than pushing half empty
+GROUP|435|W1295|W2459|Against Breach on pistol round, knife out wide or wait out stun, gamble later in half
+GROUP|436|W2095|W1296,W2460|Do not buy Sheriff on round two after pistol; buy Spectre or Stinger
+GROUP|436|D1126|C3522|After pistol win round two buy cheap gun like Guardian or Bulldog with armor, not full rifle
+CONFLICT|436|W2558,C3534|W2558 says no heavy armor on bonus round to keep credits low; C3534 buys Bulldog with heavy armor in second round, C3522 uses light armor
+GROUP|437|W2462|W1299|Start shift walk near enemy audio range so they do not know swing timing
+GROUP|440|D0943|C1325,C2623,C3008|Warm up before ranked games; C3008 gives 15 to 20 minutes with Aim Lab plus one deathmatch, D0943 gives 20 to 25 minutes
+GROUP|441|W1334|W1867|Haven A retake through Heaven when enemy has no smokes
+GROUP|442|W1870|W1336|Reload so you are not playing Stinger with non-full magazine
+GROUP|443|W1337|W1872|Haven defense: after about 16 seconds with no A hit expect lone enemy in garage
+GROUP|444|W1340|W1875|Expose danger by moving laterally A and D, knife out in corridors
+CONFLICT|425|W1172,C3257|W1172 says do not crouch in midair because it lands later; C3257 says crouch in mid-air to land faster
+CONFLICT|445|W1341,C2255|W1341 says accept not every game is winnable; C2255 says every game is winnable and never surrender
+GROUP|446|W1342|W2984|Have a plan for the likely rush before standing in a corner at round start
+GROUP|447|W1345|W2986|When contesting mid and enemy contests back, they are worried, rotate to another site and do not stay in mid too long
+GROUP|448|W2987|W1347|Alone against a rush, play cover and jiggle and stay alive as long as possible so teammate can help
+GROUP|450|W1357|W1520|Throw stun or flash only at the moment the team swings
+GROUP|451|C2787|C2317|Omen attack pistol round: buy Classic, light shield, and full utility

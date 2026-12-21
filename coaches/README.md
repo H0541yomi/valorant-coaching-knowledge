@@ -1,6 +1,6 @@
 # Additional VALORANT coach research
 
-See the [ingest contract](INGEST_REPORT.md) for how evidence is handled in the original library. This research set covers 720 uploads on three YouTube Videos tabs. This folder started as ingest only (inventories and captions). Rule extraction has since run for bonkar, Dopai and about half of the CHARLATAN uploads: see each coach's rules.jsonl, the review_status column in coverage.csv, and ../AGENTS.md for status and how to continue. Coverage ledgers marked reviewed or reviewed_no_coaching were read in full; not_reviewed rows still wait.
+See the [ingest contract](INGEST_REPORT.md) for how evidence is handled in the original library. This research set covers 720 uploads on three YouTube Videos tabs. This folder started as ingest only (inventories and captions). Rule extraction has since run for every upload with captions: see each coach's rules.jsonl, the review_status column in coverage.csv, and ../AGENTS.md for status and how to continue. Coverage ledgers marked reviewed or reviewed_no_coaching were read in full; not_reviewed rows still wait.
 
 | Coach | Channel | Videos | Coverage | Follow-up |
 |---|---|---:|---|---|

@@ -1,0 +1,39 @@
+GROUP|S12|C1149|C1596|identical advice: prioritize team play and refrag over map control, do not die alone
+GROUP|S12|C1413|C1464,C1597,C0167,C2198,C2110|all say A site is the default priority and B second on Ascent defense; others add info spots, round-one numbers advantage, A harder to retake
+GROUP|S12|W855|C2743,W2774|take mid control on Ascent attack and play from it rather than holding mains; W2774 adds smoke and recon detail
+GROUP|S12|W1211|W1212,W313|contest Ascent mid only with a gun or utility advantage; W1212 names KAY/O flash support
+GROUP|S12|C2843|C2772|use the middling mid-link smoke to delay the push on Ascent
+GROUP|S12|C1160|C1667,C2747,C2845|Ascent B site: use the boxes as off angle to cover stairs while hidden from speedway
+GROUP|S12|W848|D1434,C2791|place the smoke flush against the wall or doorway edge, not out in the middle
+GROUP|S12|D1435|W072|make sure the smoke is flush before closing the Tree door
+GROUP|S12|C1598|C1599|Chamber shorty drop plus teleport bait setup on Ascent defense
+GROUP|S12|C1020|C0381,C0105,C0183|teleport bait ambush on enemies who go for the Ascent switch, then reset for a numbers advantage
+GROUP|S12|C1397|C0184|Ascent attack priority is A site first and B last, test enemy with five-man A pushes
+GROUP|S12|C2708|C2219,C2784|do not push A main or B main by default on Ascent, use mid, short or market instead
+GROUP|S12|C1159|C2411|play inside the smoke on defense where enemies cannot see you, surprise from within
+GROUP|S12|W1702|W2858,W2609|throw Sova recon high or hard to break so rushers cannot easily clear it
+GROUP|S12|C2251|C2825,C2971,C1525,C1935,C1501|Bind defense: B is the default site, put three players on B
+GROUP|S12|C1546|C1311|do not throw the Bind tower smoke on a normal execute, only post-plant or special setups
+GROUP|S12|C1758|C1538,C3023|Bind attack: choose the site by enemy Sentinels and own Sage; avoid B against Cypher or Killjoy
+GROUP|S12|W1838|C1541,B0278,B0280|Bind B hit: avoid pushing through Hookah, take B long or showers space instead
+GROUP|S12|W1306|W3419,W2807|Bind defense: fight for and take Showers control early using teleporter or a double-up
+GROUP|S12|C2264|C2250,C2127,C2296|Bind Omen defense: throw cubby smoke when you hear the push and play inside it with Classic and Shorty
+GROUP|S12|W273|W1312|call the teleporter cancel promptly and head to A
+GROUP|S12|W119|W1302|Bind Raze bot: one defender breaks the boombot while the other holds
+GROUP|S12|C0332|C0679|Breeze attack: take elbow control first, pathing from the left side
+GROUP|S12|C0342|D1193,D1990,D2063|Breeze defense: play aggressively for elbow control
+GROUP|S12|C1332|C0688|Breeze: rotate fast on first contact
+GROUP|S12|B0197|B0191,B0204|Breeze Sova: throw darts high above walls and enemies for scans and spam
+GROUP|S12|C0757|C0674|Breeze: Omen is a viable solo controller, Viper not mandatory
+GROUP|S12|D1916|W696|use the Viper wall for the retake to isolate fights
+GROUP|S12|C0672|C0337,C0340|Breeze attack: expect early defender aggression and be ready for it
+GROUP|S12|W872|W1164|Breeze attack: Viper wall then team walks up together and pops through
+CONFLICT|S12|C2851,C2412|C2851 says do not use one-way smokes in mid, C2412 gives one-ways in mid link and top mid
+CONFLICT|S12|C2765,C2110|C2765 says both Ascent sites are easy to retake, C2110 says A is much harder to retake than B
+CONFLICT|S12|C0165,C1182,C2708|C0165 and C1182 push or clear through main first, C2708 says do not push A or B main
+CONFLICT|S12|C2786,C2979|C2786 attack B in round one, C2979 do not attack B and go A against Killjoy
+CONFLICT|S12|C1447,W2717|C1447 play Killjoy rather than Cypher on Ascent, W2717 prefer Cypher over Killjoy
+CONFLICT|S12|W2809,W2516|W2809 die fighting for Bind long control, W2516 do not fight for long control and tuck near hookah
+CONFLICT|S12|W1838,D0968|W1838 avoid pushing hookah, D0968 take showers or hookah control
+CONFLICT|S12|B0453,C0692|B0453 says Spectre is bad on Breeze, C0692 lists Spectre among good close weapons
+CONFLICT|S12|C0671,C0670|C0671 focus on A site, C0670 B site first and A second on Breeze attack

@@ -1,0 +1,50 @@
+GROUP|S09|W570|W1934|identical advice: walk up quietly, flash just before peeking, not at round start; W570 adds a faster swing
+GROUP|S09|C1617|C1696|one bullet or short burst from the teleport then leave, no full spray
+GROUP|S09|D1968|D1960|play more aggressively and use teammates' utility; D1968 adds peeking backside and holding with Operator
+GROUP|S09|C1000|C1019|reset the Chamber teleport after use so it is available for gunfights; C1019 adds off angles are fine while teleport is up
+GROUP|S09|C3463|C3547,C3420,C3228|Cypher is weak for solo carrying, best on defense or in a coordinated team
+GROUP|S09|C2904|C2648|master only two agents from the same playstyle or role group
+GROUP|S09|W792|W2924|identical advice: expect Cypher trip and slow down near likely positions
+GROUP|S09|W1400|W1911,C2121,D0128|notice repeated enemy habits and exploit them in later rounds
+GROUP|S09|D0986|D1571|use grenade or breakable utility to destroy enemy setups on the execute; D0986 says save it for the execute
+GROUP|S09|B0271|W661|go help the teammate in the fight with urgency instead of hesitating; B0271 stresses taking risks
+GROUP|S09|W2623|D0054,W876|throw the Fade eye ahead or onto a spot the enemy must aim at while you or a teammate peek
+GROUP|S09|D0450|D0069|Prowler clears close angles and eye or haunt clears deep angles
+GROUP|S09|W2667|D1612|use the recharging Fade utility early for info rather than hoarding it; W2667 adds pistol round exception
+GROUP|S09|C0448|C1067|identical advice: start with Gekko as first initiator
+GROUP|S09|D0909|D0914|use Gekko flash early and often for space and info, pick it up and reuse
+GROUP|S09|C0449|C0866,C1068|Iso is a pick for players with strong aim or mechanics
+GROUP|S09|C1345|C1346|counter Iso ultimate with an aggressive Yoru clone
+GROUP|S09|W2812|W1685,W1213,D1715,D1928,W146|do not prime or waste Jett dash early; save it for a committed fight, entry or survival
+GROUP|S09|D1218|D1203,D1508,D1034,C0411|pop Jett dash before peeking or swinging so it is active for the fight
+GROUP|S09|C2919|C2868,D1340|flick view left and right during the dash to check corners
+GROUP|S09|C3175|C2917,C2985,W2819,D0431,D1718|Jett goes in first and takes space and attention so teammates can follow
+GROUP|S09|C2143|C2788,C2690|Jett job is to take and control space and pressure with her body, not to chase kills
+GROUP|S09|C2918|C2922,C2170|use two smokes: first covers you on approach, second where you dash, dash inside the smoke
+GROUP|S09|D0433|D2036,D0348,D0293,W2316|wait in the smoke or for teammate info or flash before swinging or dashing out
+GROUP|S09|C2094|B0251,C2916,D0391,D0328|jump or glide with Jett knives while peeking because knives stay accurate in the air
+GROUP|S09|C2179|W1243|use updraft to peek or float over walls and smokes for info and kills
+GROUP|S09|C1953|C3144,C2926|Jett, Omen and Raze are the top agents for solo queue; C2926 gives an order
+GROUP|S09|C2694|C2908,C2726,C2666|main one or two mobile solo-carry agents like Jett and Omen
+GROUP|S09|C2905|C3002|play mobile agents Jett, Omen, Raze that take the first fights and go first into site
+GROUP|S09|C1073|C1038|do not play Omen only as support; play him as both carry and support
+GROUP|S09|C2681|C3178|buy heavy shield on Jett; C3178 adds best weapon choices
+GROUP|S09|D1477|W2681|smoke yourself and use a shotgun for close fights as Jett
+GROUP|S09|W1769|W2277,D1088|reposition quickly after a kill or shot with dash and updraft
+GROUP|S09|D1322|W192|stay in the favorable fight instead of dashing away immediately
+GROUP|S09|C2523|D1011|teleport into the Jett smoke on entry so both come out together
+GROUP|S09|D1691|D1692,D0301|spread traps and utility across lanes instead of turtling on one site
+GROUP|S09|W1800|W1899|throw Fade lineups quickly during rotation or entry, do not stand still
+GROUP|S09|W1239|W1155,D0440|let first contact player take the first fight, Jett plays second
+GROUP|S09|C3088|C3063|use Cypher camera as entry fragger and scout; C3063 is the retake case
+CONFLICT|S09|C1963,C0411,D1218,W1685,W2812,W1213|always pre-activate Jett dash versus hold dash until confident of a fight
+CONFLICT|S09|C1069,C1928,C0450,C0867|avoid Jett at low elo versus Jett among best agents to learn
+CONFLICT|S09|C0660,C1934|Iso recommended for ranked improvement versus Iso to be avoided as a main
+CONFLICT|S09|C3181,C2681,C3178|light or no shield versus heavy shield for Jett
+CONFLICT|S09|C3028,C1896|do not buy Judge on attack versus Judge is great even on attack
+CONFLICT|S09|C0837,C1732|no smokes versus buy smokes with Classic and light shield
+CONFLICT|S09|C3175,W2819,W1239,D0440|Jett enters first versus let first contact go first
+CONFLICT|S09|D1339,W1767,C0412|use dash to fight and not escape versus use dash as emergency or reset button
+CONFLICT|S09|D1322,W2277,W1769|stay in the fight when winning versus dash away after the first kill
+CONFLICT|S09|C0851,C1752|every execute should use updraft versus do not updraft because noise gives it away
+CONFLICT|S09|B0131,C1590|play initiators and recon as main versus only as fill until Immortal 3

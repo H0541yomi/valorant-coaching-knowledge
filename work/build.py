@@ -48,6 +48,7 @@ def rank_segments(video_number):
   found.append((start,RANK_WORDS[rank.group(1).lower()]+(' '+rank.group(2) if rank.group(2) else '')))
  return sorted(found)
 RANK_READS={int(key):item for key,item in json.loads(Path('work/ranks.json').read_text()).items()}
+VIDEO_READS=json.loads(Path('work/ranks_video.json').read_text())
 def player_rank(video_number,seconds):
  """Returns (rank, source, confidence, candidate) for the coached player at a video second: description chapters first, then the thumbnail, title and caption-intro reads. Low-confidence reads are kept as a candidate only."""
  segments=rank_segments(video_number)
@@ -57,6 +58,9 @@ def player_rank(video_number,seconds):
   current=[rank for start,rank in segments if start<=seconds]
   if current:return current[-1],'description_chapter','high',None
  read=RANK_READS.get(video_number)
+ if not read or read['rank']=='unknown':
+  graphic=VIDEO_READS.get(v[video_number]['id'])
+  if graphic and graphic['rank']!='unknown':read={'rank':graphic['rank'],'source':'video_graphic','confidence':graphic['confidence']}
  if not read:return 'unknown','unknown',None,None
  rank=read['rank']
  if rank in ('not_applicable','multiple','unknown'):return rank,read['source'],read['confidence'] if rank!='unknown' else None,None

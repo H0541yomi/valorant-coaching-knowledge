@@ -1,0 +1,36 @@
+GROUP|S14|D1583|C1471|Both pick Omen over Viper on Icebox; Charlatan adds a rank cutoff (Immortal 3).
+GROUP|S14|D1811|D1810|Both say be a duelist and take space on site with Raze rather than playing the far angle.
+GROUP|S14|W093|W374|Both favor a repeatable corner plant that can be spammed from Mound.
+GROUP|S14|W092|W375|Both plant where several angles can contest the defuse.
+GROUP|S14|D1784|D1579,C1243|Fight for C (Mound or C long) actively instead of passive hold or repeated retakes; Charlatan also includes A main.
+GROUP|S14|D1374|D1366|Do not swing without utility; with a flash or stun wait for it to pop then dash and swing.
+GROUP|S14|C0247|C2115,C1980|Omen teleport to rubble to unlock extra angles and pressure for the team.
+GROUP|S14|D1778|C0414|Fake A with a default or smoke then take space or split on the other site.
+GROUP|S14|C1640|C1244|Push C site three rounds in a row, then fake or switch.
+GROUP|S14|D1419|D1955|Rotate through Secret rather than Flowers because the angles are better.
+GROUP|S14|C1245|C0312|Pearl is a fast-rotation map so start around mid.
+GROUP|S14|D1648|D1654|Viper wall only has value if teammates fight for the space; otherwise hold it.
+GROUP|S14|W1673|C3475,C3424,C3188|Take mid control first, then decide or split to the sites.
+GROUP|S14|C0566|C0716,C1788,C0723|Five-man push A for about three rounds in a row, then fake or switch.
+GROUP|S14|D0617|C3507|Do not send all five through B; split with some through mid and fewer in B main.
+GROUP|S14|W923|W1616,B0425|Rotate through mid on defense because it is faster.
+GROUP|S14|C0710|C2012,C0283|Play semi-aggressive dead zone peeks in A or B main instead of passive defense.
+GROUP|S14|C3201|C3160,C0712|Change defensive start positions each round based on enemy tendencies.
+GROUP|S14|W2502|C3478,D0866|Break Cypher trips with Raze grenade, boom bot or satchel before committing.
+GROUP|S14|C3602|W2488,C3065|Place the Cypher camera from A rafters or heaven to see attackers early.
+GROUP|S14|D0613|D0614,W2088|Smoke mail first; only smoke ropes when you can stop a swing through it.
+GROUP|S14|D0631|D0287|Do not retake through heaven; use the screens and ramp or spawn side.
+GROUP|S14|W2473|W2494|Walk up and take the gunfight first instead of throwing utility the Viper can orb.
+GROUP|S14|D0454|D0455|Use utility and early duels in mid to pressure and bait enemy utility.
+GROUP|S14|W2697|W1016|Do not stay exposed to the ramps threat; cross wide to the other side and do not flick.
+CONFLICT|S14|C1477,C1492|Classic with light shield for Viper versus do not buy Classic with light shield.
+CONFLICT|S14|D1415,D0486,D1764|Rotate through Art rather than spawn versus rotate through spawn quickly.
+CONFLICT|S14|W1686,C1245|Do not fight for mid versus value mid and connector control.
+CONFLICT|S14|C3086,W2917|Keep players and utility out of mid on defense versus fight for mid with utility.
+CONFLICT|S14|D0625,D0289|Fight mid with the whole team versus give up mid space and play patient.
+CONFLICT|S14|W2557,C0710,C2012|Do not get aggressive on defense versus semi-aggressive dead zone peeks.
+CONFLICT|S14|W1604,D0618,D0619|Plant safe away from heaven versus greed the open or heaven plant.
+CONFLICT|S14|W2473,W2494,D0454|Walk up without utility versus throw utility in mid to pressure.
+CONFLICT|S14|W2483,C1250|Rush and take duels versus no fast executes and take mid control first.
+CONFLICT|S14|D0621,W2498,D1622|Do not place heaven smoke deep versus smoke deeper.
+CONFLICT|S14|C1815,C0705|Play A site first on defense versus start mid or B tower and leave A to retake.

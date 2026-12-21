@@ -1,0 +1,66 @@
+GROUP|113|C0772|C2685|Both say stand on the safe lower edge of an elevated spot so you can drop and reset; C0772 also adds collapsing angles.
+GROUP|114|C0783|C0926|Both say play five-man executes in early Corrode attack rounds and watch enemy response; C0783 adds site priorities and fallback to mid.
+GROUP|116|C2872|C1336,C2938|Stay with and support the spike carrier; C2872 adds a rule about joining the larger group.
+GROUP|116|C2242|C3027|Spike carrier should not go alone, stay with teammates; C2242 adds detail on protection and 3v3.
+GROUP|119|C0881|C2884|Second round defense on Haven play garage and buy Judge with heavy shield; C2884 is Jett-specific and adds weapon mastery note.
+GROUP|122|C3681|C0923|Both teach counter-strafing for the accuracy cue; C0923 notes it is mostly unnecessary and a learning tool.
+CONFLICT|122|C2366,C3681|C2366 says never counter-strafe in Valorant since releasing keys stops you; C3681 says counter-strafe to remove slide. Holds differently depending on player habit and preference.
+GROUP|126|C1117|C0997|Both: Outlaw is the anti-eco or force buy when three or more enemies lack heavy shield; C0997 adds an exception on attack.
+GROUP|127|C1596|C0999|Ascent defense is a fast-rotation map, prioritize team play and refrag over map control; C1596 adds more detail.
+GROUP|128|C1991|C1015,C1178,C1218,C1347,C1653,C1887,C1972,C2025|Always keep the Shorty as secondary; some tie it to the Operator or specific agents, C1887 adds a first-round Raze buy.
+GROUP|129|C1357|C1022|Chamber as secondary sentinel uses the trip as recon on attack; C1357 adds defense choke coverage.
+GROUP|130|C1025|C1062|Do not rely on Chamber teleport above Immortal 3; C1025 suggests Omen instead.
+GROUP|132|C1045|C1272|Raise digital vibrance to about 70 percent for visibility; C1045 adds max refresh rate.
+GROUP|133|C2945|C1051,C1579,C2504,C2730,C3666|Play with and against better players as early as possible; some add coach, duo or scrim details.
+GROUP|135|C1925|C1059,C1586|Prefer movement agents then flash, immobile low priority, recon worst to main; C1925 lists specific agents.
+GROUP|137|C1099|C1713|Drop the empty gun before ultimate and pick up a dead player's gun; C1713 is the Yoru case.
+GROUP|138|C1719|C1543,C2060|Always track ultimate points and pick up orbs; C1543 adds attack-side orb and plant tips, C2060 adds Omen post-plant tactics.
+GROUP|139|C1132|C1578|Assume solo queue teammates are bad until proven otherwise; C1132 adds adapting to them.
+GROUP|140|C3482|C1138|Do not feed toxic teammates, mute them but use their info or bait.
+GROUP|142|C1161|C1441|Icebox defense A default, keep info on mid and kitchen; C1441 adds play B vs eco.
+GROUP|143|C1564|C1486|Support your most aggressive teammate; C1486 frames it as compensating for their mistakes.
+GROUP|145|C2590|C1260,C3494|Put movement abilities on thumb mouse buttons and keep others on easy keys; differ in exact key details.
+GROUP|146|C2595|C1264,C3493|Switch weapons with number keys not mouse wheel or cycling; C1264 adds equip priority settings.
+GROUP|147|C1265|C3110|Bind inspect weapon to an easy reach key to spam while holding angles; C1265 also covers spike equip.
+GROUP|152|C1322|C1659|Do not feel pressured by the round timer in late rounds; plenty of time to act.
+GROUP|153|C1341|C2245|Build consistent play on knowledge and teamplay rather than mechanics alone.
+GROUP|158|C1398|C1449,C1609,C1660|On Ascent attack vs zero or one sentinel push A three rounds then fake A and go B; C1398 and C1449 add two-sentinel split.
+GROUP|161|C1675|C1424,C1491|On Icebox attack push A three rounds then fake A and go B in round four; C1424 adds eco rules, C1675 adds round-one loss branch.
+GROUP|165|C1651|C1506|Retake Bind A from tower with a long-range weapon before dropping in; C1651 specifies Operator and 3v5.
+GROUP|166|C1840|C1602,C1710|In 2v2 or 3v3 stick together and fight on refrag potential; C1710 is defense with Brimstone example.
+GROUP|166|C1868|C1707|With a numbers advantage on defense stop caring about map control and play together on refrag; C1707 adds Cypher example.
+GROUP|166|C1899|C1842|In the post-plant with a numbers advantage play together on refrag potential.
+GROUP|168|C2281|C1533,C2301|Use the ABAB pattern and the rule of fear to predict the enemy site; C1533 adds an 80 percent estimate.
+GROUP|169|C1538|C2307|Bind round one attack: push A with a Sage, otherwise push B; C1538 adds Omen buy.
+GROUP|170|C1545|C2090,C2311|Omen ultimate on Bind B: one-way, smoke elbow, teleport to corner where it sounds like elbow; C1545 adds enemy stats.
+GROUP|171|C1745|C1554|Sunset attack pattern depends on enemy Cipher: no Cipher push B, Cipher push A; C1554 adds the fake in round four.
+GROUP|173|C1590|C2509|Do not main recon agents Sova or Fade before about Immortal.
+GROUP|174|C2111|C1641,C1848|Precision of smokes and utility matters more than speed.
+GROUP|177|C1757|C1783,C1895|Low KAST under about 70 percent means play more with the team and stop dying without value.
+GROUP|179|C2792|C1775,C2809|Second round: buy heavy shield unless you saved a light shield, plus a good gun; C1775 gives Bind weapons, C2809 allows Vandal or Phantom.
+CONFLICT|179|C1976,C2809|When you kept the light shield C1976 says buy no other weapon in round two while C2809 says sometimes buy Vandal or Phantom; depends on whether the gun was also saved and on credits.
+GROUP|179|C2806|C2815|Hold about 3900 credits each round for heavy shield plus rifle; C2806 adds priority order armor then gun then utility.
+GROUP|179|C2814|C3072|Third round is a full buy with heavy shield and rifle unless you saved a weapon; C3072 adds weapon restrictions.
+CONFLICT|179|C3071,C3132|After losing the pistol round C3071 says save and buy abilities while C3132 says force buy with Spectres if everyone has about 2400 credits; depends on team credit level.
+GROUP|180|C1817|C3030|Rotate on Split through CT not vents or mid; C1817 adds the 90 percent figure.
+GROUP|181|C1823|C3068,C3161|Avoid vents on Split defense and use B tower; C1823 gives Chamber exception, C3161 gives full positioning.
+GROUP|182|C1905|C1839|Use a satchel to fake your position while rotating; C1839 is the Lotus 2v3 case.
+GROUP|184|C1942|C2193|In a 2v1 retake stay with your teammate and play refrag; C2193 is the Viper and Breach case.
+GROUP|188|C2024|C2089|Master the Operator regardless of agent; C2089 adds Omen tight angles.
+GROUP|189|C2043|C2216|Track enemy Killjoy ultimate status to predict a B push on Ascent; C2216 adds Sheriff and buy details.
+GROUP|192|C2073|C2549|Omen on Bind A attack: smoke middle and truck, teleport on top of truck into the teleporter to mask sound; C2549 adds waiting for teammate pressure first.
+GROUP|193|C2096|C3025|Make sure the site is clear before planting; C2096 says clear every angle even if teammates did.
+GROUP|194|C2163|C2105|Haven shorty and Classic strategy: juggle in the corner and take the Classic after shotgun shots; C2163 is Jett round one with buy.
+GROUP|195|C2200|C2109|Omen first round Ascent defense: shorty with cubby smoke, then take the Classic; C2200 adds bait teammate and buy.
+GROUP|197|C2227|C2149|Judge clip rank by opponent quality, not only the clip owner.
+GROUP|201|C2341|C2367|Hold common angles by strafing and stop to shoot when they peek because of peeker's advantage; C2367 adds the server explanation.
+GROUP|202|C2342|C2369|identical advice
+GROUP|203|C2390|C2377|Move through smokes sideways so shoulder exits first; C2377 adds fast flicks and silent step.
+GROUP|204|C2383|C2545,C2797|Jump and strafe while Omen teleports instead of standing still.
+GROUP|207|C2407|C2414|Use fake failed higher one-way smoke on Ascent against smart enemies; C2414 is B main.
+GROUP|209|C3051|C3299,C3306|Copy Valorant sensitivity and settings into Aim Lab with the Valorant profile; C3051 adds FOV 103 and input settings.
+GROUP|210|C2420|C2530|Run each aim task twice, slow accurate then fast with 10 to 20 percent accuracy loss, do not chase scores.
+GROUP|211|C2426|C2535|Reflex tasks with an anchor point in the center, flick, kill, return; C2535 adds accuracy target.
+GROUP|213|C2453|C3533|Use a crosshair that fades with firing error to learn when the spray goes random; C2453 adds stop-and-reset use.
+GROUP|214|C2491|C2482|Practice clearing angles with crosshair placement and jiggle peeks in a custom game.
+GROUP|224|C2850|C2677|Do not flank in solo queue, play with teammates and flank only when allies flank; C2850 adds numbers.

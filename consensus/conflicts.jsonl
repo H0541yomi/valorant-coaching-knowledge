@@ -1,0 +1,266 @@
+{"label": 5, "ids": ["B0114", "B0245", "D0087"], "note": "B0114 says buy full shields against Stingers and Spectres, D0087 says buy light shields against a full buy enemy to save money, B0245 says do not upgrade light to full unless maxed; economy and enemy weapon decide."}
+{"label": 5, "ids": ["C1762", "C3582", "C3586"], "note": "C1762 says buy rifle plus heavy shield in round 3 after losing round 2, C3582 and C3586 say save or half buy in round 3 after two losses; depends on how much money you have and what the enemy bought."}
+{"label": 97, "ids": ["C0615", "C1271", "C2607", "C2925"], "note": "C0615 and C1271 say turn on or consider HRTF, C2607 and C2925 say keep HRTF off; HRTF may only help cheap headphones."}
+{"label": 98, "ids": ["C0617", "C1255", "C2494", "C3722"], "note": "DPI advice differs: C0617 says above 1600 with polling up to 8K if PC handles it, C1255 says 800 or higher with polling max 2000, C2494 says 800 or above with 1000 Hz, C3722 says any DPI (400 used)."}
+{"label": 100, "ids": ["C0621", "C1254"], "note": "Two procedures to find sensitivity: C0621 uses three weeks per setting over nine weeks, C1254 uses about a month each; both test 20 percent steps."}
+{"label": 102, "ids": ["C0625", "C0805"], "note": "C0625 says sit as close to the monitor as possible, C0805 says sit far enough to see the whole screen with only eye movement because close costs peripheral vision."}
+{"label": 96, "ids": ["C3732", "C2633", "C3495"], "note": "C3732 says put push to talk on a mouse side button to talk while shooting, C2633 and C3495 say never put it on a mouse button because it hurts aim."}
+{"label": 74, "ids": ["C0317", "C0463"], "note": "Both plan three same-site executes then a fake in round four on Summit but C0317 says push B and C0463 says push A."}
+{"label": 31, "ids": ["C0006", "C1959", "C1985"], "note": "Headshot rate guidance differs: C0006 gives 20 percent overall and 35 percent with rifles, C1959 says above 25 percent with rifles is enough, C1985 says never above 20 overall and 26 to 30 with rifles worked."}
+{"label": 122, "ids": ["C2366", "C3681"], "note": "C2366 says never counter-strafe in Valorant since releasing keys stops you; C3681 says counter-strafe to remove slide. Holds differently depending on player habit and preference."}
+{"label": 179, "ids": ["C1976", "C2809"], "note": "When you kept the light shield C1976 says buy no other weapon in round two while C2809 says sometimes buy Vandal or Phantom; depends on whether the gun was also saved and on credits."}
+{"label": 179, "ids": ["C3071", "C3132"], "note": "After losing the pistol round C3071 says save and buy abilities while C3132 says force buy with Spectres if everyone has about 2400 credits; depends on team credit level."}
+{"label": 240, "ids": ["C2977", "C3022"], "note": "First-round defense: C2977 plays A site, C3022 plays three on B; map or setup unspecified"}
+{"label": 253, "ids": ["C3362", "C3650"], "note": "C3362 says stop and crouch before pistol shots; C3650 says pistols are accurate while moving so run and gun; both patch dependent"}
+{"label": 258, "ids": ["C3419", "C3545"], "note": "Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent"}
+{"label": 275, "ids": ["D0575", "D0157", "D0633"], "note": "D0575 says keep strafing and shoot instead of a dead zone stop; D0157 and D0633 say dead zone tap when caught off guard"}
+{"label": 280, "ids": ["D0233", "D0998"], "note": "D0233 traces the angle with tight crosshair while walking up; D0998 keeps crosshair in the wall when actively peeking; moving expecting a peek vs taking the peek"}
+{"label": 286, "ids": ["D0369", "D0396", "C0326"], "note": "On Summit defense D0369 says do not break the mid door every rotation, D0396 says close the door, C0326 says always destroy the doors"}
+{"label": 286, "ids": ["C0320", "C0321", "C0466", "C0485"], "note": "C0320 and C0321 leave bottom mid open on attack, C0466 and C0485 destroy the switch or break doors with lineups; depends on split call"}
+{"label": 302, "ids": ["D1067", "D0771", "D1851", "C3527", "C3596"], "note": "D1067 and D0771 say lower sensitivity (cap about 40 cm per 360), C3527 says do not go too low for movement agents and fast peeks, C3596 chooses by playstyle"}
+{"label": 305, "ids": ["D1204", "D1991"], "note": "D1204 says pause after pre-aiming before peeking; D1991 says preaim later to cut the pause; depends on whether enemy peeks"}
+{"label": 308, "ids": ["C2658", "C2949", "C3266"], "note": "C2658 says claw grip is best, C2949 and C3266 say grip does not matter, use what is comfortable"}
+{"label": 313, "ids": ["D0841", "D0907"], "note": "D0841 says burst at mid range, D0907 says spray at close to mid and burst or tap only at long range"}
+{"label": 346, "ids": ["D1310", "C2898"], "note": "D1310 warms up with range bots about ten minutes with no deathmatch; C2898 uses one deathmatch only; both are single-coach personal warm-up approaches"}
+{"label": 348, "ids": ["D1313", "D1706"], "note": "D1313 says stop strafing while shooting single bullets; D1706 says keep moving but fire two-bullet bursts instead of single bullets"}
+{"label": 357, "ids": ["C3227", "C0664"], "note": "C3227 says avoid Viper in solo queue everywhere; C0664 allows solo Viper on Breeze and Icebox"}
+{"label": 359, "ids": ["C0600", "C1251", "C3525", "C3727"], "note": "Red and purple disagree: C0600 ranks red second and purple third, C1251 says avoid purple, C3525 allows red or purple, C3727 says purple too dark and red hidden by blood effects"}
+{"label": 361, "ids": ["D1591", "C2612"], "note": "D1591 uses G-Sync and V-Sync on in driver with FPS cap; C2612 says always disable G-Sync or VSync for latency"}
+{"label": 372, "ids": ["W004", "C1453"], "note": "W004 says run through the smoke crossing quickly; C1453 says wait two or three seconds before crossing so enemies waste bullets"}
+{"label": 393, "ids": ["W2047", "C2039"], "note": "W2047 says take fair fights with your gun and use utility to make unfair fights; C2039 says never take fair fights"}
+{"label": 405, "ids": ["W1052", "W1862"], "note": "W1052 says peek with pure left or right strafing and diagonal is slower by 0.7; W1862 and W1329 say diagonal peek is about 50 percent faster"}
+{"label": 436, "ids": ["W2558", "C3534"], "note": "W2558 says no heavy armor on bonus round to keep credits low; C3534 buys Bulldog with heavy armor in second round, C3522 uses light armor"}
+{"label": 425, "ids": ["W1172", "C3257"], "note": "W1172 says do not crouch in midair because it lands later; C3257 says crouch in mid-air to land faster"}
+{"label": 445, "ids": ["W1341", "C2255"], "note": "W1341 says accept not every game is winnable; C2255 says every game is winnable and never surrender"}
+{"label": 452, "ids": ["W1367", "C3183"], "note": "Creative play on eco versus slow calm angle hold; creative suits coordinated team eco, slow hold suits a lone bad-gun player"}
+{"label": 459, "ids": ["W1459", "D1839", "D0235", "C2915"], "note": "Save with cheap buy for round three versus force or full armor buy on round two after pistol loss; force may hold if spike was planted or opponents weak"}
+{"label": 480, "ids": ["C0533", "W1640", "C0830"], "note": "C0533 and W1640 say save the weapon and take exits while C0830 says do not save the weapon and keep killing; differ by how many enemies can be killed safely"}
+{"label": 485, "ids": ["D1218", "W1685", "D1831"], "note": "D1218 says always pop dash before peeking while W1685 and D1831 say do not prime it every time; priming only when fight is expected or at higher ranks"}
+{"label": 488, "ids": ["W3233", "C0550", "W730"], "note": "W3233 says take a decent 50-50 even when up in numbers while C0550 and W730 say avoid 50-50 and stack odds; solo queue with teammate nearby versus coordinated play or Reyna"}
+{"label": 496, "ids": ["C3342", "C3357", "C2823", "C2676"], "note": "Phantom preferred in most fights versus Vandal for light shield or Icebox medium long defense; depends on range and shield"}
+{"label": 499, "ids": ["C0602", "C2600", "C3735", "C1269"], "note": "Cap FPS near refresh rate for drops or weak PCs versus no cap unless overheating versus remove limiter or cap 20 above refresh; depends on PC strength and stability"}
+{"label": 501, "ids": ["C0759", "C1386", "C3001"], "note": "Always heavy shield on anti-eco versus regen shield on defense anti-eco versus Vandal with light shield; depends on attack or defense and budget"}
+{"label": 516, "ids": ["C3730", "C2596", "C3492"], "note": "C3730 binds jump to scroll up while the others say scroll down; personal preference, down avoids accidents while shooting"}
+{"label": 532, "ids": ["W2581", "D1511"], "note": "Use the smoke in the clutch versus save it for the bomb; early smoke to block angles and plan versus keep for defuse or plant cover when smoke covers bomb"}
+{"label": 548, "ids": ["C0358", "D1023"], "note": "C0358 says spend most time mastering dead zoning while D1023 says keep it simple and do not force dead zoning; advanced mechanic versus basic two bullet strafe"}
+{"label": 576, "ids": ["C1256", "C3728"], "note": "C1256 says fixed and centered if map awareness is bad; C3728 and C0603 favor rotating; both stated as personal preference"}
+{"label": 595, "ids": ["W598", "D0803"], "note": "W598 says use normal deathmatch not team deathmatch; D0803 says play deathmatch then team deathmatch for multifrags"}
+{"label": 597, "ids": ["W927", "W3155", "W650", "D1588", "B0380", "D0504"], "note": "W927 W3155 W650 D1588 keep player centered on; B0380 and D0504 turn it off to show the whole map; choose by whether you aim from the mini-map"}
+{"label": 610, "ids": ["W2843", "W2931", "W796"], "note": "W2843 says confirm the first shot tagged before committing; W2931 and W796 say commit on feel without confirmation"}
+{"label": 610, "ids": ["W813", "W2946", "W2012", "C2682", "W1263", "B0250", "D0407"], "note": "W813 W2946 W2012 C2682 say stand still without wiggles when holding; W1263 B0250 D0407 say never stand still and keep moving; wiggle may suit weaker aim and stillness suits Operator holds"}
+{"label": 636, "ids": ["W868", "W1034", "W2378"], "note": "W868 says keep walking forward toward the enemy while reloading; W1034 and W2378 say finish the reload and do not peek"}
+{"label": 637, "ids": ["C1284", "C1300"], "note": "C1284 says buy stun before drone on defense; C1300 says drone is generally stronger though special delivery is slightly more useful on defense"}
+{"label": 665, "ids": ["C3084", "C3300", "D1080", "C3144"], "note": "C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent"}
+{"label": 666, "ids": ["W989", "W2229", "C0804", "C2496"], "note": "Maximum eDPI differs: about 300 for W989 and W2229; 360 for C0804; 640 for C2496"}
+{"label": "S00", "ids": ["C3391", "C0637"], "note": "duelist called easiest carry versus hardest carry role"}
+{"label": "S00", "ids": ["C2524", "D1081", "C3383"], "note": "play the strongest meta agent versus ignore meta and pick by fit"}
+{"label": "S00", "ids": ["W2377", "W2439"], "note": "hold ultimate for info versus just use it"}
+{"label": "S00", "ids": ["W1435", "W637"], "note": "keep hitting same site versus switch after they stack"}
+{"label": "S00", "ids": ["D0385", "W2411", "D0350", "B0098"], "note": "wait for teammates before swinging versus swing instantly off contact"}
+{"label": "S00", "ids": ["W3045", "W1690", "C3623"], "note": "send lurker more often versus keep team together"}
+{"label": "S00", "ids": ["D0009", "D0469", "W980"], "note": "shift walk the whole way versus do not shift walk after smokes"}
+{"label": "S00", "ids": ["C1034", "C3035"], "note": "repeat a failed play versus do not repeat a failed push"}
+{"label": "S00", "ids": ["D1174", "D1877", "D0560", "C3319", "C2493"], "note": "lower sensitivity versus never change it"}
+{"label": "S00", "ids": ["D1174", "C3012"], "note": "lower sensitivity versus raise it for comfortable 180 turns"}
+{"label": "S00", "ids": ["C3052", "C2421", "D1069"], "note": "keep game sensitivity in Aim Lab versus use different sensitivities"}
+{"label": "S00", "ids": ["D1883", "D0973", "C2626", "C1316"], "note": "aim training matters little versus raw aim is crucial"}
+{"label": "S00", "ids": ["C2658", "C3266", "C2949"], "note": "claw grip is best versus grip does not matter"}
+{"label": "S00", "ids": ["C3014", "D1881", "C0803", "C3255"], "note": "speed first versus precision first"}
+{"label": "S00", "ids": ["D1078", "D1886", "D0091", "D1075"], "note": "react without predicting versus lead the target"}
+{"label": "S00", "ids": ["D0511", "C3010", "C2539"], "note": "taps only versus bursts of three"}
+{"label": "S00", "ids": ["D1133", "D1152", "D0105", "D0377"], "note": "speed up pace versus slow rounds down"}
+{"label": "S00", "ids": ["B0310", "C3153"], "note": "ignore the bomb versus play with and protect it"}
+{"label": "S01", "ids": ["C2080", "W1276", "W2736"], "note": "C2080 says dead players should not speak; the others say give comms from the dead state."}
+{"label": "S01", "ids": ["W1192", "W130"], "note": "Clear every angle even when sure it is empty versus knowingly bypass low-probability threats for speed."}
+{"label": "S01", "ids": ["W3372", "W1533", "D1433"], "note": "Crosshair a centimeter from the corner versus further from the corner and wider."}
+{"label": "S01", "ids": ["D0635", "D0813", "C0010", "C2365"], "note": "Keep crosshair out of the wall versus pre-aim with it inside the wall."}
+{"label": "S01", "ids": ["D0998", "D0233", "D0453", "D0668"], "note": "Trace the angle edge versus keep crosshair in the wall or on the gap during the peek."}
+{"label": "S01", "ids": ["W2397", "W2730"], "note": "Hold the far back wall versus aim at the close wall where you heard them."}
+{"label": "S01", "ids": ["W1248", "C0007", "C3565"], "note": "Never aim at the neck versus aim at neck level for certain weapons or ranges."}
+{"label": "S01", "ids": ["C1981", "W681"], "note": "Spray the body instead of headshot one-taps versus peek with intent to hit head only."}
+{"label": "S01", "ids": ["W1232", "C0265", "C0119"], "note": "Track the edge instead of pre-aiming one spot versus gamble on one spot only."}
+{"label": "S01", "ids": ["W3219", "W3233"], "note": "Do not take 50-50 fights versus take a decent 50-50 even when up in numbers."}
+{"label": "S01", "ids": ["B0455", "C0144", "C1322"], "note": "Move instantly without standing thinking versus pause, reassess and take your time in a clutch."}
+{"label": "S01", "ids": ["D0881", "D1054", "D0880"], "note": "Burn time and do not rush versus push tempo and speed up in a clutch."}
+{"label": "S01", "ids": ["W1928", "C3405"], "note": "Do not hold and wait versus wait behind smokes before pushing."}
+{"label": "S01", "ids": ["W1004", "W775"], "note": "Anchor harder and rotate less versus move toward the pressured site instead of anchoring."}
+{"label": "S01", "ids": ["W1499", "W884", "W1527"], "note": "Change the defensive setup often versus rarely deviate from a template or standard setup."}
+{"label": "S01", "ids": ["C1917", "W2744", "B0212", "W1895"], "note": "Micromanage teammates somewhat versus do not micromanage them."}
+{"label": "S01", "ids": ["W1709", "W1977", "W1209"], "note": "Give only the conclusion without explanation versus give the reason with the call."}
+{"label": "S01", "ids": ["W1469", "W1100", "C3497"], "note": "Tone down calls to the important ones versus call every ability, enemy and piece of info."}
+{"label": "S01", "ids": ["C1865", "W1051"], "note": "Hug the wall behind you versus stand back from the wall and do not hug it."}
+{"label": "S02", "ids": ["C2715", "C2883", "D1261", "D1953"], "note": "C2715 and C2883 say do not flank on defense; D1261 and D1953 say flank."}
+{"label": "S02", "ids": ["C0199", "C0087", "B0220", "D1151"], "note": "C0199 and C0087 say hold standard angles; B0220 and D1151 prefer off angles."}
+{"label": "S02", "ids": ["D1001", "D0810", "D1935", "C3370"], "note": "D1001 and D0810 say play aggressively; D1935 and C3370 say stall or play passive."}
+{"label": "S02", "ids": ["C3591", "D0087", "B0245"], "note": "C3591 always buys heavy shield on full buys; D0087 and B0245 prefer light shields."}
+{"label": "S02", "ids": ["D1839", "C3581", "C3582"], "note": "D1839 forces round two with Stinger and light armor; C3581 and C3582 say not to."}
+{"label": "S02", "ids": ["C3286", "C1977", "W1965"], "note": "C3286 says never buy the Stinger; C1977 and W1965 recommend it."}
+{"label": "S02", "ids": ["C3721", "W3304", "W354"], "note": "C3721 uses Phantom on attack and Vandal on defense; W3304 and W354 say the opposite."}
+{"label": "S02", "ids": ["C3281", "C2712"], "note": "C3281 defaults to Phantom; C2712 prefers Vandal."}
+{"label": "S02", "ids": ["C1995", "C1991", "C3653", "C0586"], "note": "C1995 and C1991 keep Shorty always; C3653 and C0586 limit or avoid it."}
+{"label": "S02", "ids": ["W593", "C2848", "C2805", "C2799"], "note": "W593 and C2848 buy Sheriff; C2805 and C2799 avoid it."}
+{"label": "S02", "ids": ["C1467", "C0526"], "note": "C1467 says always use the Outlaw; C0526 says avoid it except on long-range maps."}
+{"label": "S02", "ids": ["C3536", "C3376"], "note": "C3536 buys Guardian on defense; C3376 says do not buy it."}
+{"label": "S02", "ids": ["C2013", "C2049"], "note": "C2013 says play together; C2049 says no need to play together."}
+{"label": "S02", "ids": ["C1650", "C2270"], "note": "C1650 wins with fewest casualties; C2270 says winning the round is only a bonus."}
+{"label": "S02", "ids": ["W907", "C2806", "C2810", "D0965"], "note": "W907 says utility over armor; the others put armor first."}
+{"label": "S02", "ids": ["C2820", "W592"], "note": "C2820 follows the team economy; W592 says do not match the team buy."}
+{"label": "S02", "ids": ["C2132", "D0307"], "note": "C2132 invests fully on the pistol round; D0307 skips the smoke to save money."}
+{"label": "S02", "ids": ["C1785", "C0988"], "note": "C1785 sticks with one rifle; C0988 says master all weapons."}
+{"label": "S02", "ids": ["C2196", "C0967", "C1720"], "note": "C2196 chooses by personal comfort; C0967 and C1720 by map and strategy."}
+{"label": "S02", "ids": ["B0284", "B0282", "B0025"], "note": "B0284 and B0282 stay grouped; B0025 plays one player per area."}
+{"label": "S02", "ids": ["C2735", "D0806"], "note": "C2735 says avoid a middle style; D0806 plays balanced."}
+{"label": "S02", "ids": ["C0296", "W889", "W1270"], "note": "C0296 aims for the body when it kills; W889 and W1270 always aim for the head."}
+{"label": "S02", "ids": ["C3647", "C1530"], "note": "C3647 keeps the crosshair away from the wall; C1530 places it near the wall."}
+{"label": "S02", "ids": ["C2027", "C1338"], "note": "C2027 says never hunt frags; C1338 says hunt kills against saving players."}
+{"label": "S02", "ids": ["W3067", "D1255"], "note": "W3067 takes space only synced with a teammate; D1255 says any forward aggression beats sitting."}
+{"label": "S02", "ids": ["C1509", "C3039"], "note": "C1509 says master the Operator; C3039 says not worth buying on attack."}
+{"label": "S02", "ids": ["D0070", "D0019"], "note": "D0070 avoids the spot enemy attacked last round; D0019 moves to the site they keep attacking."}
+{"label": "S03", "ids": ["C2366", "C3681", "C3418"], "note": "Charlatan says do not counter-strafe in Valorant; others teach counter-strafing by tapping the opposite key."}
+{"label": "S03", "ids": ["B0250", "W1263", "W813", "W2046", "D1521"], "note": "Never stand still holding an angle versus hold still or crouched with no wiggle until first shot."}
+{"label": "S03", "ids": ["W1627", "W1830", "W638"], "note": "Do not crouch spray versus commit to a crouch hold and spray."}
+{"label": "S03", "ids": ["C0038", "W1796", "D0636"], "note": "Precision over speed versus flick or instant spray favoring speed over accuracy."}
+{"label": "S03", "ids": ["C0301", "W891", "W1247"], "note": "Go for body shots versus never body shots and aim only for the head."}
+{"label": "S03", "ids": ["C2378", "D1727", "D1734"], "note": "Avoid jump peeking in most cases versus jump peek to bait or clear off angles."}
+{"label": "S03", "ids": ["W2392", "C3636"], "note": "Always shoot through walls at possible enemies versus do not fire through walls mindlessly."}
+{"label": "S03", "ids": ["W3183", "D0283"], "note": "Do not swing on a reload noise (bait) versus listen for reload sounds to decide when to go wide."}
+{"label": "S03", "ids": ["W1957", "W2032"], "note": "Shift walk with gun out versus do not shift walk, make noise and run."}
+{"label": "S03", "ids": ["W3085", "B0252", "C2831", "D1233"], "note": "Get close to the wall or corner before swinging versus stand back from the wall."}
+{"label": "S03", "ids": ["C1318", "D0195", "W531"], "note": "Take a wider swing versus peek tight and do not swing wide."}
+{"label": "S03", "ids": ["C2359", "D1176", "D0209"], "note": "Hold the angle tight and narrow versus hold wider."}
+{"label": "S03", "ids": ["D1515", "D1112"], "note": "Hold a normal angle instead of a crack angle versus avoid holding common angles and play off angle."}
+{"label": "S03", "ids": ["C1439", "D0828"], "note": "Change position after each kill versus repeek with a jump peek for the second kill."}
+{"label": "S03", "ids": ["D0200", "D0844", "D1706"], "note": "Burst strafing is dead, just spray versus burst in two bullets with micro steps."}
+{"label": "S03", "ids": ["D0841", "D0907"], "note": "Burst at mid range versus spray at close to mid range."}
+{"label": "S03", "ids": ["W2906", "W2140"], "note": "Wide peeker generally has the advantage over off-angle holder versus off-angle advantage beats peeker's advantage."}
+{"label": "S03", "ids": ["W3401", "W3368"], "note": "Use a dedicated daddy peek instead of gambling versus do not daddy peek, jiggle or jump spot first."}
+{"label": "S03", "ids": ["W1257", "W2358", "D1168"], "note": "Peek slowly in tiny steps from far away versus tiny steps are how you die, swing wide."}
+{"label": "S03", "ids": ["W3387", "W1167"], "note": "Hold ADS at head height versus stay unscoped while holding."}
+{"label": "S04", "ids": ["W1254", "W473", "C1855"], "note": "lurk every round vs lurk 3 to 5 rounds vs lurk about 10 percent"}
+{"label": "S04", "ids": ["W583", "W654", "W2454", "W1255", "D0191"], "note": "push after a kill vs pull back and stay hidden after a kill"}
+{"label": "S04", "ids": ["D1686", "B0300", "D1330"], "note": "bursts instead of taps vs tap fire instead of bursting"}
+{"label": "S04", "ids": ["D0791", "B0300"], "note": "do not hold crouch vs crouch and hold"}
+{"label": "S04", "ids": ["D0393", "D1735"], "note": "swing close to the wall vs swinging close to the wall is death"}
+{"label": "S04", "ids": ["W1341", "C1829", "C3386"], "note": "accept some games are not winnable vs never give up"}
+{"label": "S04", "ids": ["W652", "W2613", "W709", "B0294"], "note": "do not worry about being predictable vs be less predictable"}
+{"label": "S04", "ids": ["C1560", "W1710"], "note": "repeat same execute 2 to 3 times vs do not run the same playbook every round"}
+{"label": "S04", "ids": ["D1187", "W2456", "W2043"], "note": "go through the smoke and fight vs do not push into smoke"}
+{"label": "S04", "ids": ["W2107", "W1046", "D2015", "D0985"], "note": "do not dry peek vs take dry fights"}
+{"label": "S04", "ids": ["B0155", "W596"], "note": "follow intuition vs ignore intuition and push"}
+{"label": "S04", "ids": ["W2383", "D1722", "W2975"], "note": "play on autopilot vs do not autopilot"}
+{"label": "S04", "ids": ["C3020", "D1848"], "note": "be a one-man army vs do everything as a group"}
+{"label": "S04", "ids": ["W597", "C0382"], "note": "do not cover the flank vs assume they are flanking behind you"}
+{"label": "S04", "ids": ["C0400", "W1707"], "note": "check every corner vs do not clear low-odds corners"}
+{"label": "S04", "ids": ["W2713", "D1420"], "note": "careful when down numbers vs aggress when down numbers"}
+{"label": "S04", "ids": ["D0843", "C0924"], "note": "stay on one set of settings vs test settings"}
+{"label": "S04", "ids": ["W652", "C3500"], "note": "do not over-respect opponents vs treat every opponent as a pro"}
+{"label": "S05", "ids": ["W3417", "W2404", "D1931"], "note": "Play more games versus play fewer games with a cap."}
+{"label": "S05", "ids": ["C0555", "D1470", "D1737"], "note": "Doing nothing and staying safe can be best versus prefer an aggressive attempt over doing nothing."}
+{"label": "S05", "ids": ["C1944", "C3378"], "note": "Take the draw in overtime versus play the overtime instead of voting for a draw."}
+{"label": "S05", "ids": ["W3059", "C1312", "W1278"], "note": "Stop hunting kills and play the objective versus take every fight yourself instead of playing for post-plant."}
+{"label": "S05", "ids": ["D0501", "W3080", "W2600"], "note": "Glance at the mini-map in the middle of combat versus never glance at it while holding or fighting."}
+{"label": "S05", "ids": ["C2652", "C2653", "W484"], "note": "Crouch mid-spray to cut spread versus do not crouch spray."}
+{"label": "S05", "ids": ["C0359", "W2062"], "note": "Never use W plus A or D versus walk diagonally to un-swing the angle."}
+{"label": "S05", "ids": ["W2145", "W2167"], "note": "Take fights at 50 percent or better versus only 60 to 40 and never 50-50."}
+{"label": "S05", "ids": ["W3092", "W2040"], "note": "Play fast and aggressive versus slow your pace down and wait for them."}
+{"label": "S05", "ids": ["D1621", "C1128", "W2822"], "note": "Focus on your screen not the mini-map versus keep eyes on the mini-map about half the time."}
+{"label": "S06", "ids": ["D1051", "W1943"], "note": "Copy pro positions versus pro angles are often bad in solo queue."}
+{"label": "S06", "ids": ["C2184", "D1055", "W1122", "W2751"], "note": "Plant in the open versus do not plant exposed."}
+{"label": "S06", "ids": ["C0024", "W2061", "C2050", "W1773"], "note": "Passive post-plant versus play aggressively."}
+{"label": "S06", "ids": ["W1773", "W1638"], "note": "Be aggressive post-plant versus do not push up with a numbers advantage."}
+{"label": "S06", "ids": ["B0312", "D0692", "C2647", "C0802"], "note": "Mechanics first versus awareness and knowledge first."}
+{"label": "S06", "ids": ["D0515", "D0929"], "note": "Volume first versus focus matters more than reps."}
+{"label": "S06", "ids": ["C1423", "W2227", "W693"], "note": "At least three games a day versus two a day is fine."}
+{"label": "S06", "ids": ["W622", "C3400"], "note": "Play similar-skill opponents versus stronger opponents."}
+{"label": "S06", "ids": ["W705", "W2587"], "note": "Copy pro lineups exactly versus build your own playbook rather than copying."}
+{"label": "S06", "ids": ["W1507", "W2847"], "note": "Routine before ranked as warm-up versus after games not as warm-up."}
+{"label": "S07", "ids": ["C2596", "C1261", "C3730"], "note": "Jump on mouse wheel down versus wheel up."}
+{"label": "S07", "ids": ["C0605", "C2586"], "note": "Show corpses off versus corpses on."}
+{"label": "S07", "ids": ["C3735", "C1269", "C0602"], "note": "Remove FPS limiter versus cap at 20 above refresh versus cap at refresh rate."}
+{"label": "S07", "ids": ["W989", "C2496"], "note": "eDPI up to about 300 versus 200 to 640 range."}
+{"label": "S07", "ids": ["C3734", "W1941"], "note": "Stay on native resolution versus stretched is fine."}
+{"label": "S07", "ids": ["W2114", "W1825"], "note": "Hold the smoke edge versus avoid center and edges because they are sprayed."}
+{"label": "S07", "ids": ["B0062", "D1409"], "note": "Use a gap smoke versus do not rely on a gap smoke."}
+{"label": "S07", "ids": ["W2008", "W3362"], "note": "Do not rotate on a hunch versus rotate if not seen in five seconds."}
+{"label": "S07", "ids": ["W942", "C2038"], "note": "Ignore the anchor and rotate fast versus anchor the other site."}
+{"label": "S07", "ids": ["C2982", "W1914", "W836"], "note": "Do not flank in solo queue versus flank to pressure."}
+{"label": "S07", "ids": ["W2790", "W1842"], "note": "Take the shorter route versus the safer route even if longer."}
+{"label": "S07", "ids": ["W3273", "C3205"], "note": "Retake by flanking versus do not split the retake."}
+{"label": "S07", "ids": ["W598", "D0693"], "note": "Normal deathmatch only versus team deathmatch allowed."}
+{"label": "S07", "ids": ["C2661", "D1602"], "note": "Treat deathmatch like a real round versus deathmatch is only a warm-up."}
+{"label": "S07", "ids": ["C3276", "W984", "C2974"], "note": "Be the bait while the ally refrags versus be the trader not the bait versus stop baiting teammates."}
+{"label": "S07", "ids": ["W2996", "W1605"], "note": "Do not put the 1 HP player in front versus let the lowest-health players take first contact."}
+{"label": "S07", "ids": ["W2180", "W2926"], "note": "Keep pushing after your kill versus do not swing after the kill until a teammate helps."}
+{"label": "S07", "ids": ["C2014", "C0233"], "note": "Value your own life over teammates versus fine to die in a refrag if teammates get the kill."}
+{"label": "S08", "ids": ["W1570", "D1626"], "note": "W1570 says do not flash out of smoke and dry swing; D1626 says flash before walking out"}
+{"label": "S08", "ids": ["B0049", "W2261", "W2258"], "note": "B0049 uses one-way smoke to isolate entry; W2261 and W2258 say use normal smoke not one-way"}
+{"label": "S08", "ids": ["C0880", "B0072"], "note": "Precision over speed versus throw it quickly imperfectly"}
+{"label": "S08", "ids": ["C0395", "W361", "B0157"], "note": "Use ult even in 2v2 and do not wait versus save ult unless it changes the round"}
+{"label": "S08", "ids": ["W577", "C1572", "W3298"], "note": "Flash behind yourself versus flash in front of you"}
+{"label": "S08", "ids": ["D1080", "C0441", "C0642"], "note": "Prefer Astra in solo queue versus avoid Astra in solo queue until high elo"}
+{"label": "S08", "ids": ["B0444", "D1714"], "note": "Jiggle and make yourself big versus swing instead of jiggling"}
+{"label": "S08", "ids": ["C0742", "C3244"], "note": "VOD review once per week versus at least once per day"}
+{"label": "S08", "ids": ["W3206", "B0152"], "note": "Better to underuse utility versus you almost never use abilities so use more"}
+{"label": "S08", "ids": ["C1434", "W2876"], "note": "Do not pull out ability until ready versus have grenade already pulled out"}
+{"label": "S09", "ids": ["C1963", "C0411", "D1218", "W1685", "W2812", "W1213"], "note": "always pre-activate Jett dash versus hold dash until confident of a fight"}
+{"label": "S09", "ids": ["C1069", "C1928", "C0450", "C0867"], "note": "avoid Jett at low elo versus Jett among best agents to learn"}
+{"label": "S09", "ids": ["C0660", "C1934"], "note": "Iso recommended for ranked improvement versus Iso to be avoided as a main"}
+{"label": "S09", "ids": ["C3181", "C2681", "C3178"], "note": "light or no shield versus heavy shield for Jett"}
+{"label": "S09", "ids": ["C3028", "C1896"], "note": "do not buy Judge on attack versus Judge is great even on attack"}
+{"label": "S09", "ids": ["C0837", "C1732"], "note": "no smokes versus buy smokes with Classic and light shield"}
+{"label": "S09", "ids": ["C3175", "W2819", "W1239", "D0440"], "note": "Jett enters first versus let first contact go first"}
+{"label": "S09", "ids": ["D1339", "W1767", "C0412"], "note": "use dash to fight and not escape versus use dash as emergency or reset button"}
+{"label": "S09", "ids": ["D1322", "W2277", "W1769"], "note": "stay in the fight when winning versus dash away after the first kill"}
+{"label": "S09", "ids": ["C0851", "C1752"], "note": "every execute should use updraft versus do not updraft because noise gives it away"}
+{"label": "S09", "ids": ["B0131", "C1590"], "note": "play initiators and recon as main versus only as fill until Immortal 3"}
+{"label": "S10", "ids": ["C2274", "C2857"], "note": "do not teleport into any smoke versus use safe spots such as inside smokes"}
+{"label": "S10", "ids": ["C2336", "C2994", "C1746"], "note": "save smokes for one-way setups or deficits versus use both smokes to engage"}
+{"label": "S10", "ids": ["W1453", "W2241", "W916"], "note": "use teleport only when worth it versus teleport much more often"}
+{"label": "S10", "ids": ["W2994", "C2363"], "note": "plant in a corner versus plant in an open area with one-way smokes"}
+{"label": "S10", "ids": ["D0198", "D1600"], "note": "aim crosshair into the wall for the flash versus look away from the wall"}
+{"label": "S10", "ids": ["D0073", "D1601"], "note": "hold the flash and use it off timing versus use flashes early"}
+{"label": "S10", "ids": ["D1292", "D0199"], "note": "calmly find first target after flash versus insta flick and spray after flash"}
+{"label": "S10", "ids": ["W1593", "D0640", "D0288"], "note": "keep satchel to escape after a kill versus satchel forward after a kill to take space"}
+{"label": "S11", "ids": ["C1821", "C3101", "B0221"], "note": "C1821 says never destroy enemy Sage wall while controller alive; others say destroy it immediately"}
+{"label": "S11", "ids": ["C1926", "W1282", "D1895", "W528"], "note": "C1926 says avoid Reyna as a teaching agent; others recommend Reyna for learning fights or climbing"}
+{"label": "S11", "ids": ["W620", "W625"], "note": "W620 says Reyna takes first engagement; W625 says stay second in line behind entry duelist"}
+{"label": "S11", "ids": ["W626", "D1309"], "note": "W626 says flash only for yourself or with teammate utility; D1309 says flash for info and teammates, not selfish"}
+{"label": "S11", "ids": ["C0661", "W1368"], "note": "C0661 says learn 10 to 20 lineups per map; W1368 says learn only a few"}
+{"label": "S11", "ids": ["C1080", "C1753", "W2659"], "note": "different recommended lineup counts for Yoru (9 to 10, 6 to 8, 1 to 2)"}
+{"label": "S11", "ids": ["C1284", "C1300"], "note": "Tejo first-round and economy: stun before drone versus drone over stun"}
+{"label": "S11", "ids": ["D1443", "W1639", "C0107"], "note": "D1443 says tight angle never converts; others recommend holding tight angles"}
+{"label": "S11", "ids": ["W1369", "C1416", "W1787"], "note": "W1369 says leave enemy recon dart intact; others say break the dart or drone"}
+{"label": "S11", "ids": ["B0297", "D1917", "W1860"], "note": "B0297 says do not wall early; D1917 and W1860 say throw the wall early or pre-round"}
+{"label": "S11", "ids": ["C0905", "W1618"], "note": "C0905 says always shoot the Yoru clone first; W1618 says do not shoot the clone"}
+{"label": "S11", "ids": ["W3008", "W1511"], "note": "W3008 says commit to one main; W1511 says send players up both mains"}
+{"label": "S12", "ids": ["C2851", "C2412"], "note": "C2851 says do not use one-way smokes in mid, C2412 gives one-ways in mid link and top mid"}
+{"label": "S12", "ids": ["C2765", "C2110"], "note": "C2765 says both Ascent sites are easy to retake, C2110 says A is much harder to retake than B"}
+{"label": "S12", "ids": ["C0165", "C1182", "C2708"], "note": "C0165 and C1182 push or clear through main first, C2708 says do not push A or B main"}
+{"label": "S12", "ids": ["C2786", "C2979"], "note": "C2786 attack B in round one, C2979 do not attack B and go A against Killjoy"}
+{"label": "S12", "ids": ["C1447", "W2717"], "note": "C1447 play Killjoy rather than Cypher on Ascent, W2717 prefer Cypher over Killjoy"}
+{"label": "S12", "ids": ["W2809", "W2516"], "note": "W2809 die fighting for Bind long control, W2516 do not fight for long control and tuck near hookah"}
+{"label": "S12", "ids": ["W1838", "D0968"], "note": "W1838 avoid pushing hookah, D0968 take showers or hookah control"}
+{"label": "S12", "ids": ["B0453", "C0692"], "note": "B0453 says Spectre is bad on Breeze, C0692 lists Spectre among good close weapons"}
+{"label": "S12", "ids": ["C0671", "C0670"], "note": "C0671 focus on A site, C0670 B site first and A second on Breeze attack"}
+{"label": "S13", "ids": ["B0266", "W1505", "D2009"], "note": "Fracture: Bonkar says a five-man hit from one choke is fine; Woohoojin and Dopai say do not group or blob five on one site."}
+{"label": "S13", "ids": ["W1477", "C2464"], "note": "Haven attack: Woohoojin says do not go A as five without control elsewhere; Charlatan says rush all five through one choke to A with no default or split."}
+{"label": "S13", "ids": ["D0248", "C2992"], "note": "Haven attack: Dopai says just go B; Charlatan says avoid attacking B."}
+{"label": "S13", "ids": ["W1479", "W1590", "C2880"], "note": "Haven attack: Woohoojin says play slow and keep map control most rounds; others say go fast or fake and do not play slow."}
+{"label": "S13", "ids": ["C1494", "C1681", "W1327"], "note": "Icebox attack: Charlatan says ignore or avoid mid; Woohoojin says threaten the mid lurk a lot."}
+{"label": "S13", "ids": ["C2668", "W556", "W562"], "note": "Icebox defense: Charlatan says be passive and hold from the site; Woohoojin says be aggressive early and do not fall back."}
+{"label": "S14", "ids": ["C1477", "C1492"], "note": "Classic with light shield for Viper versus do not buy Classic with light shield."}
+{"label": "S14", "ids": ["D1415", "D0486", "D1764"], "note": "Rotate through Art rather than spawn versus rotate through spawn quickly."}
+{"label": "S14", "ids": ["W1686", "C1245"], "note": "Do not fight for mid versus value mid and connector control."}
+{"label": "S14", "ids": ["C3086", "W2917"], "note": "Keep players and utility out of mid on defense versus fight for mid with utility."}
+{"label": "S14", "ids": ["D0625", "D0289"], "note": "Fight mid with the whole team versus give up mid space and play patient."}
+{"label": "S14", "ids": ["W2557", "C0710", "C2012"], "note": "Do not get aggressive on defense versus semi-aggressive dead zone peeks."}
+{"label": "S14", "ids": ["W1604", "D0618", "D0619"], "note": "Plant safe away from heaven versus greed the open or heaven plant."}
+{"label": "S14", "ids": ["W2473", "W2494", "D0454"], "note": "Walk up without utility versus throw utility in mid to pressure."}
+{"label": "S14", "ids": ["W2483", "C1250"], "note": "Rush and take duels versus no fast executes and take mid control first."}
+{"label": "S14", "ids": ["D0621", "W2498", "D1622"], "note": "Do not place heaven smoke deep versus smoke deeper."}
+{"label": "S14", "ids": ["C1815", "C0705"], "note": "Play A site first on defense versus start mid or B tower and leave A to retake."}
+{"label": "S15", "ids": ["C0316", "C0317", "C0462", "C0463", "C0469"], "note": "Summit attack site priority: B first and repeated B pushes versus A as default site and A split."}
+{"label": "S15", "ids": ["C0326", "D0369"], "note": "Summit defense: always destroy the doors versus do not break the door every time you rotate."}
+{"label": "S15", "ids": ["D0379", "C1729", "C1565"], "note": "Sunset defense: fast rotate style is less effective versus Sunset is a fast rotation map and rotate on first contact."}
+{"label": "S15", "ids": ["D0126", "C0352", "C1871"], "note": "Sunset door: do not close the door immediately versus close the mid or market doors at round start when not fighting for mid."}
+{"label": "S15", "ids": ["W1651", "D0653"], "note": "Sunset early defense: dump utility in front of the one way versus do not util dump the early line."}

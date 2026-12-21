@@ -1,0 +1,83 @@
+GROUP|S06|W2222|W997,W2215,C0255|Stand at least as far from the corner as the enemy (angle perception); W2215 and C0255 phrase it as equal distance or further.
+GROUP|S06|C0267|C0773,C1668|Never be exposed to more than one or two visible angles; die repositioning rather than on a bad spot.
+GROUP|S06|C0269|C0772,C2558|Hold the edge of an elevated spot and drop to cover with the knife out; C2558 adds pick the lowest such spot.
+GROUP|S06|C2555|C2559,W2684|Line angles up so enemies come along one crosshair line; W2684 adds walk a line so they peek under the crosshair.
+GROUP|S06|C2342|C3700,C2356,W2092,W2211,W814|Stay away from walls and corners to keep distance; W2211 and W814 add holding deep and over-swinging from distance.
+GROUP|S06|C1513|C1701,D0240,D0243,W494|Do not play solo; stay near teammates and play off their contact; D0243 allows solo fights only with a timing.
+GROUP|S06|D0047|W2567,W2330,C3038,D0852|After the plant or kill, double up with a teammate and play together instead of alone.
+GROUP|S06|W1808|W2751,C2096,C2753,W1122|Do not plant until the site is cleared and safe from peeks; W1122 adds tap and hold the angle or tuck in a corner.
+GROUP|S06|W460|W3174,W2743|Plant from a spot safe from the likeliest enemy line or flank, with close cover; W2743 adds check with recon first.
+GROUP|S06|C2184|D1055,C0159,C1834|Plant in an open or exposed spot so you can play several post-plant angles; C1834 adds play deep behind it.
+GROUP|S06|D0049|D0067|Plant for the area where teammates are already fighting.
+GROUP|S06|W578|D1527,D1511|Smoke the bomb itself rather than the entrance; D1511 adds save the smoke for the bomb in a clutch.
+GROUP|S06|W2414|W3010,D0762,D0763|Use one-way smokes to stall and buy time instead of taking exposed fights.
+GROUP|S06|W468|W2130,W2061,C0024|Play slow and passive post-plant, let the clock run and make the defender come to you.
+GROUP|S06|D1382|D0605,W2714,W2638,B0451,D1272,W1773|Stay active post-plant, take space and fight instead of hiding passively; W1773 says push with high aggression.
+GROUP|S06|C0394|C2327,C0420,D2053,D0608|Match the aggression of your most aggressive teammate and support their push.
+GROUP|S06|C2050|C1335,C1882|Play more aggressively to surprise and isolate enemies instead of a default passive post-plant.
+GROUP|S06|C0113|C1899,C1880,C1799,C0032,C0852|Play a refrag game with a teammate: stay close, same line of sight, peek after their contact.
+GROUP|S06|C2361|C0282,W2861,C3120|Use utility such as molotov and ultimate on the plant to deny the defuse and win by timer.
+GROUP|S06|C1214|C0847,W2965|Do not force 50/50 fights post-plant; make a better setup and let the enemy come.
+GROUP|S06|C1329|W1638,D1936|With a numbers advantage play safe and do not take risky committed peeks.
+GROUP|S06|D1887|W208|Place the crosshair on the angle before exposing, then peek straight out.
+GROUP|S06|W508|W507|Time the peek to when the enemy is distracted, such as a mini-map check.
+GROUP|S06|D0994|W030,W032|Use a full-speed decisive lateral step instead of tiny steps when peeking.
+GROUP|S06|C2832|C2357,W2877|Always have an escape route or cover from the position.
+GROUP|S06|C0770|W1018,W2689|Route through the map so you face one angle or threat at a time.
+GROUP|S06|D1051|C2695|Study how pros position and copy their positions.
+GROUP|S06|W2656|W1848|Face the wall or corner at the end of the plant so the spike drops against it.
+GROUP|S06|C1181|C0899|Do not use abilities that cost timing or are not needed to close the round.
+GROUP|S06|W2339|W2534,W2287,W459|Tune aim drill pace to about 15 percent error; speed up when accuracy is higher and slow down when lower.
+GROUP|S06|W2073|W2301,W254|Break the aim drill into parts (direction, over-flick, then shot) and combine them later.
+GROUP|S06|W2077|W253|Isolate the single bottleneck sub-skill and fix it before recombining.
+GROUP|S06|D0690|W2644,C3055,D1394,C3677|Practice consistently every day on a schedule.
+GROUP|S06|W2844|W3316,D1384|Train mechanics every day with a set routine.
+GROUP|S06|W2443|W2845|Do not chase settings or gear changes; practice consistently instead.
+GROUP|S06|C3664|C2566,C3503,C3322|Do a short warm-up of about 10 to 30 minutes before playing; C3322 adds make it varied.
+GROUP|S06|C3305|W2847|Do the aim training routine after the day's games or before sleep.
+GROUP|S06|C0559|C0973,D0929,W2762,W2781|Focus on one problem or a few themes at a time rather than everything at once.
+GROUP|S06|C0004|C3413,C2964,C2962|Practice clearing angles one at a time in a custom server, including hide and seek.
+GROUP|S06|W1788|D1787,W1789|Copy a pro's exact sequence and speed from VODs.
+GROUP|S06|W3409|D0927,C2998,B0396,D0778|Study pros and strong players regularly to learn tactics and positions.
+GROUP|S06|W2510|W705|Copy high-level lineups and setups instead of inventing your own.
+GROUP|S06|C1030|C1125,W2716,D0691,C2254|Keep a written playbook with plans per map and round type and use it in games.
+GROUP|S06|W1474|W2866|Dry run executes in a custom server at real timings before playing them.
+GROUP|S06|C1148|C2928,D0925|Keep notes or a spreadsheet of games to find problems and track progress.
+GROUP|S06|B0320|B0335,D1711|In ranked over-exaggerate aggression or utility plays, then tune back.
+GROUP|S06|C0806|W1665,C2660,C3571,W2299|Practice with full focus and purpose, not on autopilot.
+GROUP|S06|C0365|D1118|Give each practice session one clear goal with structured drills.
+GROUP|S06|W515|W2071,W1566,W537,W333,W1043,W2072,D1178|Aim and move at the same time as one motion instead of in sequence.
+GROUP|S06|W2075|W2288|Start the movement immediately when the bot spawns.
+GROUP|S06|W2248|W268|Over-flick past the head first, then reduce the excess distance.
+GROUP|S06|C2662|D1142,W2053|Play deathmatch with the sound off to train careful peeking.
+GROUP|S06|C3400|C2781,C3554|Play against stronger players to improve.
+GROUP|S06|W2645|W988,W1180|Play solo queue with real teammates to improve.
+GROUP|S06|C1146|C0970,D0924,W1878,C1727|Play a limited number of focused ranked games per day, about 2 to 5.
+GROUP|S06|W2342|D1163,D1120,D0975|Keep aim training short and spend the rest in deathmatch or in-game fundamentals.
+GROUP|S06|B0312|B0395,D0930,B0445|Fix aim and movement first, not gimmicks or game theory.
+GROUP|S06|C2647|C2382,C0802|Prioritize game knowledge and decisions above raw aim.
+GROUP|S06|C0781|C1580|Mechanics alone are not enough; also improve game knowledge and team play.
+GROUP|S06|C2898|C2665|Use only one or two deathmatches as warm-up before ranked.
+GROUP|S06|W2300|C2401|Record and review your own practice and deathmatch.
+GROUP|S06|D0803|D0819,W2991|Use deathmatch to train crosshair placement and movement.
+GROUP|S06|W2884|W834,C1781|Practice key utility and lineups in a custom game until reliable.
+GROUP|S06|W2121|W133|Recreate the peek or swing in a custom game and repeat until clean.
+GROUP|S06|D1933|W754|Keep moving between bursts and shots even after a miss.
+GROUP|S06|C3349|D0896,C1126|Get a coach, mentor or outside perspective.
+GROUP|S06|W2297|W2076|Reaction drill: move opposite to the bot spawn side with no aiming.
+GROUP|S06|W3258|W2666,W2642|Play deathmatch daily for gunfight movement and one taps.
+GROUP|S06|B0397|B0442|Test several practice methods or routines and keep what works.
+GROUP|S06|C3015|W2078|Push training harder than last time, to the uncomfortable level.
+GROUP|S06|C2930|C2393,B0225|Mix VOD review, custom games and aim training instead of only grinding ranked.
+GROUP|S06|W1206|C3252|Practice in a custom game on the real map.
+GROUP|S06|W894|W2602|Give a new technique time and drilling before coming back for review.
+CONFLICT|S06|D1051,W1943|Copy pro positions versus pro angles are often bad in solo queue.
+CONFLICT|S06|C2184,D1055,W1122,W2751|Plant in the open versus do not plant exposed.
+CONFLICT|S06|C0024,W2061,C2050,W1773|Passive post-plant versus play aggressively.
+CONFLICT|S06|W1773,W1638|Be aggressive post-plant versus do not push up with a numbers advantage.
+CONFLICT|S06|B0312,D0692,C2647,C0802|Mechanics first versus awareness and knowledge first.
+CONFLICT|S06|D0515,D0929|Volume first versus focus matters more than reps.
+CONFLICT|S06|C1423,W2227,W693|At least three games a day versus two a day is fine.
+CONFLICT|S06|W622,C3400|Play similar-skill opponents versus stronger opponents.
+CONFLICT|S06|W705,W2587|Copy pro lineups exactly versus build your own playbook rather than copying.
+CONFLICT|S06|W1507,W2847|Routine before ranked as warm-up versus after games not as warm-up.
