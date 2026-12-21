@@ -13,15 +13,15 @@ All five steps of the user's plan have been run once. Open follow-ups are listed
 | 1. Extract rules from bonkar, Dopai, CHARLATAN (main channel) | Done. 26 + 264 + 406 videos with captions read in full. 462 + 2,067 + 3,736 rules in `coaches/<coach>/rules.jsonl`. Videos with no coaching speech got a `NONE` line (e.g. raw gameplay clips). |
 | 2. Gaps | The 24 uploads without captions are skipped on purpose (user decision). |
 | 3. Merge near-duplicates across all four coaches | Done in two passes. 9,685 rules became 7,604 canonical records in `consensus/rules.jsonl`. 357 records are backed by 2 or more coaches. 266 conflict notes in `consensus/conflicts.jsonl`. |
-| 4. Footage check | Partly done. Only the 1,003 map-specific rules flagged `screen_needed` were checked, each with one low-resolution still. 299 were clarified (`screen_status: clarified`, with `frame_shows`, `vod_check_visual`, `frame_url`). 704 stayed unclear. 1,387 non-map rules flagged `screen_needed` were not checked. |
+| 4. Footage check | Partly done. Only the 1,003 map-specific rules flagged `screen_needed` were checked. Pass 1 used one 320x180 storyboard still each (299 clarified). Pass 2 re-read the 704 unclear ones with sharper 640x360 frames captured from the playing video (336 more clarified; `frame_basis` says which). 368 stayed `unclear_after_review`. 1,387 non-map rules flagged `screen_needed` were not checked. |
 | 5. Rank from on-screen graphics | Done for 613 videos (every new-coach video with rules and no known rank, plus 209 Woohoojin videos). 27 reads were medium or high confidence and were applied (`rank_source: video_graphic`); 96 low-confidence icon-colour reads are kept as `rank_candidate`; 350 videos have no coached player (`not_applicable`). Results: `work/ranks_video.json`. |
 
 Checks done: every reviewer output passed the format validator. Quality was spot-checked on about a dozen rules per coach and on 6 random merged groups (mostly right; one group was loose). No larger random sample has been checked. Merge recall is unknown: pass 1 only compared rules sharing many words, pass 2 relied on reviewers scanning topic-sorted lists.
 
 ### Open follow-ups
 
-- **Footage limits.** Direct video streams now return HTTP 403 without a proof-of-origin token, so the only footage reachable without signing in is YouTube's public storyboard stills (320x180, one about every 5 seconds). A fuller footage review needs another source. Do not extract cookies or log in.
-- 1,387 non-map `screen_needed` rules and the Woohoojin library have no footage check. About 700 reviewed map rules stayed unclear.
+- **Footage limits.** Direct video streams return HTTP 403 without a proof-of-origin token, so yt-dlp/ffmpeg cannot download video. Two sources work without signing in: YouTube's public storyboard stills (320x180, about 1 per 5 s) and frames captured from a real playing page in an automated incognito browser (640x360 canvas grabs, see `coaches/work/browser_frames/`). Do not extract cookies or log in.
+- 1,387 non-map `screen_needed` rules and the Woohoojin library have no footage check. 368 reviewed map rules stayed unclear even with 640x360 frames. The browser capture method (below) can be extended to the non-map rules (about 350 videos).
 - Many CHARLATAN "gameplay with notes" videos show the notes only on screen, not in the captions. Those rules are missing and the notes could be read from stills.
 - Rank reads from small overlay icons are low confidence. Dopai's inventory ranks (rank_subject `unverified`) are often leaderboard placements, not tiers.
 - Agent and role tags exist on `consensus/rules.jsonl` records (same word lists as `work/build.py`) but there are no per-bucket markdown views for the new coaches yet.
@@ -66,3 +66,7 @@ The verdict files for the current run are in `consensus/judged/`. Re-run steps 1
 - Auto-captions garble agent, map and callout names ("Summit" may appear as "summit", "Brim stone", "Vander" for Vandal). Reviewers were told not to guess unclear callouts.
 - Co-coached videos (for example Dopai with another coach) do not label the speaker. Treat those rules with lower confidence.
 - Coach ranks (Radiant and similar) are self-reported. bonkar's NRG head-coach role is independently sourced.
+
+## Browser frame capture (step 4, pass 2)
+
+`coaches/work/browser_frames/receiver.py JOBS.json OUTPUT_DIRECTORY` runs a local receiver on 127.0.0.1:8765 (`JOBS`: `[{"id": video_id, "times": [seconds, ...]}]`). `driver.js` runs inside a YouTube watch page in an automated incognito browser: it waits for playback, skips ads, pauses, seeks to each time, draws the frame to a 640x360 canvas and POSTs it to the receiver, then asks for the next video and navigates to it. Pages enforce Trusted Types, so create a pass-through `default` policy before `eval`ing the fetched driver: `trustedTypes.createPolicy('default',{createScript:s=>s})`. Each evaluate call handles one video and may time out at 15 s; wait and call again. Frames land in OUTPUT_DIRECTORY as `VIDEOID_SECONDS.jpg`. Reviewers then read 2x3 contact sheets of them with the same `rule_id|status|what_frame_shows|improved_vod_check` format; ids clarified this way are listed in `coaches/work/footage_hd_ids.txt`.

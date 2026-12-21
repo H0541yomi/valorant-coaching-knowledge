@@ -37,6 +37,9 @@ def video_rank(video_number, rank_lines):
     return {'player_rank': 'unknown', 'rank_source': 'none', 'rank_subject': 'unknown'}
 
 
+HD_IDS = set(open('coaches/work/footage_hd_ids.txt').read().split()) if Path('coaches/work/footage_hd_ids.txt').exists() else set()
+
+
 def apply_footage(rule):
     """Record the footage review result on a rule: clarified rules get the frame description, the improved visual check and a frame link and no longer need a screen check; reviewed-but-unclear ones are marked so; the rest stay unreviewed."""
     result = FOOTAGE.get(rule['id'])
@@ -49,7 +52,11 @@ def apply_footage(rule):
         rule['frame_shows'] = result[2]
         rule['vod_check_visual'] = result[3]
         rule['frame_url'] = '%s&t=%ds' % (rule['source']['url'].split('&t=')[0], rule['source']['seconds'] + 4)
-        rule['frame_basis'] = 'one 320x180 storyboard still taken 4 seconds after the passage start'
+        if rule['id'] in HD_IDS:
+            rule['frame_url'] = '%s&t=%ds' % (rule['source']['url'].split('&t=')[0], rule['source']['seconds'] + 3)
+            rule['frame_basis'] = 'one or two 640x360 frames captured from the playing video 3 (and 9) seconds after the passage start'
+        else:
+            rule['frame_basis'] = 'one 320x180 storyboard still taken 4 seconds after the passage start'
 
 
 def update_coverage(coach, reviewed_ids, none_ids):
