@@ -1,0 +1,1055 @@
+# Agent: Sage
+
+169 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **C0122** [Agent usage] Do not be afraid to take space with your most aggressive teammates: use the wall to block the enemy vision at the back and tunnel teammates toward the site, then protect them and play a refrag together
+  - When: You play a Sentinel such as Sage
+  - Why: Sentinel support helps aggressive teammates
+  - VOD check: Look for Sage wall used to block enemy vision on execute
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ibdzEGPZGi4&t=725s)
+- **C0151** [Agent usage] Use the wall to block the enemy vision and space during executes, and hit the slow orbs as the enemies go for their execute so you separate enemies into two groups; use a second slow orb to slow their push while you remove a pin and play a refrag with teammates
+  - When: You play Sage on attack in the executes
+  - Why: Separating and slowing the enemies gives your team the numbers
+  - VOD check: Check slow orb timing on enemy pushes
+  - Exception: Sage is goated on this map per the coach; Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=398s)
+- **C0152** [Agent usage] Place the wall and hide behind it as the enemies move in, which also blocks recon abilities, and destroy enemy flashes and recon abilities yourself in solo queue; one or two rounds per half you can pick free kills from this wall outplay
+  - When: You play Sage on defense
+  - Why: Wall gives cover from recon and the surprise outplay
+  - VOD check: Check whether the player destroys enemy utility
+  - Look for on screen: Look for Sage angling her wall preview diagonally from a corner edge to create a hide spot blocking the hallway lane.
+  - Exception: Do not rely on teammates to destroy enemy utility.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=439s)
+- **C0161** [Agent usage] Do not overdo this outplay; use it only two or three times
+  - When: You use the Sage wall to boost yourself on top and take kills
+  - Why: Enemies will learn to prefire or pre-aim you
+  - VOD check: Check how often the same wall boost is repeated
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=790s)
+- **C0495** [Agent usage] Play Sage only with a second sentinel, not as the only sentinel
+  - When: Playing Sage on Summit
+  - Why: You need info on B main, mid, A short and A main and cover flanks
+  - VOD check: Check comp
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2905s)
+- **C0511** [Agent usage] Be tricky with wall setups so that enemies feel pressured and do not know where you are, rather than placing the same mid wall every round
+  - When: Playing Sage in ranked solo queue
+  - Why: Predictable walls are just destroyed and give no value
+  - VOD check: Check whether wall placements vary
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pc9AXMW6zso&t=398s)
+- **C0660** [Agent usage] Avoid Reyna (play Iso instead), Sage (other sentinels offer more) and Skye (better initiators exist) for ranked solo improvement
+  - When: Considering Reyna, Sage and Skye
+  - Why: Reyna is nerfed and depends on kills; Sage is too passive and gives no info; Skye's utility is easy to destroy and gives less value
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): all C tier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=2721s)
+  - ⚠ Coaches disagree: Iso recommended for ranked improvement versus Iso to be avoided as a main
+- **C0864** [Agent usage] Do not main Deadlock or Sage as a solo sentinel in solo queue; use them only in high elo (after Immortal 3) on some maps or as a secondary sentinel paired with another that holds flanks and lurks, for example Chamber, Veto or Vyse
+  - When: Playing Deadlock or Sage as a solo sentinel
+  - Why: They lack solo carry impact, versatility and flank cover
+  - VOD check: Check whether the sentinel on the team can cover the flank
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=706s)
+- **C0889** [Agent usage] Do not engage a Sage with a 1v1 at 100 HP; use a smoke and fake Shrouded Steps, Paranoia or fake ultimate and pressure her; do not let her get to garage to revive an ally; this should be your autopilot reaction
+  - When: Omen 1v1 clutch vs a Sage who can revive
+  - Why: Omen is picked to apply pressure, and a plain duel gives away your advantage
+  - VOD check: Check whether the Omen uses fakes and smokes in clutches
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=1392s)
+- **C1297** [Agent usage] Use guided salvo to destroy any utility including Killjoy ultimate and Cipher setups (not Sage or Deadlock wall), cancel Gecko ultimate and counter Sova ult if you know the location. Against Chamber, put one rocket on the teleport and one on him. Players cannot heal while being bombarded.
+  - When: Salvo against specific abilities.
+  - Why: One projectile destroys most setups.
+  - VOD check: Check counters.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=755s)
+- **C1589** [Agent usage] Do not touch Cipher in low Elo as you develop bad habits; use him as a fill-in from Ascendant 1 to Immortal 2 and a good main in high Elo; Clove is self-sustainable; Brimstone is map reliant (best on Pearl, Fracture, Bind) and works best in a double controller setup; Viper as solo controller only on Breeze and Icebox; Astra not before Immortal 3; Sage only a fill-in; Harbor is the worst.
+  - When: Choosing an immobile agent
+  - Why: Low-value kits teach bad habits or leave you without retakes.
+  - VOD check: Check agent choice for map and Elo.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1265s)
+- **C1927** [Agent usage] Viper is needed on Breeze and Pearl and recommended from Ascendant 1; Brimstone is a necessity on Bind and Fracture and is easy to learn; Sage is needed on Bind and Split but avoid filling her until Immortal 3; Astra has low solo carry potential up to Immortal 3 but is powerful after
+  - When: Controller picks by map
+  - Why: Some maps have strong requirements for specific controllers
+  - VOD check: Check controller picks per map
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=603s)
+- **C1934** [Agent usage] Avoid them as mains when your goal is improvement because they engrave bad mentality and playstyle and teach little; Harbor needs high game knowledge, Iso lacks versatility and forces 50/50 duels, Deadlock was underpowered
+  - When: Agents with poor solo carry or poor lessons (Reyna, Sage, Sova, Harbor, Iso, Deadlock)
+  - Why: They do not build adaptiveness
+  - VOD check: Check whether the agent teaches adaptiveness
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=1160s)
+  - ⚠ Coaches disagree: Iso recommended for ranked improvement versus Iso to be avoided as a main
+- **C2189** [Agent usage] A poor composition for the map is a tell for a lower-rank lobby
+  - When: Rank tell, gold clip on Breeze: the team composition is Jett, Reyna, Harbor and Sage with no suitable agents for the map
+  - Why: Team composition and fit for the map
+  - VOD check: Team picks agents without regard for what the map needs
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=BAVrfOjXJf8&t=88s)
+- **C2508** [Agent usage] Group agents by similar gameplay: recon (Sova, Fade), immobile map control (Brimstone, Sage, Viper, Killjoy, Cipher, Astra), pop flash (Reyna, Yoru, KAY/O, Phoenix) and high mobility (Omen, Chamber, Jett, Raze, Neon)
+  - When: Grouping agents by playstyle (not by role) when picking a main
+  - Why: For example Chamber plays more like Jett than Sage
+  - VOD check: Not visible
+  - Exception: Tier placements are Patch/meta dependent (video date, Act 3 era).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=350s)
+- **C2619** [Agent usage] Make sure Sage is in the team composition on Split.
+  - When: Picking an agent on Split in solo queue
+  - Why: The coach says you cannot play Split without Sage; he names Viper and Sage as crucial on certain maps.
+  - VOD check: Check for Split comps without Sage.
+  - Exception: Patch/meta dependent (video date unknown, circa 2022 to 2023).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=wqu1BRFmQQA&t=736s)
+- **C2902** [Agent usage] Avoid the highly immobile agents (Viper, Astra, Brimstone, Cipher, Killjoy, Sage) until about Immortal or Radiant level; pick a more mobile agent to learn on.
+  - When: Choosing a main agent in solo queue while below Immortal
+  - Why: The coach says these agents do not train reflexes, mechanics or map awareness, and the player depends heavily on allies since there is little they can do alone on attack.
+  - VOD check: Check which agent the player picks and whether they spend attack rounds waiting behind teammates instead of taking fights.
+  - Exception: Patch/meta dependent (video date). Coach states this is for solo queue climbing, not team play.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=120s)
+- **C3075** [Agent usage] Mix passive and aggressive play and switch positions a lot instead of staying anchored to the same site and spot
+  - When: Playing Cypher, Sage or Killjoy in lower ranks
+  - Why: Always playing the same passive position builds a bad passive playstyle and the enemy just attacks the site you are not on
+  - VOD check: Check if the Cypher always sits on the same site and places utility in identical positions every round
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1022s)
+- **C3084** [Agent usage] Avoid Cipher, Viper, Sage and Killjoy in solo queue if you want to climb quickly
+  - When: Choosing agents for solo queue
+  - Why: Coach claims these are the worst solo queue picks and not even top players reach Radiant with Cypher solo
+  - VOD check: Look at agent pick versus impact on the round
+  - Exception: Cypher can work for duo or premade play according to the coach.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1516s)
+  - ⚠ Coaches disagree: C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+- **C3225** [Agent usage] Avoid Sage if you want to carry solo queue; the coach says she is useful on Split because you can defend mid more easily, and on Bind because you can take A site with the wall
+  - When: Playing Sage in ranked solo queue
+  - Why: Sage was nerfed heavily and the coach calls her bad for solo queue except on those maps
+  - VOD check: Look at whether the Sage wall is used for a clear purpose on Split or Bind
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=275s)
+- **C3380** [Agent usage] Prefer Cypher, Sage, Brimstone, Omen, Breach, Sova or Viper over Jett, Raze or Reyna, since duelists add little to team compositions beyond personal firepower.
+  - When: Choosing an agent in a coordinated team environment
+  - Why: Utility agents help the team more in organized play; the coach says Reyna in particular gives little in team play.
+  - VOD check: Check whether the team composition has enough utility and control in a coordinated game.
+  - Exception: Raze gives some extra firepower; coach's opinion in 2020 meta.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cJa2ttFF-0k&t=131s)
+- **C3419** [Agent usage] Judge an agent separately for solo queue and team play: for example Breach, Brimstone and Sage are strong in both, Cypher is strong only with a team that knows how to attack, and Jett or Reyna are weaker in team compositions.
+  - When: Choosing an agent depending on solo queue versus a coordinated five-stack
+  - Why: An agent's value depends on whether teammates coordinate to use it.
+  - VOD check: Check whether the agent fits whether the team is coordinated or solo queue.
+  - Exception: Patch/meta dependent (2020-06-03, patch 1.0 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=n7P6n0pUz6k&t=3s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **C3440** [Agent usage] Fill the gap: pick Sage if nobody has healing and walls, pick Brimstone if the team has no smokes to take a site, even when you prefer to main an entry agent
+  - When: Solo queue pick phase when the team lacks a support agent or lacks enough smokes to enter a site
+  - Why: Coach says Sage is close to mandatory in a team (heal, wall, slows, revive) and smokes let the team deny angles when entering a site
+  - VOD check: Check whether the team lacked a healer or smokes and whether the player filled that role or insta-locked a duelist anyway
+  - Exception: Coach also says to be a little selfish in solo queue and play the agent you know best when the composition is already covered (closed beta 2020 view)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3s)
+- **C3443** [Agent usage] Hold the Sage wall until enemies use abilities or get close to your area instead of placing it as soon as the round starts
+  - When: Sage on defense in lower ranks when the round starts
+  - Why: Coach calls early wall use a mistake because the wall has no value if it is wasted before the push arrives
+  - VOD check: Check the time into the round at which the wall is placed and whether enemies were already committing to the site
+  - Exception: The first round of the half can use the wall to stop an early rush; see the pistol round idea later in the video
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=403s)
+- **C3545** [Agent usage] Pick agents with strong self-reliant abilities (Phoenix, Raze, Brimstone, Sage in the coach's list) for solo queue and agents that depend on coordination (Cypher, Sova, Viper, Breach) for a five stack or tournament play
+  - When: Choosing agents for solo queue versus a coordinated five stack
+  - Why: Team compositions and team play outweigh individual skill in coordinated play, while solo queue needs agents that carry without teammate follow-up
+  - VOD check: Check the agent picked vs the team's coordination level
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=82s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **C3549** [Agent usage] Use the heal, revive, slow and wall in odd positions to protect teammates and deny areas, on both attack and defense
+  - When: Playing Sage
+  - Why: Every ability helps teammates and herself, and coach calls her a must-have in solo queue and in teams
+  - VOD check: Check wall, slow and heal use during rounds
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=559s)
+- **C3613** [Agent usage] Have Sage place a wall to boost Raze to a high angle, then pick enemies from above and use the satchel or rocket after hearing footsteps to catch them off guard.
+  - When: Using a Sage and Raze combo on a map
+  - Why: Enemies never expect a player to appear from above and the combo can be used on many maps.
+  - VOD check: Check whether the team uses a Sage wall boost to take a high angle with Raze.
+  - Exception: Patch/meta dependent (2020 closed beta).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=1472s)
+- **D1534** [Agent usage] Keep the wall for the defuse on pistol rounds. For example wall off the left side or pillar so you can stick the defuse; on Icebox it is almost a guaranteed win if you wall the defuse on A or B.
+  - When: Sage on a pistol round with the bomb planted and a retake
+  - Why: A wall for the defuse blocks the enemy and makes the retake easy.
+  - VOD check: Check where the Sage places the wall on pistol round and whether it is saved for the defuse.
+  - Exception: On gun rounds wall mid instead, since Vandals break the wall quickly. This concept is not super important on other rounds.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=605s)
+- **D1535** [Agent usage] Throw the wall at the slant on a normal standard round, so the enemy cannot walk up and take that fight. If you leave a gap on purpose, both you and the enemy can play behind the wall; with a Judge or similar, that option can be good for corner fights.
+  - When: Sage throws the wall at the round start on defense
+  - Why: The shape of the wall decides who can hold behind it.
+  - VOD check: Check how the Sage places the wall and whether the gap helps.
+  - Look for on screen: Check where the Sage places the wall relative to the stairs or choke and whether any deliberate gap leaves room for both teams to play behind the wall.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=735s)
+- **D1538** [Agent usage] Use the ultimate as soon as you can; two or three mediocre ults are better than one really good one. Call for a play where the body falls to somewhere you can resurrect, for example have a teammate fight top and die so you can res, or call a double B main fight where he fights first, you trade, then res.
+  - When: Sage wants to use Resurrection and get more ultimates over a game
+  - Why: More ult uses give more value than saving for a perfect one.
+  - VOD check: Check ultimate timing and whether the Sage sets up the resurrection.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=901s)
+- **W1994** [Agent usage] Do not carry the spike on Brimstone; give it to the Sage (or the planter who can plant optimally), throw smokes, stim and go first; if the teammate will not communicate you can carry it, but then delay the smokes.
+  - When: Pre-round on attack, a Brimstone player grabs the spike while a Sage or other planter is on the team
+  - Why: If the Brimstone carries the spike he cannot stim and take space, and a shy teammate may not ask for the bomb for fear of verbal abuse; there is no thought in the pre-round about who plants.
+  - VOD check: Check who picks up the spike at the start of the round and whether the planter is the player best placed to plant.
+  - Exception: It is fine if the Sage is bad and refuses to communicate and you accept the trade-off to plant correctly.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=D4LpkYENlL8&t=804s)
+- **W2237** [Agent usage] Ask the Sage or the team to let you plant the bomb after the kill, because the plant and the orb give you the ultimate faster; do not skip free points
+  - When: You are Phoenix and the bomb can be planted
+  - Why: Plant plus orb brings you to four or five and the next round you only need one orb to use the ultimate again
+  - VOD check: Check whether Phoenix plants or gets orbs after a kill
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=666s)
+- **W2266** [Agent usage] Stay up on the wall rather than dropping down, because the same wall position has repeatedly worked even at Radiant
+  - When: A Sage is up on a wall outside an area and the enemy likely already knows she is there
+  - Why: He has seen this pattern many times: the wall player kills the first peeker, the enemy call it out, and the next peeker comes to the predictable angle and also dies
+  - VOD check: Look at whether the wall holder commits to the wall position and kills the first and second peeks
+  - Exception: He says that in a perfect world he would tell the player to get off the wall since the enemy knows, but does not in this situation.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=208s)
+- **W2267** [Agent usage] Focus on solid fundamentals (aim, positioning, trading, awareness) rather than relying on the agent kit, because an easy agent only rewards you for being good at the game itself
+  - When: Playing an easy agent like Sage or Raze at a rank where fundamentals decide rounds
+  - Why: Sage gives little preparation advantage (walls and lineups are already known to everybody), so winning or losing boils down to basics
+  - VOD check: Look at how many of the deaths come from basic mistakes (bad peeks, no trade, no awareness) instead of kit failures
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=248s)
+- **W2466** [Agent usage] Do your job: dash out, take fights and space, and tell your team to play it; do not worry about the flank, as the Chamber or Sage is responsible
+  - When: A Jett is playing solo duelist and worries about a flank or the other roles
+  - Why: If you die to the flank it is your Chamber's or your Sage's problem, not the duelist's job; this is why he tells people to stick to one role
+  - VOD check: Check whether the Jett is entering or holding back to watch the flank
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=225s)
+- **W2662** [Agent usage] Do not rely on a heal continuing while you are being hit; damage interrupts healing, so get out of the fight first
+  - When: Player is healing with Sage or similar while taking damage
+  - Why: The heal is interrupted by damage
+  - VOD check: Look for heals attempted while under fire
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c_3FWi_dYj0&t=200s)
+- **W2755** [Agent usage] Give orb priority to ultimates that are easiest to get value from, for example Phoenix and Raze first, then Sage and Omen, because an ultimate's value depends on how easy it is to use
+  - When: Choosing whose ultimate orb to prioritize on the team
+  - Why: Phoenix ultimate is one of the easiest ultimates to use, Sage ultimate needs a dead teammate in a safe spot, and Omen ultimate has few situations where it is useful
+  - VOD check: Team gives the ultimate orb to an agent whose ultimate is hard to use while the easier one waits
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=p83w9CVhCUU&t=578s)
+- **W3327** [Agent usage] Do not place the wall where it gives cover to the enemy angle
+  - When: Sage places a wall on a retake or defense
+  - Why: The wall almost cost them the round because it gave enemies cover from the Heaven angle
+  - VOD check: Check wall placement relative to enemy angles
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8FgzmwJhUAo&t=1510s)
+
+## Aim training
+
+- **C0811** [Aim training] Place the Sage wall in the middle of the range, peek the spawned bot with one key, let go of the key when the crosshair is on the head, one tap, then press the opposite key to return behind the wall; goal is 50 bots in under 70 seconds
+  - When: Training dead zone timing with a Sage wall and Guardian on 50 bots
+  - Why: It trains firing a fully accurate shot at the right moment in movement before and after you shoot
+  - VOD check: Check whether the player shoots while still strafing instead of stopping first
+  - said by charlatan, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zVoAmdKQayM&t=697s)
+
+## Attack
+
+- **C1123** [Attack] Do not execute A or B site in the first round; push five-man onto tower, take control, then decide next steps from what you see.
+  - When: First round attacking on Split against Sage and Cipher.
+  - Why: Without information about positions, executing is suicide.
+  - VOD check: Check first-round decisions on Split attack.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CwiZZRZ3CNc&t=923s)
+- **C1249** [Attack] Before anything else, destroy one brick in the wall, then regroup elsewhere.
+  - When: Enemy Sage walls mid or A main.
+  - Why: Fast pushes on A and B are painful otherwise.
+  - VOD check: Check wall destruction.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=1312s)
+- **C3133** [Attack] Destroy the wall as soon as you see it, and destroy all four blocks at the same time by shooting each one first and then breaking them together; do not leave three open angles to peek from; tell your Killjoy or team to break it within about five seconds
+  - When: Enemy Sage places a wall at the front of her side on Split
+  - Why: A wall left up gives the Sage a free peek and a cheap 400 credits is wasted if you just break it; expecting a Sage wall peek is common in lower ranks
+  - VOD check: Look at whether the team clears the wall in the first seconds or ignores it and walks into the Sage peek
+  - Look for on screen: Look for a team destroying the wall blocks together in the first seconds and not walking into the Sage peek.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=234s)
+- **C3134** [Attack] You can jump from a spot toward the box in front of the wall, release crouch as your feet touch the box, and get over the wall to surprise the Sage
+  - When: Enemy Sage wall at the start of the round on Split
+  - Why: The movement trick surprises a Sage who expects the wall to block you
+  - VOD check: Look for how the jump is timed; screen needed
+  - Look for on screen: Check the attacker jumping toward the box in front of the wall and the timing of crouch release to get over the wall.
+  - Exception: Needs practice; the coach calls it very easy.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=250s)
+- **C3141** [Attack] Boost with the Raze C4 satchel or Jett updraft on top of the wall and peek the enemies from above after clearing one area first; never place the C4 in the wall so it does not get damaged
+  - When: Taking B with Sage, Jett and Raze while the enemy Sage uses a wall
+  - Why: It is one of the most surprising peeks because the enemy does not expect you from the top of the wall
+  - VOD check: Look at the boost positions
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=632s)
+- **W1198** [Attack] Fake C with the team, send one player to lurk an unexpected angle (an unusual position that nobody plays), and kill the defenders as they rotate to A; the more extreme variant takes Heaven control and uses a Sage wall to reach a surprising angle over the retake path
+  - When: You attack Haven and want to punish defenders who rotate after a fake
+  - Why: Defenders rotating and retaking do not think of the position, so the lurker gets free kills; the crazier the spot the less likely they are to ever look there
+  - VOD check: A player lurks in an uncommon spot on A after the team fakes C and picks off rotating defenders
+  - Exception: These are fun-day style tricks; the old Sage wall glitch that reached one spot no longer works.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7wW05tTLaiE&t=39s)
+- **W2155** [Attack] Go to ropes with a Wall and bunny hop in, kill the defenders there, and then group with Sage; stay tucked in ropes while your team takes the Heaven plant
+  - When: After your team gets the first pick on Split and you have a Shorty
+  - Why: Ropes control makes the team nearly impossible to push; if the defenders go out to defuse you still hold Heaven control by hitting ropes
+  - VOD check: Look for a player who stays out on site instead of going ropes after the pick
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=N42Tc8ipz-E&t=1197s)
+- **W2463** [Attack] Go to B because they will have a hard time denying your plant
+  - When: The enemy team has no controller (no smokes) and a Sage, and your team has no Viper
+  - Why: With no controller and no smokes, the defenders cannot easily stop a plant on B
+  - VOD check: Check the enemy team comp at the start and which site the attackers choose
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=36s)
+- **W2637** [Attack] Break the mid Sage wall
+  - When: Attacking Split in higher ELO when the enemy has Sage
+  - Why: If you do not break it, the enemy has unlimited info on you
+  - VOD check: Look for attack rounds where the Sage mid wall stays up and the enemy gets free info
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VIT7FwQtC_Q&t=2123s)
+- **W2804** [Attack] Read the Sage slow together with a knife that finds nothing in hookah: hookah is empty and defenders are probably stacked long, so do not hit B; send three players showers instead
+  - When: Attacking Bind with a Cipher or KAY/O and the enemy Sage throwing a slow from the B side
+  - Why: A Sage slow plus an empty hookah shows two players are long and you would be hitting strong side with no lane control, which loses the round
+  - VOD check: Attackers hit B into strong side with no control of the lane after the enemy revealed their setup
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=668s)
+- **W2955** [Attack] Break the Sage wall or create a hole in it as an entry path before pushing, and do not throw a flash that only scares them away from a free fight.
+  - When: The enemy Sage wall on Fracture is still alive and you plan to enter or entry fragging
+  - Why: An unbroken wall tells them you cannot come that way, so they push out and chill; a hole forces them to spend resources holding Arcade.
+  - VOD check: Check whether the attackers break the wall before taking space.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=222s)
+- **W2961** [Attack] Slow down and work the map, break the Sage wall, bait rotations, hit the weak side, and mix in more fakes after successful hits; do not explode or rush.
+  - When: You attack with a composition that has no dash, satchel or fast entry fragger
+  - Why: Your comp cannot capitalize on Breach utility to rush.
+  - VOD check: Check the pacing of an attack when the composition lacks entry tools.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=785s)
+- **W870** [Attack] Smoke key spots and insert the Sage first to take away the enemy's info
+  - When: Attacking Haven against a team that has no recon or info utility
+  - Why: The enemy team has no recon, so denying all their info wins the Haven mini game
+  - VOD check: Attack where the team slowly walks in without sending Sage or smokes first when the enemy has no info agents
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mIf6sqEH7uE&t=568s)
+
+## Attack execution
+
+- **C3101** [Attack execution] Destroy the Sage wall immediately
+  - When: Enemy Sage places a wall
+  - Why: Leaving it lets the enemy control the area
+  - VOD check: Check how soon walls are destroyed
+  - said by bonkar, charlatan (agreement 2); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=2974s)
+  - ⚠ Coaches disagree: C1821 says never destroy enemy Sage wall while controller alive; others say destroy it immediately
+- **D0613** [Attack execution] Only smoke rope if a player holds it and you have utility such as a Sage wall, Cypher cage, molly or boom bot to stop the swing through the smoke; otherwise smoke mail first
+  - When: Attackers taking mid control on Split with a smoke on the rope position
+  - Why: A rope smoke lets a defender wide peek or swing out of the smoke and kill you with no gap, and mid then punishes you
+  - VOD check: Check which smoke the attackers used for mid and whether a defender swung through or was held
+  - Look for on screen: Look at the smoke used to take mid: the mail smoke versus the rope smoke, and whether the mid fight is won after it.
+  - Exception: If you start with rope smoke for a fast B split you can do it off round-one-style plays when the rope is held or controlled with utility
+  - said by dopai, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lSxYHTNABuo&t=35s)
+- **C0373** [Attack execution] Teleport on top of the position above the Sage wall or smoke and take kills from this off angle
+  - When: Your push on Haven is stopped by enemy utility
+  - Why: Enemies are unaware of the angle and it gives a numbers advantage so teammates can scale into the site
+  - VOD check: Check for off angles used when delayed
+  - Look for on screen: Look for an attacker holding the Operator at an off angle above an enemy smoke or wall after a push is stopped by smoke or fire; the check is a scoped player on elevated or off position rather than pushing through the utility.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=314s)
+- **C0573** [Attack execution] Consider a soft B split where the Cipher plays alone in the garage and the four others take mid, with the Sage walling the vents and smoke for B tower; with a Jett it should be easy to take a few picks there
+  - When: Split attack after winning a couple of early rounds with a Judge and Sage on the team
+  - Why: Enemies were weak at defending the A choke point and mid was a good option to take with a Judge
+  - VOD check: Check whether mid options are considered when the team has the right utility
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=877s)
+- **C0670** [Attack execution] Priorities: B site first, A site second, mid third; persuade teammates to five-man executes on B and A; with no hard sentinels (only Chamber or Vyse) five-man B three rounds then fake or switch on round four; with one sentinel (Sage, Cipher or Vyse) go A three rounds then change; with two or more sentinels split A with three or four through mid and one or two taking A main
+  - When: First four to six rounds on Breeze attack
+  - Why: This tests strengths and what you do depends on enemy composition
+  - VOD check: Check whether the team plays together and adapts to composition
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=53s)
+  - ⚠ Coaches disagree: C0671 focus on A site, C0670 B site first and A second on Breeze attack
+- **C1401** [Attack execution] Use the 20 second rule: stop making noise for 20 seconds then re-hit the bomb site, or go back to mid, reset utility and fight for mid.
+  - When: Your attack on a site is stalled by enemy Cypher or Sage
+  - Why: Repeated pushes into a stalled site lose rounds.
+  - VOD check: Look for a team that keeps pushing into a stopped execute without a reset.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=755s)
+- **C1516** [Attack execution] Cut the noise for 20 seconds and rehit A, which might make enemies think you rotated. If you defend against a Sage with revive or one orb from revive, expect the enemy to end on the site where bodies lie, so keep the main control and retake the other site.
+  - When: Attack stopped and you are 2 versus 3, with Sage close to the revive
+  - Why: Enemy utility and ultimate status tell you a lot about their next move.
+  - VOD check: Look for reading of the enemy ultimate status.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=rxBHvpX0HRc&t=1153s)
+- **C1758** [Attack execution] Decide the site from team compositions: with a Sage wall push A with a five-man execute; with no Sage on your team, prefer B and use A only as a fake; if the enemy has a Sentinel such as Cypher, Deadlock, Killjoy or Sage, still push A because the Cypher usually plays B in round one
+  - When: Attacking Bind in round one or other rounds, choosing which site to hit
+  - Why: B is the easier site to attack and harder to defend on Bind, and rank solo queue has the lowest retake success on Bind B; planting A without a Sage wall is very hard
+  - VOD check: Check whether the attack site choice fits the teams' agents and that all five commit to one site
+  - Exception: Enemy Sentinel on A can change the pick
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=473s)
+- **C1787** [Attack execution] Abuse mid and B: send one teammate through B main to lurk while four push through mid with the spike; with Omen buy classic, light shield, two smokes and two flash/step utility; smoke the usual spots and push with allies onto the site
+  - When: First round on Split attack when enemies have no Sage
+  - Why: Without a Sage wall, mid and B are weak points for the enemy
+  - VOD check: Check round one choice vs. the enemy composition
+  - Exception: Enemy Sage or two Sentinels changes this
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=436s)
+- **C1789** [Attack execution] Do a five-man push to A tower with two smokes; do not risk teleport into the smoke; take tower control; with two or more kills on tower finish on A, with one or fewer go through W to B
+  - When: Enemies have Sage, Cypher, Deadlock or Killjoy (two or more Sentinels) on Split
+  - Why: Smokes on the tower stop enemies from using the smoke to play around it, and enemies peeking through your smoke give you shoulder info
+  - VOD check: Check kills traded on tower and subsequent site choice
+  - Look for on screen: Look for a five-man push to A tower with two smokes landing on the right-hand tower area, no teleport into the smoke, and count the kills traded on tower before choosing A or the route toward B
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=517s)
+- **C1790** [Attack execution] Avoid pushing B in round one when the enemy has Sage and Breach; if you do, use an aggressive Omen execute (smoke to cover going out, smoke tower, teleport to a position with six different follow-ups) and do not overuse it: two or three times a match, fake it other times
+  - When: Pushing B site on Split in round one
+  - Why: Sage wall and a Breach flashless Aftershock can stomp the push; enemy executes are easier to read the more often you repeat them
+  - VOD check: Check frequency of repeated executes
+  - Exception: Not for use every round
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=630s)
+- **C1888** [Attack execution] Check whether the enemy has Sage; if not you can abuse mid; otherwise usually push five-man A tower
+  - When: Attacking Split in round one with Raze
+  - Why: Without Sage the mid is open
+  - VOD check: Check round-one site choice and enemy composition
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=196s)
+- **C2095** [Attack execution] Abuse mid as much as you can
+  - When: You attack on Split against enemies who do not have Sage or a good mid setup
+  - Why: Mid is weaker without Sage or good setup
+  - VOD check: Attackers ignore mid when the defenders lack mid setups
+  - Exception: Does not apply against Sage or a strong mid setup.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=M-dZx7ogq9w&t=177s)
+- **C2126** [Attack execution] Do not take a 50-50 1v1. Use smoke on that angle to force her push and wait inside the smoke with a shorty for an easy kill. Tell the Sage teammate not to shoot, because enemy Sage can shoot back and kill you by accident. Look for high-percentage gunfights
+  - When: You know an enemy Sage is at elbow on Bind
+  - Why: Taking kills with shorties is 10 times easier than with a Vandal
+  - VOD check: Player takes an equal gunfight instead of waiting in a smoke
+  - Look for on screen: Look for the player waiting inside or beside the purple smoke aimed at elbow (not stepping out to a 50-50), with the Sage teammate told not to fire; check that the enemy Sage has to push into the smoke
+  - Exception: The coach could also have played on refrag with his Sage.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=870s)
+- **C2320** [Attack execution] Choose between splitting the site or pushing B rather than walking all in on A; Pearl is big so enemies can flank and take map control, and A fast push can end in fighting four enemies
+  - When: First round on Pearl when the enemy has a Sage or a composition that can delay you at the choke point
+  - Why: Pearl is a huge map and a fast A push gets flanked
+  - VOD check: Check the site choice in round one and whether it makes sense against Sage
+  - Exception: Option depends on the team composition.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=120s)
+- **C2708** [Attack execution] Do not push A main or B main; take mid or the short area instead
+  - When: First round on attack on Ascent against a team with Viper, Killjoy and Sage
+  - Why: The coach says pushing the main entrances into Viper, Killjoy and Sage utility in round one is a bad idea (his sentence is cut off, the reason is implied)
+  - VOD check: Check whether the team runs into A main or B main on round one against that composition
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AnHDMOUjZ4c&t=70s)
+  - ⚠ Coaches disagree: C0165 and C1182 push or clear through main first, C2708 says do not push A or B main
+- **C2785** [Attack execution] Attack A site in that round.
+  - When: First attack round on Ascent where the enemy has only one sentinel (only Sage, Cipher or Killjoy)
+  - Why: That sentinel most likely plays B; B site is closed and a Killjoy nano swarm in speedway kills your allies unless you do an aggressive execute; A is wider open and easier to take.
+  - VOD check: Check whether the team attacks B into a Killjoy or Cipher with no aggressive plan.
+  - Exception: Probabilities, not certainty.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=160s)
+- **C2786** [Attack execution] Attack B site in the first round.
+  - When: First attack round on Ascent where the enemy has none of Killjoy, Sage or Cipher
+  - Why: Without those sentinels B is the better target.
+  - VOD check: Check first-round target vs enemy agents.
+  - Exception: Probabilities, not certainty.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=200s)
+  - ⚠ Coaches disagree: C2786 attack B in round one, C2979 do not attack B and go A against Killjoy
+- **C2993** [Attack execution] Use the Jett updraft before the round starts to reach an elevated spot, smoke the window area, and glide; with a Sage teammate, get boosted by Sage wall and double updraft to reach the same spot
+  - When: Start of the attack round on Haven with Jett, before the round begins
+  - Why: Surprises enemies who do not expect Jett at that elevated spot
+  - VOD check: Check whether the Jett uses the pre-round updraft spot or Sage boost to gain an early angle
+  - Look for on screen: Look for Jett with hands-out ability pose before the buy phase ends, standing at an elevated or roof-edge position on Haven; then check for a smoke on the window area and a glide afterward, or a Sage wall with Jett double updraft
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bi70mNmQiOk&t=202s)
+- **C3428** [Attack execution] Use Sage wall to boost two or three teammates up so they can check many angles on the site, then smoke and enter.
+  - When: Attacking B on Ascent with Sage on the team
+  - Why: Sage wall boosts let teammates see over many defender angles, which punishes a single defender.
+  - VOD check: Check whether attackers use a Sage wall boost on B before entering.
+  - Exception: If the enemy has no Sage, one defender can usually hold B.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=335s)
+- **C3508** [Attack execution] Put Brimstone in B main to smoke the stairs, B alley and the other needed spots; put Sage in mid and have her wall the ropes to block the fast rotation from A
+  - When: Attacking B on Split with Brimstone and Sage
+  - Why: Three smokes cover the entry for the two in B main while heaven players clear their side; the wall stops the A rotation
+  - VOD check: Look for smoke placement in B main and wall placement near the ropes
+  - Look for on screen: Look for Brimstone smokes landing on B main stairs and B alley and a Sage wall near the ropes in mid, matched against the callouts B Main and Mid on the minimap.
+  - Exception: Brimstone and Sage specifics are from 2020 closed beta; Patch/meta dependent
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=faGL3vgG1OU&t=670s)
+- **C3510** [Attack execution] Take mid, use the Sage wall or smokes to block sight, send only one or two players up the ropes (not four), and put three on A main and ramps
+  - When: Attacking A on Split
+  - Why: Only two ropes means players coming up one at a time die to pops and molotovs
+  - VOD check: Count players using the ropes and check the wall or smoke before the entry
+  - Look for on screen: Look for how many players go up the ropes (one or two) versus gather at A main and ramps; check a Sage wall or smoke is down before the rope entry
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=faGL3vgG1OU&t=823s)
+- **C3713** [Attack execution] Have Sage place walls on the roofs at two spots, one from one step up and another from the second stair on the other side, then Jett uses two upward jumps and snipes with the Operator; from there she sees mid and surprises players on A long and window. The wall is invisible from A long.
+  - When: Sage and Jett boost combo on Haven garage
+  - Why: The boost gives an elevated angle enemies do not expect.
+  - VOD check: Check for Sage wall boost setups at garage and Jett positions.
+  - Look for on screen: Look for a Sage wall placed on the garage roof so the Jett can double-jump up, with the Jett holding an Operator angle to mid and A long.
+  - Exception: Patch/meta dependent (closed beta video, Haven layout and abilities changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=601s)
+
+## Clutch
+
+- **C2232** [Clutch] Wait for the enemies to push you, do not go for kills. Use the ultimate to kill the one at the back site. Slow down and be patient and let the enemies make mistakes and overthink, which gives you at least twice as many clutches won
+  - When: You are in a 1v2 clutch after killing a Sage
+  - Why: Undisciplined players chase kills
+  - VOD check: Clutcher pushes the enemy instead of waiting
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=VvAhr2R1uLo&t=500s)
+
+## Communication
+
+- **C2142** [Communication] Tell your teammate to hide and let you take the first contact with the enemy Jett because you can dash away if you miss, then she peeks for an easy kill. Communicate with teammates well so you do not lose these easy rounds
+  - When: You are in a 2v1 with a Sage who has less than 50 HP with a Classic, and you have Ghost with 100 HP and dash ready
+  - Why: Peeking on a teammate contact converts the 2v1 into an easy trade
+  - VOD check: Teammates peek separately and lose a 2v1
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LxHsVBKTNlM&t=347s)
+- **W2271** [Communication] Mark or ping your setup so your teammates know about the one-way and can fall back to it or fight with it
+  - When: A Sage has a one-way wall or healing setup ready that teammates do not know about
+  - Why: Teammates cannot use a setup they do not know exists; being laser focused on your own setup without telling others wastes it
+  - VOD check: Check whether the player calls or pings the one-way and whether the team fights next to it
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=958s)
+- **W3004** [Communication] Call the enemy agent and position, for example Sage on site, instead of just saying swing.
+  - When: An enemy is fighting a teammate and you give a callout
+  - Why: A bare swing call tells the team nothing about where or who the enemy is.
+  - VOD check: Listen for callouts that name the agent and position.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mJrTY6AwLfM&t=1170s)
+
+## Crosshair placement
+
+- **C0587** [Crosshair placement] Pre-aim and clear the headshot angle over the Sage wall immediately; do not give your back to the angle
+  - When: Re-clearing mid on defense with your own Sage wall placed on mid
+  - Why: An enemy can peek over the wall at head height
+  - VOD check: Look for the player turning their back to an angle covered only by the wall
+  - Look for on screen: When clearing past your own Sage wall, check whether the player pre-aims the headshot level gap right above the top of the wall instead of turning away from it.
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=1958s)
+
+## Decision making
+
+- **C0733** [Decision making] Learn timings and utility of every agent; for example against a Sage expect that she may place a wall and peek on top, so pre-aim top left or top right while teammates destroy the wall; against Cypher expect trips and use movement abilities such as Veil's dash to bomb the back site
+  - When: Improving decision making
+  - Why: Decision making improves with analysis and knowledge of how enemy agents play
+  - VOD check: Check pre-aim against known agent habits
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=702s)
+
+## Defense
+
+- **C1163** [Defense] Abuse the elevation of the bomb site, moving to positions that let you see above enemy and teammate utility. Use the box edge for an off angle on the belt, best with operator or Outlaw. Learn operator and Outlaw for anti-eco and bonus rounds even on Sage, Cipher or Killjoy.
+  - When: Defending A site on Icebox.
+  - Why: Elevation lets you see over utility and the belt off angle kills without being seen.
+  - VOD check: Check high positions and weapon choices.
+  - Look for on screen: Check the A defender holds an Operator or Outlaw from a high position or box edge covering the belt, and sees over enemy and teammate utility.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1183s)
+- **C2669** [Defense] Put three players on A site, one on B and one in mid, ideally Sage with a wall in the tube area watching under the tube and covering mid
+  - When: Setting up a first-round defense on Icebox
+  - Why: Gives each area coverage while keeping the site stacked for the early round
+  - VOD check: Check player spread at round start on defense
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=164s)
+- **C3059** [Defense] Expect a Jett to peek the ramp spot early with a Sage boost, play more passive toward screens and CT against Omen teleports and kill the Omen before his team pushes, and never play vents when Brimstone has his ultimate
+  - When: Defending Split against a Jett with her ultimate, an Omen with a teleport, or a Brimstone with his ultimate
+  - Why: These ultimates punish a standard setup: Omen teleports deep behind CT, Brimstone ultimate kills anyone in vents, and Jett can peek the ramp at round start
+  - VOD check: Check which enemy ultimates are up at round start and whether the player still sits in vents or open mid positions anyway
+  - Exception: Other ultimates like Sage and Phoenix are situational and matter less.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=60s)
+- **W1214** [Defense] Break the Sage wall immediately; your instinct on seeing a wall should be to break it
+  - When: You are retaking a spike and the attackers put a Sage wall to block part of the site
+  - Why: The wall isolates the only retake threat to one lane and lets the attackers focus all their efforts on that lane, which is a major problem because it gives them info and safety
+  - VOD check: A Sage wall stays standing during the retake and teammates keep pushing into one lane
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=507s)
+- **W2916** [Defense] Do not play close to B main on top; play backside and jump spot with your flash out.
+  - When: You play Omen on B defense at close left on top of the double box near B main against Sky, Sage, Neon, Jet and Astra
+  - Why: The Sage wall on the right of B main blocks crossfire from Heaven and lets them Sky flash out of B main; Jet smoking toward the pillar and dashing will clear her left and see you, so teammates swing out and prefire you.
+  - VOD check: Check where the Omen holds B main against this enemy composition and whether the position gets pre-fired.
+  - Exception: It works for him on some rounds but not as well on Omen.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=bF_u_ZFAdtE&t=667s)
+
+## Defense setup
+
+- **C0153** [Defense setup] Narrow the angle as tight as your reaction time allows and one-tap or burst at the first pixel of the enemy; after two kills reposition away; you can place the wall below you and peek above the cover for a second pick
+  - When: You hold A short as Sage on defense
+  - Why: Nobody expects secondary aggression after two kills; with a numbers advantage there is no reason to keep fighting
+  - VOD check: Look for repositioning after a kill and for tight crosshair placement
+  - Look for on screen: Check whether the defender holds ADS tightly flush to the vertical corner edge aimed at the single narrow gap toward the doorway.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=474s)
+- **C1814** [Defense setup] Learn the one-way smoke from every angle fast; use the one-way smoke when teammates are not fighting mid, because it beats a Sage wall use 90 percent of the time versus an Omen smoke at the usual spot
+  - When: Omen on Split defense in every round
+  - Why: It denies the enemy an easy mid push and stops them without exposing you
+  - VOD check: Check whether the player uses the one-way smoke
+  - Look for on screen: On a Split defense VOD, look for Omen standing on the side the coach marked with checks and using the one-way smoke from mid-side spots instead of the usual spot, while the ovals show where mid, nose and tower control are contested.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2142s)
+- **C1821** [Defense setup] Never destroy the enemy Sage wall if the enemy controller is alive; use smoke, paranoia on the back site and kill the stuck enemy in a one versus five fight first
+  - When: Retake or defense when the enemy has not planted or you have a number advantage
+  - Why: Destroying the wall gives enemies chances to isolate you in one-versus-one fights
+  - VOD check: Check wall destruction timing
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2618s)
+  - ⚠ Coaches disagree: C1821 says never destroy enemy Sage wall while controller alive; others say destroy it immediately
+- **C2157** [Defense setup] Take a closer angle, expecting Sage to use her wall, and use smokes and shorty to take an easy kill and surprise them. Keep the shorty as secondary weapon
+  - When: You stopped a push on B site and your teammate lurking Gekko died, so enemies will rotate fast to A
+  - Why: It was an easy read that enemies would rotate fast to A
+  - VOD check: Player rotates passively and gets caught
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1HUYJqLFTh8&t=75s)
+- **C2859** [Defense setup] Place the wall diagonally so it blocks the whole short or B main; avoid straight wall placement; ask Sage for a wall when you have no answer to the push.
+  - When: Sage placing a wall on Ascent
+  - Why: Enemies must break all four blocks to push speedway and you can stand on top; a flat wall is poor.
+  - VOD check: Check wall angle.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=1063s)
+- **C3479** [Defense setup] Play near Heaven, use the Sage wall and slow orbs to slow pushes and place smokes from there
+  - When: Playing Sage or Brimstone defense on Split
+  - Why: Heaven allows easy smokes and helps control the push
+  - VOD check: Check position and use of wall and slows
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3500s)
+- **C3480** [Defense setup] Drop two satchels around the wall to hit the enemies shooting at it
+  - When: Round one on Split defense with a Sage wall and enemies shooting it with pistols
+  - Why: Enemies stand close behind the wall to shoot it so the explosions hit them
+  - VOD check: Look for the satchel damage on enemies shooting the wall
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3581s)
+- **D0359** [Defense setup] Do not stack heavy on that side; let your team break and fight and take space somewhere else, such as walking up mid or B main, for a free kill.
+  - When: Defending against a team that breaks the Sage wall every round
+  - Why: Letting them break the wall causes a rotation and a timing for someone, and you do not fight A main as a defender.
+  - VOD check: Check whether the defenders stack to fight the wall or spread out to take space elsewhere.
+  - Look for on screen: Check whether defenders avoid over-stacking the contested wall zone shown in the minimap ring and instead spread to take space elsewhere.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=2218s)
+- **D0643** [Defense setup] Call for Sage wall and a mid smoke so the attackers must slow down and use utility; goal is to delay mid completely
+  - When: Defending Split with a Sage playing mid and no enemy Skye
+  - Why: Forcing the attackers to spend utility slows their take of mid
+  - VOD check: Check whether the team used wall and smoke to delay mid
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=227s)
+- **D1688** [Defense setup] Use the enemy comp to predict their routes: a comp without movement agents such as Raze or Jett rarely goes heavy B main and is much more likely to take other, more direct routes; the wall-out B main style fits Sage comps and the double Satchel Jet dash style fits movement comps.
+  - When: Reading what the attacking comp will do on defense, for example an enemy comp with no movement abilities
+  - Why: Without movement abilities they have no way to run out B safely, so playing heavy for B main wastes resources.
+  - VOD check: Check the enemy agents in the scoreboard and whether the player's defensive setup matches the likely routes of that comp.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=5s)
+- **D1849** [Defense setup] Stop the early take by establishing strong control of the main entrance with slowing utility, for example Viper and Sage together using slow and molly, rather than conceding the area.
+  - When: Defenders keep losing the same site early in the half
+  - Why: Defense is harder than attack, so early utility that slows the enemy take buys time and info.
+  - VOD check: Check whether defenders concede the main entrance without using slow or molly utility.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8Maxc5y4mnU&t=653s)
+- **D2045** [Defense setup] Almost always play Sage on a side toward A to delay with double slow and wall off the main; do not stay in mid as a body patrolling; make your Viper or KO cover mid and play toward anchor.
+  - When: Sage plays mid for info on defense
+  - Why: Playing mid for info gives no value apart from the fast-forward aggressive wall.
+  - VOD check: Look at where Sage is positioned each round.
+  - Exception: If you play mid you should slow and wall right away (the aggressive wall).
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=324s)
+
+## Economy and weapons
+
+- **C0762** [Economy and weapons] Choose the pistol based on the agent: Jett and Velocity-style kits that only need one smoke can buy Bandit plus smoke; Sage should keep money for her wall; Chamber should not buy it because of his Headhunter and combos; Omen cannot afford it with his smoke
+  - When: Deciding on the first round buy on attack or defense
+  - Why: Buy decisions depend on how much utility the agent needs in the first round, and the wall or smoke often matters more than the pistol
+  - VOD check: Check whether the first round buy fits the agent kit and utility needs
+  - Exception: Patch/meta dependent (Bandit weapon release, early 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AgR9y4iW7pM&t=391s)
+- **C1118** [Economy and weapons] Use the operator as a strong pick, especially with agents like Sage or Cipher, to punish bad utility usage, pathing, and positioning and to get free kills when aim is inconsistent that day.
+  - When: Playing in ranks below Immortal.
+  - Why: Players below Immortal position and use utility badly.
+  - VOD check: Check whether the player uses operator when aim is off.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CwiZZRZ3CNc&t=660s)
+- **C3361** [Economy and weapons] Prefer Shorty as the first weapon, Ghost as second choice and Classic as third; if on Sage, buy armor, Classic and abilities.
+  - When: First round pistol buy
+  - Why: These are the pistol choices the coach considers strongest for the opening round, with Sage armor plus ability value being better than a pricier pistol.
+  - VOD check: Check what pistol and armor the player buys in the first round and whether it matches the agent.
+  - Exception: Patch/meta dependent (2020-07-24, patch 1.04 Classic changes).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=K0b-ZMuewoE&t=400s)
+- **C3720** [Economy and weapons] Choose Vandal if you hold long corridors or mid, play behind the team (for example Sova or Sage) and take mid to long range fights; it suits players good at aim and single taps. Choose Phantom if you are an entry fragger or camp near sites and fight close range in front of the team (for example Jett, Phoenix, Raze); it suits players good at spray control.
+  - When: Player picks the rifle for the role
+  - Why: Vandal gives one-shot headshots at any distance; Phantom gives better close-range time to kill and magazine.
+  - VOD check: Check whether the rifle matches the agent role and typical fight distance on the map in the VOD.
+  - Exception: Patch/meta dependent (closed beta video).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=m9rGUkt0F34&t=443s)
+- **D1528** [Economy and weapons] Buy light armor every round until you have about 5K saved, even on rounds where you could afford full utility and a gun and still keep 3000. If you are missing utility, trade your armor for utility. This applies to every agent, even more for Sage because the slows are so big.
+  - When: Player has enough money for a gun, full utility and heavy armor, but is below about 5000 credits banked
+  - Why: The 600 credits saved per round builds up over time, and light armor versus heavy armor only changes about a handful of deaths over 100 games. The coach copied this from Fnatic.
+  - VOD check: Check each buy round: armor type, money left and whether the player bought utility. Look for rounds where heavy armor was bought while utility was left unbought.
+  - Exception: Full armor can be good on maps where you die while planting, such as Icebox or Pearl B site, where the extra 25 health can keep you alive with utility. On defense light armor is more fine because Vandal is more common on attack. Dopai notes he does not know if it converts in your rank games.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=1s)
+- **D1530** [Economy and weapons] Buy the slows rather than the extra armor or the wall if it is one or the other. The double slow is the best part of the Sage kit.
+  - When: Sage player must choose between slows and armor or the wall when short on credits
+  - Why: The Sage slows are more valuable than the wall in his own Sage games.
+  - VOD check: Check what Sage buys in low credit rounds.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=120s)
+
+## Gunfight technique
+
+- **B0138** [Gunfight technique] Keep moving as much as possible while the enemy shoots, because a moving target is hard to hit; do not stand still unless you know you will kill them.
+  - When: Taking a fight against an enemy Sage who stands still while shooting
+  - Why: Moving made you a hard target and standing still is the way to get hit.
+  - VOD check: Look at the player's movement while taking fire.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=RNbf9yZGPyQ&t=341s)
+- **C2473** [Gunfight technique] Commit to the gunfight, control the spray toward the enemy and do not start moving as soon as you shoot
+  - When: You have a kill advantage and a low HP enemy is in front of you (a Sage with 10 HP)
+  - Why: Confidence is important and reading the numbers shows the enemy is nearly dead
+  - VOD check: Check whether the player stops committing in a winning fight
+  - Exception: Do not commit if you are not jiggle peeking correctly.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=995s)
+- **W1218** [Gunfight technique] Commit hard to the fight and take it; he says duels like this are about 60/40 in your favor, and Dash away only if a second person joins
+  - When: You are in a one versus one with the knife out, dash available and a high ground advantage against a Sage with no good cover
+  - Why: Radiant Jett players fight to the death for these duels, knives add about five percent odds, you have slight high ground and the Sage has no cover
+  - VOD check: Jett avoids a duel against a single Sage while having Dash ready and a good position
+  - Exception: He says avoid them only when they are clearly unfavorable.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=1247s)
+
+## Information
+
+- **C2960** [Information] Check the corners and the side where the enemy is likely to be instead of walking or waiting without clearing anything
+  - When: A teammate (Sage in this clip) walks or waits near a smoke with an enemy likely hiding beside or behind it
+  - Why: The coach says it was obvious the enemy was there and she checked nothing, including the left side
+  - VOD check: Check whether the player clears likely hiding spots next to or behind smokes before moving
+  - Look for on screen: Check whether the player clears the corners beside the doorway and smoke rather than standing still facing the smoke.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=iacixBvujUc&t=575s)
+- **W1039** [Information] Play a pixel angle or stay tucked to collect the info rather than commit to a fight, and have teammates ready to help
+  - When: You want info on the enemy but they have a Sage with a resurrection and you are alone
+  - Why: Pixel angles are really good for info, and you can keep fighting if flashed while staying aggressive in solo queue
+  - VOD check: Player who gets killed in a wide hold when he only wanted the info
+  - Exception: It is only valid when playing for info and not the kill.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=iluPU_NVrv8&t=12844s)
+
+## Mindset
+
+- **B0258** [Mindset] Do not spectate your teammates: keep running left or take the smoke, be snappy and go with the entry; be active instead of watching the Sage and Chamber do the entry.
+  - When: Teammates are planting and the player stands still in a corner after taking some space
+  - Why: You are not playing the game anymore when you only spectate.
+  - VOD check: Count how much time the player stands in a corner while teammates take space.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FZESsnkwUyw&t=573s)
+- **C1901** [Mindset] Adapt: for example change how you use the Boom Bot when a Sage wall looks suspicious; try new things; use the ultimate to protect the spike planter and prevent peeks behind an Astra wall; pay attention when your signature ability recharges because that piece can win the round
+  - When: Reusing an execute that you used last round
+  - Why: Being predictable gets punished
+  - VOD check: Check whether the player varies executes
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=1003s)
+- **C1903** [Mindset] Prepare crosshair placement for the known repeat; and remember you must also be unpredictable and tweak your own repeated plays
+  - When: Enemy repeats a setup, for example Sage wall on mid and a jump spot
+  - Why: Repeated patterns are predictable on both sides
+  - VOD check: Check whether the player reads and uses enemy patterns
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=1130s)
+- **C2339** [Mindset] Shift the gameplay: add aggression, communicate (tell Sage to take B main control with a slow orb, flash, and push B long), aggression only when it makes sense (on eco or half buy rounds without good economy, play long range with a Sheriff)
+  - When: Default play has not worked for many rounds in a row
+  - Why: Enemies may not know how to react to aggression
+  - VOD check: Check whether the team switches after several failing rounds
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=765s)
+- **C3057** [Mindset] Treat climbing as the goal so you play with and against better players, and pick agents and plays that help you climb fast
+  - When: Player picks a passive, low-impact agent (Cypher, Killjoy, Sage) and stays at the same rank for many games
+  - Why: Playing against the same level of opponents forever means you never learn anything new or progress
+  - VOD check: Check whether the player is making low-impact passive picks and playing the same way every game with no growth
+  - Exception: Cypher, Killjoy and Sage are said to hold players back below Immortal when they build a passive playstyle
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1s)
+- **W1286** [Mindset] Count a round as a win if you slowly aimed for the head, took your time and moved between your shots, even if you died without kills; count it as a loss if you rushed shots like against the Sage
+  - When: You want to know how to judge whether a round went well
+  - Why: You can only improve how you fight by judging the process; kills will follow
+  - VOD check: Player spams shots without moving or aiming at the head
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=3872s)
+- **W1924** [Mindset] Treat it as a mental wall in every round: do not plan to back up, go for the fight at full speed and use ad peaks, and call teammates to help.
+  - When: The team has walled or boxed you in (for example a Sage wall) and you must fight several enemies with no retreat
+  - Why: Acting as if retreating is impossible forces the aggression that wins fights against weaker players.
+  - VOD check: Look for a player backing up or hiding when there is no real threat instead of committing to the fight.
+  - Exception: He notes he is not following a script blindly; he had planned to fall back in his own clip.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=s9CAD6UXU0A&t=160s)
+
+## Mini-map
+
+- **C0595** [Mini-map] Take a quick peek at the mini-map every time, taking brief cover if possible, even when an enemy might peek you; then decide, e.g. drop down, kill the enemy behind the box together with the Sage and then the others
+  - When: Someone dies or someone gets a frag
+  - Why: Knowing where enemies are decides the right fight
+  - VOD check: Look for mini-map checks after every kill
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=2485s)
+- **C0887** [Mini-map] Pay attention to where teammates are; if C long is open, focus on jump spotting C long from the site and fall back to play with a teammate such as Sage
+  - When: Teammates leave a position and the choke point on the other side is open
+  - Why: Failing to track teammates leaves a flank open
+  - VOD check: Check whether the player notices when a teammate leaves a position
+  - Look for on screen: Check the minimap when teammates leave C Long or adjacent sites to see whether the Garage player shifts attention to jump spot C Long or falls back toward a teammate.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=1299s)
+- **W1319** [Mini-map] Look at the minimap the moment there is no danger to you, and kill or at least damage or wallbang the enemy you can see, for example the Sage
+  - When: You play a refrag role such as Brimstone behind the first entry
+  - Why: Refrag has to check the minimap; on a Reyna you are almost always first in line so this skill is not needed, but on a role like Brimstone it matters a lot
+  - VOD check: Player stands still without checking the minimap and without damaging visible enemies when there is no danger
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=6767s)
+- **W1397** [Mini-map] Check which enemy agents are one point from their ultimate; if a one-off Sage trades with you, press the advantage and push in, since she will have the ultimate and the kill is wasted if you leave
+  - When: Before and during a round when you look at the enemy ultimate points on the scoreboard
+  - Why: Ultimate economy changes what the enemy can do next round and a kill is not worth much if the enemy gets the ultimate
+  - VOD check: Check whether the player checks the scoreboard in the pre-round and reacts to enemy ultimate states
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=847s)
+
+## Movement
+
+- **C3691** [Movement] Bunny hop through it: bind jump to scroll wheel and jump again just before landing, repeatedly.
+  - When: Player walks through slowing or damaging utility like Sage slow orb or Phoenix molotov
+  - Why: Hopping keeps friction from slowing the player, speeds up passing through terrain and abilities, and takes much less damage from Phoenix fire; a Sage slow orb is crossed in two or three hops.
+  - VOD check: Check whether the player walks through slow orbs or fire instead of hopping.
+  - Exception: Bunny hopping only gives a slight speed boost that fades quickly, so it is not a major speed tool.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1ZcaoJPM2AM&t=679s)
+
+## Operator
+
+- **C0125** [Operator] After a kill, use the wall to block the enemy execute; if enemies do not come out, take an additional pick, heal, and repick before the enemies commit to an execute or fall back
+  - When: You hold an early aim angle with the Operator as Sage
+  - Why: Both the Operator and Sage slows or wall deal with the enemy
+  - VOD check: Look for repeat picks on an early angle
+  - Look for on screen: Check whether Sage places the wall across the corridor opening after taking an early pick or blocking the execute.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ibdzEGPZGi4&t=810s)
+
+## Positioning
+
+- **C2346** [Positioning] Play off angles as often as possible, especially below Immortal where enemies have poor crosshair placement and when fewer enemies are alive (lower chance of being traded), and especially on Jett, Reyna, Chamber or movement agents (Omen, Raze, Yoru, Neon); other controllers and Sentinels can create off angles with abilities (Viper wall, Sage wall)
+  - When: Deciding how often to play off angles
+  - Why: Lower ranks have poor crosshair placement and fewer enemies means fewer trades
+  - VOD check: Check for agent-appropriate off angles
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=600s)
+- **W2332** [Positioning] Choose an angle that is higher or less expected (for example an Omen teleport onto the box next to you) so the enemy peeks into you late, and hold the area (for example Heaven) from a position they do not look at
+  - When: Playing an off angle with a Sage wall that gives the angle height but is a normal and expected Sage wall position
+  - Why: A normal Sage wall position can be found on a whim in ranked and the enemy peeks directly next to you; a high unexpected angle gives a much bigger advantage
+  - VOD check: Look at where the off angle is and whether the enemy has to check it when they enter
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=VB1FvgNfj3A&t=2663s)
+
+## Post-plant
+
+- **C0571** [Post-plant] Stay on the Raze contact and take fights around the elbow rather than playing behind the screens; position near where you can swing with your Raze and support your Sage; reposition to the back site after finishing a fight; never play the forbidden screens area, especially if a teammate is already there
+  - When: Post-plant on Split A site after taking site control
+  - Why: The screens area is spammable by enemy utility and gets you stuck; staying close lets you trade for teammates
+  - VOD check: Check position after site take and whether the Jett is behind the screens
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=677s)
+- **C1183** [Post-plant] Take the off angle against the tower peek; they cannot get proper crosshair placement, and it is easier to control spray and spam enemies above you. Notice that closed doors were not destroyed, which allows you to focus on only one angle.
+  - When: Post-plant clutch on Ascent where the enemy Sage rotated from A main to short and enemy Astra is on tower.
+  - Why: Players on tower cannot place crosshair for this off angle.
+  - VOD check: Check use of off angles against tower.
+  - Look for on screen: Look for a post-plant defender taking the off angle against the tower peek instead of the standard angle, with the doors still intact so only one angle needs watching
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=435s)
+- **C1658** [Post-plant] Play slower, find out where the remaining enemies are, and do not commit to a one-versus-one with Sky once you revealed Sky is in showers and Sage on the back side; go back and fight together with teammate Killjoy. Position so you can refrag a teammate.
+  - When: Two versus two without knowing where the remaining enemies are
+  - Why: Playing together is safer than taking a 50/50 alone.
+  - VOD check: Check team positioning in small numbers.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=412s)
+- **C2180** [Post-plant] Clear or at least gain information on the B site before you commit planting the spike. Otherwise you can get spammed or walled and die
+  - When: You plant without a Harbor bubble or Sage wall
+  - Why: Without protection a planter is exposed
+  - VOD check: Plant on an uncleared site without a wall or bubble
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yfq58dRyET4&t=345s)
+
+## Retake
+
+- **C2299** [Retake] Throw a default smoke, teleport into it, help Fade kill Sage, or wait for the Chamber below the window, drop on him, kill him and take the gun, then go to Sage; always keep the play of teleporting around the window area in mind
+  - When: Omen on Bind B side when Fade and teammates are in trouble against Chamber and Sage
+  - Why: Window teleport lets Omen outmaneuver enemies on B site
+  - VOD check: Check if Omen has a plan of using the window teleport when the team is in trouble
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=201s)
+- **D1531** [Retake] Keeping the wall up while waiting for your teammates is fine, but once the retake starts be ready to break it, ideally right after the first fight or kill. Breaking the wall removes some of the crossfire or creates pressure on the other side.
+  - When: Retaking B on Split as Sage with the mid wall up and enemies in a crossfire
+  - Why: The enemy is thinking the same thing and has a crossfire set up; the hardest part of the retake is that crossfire, and the wall keeps you funneled into one spot.
+  - VOD check: Check when the Sage breaks the wall during a retake and whether teammates are funneled into one spot.
+  - Look for on screen: Look for red arrow or wall overlays in the review and check the position of the Sage wall relative to the two firing angles. Check that the wall is broken after the first fight or kill rather than kept as the retake starts.
+  - Exception: If you have Raze or Breach to clear backside, keeping the wall up can be good. Here the comp was weak with no Raze, Jett or initiator but had good stopping power.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=322s)
+- **D1532** [Retake] Look B main first, then swivel to backside, since the first player to peek B main is exposed to the full B main while backside cannot yet shoot the teammate. Wait until your Astra is deeper, or jiggle the angle, before you hold the left.
+  - When: Entering B main on a retake on Split, where the Sage is first to peek an angle
+  - Why: The split crossfire exposes the first peeker to one angle at a time, and the box player cannot see B main through the wall.
+  - VOD check: Check which angle the Sage clears first and whether teammates fall back and she is baited.
+  - Look for on screen: Check where the crosshair goes first when entering B main from the retake side (full B main lane before backside) and whether the Sage waits for Astra or jiggles before committing.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=485s)
+
+## Retakes
+
+- **C2022** [Retakes] Use your smoke on a choke point to isolate an enemy Sage alone on the site, placing the smoke deeper toward A main than the coach did. If you are left in a 2v1 do not wait for the teammate to tap the spike
+  - When: You retake a site on Fracture as Omen (Brimstone is a better controller there but Omen works below Immortal 1)
+  - Why: A misplaced smoke gave up the advantage
+  - VOD check: Smoke placed too shallow on the site choke
+  - Look for on screen: Check where the Omen smoke lands relative to the site choke near A Drop and whether it is too shallow; look for the Sage left alone on site and the smoke sitting deeper toward A main
+  - Exception: Omen is weaker than Brimstone on Fracture; works up to Immortal 1.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=410s)
+- **C2059** [Retakes] Be extremely adaptive, think two steps ahead and use your full brain capacity. Be creative with your utility to isolate gunfights and close the gap. For example smoke on top of the site but teleport onto the Sage wall to make enemies think you went into the smoke. Be willing to tank one shot of the Sova ultimate to full defuse and use shrouded step to escape the second shot
+  - When: You are in a 1v2 retake as Omen with only a Judge
+  - Why: Fakes make enemies guess where you are
+  - VOD check: Retaker walks in without using fakes
+  - Exception: The play was risky.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=866s)
+
+## Rotations
+
+- **D1544** [Rotations] Be the mid player on the rotate: use the drone to clear the lurker space around mid, then sync up with your Sage or teammate; if you have no drone, go with a teammate and double up to clear it
+  - When: Sova or a Drone and Dart agent rotates from A site toward mid
+  - Why: Clearing the lurk space on the rotate keeps the team from being flanked and lets the team trade
+  - VOD check: Look for rotators moving into mid alone, without checking or clearing the lurk space and with no teammate nearby
+  - Look for on screen: Check on the minimap whether a player rotating from A toward mid clears the mid/lurk lane instead of moving straight through unassisted.
+  - Exception: If your duo is aware and rotating with you, a simpler route works.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0EDL5ljsKqY&t=372s)
+- **D1904** [Rotations] Look at the minimap before you rotate, and if the stalling power on the other site is good stay on your lane for info or push up to hold it; rotate only if there is no wall or smoke, and even then prefer the flank to keep lobby control.
+  - When: Defender about to rotate to the other site while utility (Sage wall, smoke) is stalling the enemy on the other site
+  - Why: Stalling utility on the other side buys time, so leaving early gives up your own lane for nothing.
+  - VOD check: Check whether the player looks at the minimap and sees stalls before leaving.
+  - Exception: If Sage did not wall and there is no smoke, you may rotate with the Operator.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=N6jw-JWhFCM&t=40s)
+- **D2044** [Rotations] Rotate toward Screens and then wall off and play with the Classic (and wall off Maze), instead of rotating through rafters; rafters is good if you have a Deagle.
+  - When: Sage rotates from the site to cover with no one watching mid
+  - Why: Walling off Maze slows the enemy completely.
+  - VOD check: Check Sage's rotation routes.
+  - Exception: Rafters is fine with a Deagle.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=203s)
+
+## Sage
+
+- **D2040** [Sage] Throw a more aggressive wall so teammates can go for kills; a defensive wall only makes them hold your site, while the aggressive one lets them cross and take more fights.
+  - When: Sage on Icebox defense when the team is down 4v5
+  - Why: The aggressive wall is how a down-numbers team makes plays.
+  - VOD check: Look at where the wall is placed in relation to the numbers.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=0s)
+- **D2041** [Sage] Throw your slows when delaying, and look only at the minimap and time your swing off your teammate's contact and callouts.
+  - When: Sage delaying a hit on Icebox with slow orbs
+  - Why: Slows are crucial for delay, and a swing off a teammate's contact makes your situation less claustrophobic.
+  - VOD check: Check whether Sage slows are used and swings are timed with teammates.
+  - Look for on screen: Look for Sage throwing slows before the delay and swinging off a teammate's contact call, not early
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=39s)
+- **D2042** [Sage] Throw the backside slow using the line-up (stand against the wall, aim at the top of the beam and throw) so teammates cannot be swung from backsite, and then get the wall back here; always do this backside slow when scaling A.
+  - When: Sage scaling A on Icebox with teammates
+  - Why: It stops an enemy swinging at your teammates while they scale, and lets you get the wall down.
+  - VOD check: Look for lineups on slows on this map.
+  - Look for on screen: Look for the standing spot against the wall, the crosshair on the top of the beam when the slow orb is thrown, and a backside slow thrown every time the team scales A
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=117s)
+- **D2043** [Sage] Show presence in mid instead of peeking B; peeking B rarely gets a kill because nobody pushes B, but mid gets kills from the person pushing.
+  - When: Sage wants to peek for info or a pick on defense
+  - Why: Mid is where enemies push so the information and kills are there.
+  - VOD check: Look at where Sage peeks and whether it gets anything.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=158s)
+- **D2046** [Sage] Place the wall straight (not diagonal) at the gen so attackers cannot get the angle on Screens, and then slow the right side after a fight; hold the slow.
+  - When: Sage walling the attackers scaling on Icebox
+  - Why: The straight wall keeps the angle off Screens and lets you tuck and play around.
+  - VOD check: Look at the wall shape and slow timing.
+  - Look for on screen: Look at the wall shape: it should run straight across the lane at the gen, not diagonal, so attackers cannot get the Screens angle, and then check for a slow on the right side
+  - Exception: You can leave a gap in the wall.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=404s)
+- **D2049** [Sage] Take the fight mid and call it, for example slow mid and double walk down, or trade the lurker and then Rez; it is powerful because they rarely go heavy mid.
+  - When: Sage with Resurrection on defense
+  - Why: You can kill or trade the one lurker and resurrect.
+  - VOD check: Check how Resurrection is used.
+  - Exception: Do not do it if they are heavy mid.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=600s)
+- **D2050** [Sage] Wall directly beneath yourself on Top Screens or at Maze so the enemy thinks you are closer and checks the wrong spot; tuck in the corner and hide.
+  - When: Sage on Top Screens
+  - Why: The enemy checks a closer spot because of the wall.
+  - VOD check: Look for a wall placed under the player.
+  - Look for on screen: Look for a Sage wall appearing below the player at Top Screens (or at Maze) on the minimap and the player tucked in the corner.
+  - Exception: Coach saw this from Austin.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=640s)
+
+## Smokes
+
+- **W1880** [Smokes] Prefer the deeper smokes, not the close ones
+  - When: You are attacking Bind with a big gun advantage and no Sage on the enemy team, and you are deciding where to place smokes
+  - Why: Close smokes give the enemy counterplay, because they can use a pop flash to close the gap and find cheap kills
+  - VOD check: Check where the smokes land relative to the enemy positions and the economy situation
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=EXH0UJbgFlc&t=391s)
+
+## Teamplay
+
+- **C3157** [Teamplay] Wait for the Omen and Sage and push together instead of pushing one by one
+  - When: Pushing a site after a numbers advantage
+  - Why: Everyone pushing alone loses an easy 3v2
+  - VOD check: Look at spacing in the push
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=1664s)
+- **W864** [Teamplay] Follow the first player out, fight at the same time as them, and after taking shots on an enemy knife out and run up into their face instead of routing behind alone
+  - When: Attacking with a numbers advantage, for example following the Sage out of the choke
+  - Why: The enemy is busy with your teammate, so running at them is safe. Avoiding the fight and routing behind exposes you to the flanker. Fighting head on is only bad when you lack numbers
+  - VOD check: Player who has teammates fighting nearby but loops around away from the fight, or hangs back and gets flanked
+  - Exception: When you do not have numbers, fighting head on is bad.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mIf6sqEH7uE&t=85s)
+- **W928** [Teamplay] Trust that they cleared the angle. Do not check for it. Look at your mini map, plan your utility, and go for the plant
+  - When: Your duelist or Sage runs out first and you are the next player in
+  - Why: Professionals trust their teammates this way, and even if you die to a missed angle this is a good habit for long-term climbing, even though solo queue teammates have taught you otherwise
+  - VOD check: Player who stops to check an angle a teammate just ran past, or spends time re-clearing it
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=j01wsPa1kek&t=1248s)
+
+## Teamwork
+
+- **C2757** [Teamwork] Drop the spike to the safer ally before going through the danger zone.
+  - When: Spike carrier is about to go into a more dangerous mid area with a safer ally like Sage nearby
+  - Why: The carrier is in higher danger and can die and lose the spike, which actually happened.
+  - VOD check: Check whether the spike carrier dies in mid and the spike is lost.
+  - Exception: Coach also praises always carrying the spike and playing around it, so do not hand it off lightly.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=486s)
+
+## Trading
+
+- **C1180** [Trading] Retake together with a teammate such as Jet instead of gambling on him staying alive. Use your grenade to deny at least one angle on the bomb site and then hit the timing for the retake.
+  - When: A retake on Ascent where an enemy Sage walled the CT and destroying the wall takes too long.
+  - Why: In ranked solo queue it is better not to gamble on a teammate staying alive and use him to fight together.
+  - VOD check: Check whether the player retakes alone or in sync.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=290s)
+- **W1979** [Trading] Stay next to the teammate and peek off their contact: hug the wall nearby and swing in when they see an enemy; with the last two players alive, walk with the teammate and hold together.
+  - When: You and a Sage (or another teammate) are holding together and want to cover each other
+  - Why: If you stand close to the teammate you can peek off everything they see, and deeper angles can only be seen by the teammate peeking way out; together you are free against someone teleporting or rotating.
+  - VOD check: Look at the distance between two players holding together and whether the second peeks when the first makes contact.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=1269s)
+
+## Utility
+
+- **C1292** [Utility] Know that the drone cannot be tagged by recon darts or triggered by Sentinel utility, though it reveals Sentinel setups (Killjoy Nanoswarm, Cipher tripwires, Deadlock sensors, Vyse wall). It can be flashed, stunned, displaced, and cannot pass through Sage or Deadlock walls. Jet smokes are a strong counter and the drone is a strong counter for Viper ultimate because you can scout inside the pit.
+  - When: Stealth drone against other utility.
+  - Why: Knowing interactions lets you use or counter it.
+  - VOD check: Check use of drone vs Sentinel setups.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=204s)
+- **C1828** [Utility] Smoke the position, flash enemies back, fight those there, tap the spike and wait for spam, then enter the smoke to surprise; isolate the fights into two separate fights
+  - When: Enemies have Sage wall on the A or B entry
+  - Why: Separate fights are easier to win
+  - VOD check: Check how the player handles a Sage wall
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=3084s)
+- **C1845** [Utility] Use the Raze ultimate close to enemies because the explosion radius can kill; if you only have an Operator for the retake play slower and wait for a mistake while pushing with teammates at a proper distance to refrag
+  - When: Retaking against a planted spike with an enemy Sage wall and Raze ultimate
+  - Why: The ultimate's big radius works even when a wall blocks a direct hit
+  - VOD check: Check ultimate usage in retakes
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=877s)
+- **C2289** [Utility] Use smart ping on the position you want to hit (where you think Sage will stand) and as soon as the sound bar crosses the ping, throw the Molotov, then run forward
+  - When: Throwing a Molotov lineup quickly without a prepared lineup
+  - Why: It gives an accurate fast throw when there is no time for an exact lineup
+  - VOD check: Check if a ping was placed before the molly
+  - Exception: Only when there is no time for a standard lineup.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=446s)
+- **C2739** [Utility] Use abilities to open or clear the door from the opposite side rather than using bodies; have allies use ability from across the teleporter so you can shoot enemies when it opens.
+  - When: Allies on Sage and Jett are opening a door or teleporter where enemies are holding with shotguns
+  - Why: Opening with bodies gets teammates killed without information; coordinated utility lets the shooter punish the opened angle.
+  - VOD check: Check whether teammates open a teleporter or door with their body and die, or with utility while a shooter is ready.
+  - Exception: Map and teleporter location are not named in the caption.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IilYj9LiyFc&t=625s)
+- **C2752** [Utility] Tell your Sage not to use that wall placement; it hurts your own team.
+  - When: Sage places a wall on the site during an attack
+  - Why: The wall placement shown restricts you and your allies more than the enemies.
+  - VOD check: Check wall placements that block teammates entering rather than enemies.
+  - Look for on screen: Check whether a teammate Sage wall sits along the entry lane edge blocking teammates' sightlines or movement into A site.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=329s)
+- **C3469** [Utility] Use Raze's utility to destroy the wall as soon as possible and engage the enemies behind it
+  - When: Enemy Sage places a wall as you attack with Raze
+  - Why: Raze counters Sage walls with her explosive abilities and that makes the engagement quick
+  - VOD check: Look for how long a wall stays up when an explosive agent is on the team
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2866s)
+- **C3607** [Utility] Place the Barrier Orb at the rafters spot the coach shows to create an off angle enemies will not expect, and use the mirrored trick on the opposite side to peek B rafters; combos with Jett can reach high spots.
+  - When: Sage on Split A rafters (heaven) defense or attack
+  - Why: The off angle gives an easy kill when enemies peek.
+  - VOD check: Check wall placement and whether the player peeks from the unexpected side behind it.
+  - Exception: Patch/meta dependent (2020 closed beta).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=884s)
+- **C3608** [Utility] Optionally place the wall at the spot he shows to see enemies on the site or mid before the round starts, accepting that you lose the wall.
+  - When: Sage on Split with no other source of information
+  - Why: It gives the team information on enemy positions.
+  - VOD check: Check whether the wall is spent for information in rounds without other info.
+  - Look for on screen: Look for the Sage wall placed at the rafters or A upper area and whether it is used for information when no other source is present.
+  - Exception: The coach says it may not be the best idea since you lose the wall, but it can win rounds.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=1002s)
+- **C3708** [Utility] Place the Sage wall near the doors so it blocks the entrance of C site, take a shot at one or two enemies from the angle, then retreat through the window.
+  - When: Defending Haven C short with Sage
+  - Why: The wall blocks the passage for both teams, and you get a surprise kill.
+  - VOD check: Check wall placement and the retreat route on C short.
+  - Look for on screen: Look for a Sage wall placed across the C short doorway, one or two shots taken from behind it, and a retreat through the window afterward.
+  - Exception: Patch/meta dependent (closed beta; glitch described no longer relevant).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=366s)
+- **D1537** [Utility] Do not use Resurrection when you are up two players; it is a big advantage already and you do not need to invest more than you should. The same goes for other agents, for example a Breach at 5v3.
+  - When: Sage is up two players, such as 5v3, 4v2 or 3v1, and considers using her ultimate resurrection
+  - Why: Up two numbers is a huge advantage.
+  - VOD check: Check when the Sage uses the ultimate and the player count.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=860s)
+- **D2048** [Utility] Throw out your utility like there is no tomorrow: wall one side, slow another, swing something.
+  - When: Sage in a bad spot with the team about to lose a fight
+  - Why: You may still trade and you get more value from your life by throwing utility.
+  - VOD check: Look at unused utility in a dying position.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=565s)
+- **W1304** [Utility] Be careful when you decide to break a low wall, because the enemy will break it at the last second and run after you; the same pattern happens at the doors on Ascent
+  - When: You are holding against a Sage wall that is nearly broken
+  - Why: It is a common pattern and the student died to it
+  - VOD check: Player breaks a Sage wall or door when it is almost down and dies to an immediate push
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=5918s)
+- **W2200** [Utility] Place the Sage wall so that the left side is denied, which forces the enemy to take the slightly worse right side or give up the angle
+  - When: The enemy holds an angle behind boxes where a left side finesse peek is the better option
+  - Why: The box on the right side is bangable and the left side is the better one for the enemy, so the wall makes the fight worse for them
+  - VOD check: Look at where the Sage wall is placed relative to the angle the enemy will finesse
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=aC94yeomX6E&t=1181s)
+- **W2270** [Utility] Do not commit to double slow lineups on a guess; use info from teammates and the mini map to decide where the slow goes, and only use it when it will help the team
+  - When: Sage on defense setting a slow lineup (double slow on a site) while the enemy is actually mid and the slow is aimed at a different place
+  - Why: Slows set at a place the enemy is not at waste the setup and leave the team without help against the real push
+  - VOD check: Look for slows thrown in lineup positions while teammates call enemies elsewhere
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=728s)
+- **W3385** [Utility] Break a hole in the wall so the enemy must pull a player back to cover the choke
+  - When: Enemy Sage wall is up and gives mini-map info
+  - Why: The wall tells them you have not walked through that area so they place zero troops there
+  - VOD check: Check whether the player shoots the wall
+  - Exception: He says breaking it is depressing; you may run out of Frenzy bullets.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=zU8iVFo-Xzs&t=3506s)
+
+## attack execution
+
+- **C0468** [attack execution] With zero such sentinels run five-man executes on A and B; with one focus on A in rounds 3 to 4 because A execute, post-plant and retake are simpler; with two pressure mid, take A short and pivot to an A split
+  - When: Deciding your early plan based on enemy sentinels (Cipher, Killjoy, Sage, Vyse, Deadlock)
+  - Why: Sentinels can hold both sites easily
+  - VOD check: Check plan vs composition
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=738s)
+
+## utility
+
+- **C0459** [utility] Use the wall at window height to see enemies in mid or A main, and place a wall so that when a teammate breaks the switch part of the wall stays up and you can kill players coming through B main
+  - When: Playing Sage on Summit
+  - Why: The wall is the same height as the windows and only limited vision on B side
+  - VOD check: Check wall use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=241s)
+- **C0460** [utility] Boost on top of a Sage wall and teleport through gaps behind the enemies, or on A retake teleport to one of three positions after doors close
+  - When: Playing Omen on Summit with a Sage wall or after enemies close doors
+  - Why: Enemies do not know where you teleported, good for 1v1s and chaotic rounds
+  - VOD check: Check Omen teleports in such rounds
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=311s)

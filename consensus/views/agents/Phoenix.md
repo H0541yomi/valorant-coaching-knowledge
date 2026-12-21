@@ -1,0 +1,1011 @@
+# Agent: Phoenix
+
+161 rules. Rules said by more coaches come first in each topic.
+
+## Adaptation
+
+- **C0713** [Adaptation] Predict the push site using the A-B rule, rule of three executes, economy patterns; expect another five-man push; follow enemy patterns of pushing
+  - When: Ranked solo queue enemies with Phoenix and Yoru ultimates after an A push
+  - Why: These rules are based on stats about how average ranked players think, not feelings
+  - VOD check: Check whether the player predicted the site from earlier rounds
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=970s)
+
+## Agent usage
+
+- **B0100** [Agent usage] Use Phoenix as a continuation agent: you can always keep going with wall, flash and molotov from any position; for example wall, smoke-style cover, molotov into it, then flash out of it, all by yourself.
+  - When: Phoenix is in a fight and cannot use abilities in a given spot
+  - Why: Phoenix has a wall that acts like a smoke, an initiator flash and a damaging molotov, so you can continue the play no matter where you are on the map.
+  - VOD check: Check whether Phoenix chains utility in sequence on a gun round or uses only one ability.
+  - Exception: Only two flashes left on a low round limits the chain.
+  - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=72s)
+- **B0103** [Agent usage] Flash around the corner and keep flashing the next corner; show the enemy you are in this space so they must use utility and bodies to clear you, which makes the post plant easier.
+  - When: Phoenix at a corner while teammates use a drone and smoke
+  - Why: Phoenix is a utility spam agent and putting him in positions where he wins duels is the goal.
+  - VOD check: Check how many corners Phoenix flashes before and during the post plant.
+  - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=304s)
+- **B0106** [Agent usage] Take the molotov in hand near the end of the ult and bunny hop as the animation cancels, then spin the mouse around for information; you continue forward and gain space, and you can molotov areas if needed.
+  - When: Phoenix uses the ultimate and runs toward the end
+  - Why: The animation cancel keeps you moving forward and gets more space.
+  - VOD check: Look at how Phoenix moves at the end of the ult.
+  - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=517s)
+- **C0031** [Agent usage] Apply as much utility pressure as possible, such as dropping a molotov onto enemies stuck in a corner, and cook flashes so you can wait for contact and play off teammates
+  - When: You play Phoenix on an execute
+  - Why: Utility pressure creates easy kills and trades
+  - VOD check: Look for Phoenix throwing molotovs into stuck enemies and holding flash for contact
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=395s)
+- **C0033** [Agent usage] Expect enemies to run away and hide behind corners; molotov the most common hiding positions to pull them out and kill them. After a long execute check your back for backstabbers
+  - When: Your Phoenix ultimate is active on an execute
+  - Why: Enemies avoid the ultimate zone
+  - VOD check: Look for ult use with molotov on hide spots and a check behind after a long execute
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=440s)
+- **C0143** [Agent usage] Pick Hush on Bind, Corrode and Sunset (best), consider on Haven and Lotus (good, but early space can be harder), and Abyss is only okay. She is strong from Diamond 1 and above where team play exists; in Iron 1 to Platinum 3 the coach would rather use more selfish agents such as Raze, Jet and Phoenix
+  - When: You pick Hush for a map or rank
+  - Why: Bomb sites with a lot of cover favor her; she needs team play and thrives in claustrophobic corridors and maps with cover
+  - VOD check: Check map and rank before judging the pick
+  - Exception: Patch/meta dependent (video date, Hush release); the coach's map and rank opinions are personal.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=5-lxi2vn3fY&t=1792s)
+- **C0453** [Agent usage] Pick him for aggressive space taking with wall, flashes, Molotov and ultimate, but make sure the team has a dive duelist beside him on most maps
+  - When: Playing Phoenix
+  - Why: His outplay potential is huge
+  - VOD check: Check team composition
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=915s)
+- **C0496** [Agent usage] Use the wall, Molotov and flash to take a site alone and treat the ultimate as a free recon every four to five attack rounds, but have a second duelist
+  - When: Playing Phoenix on Summit
+  - Why: Needs a secondary pick
+  - VOD check: Check use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2821s)
+- **C0658** [Agent usage] Use wall for space and cover, Molotov to deny angles while taking space and for post-plant, flashes (which reset after every two kills) and the ultimate to take risky fights
+  - When: Playing Phoenix in ranked
+  - Why: Phoenix is self-sufficient with strong flashes in low elo; flash gets easier to dodge at higher elo
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): bottom of S tier; he is linear and predictable.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=2470s)
+- **C0854** [Agent usage] Prefer agents that are consistent, versatile and self-sustainable, such as Phoenix, Omen, Clove, Chamber, Jet, Reyna and Raze, which have consistent setups, can handle many scenarios and create outplays on their own
+  - When: Picking an agent to play in ranked solo queue
+  - Why: In solo queue you cannot rely on teammates, so a kit that works on its own makes you more reliable
+  - VOD check: Check whether the agent chosen has a solo-viable kit for the player's situation
+  - Exception: Team-play agents can be strong when the team coordinates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2l2xO0OVVDE&t=45s)
+- **C0869** [Agent usage] Phoenix is a good first pick: he has heals, a second life for six ultimate points, a wall, a molotov and strong pop flashes, and executes follow a fixed pattern such as curving the wall and flashing; Raze is easy to get value with in low and medium elo
+  - When: Low elo player starting out on duelist or flash agents
+  - Why: Easy to learn and gets a kill minimum most rounds
+  - VOD check: Check whether the low elo player follows the simple pattern of the agent
+  - Exception: Patch/meta dependent (2025 agent tier list); not best on every map
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=1410s)
+- **C0875** [Agent usage] Stick to the agents you were coached on or can play, for example Jett and Phoenix, rather than switching to new agents without any plan; follow the earlier training plan and treat the act as a comeback
+  - When: Returning player picking new agents after a break
+  - Why: If you learn Omen from scratch it takes time and a plan; familiar agents let you get back faster
+  - VOD check: Check whether the player plays agents they have hours on
+  - Exception: Switching is fine if the player enjoys it and commits to learning.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=229s)
+- **C0969** [Agent usage] Consider Raze, Omen and Phoenix: Omen for outplays, and Phoenix or Raze for more mechanically gifted players
+  - When: Low elo player choosing two or three agents to climb
+  - Why: They give many outplay options and suit mechanical players
+  - VOD check: Check the agent and the player's strengths
+  - Exception: Patch/meta dependent (video 2025). The coach says choose what works for your play style.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lQXeS_mr2EQ&t=950s)
+- **C1228** [Agent usage] Treat it as an initiator ultimate that buffs speed for your team and hinders enemies inside it, which combines with other abilities such as Teo ultimate, Breach aftershock, chaos or Phoenix molotov.
+  - When: Waylay ultimate.
+  - Why: It creates space.
+  - VOD check: Check ultimate use.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JqbHh3ymnjk&t=489s)
+- **C1293** [Agent usage] Suppress cannot cancel abilities already deployed (Cipher, Killjoy, Viper, Skye, Phoenix, Vyse ultimate) but can cancel or prevent abilities being deployed (Jet, Neon, Raze, Sova, Gecko, Chamber ultimate) and disables their utility for 7 seconds. Yoru is invincible inside his ultimate and is the best counter.
+  - When: Using suppression from Tejo drone.
+  - Why: Know what suppress can stop.
+  - VOD check: Check suppress targets.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=281s)
+- **C1295** [Agent usage] Be careful because it can stun you and teammates. It detonates two seconds after landing, stuns in a bubble (also behind objects), and works best combined with other damage abilities: stun first then delay the damage ability a bit. Examples: stun a choke point on Fracture A plus Breach aftershock; bounce stun from lamps on Bind plus Raze nades against a dashing Jet; Ascent mid with Phoenix Molotov lineup.
+  - When: Using Tejo special delivery (stun).
+  - Why: Timing matters because it takes 2 seconds.
+  - VOD check: Check timing between stun and damage.
+  - Exception: Timing matters less for plain executes; patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=440s)
+- **C1390** [Agent usage] Place a precise wall to make the enemy think you are coming from the low ground and then go from the high ground, or use it to block vision.
+  - When: Retaking a B site with Phoenix after the wall change
+  - Why: The new wall can be placed precisely so fakes become possible and clutch potential is higher.
+  - VOD check: Look for a fake wall that misleads enemies about the route.
+  - Exception: Patch/meta dependent (Patch 9.10, 2025, Phoenix wall rework).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QG67ouQ9Siw&t=595s)
+- **C1588** [Agent usage] Gecko is the most versatile and self-sustainable initiator; Phoenix is simple and falls off higher (cannot destroy Sentinel utility, no gap-closing tool); Breach needs team play, so consider him from Ascendant 1 (stuns are hit or miss); Skye and KAY/O fall off; Reyna is optimal low and medium Elo but suboptimal in high Elo.
+  - When: Choosing a flash agent
+  - Why: Self-sustainability and versatility drive the ratings.
+  - VOD check: Check agent choice for the situation.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1098s)
+- **C1715** [Agent usage] Yoru ultimate lasts 12 seconds and Phoenix ultimate lasts 10 seconds, so use your own ultimate as soon as Phoenix uses his to backstab him when he returns; when the spike is planted, use the ultimate to distract him from the defuse and kill him on return.
+  - When: One versus one against Phoenix ultimate as Yoru
+  - Why: Ultimate length gives timing advantage.
+  - VOD check: Check timing in this matchup.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0NHjEM_7Nw&t=806s)
+- **C1755** [Agent usage] Use map-based picks: Omen first on Bind and Split, Omen and Phoenix on Lotus, Phoenix first on Ascent with Omen second, Yoru first on Haven, Yoru only on Breeze with Viper as the fill; on Sunset treat Omen and Phoenix equally and avoid Yoru
+  - When: Choosing between Omen, Yoru and Phoenix per map in solo queue
+  - Why: Omen has many executes and strategies on Bind and Split; Phoenix is a better duelist than Yoru on Lotus and Ascent; Yoru is underwhelming on Sunset; Breeze needs Viper
+  - VOD check: Check agent choice against the map being played
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=290s)
+- **C1929** [Agent usage] Phoenix is adaptive: use the wall in various ways, pop flash through the wall, molotov to clear angles, and remember the ultimate costs only six points and acts as an extra life
+  - When: Using Phoenix
+  - Why: Good in every ELO and notoriously has high win rate in Radiant
+  - VOD check: Check Phoenix utility use
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=807s)
+- **C2508** [Agent usage] Group agents by similar gameplay: recon (Sova, Fade), immobile map control (Brimstone, Sage, Viper, Killjoy, Cipher, Astra), pop flash (Reyna, Yoru, KAY/O, Phoenix) and high mobility (Omen, Chamber, Jett, Raze, Neon)
+  - When: Grouping agents by playstyle (not by role) when picking a main
+  - Why: For example Chamber plays more like Jett than Sage
+  - VOD check: Not visible
+  - Exception: Tier placements are Patch/meta dependent (video date, Act 3 era).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=350s)
+- **C2511** [Agent usage] They are worth maining around Platinum or Diamond but need good smokes and sentinel teammates because they rely on positioning, mechanics and space control
+  - When: Pop flash agents (Reyna, Yoru, KAY/O, Phoenix)
+  - Why: They offer fewer scenarios and adapt less
+  - VOD check: Check team composition fit
+  - Exception: Tier placement is Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=470s)
+- **C2903** [Agent usage] Hold off on flash-type initiators (Breach, Phoenix, Reyna, Skye, Yoru) until roughly Diamond skill, and learn them after a mobile agent.
+  - When: Choosing a main agent below Diamond
+  - Why: Coach says they are better for improvement than immobile agents but still depend on allies entering and are less useful for growth than high-mobility agents.
+  - VOD check: Check whether a flash agent player is using flashes to enter first or only supporting from behind.
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=241s)
+- **C3224** [Agent usage] Only pick Phoenix if your aim is good; be careful with flashes and molotovs so you do not hurt your own team
+  - When: Playing Phoenix
+  - Why: He is a good duelist but relies on your mechanical skill with Operator, Vandal, Phantom and Sheriff, and one wrong flash or molotov on teammates loses the round
+  - VOD check: Check for self-flashing or damaging teammates with Phoenix abilities
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=194s)
+- **C3353** [Agent usage] Think about teammates when throwing the molotov; do not drop it where your allies must walk over it
+  - When: When playing Phoenix
+  - Why: Teammates have to walk through the molotov and get damaged
+  - VOD check: Check whether the Phoenix's fire lands on common teammate routes
+  - Exception: Patch/meta dependent (Patch 1.04, 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Gwk4iWt2Lz8&t=411s)
+- **C3545** [Agent usage] Pick agents with strong self-reliant abilities (Phoenix, Raze, Brimstone, Sage in the coach's list) for solo queue and agents that depend on coordination (Cypher, Sova, Viper, Breach) for a five stack or tournament play
+  - When: Choosing agents for solo queue versus a coordinated five stack
+  - Why: Team compositions and team play outweigh individual skill in coordinated play, while solo queue needs agents that carry without teammate follow-up
+  - VOD check: Check the agent picked vs the team's coordination level
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=82s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **C3548** [Agent usage] Use the self heal, flashes and the run it back ultimate to enter sites; do not flash your own teammates
+  - When: Phoenix in ranked
+  - Why: Run it back gives two lives and flashes help entry, but a misplaced flash or wall hurts teammates and can lose the round
+  - VOD check: Check whether the player's flashes and walls hit teammates
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=480s)
+- **C3707** [Agent usage] Hide in a corner and activate the ultimate, then go through the B teleporter to attack the bathrooms enemies from behind; if you die or survive, you return to the ultimate start position (B site) after the ultimate ends.
+  - When: Phoenix with ultimate on Bind when enemies attack A bathrooms
+  - Why: The ultimate's return mechanic makes the trade free and the teleporter gives a surprise angle.
+  - VOD check: Check whether the Phoenix ultimate is used on information that enemies are pushing a bathrooms.
+  - Look for on screen: Look for the Run It Back bar on screen and the Phoenix route through the B teleporter toward bathrooms or A exit; check the ultimate was started in a corner while enemies were known to be at bathrooms.
+  - Exception: Patch/meta dependent (closed beta video, Phoenix ultimate changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=290s)
+- **D0198** [Agent usage] Learn where the flash starts and how it curves so that you can place your crosshair into the wall and get the flash around the corner.
+  - When: Playing Phoenix and using the curveball flash around a wall.
+  - Why: You need to know the flash starting point to curve it around and catch enemies.
+  - VOD check: Look at where the Phoenix stands to throw the curve and whether it hits enemies.
+  - Look for on screen: Check where Phoenix positions his crosshair relative to the wall edge when throwing a curveball around a doorway so the flash pops just outside the corner.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ajpBlCMbUSk&t=1387s)
+  - ⚠ Coaches disagree: aim crosshair into the wall for the flash versus look away from the wall
+- **D0319** [Agent usage] Space yourself away from the wall start so the wall grabs you and you get the heal tick; throw back from corners.
+  - When: Phoenix throwing a wall to heal
+  - Why: If you stand too close, the wall starts in front of you and you do not get the heal.
+  - VOD check: Check whether the player positions so the wall passes through him for the heal.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=984s)
+- **D1267** [Agent usage] Play an agent with utility, for example Phoenix with his flash, so you do not have to take dry duels. Try Phoenix for a week.
+  - When: Player on an entry agent such as Jett keeps taking dry 50-50 fights and is losing them.
+  - Why: Without utility you get one-tapped in dry fights; a flash makes entering easier.
+  - VOD check: Check how many dry fights the player takes without utility.
+  - Exception: The coach notes this is a suggestion for this player.
+  - said by dopai (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=2vrS2VmeLoc&t=600s)
+- **D1348** [Agent usage] Play a flash duelist such as Phoenix instead, until you reach the higher ranks where the nuance of flash initiators makes sense.
+  - When: Player below about Ascendant 3 or Immortal queues a flash initiator such as Skye, Breach or KAY/O.
+  - Why: Flash initiators need too much nuance (flashing for yourself, for teammates, and for info) and you lose your identity; in solo queue you need to be in the action as the X factor.
+  - VOD check: Check whether the initiator's flashes are used for a clear single purpose or scattered.
+  - Exception: Applies up to roughly Ascendant 3 to Immortal.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xshj1VHShZU&t=41s)
+- **D1349** [Agent usage] Flash and fight: flash through enemy smokes, look left and right and kill everyone; play close and wait for a teammate to get contact, then flash.
+  - When: Phoenix on defense with a flash and an enemy smoke or push.
+  - Why: Phoenix's flash is a self-flash, so using it with a clear plan gives a stronger fight than a flash initiator.
+  - VOD check: Check whether the Phoenix flashes into the fight and looks for kills.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xshj1VHShZU&t=168s)
+- **D1350** [Agent usage] Use the Phantom so you can run a gun. If there are enemy smokes, Molly the smoke, wait a little bit, take the space and flash out.
+  - When: Phoenix wants to use a Phantom and use Molly with smoke.
+  - Why: The Molly clears the player in the smoke and the flash gets the kill.
+  - VOD check: Check whether the Phoenix pairs the Molly with a smoke or a plant.
+  - Exception: Patch/meta dependent (video date): the Phantom was about to be nerfed in the next patch.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xshj1VHShZU&t=251s)
+- **D1352** [Agent usage] Play near the site and use your ult (run it back) to stop their hit, then Molly, flash out, get a kill and maybe some info. Fight them before they end up on two sides.
+  - When: Phoenix defends a site and the attackers hit it.
+  - Why: Aggressive utility use stops the hit and gives you kills.
+  - VOD check: Check whether the Phoenix uses the ult and flash to stop the hit.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xshj1VHShZU&t=412s)
+- **D1362** [Agent usage] Play Phoenix instead; initiator is hard because you have to entry, retake, get map control, bait and use utility for others. Without flashing for teammates there is no point in Skye.
+  - When: Player uses a flash initiator (Skye) without using the role fully.
+  - Why: Skye needs to be the full package player; otherwise a duelist is simpler.
+  - VOD check: Check whether the Skye flashes for teammates at all.
+  - Exception: The coach admits it is a harsh opinion for effect.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ND3PSK3J5rU&t=369s)
+- **D1457** [Agent usage] Duelists should run down and enter the fight. After finishing healing or support, go to the teammate who is entering with the spike instead of watching the flank.
+  - When: Phoenix or a duelist plays back, farming orbs or watching flank, while a teammate enters alone
+  - Why: A duelist is meant to create entries; staying back leaves a teammate alone, such as a Brimstone entering solo with the spike.
+  - VOD check: Check whether the duelist is next to the entering teammate and whether he trades.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ZNdk6zOocTI&t=124s)
+- **D1459** [Agent usage] Play the position where you can use Phoenix flash and curveball to clear close corners, for example Breakable. For flash agents, play close to where you are going to push anyway.
+  - When: Phoenix plays Breakable or another close position
+  - Why: Phoenix flashes a wide area around close corners, so being near the push uses his kit well.
+  - VOD check: Check how far the Phoenix stands from the push area and whether he uses his flash to clear.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ZNdk6zOocTI&t=640s)
+- **D1834** [Agent usage] Either stop using the Operator and play a different duelist with better utility for a rifle (such as Raze, Neon, Phoenix or Reyna), or commit fully to Jett with the Operator and dedicate yourself to it.
+  - When: You do not feel comfortable with the Operator
+  - Why: Uncomfortable Operator use loses rounds and the coach is biased towards rifles.
+  - VOD check: Check the Operator results.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=735s)
+- **D1897** [Agent usage] Choose agents that have map control utility such as flashes (Phoenix, Arena, Raze or Skye or KAY/O) so you have control over the game.
+  - When: Player picking a main role to climb to Radiant
+  - Why: Map control utility gives the player control over the round instead of depending on teammates.
+  - VOD check: None.
+  - Exception: Personal choice of the coach; not a rule for everyone.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0PThH7Egols&t=121s)
+- **W1104** [Agent usage] Do not come out into the open; assume you cannot dodge a Phoenix flash and push the Killjoy Molly to get timing on the Phoenix instead.
+  - When: Facing a Phoenix and deciding how to leave a smoke or take space
+  - Why: Phoenix is the only flash Woohoojin says he never counts on dodging himself, so coming out in the open leads to death.
+  - VOD check: Player stepping out into open ground against a Phoenix with flash available.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=rZes3hpwMZE&t=54s)
+- **W1583** [Agent usage] Use the flash as a defensive trap that enemies walk into, not as an attacker flash when pushing forward into open space; only kills from the trap flash count toward the goal.
+  - When: Playing Phoenix on defense and counting flash kills
+  - Why: A flash used while ulting and pushing forward is taking space, which is different from a defensive trap flash that punishes enemies entering your flash zone.
+  - VOD check: Phoenix flash thrown on defense into a choke where the enemy comes in and dies, versus flash thrown during a push.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=KECIw5NEOck&t=273s)
+- **W1586** [Agent usage] Pick the flash version that covers the most ground, which in his example was the right click curve; flashes should maximize coverage.
+  - When: Phoenix choosing between the left click and right click flash versions that pop in different places
+  - Why: The better version covers everything the other one covers plus extra angles, which is free value.
+  - VOD check: Phoenix using the curve that covers less area when the other covers more.
+  - Exception: This does not apply to info utility like the KO knife, where less coverage can give more precise info.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=KECIw5NEOck&t=888s)
+- **W2232** [Agent usage] Build your strategies, especially on offense, around capturing ultimate orbs; for example Haven C, Ascent B or A main, Fracture dish or arcade or B main; hog the orb for yourself and do not let a teammate take it
+  - When: You play Phoenix on any map
+  - Why: One Phoenix orb is worth about three orbs for anyone else and plays toward a faster ultimate; ignoring the orb makes the agent play like checkers instead of Valorant
+  - VOD check: Look for orb capture priority in the round plan; check if Phoenix takes or ignores free orbs
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=102s)
+- **W2234** [Agent usage] Try to be the guy who trades a fight so you get a guaranteed orb off the kill, and be careful about dying; avoid pushing a Raze with no support
+  - When: You are Phoenix and about to take a risky fight with Raze or another enemy while one point is needed for ultimate
+  - Why: A death can give an orb next round, but a risky push can leave you with no ultimate; you play a mini game with orbs all game
+  - VOD check: Check whether the Phoenix takes a risky fight alone for no orb
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=209s)
+- **W2236** [Agent usage] Knife out and run to the orb right away; the orb is free after the isolated kill
+  - When: You are Phoenix and have just killed someone while having control of the site
+  - Why: You have full control and the enemies are isolated, so the orb gives you the ultimate
+  - VOD check: Look at what Phoenix does after a kill: grabs the orb or sits
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=514s)
+- **W2237** [Agent usage] Ask the Sage or the team to let you plant the bomb after the kill, because the plant and the orb give you the ultimate faster; do not skip free points
+  - When: You are Phoenix and the bomb can be planted
+  - Why: Plant plus orb brings you to four or five and the next round you only need one orb to use the ultimate again
+  - VOD check: Check whether Phoenix plants or gets orbs after a kill
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=666s)
+- **W2240** [Agent usage] On offense ult with no info is fine because someone will hold the site; on defense ult only on a retake or when you hear lots of noise and are confident you can find a fight; use the ultimate about eight times a game
+  - When: You are Phoenix and deciding when to use your ultimate
+  - Why: If you ult on defense with no info there is a non-zero chance you see nobody and gain nothing; on offense the enemy has to be holding somewhere
+  - VOD check: Check when Phoenix uses the ultimate and whether it was with info
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=920s)
+- **W2599** [Agent usage] Treat the duel like a fighting game read: throw the Molly to force the enemy to peek, then expect the peek with a flash and punish it, using Phoenix ultimate to get the free duel
+  - When: Phoenix player is about to start a duel against an enemy who expects to win the duel
+  - Why: Enemies who hear the Phoenix ultimate or a Molly are pushed into predictable reactions, so a good read wins the fight
+  - VOD check: Look for Phoenix players who use utility to force predictable enemy movement and then take the duel versus ones who just swing in
+  - Exception: Phoenix utility alone does not win fights at pro level; it supports the reads and gunfights.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fxmV2g5yUgw&t=3s)
+- **W2752** [Agent usage] Do not expect many flash kills on this map and still use your flashes for information and plays; understand it is Phoenix's worst map and that pro teams sometimes skip a pop flash agent here
+  - When: Playing Phoenix, a flash agent, on Icebox
+  - Why: Flash agents need wide open space and Icebox has very little; enemies blinded in the middle of the site can usually run to close cover easily
+  - VOD check: Phoenix on Icebox expects kills from flashes in boxes with abundant cover and gets none, or the player says Icebox is their best Phoenix map while never using the flash
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=p83w9CVhCUU&t=126s)
+- **W2755** [Agent usage] Give orb priority to ultimates that are easiest to get value from, for example Phoenix and Raze first, then Sage and Omen, because an ultimate's value depends on how easy it is to use
+  - When: Choosing whose ultimate orb to prioritize on the team
+  - Why: Phoenix ultimate is one of the easiest ultimates to use, Sage ultimate needs a dead teammate in a safe spot, and Omen ultimate has few situations where it is useful
+  - VOD check: Team gives the ultimate orb to an agent whose ultimate is hard to use while the easier one waits
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=p83w9CVhCUU&t=578s)
+- **W2756** [Agent usage] Use your flash every round you have it; it is Phoenix's strongest ability apart from the ultimate; try to use at least several flashes per half even on a hard map like Icebox
+  - When: Phoenix or another flash agent in a ranked game plays a half without using flash
+  - Why: A player who does not use abilities is just playing a worse Reyna; pros flash far more often than the three flashes in a half you used
+  - VOD check: Phoenix uses only a few flashes during an entire half, for example about 0.25 flashes per round
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=p83w9CVhCUU&t=779s)
+
+## Attack
+
+- **B0165** [Attack] Wait for the Phoenix and run across with an over-under wide swing together; look for a 2v2 in mid while wide-swinging because Sunset is an attack-sided map in ranked and it is worth going for it.
+  - When: Rotating into mid on Sunset with a Phoenix teammate coming behind you
+  - Why: Sunset favors attackers in ranked, and the Phoenix supports the swing.
+  - VOD check: Check whether the player wide swings solo or with a teammate.
+  - Exception: Do not wide swing solo because there could be three people in mid.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=104s)
+- **C1155** [Attack] Abuse fast executes and splits onto A site, which is easier to execute and post-plant. Expect a Phoenix Molly flash setup, wait for enemy utility, peek at contact and take a kill; when teammates are on the line, drop down and push together.
+  - When: Attacking Ascent where the enemy has one or zero Sentinels.
+  - Why: A is easier to play, and teammates make fewer mistakes there.
+  - VOD check: Check enemy comp read and site choice.
+  - Exception: If five-man executes are not working, default instead.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=553s)
+- **C1158** [Attack] Prioritize the pathing that gets you into the safe two positions and fight from there. Never path from the right side unless you have cover such as Jet smoke or Cipher cages, because you are overexposed. Leave closing the switch to teammates since it is dangerous, and expect a peek out of the smoke. Develop lineups with Viper or Phoenix to flush enemies out of smoke.
+  - When: Pathing onto A site on Ascent.
+  - Why: Pathing from the right exposes you to many angles.
+  - VOD check: Check pathing into A.
+  - Look for on screen: Check that the attacker enters A along the arrowed lane into the two safe positions rather than from the right side, with cover (Jett smoke or Cipher cage) if they do use the right.
+  - Exception: Cover from utility changes this.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=690s)
+- **W1488** [Attack] Do not split; take space slowly with the team, then explode out of the smoke on contact with a flash, such as Phoenix or Skye, and smoke CT before going
+  - When: On Haven attack on an eco round
+  - Why: Splitting on eco is weak; contact exploding takes space while the enemy has no good guns
+  - VOD check: Check whether the team splits on eco rounds or plays slow with contact explode
+  - Exception: If you have no flash the play is worse.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=666s)
+
+## Attack execution
+
+- **B0238** [Attack execution] Fill in utility very fast and run with your team: put the star or smoke down as the flash goes and keep moving with the pack; do not be slow like a Killjoy; fill in utility while the molotov is active.
+  - When: Astra attacking with a Phoenix entry running up and flashing
+  - Why: Speed with utility gives the next scenario for the enemy to react to and keeps you together with the team.
+  - VOD check: Check the delay between teammate actions and Astra's utility.
+  - Look for on screen: When teammates push out of Fracture A Hall, check the delay before Astra deploys stars/smokes from her full stack of five and whether she moves forward alongside the entry pack.
+  - said by bonkar, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=622s)
+- **C1749** [Attack execution] Path safely: with two pop flash characters (Phoenix, Skye) do not path through B main where you can be pop flashed; hold until Sova's drone clears, and if the drone is destroyed before, use a smoke as cover and contest. Expect pop flash characters to play aggressive toward main positions.
+  - When: Pathing onto B main with enemy pop flash agents
+  - Why: Pop flash characters easily flash, kill and leave.
+  - VOD check: Check pathing choice.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1520s)
+- **C3580** [Attack execution] Do not use or pull out abilities (such as a Phoenix flash) before checking corners and parts of the map that enemies could be using; clear the corner first, then flash and clear Mid. Keep the crosshair on the angle where the enemy might be, and remember an enemy can peek at any time.
+  - When: Two attackers are clearing Mid on Split and one uses an ability before the corners are cleared
+  - Why: Using an ability too early wastes it and gets you picked off because corners were not checked or enemies may already be pushing.
+  - VOD check: Check whether the player or duo uses utility before each corner is cleared and where their crosshairs are while holding Mid.
+  - Look for on screen: Look for two players in Split mid where one pulls out an ability before the corners are checked: crosshair should sit on the next corner while holding; check whether the flash is used before or after each corner is cleared
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FI1SZjWa_uU&t=558s)
+- **D0201** [Attack execution] Use the anti-flood molly on entries; it deals a lot of damage and can get kills.
+  - When: Attacking a site on Haven as Phoenix.
+  - Why: Phoenix molly used as anti-flood did 227 damage in one round, and other players such as Slada do it every exec.
+  - VOD check: Look at where Phoenix throws his molly during an exec and the damage it does.
+  - Look for on screen: Look at where the molly lands on entries during a Haven site execute and whether it deals damage or forces enemies out of the entry.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ajpBlCMbUSk&t=1971s)
+- **D0323** [Attack execution] Flash right when coming out of the long smoke, never left, so the flash catches more of the player coming out default.
+  - When: Executing Haven long with Phoenix coming out of the long smoke
+  - Why: A right flash hits more of the default guy and the midsight smoke is more likely to hit him.
+  - VOD check: Check which side the flash is thrown and whether it hits the default player.
+  - Look for on screen: Check which side of the smoke the Phoenix flash is thrown (right) as he exits the long smoke.
+  - Exception: If a player is in the close right corner, the flash goes above him, so clear that corner first.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=1473s)
+- **D0442** [Attack execution] Send the Fade prowler early to clear B main, then wall, back up, jump out, throw molly, smoke, throw a high flash, jump out, and clear close right.
+  - When: Executing B on Summit attack with Phoenix, Fade, and Clove or Omen-style smokes
+  - Why: Dopai calls the Phoenix B execute really strong; the wall and flash clear anyone close so you can scale out.
+  - VOD check: Check the order of utility in the B execute: prowler, wall, molly, smoke, flash, jump out.
+  - Exception: Patch/meta dependent (video date, Phoenix recently returning to the meta; Summit is new).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=496s)
+- **D0443** [Attack execution] Use the wall to clear close, flash to clear anyone close, and then scale out.
+  - When: Taking B as Phoenix on attack on Summit
+  - Why: The wall and flash combine to remove the close threats before you commit to the site.
+  - VOD check: Check whether close angles are cleared with wall and flash before entering.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=351s)
+- **D0444** [Attack execution] Go B with Phoenix.
+  - When: Playing Phoenix on Summit attack
+  - Why: Dopai's main takeaway from the clip is that B is the right place to take with Phoenix.
+  - VOD check: Count how often Phoenix executes B versus other sites.
+  - Exception: Patch/meta dependent (video date, Phoenix comeback and a new map).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=415s)
+- **D0447** [Attack execution] Walk out mid and fight without spending utility if the enemy is not holding it, and save your utility for later; double flash if needed.
+  - When: Taking mid on attack on Summit with Phoenix and another duelist
+  - Why: Saving utility means you can run through a smoke with utility on the next fight. Two duelists together can run around as a duo.
+  - VOD check: Check whether the player spends utility early on mid when it is not needed.
+  - Exception: Dopai is surprised no utility worked; results depend on the enemy not contesting mid.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=282s)
+- **D1503** [Attack execution] Go B long every round: if the smoke is pulled back, run through and flash through it. Go into the corner, wall, Molly, jump around, flash and take back the control. Mix it up by Molly the right side and then flashing so they cannot play the corner with an anti-flash.
+  - When: Attacking B long on Pearl with Phoenix
+  - Why: The wall across is big for the B execute, which is why Phoenix is played on this map; B is the most important thing.
+  - VOD check: Check the Phoenix B entry and use of wall and Molly.
+  - Look for on screen: Check Phoenix coming through B Ramp or B long every round and whether the wall or molly is placed before the flash.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=d2jl_tEzdHI&t=226s)
+- **D1504** [Attack execution] You can insta run up and flash very close to get the orb. Executing from A as Phoenix is awkward because of the distance to cover, but if you make it, flashing and taking Dugout is nice.
+  - When: Attacking A main with Phoenix on Pearl
+  - Why: The long distance makes the execute hard.
+  - VOD check: Check how the Phoenix gets A main and the orb.
+  - Look for on screen: Look for Phoenix running up a narrow corridor with the flash hand raised and popping the flash very close to the corner; check the orb pickup and a follow-up take of Dugout
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=d2jl_tEzdHI&t=355s)
+
+## Clutches
+
+- **D0878** [Clutches] Shoot the alarm bot, pick up a gun if you are low on ammo, and pre-fire the angle where you expect them to fight you off the alarm bot while keeping your spray ready for the other side
+  - When: In a 1v2 against a Killjoy alarm bot and a possible Phoenix flash
+  - Why: You expect the enemy to take the fight off the alarm bot, so a pre-fire gets the kill and a held spray covers the flash swing
+  - VOD check: Watch whether the player pre-fires the expected angle after the alarm bot trigger rather than peeking blindly
+  - Look for on screen: In a low-ammo 1v2 on Haven C Site when facing a Killjoy Alarmbot, check whether the player destroys the bot, grabs the nearby dropped rifle, and pre-fires the expected swing angle beside the boxes.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KYKA8gKX4IE&t=60s)
+
+## Communication
+
+- **B0193** [Communication] Tell the Phoenix not to take the fight and play long range yourself; do not just assume it will be fine.
+  - When: Sova has the guns and expects to win but the Phoenix might take a bad fight in mid door
+  - Why: You are correct to play long range and chill, but telling the Phoenix is better than relying on yourself.
+  - VOD check: Listen for the Sova calling teammates to avoid a bad fight.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=169s)
+- **D1752** [Communication] Call the position even when it seems obvious, such as the Phoenix wall.
+  - When: You see an enemy position or ability (for example a Phoenix wall) while teammates might be tunnel visioned
+  - Why: Teammates may have tunnel vision and not see it.
+  - VOD check: Check how many seen enemies were not called.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=720s)
+- **W1219** [Communication] Do not talk during a teammate's one versus one unless they clearly lack info you have (for example a Phoenix is mid and they are staring B main); a flash warning is optional
+  - When: You are in a one versus one and a teammate is playing the duel
+  - Why: Chatter during a duel distracts and rarely helps the player already in the fight
+  - VOD check: Player pushes to talk during a teammate's one versus one with obvious statements
+  - Exception: If the teammate clearly has no idea about something you know, then speak.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=1373s)
+- **W2828** [Communication] Make a simple pre-round plan with a teammate, for example tell the other player to tuck back behind a pillar and swing off you if they rush, or Phoenix flash out on a call and then jump spot; it does not matter how basic the plan is
+  - When: Defense where a teammate rush is possible
+  - Why: Having any plan between friends is rare in Diamond and wins rounds, such as winning a round with just Classic pistols
+  - VOD check: Two teammates on a site with no stated plan for a rush and they react separately
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=9eDqXULRpwI&t=370s)
+
+## Controller
+
+- **W513** [Controller] Place the orb on A and the wall on B, and tell Phoenix to play with you in the open space.
+  - When: A Viper team has a Phoenix with a pop flash on Pearl
+  - Why: The pop flash and the wall together make a large open space easier to fight for.
+  - VOD check: Check whether flashes and walls were coordinated.
+  - Exception: Check the current agent kit.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=G0lLTBhEqiQ&t=1560s)
+
+## Defense
+
+- **D0079** [Defense] Throw a molly for anti flood, for example to deny the area the enemy floods into, and communicate with the Viper so the orb or ult comes down at the right time.
+  - When: Defending against a flood on Corrode with a Phoenix or any molly agent
+  - Why: The enemy floods in when your site utility is away, and a molly denies the flood space.
+  - VOD check: Check whether the defender has a molly or utility ready when the enemy flood happens.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=857s)
+- **D0448** [Defense] Fight cat (the cat position), rotate based on pressure to look for fights, and do not contest the main for B.
+  - When: Playing defense with Phoenix on Summit
+  - Why: The player in this video mostly fights cat and rotates on pressure to look for fights.
+  - VOD check: Check whether the defender fights cat and rotates on pressure.
+  - Look for on screen: Look for the defender around B Trophy then A Link on the minimap, and check whether they rotate to where pressure is rather than holding main
+  - Exception: Patch/meta dependent (video date, Phoenix comeback and a new map).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=688s)
+- **D1599** [Defense] Play close on the left side, use the ad spam and wait for a kill then jump back with molly, or when the barrier comes walk up, flash and swing, kill and fall back; you want to play close and kill enemies since you have flashes
+  - When: Phoenix playing garage on Haven
+  - Why: Walls and doors cannot be broken quickly so close play is safe and the flashes give the first kill
+  - VOD check: Check where Phoenix stands at garage and whether they flash and peek
+  - Look for on screen: Check that the Phoenix stands on the left side close to the double doorway at garage and uses flash and swing, falling back after a kill with the barrier or molly.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ytEh5thK5Uw&t=493s)
+- **W1215** [Defense] Hold with a player who takes an off angle controlling the drop onto site, such as Brimstone crouched, and make sure someone covers stairs; at Immortal level assume you can dodge a KAY/O flash and fear Phoenix flashes
+  - When: The attackers rush B and you have committed to a hold rather than a retake because they used both Phoenix flashes
+  - Why: Players who drop onto site run into the off angle, which is hard to peek into; the angle has one weakness, stairs, where a player who gets stairs control wins the fight
+  - VOD check: The player on the off angle dies from stairs because nobody holds stairs, or defenders play for a retake when they are strong side
+  - Exception: He notes this is difficult without a Sova and that stairs is hard to hold from CT because you get smoked off.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=633s)
+- **W1493** [Defense] Throw the smoke and hold the angle so that when they flash you can peek, and clear their angles in order as they come out: start at the near angle, then look further, then swing
+  - When: On Haven C defense against strong pop flashers like Skye or Phoenix
+  - Why: From their view they flash and come out with a set pattern, so you swing when they are looking at the wrong angle
+  - VOD check: Check whether the defender swings in time after the flash with a clear order of angles
+  - Exception: This presumes their Recon is not that strong.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=823s)
+- **W2009** [Defense] Let the Operator hold the angle and let a teammate (such as a Phoenix) peek grass or walk wide for you while you hold his window; do not take grass control alone.
+  - When: On defense you want to take grass control or hold a space with the Operator
+  - Why: Taking grass alone cannot work on Haven; with a teammate peeking and the Operator holding the angle behind them the control is safe, and C long, A lobby and window offer similar setups.
+  - VOD check: Look for an Operator player walking out alone into grass or window instead of letting a teammate take that space.
+  - Exception: Operator walking out is rarely acceptable, only if a teammate holds the window for him.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=IcjjW5wOMpI&t=700s)
+- **W2238** [Defense] Play dish where the orb is easy to contest, flashing on the right timing, and tap the orb first in case the attackers are playing off it
+  - When: You are Phoenix on Fracture defense and the orb is an important part of your strategy
+  - Why: Once you understand your agent's win condition you find the right position; the orb at dish is easy for Phoenix to contest
+  - VOD check: Look at where the Phoenix plays on defense on Fracture and whether he contests the orb
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=706s)
+
+## Defense setup
+
+- **C0711** [Defense setup] Put yourself in their shoes: if Yoru has the ultimate and enemies pushed A before, expect Yoru to take the main area to clear the site; start directly on site rather than the ramp, and hold angles closer with jiggle peeks to react to Phoenix flashes
+  - When: Choosing a start position when enemies have an ultimate like Yoru
+  - Why: Ultimate users in ranked solo queue will go through main (90 percent of the time) to clear the site
+  - VOD check: Check start choice vs ultimate status
+  - Look for on screen: Check the HUD location label and minimap at round start: the rule wants the Neon directly on A site, not on A Ramps; look for the player on the site and jiggle peeking toward main when an enemy Yoru ultimate is up
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=799s)
+- **D0315** [Defense setup] Rotate to B and use the molly and flash over the top, fighting for back site on the flood rather than front site from garage.
+  - When: Defending Haven as Phoenix instead of the usual garage start
+  - Why: The molly is the same one you would use from garage, but fighting for back site is more consistent than fighting for front site.
+  - VOD check: Check the Phoenix start position and whether the molly lands on the choke.
+  - Look for on screen: Check the Phoenix start position at the round start is not garage and moves toward B with Molly and flash over the top.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=750s)
+- **D0320** [Defense setup] Throw the molly on every flood, sight hits and anti flood, to section off the site and isolate players, and hold back site after a B flood.
+  - When: Defending Haven floods as Phoenix
+  - Why: The molly separates the helpers from the fight, such as the Reyna who could not help Neon, and is why Phoenix is strong.
+  - VOD check: Check whether the molly is used on each flood and whether it separates defenders from helpers.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=1127s)
+- **D1091** [Defense setup] Play fairly passive and anti-rush, avoid hard peeking the Chamber, and prefer a position like U-Haul where you can nade the push; also consider holding B to stop a B split instead of A.
+  - When: Defending a round where the enemy has money for an op, Chamber and Phoenix ult
+  - Why: With a strong enemy buy and flash agents, a hard peek into a Chamber is risky, and holding the side that stops their split limits their options.
+  - VOD check: Check the scoreboard credits at round start and whether the player takes wide peeks against an op or Chamber that is likely to be bought.
+  - Look for on screen: Check the TAB scoreboard credits during buy phase to see whether the enemy can afford an Operator or key ultimates before choosing an aggressive peek.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=519s)
+- **D1293** [Defense setup] Play toward B or C to use the flash for an early pick; positions that are hard to get a first pick on waste the flash.
+  - When: Phoenix plays on defense and wants early picks with the flash.
+  - Why: The defensive positions did not allow first picks.
+  - VOD check: Check whether the player's defensive position allows early picks.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iM9Qtuupfqk&t=188s)
+- **D1500** [Defense setup] If they pull back, spam the smoke, wait a little, then flash and fight; do not overextend or peek wide. You can also Molly the pillar and delay with wall. If you play aggressive, use the surprise factor: get a kill, flash for another fight, wall and get out.
+  - When: Playing Phoenix on B side defense on Pearl
+  - Why: Waiting and flashing is the best way to play Phoenix on this side; aggressive play only works as a surprise.
+  - VOD check: Check whether the Phoenix peeks wide or flashes first.
+  - Look for on screen: Look for Phoenix on Pearl B side holding molly or flash while staying behind the wall edge instead of stepping wide; check that a flash or molly comes before the fight
+  - Exception: Aggressive play can work for surprise, and another option is to play elbow side and delay.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=d2jl_tEzdHI&t=60s)
+- **D1501** [Defense setup] Prefer Art to mid door: walk up, wait a little, flash and take the top mid kill, then fall back with Molly out. Mid door is decent if you hold the area and Molly down mid door and then rotate to B. If you have initiator util that scans through the window and you are A main, walk up and find the orb; Phoenix ult only needs six charges so get it quickly.
+  - When: Playing Phoenix in mid on Pearl defense
+  - Why: Art gives a first fight and a safe fall back; the quick ult makes the orb valuable.
+  - VOD check: Check where the Phoenix plays mid and whether he falls back after the first fight.
+  - Look for on screen: Check where the Phoenix stands at Mid Doors, waits briefly, flashes and takes the top mid kill, then falls back with Molly.
+  - Exception: The flash is not great for the mid door fight but you can try it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=d2jl_tEzdHI&t=143s)
+- **D1502** [Defense setup] The key is to fight B and try to win the B fight; if that does not work, go for the orb on A.
+  - When: Choosing where to fight on Pearl defense with Phoenix
+  - Why: B is the main fight on this map.
+  - VOD check: Check where the Phoenix fights and the result.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=d2jl_tEzdHI&t=184s)
+
+## Economy and weapons
+
+- **C0193** [Economy and weapons] Buy the Regen shield (called Region in captions, 650 credits) instead of a light shield, especially with Phoenix and Clove for ultimate interaction and against chip damage and Sova ultimates; never replace a heavy shield with it; the coach says about 30 percent of ranked rounds can benefit
+  - When: You have extra credits beyond the heavy shield
+  - Why: Regen shield helps against chip damage and ultimate abilities
+  - VOD check: Check whether the player buys it when it fits
+  - Exception: Patch/meta dependent (video date, Warden release).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5_shk-Frm0E&t=200s)
+- **C0500** [Economy and weapons] Pair the Bandit with agents whose utility is cheap, such as Jett with one smoke or Phoenix with Molotov or wall
+  - When: Pistol round buy
+  - Why: You do not need more than that on those agents in the first round
+  - VOD check: Check pistol round buys
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gd3tfLKboUc&t=183s)
+- **C3720** [Economy and weapons] Choose Vandal if you hold long corridors or mid, play behind the team (for example Sova or Sage) and take mid to long range fights; it suits players good at aim and single taps. Choose Phantom if you are an entry fragger or camp near sites and fight close range in front of the team (for example Jett, Phoenix, Raze); it suits players good at spray control.
+  - When: Player picks the rifle for the role
+  - Why: Vandal gives one-shot headshots at any distance; Phantom gives better close-range time to kill and magazine.
+  - VOD check: Check whether the rifle matches the agent role and typical fight distance on the map in the VOD.
+  - Exception: Patch/meta dependent (closed beta video).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=m9rGUkt0F34&t=443s)
+
+## Entry
+
+- **W264** [Entry] Spend the temporary life clearing the smoke and back site before chasing footsteps toward spawn.
+  - When: Phoenix uses Run It Back while a hidden defender threatens teammates from a back-site smoke
+  - Why: A missed close defender can ambush the group while Phoenix runs into a separate crossfire.
+  - VOD check: Compare the team’s route with which pockets the ultimate actually cleared.
+  - Exception: Take a different route if a teammate has already secured the pocket.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ulw954XslsI&t=639s)
+
+## Flashes
+
+- **W073** [Flashes] Prepare for a flash out of the smokes as the team enters.
+  - When: Double smokes obscure Heaven and Phoenix is defending
+  - Why: The smoke edge can hide a pop flash until it bursts.
+  - VOD check: Check Phoenix’s last location and who can play anti-flash.
+  - Exception: Do not assign a flash threat to an eliminated agent.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=1IjI3CLw2wE&t=169s)
+
+## Gunfight technique
+
+- **B0038** [Gunfight technique] Do not stand still and spray a full magazine into a wall. Shoot a couple of bullets and leave quickly, and turn around when the Raina dismisses; be light on your feet.
+  - When: Fighting through a Phoenix wall or following a Raina in dismiss
+  - Why: Standing still like a turret lets the enemy flash or walk through the wall from any direction.
+  - VOD check: Check whether the player stands still to hold a long spray or moves after a few bullets.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xPU0EgL5pMo&t=333s)
+- **B0105** [Gunfight technique] Take out the flash and gun instantly after contact: know before the contact that you will flash and swing right away; be as quick as possible with your utility, because in higher ranks a millisecond of hesitation matters.
+  - When: Phoenix takes contact and then peeks without an instant flash
+  - Why: A tiny delay lets a fast enemy path and kill you.
+  - VOD check: Measure the time between contact and the flash in the footage.
+  - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=409s)
+- **B0107** [Gunfight technique] Flash before you peek, even out in the open, then dodge and peek; path left, flash right and then shoot instead of moving forward into the enemies.
+  - When: Phoenix peeks two enemies without the gun out and moves forward into them
+  - Why: Moving forward into the enemies and having the gun not fully out leads to losing the duel.
+  - VOD check: Check whether the player flashes first and which way they path.
+  - Exception: Flashing around corners is the usual way, but the open flash also works.
+  - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=559s)
+- **C0708** [Gunfight technique] Do not take that fight with Outlaw
+  - When: Neon holding an angle with Outlaw against Phoenix flashes and Yoru clones
+  - Why: Phoenix can flash and the Yoru clone makes it unclear who is who
+  - VOD check: Look for fights taken against Phoenix and Yoru with a slow weapon
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=632s)
+- **D0077** [Gunfight technique] Flash while you are moving through the wall or while jumping, instead of flashing first and then moving through. A flash thrown during movement makes the enemy look at you and also catches them off guard.
+  - When: Phoenix swinging out of a wall to catch defenders off guard
+  - Why: The defender cannot pre-aim the swing when the flash comes with the movement.
+  - VOD check: Check whether the player flashes and then moves in two steps or does both together.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=671s)
+- **D0199** [Gunfight technique] Practice insta flick spraying right after the flash; flash, swing, flick and hold the trigger even if your crosshair placement is off.
+  - When: Playing a flash agent such as Phoenix: your flash gives you the advantage in the fight.
+  - Why: The flash gives enough advantage that you can just insta flick and spray and get the kill.
+  - VOD check: Look at whether the player flashes and then flicks straight to the enemy and sprays.
+  - Exception: Ion does not rage peek every time; he knows the timing for when to do it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ajpBlCMbUSk&t=1422s)
+  - ⚠ Coaches disagree: calmly find first target after flash versus insta flick and spray after flash
+- **D0318** [Gunfight technique] Keep jumping while crossing between the doors; the doors do not wall bang instantly so it is hard to die.
+  - When: Crossing between doors on Haven while fighting with Phoenix
+  - Why: Doors cannot be wall banged instantly so jumping in and out makes you hard to hit.
+  - VOD check: Check whether the player jumps in and out of the doors during fights.
+  - Look for on screen: Look for the player jumping while crossing the open gap between the lit Haven doors during a fight, instead of walking or standing still in the doorway
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=862s)
+- **D0367** [Gunfight technique] Keep your crosshair gapped on the angle he will swing from instead of pre-aiming the market space, take a small step out so you are not pre-fired, then move the crosshair over after the swing and scan before pre-aiming the spawn side.
+  - When: You know an enemy Phoenix is going to swing an angle
+  - Why: Pre-aiming the wrong space gets you pre-fired; this lets you hit the swing and then pre-aim the next spawn.
+  - VOD check: Check where the crosshair sits before an expected swing and whether the player steps out slightly.
+  - Look for on screen: Check on the B Site doorway whether the player holds the crosshair gapped off the corner edge where an enemy swings rather than hugging or drifting past the doorway.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=128s)
+- **D1292** [Gunfight technique] After you flash, do not panic spray. Calmly find the first target and kill him first, then take the second and third. Only after the first kill can you spray freely.
+  - When: Phoenix player flashes through an angle and sees multiple enemies.
+  - Why: Instant spraying after the flash causes you to miss and die; a calm first kill gives you a chance to move again and take multiple kills.
+  - VOD check: Check the first shots after each flash and whether the player sprays immediately.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iM9Qtuupfqk&t=4s)
+  - ⚠ Coaches disagree: calmly find first target after flash versus insta flick and spray after flash
+- **D1294** [Gunfight technique] Swing with the flash and take your time on the first kill so you can get multi-frags instead of crouch-spraying.
+  - When: Phoenix has a flash and the enemies are around the corner.
+  - Why: Many multi-frags are lost by instant spraying.
+  - VOD check: Check whether the player swings with the flash.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iM9Qtuupfqk&t=238s)
+- **D1794** [Gunfight technique] Get close to the wall before you swing and stop on the edge of the wall, so the flash covers everything you are exposed to; do not swing from far back, which only covers part of the angle.
+  - When: Swinging out with a flash that blinds only yourself (Phoenix-like flash or Reyna's flash)
+  - Why: A close swing exposes you to all angles at once and the flash is maximally useful there.
+  - VOD check: Check how close to the wall the player is when he flashes and swings.
+  - Exception: If you left-click a thrown flash like Kayo, back up on the wall instead of overexposing.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5YadCiGL8a0&t=355s)
+- **W1017** [Gunfight technique] Have cover ready to go, back up after taking your shot and live
+  - When: Holding with an Operator when the enemy team has flashes such as Phoenix and Reyna
+  - Why: Flashes are good for pushing Operators, and Phoenix can walk up and flash you easily
+  - VOD check: Operator player caught in the open with no cover when a flash lands
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=iluPU_NVrv8&t=8644s)
+
+## Lurking
+
+- **B0003** [Lurking] Join the team and take the site as a unit instead of waiting for a play that might happen, then deal with the flank together afterwards.
+  - When: Lurker is positioned to punish one possible enemy play, such as a Phoenix teleport, while the team is taking a site
+  - Why: A 4v3 into the site is much easier than 3v3 with you gone, especially when defenders are on bonus rounds with weaker guns. Killing the one flanker does not help the teammates on site.
+  - VOD check: Look at rounds where the lurker kills one flanker but the team on site loses the fight without him, or where the lurker did nothing for the main take.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=128s)
+
+## Mindset
+
+- **C0405** [Mindset] Repeat what worked most in regular time or punish what the enemy did most, such as waiting for the Phoenix flash
+  - When: Overtime
+  - Why: Patterns repeat in overtime
+  - VOD check: Check overtime adaptation
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=1945s)
+- **D1186** [Mindset] Push spawn instead of falling back, for example after killing a Phoenix when pushing A main on Sunset or at top mid on Ascent; keep the ego of a duelist.
+  - When: Duelist deciding whether to push forward or fall back after a kill, on Ascent mid or Sunset A main
+  - Why: It keeps the enemy on the back foot and keeps the map control you took.
+  - VOD check: Look for kills after which the duelist retreats instead of pressuring spawn.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mnUp90kWAmw&t=281s)
+- **W608** [Mindset] Run the prepared step: say in your head he will swing there and I am ready, predetermine how you will take the fight (crouch spray, strafe between bullets, or bait a teammate), label two or three options, pick one, and make sure the result is one of you dying
+  - When: You know that an enemy such as Phoenix is on a site but you do not know exactly where
+  - Why: The fight needs a planned outcome before it starts; the angle should be chosen to avoid second exposure and give a distance advantage, like stepping to the door side that does not expose you to tree
+  - VOD check: Look for whether the player picks a plan before engaging or just points and shoots
+  - Exception: He says there are scenarios for gathering information but wants the student to just fight.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=19866s)
+- **W623** [Mindset] Look for something in which you are better than the enemy, call them bad at it, and call yourself good at that thing, then duel that player on it, for example a Phoenix who is bad at dueling or a player weak at long angles
+  - When: The player talks about luck and does not see themselves as better than the enemy team
+  - Why: A little ego is the confidence needed to fight; the player says things like I got lucky and is unlucky when losing, which is not how confident players talk
+  - VOD check: Look in the VOD for any sign of thinking you are better than a specific enemy and acting on it by dueling them
+  - Exception: Not a big ego needed, just a glimpse in anything, baby steps.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=23100s)
+
+## Mini-map
+
+- **C1735** [Mini-map] Watch the market from your position for the Phoenix instead of watching CT; market or B main is the best gamble, and if he is CT he needs lots of time to come around.
+  - When: Jett pushes left side and the team has a Phoenix on the other side
+  - Why: Use the correct gamble for where the enemy can be.
+  - VOD check: Check the mini-map call.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=708s)
+
+## Movement
+
+- **C3691** [Movement] Bunny hop through it: bind jump to scroll wheel and jump again just before landing, repeatedly.
+  - When: Player walks through slowing or damaging utility like Sage slow orb or Phoenix molotov
+  - Why: Hopping keeps friction from slowing the player, speeds up passing through terrain and abilities, and takes much less damage from Phoenix fire; a Sage slow orb is crossed in two or three hops.
+  - VOD check: Check whether the player walks through slow orbs or fire instead of hopping.
+  - Exception: Bunny hopping only gives a slight speed boost that fades quickly, so it is not a major speed tool.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1ZcaoJPM2AM&t=679s)
+
+## Offense
+
+- **W1119** [Offense] Call a fake on that site with a lone rat or ambusher left in your spawn to kill the flanker, then take that gun and hit the other site; announce the pattern to your team.
+  - When: The enemy repeatedly flanks when you hit a particular site, such as a Phoenix flanking when you hit B
+  - Why: When an enemy flanks every time you make noise on a site, you can exploit the pattern and get a free pick or free site.
+  - VOD check: Repeated hits to the same site where the same flanker keeps appearing and no adaptation in the call.
+  - Exception: If the read is wrong you may lose a bit, but it is not round-losing.
+  - said by woohoojin (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=iD5At8kjTLY&t=665s)
+
+## Operator
+
+- **C0242** [Operator] Hold the potential peek through the wall because Phoenix players commonly flash peek; support teammates when you see this utility; an enemy swinging without info or utility is a free pick; Operator needs positioning, crosshair placement and anticipation based on enemy utility
+  - When: Enemy Phoenix used the wall and molotov and you hold the Operator
+  - Why: Enemy utility and position give reads
+  - VOD check: Check anticipation of Phoenix peeks
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=871s)
+
+## Post-plant
+
+- **C0034** [Post-plant] Jiggle peek to pull enemies off the spike, commit once you are certain you can win, and cook the flash to engage the next enemy for a free kill
+  - When: You hold a post-plant with a Phoenix flash after a teammate contact
+  - Why: A crouching enemy is a static target and an easy kill
+  - VOD check: Check peek discipline and flash timing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=520s)
+- **W2859** [Post-plant] Check that no single utility, such as the first Killjoy molly, or the death of one user like Viper or Phoenix, opens a window to defuse; add a backup or place it so it cannot be broken.
+  - When: You design a planted-bomb stall plan with several utility pieces that can each be shot or whose users can be killed
+  - Why: A perfect or pro enemy team who knows the setup can shoot the first molly and kill the users, leaving a gap that lets them get on the bomb.
+  - VOD check: In a post-plant, look for a gap where nothing covers the bomb because a utility was shot, broken, or its user died.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=702s)
+
+## Practice
+
+- **C2733** [Practice] Either open a new account and place again to reach Silver or Gold, or on a single account do much more aim training, improve crosshair placement, and improve positioning relative to enemies and allies; use simple agents such as Reyna, Jett, Omen, Raze, Phoenix, KAY/O and avoid sentinels.
+  - When: Player is placed in Iron and wants to rank up
+  - Why: Low ranks have many smurfs and trolls; mechanics, crosshair placement and positioning are the way out; sentinels are not needed in those lobbies.
+  - VOD check: Check crosshair height, positioning versus enemies and allies, and the agent pick.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3ioJCY4zvHE&t=792s)
+- **D0676** [Practice] Practice the timing style on Clove, Phoenix or ISO, which allow a risk-free run down, and treat it as an experiment instead of copying it on every agent
+  - When: Player wants to copy Kane Zera run down style
+  - Why: Kane Zera has thousands of hours of reps; the kits of Clove with ult and ISO with a shield stack the cards in your favor
+  - VOD check: Check which agent the player tries risky timings on
+  - Exception: Do not burn your Elo; do not do it every round
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hcXBI5jq7nQ&t=271s)
+- **W2347** [Practice] Choose pros with controlled aim to copy (for example sick, Derke or cryo for Phoenix) and avoid watching players whose aim is mostly flicks
+  - When: A player copies flick-heavy aim styles from pros
+  - Why: Most people do not aim like the flick-heavy pros, who have the mechanics to make it work while players at this rank do not
+  - VOD check: Check which players the student watches for aim style
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=h65j2UglIJ0&t=772s)
+- **W422** [Practice] Find an experienced high-level Phoenix player on this map and log attack and defense routines, or use a more familiar pick with usable examples.
+  - When: A Phoenix specialist on Ascent rarely uses abilities during the site hit
+  - Why: An unusual choice is harder to learn when the player has no repeatable way to convert its abilities into space.
+  - VOD check: Compare the first utility and path in each example to the student’s actual hits.
+  - Exception: This is a preparation problem. An unconventional pick alone is not an error.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=gDsCw9HJV9g&t=1188s)
+
+## Raze defense
+
+- **D1094** [Raze defense] Throw the nade early at the spot that lands where they would jump up on the box so the rush is cancelled, not a late nade that they push through; then place a Satchel so the Phoenix runs into a checkmate, and fight behind the nade.
+  - When: Enemy is rushing short with Phoenix, Sky Dog and flashes and you are Raze nearby
+  - Why: A slow nade only cancels Sky Dog; they keep swinging and push through it.
+  - VOD check: Check nade timing and landing spot relative to the enemy rush; late nades that land after they are already swinging are the mistake.
+  - Look for on screen: Look for the Raze nade thrown early at the box where the Phoenix would jump up, not a late nade after they are already swinging
+  - Exception: Nade position is the main change, not the idea of fighting.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=760s)
+
+## Retake
+
+- **D1505** [Retake] Do not rotate through B link unless you are the B link player, you get stuck in the choke point. If late, go spawn and take fights from there. Hold the firewall for the bomb and wall off the bomb directly; do not place the wall so they can spam the bomb. If retaking A late, go Secret instead of Flower, and Molly through the window.
+  - When: Retaking B on Pearl as Phoenix
+  - Why: Link is a choke point and Flower feels bad to get out of; a wall directly on the bomb stops the defuse spam.
+  - VOD check: Check the retake route and wall placement.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=d2jl_tEzdHI&t=395s)
+- **D1597** [Retake] With molly: lob the molly, flash and go out; if you have no wall, aim the wall toward default, jump through it and pull it down and flash, so you land close to default. Both options exist, so choose based on what you want to do
+  - When: Phoenix retaking a Haven site with molly and wall available
+  - Why: Different setups give different options for the retake; molly clears the corner
+  - VOD check: Check Phoenix retake utility order and landing spots
+  - Exception: If you do not have molly or wall, jump through and flash out.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ytEh5thK5Uw&t=250s)
+- **D1598** [Retake] Do not wall plus molly together if you want to kill the defender who must go out wide from the molly; if you wall him off he just stays back
+  - When: Phoenix on a Haven retake deciding whether to use wall with molly
+  - Why: The molly forces him to move and walling blocks the kill you want
+  - VOD check: Check whether the wall blocks the player the molly was supposed to flush
+  - Look for on screen: Look at the order of Phoenix utility on the retake: check the wall is not placed between the molly and the defender who must run out wide
+  - Exception: Use the wall when you do not want to fight him.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ytEh5thK5Uw&t=328s)
+
+## Rotations
+
+- **C0091** [Rotations] Hold the aim area of the map (long, short and main triple-stacked) and play refrags together
+  - When: You killed the Sova and the Phoenix may flank or lurk
+  - Why: Enemies who flank can be caught by a team setup that trades
+  - VOD check: Look for solo holds instead of a stack
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=520s)
+- **W1217** [Rotations] Rotate immediately and sprint or fast flank, with your knife out and moving to the angle, after the very first info and do not wait; assume the first fake is real in solo queue
+  - When: You are on defense and info arrives, such as a KAY/O knife and a Phoenix ultimate toward B with nothing seen on tiles
+  - Why: You started rotating about 10 seconds after a higher rated player would; Tenz is posted up on the angle before you decide to pull the knife
+  - VOD check: Rotation starts late; player is in the middle of the map or pulling knife while the attackers are already in position
+  - Exception: After the first fake, rotate slower, but that depends on the lobby; in solo queue people do not fake much.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=1028s)
+
+## Set plays
+
+- **W359** [Set plays] Arrange a trip to cue a Phoenix flash while the first attackers are separated from cover.
+  - When: A fast rush repeatedly catches the defense unprepared
+  - Why: A contact signal makes it easier to flash a vulnerable target instead of guessing the pace.
+  - VOD check: Check where the enemy will stand by the time the flash actually pops.
+  - Exception: Adapt if they break the wire or use a different route.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=USaBR66Jm14&t=1855s)
+
+## Smokes
+
+- **B0102** [Smokes] Do not use the wall in a way that gives the enemy close-range angles; scale against pistols from far away and challenge them at long range, and use a flash instead of the wall to remove them from the angle.
+  - When: Phoenix runs into a smoke or places a wall against enemies holding pistols or a Shorty
+  - Why: Pistols are strong up close; the wall creates close-range angles and gives them space to move up and play.
+  - VOD check: Look for Phoenix throwing the wall and running through it in close quarters on a round against pistols.
+  - Look for on screen: Check on the minimap or tactical view whether the smoke sits directly in the site doorway choke rather than leaving close-range space.
+  - Exception: The wall is fine on a gun round with rifles.
+  - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=219s)
+- **C2409** [Smokes] Use the smoke as cover from the flashes, then surprise the enemies; also use a high one-way smoke when enemies push from both short and A main to block that push, on defense or in post plant
+  - When: Enemy has pop flash agents such as Sky, KAY/O or Phoenix and pushes toward A main on Ascent
+  - Why: Pop flashes are thrown close to A main and the smoke blocks them
+  - VOD check: Check the smoke at the time of the enemy flash
+  - Look for on screen: Look for the smoke landing between the enemy and the teammates at the time the enemy flash goes off, cutting A main from A short.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=435s)
+- **D0445** [Smokes] Use the Phoenix wall to close off an angle and use the other agent's smokes aggressively or elsewhere; Phoenix lets you use your two dome smokes at other spots.
+  - When: Attacking with Phoenix wall on Summit with a smoke-heavy partner such as Clove
+  - Why: The wall replaces a smoke, which frees other smokes for different places.
+  - VOD check: Check whether the wall is replacing a smoke and where the freed smokes are used.
+  - Look for on screen: Look for the Phoenix wall placed to seal an angle at the entry, and check where the other agent's smokes go instead (not on that same angle)
+  - Exception: Patch/meta dependent (video date).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=116s)
+- **W2081** [Smokes] Before throwing, ask what position the smoke gives the enemy, such as a safe spot to pop a flash from behind it, and what it does to your own team (it can leave a teammate stuck in the open against the pop flash); place the smoke where your team stays connected
+  - When: You are about to throw a smoke and an enemy Skye or Phoenix could use it
+  - Why: Smokes are neutral abilities; the person who throws the smoke is responsible for knowing how the enemy can use it; known Skye flash zones are an easy way to exploit it
+  - VOD check: Look for a defender or attacker smoke followed by an enemy flash coming from behind that smoke and killing a teammate left alone in the open
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=10mUnrhmp7s&t=336s)
+
+## Teamplay
+
+- **C2141** [Teamplay] Think on the move and make quick decisions. When time is low, activate dash to push a Phoenix on the site and use the mini-map to check that your teammate is ready to fight
+  - When: A teammate is left on the bomb site and you need to decide where to go
+  - Why: Time pressure and mini-map information inform a decision
+  - VOD check: Jett pushes without checking whether a teammate is ready
+  - Exception: The coach admits he was wrong in one read: never fully trust solo queue teammates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LxHsVBKTNlM&t=250s)
+
+## Trading
+
+- **C0721** [Trading] Isolate the Phoenix fight before Astra connects with him, using the wall to aggress and cover your back, and move fast
+  - When: Three versus two where Phoenix is in ramp and Astra in city
+  - Why: Splitting them breaks their teamplay
+  - VOD check: Check use of the wall to separate enemies
+  - Look for on screen: Check whether the player uses the smoke/wall to block off one opponent while pushing to isolate the other enemy on A site.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=1548s)
+- **D0013** [Trading] Bait harder and let your Clove go in first, then swing the healer. Taking the fight on the enemy who will rotate is the correct macro play.
+  - When: Fighting a Phoenix or a player that just healed, after you have killed one of the site players
+  - Why: The enemy just spent a heal and is rotating, so letting your teammate take the first fight and swinging after is better.
+  - VOD check: Look at who enters first and whether the player swings after their teammate.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 3 NA leaderboard); [source](https://www.youtube.com/watch?v=09Z1Na2w_GQ&t=969s)
+- **W2134** [Trading] Stand right above or very close to the teammate so you trade them instantly; do not stand far away where you are late to the trade
+  - When: You play a contact on Phoenix or take a first contact for a teammate in a high rank lobby
+  - Why: At Immortal or Radiant an enemy can kill Phoenix and swing expecting the trade; being near makes the enemy's swing impossible and wins the fight
+  - VOD check: Check the distance between player and the teammate taking contact and whether the trade is instant
+  - Exception: If the enemy is not good enough to expect the trade, distance matters less.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=490s)
+
+## Utility
+
+- **W3071** [Utility] Expect the Phoenix flash and tuck behind a pillar or cover so you are not caught, then trade the Phoenix when he commits.
+  - When: Enemy Phoenix has a pop flash and your own wall is not up yet or is late
+  - Why: A pop flash can kill a teammate and blind you if you stand in the open; being tucked means the flash does not blind you and you can kill him back.
+  - VOD check: Player standing in the open after a Phoenix pop flash with a late wall and getting blinded.
+  - said by dopai, woohoojin (agreement 2); coached rank: Platinum; [source](https://www.youtube.com/watch?v=kr9HBCjKgYI&t=2345s)
+- **B0166** [Utility] Do not tether too early: wait for Reyna and Chamber to get into position, then tether, Prowler and scale out with the Phoenix; tether to get them low and then spam; use Prowler to do something if the tether is wasted.
+  - When: Fade throws a tether early with Reyna and Chamber not yet in position
+  - Why: Tethering too early wastes it and does not help your team win the fight.
+  - VOD check: Check the timing of the tether relative to teammates getting in position.
+  - Exception: You cannot control the Phoenix.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=148s)
+- **B0214** [Utility] Use the ult to clear everything and combine it with missiles, the Tejo ult and Phoenix utility before planting; this is basically an unlosable round.
+  - When: Player revives a teammate and has multiple abilities available for a 4v4 attack
+  - Why: The ult clears the site and gives overwhelming utility for the plant.
+  - VOD check: Look at how the player chains utility with an ult before the plant.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=266s)
+- **C0035** [Utility] Get the maximum from utility instead of its basic purpose: for example place the Chamber teleport on top of the double boxes to take an off angle when you go for the aggressive Operator peek
+  - When: You use a mobility or utility ability like Phoenix or Chamber teleport
+  - Why: A surprise off angle gives an extra fight and a kill
+  - VOD check: Look for utility placed to create off angles rather than only for escape
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=549s)
+- **C0179** [Utility] Use the sound and enemy movement to know whether the destination is safe; you cannot teleport into the enemy Phoenix. Teleport under and take later fights
+  - When: You use a teleport to reposition and continue fighting
+  - Why: Teleporting into the enemy's path loses the player
+  - VOD check: Check where the teleport landed
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=823s)
+- **C3606** [Utility] Use two Molotov lineups: stand at the wall, line the crosshair between two edges slightly below a corner and throw so the Molotov goes up and drops straight onto the boxes; for the other corner, use the other edge, line up between two edges slightly above the angle, and throw.
+  - When: Attacking Bind with Phoenix, clearing the bathroom area where enemies hold boxes or a specific corner
+  - Why: Molotov clears those spots so you can focus on other sides of the map.
+  - VOD check: Check where Phoenix's Molotov lands when clearing the bathroom area and whether enemies were holding those spots.
+  - Look for on screen: Check that Phoenix throws the Molotov from the wall in this corridor so it lands on the boxes and corner, and whether enemies were holding that spot
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=802s)
+- **D0073** [Utility] Do not flash right away every time; consider holding the flash and using it off timing, because flashing early can give the enemy information and wastes the flash.
+  - When: Playing Phoenix with a flash while your teammate or yourself is about to swing
+  - Why: The flash is strongest when it catches enemies off guard.
+  - VOD check: Check whether the player pops the flash at the first sight of an enemy instead of timing it with the swing.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=402s)
+  - ⚠ Coaches disagree: hold the flash and use it off timing versus use flashes early
+- **D0075** [Utility] Take mid in sections: use smokes and a wall to secure the space, wait for the smokes to fade, and then continue. Keep a flash to punish a fast rotation from top mid to the link.
+  - When: Playing Phoenix on attack and you want to take top mid on Corrode
+  - Why: A flash placed to punish the rotate delays defenders, so your teammates can fight the A attackers while the rotators arrive late.
+  - VOD check: Check whether the attacker flashes into a smoke before clearing it, or waits for the smoke to fade first.
+  - Look for on screen: Check on the minimap whether attackers take Corrode mid in staged sections (stopping around Mid Bottom/Mid Top with utility) before committing toward A Link.
+  - Exception: Rotations that go through spawn are not delayed by this flash.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=548s)
+- **D0076** [Utility] Wait for the smoke to fade so you can clear the angles, and do not flash out of the smoke tempted by the flash. Throw a molly close to cover when you expect the defender to be close with a shotgun.
+  - When: Clearing a smoked mid on attack with a Phoenix
+  - Why: Flashing through the smoke gives up the clearing and exposes you, and a close molly handles defenders sitting tight.
+  - VOD check: Check whether the player flashes out of a smoke and dies to an unchecked angle.
+  - Look for on screen: Check whether the player waits for the smoke blocking the corridor edge to fade before clearing rather than flashing blind out of it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=582s)
+- **D0148** [Utility] Use the molly position to know which side the Phoenix is on, dodge the flash, then one tap him while he recovers from his ult, using the Prowler and a prepped flash to take the site.
+  - When: Fighting a Phoenix after he throws a molly
+  - Why: The molly tells you where he is, and an ult user cannot dodge when he recovers.
+  - VOD check: Check whether the player uses the enemy molly position to place the fight.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=j2Gijc_i_E0&t=1545s)
+- **D0316** [Utility] Use a low flash at close range because a high flash pops above an enemy's head, and time the flash off a noise or teammate.
+  - When: Phoenix flashing at close range
+  - Why: A low flash is better at close range.
+  - VOD check: Check the height and timing of close range flashes and whether they hit.
+  - Look for on screen: Check the height of Phoenix curveball arc in close-range fights to ensure the flash pops at enemy eye level rather than high above their head.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=787s)
+- **D0317** [Utility] Prefer a flash that blinds around the corner and consider a jump flash on the second flash to get max space and be wider on the re-swing; a left flash blinds a teammate unless called.
+  - When: Phoenix flashing around a corner with a teammate beside you
+  - Why: A left flash is less intuitive and can blind your teammate; the jump gives wider re-swing.
+  - VOD check: Check whether flashes blind teammates and whether jump flashes are used.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=825s)
+- **D0322** [Utility] Molly first and then flash, or if only one utility is used, wall and go out. Flashing alone into smoke is a gamble.
+  - When: Phoenix flooding a site where another defender is in a smoke
+  - Why: The second player coming through may not be blind inside the smoke and can swing back and kill you.
+  - VOD check: Check whether the Phoenix uses molly or wall before the flash or relies on only a flash.
+  - Look for on screen: Check whether Phoenix deploys his molly or wall to clear the hidden corner or smoke before committing a flash and swinging onto site.
+  - Exception: With a jump flash after a molly you get the kill anyway.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=1358s)
+- **D0324** [Utility] Throw the flash so it pops outside the smoke at the edge, and when you are inside the smoke throw high because it goes out and is hard to dodge.
+  - When: Throwing Phoenix flashes near a smoke edge
+  - Why: The flash pops outside the smoke and is harder to dodge when high; the timing is better if the enemy is already outside.
+  - VOD check: Check whether flashes pop at the edge of or outside the smoke.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=1664s)
+- **D0535** [Utility] Pop a cage so the enemy has to use utility to go through it, such as the Phoenix flash, and have another cage to sit in and act as an anti-flash; when they flash, you go through and get the kill. Throw unusual cages on site against flashes.
+  - When: Holding a site with Cypher against a Phoenix flash
+  - Why: One cage forces the flash and the other acts as anti-flash.
+  - VOD check: Check whether the Cypher places a second cage as anti-flash.
+  - Exception: Works if you have a spare cage and stay on site.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=617s)
+- **D1295** [Utility] Flash toward where the enemy will be, not the wrong angle: peek the first angle and flash around the other one so the Chamber is blind. Do not flash the angle where nobody stands.
+  - When: Phoenix flash peek against a Chamber.
+  - Why: The enemy is blinded when the flash is thrown where he stands; the wrong flash does nothing.
+  - VOD check: Check where the flash lands relative to the enemy.
+  - Look for on screen: Check whether the player curves the Phoenix flash around the active enemy doorway opening rather than flashing an empty angle.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iM9Qtuupfqk&t=351s)
+- **D1351** [Utility] Throw the flash high so it pops where players crouch behind the box; high is better than normal flash in this case.
+  - When: Phoenix needs to flash players who hide behind a box.
+  - Why: A high flash reaches the player hiding behind the box and he gets blinded.
+  - VOD check: Check the flash height compared to the box.
+  - Exception: The coach says it is not for every example.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xshj1VHShZU&t=328s)
+- **D1600** [Utility] Look more to the side, away from the wall, when throwing the flash so it curves and pops faster at the corner; the more you look into the wall, the longer the enemy sees the flash coming, and looking away makes it pop right on the corner
+  - When: Phoenix flash popping too deep around the corner and missing the enemy
+  - Why: When the flash starts in the enemy view line they see it the whole time, and looking away reduces what they see and the travel time
+  - VOD check: Check how the flash is thrown: crosshair direction relative to the wall and where it pops
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ytEh5thK5Uw&t=576s)
+  - ⚠ Coaches disagree: aim crosshair into the wall for the flash versus look away from the wall
+- **D1601** [Utility] Use flashes early on both offense and defense and play close to get contact and map control; do not hold for 13 seconds before first contact
+  - When: Phoenix on offense or defense who does not use early flashes or just holds short
+  - Why: Slow or safe play gives the opponents time to do things; getting a kill and map control is better
+  - VOD check: Check the time of first contact in rounds and whether flashes are used early
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ytEh5thK5Uw&t=663s)
+  - ⚠ Coaches disagree: hold the flash and use it off timing versus use flashes early
+- **W1766** [Utility] Assume they are not fully blind unless the flash is Phoenix's; only Phoenix flash lets you assume they are flashed for sure
+  - When: You flash enemies and wonder whether they are fully blind
+  - Why: Other flashes are often partially dodged or ready for it
+  - VOD check: Player swings into enemies that were only half flashed and dies
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c1a2BMAOx5U&t=1152s)
+- **W1929** [Utility] Do not support flash for teammates at the start of the round; keep your flash for your own fight after a kill or for a clear off angle.
+  - When: Phoenix or Raze style flashes thrown to help a teammate peek around a corner (support flashing) at round start in low ELO
+  - Why: Flashing early telegraphs the push and slows you down, which gives the enemy time to counter; player coordination is not reliable at this ELO.
+  - VOD check: Look for flashes thrown at round start that reveal the site being pushed and result in the enemy countering.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=s9CAD6UXU0A&t=1829s)
+- **W2132** [Utility] Do not throw the flash if the teammate (for example Phoenix) is not ready to use it; you gain nothing
+  - When: You are about to throw a flash with a teammate who is not ready to follow up
+  - Why: A flash without a follow-up reveals your team and wastes the utility
+  - VOD check: Look for flashes thrown when no teammate peeks after them
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=408s)
+- **W2264** [Utility] Place the grenade so it blows up right where the fight happens, close enough that the second man can swing out on the explosion
+  - When: A Raze throws a grenade to help a Phoenix teammate who is second man, but it lands too far back from where the enemy actually stands
+  - Why: A grenade that lands far back is not good enough for a Phoenix who has no dash, no satchel and no speed buff, so he cannot beat the enemy timing
+  - VOD check: Watch the damage or explosion location of the teammate's grenade versus where the enemies are standing when the teammate peeks
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=95s)
+- **W2757** [Utility] Flash into the open space; if you want to be better, use your wall to get out to the open area and flash around the wall so you can peek into the space easily
+  - When: Enemy is out in the open with no close cover and you are a Phoenix with flash
+  - Why: Phoenix flash cannot be dodged and a stuck enemy in the open has no cover
+  - VOD check: Phoenix runs out into the open without using a flash or wall when an enemy is exposed in an open space
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=p83w9CVhCUU&t=864s)

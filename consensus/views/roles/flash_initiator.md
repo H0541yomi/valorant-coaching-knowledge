@@ -1,0 +1,1972 @@
+# Role: flash_initiator
+
+332 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **C1869** [Agent usage] Buy a Shorty as a secondary whenever you have or are close to the Yoru ultimate; combine the ultimate with another ability such as getting behind an enemy and dropping the clone in front for a backstep kill, or pop flash then exit and delete; place the teleport on a safe location so you can escape after a kill; Shorty effective range is about 0 to 4 meters
+  - When: Yoru ultimate and clutch with a Shorty
+  - Why: The ultimate with a shotgun is hard to counter when you isolate one enemy
+  - VOD check: Check the secondary weapon and ultimate position
+  - Exception: Not for 2v1 where a long rotation is better
+  - said by charlatan, woohoojin (agreement 2); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=844s)
+- **B0317** [Agent usage] Be snappy instead of sending the dog first; pop your flash together with Reyna's eye so the enemy is flashed twice.
+  - When: Skye on a team with a Reyna and you are about to push a site.
+  - Why: The enemy turns away from your flash or gets hit, then comes back into the angle and meets the second flash; the combo is very strong.
+  - VOD check: Check whether Skye and Reyna time their flashes together or one after the other.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=118s)
+- **B0321** [Agent usage] Pop the Seekers so they follow the Chamber, and flash while he shoots at the seeker.
+  - When: Skye against a Chamber with an Operator.
+  - Why: The Chamber has to shoot the seeker, which opens him to the flash; this is very annoying for an Operator player.
+  - VOD check: Check whether Seekers and flashes are combined against an Operator player.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=308s)
+- **B0337** [Agent usage] Learn when to flash and pop flashes fast, since flashes give free kills here.
+  - When: Playing into players who sit in the open and use off angles in ranked.
+  - Why: Flashes are very annoying to play against in ranked, where players sit wide and off angles.
+  - VOD check: Check whether the player takes free kills with flashes.
+  - Exception: The coach says flashes are overrated on certain maps.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=1137s)
+- **B0417** [Agent usage] Pop flashes through the Viper wall.
+  - When: Playing Skye with a Viper wall in front of enemies.
+  - Why: Many Skye players do not do these pop flashes but pop flashing is very good with Skye.
+  - VOD check: Check whether the Skye pop flashes through the wall.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro; [source](https://www.youtube.com/watch?v=UvY6LeJYz18&t=90s)
+- **C0134** [Agent usage] Arm it and use it as a short range pop flash: arm it, drop it behind you or above, and peek together with it, or arm it, go into the site and pop it before peeking. Do not complicate it
+  - When: Hush has a flash and you are in a 1v1 with enemies that have no cover, or entering a site with few enemies
+  - Why: Fast pop flash is the simplest way to blind an enemy in a 1v1
+  - VOD check: Check that the right flash mode is used for the situation
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=5-lxi2vn3fY&t=1028s)
+- **C0135** [Agent usage] Throw it as a delayed flash that explodes as you enter the site, and develop lineups because the trajectory is identical to Killjoy nanoswarm; or drop it behind yourself on the ground as a delayed pop flash and peek with it; or throw it as a bouncing grenade and use a fake and reactivate it to flash enemies in a window
+  - When: You are executing or taking space with Hush flash
+  - Why: Enemies must look toward the flash and if they do not kill you in less than a second they are blinded
+  - VOD check: Look for lineups used on execute and pops timed to the peek
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=5-lxi2vn3fY&t=1101s)
+- **C0447** [Agent usage] Use them from Ascendant 1 and above or with a good team, since in low elo their utility is predictable and they are support characters
+  - When: Using scan-style initiators like Fade or Breach in ranked solo queue
+  - Why: They excel in team environments and are hard to carry solo with
+  - VOD check: Check team coordination with scan initiators
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=444s)
+- **C0448** [Agent usage] Start with Gekko, whose utility works for you and your teammates, such as Wingman, flash and Molotov used in many ways
+  - When: Learning initiators
+  - Why: His utility is hard to break in low lobbies, but becomes easy to counter as ranks go up
+  - VOD check: Check initiator choice versus rank
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=529s)
+- **C0493** [Agent usage] Use the stun to cover chokes and deny A short, with the bottom mid smoke giving mid control
+  - When: Playing Breach on Summit
+  - Why: Stuns cover chokes
+  - VOD check: Check use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2579s)
+- **C0643** [Agent usage] Use Breach as a support initiator, best with a duo partner (stun the area, the partner shorties and kills), and his utility on retakes to deny space; his flashes and stun are easy to dodge because of wind-up
+  - When: Playing Breach in ranked
+  - Why: Alone his utility gives less impact
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): bottom of A tier assuming a duo friend.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=687s)
+- **C0650** [Agent usage] Be mindful with his utility: throw Flash on timing to support peaks and entries, use Wingman to clear space and engage rather than only plant and defuse, and combine Molotov with other utility; pick abilities back up and reuse them two or three times per round
+  - When: Playing Gekko in ranked
+  - Why: He has the highest solo carry potential of any initiator for the majority of the player base, especially in low and medium elo, and is viable on almost every map
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): A tier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=1526s)
+- **C0654** [Agent usage] Avoid maining KAY/O in solo queue
+  - When: Playing KAY/O in ranked solo queue
+  - Why: His utility is narrow and predictable and easy to outplay
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): C tier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=2055s)
+- **C0660** [Agent usage] Avoid Reyna (play Iso instead), Sage (other sentinels offer more) and Skye (better initiators exist) for ranked solo improvement
+  - When: Considering Reyna, Sage and Skye
+  - Why: Reyna is nerfed and depends on kills; Sage is too passive and gives no info; Skye's utility is easy to destroy and gives less value
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): all C tier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=2721s)
+  - ⚠ Coaches disagree: Iso recommended for ranked improvement versus Iso to be avoided as a main
+- **C0869** [Agent usage] Phoenix is a good first pick: he has heals, a second life for six ultimate points, a wall, a molotov and strong pop flashes, and executes follow a fixed pattern such as curving the wall and flashing; Raze is easy to get value with in low and medium elo
+  - When: Low elo player starting out on duelist or flash agents
+  - Why: Easy to learn and gets a kill minimum most rounds
+  - VOD check: Check whether the low elo player follows the simple pattern of the agent
+  - Exception: Patch/meta dependent (2025 agent tier list); not best on every map
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=1410s)
+- **C0870** [Agent usage] Do not play Sova below Ascendant 1 and avoid Skye in low and medium elo; they are initiators for higher elo on maps where they are meta such as Abyss or Icebox
+  - When: Playing Sova or Skye in low elo
+  - Why: Sova lacks versatility and self-sustainability, and the common failure is using drone and arrows while teammates move in and die, leaving you 1v5
+  - VOD check: Check whether the Sova player uses info and then supports a push
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=1700s)
+- **C0912** [Agent usage] Pair Veto with agents that have aggressive utility such as Omen, Yoru, Jet or Breach, and combine his Teleport with teammates' utility to execute together rather than walking through chokes; he can work with any composition, even as solo sentinel
+  - When: Choosing team composition around Veto
+  - Why: Aggressive utility plus his Teleports allow combined executes
+  - VOD check: Check the composition around Veto
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=196s)
+- **C0918** [Agent usage] Use it to tank enemy ultimates or utility, such as standing in Brimstone ultimate and killing with a Vandal or Phantom, or running through Breach ultimate with a teammate to reach a site; take many small duels in tight corridors and off angles and regen between fights; it does not counter Jett knives or Chamber Operator
+  - When: Using Veto ultimate
+  - Why: The ultimate gives immunity to abilities and regen between fights for the whole round
+  - VOD check: Check whether the ultimate is used to tank utility and take many duels
+  - Look for on screen: When the Veto ultimate ("EVOLUTION") bar is active above the health HUD, check whether the player uses it to push through enemy utility and take consecutive duels rather than playing passively.
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=1191s)
+- **C0925** [Agent usage] Pick Cipher or Chamber as sentinel, Gekko (then Breach or Fade) as initiator, Omen as controller, and Jett or Yoru as duelist; avoid Vyse and Sova below Immortal 1 and avoid double controller (Viper) below Immortal 3
+  - When: Solo queue pick on Corrode, rank below Immortal 1
+  - Why: Cipher tripwires and camera suit the paper-thin walls and setups; Chamber's teleport covers a choke; Gekko is versatile and self-sustaining; Omen has the highest win rate; Yoru teleports solve the slow rotations; Vyse and Sova are hard to carry with and double controller costs win rate in lower lobbies
+  - VOD check: Check the agent picks against the map and the player's rank and whether the pick fits the team
+  - Exception: Patch/meta dependent (Corrode guide). Almost any agent can work on this map; Sova is strong at Immortal 1 and above, Vyse is strong at Immortal 1 and above, and Clove or Astra are alternatives at high rank.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=30s)
+- **C1060** [Agent usage] Use his fast flashes and utility for yourself and your team; he is strong with other initiators such as Tejo and in duo queue with a friend who plays duelist; good control or initiator depending on the map pool
+  - When: Playing Breach
+  - Why: His flashes are fast and his utility works for you and your team
+  - VOD check: Check how utility is used with teammates
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=930s)
+- **C1066** [Agent usage] Remember her utility is easy to destroy and she needs the right map pool; compared with Breach she lacks versatility; try her from Platinum 1 to Radiant but below Platinum there are better initiators
+  - When: Playing Fade
+  - Why: Dogs and reveal can be shot and enemies can one tap you inside the seize
+  - VOD check: Check if utility is shot and how it is used
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1250s)
+- **C1070** [Agent usage] Remember Kayo is a support who flashes for teammates and is not a solo carry; in solo queue you do not know whom you are supporting; he is still meta on Ascent
+  - When: Playing Kayo in solo queue
+  - Why: You play far from teammates and cannot control who benefits from your flashes
+  - VOD check: Check whether flashes help teammates
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1480s)
+- **C1087** [Agent usage] Use the first teleport for a fast rotation or to escape danger. Place the clone in advance and have a teammate bait the default position and destroy recon utility, then take the fight with a pop flash after enemies reveal the clone.
+  - When: Yoru on defense when you do not know what the enemy will execute this round.
+  - Why: Keeps your location hidden and lets you rotate quickly if the read is wrong.
+  - VOD check: Check whether the first teleport is spent as an escape or rotation tool and whether the clone is pre-placed on a bait spot.
+  - Look for on screen: On Haven defense, check the minimap early in the round to verify Yoru has a teleport positioned to rotate or escape away from A Long and a clone icon pre-placed on the default bait spot behind cover
+  - Exception: Only if enemies actually destroy the clone; the coach notes they did not and he should have popped the flash instead of self-blinding.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=360s)
+- **C1227** [Agent usage] Choose one dash or a double dash. The first dash can go up vertically; the second is horizontal only and must be committed. Use double dash to take space and one dash to close the gap on close enemies, such as with a Judge. If angles are cleared by utility (Sova drone, Skye, Fade, Gecko), you can enter with dash and use refract to kill from the new space instead of using refract to go in.
+  - When: Waylay's dash in two parts (light speed).
+  - Why: You do not need to enter with every ability.
+  - VOD check: Check whether the player uses full kit unnecessarily.
+  - Look for on screen: Check whether Waylay uses double dash (Fire) when needing space or single dash (Alt Fire) to close short gaps, and uses the vertical option only on the first dash rather than wasting the full kit.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JqbHh3ymnjk&t=328s)
+- **C1228** [Agent usage] Treat it as an initiator ultimate that buffs speed for your team and hinders enemies inside it, which combines with other abilities such as Teo ultimate, Breach aftershock, chaos or Phoenix molotov.
+  - When: Waylay ultimate.
+  - Why: It creates space.
+  - VOD check: Check ultimate use.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JqbHh3ymnjk&t=489s)
+- **C1293** [Agent usage] Suppress cannot cancel abilities already deployed (Cipher, Killjoy, Viper, Skye, Phoenix, Vyse ultimate) but can cancel or prevent abilities being deployed (Jet, Neon, Raze, Sova, Gecko, Chamber ultimate) and disables their utility for 7 seconds. Yoru is invincible inside his ultimate and is the best counter.
+  - When: Using suppression from Tejo drone.
+  - Why: Know what suppress can stop.
+  - VOD check: Check suppress targets.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=281s)
+- **C1295** [Agent usage] Be careful because it can stun you and teammates. It detonates two seconds after landing, stuns in a bubble (also behind objects), and works best combined with other damage abilities: stun first then delay the damage ability a bit. Examples: stun a choke point on Fracture A plus Breach aftershock; bounce stun from lamps on Bind plus Raze nades against a dashing Jet; Ascent mid with Phoenix Molotov lineup.
+  - When: Using Tejo special delivery (stun).
+  - Why: Timing matters because it takes 2 seconds.
+  - VOD check: Check timing between stun and damage.
+  - Exception: Timing matters less for plain executes; patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=440s)
+- **C1299** [Agent usage] It works like Breach ultimate but you control the start position and direction. It lands after 3 seconds, deals 60 damage per bomb, and is almost impossible to dodge vertically. The only consistent counter is to leave the ultimate completely. It combines with Breach and Fade ultimates and with or against Viper ultimate: it can cover the whole pit.
+  - When: Using Tejo ultimate.
+  - Why: Strong combination.
+  - VOD check: Check ultimate coverage.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=873s)
+- **C1456** [Agent usage] Clear the back of your team or give that info to teammates. Check for lurkers, clear the area, then go back and fight with teammates.
+  - When: After using Kayo knife as Cypher
+  - Why: One trip is not enough.
+  - VOD check: Look for backs of the team left unchecked.
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=768s)
+- **C1588** [Agent usage] Gecko is the most versatile and self-sustainable initiator; Phoenix is simple and falls off higher (cannot destroy Sentinel utility, no gap-closing tool); Breach needs team play, so consider him from Ascendant 1 (stuns are hit or miss); Skye and KAY/O fall off; Reyna is optimal low and medium Elo but suboptimal in high Elo.
+  - When: Choosing a flash agent
+  - Why: Self-sustainability and versatility drive the ratings.
+  - VOD check: Check agent choice for the situation.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1098s)
+- **C1591** [Agent usage] Newcomers and players below Ascendant 1 should main movement and flash agents rated B plus or above; for duelists focus on Jett, Raze, Yoru, Neon; initiators Gecko, Breach, Fade or Sova; sentinels Cipher, Chamber, Killjoy; controllers Omen or Clove.
+  - When: Newcomers choosing a main
+  - Why: Matches the best learning agents for the Elo.
+  - VOD check: Check the agent fit.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1508s)
+- **C1618** [Agent usage] Main Chamber on Icebox and Breeze for now and consider duelists like Jett or Raze, Gecko, Breach, Clove, Omen on Ascent where those agents work better.
+  - When: Player has about 200 hours and plays Chamber on Ascent
+  - Why: Match the agent to the map.
+  - VOD check: Check agent choice.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=2027s)
+- **C1780** [Agent usage] Use either a safe teleport placed in lamps so you can get out, or an aggressive teleport into the short B area; add a fake teleport to distract enemies then swing with a pop flash; avoid teleports that are neither safe nor aggressive
+  - When: Using Yoru teleport in a clutch or last-player situation
+  - Why: A teleport that is neither safe nor a rotation tool does nothing, while an aggressive fake teleport can pull enemy attention
+  - VOD check: Check what the teleport achieves each time it is deployed
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=2109s)
+- **C1886** [Agent usage] Use the grenade for a reason (pressure enemies, deny an objective, create an easier fight), not just for damage; remember the grenade resets after two kills so you have zero delay in decisions; combine with Breach stun or Fade seize to deny space, but track teammates' utility if they do not communicate
+  - When: Using the Raze grenade
+  - Why: Pure damage throws waste the utility; combos need timing
+  - VOD check: Check what each grenade achieved and whether combos use teammates' utility
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=78s)
+- **C1929** [Agent usage] Phoenix is adaptive: use the wall in various ways, pop flash through the wall, molotov to clear angles, and remember the ultimate costs only six points and acts as an extra life
+  - When: Using Phoenix
+  - Why: Good in every ELO and notoriously has high win rate in Radiant
+  - VOD check: Check Phoenix utility use
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=807s)
+- **C1933** [Agent usage] Astra needs a team built around her and is a monster in Immortal 3 and Radiant; KAY/O flashes are weaker than Skye, Breach or Yoru and his ultimate is easy to waste in solo queue
+  - When: Astra and KAY/O in solo queue
+  - Why: Astra has low solo carry potential and KAY/O relies on team
+  - VOD check: Check agent value versus teamplay
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=1041s)
+- **C2040** [Agent usage] Pre-activate your dash, anticipating the first fight. After killing, dash away not to escape but to change the angle for your next gunfight, and after engaging a Gekko dash and hide for a second to let your teammate distract him, then re-peek for an easy kill
+  - When: You are Jett in a first fight with enemies in hookah with Brimstone teleporter
+  - Why: Changing angles with the dash makes enemies lose track of you
+  - VOD check: Jett dashes without a purpose or after the fight
+  - Look for on screen: When contesting Hookah on Bind as Jett, check whether dash is pre-activated before first contact and whether the player dashes sideways to change angle after the first shot or kill
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rvRABXGw3AU&t=422s)
+- **C2278** [Agent usage] Pull out shrouded step and teleport; with good timing you can dodge Breach's ultimate completely
+  - When: Omen sees Breach ultimate or flash coming
+  - Why: Teleporting during the ultimate dodges it entirely
+  - VOD check: Check reaction to Breach ultimate or flash in the footage
+  - Exception: Timing must be right.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=495s)
+- **C2508** [Agent usage] Group agents by similar gameplay: recon (Sova, Fade), immobile map control (Brimstone, Sage, Viper, Killjoy, Cipher, Astra), pop flash (Reyna, Yoru, KAY/O, Phoenix) and high mobility (Omen, Chamber, Jett, Raze, Neon)
+  - When: Grouping agents by playstyle (not by role) when picking a main
+  - Why: For example Chamber plays more like Jett than Sage
+  - VOD check: Not visible
+  - Exception: Tier placements are Patch/meta dependent (video date, Act 3 era).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=350s)
+- **C2511** [Agent usage] They are worth maining around Platinum or Diamond but need good smokes and sentinel teammates because they rely on positioning, mechanics and space control
+  - When: Pop flash agents (Reyna, Yoru, KAY/O, Phoenix)
+  - Why: They offer fewer scenarios and adapt less
+  - VOD check: Check team composition fit
+  - Exception: Tier placement is Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=470s)
+- **C2903** [Agent usage] Hold off on flash-type initiators (Breach, Phoenix, Reyna, Skye, Yoru) until roughly Diamond skill, and learn them after a mobile agent.
+  - When: Choosing a main agent below Diamond
+  - Why: Coach says they are better for improvement than immobile agents but still depend on allies entering and are less useful for growth than high-mobility agents.
+  - VOD check: Check whether a flash agent player is using flashes to enter first or only supporting from behind.
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=241s)
+- **C3233** [Agent usage] Breach is a strong pick with three flashes but not top tier because he lacks mobility and cannot enter a site alone; his ultimate and flashes are strong
+  - When: Playing Breach
+  - Why: The coach compares him to Phoenix and Brimstone
+  - VOD check: Look for flash coordination with allies
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=1026s)
+- **C3234** [Agent usage] The coach's best composition is Omen, Jett, Raze, Sova and Breach
+  - When: Building a team composition for solo queue
+  - Why: It gives three flashes, recon, smokes, a blind and firepower
+  - VOD check: Compare the team composition with this
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=1065s)
+- **C3380** [Agent usage] Prefer Cypher, Sage, Brimstone, Omen, Breach, Sova or Viper over Jett, Raze or Reyna, since duelists add little to team compositions beyond personal firepower.
+  - When: Choosing an agent in a coordinated team environment
+  - Why: Utility agents help the team more in organized play; the coach says Reyna in particular gives little in team play.
+  - VOD check: Check whether the team composition has enough utility and control in a coordinated game.
+  - Exception: Raze gives some extra firepower; coach's opinion in 2020 meta.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cJa2ttFF-0k&t=131s)
+- **C3419** [Agent usage] Judge an agent separately for solo queue and team play: for example Breach, Brimstone and Sage are strong in both, Cypher is strong only with a team that knows how to attack, and Jett or Reyna are weaker in team compositions.
+  - When: Choosing an agent depending on solo queue versus a coordinated five-stack
+  - Why: An agent's value depends on whether teammates coordinate to use it.
+  - VOD check: Check whether the agent fits whether the team is coordinated or solo queue.
+  - Exception: Patch/meta dependent (2020-06-03, patch 1.0 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=n7P6n0pUz6k&t=3s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **C3545** [Agent usage] Pick agents with strong self-reliant abilities (Phoenix, Raze, Brimstone, Sage in the coach's list) for solo queue and agents that depend on coordination (Cypher, Sova, Viper, Breach) for a five stack or tournament play
+  - When: Choosing agents for solo queue versus a coordinated five stack
+  - Why: Team compositions and team play outweigh individual skill in coordinated play, while solo queue needs agents that carry without teammate follow-up
+  - VOD check: Check the agent picked vs the team's coordination level
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=82s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **D0702** [Agent usage] Play close to your cages: throw a second cage and go into it, use a trip high enough to dodge a Skye dog, and then knife out into the smoke to push
+  - When: Cypher on Split facing an enemy rush to his site after an early camera
+  - Why: Playing close to the choke lets you hold the site by instinct
+  - VOD check: Check whether the Cypher falls back or uses cages for the choke
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=453s)
+- **D0908** [Agent usage] Know that after a util is thrown it takes about one second to pick up and can be used again about ten seconds later (all of the kit except the Molly)
+  - When: Playing Gekko on attack or defense
+  - Why: This is what makes Gekko strong because you can reuse utility every round phase
+  - VOD check: Check that the Gekko picks up his orbs after use
+  - Exception: Patch/meta dependent (2024 Gekko buff).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cdzT-USLh-4&t=35s)
+- **D0909** [Agent usage] Use your flash early to take space and get info, then pick it up and use it again for the execute
+  - When: Playing Gekko on attack
+  - Why: Like a Skye flash or Sova dart, an early flash fights for space and gives info
+  - VOD check: Check whether the Gekko flashes early with teammates and takes space
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cdzT-USLh-4&t=50s)
+- **D0911** [Agent usage] Farm your ult orbs with Wingman and the plant, because he can get ult orbs twice in a round and so get three or four ults a half
+  - When: Playing Gekko with ultimate points
+  - Why: Wingman plants the spike and orbs get you ult points so he gets lots of ults
+  - VOD check: Check whether the Gekko gets the plant orb and kills for ults
+  - Exception: Patch/meta dependent (2024 Gekko buff).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cdzT-USLh-4&t=90s)
+- **D0912** [Agent usage] Take early space with the flash, get close to the site, use the ult to get in, plant, pick up Thrash, delay so it cools down (about 10 seconds), then use it on the enemy execute or retake or to take space proactively
+  - When: Having Gekko's ultimate (Thrash) on attack
+  - Why: You can use it for the execute and the post-plant, making it nearly a free round win
+  - VOD check: Check whether the Gekko uses the ult both for the execute and the post-plant
+  - Exception: Patch/meta dependent (2024 Gekko buff).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cdzT-USLh-4&t=110s)
+- **D0913** [Agent usage] Do not worry much about the Molly: use it to clear space on the execute, to delay in the post-plant, or on the spike if you are playing off site
+  - When: Using Gekko's Molly
+  - Why: Dopai says the Molly is less important than the other abilities
+  - VOD check: Check the Molly use: on the spike for offsite, to delay for onsite
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cdzT-USLh-4&t=140s)
+- **D0933** [Agent usage] Pick a simple agent until you are above Gold, such as Raze, Gekko or Jett, and Brimstone or Killjoy as decent but passive choices, and do not play overly passive on them
+  - When: Playing in Iron to Gold
+  - Why: A simple agent lets you focus on shooting mechanics
+  - VOD check: Check the agent choice for complexity
+  - Exception: Passive agents such as Killjoy and Brimstone require not playing overly passive.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pV0w5ldGHvU&t=170s)
+- **D1245** [Agent usage] Use the satchel to speed up the play: satchel into site to match the pacing of an Arena, up to hold the spawn smoke, or when Skye's dog goes to catch the enemy while he shoots the dog or is stunned.
+  - When: Raze defender or attacker has a satchel after throwing the grenade on Bind A.
+  - Why: The satchel catches enemies while they are busy or stunned, which speeds up the fight; the player was too slow to follow the dog.
+  - VOD check: Check whether the satchel is used in time with the Skye dog or smoke or is left unused.
+  - Look for on screen: Look for the Raze using the satchel in time with the Skye dog or holding the spawn smoke (satchel up), instead of leaving it unused after the grenade throw.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7I36-PP54w&t=428s)
+- **D1348** [Agent usage] Play a flash duelist such as Phoenix instead, until you reach the higher ranks where the nuance of flash initiators makes sense.
+  - When: Player below about Ascendant 3 or Immortal queues a flash initiator such as Skye, Breach or KAY/O.
+  - Why: Flash initiators need too much nuance (flashing for yourself, for teammates, and for info) and you lose your identity; in solo queue you need to be in the action as the X factor.
+  - VOD check: Check whether the initiator's flashes are used for a clear single purpose or scattered.
+  - Exception: Applies up to roughly Ascendant 3 to Immortal.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xshj1VHShZU&t=41s)
+- **D1362** [Agent usage] Play Phoenix instead; initiator is hard because you have to entry, retake, get map control, bait and use utility for others. Without flashing for teammates there is no point in Skye.
+  - When: Player uses a flash initiator (Skye) without using the role fully.
+  - Why: Skye needs to be the full package player; otherwise a duelist is simpler.
+  - VOD check: Check whether the Skye flashes for teammates at all.
+  - Exception: The coach admits it is a harsh opinion for effect.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ND3PSK3J5rU&t=369s)
+- **D1479** [Agent usage] Pick agents that can fight off their own utility and are self-sufficient, such as Skye (self flash, smokes, dog) or Fade (dog, swing, eye), rather than those that rely on teammates. Skye is better than Breach for a selfish initiator, since Breach is encouraged to use util for teammates.
+  - When: Choosing an agent in solo queue
+  - Why: In solo queue you cannot count on teammates to use your utility.
+  - VOD check: Check whether the player's agent works without teammates.
+  - Exception: Patch/meta dependent (video date unknown); Breach is good with global long range utility if teammates use it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LQ9BBahlJf0&t=161s)
+- **D1495** [Agent usage] Play slower as Breach, since his util takes a long time to pull out.
+  - When: Breach is slow and the team rushes ahead or lets the enemy rotate
+  - Why: Breach needs time to set up his util; the team letting the enemy rotate is the downside.
+  - VOD check: Check Breach util timing relative to the team's push.
+  - said by dopai (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=XNwYGGfD1_I&t=127s)
+- **D1497** [Agent usage] Aim in with the ultimate and then flash the enemies and kill them. You do not have to do it right away, use it when the time is right. Flash right after the ult; the stun is good but rarely keeps you alive.
+  - When: Breach uses his ultimate
+  - Why: The flash is what wins the fight; the stun is rare to help.
+  - VOD check: Check how Breach combines the ult with a flash.
+  - said by dopai (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=XNwYGGfD1_I&t=518s)
+- **D1657** [Agent usage] Treat Skye as a fighting agent: flash, fight, dog, fight; if you want to play for info, play Sova or Fade. If you want early info on Skye, dog early or flash early on A; do not throw info in the middle unless you are fighting
+  - When: Skye player plays for info most of the time
+  - Why: The info Skye gets from mid is not worth the cost, and Skye's kit is made for fighting
+  - VOD check: Check what Skye's utility does: whether the dog and flash are followed by a fight
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EOb8U5UykqM&t=188s)
+- **D1678** [Agent usage] Throw the Kayo knife early in the round instead of waiting, so it reveals information and helps your team take map control.
+  - When: Playing Kayo (the team's only initiator) at the start of a round
+  - Why: Early knife makes main control easier; an unused knife wastes the agent's main early value.
+  - VOD check: Check whether the Kayo throws the knife in the first seconds of the round or holds it until a fight starts.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SKQjNTkBhLk&t=75s)
+- **D1897** [Agent usage] Choose agents that have map control utility such as flashes (Phoenix, Arena, Raze or Skye or KAY/O) so you have control over the game.
+  - When: Player picking a main role to climb to Radiant
+  - Why: Map control utility gives the player control over the round instead of depending on teammates.
+  - VOD check: None.
+  - Exception: Personal choice of the coach; not a rule for everyone.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0PThH7Egols&t=121s)
+- **W1055** [Agent usage] Do not treat a Gekko flash as a full blind; assume the blinded enemy may still shoot back.
+  - When: Using a Gekko flash to blind an enemy before fighting them
+  - Why: A Gekko-flashed enemy can still look at the mini-map, see your tag, and shoot back, so the fight is not guaranteed. Woohoojin says he has killed Gekko-blinded players this way and that Gekko blinds are roughly 80 to 20 in your favor at best.
+  - VOD check: Player entering a fight against a Gekko-flashed enemy as if the enemy cannot react, especially when also visible on the mini-map.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AV0qqr-FFu0&t=358s)
+- **W1295** [Agent usage] Either run with the knife out, wide, super aggressive and greedy, or wait out the stun; do not gamble that he will not stun on pistol round
+  - When: You are pushing a main lane against a Breach on a pistol round
+  - Why: You can gamble later in the half if he never stuns that lane, but on a pistol round you should assume the stun
+  - VOD check: Player walks slowly into the stun on the pistol round
+  - Exception: Later in the half if Breach has not stunned that lane you can gamble.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=5282s)
+- **W1404** [Agent usage] Treat the knife as two outcomes: if it tags nothing, have the duelist peek behind your flash; if it tags someone, have the duelist take space freely
+  - When: When playing KAY/O or another Recon initiator with a duelist on your team
+  - Why: The knife gives the info that decides what the duelist does, and knife without planning the result wastes the information
+  - VOD check: Check whether the duelist and KAY/O coordinate on the result of the knife
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=1629s)
+- **W1421** [Agent usage] Use the first flash for info and the second flash for kills, most of the time but not always
+  - When: Playing Skye and deciding when to use her two flashes
+  - Why: The ability recharges, so spending one flash on info is cheap and the other is saved to take fights
+  - VOD check: Check how Skye uses her first and second flash in the round
+  - Exception: He says frequently and not always, so exceptions exist.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RAG9Ne3obrI&t=161s)
+- **W1424** [Agent usage] Throw the flash right at the found enemy the moment the Seekers locate him
+  - When: On defense when the Skye Seekers have found an enemy
+  - Why: If he shoots the Seekers he gets fully blinded, and if he dodges the flash the Seekers blind him, so there is no counter and you get infinite value
+  - VOD check: Check whether the Skye flashes the target when the Seekers have found someone
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RAG9Ne3obrI&t=536s)
+- **W1719** [Agent usage] Be vocal and boss your teammates around mid round, telling them when to go through the smoke or flash, and coordinate arcade and site utility pre-round
+  - When: Playing KAY/O in a team of solo queue players
+  - Why: KAY/O sets up flashes that only work if teammates move on them, and teammates who listen make the agent easy to play
+  - VOD check: KAY/O is silent mid round while teammates miss his flashes
+  - Exception: Not every teammate listens; the guest says it is half the time.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=OtNx5LlWv0c&t=1106s)
+- **W1721** [Agent usage] Swing in and take the visible trip wires, because a suppressed Cipher's trips are totally visible
+  - When: Your KAY/O knife suppresses an enemy Cipher
+  - Why: Suppression reveals the tripwires so you can destroy them safely
+  - VOD check: Cipher hit by the knife followed by the trips being cleared
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=OtNx5LlWv0c&t=1600s)
+- **W1743** [Agent usage] Shoot or zap it instead of running or looking away, since it dies instantly
+  - When: An enemy Gekko throws a flash (Dizzy or Wingman) at you
+  - Why: It has only 20 HP, so one shot removes the flash; looking away is a habit but not needed
+  - VOD check: Player looks away or runs from a Gekko flash that could have been shot
+  - Exception: Gekko's flash is good in high ELO when it comes from the air unexpectedly.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bu7B6uoEpns&t=1027s)
+- **W1745** [Agent usage] Use prepared lineups so the flash comes in at interesting angles as you swing; you can see whether the enemy is blinded, so you know when you have the advantage
+  - When: Playing Gekko and you want to use his flash well
+  - Why: With Gekko you know if they are blind, unlike Breach's flash where you often cannot tell; he calls it one of the strongest flashes with prep
+  - VOD check: Gekko flash is thrown from a lineup as the player peeks, versus thrown straight ahead
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bu7B6uoEpns&t=1322s)
+- **W1755** [Agent usage] Throw Gekko's Dizzy up high rather than at head level in front of you so enemies do not accidentally break it, and if you must fill pick Skye or Breach instead of Gekko
+  - When: Flash initiators needed in a fill situation or Gekko flash placement
+  - Why: Gekko needs prep to be good, and a head level flash has 20 HP and gets shot; Skye and Breach have strong flashes without prep
+  - VOD check: Gekko picked on the fly in a flash-initiator fill, or a flash thrown at head level
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bu7B6uoEpns&t=2493s)
+- **W2108** [Agent usage] Include a flash initiator in the composition; double duelist is workable and wins attack side more often than not in the current pro meta, but a team with no pop flash against a double-controller defense is at a disadvantage
+  - When: Choosing the team composition for Split attack
+  - Why: Without a flash the team has a hard time taking space on this map; double duelist is attacker sided on Split in the current meta
+  - VOD check: Check the team comp: attackers on Split with no flash initiator, or defenders going double controller with no pop flash
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mbHwrUWnB3U&t=125s)
+- **W2176** [Agent usage] Do not jump spot unless you have a good flash lineup because the enemy knows Skye is there and will dodge your flash
+  - When: You are playing Skye and jump spotting or holding a position that the enemy knows
+  - Why: If the enemy knows a Skye is on the position they are more likely to dodge the flash
+  - VOD check: Look for flashes thrown into positions where the enemy already knows Skye is there
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=c26pvXHbUtY&t=742s)
+- **W2429** [Agent usage] Use the bird as a fake: throw it so it shows the site open (as if there is only one player), then curve it back and pop it when they swing out
+  - When: A Skye uses the bird (Guiding Light) on defense to give the enemy confidence that your site is open
+  - Why: The enemy intuitively thinks the site is open and starts swinging out to capture the space, and gets blinded as the flash pops back
+  - VOD check: Look at whether the bird is thrown with a deceptive path and whether the enemy swings out
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-yqVdc_NbKY&t=802s)
+- **W2430** [Agent usage] Use one bird or the dog for info about the enemy formation (and mid pressure), then hold a flash and a flash timing ready so the flash will be up when you want kills
+  - When: A Skye on defense needs info about how the enemy is hitting while keeping a kill option
+  - Why: The player figures out what type of mid pressure each round using utility and holds a flash to convert info into kills
+  - VOD check: Check if the Skye uses a bird or dog first and keeps a flash for the fight
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-yqVdc_NbKY&t=1083s)
+- **W2433** [Agent usage] On defense use flashes for your own kills from your zones; on offense use flashes to create space for your team and fill what the team lacks (for example take a missing mid lurk)
+  - When: A Skye switches between playing defense and offense
+  - Why: Offense flashes are less solo and more teamwork, while defense lets you contest based on your own kill zone
+  - VOD check: Check if offense flashes are used for team entries and whether the Skye takes the missing role
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-yqVdc_NbKY&t=1595s)
+- **W2438** [Agent usage] Use ropes as a support flash, not a fast flash, because the enemy has lots of cover to slip into; the zones are chosen where there is no easy cover
+  - When: A Skye uses a flash from a position with lots of cover for the enemy (such as ropes)
+  - Why: A flash is only effective if the enemy cannot easily get out of its range
+  - VOD check: Check the cover available to the enemy near the flash
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-yqVdc_NbKY&t=2701s)
+- **W2440** [Agent usage] Jiggle the dog around the corner to bait bullets; if the enemy shoots it, leap the dog out to get info faster, and if not, keep walking
+  - When: A Skye uses the dog around a corner on defense
+  - Why: The dog will be shot anyway, so use the leap to get more information
+  - VOD check: Check whether the dog is used with a jiggle to bait and a leap to take info
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-yqVdc_NbKY&t=3161s)
+- **W2723** [Agent usage] Use the frag grenade to split enemies up and get kills, not to stall; stalling is worthless once all of them are already there
+  - When: KAY/O on defense with an enemy Omen smoke blocking vision and the enemy getting out of a lane
+  - Why: The grenade is meant for getting a kill or a timing window when one of them is already out
+  - VOD check: KAY/O throws the grenade early with no enemy actually out and gets no value from it
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=439s)
+- **W2724** [Agent usage] Throw the frag grenade immediately when stuck because the enemy team will push the weak position; if you are not stuck, hold the grenade instead of throwing it right away
+  - When: KAY/O defender stuck in a bad spot and the enemy is likely to push you
+  - Why: Players who get stuck in a position are expected to be weak, so the enemies push, and the grenade counters that push
+  - VOD check: KAY/O is cornered and has a grenade left but waits and dies, or throws it with no stuck state
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=567s)
+- **W2727** [Agent usage] After throwing the knife, step into cover while it cooks instead of walking forward; wait and then come out
+  - When: KAY/O throws a knife (zero point) and then walks forward
+  - Why: Enemies may be close and can come out of smoke and fight you right now
+  - VOD check: KAY/O throws the knife and keeps walking, and gets killed by a close enemy
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=873s)
+- **W2735** [Agent usage] Count to three before throwing the knife so teammates have time to cross; if you knife right away they might change their mind
+  - When: KAY/O attacking and teammates are crossing the map
+  - Why: Throwing the knife too early can make the enemy change their mind about where to go or can make the team miss the window
+  - VOD check: KAY/O knife thrown immediately before teammates start the cross, causing them to hesitate
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=1519s)
+- **W2752** [Agent usage] Do not expect many flash kills on this map and still use your flashes for information and plays; understand it is Phoenix's worst map and that pro teams sometimes skip a pop flash agent here
+  - When: Playing Phoenix, a flash agent, on Icebox
+  - Why: Flash agents need wide open space and Icebox has very little; enemies blinded in the middle of the site can usually run to close cover easily
+  - VOD check: Phoenix on Icebox expects kills from flashes in boxes with abundant cover and gets none, or the player says Icebox is their best Phoenix map while never using the flash
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=p83w9CVhCUU&t=126s)
+- **W2883** [Agent usage] Call Breach over before the round, tell him you will use the ultimate and run at them, and have Breach stun or flash to go with it.
+  - When: You play Yoru, your ultimate is up and your team has a Breach
+  - Why: A Yoru ultimate with a Breach is a luxury pairing you should be excited about, and skipping it throws away a rare setup.
+  - VOD check: Check whether Yoru communicates the ultimate plan to Breach in the pre-round and uses the ultimate with him.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FDLudhAQ8Fw&t=45s)
+- **W2970** [Agent usage] Place the Killjoy lockdown or alt farther back where it cannot be pushed easily and use the Breach stun off it.
+  - When: You play Killjoy with a Breach teammate in a retake
+  - Why: A lockdown farther back is harder to push, and a closer one lets them push it easily.
+  - VOD check: Check where lockdowns are placed.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=1692s)
+- **W3300** [Agent usage] Throw the knife early as you push so it lands as you want to fight and you gun out; do not pull out the knife in the open
+  - When: KAY/O knife versus a known angle such as Arcade that you plan to hit
+  - Why: It is similar to Killjoy Molly but better because you can throw the knife and then fight when they peek instead of throwing it in the open where they can peek you
+  - VOD check: Check whether the knife lands before the fight and the gun is out
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=AK_PaFQ-O34&t=40s)
+- **W3302** [Agent usage] Learn tested lineups instead of winging KAY/O utility
+  - When: Playing KAY/O without learned lineups and trying to wing it
+  - Why: He says KAY/O is tech now and even pros who say they wing it do not, and a nade that misses can leave areas uncovered
+  - VOD check: Check whether KAY/O knife and flash land consistently
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=AK_PaFQ-O34&t=155s)
+- **W3326** [Agent usage] Use the dog to eliminate one of the two options when the enemy has two options
+  - When: Skye or Gekko player uses the dog to clear angles
+  - Why: He says this is mostly how the student's dog works and it looks good
+  - VOD check: Check whether the dog clears one of two possible enemy spots
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8FgzmwJhUAo&t=1429s)
+- **W712** [Agent usage] Put the gun back out and follow the dog as closely as possible instead of using the boombot, and take the kill while enemies shoot at the dog.
+  - When: Raze has a teammate Skye dog or another entry tool out and boombot is available.
+  - Why: Enemies aim at the ground at the dog, so it is a free kill; players in Diamond are not used to being followed that closely, and being far behind the dog is when you get peeked while moving forward.
+  - VOD check: Look at the distance between Raze and the dog and whether Raze follows it on entry.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=387s)
+- **W771** [Agent usage] Buy an Operator on defense, and with a duo teammate, such as Breach, post a teammate at a corner to lock down A while you lock down C with the Operator; do the same on C long and mid with window and grass.
+  - When: Playing Yoru on Haven defense and deciding what to buy.
+  - Why: Yoru Operator is dominating the meta on defense because every other agent is getting worse after the Chamber nerfs, so Yoru is relatively stronger.
+  - VOD check: Look at the defense buy and the positions of the Yoru and the duo.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1430s)
+
+## Agents
+
+- **W2472** [Agents] Aim to have a smoke agent (Omen, Astra, Clove or Brimstone), Skye and Raze on the team.
+  - When: Agent select in solo queue on Split
+  - Why: Without Skye or Raze the map gets much harder: Skye gives info and flashes, Raze breaks utility and flushes the many tucked angles.
+  - VOD check: Check team comp: is there a smoke agent plus Skye plus Raze, and are the missing roles felt in rounds lost to tucked angles or unbroken utility.
+  - Exception: He says a Clove or Brimstone is still viable as the smoke agent; the map is playable in ranked if you have these three roles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=155s)
+- **W3322** [Agents] Pick a flash initiator such as Skye or Gekko instead of a Recon agent
+  - When: Choosing an initiator on Split
+  - Why: Woohoojin says Split is the worst map for a Recon initiator, and what matters is whether the agent has a flash because that changes positioning
+  - VOD check: Check the initiator pick on Split and flash availability
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8FgzmwJhUAo&t=734s)
+
+## Aim training
+
+- **B0422** [Aim training] Pop flashes faster: practice it and study good Skye players.
+  - When: Skye pop flashes that are a semi pop flash made slowly.
+  - Why: It is the difference between a good player getting killed and a good player dodging the flash and killing you; it can win an extra round in important matches.
+  - VOD check: Check the time between the throw and the pop.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro; [source](https://www.youtube.com/watch?v=UvY6LeJYz18&t=325s)
+- **D0741** [Aim training] Tap and burst between bots with tempo; for two bots, use Breach to push two bots to the center, then two bullet burst one target and flick to the next, making sure each target dies before moving on
+  - When: Training tapping and bursting
+  - Why: The burst is used for multifrags; you cannot burst indefinitely at max speed
+  - VOD check: None observable
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PLFnUw1a6uY&t=655s)
+
+## Anti-eco
+
+- **W380** [Anti-eco] Back away from the smoke edge and hold a longer line from Tree.
+  - When: Holding A near Tree with a Spectre against shorter-range weapons and no opposing pop flash
+  - Why: Even a close-range SMG can outrange the weapons likely to emerge from a save-round smoke.
+  - VOD check: Check relative weapon ranges, flash threats and distance to the smoke.
+  - Exception: Reconsider if rifles have been recovered or a flash can force you off the line.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zS_z4BUh6p8&t=1659s)
+
+## Attack
+
+- **C3061** [Attack] Default to attacking A site through A long because it is easier to take than B in the early rounds, and only go B if there is a weak agent like Breach there
+  - When: First rounds of Split on attack
+  - Why: About 70 percent of the time A is the easier take, and a Jett can dash in with allies following
+  - VOD check: Check which site the team attacks in the first rounds and whether the choice is based on enemy positions
+  - Exception: Attack B when the enemy has a weak agent on B.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=232s)
+- **D1015** [Attack] Call out the plan before the round to cancel if the enemy uses certain utility: Dopai watches the enemy comp and if they use Omen or Skye flash A or the Raze A, they knife out and go C, and if they do not use that utility then fight A and take A
+  - When: Attacking Lotus when you expect the enemy to contest A main (with Raze, Jett and Skye on the enemy team)
+  - Why: Utility use is the indicator for which site they are contesting, and fighting into their utility plays into the enemy's hands. Calling the cancel gives an actionable step
+  - VOD check: Check whether the team has a pre-round plan to cancel or switch if the enemy uses utility on A
+  - Exception: Dopai notes it may not be up to you to call, but such a normal Lotus play should be called.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YnePM6xAmuo&t=25s)
+- **D1716** [Attack] Send three players to Catwalk, not two, and hold Catwalk rather than relying on the mid smoke; the player might be in mid with the Kayo or the team.
+  - When: Attack pistol round on Ascent with smoke on mid and a typical default setup
+  - Why: The coach would gamble that the defender swings Catwalk, and two players leave a gap there.
+  - VOD check: Count how many teammates go Catwalk at the start of attack pistol rounds.
+  - Look for on screen: Count players leaving spawn toward Catwalk at round start (should be three) and check that they hold Catwalk rather than rely on the mid smoke
+  - Exception: Coach admits this setup is overused, and says it is ok because it is unlucky.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rzo7zepGNNI&t=60s)
+- **W1066** [Attack] Fake B with a teleporter, make plenty of B noise with a nade, and once the defenders rotate off, hit A. Call the fake first thing when attacking Bind.
+  - When: Attacking Bind against a team with fast-rotating agents such as Gekko, Skye, and Yoru
+  - Why: Bind teleporters make fakes cheap, and fast-rotating defenders rotate off and give you free sites; pros get free sites in the same way.
+  - VOD check: Attack always hitting the same site (for example B) every round with no fake or noise to pull rotations.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=14pAaugt3So&t=760s)
+- **W1393** [Attack] Throw the KAY/O knife at Cypher and then take the other site quickly while he is panicking
+  - When: On attack when you suspect where an enemy Cypher is sitting, for example on a high camera
+  - Why: Knifing Cypher disables his cages and trips, takes away his info and calls everybody over, which opens the other site
+  - VOD check: Check whether KAY/O uses the knife on Cypher and whether the team hits right after it
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=521s)
+- **W1455** [Attack] Pair the Sova Recon dart into tiles with a KAY/O flash that pops at the same time so they cannot break the dart, and have a player on catwalk with a Guardian or Operator spam the tagged spot; without an Odin use a second player to break the armor
+  - When: On Ascent attack when you expect an enemy to be tucked in tiles and the team has Sova and KAY/O
+  - Why: The half-blinded enemy cannot break the dart, the dart tags them in the tuck, and the spam from catwalk kills them without anyone else having to come out
+  - VOD check: Check whether the Recon and the flash are thrown together and whether a player is ready to shoot the revealed spot
+  - Exception: This is a gamble that expects them to tuck in tiles.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=23s)
+- **W1488** [Attack] Do not split; take space slowly with the team, then explode out of the smoke on contact with a flash, such as Phoenix or Skye, and smoke CT before going
+  - When: On Haven attack on an eco round
+  - Why: Splitting on eco is weak; contact exploding takes space while the enemy has no good guns
+  - VOD check: Check whether the team splits on eco rounds or plays slow with contact explode
+  - Exception: If you have no flash the play is worse.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=666s)
+- **W1633** [Attack] Put up the Viper wall, then shift walk out of it; the enemy has to fight you and cannot pop flash through the wall to punish you.
+  - When: Attacking Breeze against a team with no initiator, no pop flash and no drone or recon
+  - Why: Without initiators the defenders cannot clear or flash through the wall, so the wall gives a safe walk-out.
+  - VOD check: Attackers using a wall and shift walking out against defenders with no initiator.
+  - Exception: Does not apply if the defenders do have initiator utility.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=47s)
+- **W2436** [Attack] Do not use the dog if it would tell the enemy that all five are in mid; hold it and stay back
+  - When: The team goes mid on attack with all five and an initiator (Skye) could use the dog
+  - Why: The moment the defenders know all five are mid, they take all the space and defend it
+  - VOD check: Check whether the recon reveals the team's whole mid commitment
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-yqVdc_NbKY&t=2298s)
+- **W2597** [Attack] Plant for the Mound by smoking the right side so the team controls that space, and make sure the planter can plant comfortably, then play post-plant off site
+  - When: Attack round where the team plans to plant at the Mound site against a defender who has a Breach and a Killjoy style setup
+  - Why: Taking control of the planting space is what lets the planter plant safely; the team also has to get off site because the enemy retake is strong
+  - VOD check: Look at attack rounds on the site where the smoke lands too close to the enemy instead of covering the side the planter needs
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EKV0hlZjGNk&t=546s)
+- **W2799** [Attack] Look at where the enemy pop flashes are and hit the site where they have none; for example if both flashes are on A and B has none, push B long
+  - When: Choosing which Bind site to hit based on what the enemy team has
+  - Why: The defenders cannot flash your push into the site where they have no pop flash
+  - VOD check: Attackers hit the site where defenders have flashes while the other side has no flash
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=264s)
+- **W2804** [Attack] Read the Sage slow together with a knife that finds nothing in hookah: hookah is empty and defenders are probably stacked long, so do not hit B; send three players showers instead
+  - When: Attacking Bind with a Cipher or KAY/O and the enemy Sage throwing a slow from the B side
+  - Why: A Sage slow plus an empty hookah shows two players are long and you would be hitting strong side with no lane control, which loses the round
+  - VOD check: Attackers hit B into strong side with no control of the lane after the enemy revealed their setup
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=668s)
+
+## Attack execution
+
+- **B0341** [Attack execution] Call for a flash-flash combo: flash out of the smoke, the enemy turns away or gets hit, and when they turn back the second flash hits them again; then jump through the smoke and take space as five.
+  - When: Team with two flashers (for example Skye and Reyna) pushing through an enemy smoke.
+  - Why: The enemy is permanently flashed and cannot respond to the push.
+  - VOD check: Check whether flashes are used one after another from a smoke.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=192s)
+- **B0343** [Attack execution] Combine ults: Skye seekers with Iso ult, and pop ults to confirm the round, even Mixt.
+  - When: Your team has an Iso and Skye, and the round is worth more than one round (for example enemy and own team have AFK players).
+  - Why: Winning that round lets you full buy the next one, so the round is worth two rounds.
+  - VOD check: Check whether ults are used or saved during an important round.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=268s)
+- **C0347** [Attack execution] Expect enemies to fight for A main (captions garble the name) and do not die to Omen paranoia and two peeks from left and right
+  - When: Enemy has Breach or Gecko on Sunset
+  - Why: Enemies use utility to win that control
+  - VOD check: Check awareness of enemy utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1571s)
+- **C0541** [Attack execution] Scale through areas with cover for your eyes, and expect that about 90 percent of ranked Ciphers play C by default so be careful going C early
+  - When: Enemy has pop flashes or a Cipher on Haven
+  - Why: Pop flashes punish exposed scaling
+  - VOD check: Check cover vs flash
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=1436s)
+- **C0719** [Attack execution] Wait for the enemy smoke to fade rather than forcing it; avoid dodging enemy abilities in the first round unless playing against KAY/O
+  - When: Waiting for a smoke to disappear versus entering
+  - Why: It makes little difference in time
+  - VOD check: Check unnecessary waiting
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=1428s)
+- **C0931** [Attack execution] Be ready for enemy aggression (Kayo, Breach and other flash or stun agents) when you push B main, hide and wait a few seconds if needed, and delay the execute a bit because the wall is paper and can be spammed through
+  - When: Executing B main on Corrode
+  - Why: The map walls can be shot through with lineups and spam, and enemies can push out with flashes and stuns
+  - VOD check: Check for players walking into B main without waiting for enemy aggression or spam through the wall
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=515s)
+- **C0938** [Attack execution] Expect enemy utility and aggression (Breach stun or flash, Kayo, Chamber), clear one angle at a time, check behind boxes and short, then execute with teammates; if pushed back, use pop flash, paranoia and recon to retake
+  - When: Taking A main (the aiming area) on Corrode attack
+  - Why: Attackers peek defenders first in this area and there are no one-way smokes at the start of the round, so regaining control is easier than on Ascent A main
+  - VOD check: Check whether players clear angles one at a time and whether they push into A main while ignoring enemy utility
+  - Look for on screen: At round start check the HUD label 'A Lobby' then watch the push into A main: one angle cleared at a time, with the player waiting for enemy utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1070s)
+- **C1319** [Attack execution] Take it with full caution, expect pop flash peeks, ask initiators for support or use an anti-flash bait setup, and if teammates are passive use boombot or a nade to pressure the enemy back.
+  - When: Taking B long on Bind against a team with pop flash agents
+  - Why: Long range corridor kills are easy for defenders against players who sprint forward.
+  - VOD check: Look for attackers who sprint into B long without checking for flashes or without support.
+  - Look for on screen: In the narrow B long lane, look for the boom bot or a grenade thrown ahead of the attackers to push enemies back, and for attackers waiting for the bot instead of sprinting in unsupported
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=qwjZZwHkeFU&t=476s)
+- **C1451** [Attack execution] Expect an early Kayo knife and an early Fade reveal for information and dodge them while pushing A. When you meet a one-way smoke on A, use a cage so teammates can cross it, and use a second cage to cover.
+  - When: Attacking A on Ascent against Kayo and Fade
+  - Why: These are very common early plays on Ascent.
+  - VOD check: Look for the team dodging these abilities.
+  - Look for on screen: Look for the team walking into a one-way smoke on Ascent A and a cage thrown to let teammates cross it, with a second cage covering; check that early knife and reveal abilities are dodged
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=354s)
+- **C1556** [Attack execution] Tell the Cipher to place a camera at a spot and the Gecko to flash through the window for elbow; if teammates do this you need no utility, otherwise use a pop flash. Without recon or flash do not die in the main areas or choke.
+  - When: Pushing A on Sunset with a Cipher and a Gecko
+  - Why: Teammate utility makes your own utility unnecessary and saves it.
+  - VOD check: Check calls to teammates.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=479s)
+- **C1562** [Attack execution] Wait a few seconds for teammates to be ready before executing; best execute is to send the teleport in front, then flash and teleport, bounce the flash so it flashes the back site and corner enemies, clear the angle, then extend with a pop flash. Pick up the ultimate orb.
+  - When: Executing B site on Sunset as Yoru
+  - Why: Even enemies who turn away still get flashed by the bounce.
+  - VOD check: Check the flash bounce and teammates' timing.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=937s)
+- **C1749** [Attack execution] Path safely: with two pop flash characters (Phoenix, Skye) do not path through B main where you can be pop flashed; hold until Sova's drone clears, and if the drone is destroyed before, use a smoke as cover and contest. Expect pop flash characters to play aggressive toward main positions.
+  - When: Pathing onto B main with enemy pop flash agents
+  - Why: Pop flash characters easily flash, kill and leave.
+  - VOD check: Check pathing choice.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1520s)
+- **C1790** [Attack execution] Avoid pushing B in round one when the enemy has Sage and Breach; if you do, use an aggressive Omen execute (smoke to cover going out, smoke tower, teleport to a position with six different follow-ups) and do not overuse it: two or three times a match, fake it other times
+  - When: Pushing B site on Split in round one
+  - Why: Sage wall and a Breach flashless Aftershock can stomp the push; enemy executes are easier to read the more often you repeat them
+  - VOD check: Check frequency of repeated executes
+  - Exception: Not for use every round
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=630s)
+- **C1915** [Attack execution] Make sure nobody dies in B main before your execute: clear every corner, use a double bait, pop flashes, Cypher camera, Skye flash, jump spots, and your own Boom Bot or nade; on A use Cypher camera, Omen flash on contact, Sova recon dart at elbow; take the elbow first about 90 percent of the time and then execute
+  - When: Pushing B main or A on Sunset
+  - Why: Dying early in the main area ruins executes
+  - VOD check: Check utility used before execute
+  - Look for on screen: Look for recon or camera utility (Cypher camera, Skye flash or hawk, Sova dart) placed before anyone walks into B main or A elbow; check no teammate dies in B main before the execute and elbow is taken first
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=2004s)
+- **C2322** [Attack execution] Tell Breach to flash or stun through the area so enemies cannot fight or take map control there
+  - When: Attacking A on Pearl with a Breach on the team and a fast push
+  - Why: It stops enemies from gaining map control and surprising you
+  - VOD check: Check whether utility is coordinated with teammates
+  - Look for on screen: Look for Breach flash or stun landing in the A Main and A Restaurant lane (the area under the cursor) as the team pushes, timed just before teammates enter so defenders cannot fight there or take map control.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=204s)
+- **C3600** [Attack execution] Charge Fault Line through the walls toward the B short area at the start of the round to push enemies toward the B short side, then enter the teleporter; flash around the corner so the flash lands behind the box on the other side of the wall without blinding your teammate, then attack mid and B short with your teammate while the other teammate takes B long, with no ultimate needed, only a flash and Fault Line.
+  - When: Attacking Bind with Breach and two aggressive teammates, wanting to take B short and B lobby area
+  - Why: Enemies see you in the teleporter but do not know a teammate is coming from the B window; the flash blinds the defenders at those corners and gives strong control of the map and a rotation to A through the teleporter exit if enemies go to A.
+  - VOD check: Check whether Breach uses his stun/flash and Fault Line in sync with teammates entering from B long and B window, and where the flash lands.
+  - Look for on screen: Look for Breach charging Fault Line through the wall at the start, then going through the teleporter and flashing around the corner toward B short
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=41s)
+- **D0616** [Attack execution] Do not send the Skye dog into mail if a player is there because it dies instantly; only do so when the enemy has Operator money and you need to bait
+  - When: Using a Skye dog in mid on Split against a defender in mail
+  - Why: A dog sent into a held angle is wasted utility
+  - VOD check: None noted.
+  - Exception: Needed when the enemy Chamber has an Operator economy
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lSxYHTNABuo&t=343s)
+- **D0650** [Attack execution] Put the TP on the edge toward B while taking A main, use the Yoru flash with Skye dart, farm ult orbs and then TP back to your teammates or into the site
+  - When: Yoru on Sunset taking A main control
+  - Why: Lets you gain control and info, orb farm and reposition
+  - VOD check: Check whether the Yoru is placing TPs for escape and info
+  - Look for on screen: Look for Yoru on Sunset A main throwing the teleport toward the B-side edge and flashing, then using the teleport back to teammates or the site.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=545s)
+- **D0910** [Attack execution] Throw Wingman to plant and then flash to cover, or flash first and then Wingman to plant. While the Wingman plants pick up your flash again, or pick up your ult if you used it to enter
+  - When: Executing a site as Gekko
+  - Why: The Wingman plants for you so you can use that time to recover utility
+  - VOD check: Check whether Gekko picks up the flash and thrash while the Wingman is planting
+  - Exception: Patch/meta dependent (2024 Gekko buff).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cdzT-USLh-4&t=75s)
+- **D0984** [Attack execution] Be patient, play behind cover and wait for utility to do its work, then dash forward with teammates after a tag or bite, but do not force it. Value your life
+  - When: Entering as a duelist with teammates' utility (for example a Sova drone or Skye dog)
+  - Why: Zekken lets the util do the work and does not expect VCT-level utility and trades. Dopai himself stands right behind the dog or drone to get an instant kill
+  - VOD check: Check whether the duelist forces entry before utility has acted
+  - Exception: With Raze Zekken stays right on the Skye dog tail, since the satchel has a delay compared to an already activated dash, and this may be map-specific.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=pmkYrCQLuAo&t=105s)
+- **D1230** [Attack execution] Throw the boombot, ask for the Skye flash and double Satchel in with the flash on the site.
+  - When: Raze entering A site with a Skye teammate whose flash is available
+  - Why: The flash covers the Satchel entry so it works cleanly.
+  - VOD check: Check whether the Raze calls for a flash before the Satchel entry.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8gxaSB846CM&t=489s)
+- **D1370** [Attack execution] Dash with updraft onto the box or rubble so you can fight almost immediately and capitalize on the flash; the normal dash gives the enemy time to post on you. Use it to mix up, not every round.
+  - When: Jett on Lotus wants to take rubble or the door with a Skye flash.
+  - Why: A quick updraft dash catches them off guard and capitalizes on the blind before it ends.
+  - VOD check: Check how fast the Jett fights after the flash pops.
+  - Look for on screen: Look for Jett dashing with updraft onto the box or rubble right as the Skye flash pops, and measure how fast the first shot follows the flash; flag a plain dash that lets enemies post on her
+  - Exception: Enemies who expect it will pre-aim and kill you; do not do it every round.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=guOfPRpbnxI&t=392s)
+- **D1374** [Attack execution] Do not swing the left side without utility; go from the right side so you can isolate your fights, and use the updraft dash to switch the angle. With a Skye flash, Breach flash, an Omen blind or a nade, swinging left to capitalize is fine.
+  - When: Jett wants to fight from rubble on Lotus without util.
+  - Why: From the left you expose yourself to too many angles almost instantly, while from the right you isolate duels.
+  - VOD check: Check which side the Jett swings from and whether he has utility.
+  - Look for on screen: Look for Jett at A Rubble and whether he peeks the left or right side of the rubble; check for a flash or nade just before a left swing and whether he dashes or updrafts to change angle.
+  - Exception: Left side works if you have utility.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=guOfPRpbnxI&t=902s)
+- **D1422** [Attack execution] Match the pacing of your teammates. If the A main teammates are already up, go up too: throw the boombot, run up, flash with Breach and swing, or rocket to go faster. Dump util to take drop quickly.
+  - When: Attacking A on Fracture with a split, and one group goes A drop while teammates are already up A main
+  - Why: Timing is the most important thing in a split; if you go drop slowly your teammates die before you arrive.
+  - VOD check: Compare when the drop group arrives with when the A main group fights. Look for teammates dying while the player is still walking up.
+  - Look for on screen: Compare when the drop group arrives at A drop with when the A main teammates are fighting; look for teammates dying while the player is still walking up
+  - Exception: Dopai does not like going drop at all himself. Going drop with a rocket is fine.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0VAyOPHI-Fc&t=0s)
+- **D1447** [Attack execution] Do not play the midsite box if you do not have good flashes such as Skye flash, Kayo flash or Breach flash. Without a flash, look right side and you still have a post plant; you do not have to look left and right.
+  - When: Attacking mid with the box on site with and without flashes
+  - Why: A flash lets you cover both sides; without it you are only exposed.
+  - VOD check: Check whether the player takes the box with or without a flash.
+  - Exception: Both options have reasoning but he prefers the box only with good flashes.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8A7RXJuZGEM&t=798s)
+- **D1494** [Attack execution] Aim the Aftershock at the bottom of the boxes, flash from the slant on the left high up, or high on the right wall, and smoke Rope.
+  - When: Attacking with Breach on Fracture, aiming Aftershock and flash for the site
+  - Why: These are the utility positions that take the site.
+  - VOD check: Check Breach util lines and what each ability hits.
+  - said by dopai (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=XNwYGGfD1_I&t=37s)
+- **D1822** [Attack execution] Either wait and hold the first angle until the stun goes off and then wide swing, or take the first angle quickly and wide swing; do not hold the first angle and then peek before the stun pops.
+  - When: You take an aggressive peek with Breach stun pocketed for you and Dash active
+  - Why: Peeking in the middle of both loses timing on both the stun and the peek.
+  - VOD check: Check the timing of the peek relative to the stun landing.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=5s)
+- **D2012** [Attack execution] Avoid Tower and wait until your B Main teammate is all the way up and then pinch together; throw the nade before going up the rope; the person who knows the stun timing should call it.
+  - When: B split where the Breach stun goes up early
+  - Why: You do not need to force the space once the Arcade defender is dead.
+  - VOD check: Check how the B split is timed.
+  - Look for on screen: Look for the rope on the B side and whether the nade is thrown before going up it and the team pinches at the same time.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=620s)
+- **D2014** [Attack execution] Respect the Breach: wait about 10 seconds, hold for a little bit, spread out and hold map control, or break the timing of the stun, for example stim beacon and have Neon run past the stun.
+  - When: Playing against a Breach on Fracture
+  - Why: Breach stuns can cover many lines (Tower, Arcade, Dish) so early aggression gets punished.
+  - VOD check: Check whether the team walks into predictable Breach stun lines.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=745s)
+- **D2032** [Attack execution] Play close to dodge flashes and Omen blind, instead of defaulting to graffiti or logs, which are commonly hit by Breach flash, Breach stun and Omen blind.
+  - When: Jett with a smoke up on Haven with Sky flash and Omen blind possible
+  - Why: The default spots are the ones that get utility.
+  - VOD check: Look for the player getting hit by two flashes in the default spot.
+  - Look for on screen: Check whether the player stands at the marked default spot (graffiti or logs) and is hit by two flashes, or plays close.
+  - Exception: If the smoke is not up and they do not have Omen, it is OK to play there.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=361s)
+- **D2033** [Attack execution] Always smoke C Long, and ask for the Breach stun or flash for the angle on bricks or something to get the Operator off the angle.
+  - When: Entering C Long on Haven
+  - Why: In a higher elo lobby you get punished for free by the Operator if you do not.
+  - VOD check: Check smoke and Operator on C Long.
+  - Look for on screen: Look for the smoke on the red-circled corner and the angle on the bricks that the Operator is held from, plus a Breach stun or flash for that spot.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=449s)
+
+## Awareness
+
+- **W267** [Awareness] Consider a route that arrives earlier or later than the timing suggested by the center of the revealed area.
+  - When: A Skye flash revealed presence within a broad area but you were at its edge
+  - Why: The opponent knows someone was present but may misjudge the actual distance to the next lane.
+  - VOD check: Reconstruct what the enemy could infer from the flash and compare both travel times.
+  - Exception: Other sound or visual cues may have revealed the exact location.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=eW0s7B4Dev0&t=912s)
+
+## Chamber
+
+- **D2016** [Chamber] Put the first teleport close so you can go as far as possible; tuck the second into a corner: on the left it can dodge the Breach stun if you run straight across and jump at the end, on the right it reaches the front door and lets you push up for a more aggressive angle; put the alarm bot on the floor and not tucked into the corner.
+  - When: Chamber setup on Fracture defense
+  - Why: A tucked alarm bot catches nobody off guard because the enemy can walk up and crouch beside it, while out in the open it gives them less time.
+  - VOD check: Look at where the teleports and alarm bot are placed.
+  - Exception: Tucking the first TP into a corner is OK but risky against a quick Sand split.
+  - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=0s)
+
+## Comms
+
+- **W217** [Comms] Call who goes first and how the flash sets the group’s pace.
+  - When: KAY/O is about to use the ultimate during a grouped hit
+  - Why: Teammates need to know whether to follow the ult user or wait for the flash.
+  - VOD check: Compare the first two entries with the flash timing and suppression window.
+  - Exception: Do not assume every team uses the same order.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=TQ3d-Z87QTs&t=1542s)
+
+## Communication
+
+- **B0288** [Communication] Check the mini map before calling a fight to see whether teammates are in reach to help; then communicate in a hot-potato way (wait two seconds, ready now, pop flash); it is not about the perfect plan but a plan and everyone commits.
+  - When: Waylay calls a fight but teammates are not fast enough to follow
+  - Why: Calling alone leaves the caller dying first.
+  - VOD check: Check whether teammates are within reach when a fight is called.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qj0FHPDN_-c&t=658s)
+- **C0427** [Communication] Ask a teammate such as Chamber to destroy the utility before you take space
+  - When: Enemy has a utility like Gekko flash you must handle
+  - Why: Paying attention to the enemy agents and utility on attack prevents aggression with no gain
+  - VOD check: Check utility awareness
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=960s)
+- **C1969** [Communication] Ask whether a teammate such as Skye is low and play together; it is 10 times easier to finish an enemy with a classic triple shot than with a Vandal
+  - When: Teammate with low HP in a fight
+  - Why: Finishing low enemy is easier with the right weapon and a clear info
+  - VOD check: Check callouts on teammate HP
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=1025s)
+- **D0101** [Communication] Call the exact utility timing beforehand, for example flash early and stun the TP, then follow the exact plan so the stun hits the TP the enemy uses.
+  - When: Calling a plan with Breach flash and stun on the TP
+  - Why: Clear calls make the team utility land together and give a free kill.
+  - VOD check: Check whether the team calls specific timings and executes them together.
+  - said by dopai (agreement 1); coached rank: Radiant (ladder rank 4); [source](https://www.youtube.com/watch?v=B--827re5gw&t=1513s)
+- **D1507** [Communication] Go together with your Kayo; it does not matter where you go, only that you are together. Either recognize where Kayo goes and go with him or call where you are going and tell Kayo to come with you.
+  - When: Jett and Kayo have to take a fight together after spotting an enemy
+  - Why: You need to be together for the flash to help the Jett.
+  - VOD check: Check distance between the Jett and Kayo and whether they call.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Je8MdcVy3R4&t=48s)
+- **D1836** [Communication] Call the Breach stun yourself at round start or say "don't stun until I say"; the Breach should never stun before you have contact.
+  - When: You are going to attack with a duo Breach on your team
+  - Why: Early stun before you are ready wastes it and leaves you with no timing.
+  - VOD check: Check whether the stun is thrown before the player has contact.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=925s)
+- **W1442** [Communication] Be the supporting teammate: tell her to fall back and that you have her contact, and throw the smoke to cover her
+  - When: When a teammate such as Skye is panicking in a fight and the team has not coordinated
+  - Why: A panicked teammate does not want to walk backwards while being peeked; a call and a smoke give her a safe out and make her trust the team
+  - VOD check: Check whether the controller tells the teammate what to do and backs her up before the enemy arrives
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=1276s)
+- **W1555** [Communication] Call the retake with the team, ask them to wait for the dog, and satchel out with it to take space for the team.
+  - When: Retaking as Raze with a teammate using Gekko's dog
+  - Why: Coordinated calls with a teammate's utility take space safely and make the duelist's job effective.
+  - VOD check: Raze calls the retake and uses the dog with the team instead of going alone.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DnQF2q4NRIQ&t=928s)
+- **W1761** [Communication] Ask for the Breach stun and go when you see the stun, with your updraft or dash after the stun
+  - When: Attacker wants to enter a site where defenders might be stacked and a Breach is on your team
+  - Why: The stun covers the fight; otherwise you donate the gun and cost the team
+  - VOD check: Entry goes without waiting for the stun call and dies
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c1a2BMAOx5U&t=680s)
+- **W1894** [Communication] Review the VOD from the teammate's view: name the agent when you call (for example Jet and Breach fall back), do not assume they know you are talking to them or know your voice, and be specific where needed
+  - When: A teammate does not do what you intended after you make a call
+  - Why: Unclear calls can be a net negative for the team, but clear calls are a huge net benefit; a question to a teammate can make them think you wanted another action
+  - VOD check: Check calls for agent names and clear orders, and for contradictory instructions
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=EXH0UJbgFlc&t=1735s)
+- **W2325** [Communication] Do not ask; if the teammate does not say anything, assume the enemy is not marked, because the voice lines tell you when they are
+  - When: A player asks a Skye or other teammate whether an enemy is concussed or marked after the ability
+  - Why: Skye has voice lines when she concusses or damages an enemy, and a teammate would tell you if they were
+  - VOD check: Check whether the player asks the same questions with a hello after the call
+  - Exception: He says the mindset is to trust the teammates to tell you; random Skyes often do not.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=aNRmYdRI-_I&t=1627s)
+- **W2503** [Communication] Call out what the utility showed and also what it might not have cleared (for example, say the area it tagged and that a spot like pizza could still be held).
+  - When: You are an initiator who throws a scanning or suppressing utility like a KAY/O knife and it hits or misses areas
+  - Why: Teammates assume the util cleared everything; if you tell them the gaps, the duelist peeks more carefully and does not trust a spot that was not covered.
+  - VOD check: Check whether the initiator speaks after throwing util, and whether a teammate dies in a spot the util did not actually cover.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7OlhVBTHmck&t=294s)
+- **W2508** [Communication] Tell the teammate that you can flash through the smoke so they can plan the peek around your flash.
+  - When: Skye or other initiator sees an enemy that can be flashed through a smoke
+  - Why: Flashing through smokes is a useful tool but only works if the teammate knows it is available.
+  - VOD check: Check calls like that in rounds with smoke fights.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7OlhVBTHmck&t=1743s)
+- **W2628** [Communication] Give clear, short information that includes who you are talking to, where, and what to do (for example say Breach is stuck left side aiming, hold him with me) so teammates need no thinking
+  - When: Player calls a teammate for help during a fight
+  - Why: Under stress teammates cannot decode vague calls like left or help me
+  - VOD check: Look for calls that name no player, no position and no action
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YYs5_-ijcoU&t=1337s)
+- **W711** [Communication] Ask the healer directly for a heal by name.
+  - When: You are low HP and a Skye teammate is nearby.
+  - Why: A short clear request gets the heal; teammates may heal if asked, otherwise they do not know you need it.
+  - VOD check: Look for low HP players who do not call for a heal.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=343s)
+
+## Controller
+
+- **W513** [Controller] Place the orb on A and the wall on B, and tell Phoenix to play with you in the open space.
+  - When: A Viper team has a Phoenix with a pop flash on Pearl
+  - Why: The pop flash and the wall together make a large open space easier to fight for.
+  - VOD check: Check whether flashes and walls were coordinated.
+  - Exception: Check the current agent kit.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=G0lLTBhEqiQ&t=1560s)
+
+## Decision making
+
+- **D1262** [Decision making] Use this as the model: push early after the first kill, reset, dash away, use close wall to dodge the Skye flash, swing with the flash, then fall back and smoke out. Keep fighting but regroup with your support.
+  - When: A Gold 3 player on Jet plays a round with strong decision making.
+  - Why: The coach says the round was played almost perfectly in terms of decisions, even though it was lost to bad luck.
+  - VOD check: Check whether the player plays similar reset and swing patterns.
+  - said by dopai (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=2vrS2VmeLoc&t=138s)
+
+## Defense
+
+- **W1651** [Defense] Put a smoke on the deep one way, then dump initiator utility such as a Gecko flash or an Omen blind, or a Breach stun, in front of the one way, then grab the orb
+  - When: Defending A on Sunset, you want the orb and A control
+  - Why: Utility dumped in front of the one way controls the space so you get the orb without trading
+  - VOD check: Smoke on the one way followed by a flash or stun before anyone steps out to take the orb
+  - said by dopai, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=t-icyzOLVkc&t=48s)
+  - ⚠ Coaches disagree: Sunset early defense: dump utility in front of the one way versus do not util dump the early line.
+- **C1237** [Defense] Abuse close-range weapons. Never just sit in a corner and wait: first bait with the classic and get info, such as jiggling a single love tap at the window. If enemies use Skye dog or Raze boombot, destroy them, then pull out the Judge, Bucky, or shorty from the ground and keep jiggling in and out until you can stomp the choke point. In lamps jump spot first to get info for the team.
+  - When: Defending Bind with close-range weapons and a lack of economy.
+  - Why: Alone, static shotgun players get killed by a mini-map glance, a double swing, flash or boombot.
+  - VOD check: Check whether the player holds corners statically.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=439s)
+- **C1239** [Defense] Always control the A main area: smokes, Raze grenade to deny early peeks, Tejo guided salvo, Breach stun and aftershock to push enemies back. Do not play A site fully passively.
+  - When: Defending Fracture.
+  - Why: Giving enemies aim control lets them take sense control, kill a teammate, and you are cooked on the site.
+  - VOD check: Check A main presence.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=716s)
+- **C1334** [Defense] Hold the peek from spawn at the best angle, which lets you dodge pop flashes with a few footsteps left and right and micro adjustments with the Marshall. Do not take the initial duel in the common spot.
+  - When: Holding A main on Breeze against an eco attack
+  - Why: Players who take the initial duel in that area get killed, and micro adjustments dodge pop flashes.
+  - VOD check: Look for micro adjustments with the Marshall while holding the angle.
+  - Look for on screen: Look for the defender standing at the spawn-side angle covering the stairs and making small left-right footsteps (strafe micro adjustments) with the Marshall instead of holding the common first-duel spot
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=qwjZZwHkeFU&t=1203s)
+- **D0135** [Defense] Use a Skye flash on B long or insta shower to mask the Chamber OP, use Yoru in place of the Chamber on some rounds so it seems like the OP is there, and use the OP on the opposite sites. Use the Yoru TP and jump in mid round for info, and contest the A short lurk with Yoru at the start, then take the hookah TP to pressure splitting attackers. Hold hookah better once the enemy pops it. Do not play for a full retake on either site.
+  - When: Defending Bind with a team that wants to mask the Chamber OP
+  - Why: Masking the OP prevents the attackers from reading where the OP is.
+  - VOD check: Check whether the defense hides the OP position and adapts to the hookah pop.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=3317s)
+- **D0863** [Defense] Expect the Skye flash and quick turn away around the corner before the flash pops, then take the first kill
+  - When: Playing A ramp on Split against a Skye flash
+  - Why: If you turn before the flash hits you, you are not blinded, and Jing dodges it almost every time and wins the first kill
+  - VOD check: Look at A ramp fights: does the player quick turn when the bird curves and avoid blindness, or get caught looking
+  - Exception: You can practice this dodge in a custom game.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=375s)
+- **D0865** [Defense] Hold the grenade out and throw it when you hear the Skye dog, then push up with a boom bot to fight the space
+  - When: Starting B heaven on Split as a Raze while the enemy has a Skye dog or a drone
+  - Why: Timing the grenade against the dog stops the enemy from scaling with it, so a Raze should use the grenade to counter scouting utility
+  - VOD check: Check whether the Raze throws the grenade on the sound of the dog or drone
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=440s)
+- **D0871** [Defense] Bounce the grenade off the wall so it lands behind mound, ask for the Omen one-way, and time the grenade with the Skye flash, then swing off the flash
+  - When: Fighting towards C on Lotus defense
+  - Why: With supporting utility you can wipe the team with a very high impact play
+  - VOD check: Check that the C fight is supported by a one-way and a flash with timed grenade
+  - Look for on screen: Check a one-way smoke and a flash go up before the grenade; flag a swing with no utility.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=685s)
+- **D1677** [Defense] Use Breach on Split by taking B main control or A main control: play one of the mains and stun, or stun from spawn; on A take the main control, kill the player and set up with the Jett and Killjoy; on B pick a line, then put the Killjoy turret and smoke B main; on retake A you have breach utility every round
+  - When: Breach on Split on defense
+  - Why: Breach is strong on Split because of the choke points where stun and flash work
+  - VOD check: Check Breach's position and use at round start on Split
+  - Look for on screen: On Split defense look for Breach at A Main or B Main early with stuns thrown down the mains, and Killjoy turret plus smoke on B Main on the B version.
+  - Exception: Rotating playstyle lets you play whatever you want.
+  - said by dopai (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=pdXma_hazWM&t=770s)
+- **D1689** [Defense] Play at ramp with your team (double up on ramp) and retake A from two directions if they take the site, instead of playing for site.
+  - When: Defending with a team that has strong retake utility (Raze, Breach, Brimstone) and no strong site setup
+  - Why: The comp has enough utility to retake, and ramp holds are simpler and work better in ranked; a heavy duelist comp with weak retake would instead play for site and get as many kills as possible.
+  - VOD check: Check whether the team's retake utility is saved for retakes or spent early, and whether the defender plays site when the comp is retake-oriented.
+  - Exception: If the comp is heavy duelists with weak retake utility, play for site and trade kills. A flash agent or a Raze who floods on ramp can also play for site.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=110s)
+- **D1795** [Defense] Coordinate a small fight with a teammate on defense, for example ask Kayo to flash or knife arcade for you, then fight arcade, and play defense as if it were attack.
+  - When: You play defense and your pace is much slower than on offense
+  - Why: Reyna thrives when she runs it down with help; a little coordination makes the entry on defense work.
+  - VOD check: Check whether the duelist asks for utility for a defense fight.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5YadCiGL8a0&t=515s)
+- **D1806** [Defense] Pick a jump spot where the fall-back route is short; if the enemy has Kayo (suppression) you cannot play the farther yellow spot and need the dodge knife, and from the close position you could never die because the route is so short.
+  - When: Choosing the jump spot or position from which you fall back
+  - Why: The far spot makes the fall-back route too long.
+  - VOD check: Check the length of the fall-back route in the clip.
+  - Exception: If you have an Operator, the farther line is excusable.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XK3oUsySayM&t=450s)
+- **D1828** [Defense] Ask Raze or Neon to stun or throw the grenade behind the box, because Breach's stun usually comes from the middle area and does not hit the player deeper in the lane.
+  - When: Breach stun call on a cross lane
+  - Why: The stun called here hits the first lane but not the guy at the back, so it is not effective.
+  - VOD check: Check where the stun lands versus where the enemy is.
+  - Look for on screen: Look at where Breach's stun (or the Raze grenade) lands relative to the enemy's position behind the box on the cross lane: the red outline marks the box and lane where the stun should be thrown behind the box.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=275s)
+- **W1215** [Defense] Hold with a player who takes an off angle controlling the drop onto site, such as Brimstone crouched, and make sure someone covers stairs; at Immortal level assume you can dodge a KAY/O flash and fear Phoenix flashes
+  - When: The attackers rush B and you have committed to a hold rather than a retake because they used both Phoenix flashes
+  - Why: Players who drop onto site run into the off angle, which is hard to peek into; the angle has one weakness, stairs, where a player who gets stairs control wins the fight
+  - VOD check: The player on the off angle dies from stairs because nobody holds stairs, or defenders play for a retake when they are strong side
+  - Exception: He notes this is difficult without a Sova and that stairs is hard to hold from CT because you get smoked off.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=633s)
+- **W1422** [Defense] Send the Skye dog to look instead of a flash, since the dog can tell apart the three options; and expect B rushes on enemy eco rounds
+  - When: On Haven defense when the enemy buys weaker or you must tell a B rush from a C split or slow default
+  - Why: If the dog sees nothing it is a C rush; if one player is back it is a slow default; if two are on grass it is a C split, while a flash only tells you who is blinded
+  - VOD check: Check what info utility is used on Haven defense and whether the player draws the right conclusion
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RAG9Ne3obrI&t=367s)
+- **W1493** [Defense] Throw the smoke and hold the angle so that when they flash you can peek, and clear their angles in order as they come out: start at the near angle, then look further, then swing
+  - When: On Haven C defense against strong pop flashers like Skye or Phoenix
+  - Why: From their view they flash and come out with a set pattern, so you swing when they are looking at the wrong angle
+  - VOD check: Check whether the defender swings in time after the flash with a clear order of angles
+  - Exception: This presumes their Recon is not that strong.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=823s)
+- **W1715** [Defense] Play closer to the area and throw the knife or nade near the rope even if you get stunned, instead of standing far back
+  - When: Playing KAY/O on Fracture pistol round near the rope and tower
+  - Why: Standing back means you get stunned anyway and are cut off from your own utility; up close the knife still lands full damage on the rope
+  - VOD check: KAY/O is far back and dies or is stunned without using the knife or nade, versus using it close
+  - Exception: On pistol rounds mostly, per the guest coach Fakeananas.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=OtNx5LlWv0c&t=302s)
+- **W1716** [Defense] Throw the grenade on the ground in tower so its damage covers all of the rope area; it no longer needs line of sight to the center
+  - When: Defending Fracture with KAY/O against a push onto the rope or up the tower
+  - Why: The explosion is now a sphere of damage, so people going up the rope also take it and it is strong against pushes
+  - VOD check: KAY/O nade placed on the ground in tower during an attacker push
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=OtNx5LlWv0c&t=383s)
+- **W1913** [Defense] Swing wide on the angle and hold, and if the enemy swings you, snap your TP back onto the boxes and take another fight; be greedy
+  - When: You play Chamber on defense against a team with no Breach, so you have no stun to fear
+  - Why: If they have a Breach stun you almost always burn your TP when you swing wide, but with no stun you can swing out and retreat safely
+  - VOD check: Look for Chamber swings that burn the TP when the enemy had no stun utility
+  - Exception: Against a team with a Breach stun, do not swing wide this way.
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=5TBHMuI1W-U&t=419s)
+- **W2203** [Defense] Play door on non-Operator rounds so they stop stunning that path, then buy the Operator and use it there when they are not ready
+  - When: You play defense on Fracture and Breach tends to stun an angle where you play an Operator
+  - Why: It conditions the enemy; they fold to the routine and stop stunning the door
+  - VOD check: Look at what weapon and position the player has when playing door across rounds
+  - Exception: The student called it autopilot; it needs to be deliberate.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=aC94yeomX6E&t=1542s)
+- **W2407** [Defense] Take the off angle (for example by teleporting top site), because the enemy without a good pop flash is easy to kill from it
+  - When: You have time and the enemy has no good pop flash and you could take an off angle or teleport to a top site position
+  - Why: Off angles are really good when the enemy has no pop flash and you have time
+  - VOD check: Check the enemy utility seen and whether the defender takes the off angle at the start
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=181s)
+- **W2431** [Defense] Position in fixed zones (happy flash zones) where the space in front is wide open and has no easy cover, switch between them with safe CT rotations as you read the enemy, and have a flash ready when you get there; use the flash when the enemy is in the zone you expect
+  - When: A Skye defends Split and wants to flash for kills
+  - Why: The zones are free kills as long as a flash is up; you read where the enemy is playing and get to the zone before they arrive
+  - VOD check: Look at where the Skye stands each round and whether it fits a short list of zones with a flash ready
+  - Exception: He says the zones are Skye-specific (Sam has about five sweet spots).
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-yqVdc_NbKY&t=1181s)
+- **W2485** [Defense] Start at the A heaven side, pre-fire the Cipher cam, break the dog before it sees you, then fall back and use micro changes: flash elbow, flash over screens, and off angles.
+  - When: Skye playing A anchor on defense
+  - Why: Skye is the best A anchor: she can deny the lurk and hold a position while others clear.
+  - VOD check: Look at Skye positioning on A and whether she plays off a teammate with alternating fights.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1242s)
+- **W2486** [Defense] Always keep one flash to hold or retake; do not burn both. Use one flash as an info pop that reveals lurkers and protects you while jiggling.
+  - When: Skye flash usage on defense
+  - Why: A popped flash forces enemies to deep angles and tells you who is hiding; you also need a pocket flash for retakes.
+  - VOD check: Count Skye flashes remaining when the spike goes down or an A take happens.
+  - Exception: First flash can be used for info or an early fight; keep the second.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1360s)
+- **W2487** [Defense] Dog only when Cipher cages are popped and he threatens to cross, or when the wall has been up several seconds; do not dog as soon as it goes up.
+  - When: Using Skye dog to counter a Viper wall or Cipher lurk
+  - Why: People bait the dog with tapping the wall; letting them feel comfortable means a solo Cipher walks up and you can fight him.
+  - VOD check: Watch dog timing versus wall taps and cage pops.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1517s)
+- **W2504** [Defense] Throw the knife tight so it lands deep and suppresses the area, and tell teammates exactly which spot is now safe (for example that switch is clear) or which spot the knife tag implies the enemy is in.
+  - When: Defending with KAY/O knife against attackers on Ascent
+  - Why: A deep knife stops defenders from reaching switch quickly, so peeking A main does not give them time to take the switch; a tag also tells you what they are likely playing, such as close right or close door.
+  - VOD check: Look at where the knife lands and whether the call to teammates matches what the knife actually covers.
+  - Exception: He notes some knife lineups do not clear certain spots (for example pizza), so call the limits.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7OlhVBTHmck&t=464s)
+- **W2557** [Defense] Do not get aggressive on defense; use the many contact angle setups: one player holding an angle, a teammate swinging off them backside, a teammate on the box ready to swing, and a pop flash ready to be right-clicked from tucked angles.
+  - When: Defending Split against a team with no Recon or drone and no dog
+  - Why: Split has many pop flash angles; when the attackers have no info tools you can fight them where they have no good cover and no counter, instead of giving them fights.
+  - VOD check: Look for defenders pushing aggressively on Split into attackers with no Recon, instead of setting up contact angles with pop flashes.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=26z6PL2ZZZk&t=259s)
+  - ⚠ Coaches disagree: Do not get aggressive on defense versus semi-aggressive dead zone peeks.
+- **W2632** [Defense] Do not insta-Molly on hearing the dash, since players rarely dash instantly and it is probably up ramps; wait for the real push and throw the Molly when the Breach flash blinds your turret rather than waiting for the turret to see them
+  - When: Killjoy player hears an enemy dash and a Breach flash while holding with a turret and Molly
+  - Why: The blinded turret cannot see the push, so waiting for the turret means the Molly comes too late, while throwing it too early on a dash sound wastes it
+  - VOD check: Look for Killjoy Mollies thrown on dash audio alone or waited on a blinded turret
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VIT7FwQtC_Q&t=398s)
+- **W2633** [Defense] Place the alarm bot deeper than your Mollies and out far enough that enemies trigger it only when well exposed and far from cover, so it cannot be flashed by the Breach flash or triggered and hopped away from; use utility to play for info and damage
+  - When: Killjoy places an alarm bot in a defensive setup
+  - Why: A deeper alarm bot cannot be blinded by the Breach flash and gives free damage; if Killjoy is pushed and does no damage, the setup is not working
+  - VOD check: Look at alarm bot placement relative to enemy flash and whether pushes take damage before reaching the site
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VIT7FwQtC_Q&t=482s)
+- **W2722** [Defense] Aim the knife slightly to the right of the middle of the usual line so it lands deep where even a Jet updraft with a Sheriff cannot break it
+  - When: KAY/O on B main defense wanting a knife that enemy players cannot break
+  - Why: A knife placed too shallow can be shot and broken; this spot makes it effectively unbreakable
+  - VOD check: KAY/O knife for B main is thrown too close and is broken by the enemy early in the round
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=307s)
+- **W2732** [Defense] Throw the frag grenade earlier than normal because the sound cues show a five-stack rush; this is the plus-one timing
+  - When: KAY/O hears a fast rush signs like Jet updraft and dash after Omen has used flash
+  - Why: Using the updraft plus dash sound as evidence that the enemy is rushing A main means you can punish before they come out
+  - VOD check: KAY/O waits for the rusher to appear and loses the timing, or throws nade with no sound confirmation
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=1357s)
+- **W2734** [Defense] Play mostly tree, use the knife on B and A, use the frag against fast rushes and fight for A main space when a teammate is on site; in retakes use flash and knife
+  - When: Ascent defense as KAY/O with a simple playbook
+  - Why: A simple defensive playbook with one or two reliable utility uses is enough to win rounds
+  - VOD check: Defender uses random utility with no consistent defensive plan on Ascent
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=1435s)
+- **W2972** [Defense] Do not stand on site; play in the smoke or drop in safer.
+  - When: The enemy has Brimstone and Breach ultimates up and expects you on site
+  - Why: Brimstone often ults the site and then expects the defender to be there.
+  - VOD check: Look for defenders caught on site by Brimstone or Breach ults.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=1837s)
+- **W3188** [Defense] Throw the Kayo knife against the wall at the common default spot; if it sees nothing mid and nothing at grass, the five are almost certainly on A, so rotate.
+  - When: You are on defense on Haven and want to know if the enemy contests mid
+  - Why: If the knife sees nothing in those spots, the enemy is almost always in the other locations, so you gain info for rotations.
+  - VOD check: Kayo knife thrown at default positions with rotation following the info.
+  - Exception: The enemy may have dodged the knife if you threw it before.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=vvtOA8FeAJo&t=528s)
+- **W3190** [Defense] Do not play garage as Brimstone without a pop flash; put the Kayo in that location instead.
+  - When: You are Brimstone and think about playing garage
+  - Why: Brimstone has no good way to contest garage if smoked off, while the Kayo knife works well there.
+  - VOD check: Brimstone holding garage and being smoked off with no flash answer.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=vvtOA8FeAJo&t=628s)
+- **W3235** [Defense] Come out off a Breach flash once they are on site; if you do not have that, do not come through Gen.
+  - When: You play retake or fast flood on Fracture
+  - Why: Without a flash you are exposed to B main with no info and no good fight.
+  - VOD check: Player coming out without a flash and dying exposed.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=3ILdyj9oRGs&t=623s)
+
+## Defense setup
+
+- **C0396** [Defense setup] Open the rotating doors to make the enemy guess where you are
+  - When: Playing a clutch against a Breach on Lotus
+  - Why: Lack of info lets you close the round even if teammates die
+  - VOD check: Check door use
+  - Look for on screen: Look for the lone defender in a Lotus clutch opening the rotating doors to fake position, and check whether the enemy Breach guesses wrong.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=1233s)
+- **C0952** [Defense setup] With movement agents (Chamber teleport, Omen, Jett) take an off angle on the edge of the top of the little house, as far to the edge as possible; with non-movement agents play a safer spot around the box with pop flash, stun or smoke; use tight off angles as third positions because lurking enemies are never aware of them
+  - When: Choosing secondary positions on B defense on Corrode
+  - Why: Enemies who clear B main place crosshair on the usual spot but may not be ready for the edge, and off angles give 1 fight then you can reset
+  - VOD check: Check the secondary and third positions in the VOD and whether they are off angles or predictable
+  - Exception: Non-movement agents should use the safer secondary spots.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1840s)
+- **C0957** [Defense setup] Use mid control to go for fast flanks rather than slow lurks: when five attackers are on one site you can walk in and be behind them; also take the edge off angle and use pop flash or paranoia and teleport then reset
+  - When: Using mid control on defense on Corrode
+  - Why: Edge angles are about 70/30 fights for you and flanking from mid gets you behind the attackers instantly
+  - VOD check: Check whether the player uses mid control for flanks and the edge off angle
+  - Look for on screen: Look for the blue teleport preview ring with distance readout in mid, followed by a fast flank into an attacked site or a reset back to mid; check use of paranoia or pop flash before the teleport
+  - Exception: Not always wanted; maybe in eco or disadvantage rounds.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=2180s)
+- **C1955** [Defense setup] Play more aggressively and contest enemies instead of waiting on site; on Fracture when attackers have an AOE ultimate about 90 percent of the time they call a B push; reposition off the tower if enemies have Breach and Brimstone ultimates
+  - When: Defending Fracture when the enemy has Brimstone, Breach or Killjoy ultimates
+  - Why: Sitting on the site waiting to be stomped by ultimates loses the round
+  - VOD check: Check whether the player tracks enemy ultimates and repositions
+  - Look for on screen: Use the slide as source for the stat: the slide says 70 percent while the rule text says 90 percent, so treat the figure as roughly 70 percent; check the defense repositions off tower when enemies have AOE ultimates and expects a B push.
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=119s)
+- **C2064** [Defense setup] Wait for the smoke to regenerate, smoke with the spike tap, and kill the Gekko with an unpredictable peek from the smoke
+  - When: You are Omen with your smoke regenerating and an enemy Gekko nearby
+  - Why: Patience with utility gives an unpredictable angle
+  - VOD check: Omen takes a gunfight without waiting for smoke and gets killed
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=85s)
+- **C2157** [Defense setup] Take a closer angle, expecting Sage to use her wall, and use smokes and shorty to take an easy kill and surprise them. Keep the shorty as secondary weapon
+  - When: You stopped a push on B site and your teammate lurking Gekko died, so enemies will rotate fast to A
+  - Why: It was an easy read that enemies would rotate fast to A
+  - VOD check: Player rotates passively and gets caught
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1HUYJqLFTh8&t=75s)
+- **D0536** [Defense setup] Use the standard setup: the controller smokes A main immediately and a Tejo missile (or similar early utility) is thrown with it. A canteen player listens for B main, an arcade player fights for info, a tower player (Tejo or Breach) plays tower, one player holds A main, and a Jet or Neon plays drop. Keep A main control as the most important part.
+  - When: Setting up defense on Fracture at the start of the round
+  - Why: The smoke plus early utility gives you A main control, which you need on this map because defenders start in a pinch.
+  - VOD check: Check at round start whether A main is smoked with early utility and who is on canteen, arcade, tower, drop.
+  - Look for on screen: Look at round start for who stands in each circled zone (canteen, arcade, tower, drop) and whether early smoke utility is on A main.
+  - Exception: Patch/meta dependent (2026 guide, comps vary).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=110s)
+- **D0627** [Defense setup] Break Skye dogs early, by spamming the guy at the start or going back to break it for a teammate
+  - When: Holding mid on Split
+  - Why: Breaking the dog is important to hold mid and keep control
+  - VOD check: Check if the dog is destroyed quickly
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lSxYHTNABuo&t=975s)
+- **D0643** [Defense setup] Call for Sage wall and a mid smoke so the attackers must slow down and use utility; goal is to delay mid completely
+  - When: Defending Split with a Sage playing mid and no enemy Skye
+  - Why: Forcing the attackers to spend utility slows their take of mid
+  - VOD check: Check whether the team used wall and smoke to delay mid
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=227s)
+- **D1606** [Defense setup] Play the initiator as a rotator, not a site anchor: use your info and utility to support teammates, since an initiator who is stuck on site supports nobody but themselves
+  - When: Initiator (Fade, Sova, Skye, Breach and so on) playing defense and anchoring a site alone
+  - Why: An initiator's job is to initiate for teammates, and you cannot initiate yourself
+  - VOD check: Check where the initiator stands on defense and whether their utility ever helps another teammate
+  - Exception: Sova on B anchor with the dart wobbing play is a past meta exception, but now the Killjoy is the anchor and the Sova leaves with the spam
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=0s)
+- **D1824** [Defense setup] Smoke or trip your side, go to the sands to fight with your Raze and be more active, instead of leaving Breach alone; recognize that Cypher has a Shorty and that your teammates flank.
+  - When: Your teammate flank (Raze) is pushing fast and the Cypher has only a Shorty
+  - Why: Cypher is useless for a double swing right now, so you need your own fights to support the Raze flank.
+  - VOD check: Check minimap positions of the teammates and the player's reaction.
+  - Look for on screen: Check the minimap when a teammate flanks or plays far forward to see whether the player rotates along the highlighted connector path to support the fight instead of holding passively.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=108s)
+- **D1998** [Defense setup] Open the door or pinch at the same time as your teammates execute, pressuring so the enemy Chamber turns around; time your pinch faster and ask for utility.
+  - When: Enemy Viper wall goes up and the Skye dog is clearing back site
+  - Why: Pressure while teammates execute can make an enemy look at you and die.
+  - VOD check: Check the pinch timing compared to the execute.
+  - Look for on screen: Check whether the A Hall player times their door push/pinch with the teammates executing on site on the minimap.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=847s)
+
+## Duelist role
+
+- **D1254** [Duelist role] Move with your support and push forward with the team; do not leave a teammate fighting alone or sit still holding a spot. Duelist should take space.
+  - When: Duelist on attack holds back or sits on site while his support (such as Skye) is already fighting on site.
+  - Why: Leaving a teammate alone gets him killed, and a duelist who only holds is wasting the role.
+  - VOD check: Check whether the duelist leaves a teammate who is already on site, or sits back while the team entries.
+  - said by bonkar, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=p5rwq73ra9c&t=2s)
+
+## Economy and weapons
+
+- **C1818** [Economy and weapons] Do not play aggressively with the Outlaw; hold off angles or play from tower because the enemy Yoru can teleport and flash and enemy Jett can dash with a Breach stun; use enemy and team composition to judge what is safe
+  - When: Second round on Split after winning round one, with Outlaw
+  - Why: There is no reason to die in an anti-eco round
+  - VOD check: Check aggressive plays in anti-eco rounds
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2334s)
+- **C1876** [Economy and weapons] Prefer Shorty over other weapons with movement agents such as Omen, Raze, Jet and Yoru; use a safe teleport first so you can reposition after a kill; if outnumbered, use a smoke and pop flash to close the gap and get at least one more kill and a teleport to CT for repositioning
+  - When: Defender second round as an eco round with Yoru or movement agents
+  - Why: Movement agents can outplay and get free kills in eco
+  - VOD check: Check weapon choice and post-kill repositioning
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1328s)
+
+## Flashes
+
+- **W280** [Flashes] Face away during the brief interval before a silent attacker could reach the angle, then resume the hold.
+  - When: Expecting an instant Skye flash near A Ramps at round start
+  - Why: The flash can arrive before a player can quietly swing, making an early turn less costly.
+  - VOD check: Test the fastest silent approach and react to audible running.
+  - Exception: Do not use a fixed timer against movement abilities or a changed spawn barrier.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=NE1X2KjP9Wg&t=1001s)
+- **W308** [Flashes] Test the flash with a partner standing inside Showers and burst it just outside their sightline while exposing the deeper defenders.
+  - When: Skye is flashing a teammate out of Showers
+  - Why: A flash too far inside the doorway forces the friendly entry to unpeek.
+  - VOD check: In a custom, put the partner on the opposite team at the friendly starting position and verify they remain unblinded.
+  - Exception: Also test actual defender positions. A safe flash that blinds nobody has little value.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LYXYbUl-3CQ&t=10s)
+- **W334** [Flashes] Time a teammate’s peek to the detonation.
+  - When: A Breach flash is audible and predictable from a common corner
+  - Why: Even someone who dodges must turn away and then reacquire the angle. A late solo swing misses that window.
+  - VOD check: Compare the first teammate exposure to the flash pop and defender turn.
+  - Exception: Keep the supporting player out of the flash cone.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Qmlp-4iglAs&t=908s)
+
+## Gunfight technique
+
+- **C1508** [Gunfight technique] Check the mini map and choose the right moment to strike, using the enemy smoke to peek with pop flashes for free kills.
+  - When: You are smoked off and enemies are distracted by your team
+  - Why: Enemies are distracted so a pop-flash peek is safe.
+  - VOD check: Look for a peek timing matched to teammate action.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=rxBHvpX0HRc&t=505s)
+- **C1571** [Gunfight technique] Move into the site and slowly close the gap with your teammate, hide from short and elbow, wait for him to fight, then use pop flashes to support the refrag.
+  - When: Cipher is fighting in elbow while enemies are revealed
+  - Why: Playing refrag potential wins the round.
+  - VOD check: Check closing the gap after the ultimate.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=1830s)
+- **D0955** [Gunfight technique] Do not take solo low-conversion plays like walling and peeking mid into two players. If you swing, do it together with a teammate's flash such as a Skye flash
+  - When: Mid-round, thinking about walling and peeking mid alone against two players off a single Omen smoke
+  - Why: Dopai says these solo stupid plays are why people stay stuck in Immortal because they have a low conversion
+  - VOD check: Look for solo swings into multiple players with no support
+  - Look for on screen: Check on the minimap and screen whether a player takes a solo peek into mid off a single Omen smoke without teammate flash support.
+  - Exception: Swinging with a Skye flash is acceptable.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=2s)
+- **D1134** [Gunfight technique] Hug the close wall against flash agents rather than taking a long-range duel.
+  - When: Taking a long range duel against flash agents such as Skye or Jett with an op
+  - Why: A pre-flash from Skye plus a Jett op is scary at long range.
+  - VOD check: Check whether the player takes long angles against flashes.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=JkY2CGD158s&t=567s)
+- **W1734** [Gunfight technique] Stay on the crouched off angle and let the enemy come into you instead of running and gunning at her
+  - When: A one-versus-one against an enemy who must push into you, such as a Raze without her grenade or pop flash, while you hold a Specter and have angle advantage
+  - Why: The fight is statistically bad if you swing wide; at the pro level odds matter more than mechanics, and you have an angle advantage and map control so waiting turns a losing round into about 50 percent or better
+  - VOD check: Player pushes or run-and-guns when the enemy has to come to them and loses the duel
+  - Exception: If your teammates die and you must fight, you can consider the fight then.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bu7B6uoEpns)
+- **W1801** [Gunfight technique] Throw your eye or utility immediately and fight with your teammates; you must commit to the fight when the flash lands
+  - When: Your teammate's flash hits or the team is starting a fight (for example Skye flashing)
+  - Why: It is a shooter and you have to play with your teammates and fight; waiting out the fight wastes the flash
+  - VOD check: Check if the player stays back after a teammate flash and fails to swing with it
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=n-lwoJCzA-U&t=482s)
+- **W2324** [Gunfight technique] Either be confident enough statistically that the enemy is not there and go, or ask for a flash first (for example from Skye); do not run out hoping
+  - When: A player thinks an enemy might be short with a Judge but runs out anyway
+  - Why: Running out on a read you are not sure about is hope Valorant and gets you killed
+  - VOD check: Look at the player's reasoning aloud and whether they peek without a flash into a position they said might be held
+  - Exception: He would not worry about it in this round because of the way the enemy pushed up.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=aNRmYdRI-_I&t=1542s)
+- **W2728** [Gunfight technique] Skip the utility and come out and fight when you are in a three-gun advantage and the enemy has no pop flash; being slow with abilities gets you killed
+  - When: Teammate is already fighting and a defender is trying to peek or use ability on a rush
+  - Why: Lower rated KAY/O players try to flash or throw the grenade and arrive too late for the fight
+  - VOD check: Player uses ability while teammates fight and then is not in the fight, or dies after an unnecessary ability throw
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=1023s)
+- **W2748** [Gunfight technique] Hold the fight and unswing in the direction that keeps you covering the defuser; spray and commit instead of unswinging the wrong way and giving the enemy a window
+  - When: Jet defending a diffuser against a planted spike and an enemy KAY/O in a box
+  - Why: Unswinging left let the KAY/O peek past her and take the fight on the diffuser, and she lost the round
+  - VOD check: Player unswings away from the defuser and gives a free peek to an enemy
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=3496s)
+- **W2943** [Gunfight technique] Keep moving away to unswing the Breach flash while your gun comes out instead of stopping.
+  - When: A Breach pushes you and you are pulling out your gun
+  - Why: You have time to move and your gun will come out in time.
+  - VOD check: Check whether the player keeps moving while pulling out a gun against a flash.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PiMEHt4AWQE&t=2598s)
+
+## Info
+
+- **W2102** [Info] Do not make assumptions about where an enemy is; if you do not know where the key enemy is, wait for information first; a fight is acceptable only when you know the odds are better than 50 percent
+  - When: You are about to open a door or push into a spot where an enemy agent such as Breach could be hiding
+  - Why: You do not know where the enemy utility player is, so the door peek could be an unnecessary gamble when you have information collectors on the team
+  - VOD check: Look for pushes through a door or corner without any info and with teammates able to scout
+  - Exception: If you know where the enemy is and the fight is better than 50 percent, take it.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=QLlu5nN-WDQ&t=856s)
+- **W2118** [Info] Learn which agents have different footsteps: Brimstone and Jet sound different; Breach and Brimstone sound identical, Jet and Raze are very hard to tell apart, Killjoy and Jet may be indiscernible, and KAY/O is different
+  - When: You hear footsteps of an enemy and want to identify the agent
+  - Why: Knowing the sound lets you predict who is coming and what they have, such as hearing that a team has Brimstone
+  - VOD check: Check whether the player reacts to the sound of a specific agent and positions accordingly
+  - Exception: Only some agents are distinguishable by footsteps.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=1232s)
+
+## Initiator
+
+- **W251** [Initiator] Favor the route where one or two isolated defenders are likely and the team can follow.
+  - When: Gekko can send Thrash toward more than one site
+  - Why: A denser group has more guns to break Thrash or cover a detained teammate.
+  - VOD check: Compare likely defender count, approach visibility and follow-up distance.
+  - Exception: Reconsider when the defenders group or the ult is needed to interrupt an objective.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=u-cjKRQtwTs&t=883s)
+- **W434** [Initiator] Identify the duelist’s next fight and choose the utility that helps them take it. Fill the entry role when the situation requires it.
+  - When: A Skye player repeatedly uses abilities without anyone ready to benefit
+  - Why: Defaulting to distant flank coverage or routine casts can leave the team’s first contact unsupported.
+  - VOD check: For each cast, name the player, timing and threat it was supposed to affect.
+  - Exception: Specific flank information or an assigned lurk can override the normal role.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=NE1X2KjP9Wg&t=1330s)
+
+## Initiator play
+
+- **D1655** [Initiator play] Use your utility for the team first, and then you are allowed to lurk: for example Sova darts and drones A main for control and gets teammates on site, then leaves to lurk mid; Skye flashes long and sends the dog short, then lurks. Dopai would still rather you keep fighting if you have another flash
+  - When: Initiator wants to lurk on attack
+  - Why: Lurking is forgivable only after the utility has been used for teammates; lurking with utility unused leaves teammates to die with no initiator
+  - VOD check: Check whether the initiator's utility was thrown for teammates before they went away
+  - Exception: Common on Ascent for Sova.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EOb8U5UykqM&t=0s)
+- **D1662** [Initiator play] Use instant dog and fight, or fake dog for the Jet so the Jet can fight, rather than waiting; supplement your duo in the fight
+  - When: Skye and Jett as duo attacking a site
+  - Why: Instant dog for the Jet supports the fight and makes it easier
+  - VOD check: Check whether the dog and the Jet's push are in sync
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EOb8U5UykqM&t=646s)
+
+## Lurking
+
+- **B0329** [Lurking] Pop your ult and run with it, making yourself big on the flank so the enemy has to look at you; do not wait.
+  - When: Flanking as Skye with a Chamber trip nearby.
+  - Why: Forcing the enemy to respect the flank makes teammates (Reyna) find more value; utility used too early does nothing.
+  - VOD check: Check how the flanker uses ult and utility relative to the enemy execute.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=749s)
+
+## Mindset
+
+- **C1808** [Mindset] Ask what the enemy is doing: if their Breach uses instant utility in A main, tell teammates to hold A main and push after the enemy uses utility; do not just play default
+  - When: Team loses rounds repeatedly on the same attack
+  - Why: Playing default does not answer a known enemy pattern
+  - VOD check: Check whether the team adapts after seeing enemy utility
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1651s)
+- **C1889** [Mindset] Adapt to teammates and enemies; for example when the call was a five-man push to A tower and Omen went through A main and took the spike, switch focus to A site to protect the Breach from a one-versus-one against Raze; improve adaptiveness by playing and by doing regular self VOD reviews
+  - When: Teammates do not follow your plan or callouts
+  - Why: Third-person review helps memorization and speeds up decisions
+  - VOD check: Check whether the player adapts when teammates deviate from the call
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=236s)
+- **C1970** [Mindset] Read specific enemies at the macro and micro level: the Skye was impatient and played aggressively so likely pushes; if she does not push, retake late when there is about 20 seconds left, guided by the spike's ticking sound
+  - When: One versus one against an enemy Skye with time on the spike
+  - Why: Information from previous rounds predicts behavior; the gamble is smart
+  - VOD check: Check whether the player uses enemy tendencies and spike timing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=1075s)
+- **W1559** [Mindset] Plan what you will do in the most likely scenario, including what happens when the enemy presses you or uses a Breach stun, rather than improvising.
+  - When: Before the round starts when planning the likely enemy play
+  - Why: Without a plan you did two different things when stunned and died.
+  - VOD check: Player without a plan after being stunned on attack or defense.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DnQF2q4NRIQ&t=1729s)
+- **W617** [Mindset] Choose the rules of engagement: get into an off angle and hold it, because the stuck enemy has to cross and fight you; take the advantage rather than waiting for a back-shot chance
+  - When: A situation where an enemy is stuck, forced to fight you, for example a Breach stuck in rubble
+  - Why: If you choose the rules of the engagement you win even when the enemy knows they will fight you; low-rank players will not call teammates to clear with them
+  - VOD check: Look at whether the player takes the off-angle advantage in a forced fight or avoids it as not big enough
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=22148s)
+
+## Mini-map
+
+- **D0639** [Mini-map] Read the mini map for the info, pre-aim the position it shows, then move your eyes back to the crosshair at the last second so you get the instant kill
+  - When: Following a Skye dog, Sova drone info, or baiting a teammate to enter a space
+  - Why: The ability info lets you pre-aim perfectly and win the duel before the enemy reacts
+  - VOD check: Check whether the player peeks right after a dog or drone shows an enemy and whether the crosshair is already on the spot
+  - said by dopai, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=116s)
+- **W1065** [Mini-map] Score each enemy agent from one to five on how fast they rotate using the mini-map and sound, and use the results, for example that Yoru, Skye, and Gekko rotate fast, to plan your attack and calls.
+  - When: Playing an initiator and trying to understand how the enemy defends or rotates
+  - Why: Knowing who rotates fast lets you fake and exploit it; without it you cannot call a good play, as the initiator's job is information.
+  - VOD check: Initiator calls that ignore which enemies rotate quickly, or no attempt to track enemy positions through the round.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=14pAaugt3So&t=480s)
+
+## Operator usage
+
+- **W3060** [Operator usage] Keep the Operator stationary as a force field and only move when you have support utility, such as a Breach flash or stun, or know the space is clear.
+  - When: Peeking deep with the Operator into an angle the enemy may be contesting
+  - Why: A stationary Operator is dominant; a moving one is easy to kill, even top Operator players do not peek that deep.
+  - VOD check: Operator moving or peeking deep without utility.
+  - Exception: When you have a support util or know the space is clear.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JOqLLnNrHiE&t=1188s)
+
+## Planning
+
+- **W1508** [Planning] Make a checklist of the enemy utility: trips, smokes, soft Recon like a KAY/O knife, hard Recon like a Sova dart, drone, pop flashes, near-sight blinds, stuns, walls, and agents that wield an Operator well, then adapt your plan to what they lack
+  - When: When you load into a game and look at the enemy team composition
+  - Why: Many players return to their default play style even against sub-optimal or non-standard compositions; knowing what the enemy has and lacks shows what they must do and what will be hard for them
+  - VOD check: Check whether the player or team changes the plan based on the enemy agents or plays the same default
+  - Exception: There are no fixed answers; he says the answer is always that it depends.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TwVJ5TEGfd0&t=42s)
+
+## Positioning
+
+- **C0770** [Positioning] Path through the map using cover so that you clear angles one at a time behind boxes instead of walking into several angles at once; adapt the path to the enemy composition, for example do not run down B long on Bind into many pop flashes without a setup or your own utility
+  - When: Taking space on attack, for example A site on Haven from the right side
+  - Why: If you are exposed to two or three angles you cannot react to all of them and you die to timing
+  - VOD check: Check whether the player clears angles methodically behind cover or exposes to multiple enemies at once
+  - Look for on screen: Check whether the player paths from box to box clearing one angle at a time rather than stepping out exposed to multiple lanes at once.
+  - Exception: Pathing choices depend on enemy composition.
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=o-Hf7_6wmLs&t=438s)
+
+## Post-plant
+
+- **B0070** [Post-plant] Pop the ult and trade one for one; the space you hold versus the space they hold is unchanged and the spike is ticking, so you win the scenario.
+  - When: Team has Fade, Breach and a Sova ult in a post-plant situation
+  - Why: Valorant maps are square; trading one for one while the spike ticks favors the planting side.
+  - VOD check: Check whether the team trades one for one after the plant or loses duels for free.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=314s)
+- **C1949** [Post-plant] Track enemy ultimates; reposition (for example to B main) instead of staying on site or tower where the ultimates would stomp you; sometimes survive alone and clutch instead of dying with the team
+  - When: Four versus four post-plant when enemy Breach and Brimstone ultimates are up
+  - Why: Staying in the stomp area is a sudoku
+  - VOD check: Check whether the player tracks enemy ultimates
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=954s)
+- **C2007** [Post-plant] Use Breach's Aftershock noise to keep your location secret while repositioning silently into CT. Use a smoke at the tower to make enemies think you are still on the site while you slowly rotate to prepare for the post-plant
+  - When: You are left in a 1v2 on Lotus with Brimstone and Breach in the waterfall
+  - Why: Their utility covers your sound and the smoke wastes their time
+  - VOD check: Clutch player stays in one place instead of using their noise and smoke to reposition
+  - Look for on screen: Look for the clutch player repositioning from the waterfall toward CT using Aftershock noise to mask footsteps, with a smoke thrown toward the tower; check that the player moves rather than staying in one spot next to the spike.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=777s)
+- **C2098** [Post-plant] Reposition on the bomb site to play on refrag potential with teammates, block off the enemy vision with smokes and create short one-ways. Use the shorty to win duels against a Judge after Breach ultimate
+  - When: After a teammate dies you reposition on the bomb site
+  - Why: Using the right weapon wins the duel more than a Vandal in this case
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=M-dZx7ogq9w&t=266s)
+- **C2338** [Post-plant] Tell your Breach to flash, play the B long angle and place a one-way smoke on the spike; the enemies cannot defuse and the round is yours; do not split away from teammates
+  - When: Spike planted at the position on Pearl with a smoke agent (Omen, Brimstone, Astra) and a Breach
+  - Why: A one-way smoke on the plant stops the defuse
+  - VOD check: Check whether the player plays around the plant instead of splitting
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=726s)
+- **D1018** [Post-plant] Play the off angle, and if you fear the Skye flash play in an angle that can anti-flash, or jiggle to avoid it, then boombot and tuck on the left side makes sense
+  - When: Post-planting a standard round where enemies are likely to come from waterfall and CT holes
+  - Why: Nothing in the round suggests the enemy will not come from there, so the off angle makes more sense
+  - VOD check: Check whether post-plant positions fit where the enemy is expected
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YnePM6xAmuo&t=215s)
+- **D1489** [Post-plant] Play close in a corner angle where you are not exposed to garage. Contest the smoke if there is one, play next to it, or Satchel the smoke and take it. If they have Omen and Breach, you can get utility from the line, so play close.
+  - When: Post plant on C site on Haven
+  - Why: The corner angle is safe from garage but Omen or Breach util can stun you.
+  - VOD check: Check the post-plant player position and whether he is hit by util.
+  - Look for on screen: Check where Raze stands post-plant on C: a close corner not visible from the garage, shown with the C Site callout.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=602s)
+- **W1093** [Post-plant] Push water or Mound with your Skye to win those fights rather than holding Bend, and consider carrying the bomb for the correct plant.
+  - When: You planted on Lotus and are choosing where to hold after your Harbor dies
+  - Why: Bend can be peeked from too many angles, and pushing water isolates duels and gets you control.
+  - VOD check: Planting and holding an angle that two threats can peek, with teammates holding deeper.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=944s)
+- **W1205** [Post-plant] Use unbreakable lineups, such as a KAY/O knife that lands off the map and shows whether anyone is on the bomb without peeking; use Viper, Sova shocks and Brimstone lineups, and do not rely on Killjoy mollies because they can be broken
+  - When: You are planting and want to stall a defuse with lineups
+  - Why: Breakable util can be destroyed and gives you false info, while an unbreakable lineup that tags players tells you if a defuse is happening and whether to throw another ability
+  - VOD check: Post-plant util that can be shot or destroyed instead of unbreakable lineups, and players peeking the bomb to check
+  - Exception: The KAY/O knife only tells you if someone is there; if nobody is tagged then you know the bomb is clear.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=1134s)
+- **W2157** [Post-plant] Instead of a single contact setup, hold with two or three players doubled up in a high-low hold on the same angle
+  - When: Post-plant on attack with a numbers advantage and the enemy has no pop flash
+  - Why: A single contact can be pre-fired and countered, but a double or triple hold is impossible to deal with and the enemy dies peeking into two angles; pros do this a lot
+  - VOD check: Check the post-plant formation: contact only, or high and low hold with several players
+  - Exception: It does not work against angles like Heaven; the enemy with a pop flash can counter it.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=N42Tc8ipz-E&t=1534s)
+- **W747** [Post-plant] Do not plant default for your own safety; plant at a spot that you can spam from A main and use the Omen ultimate or teleport to get to safety.
+  - When: On Fracture after taking A site, the enemy Breach has his ultimate, so the retake team cannot play on site.
+  - Why: Default plant has low spammability, so attackers had to walk out through a molly and lost the round without being able to fight back; a Breach ultimate shows the attackers will be unable to hold on site.
+  - VOD check: Look at plants on default when the enemy has a Breach ultimate and the plant leaves no spam angles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=la4N14frtfk&t=341s)
+
+## Practice
+
+- **B0325** [Practice] Go into a custom game and learn strong pop flash lineups, for example one that goes through a window, found on YouTube. Then use it every round.
+  - When: Skye player not comfortable with pop flashes.
+  - Why: Having a reliable broken pop flash means you can swing with it and win site fights in every game.
+  - VOD check: Check whether the player has set pop flash lineups for common angles.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=559s)
+- **C2733** [Practice] Either open a new account and place again to reach Silver or Gold, or on a single account do much more aim training, improve crosshair placement, and improve positioning relative to enemies and allies; use simple agents such as Reyna, Jett, Omen, Raze, Phoenix, KAY/O and avoid sentinels.
+  - When: Player is placed in Iron and wants to rank up
+  - Why: Low ranks have many smurfs and trolls; mechanics, crosshair placement and positioning are the way out; sentinels are not needed in those lobbies.
+  - VOD check: Check crosshair height, positioning versus enemies and allies, and the agent pick.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3ioJCY4zvHE&t=792s)
+- **W344** [Practice] Log repeatable utility from strong Gekko VODs and prepare substitutes in a custom game for maps with little footage.
+  - When: A Gekko specialist gets little value from Mosh or Dizzy on a particular map
+  - Why: Specializing creates a need for usable options even on poorly documented maps.
+  - VOD check: Identify what each cast should clear, who follows and what actually changes.
+  - Exception: Recheck current ability behavior before copying old throws.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7OHp5ryk99Y&t=1516s)
+
+## Raze
+
+- **D2003** [Raze] Play Sand even when they have no Breach: open the door and bounce the boom bot to the right, and nade with your breach stone if you have one; this is more consistent and maximizes your close-range encounters.
+  - When: Raze starting the round on Fracture defense against Neon and Raze that can beat your timing
+  - Why: Raze wants close-range fights, while the long-range fight at A main is worse and Neon stun or Raze satchel can beat your timing.
+  - VOD check: Look at whether Raze starts at A Main when Sand is better.
+  - Look for on screen: At round start on Fracture defense check whether Raze is standing at A Main (callout shown) or at Sand when the guide says Sand is better.
+  - Exception: The coach prefers A Main when the enemy has no Breach.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=1s)
+
+## Reads
+
+- **W2968** [Reads] Expect a Jet or another partner nearby and be ready for the trader instead of grabbing a Specter right away.
+  - When: You see a lone Breach near a site on defense
+  - Why: Breach players should not play alone, so be suspicious.
+  - VOD check: Check whether the player grabs the Specter while a partner is likely.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=1622s)
+
+## Retakes
+
+- **D0915** [Retakes] Molly a corner where someone may be or block an angle, flash, and run in together, then throw Wingman on the spike to defuse and protect it. Keep Wingman for the defuse. With ult use it to clear a space or the site and then protect the defusing Wingman
+  - When: Retaking a site as Gekko
+  - Why: Wingman is saved for the diffuse and Molly plus flash clears space
+  - VOD check: Check that Wingman is saved for the spike defuse in the retake
+  - Exception: Patch/meta dependent (2024 Gekko buff).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cdzT-USLh-4&t=245s)
+
+## Rotations
+
+- **D0051** [Rotations] Go to your teammate and double up, positioning over utility. If you break a camera and your KAY/O is already in the smoke, go forward with them instead of backing up.
+  - When: Rotating on defense with a teammate nearby
+  - Why: Doubling up gives trade and positioning for kills.
+  - VOD check: Check whether the player goes toward a teammate when rotating.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=1751s)
+- **D1063** [Rotations] Do not pause on the lurker, just throw the boombot and go
+  - When: Rotating to B while a Skye dog or lurker is in the area
+  - Why: Every second counts on the rotation, although pausing to throw more utility is acceptable if you want
+  - VOD check: Check rotation speed against pauses
+  - Exception: Pausing to throw more utility is not necessary but allowed.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tIBfQHYeboM&t=100s)
+- **W1217** [Rotations] Rotate immediately and sprint or fast flank, with your knife out and moving to the angle, after the very first info and do not wait; assume the first fake is real in solo queue
+  - When: You are on defense and info arrives, such as a KAY/O knife and a Phoenix ultimate toward B with nothing seen on tiles
+  - Why: You started rotating about 10 seconds after a higher rated player would; Tenz is posted up on the angle before you decide to pull the knife
+  - VOD check: Rotation starts late; player is in the middle of the map or pulling knife while the attackers are already in position
+  - Exception: After the first fake, rotate slower, but that depends on the lobby; in solo queue people do not fake much.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=1028s)
+- **W315** [Rotations] Consider the quick route toward Showers and use Trailblazer through the teleporter to scout the exit.
+  - When: A fast A hit threatens to overrun a ranked defense while Skye is B near the teleporter
+  - Why: A slow rotation that works behind a rehearsed pro hold may arrive after teammates die in ranked.
+  - VOD check: Compare arrival time against first site contact and check the exit threat.
+  - Exception: Verify the current teleporter geometry and account for enemies holding the sound cue.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=uQP1Dg9zYSo&t=39s)
+
+## Smokes
+
+- **C2332** [Smokes] Avoid default choke smokes against many pop flash agents and rely on one-way setups
+  - When: Choosing between default smokes and one-way smokes against a composition with Yoru, KAY/O, Skye or other pop flash agents
+  - Why: Pop flashes punish regular default smokes
+  - VOD check: Check enemy composition and smoke choice
+  - Exception: Default smokes are fine versus other compositions.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=488s)
+- **C2405** [Smokes] Use the regular A main one-way smoke to apply pressure when teammates take A main, forcing enemies to waste abilities, and use a second one-way to stop the push into A main when the enemy has many pop flash agents
+  - When: Omen on Ascent while teammates take A main control or enemies push A main
+  - Why: Stops or delays enemy pushes
+  - VOD check: Check smoke timing against teammate pushes on A main
+  - Look for on screen: Look for the Omen smoke circle landing on the A main lane just before or as teammates enter or enemies push, not several seconds earlier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=117s)
+- **C2409** [Smokes] Use the smoke as cover from the flashes, then surprise the enemies; also use a high one-way smoke when enemies push from both short and A main to block that push, on defense or in post plant
+  - When: Enemy has pop flash agents such as Sky, KAY/O or Phoenix and pushes toward A main on Ascent
+  - Why: Pop flashes are thrown close to A main and the smoke blocks them
+  - VOD check: Check the smoke at the time of the enemy flash
+  - Look for on screen: Look for the smoke landing between the enemy and the teammates at the time the enemy flash goes off, cutting A main from A short.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=435s)
+- **C2413** [Smokes] Use a high one-way smoke in B main to take control and pressure enemies, one-way from the stairs and CT elevated positions that also fits pushing through the smoke; use one-ways more than regular smokes when enemies have many pop flash agents like Sky and KAY/O
+  - When: Taking B main control on Ascent
+  - Why: Pop flashes beat regular smokes
+  - VOD check: Check B main smoke choice vs enemy composition
+  - Look for on screen: Look at the B main smoke placement and height against the enemy agents' abilities such as flash or recon.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=672s)
+- **W120** [Smokes] Set the Garage smoke deeper inside the corridor to expose the flash’s approach.
+  - When: Hitting C from Long against a possible Skye flash out of Garage
+  - Why: A flash at the doorway can blind site immediately. A deeper smoke forces the bird to travel visibly and the defender to cover more ground.
+  - VOD check: Check the distance from the smoke edge to the doorway and the flash’s path.
+  - Exception: Check for a closer defender in the new pocket. Do not apply this automatically to every smoke.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JIpPbhUzBmI&t=1006s)
+- **W2081** [Smokes] Before throwing, ask what position the smoke gives the enemy, such as a safe spot to pop a flash from behind it, and what it does to your own team (it can leave a teammate stuck in the open against the pop flash); place the smoke where your team stays connected
+  - When: You are about to throw a smoke and an enemy Skye or Phoenix could use it
+  - Why: Smokes are neutral abilities; the person who throws the smoke is responsible for knowing how the enemy can use it; known Skye flash zones are an easy way to exploit it
+  - VOD check: Look for a defender or attacker smoke followed by an enemy flash coming from behind that smoke and killing a teammate left alone in the open
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=10mUnrhmp7s&t=336s)
+
+## Teamplay
+
+- **C2230** [Teamplay] Do not aggress when you are 4v3. Cover, play with the kill, and play together. Destroy the Gekko ultimate if you have four players alive. A lack of discipline is why many players are hard stuck in Ascendant and Immortal
+  - When: Rank tell, Ascendant clip: you push a site aggressively while your team is 4v3
+  - Why: If you die your team is 3v3 with enemy Gekko and Viper ultimates available
+  - VOD check: Player overaggresses on a numbers advantage
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=VvAhr2R1uLo&t=335s)
+- **C2231** [Teamplay] Support that teammate with utility (a Raze mosh pit, a Gekko wingman for the site, flash for the Neon) and go in together because there is no going back at 3v5. Do not bait your team
+  - When: You push a site with a Neon teammate already going in and you are at a numbers disadvantage
+  - Why: Going in without support wastes the teammate
+  - VOD check: Player stays back with utility while a teammate pushes
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=VvAhr2R1uLo&t=404s)
+
+## Teamwork
+
+- **W768** [Teamwork] Work with the duo and set up plays together, such as a Breach stun with your Yoru play.
+  - When: You are queuing with a duo teammate who has complementary abilities.
+  - Why: A duo lets you combine utility like a stun and a teleport which is almost undodgeable.
+  - VOD check: Look for duo setups using combined utility.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1206s)
+
+## Trading
+
+- **D1417** [Trading] Stay paired with your teammate so that when the Skye dies to the Cipher you can trade instantly. Initiators should also use util for something, such as the eye for main control.
+  - When: The player rotates away from a teammate early in the round
+  - Why: Being next to a teammate lets you trade; rotating alone loses the trade.
+  - VOD check: Check distance between the player and his partner when the partner dies and whether a trade happens.
+  - Look for on screen: Early in the round in connectors like Haven A Link, check on the minimap whether the initiator stays paired close enough to trade the teammate instead of rotating away with knife out.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XMvbXNlxtiA&t=224s)
+- **W1090** [Trading] Go help your teammate immediately, for example a Skye with a dog should assist an Astra under pressure.
+  - When: A teammate is being pushed by two enemies and you can hear it from nearby
+  - Why: Letting the teammate die alone throws away a trade and a round.
+  - VOD check: Player standing by while a teammate dies within easy reach.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=811s)
+
+## Utility
+
+- **C1777** [Utility] Use your flash and pop flash to push enemies back before you peek; do not peek unflashed
+  - When: Retaking a site after enemies destroyed your fake out
+  - Why: Enemies who destroyed your fake out are not flashed when you peek, so you die from not using utility
+  - VOD check: Check whether the player holds flashes unused while dying
+  - said by charlatan, dopai, woohoojin (agreement 3); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1937s)
+- **B0318** [Utility] Do not use the flash to confirm what you already know. Let a teammate take contact first, then pop the flash around that corner and swing off the teammate.
+  - When: Retaking a site as Skye and about to throw a flash into a spot where the enemy is already known to be.
+  - Why: A flash that just confirms known information adds nothing; a flash on contact lets you swing with the angle.
+  - VOD check: Check whether flashes are thrown early into known positions or timed to a teammate's contact.
+  - Look for on screen: Check whether the Skye flash is held until a teammate takes contact around that A site entrance corner rather than thrown early into the known spot.
+  - Exception: If the teammate is already deep, there is little you can do about the contact.
+  - said by bonkar, dopai (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=158s)
+- **D1670** [Utility] Use flash or stun early in the round when you are Breach, especially before you peek close angles; do not hold your utility while teammates push forward
+  - When: Breach early in the round on A site on Lotus with no flash or stun used
+  - Why: Breach's utility is the reason to play the agent; with zero utility use, the player is lazy and gets no value
+  - VOD check: Check Breach's first 20 seconds: are stun and flash thrown before peeking
+  - said by charlatan, dopai (agreement 2); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=pdXma_hazWM&t=0s)
+- **W1554** [Utility] Anticipate the Breach stun and position further back or wide, or take the fight at a spot where the stun does not hit you; have a plan and do not back up into a satchel.
+  - When: Defender expecting a Breach stun
+  - Why: The stun is easy to anticipate and a bad plan after being stunned is what kills you.
+  - VOD check: Player standing in the stun area and then taking two different actions after being stunned.
+  - said by dopai, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=DnQF2q4NRIQ&t=757s)
+- **W3071** [Utility] Expect the Phoenix flash and tuck behind a pillar or cover so you are not caught, then trade the Phoenix when he commits.
+  - When: Enemy Phoenix has a pop flash and your own wall is not up yet or is late
+  - Why: A pop flash can kill a teammate and blind you if you stand in the open; being tucked means the flash does not blind you and you can kill him back.
+  - VOD check: Player standing in the open after a Phoenix pop flash with a late wall and getting blinded.
+  - said by dopai, woohoojin (agreement 2); coached rank: Platinum; [source](https://www.youtube.com/watch?v=kr9HBCjKgYI&t=2345s)
+- **B0323** [Utility] Decide before throwing what information you want (left side, inside, other side) and place the flash so it gets that information, or pop it before the corner to see only one side.
+  - When: Using Skye flashes on defense against different enemy plays.
+  - Why: Flash positioning decides what information you gain; the right choice depends on the enemy team setup and requires teamplay.
+  - VOD check: Check whether the flash position matches the information the team needs.
+  - Look for on screen: Check whether the Skye flash pops before the wall corner or curves deeper around it to match the specific side (window/left vs courtyard/right) the team needs info on.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=439s)
+- **B0336** [Utility] Start with simple pop flash then swing, learn how long it takes to get your gun out, then add curved flashes or flashes thrown into the floor.
+  - When: Learning pop flashes.
+  - Why: Skye flashes at fast speed are the key skill; the harder techniques are worse to start with.
+  - VOD check: Check if the player's gun is out when the flash pops.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=1004s)
+- **B0418** [Utility] Do not throw a flash just as a call; hold the flash for when it changes something.
+  - When: Skye throws a flash that pops at a spot that clears nothing and adds nothing macro-wise (a charity flash).
+  - Why: The flash does not change anything macro wise and does not clear all corners; the second flash may be needed later in the round.
+  - VOD check: Check whether the flash hits someone or gives information.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro; [source](https://www.youtube.com/watch?v=UvY6LeJYz18&t=107s)
+- **B0419** [Utility] Keep the pressure up: dog again, flash something, keep taking space and force them to look at you.
+  - When: Skye with the team pushing a ramp, flash and dog available.
+  - Why: The enemy will insta shoot the dog and call a retake while teammates come out faster; there is always a guy in elbow.
+  - VOD check: Check whether pressure is maintained or the player stops.
+  - Look for on screen: Check whether Skye keeps throwing Guiding Light flashes or Trailblazer dogs while pushing up Split A Ramp with her team instead of pausing after one piece of utility.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro; [source](https://www.youtube.com/watch?v=UvY6LeJYz18&t=188s)
+- **B0441** [Utility] Walk forward with the keyboard while you flash for teammates.
+  - When: Skye throwing a flash while standing still.
+  - Why: Keep playing the game instead of standing to control the flash.
+  - VOD check: Check whether the player stands still when flashing.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro; [source](https://www.youtube.com/watch?v=UvY6LeJYz18&t=1368s)
+- **C0903** [Utility] Do not waste a long cooldown recon ability on a random info shot; think two or three times before throwing it to scout
+  - When: Using recon abilities such as Sova arrows or Kayo knife and similar when the recon cooldown is long (60 seconds)
+  - Why: With a 60-second cooldown you will not have it again for the round
+  - VOD check: Check whether the player wastes recon randomly at round start
+  - Exception: Patch/meta dependent (late 2025 patch)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tHinNdWvBnA&t=551s)
+- **C1630** [Utility] Do not throw a blind smoke with no specific play; it exposes a teammate who has eco or half-buy weapons to a pop flash.
+  - When: Throwing a smoke with no purpose
+  - Why: A purposeless smoke does not help a teammate.
+  - VOD check: Check smoke purpose.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=910s)
+- **C1723** [Utility] Use a pop flash or one-way flash instead of randomly throwing flashes at her face.
+  - When: One versus one against Astra with Yoru flashes
+  - Why: Flash technique kills.
+  - VOD check: Check flash method.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0NHjEM_7Nw&t=1220s)
+- **C1771** [Utility] Pop flash in the ground, clear every angle with it, then second flash, and go; do not hold smoke with time on the clock
+  - When: Coming out of a smoke with Yoru under time pressure
+  - Why: With few seconds left, hesitating loses the round; the flash gives the entry the time to clear
+  - VOD check: Check time on the clock and whether the player flashes out of smoke
+  - Look for on screen: When a Yoru player is inside or near smoke with low round time (e.g., under 20 seconds on the clock), check whether they immediately flash out to clear angles rather than waiting passively in the smoke.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1543s)
+- **C1806** [Utility] Tell the Skye to flash the tower and A main and close angles, and flash for the team
+  - When: Teammate with flash utility is not using it
+  - Why: Unused utility wastes teamwork
+  - VOD check: Check whether utility usage is coordinated
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1568s)
+- **C1810** [Utility] Abandon smoke placement and use paranoia on the contested area instead; play an anti-flash system to help teammates
+  - When: Enemies use instant utility such as Breach stun or Omen paranoia and fight for an area
+  - Why: Instant enemy utility tells you where they are fighting and teammates can die
+  - VOD check: Check whether the Omen adapts utility to enemy utility
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1738s)
+- **C1850** [Utility] Use the Boom Bot to pressure them back or to scout
+  - When: Pushing choke points or main areas when enemies will peek or pop flash
+  - Why: The bot forces enemies to react or reveals their position
+  - VOD check: Check Boom Bot usage into choke points
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=1060s)
+- **C3702** [Utility] Place the Breach flash into the box instead of through the open wall; it will not blind you or your team, and it flashes everyone in the window and C short corridor.
+  - When: Attack on Haven, team takes C short and Breach has his wall flash
+  - Why: A flash through the wall straight is easy for enemies to see and also blinds your own team; the box placement hides it and keeps allies safe.
+  - VOD check: Check where the Breach flash is placed on C short executes and whether teammates get flashed by it.
+  - Exception: Patch/meta dependent (closed beta video, Haven layout and Breach kit changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=60s)
+- **D0112** [Utility] Let the Skye flash fly for a little bit before popping it, instead of double tapping, so it pops on the enemy as they come out of the smoke or the corner.
+  - When: Playing Skye and throwing the flash when the enemy attacks B on Bind
+  - Why: A short delay lands the flash after the enemy is already in view, so they cannot turn away.
+  - VOD check: Check whether the Skye flash pops too soon and blinds nobody.
+  - Look for on screen: Check the time between the green flash bird leaving the hand and popping; the pop should happen a beat later near the smoke edge and not right at the throw.
+  - said by dopai (agreement 1); coached rank: Radiant (NA ladder rank 18); [source](https://www.youtube.com/watch?v=yVV89rVas3E&t=957s)
+- **D0113** [Utility] Look for spots where the flash gets stuck on a wall and pop it there as you swing.
+  - When: Playing Skye on Bind and trying to flash through a corner
+  - Why: The stuck flash pops where you want it and gives you a free swing.
+  - VOD check: Check whether the player uses fixed flash spots on the wall.
+  - Look for on screen: Look for the green flash orb stuck on the wall of the corner and popped there as the player swings, ahead of the corner.
+  - said by dopai (agreement 1); coached rank: Radiant (NA ladder rank 18); [source](https://www.youtube.com/watch?v=yVV89rVas3E&t=1059s)
+- **D0114** [Utility] Flash into the smoke instead of always flashing out of the smoke.
+  - When: Playing Skye or another flash initiator on attack
+  - Why: A flash into the smoke helps the entry while you avoid the common habit of flashing out.
+  - VOD check: Check whether the initiator only flashes out of smokes.
+  - said by dopai (agreement 1); coached rank: Radiant (NA ladder rank 18); [source](https://www.youtube.com/watch?v=yVV89rVas3E&t=1509s)
+- **D0115** [Utility] Remember that the Skye flash is hard to dodge because you never know when it pops, but a standard pop is easy to dodge, so vary the timing.
+  - When: Throwing a Skye flash that you cannot turn away from
+  - Why: A predictable pop is easy to avoid.
+  - VOD check: Check whether the Skye flash pops on a fixed timer or varies.
+  - said by dopai (agreement 1); coached rank: Radiant (NA ladder rank 18); [source](https://www.youtube.com/watch?v=yVV89rVas3E&t=1612s)
+- **D0722** [Utility] Trap play: combine flashes and Skye flash to punish a run down
+  - When: Enemy runs down a site (for example C mound)
+  - Why: Trap plays are strong when the enemy is not ready for them
+  - VOD check: Check whether the defender sets up flashes for a rush
+  - Look for on screen: Check whether the defending Yoru plays tucked at the corner wall with a flash ready to punish enemies running down C.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=572s)
+- **D0917** [Utility] Use his utility in small skirmishes (two or three enemies) or while fighting with teammates' utility creating chaos, and avoid throwing the flash or Wingman into five players with no chaos
+  - When: Using Gekko utility in fights
+  - Why: Gekko's utility is breakable. In a big group someone shoots it for free, but with two players it is hard for them to shoot it and you capitalize off their confusion
+  - VOD check: Check whether the Gekko throws util into a full group where it can be shot
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cdzT-USLh-4&t=305s)
+- **D0951** [Utility] Use flashes mainly to get info and clear space, not to win duels, and trust your crosshair placement and peeking to win duels
+  - When: Playing a flash agent like Skye or Yoru
+  - Why: Curry did not need the flash to win duels because of good crosshair placement and peeking. Dopai notes he saves utility and uses it as an extension of gunfights instead of a crutch
+  - VOD check: Check whether the player over-relies on flashes to win duels
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=385s)
+- **D1287** [Utility] Do not pop the smoke if it blocks your teammate's flash or follow-up (such as a Skye flash after the enemy alt). Hold the smoke and pop it after the fight.
+  - When: Player has a smoke to pop and a teammate's flash is about to be thrown.
+  - Why: A smoke popped at the wrong time blocks your own team's flash.
+  - VOD check: Check whether a smoke is placed right before or after a teammate's flash and whether it blocks it.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=9AUCZxJajXM&t=300s)
+- **D1363** [Utility] Ask what the dog accomplished: count how many enemies were there. If it got people (or damage or info), continue to do it; if not, save the dog for a moment with a clearer use.
+  - When: Skye player uses the dog and wants to know if it was worth it.
+  - Why: A dog with no info or numbers gained is wasted.
+  - VOD check: Check whether the dog gets damage or info.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ND3PSK3J5rU&t=478s)
+- **D1364** [Utility] Use more kill flashes and aggressive flashes off teammates; send the dog to a close area so you can take the fight right away, and dog or flash to set up teammates such as a Jett pushing B.
+  - When: Skye plays defense for the round.
+  - Why: The player did not flash for a teammate at all in the game.
+  - VOD check: Check how many flashes and dogs help a teammate.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ND3PSK3J5rU&t=573s)
+- **D1520** [Utility] Go with the Skye dog: scale up with it rather than sit and let it run up alone.
+  - When: Skye dog runs up and Jett sits in a corner
+  - Why: The dog distracts and creates opening for your swing.
+  - VOD check: Check whether the Jett follows the dog.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kZPU6preE0Y&t=282s)
+- **D1537** [Utility] Do not use Resurrection when you are up two players; it is a big advantage already and you do not need to invest more than you should. The same goes for other agents, for example a Breach at 5v3.
+  - When: Sage is up two players, such as 5v3, 4v2 or 3v1, and considers using her ultimate resurrection
+  - Why: Up two numbers is a huge advantage.
+  - VOD check: Check when the Sage uses the ultimate and the player count.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=860s)
+- **D1627** [Utility] Buy and use the dog (Skye's Trailblazer) when going short because it gets the bite and is more consistent than flash; save the flash for when it is needed
+  - When: Skye attacking short on Haven or similar and choosing between dog and flash
+  - Why: The dog gives a reliable bite on the short angle
+  - VOD check: Check the utility the Skye uses on short
+  - Look for on screen: On Haven short pushes, check whether Skye opens with Trailblazer to clear and bite the choke area highlighted on the minimap rather than spending her flash first
+  - Exception: The coach says you can flash long depending on plan; pistol is also fine.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=uBuq57_NiN4&t=116s)
+- **D1695** [Utility] Put a trip in the heaven area if the enemy starts B early, which is more common when they have Raze; without Raze, Skye or Fade they are less likely to default B and break it.
+  - When: Deciding whether to put a tripwire in a spot the camera already covers
+  - Why: With a Raze the enemy default B main and break the cam and trips, which makes your B heaven setup weaker; without those agents it matters less.
+  - VOD check: Check the enemy comp on the scoreboard and whether the Cypher's trips match the likely enemy default.
+  - Look for on screen: Check whether Cypher's tripwire on B Site covers the upper heaven/walkway or split lane rather than duplicating the area already watched by the camera.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=640s)
+- **D1982** [Utility] Mix flashes: use the first for map control if Breach is not using utility, jump peek for the second, and almost always save one flash for the execute.
+  - When: Using two flashes for map control on attack
+  - Why: Flashes are needed on the execute itself.
+  - VOD check: Count how many flashes are left when the team executes.
+  - said by dopai (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=Z0sMZ6KTAJc&t=447s)
+- **D1999** [Utility] Flash for your drones and dogs so that the dog can get close and bite the enemy; the flash also lets you get close.
+  - When: Teammate Fade or Skye is sending a dog or drone toward a held angle
+  - Why: A flash for the dog doubles up with your own push.
+  - VOD check: Look for dogs sent in without a flash.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=932s)
+- **W1068** [Utility] Look at the mini-map, because the flash shows enemy positions you can aim with, and use it to fight back.
+  - When: Being hit by a Gekko flash
+  - Why: A Gekko flash reveals enemies on the mini-map, which lets you aim even while blinded.
+  - VOD check: Player blinded by a Gekko flash who stops fighting instead of aiming at the mini-map marker.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=14pAaugt3So&t=1070s)
+- **W1083** [Utility] Look away from the flash instead of trying to shoot through it.
+  - When: A Skye flash is thrown at you and you are about to fight
+  - Why: Skye flash cannot be played around by shooting; it was changed about six months ago and is now unbreakable, so looking away is the only counter.
+  - VOD check: Player taking a fight while looking at a flash and getting hit or dying.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=263s)
+- **W1203** [Utility] Use the Gekko flash with the Sky flash so both land together and Brimstone can jiggle and throw the molly immediately; also throw the Brimstone molly default and add a Raze grenade lineup to Hell instead of wasting util
+  - When: You flood out with Sky and Gekko flashes together with Brimstone on defense
+  - Why: Combining the flashes with the molly start gives a faster and cleaner flood out, and dropping Hell with no util is suboptimal
+  - VOD check: Util is thrown in separate moments instead of together, and Hell is left without a grenade
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=771s)
+- **W1519** [Utility] Hold Breach's stun off the minimap and throw it at the enemy the moment Yoru sees them, then let Yoru kill the stunned player; secure the orb first so Yoru can ultimate.
+  - When: Breach and Yoru on the same team vs a Cipher or a holder that Yoru can see
+  - Why: The stun cannot miss if aimed at the spotted position, and the stunned enemy is easy to kill.
+  - VOD check: Breach stun thrown onto a spotted enemy on the minimap with a teammate ready to trade or kill, not thrown early.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lAAniifBG-w&t=1091s)
+- **W1635** [Utility] Do not pop the Fast Lane when it is not needed; the enemy has no pop flash or recon so they cannot push through the wall, and popping it gives them a chance to safely walk through.
+  - When: Playing Neon with a Viper wall up and a drone that has already cleared the area
+  - Why: The Fast Lane makes it easier for the enemy to sneak through the wall while you run through it.
+  - VOD check: Neon pops a wall that is not necessary and the enemy uses the gap.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=176s)
+- **W1720** [Utility] Toss the flash forward rather than back, and look away from your own flash to avoid being blinded yourself
+  - When: You throw KAY/O flash and want it to get the front of the enemy set
+  - Why: A flash placed too far back misses the front of the set; dodging your own flash is normal use
+  - VOD check: Flash thrown deep so that the first people are not blinded
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=OtNx5LlWv0c&t=1394s)
+- **W1834** [Utility] Use the dog for quick, easy info on showers and short, and keep the eye (Haunt) for the retake, which is the opposite of how Skye uses her dog
+  - When: You play Fade on Bind defense and need early info from a long or short side
+  - Why: Fade uses her dog like a drone for information while the eye is more valuable for fighting on retake; a Skye pattern (flash the position, keep dog for the retake) is different
+  - VOD check: Check which utility a Fade player uses for first info versus retake and whether the eye is still available on retake
+  - Exception: Not always, use your brain, this is only a pattern.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=818s)
+- **W1836** [Utility] Sometimes throw it to cover less area, such as a backside eye that does not clear front areas, so that when it is broken you know exactly where the enemy is
+  - When: You throw Recon-type utility (Fade eye, KAY/O knife) and the enemy team is breaking your utility quickly
+  - Why: The less your utility covers, the more precise the information you receive when it is broken; if a wide eye is broken instantly you get less info
+  - VOD check: Check whether the player throws high wide-coverage Recon that is broken immediately without any information gained
+  - Exception: Best case is when you know a Sage or another enemy is in a spot; early in the half you can still throw it wide.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=1631s)
+- **W2173** [Utility] Expect that the enemy dodged the flash by looking away and is swinging back; do not hold the utility for a long time and be ready for the refrag
+  - When: You throw a flash with Skye or a similar initiator at a high rated lobby and the enemy knows you are on the angle
+  - Why: In a higher rated lobby the enemy expects a Skye flash, so a blind is not guaranteed and the swing can kill you
+  - VOD check: Look for a player who waits long after a flash and gets killed when the enemy looks away
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=c26pvXHbUtY&t=288s)
+- **W2309** [Utility] Learn the few places the dart can land on the angle you play often and aim at them; when you hear the dart coming, aim up at that area and ask your Skye to flash the area for a pinch
+  - When: A player holds an angle where the enemy often uses a recon dart (for example Sova), and keeps getting tagged by it
+  - Why: There are only a few dart spots (a couple common ones, one high-level one, and a back wall one), so a player with many hours should not be surprised by a dart
+  - VOD check: Look at whether the player is surprised by recon darts on angles they have played many times
+  - Exception: He says the enemy can also hawk (bounce) a dart off the back wall, which is less frequent.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=aNRmYdRI-_I&t=263s)
+- **W2435** [Utility] Minimize the effective flash range, flash tighter, especially in duels (for example flash against a wall or the ground to lock them into a small box), so the information is more detailed
+  - When: You flash for information (for example a Skye flash against the wall) rather than for a kill
+  - Why: If it pops against a wall and does not blind, you know the enemy is not past that line; a wider flash gives less precise information
+  - VOD check: Check where the info flash lands and what the player learns from it
+  - Exception: The timing trade-off: the Arena could jump up if the flash is too slow.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-yqVdc_NbKY&t=1886s)
+- **W2626** [Utility] Anticipate their abilities: for example dodge the flash when you know the Breach plays short, and throw your own recon only when they are actually coming out so it hits them
+  - When: Player knows which enemy agent has flash or recon and which route they use
+  - Why: Knowing their intent lets you dodge and use ability at the right time
+  - VOD check: Look for deaths to flashes or recon the player could have predicted from where the enemy plays
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YYs5_-ijcoU&t=1110s)
+- **W2648** [Utility] Wait for the teammate's called utility before pushing; do not go out before it lands
+  - When: Teammate has called that they will use an ability such as Gekko thrash and the player has a chance to push
+  - Why: Pushing before the utility removes its value and gives the enemy a free fight
+  - VOD check: Look for pushes that start before a called teammate ability has been used
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=Mf8TZe-rPDA&t=1537s)
+- **W2758** [Utility] Look for dead space where a blinded enemy would have no good cover to run to, then stand behind a box about two head heights high and bounce the flash off the ground so it pops just over the edge; the same trick works on matching boxes on other maps, and sideways off a wall on wide boxes
+  - When: Looking for a place to throw a pop flash as a flash agent on attack or defense
+  - Why: A flash zone like this is hard to dodge and you can peek out while the enemies are blind, and any box of this size acts as a perfect flash spot
+  - VOD check: Flash thrown at a spot where enemies have easy cover instead of at a dead space, or a flash agent never bounces the flash over a two-head-height box
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=It-TuDwPniI&t=41s)
+- **W2836** [Utility] Ask what could ruin the fake, and tell teammates to hide or stay off angle until your fake is done so enemy flashes do not reveal them.
+  - When: Your team is running a fake or split and the enemy has an initiator such as Skye that could flash for information
+  - Why: A Skye flash at the start of the round can reveal your teammates and ruin the fake without them even telling you, especially in solo queue.
+  - VOD check: Look for teammates standing in the open when an enemy Skye has not yet used her flash.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x2jWLdEhUd4&t=524s)
+- **W2896** [Utility] Know what the stun accomplishes; either rush him while he cannot fight back to take the space, or use the pressure to run the other site, but do not stun with no follow-up.
+  - When: An initiator throws a stun at an enemy such as Gekko who is not killable by it
+  - Why: The stunned enemy will simply unpeek, so a stun alone only tells the team to take space.
+  - VOD check: Look for stuns with no follow-up push or rotation call.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Cid14pZ-Ztc&t=78s)
+- **W316** [Utility] Wait a few seconds for sound before spending ZERO/point by default. Scan if the map stays quiet.
+  - When: KAY/O is defending pistol and teammates can listen for a rush
+  - Why: Footsteps or opening utility can reveal the hit for free and let the knife target an actual group.
+  - VOD check: Compare knife release to the first audible contact across the team.
+  - Exception: Throw earlier when suppression at a specific timing is the plan.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=iO6UF1xWgNw&t=1253s)
+- **W3278** [Utility] Take the duel head on with your own utility instead of waiting for a flash that the enemy can dodge
+  - When: Raze has a numbers advantage and asks Skye for a flash to take the duel
+  - Why: In high elo the Skye flash is easy to look away from and gives them a duel; Raze can fight with her own utility
+  - VOD check: Check how the player gets the duel with a teammate flash versus own util
+  - Exception: He says the flash is fine for other agents.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=1212s)
+- **W3284** [Utility] Wait for the teammate knife or flash before you enter, and do not use your own boombot or clear space already cleared by the knife
+  - When: Entering a space as Raze when a KAY/O knife or an Omen flash is about to give info
+  - Why: The player cleared back platform that the knife already covered, panicked and got shot in the back
+  - VOD check: Look for entries that happen before the teammate utility lands
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=1663s)
+- **W3285** [Utility] Ask KAY/O to knife one threat and Omen to flash another so you only have to deal with one, instead of clearing everything with your own eyes
+  - When: Entering a site with four threats that must be cleared
+  - Why: Four threats cannot be cleared by looking at them, so use teammate utility to reduce them first
+  - VOD check: Count threats when the Raze enters and whether team utility covers them
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=1788s)
+- **W3303** [Utility] If you want to hard commit to B Main, use the nade and the flash so you win the fight; if you only want info or a free pick, use a flash and reset
+  - When: Fighting for B Main control with KAY/O as the first move of the round
+  - Why: Different goals need different utility; for hard commit you want to kill everyone pushing B Main
+  - VOD check: Check whether the utility used fits the commitment level
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=AK_PaFQ-O34&t=349s)
+- **W3305** [Utility] Throw the knife flat rather than high so the effective covered area is larger
+  - When: Throwing the KAY/O knife against a wall in a corner
+  - Why: A high throw covers a smaller slice of the circle and cuts off earlier; no reason not to cover more area
+  - VOD check: Check knife height and the area covered
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=AK_PaFQ-O34&t=683s)
+- **W626** [Utility] Use the flash only for yourself or in combination with a teammate's utility, such as flashing as a Skye dog rounds the corner so you can swing with it; do not flash to support the duelist or the support
+  - When: Playing Reyna while the support or duelist flashes for the team
+  - Why: The support's job is flashing for the duelist, and flashing for the support puts the roles backwards
+  - VOD check: Look at who throws flashes and whether Reyna's flashes are for herself or her teammates
+  - Exception: Flash on pistol round to push quickly to a site is fine, and flashing with a dog for a swing is acceptable.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=23535s)
+  - ⚠ Coaches disagree: W626 says flash only for yourself or with teammate utility; D1309 says flash for info and teammates, not selfish
+
+## attack execution
+
+- **C0480** [attack execution] Expect Breach stun and Omen paranoia, start slower or counter it, and jump spot the main angle
+  - When: Going into B main on Summit
+  - Why: They lock you down
+  - VOD check: Check B main entry
+  - Look for on screen: Look for the player entering the corridor under the B Main label with the B mural ahead; check for Breach stun or Omen paranoia and whether the player jump spots or walks in on the entry.
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1500s)
+- **C0481** [attack execution] Jump spot, jiggle peek and use utility on off angles, check up and down angles, watch for Chamber Operator or Jett Operator and pop flashes, clear the tower and then destroy the doors
+  - When: Clearing B site on Summit
+  - Why: Many off angles exist
+  - VOD check: Check clearing order
+  - Look for on screen: Check B Main clearing: the double doors on the right and the B mural ahead are the landmarks; see whether the player jump spots and checks up and down angles before destroying the doors.
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1541s)
+
+## utility
+
+- **C0458** [utility] Learn lineups to destroy the switches on B site, mid and A short, for example two Sova shock darts or a Breach aftershock, mostly from your spawn
+  - When: Attacking on Summit with the destructible switches
+  - Why: Closing the doors removes enemy choke points and these lineups let you do it through smokes
+  - VOD check: Check whether the team has door lineups
+  - Look for on screen: Look for the team standing in front of or behind a closed double door at the spawn exit; check whether defenders start behind the doors (door closed between player and the lane) versus forward of them
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=162s)

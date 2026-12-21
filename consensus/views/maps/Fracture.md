@@ -1,0 +1,733 @@
+# Map: Fracture
+
+118 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **C1061** [Agent usage] Brimstone is a very beginner-friendly controller (similar to Counter-Strike; molly lineups and an ultimate that helps take space, retake and post-plant) and a meta pick on Fracture and strong on Bind, but he is not a hyper carry
+  - When: Controller choice on Fracture or Bind
+  - Why: He has simple utility and strong map presence but fewer scenarios than other agents
+  - VOD check: Check agent choice on these maps
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=970s)
+- **C2546** [Agent usage] Fracture is the second worst map for Omen and Breeze is the worst; on Breeze play him only as a secondary or main duelist and have Viper as the controller
+  - When: Omen on Fracture and Breeze
+  - Why: Viper is must have on Breeze
+  - VOD check: Check team composition
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=745s)
+
+## Attack
+
+- **B0229** [Attack] Keep high tempo on the flank and keep going; you do not have time to put down the stars if you are moving quickly, but make plans and put down stars when it fits; stars are a way of making plans.
+  - When: Astra is flanking or pushing quickly with a Waylay in front
+  - Why: Tempo matters when a teammate is already in front of you.
+  - VOD check: Check how the player balances moving and placing stars during a fast push.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=140s)
+- **B0232** [Attack] Combine stars: smoke Dish, put one star top side and one bottom side, then stun bottom and suck top; the star travels up, so they are sucked into the open and cannot do anything; pressure a Jett with a star while Waylay ults; with a suck they pull into the center.
+  - When: Astra is on attack against Dish site with a Waylay ult and a star in several positions
+  - Why: There is no counter to a suck and stun combo; a star every round as pressure helps set it up.
+  - VOD check: Check whether Astra combines stun, suck and smoke with the team's push.
+  - Look for on screen: Check utility zone on the A site floor (red-orange ring) combined with Astra stars: look for stun, suck and smoke landing on the site as the team pushes with the Waylay ultimate.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=285s)
+- **B0240** [Attack] Make the smoke more shallow so that when enemies run out they are open to many angles and must gamble rather than isolate a little; practice the stars and have a mental image of where to put them.
+  - When: Astra smokes Tower and it is a bad smoke
+  - Why: A deep smoke gives them comfortable exits; a shallow smoke leaves them open to angles.
+  - VOD check: Look at where the smoke lands relative to the exit.
+  - Look for on screen: Check where the Astra smoke lands relative to the Tower exit: look for the smoke placed shallow so enemies run out into open angles.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=752s)
+- **B0266** [Attack] A five-man hit from one choke is fine; Fracture is a random, unique map so do not overthink it; focus on being aggressive and together in ranked.
+  - When: Player asks whether you must always do the north and south split on Fracture
+  - Why: The map is unusual and being together matters more than the exact split.
+  - VOD check: Check whether the team plays together on Fracture.
+  - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=238s)
+  - ⚠ Coaches disagree: Fracture: Bonkar says a five-man hit from one choke is fine; Woohoojin and Dopai say do not group or blob five on one site.
+- **D1746** [Attack] Read the lack of contest as a sign that the enemy Cypher is playing A or that they are stacked toward Dish, and push through the door on that read.
+  - When: You take A main control and see nothing there while playing a sentinel or smoker agent
+  - Why: A main is normally contested, so an empty A main means a weak A setup or a Dish-heavy setup; reading enemy setups is the key job on offense for a sentinel or smoker agent.
+  - VOD check: Check what the player concludes from an empty A main and whether the next action pushes the door or adapts.
+  - Look for on screen: Check the minimap for enemies on A main at the time of the take, and whether the player reads the lack of contest and pushes the door
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=205s)
+- **W1326** [Attack] Push from both sides almost always; the exception is A main where a split can also be fine
+  - When: You attack on Fracture
+  - Why: Splitting creates pressure from both sides
+  - VOD check: The whole team goes down one side with no split
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=7271s)
+- **W1505** [Attack] Do not hit sites as a blob of five and do not five stack rush more than twice per game; split to hit a site instead of running as one group
+  - When: On Fracture attack on equal buy rounds
+  - Why: A big death ball gives up a lot of map control and only works with luck; he gives three strikes for rushing as five
+  - VOD check: Check how many rounds the team rushes as five and whether it splits to hit a site
+  - Exception: He says the offense of the student improved and he would not change anything but add splitting to hit a site.
+  - said by woohoojin (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=HD-prKiPzS0&t=470s)
+  - ⚠ Coaches disagree: Fracture: Bonkar says a five-man hit from one choke is fine; Woohoojin and Dopai say do not group or blob five on one site.
+- **W1910** [Attack] Hold the dish flank by hugging the back wall instead of hiding behind boxes to hold tower
+  - When: The enemy is on an eco round after a pistol round and teammates push the tower side while a flank through dish is likely
+  - Why: If you hold tower, the dish player may walk up and kill you; if you hold dish, the tower player is very unlikely to clear you
+  - VOD check: Look at whether the player holds the flank the enemy most likely uses based on earlier rounds
+  - Exception: He calls this possible hindsight but it was his gut reaction.
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=5TBHMuI1W-U&t=107s)
+- **W2189** [Attack] Dash out into a smoke or somewhere random before you jump or air surf, so you live or at least bait for teammates; do not just go with a bad route without using dash
+  - When: You drop or updraft into a dangerous spot with a dash available
+  - Why: If they are on site the dash lets you survive and bait, and a bad route with no dash is a free kill
+  - VOD check: Look at jets dropping or updrafting into a spot without using the dash or smoke first
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=aC94yeomX6E&t=272s)
+- **W2196** [Attack] Do not go to the strong side every round; mix up the attack and avoid doing it automatically
+  - When: You are on attack with a team that has a strong side
+  - Why: The strong side every round is predictable and the enemy stacks for it
+  - VOD check: Count rounds where the team or player goes the same way regardless of the situation
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=aC94yeomX6E&t=881s)
+- **W2199** [Attack] Do not rely on Dash Jet entries; use fight spots every round instead
+  - When: You are a Jet on Fracture on attack
+  - Why: Dash entries on Fracture are kind of bad anyways
+  - VOD check: Check how often a Jet enters with a dash on Fracture and the result
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=aC94yeomX6E&t=1131s)
+- **W2201** [Attack] Do more entry rounds with high energy, such as updraft, dash, smoke and fast pushes, to test the pathing
+  - When: You are on attack and a Radiant student needs to be more of an entry player
+  - Why: The player took high energy entry rounds three times and they worked; more of them limits test the route and the player's confidence
+  - VOD check: Count entry rounds with fast pathing versus slow rounds
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=aC94yeomX6E&t=1248s)
+- **W2230** [Attack] Do not just hold W up the rope; jump off the rope near the top so you come close to the corner without peeking, then peek from there and, if you want, flash around the corner
+  - When: You climb the rope toward Tower on Fracture and an enemy may hold the angle at the top
+  - Why: Holding W exposes you to the angle while you climb; jumping at the end swings you in close to the corner as a pro does
+  - VOD check: Look at how the player comes off a rope near Tower: holding W and being exposed versus jumping off
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=268s)
+- **W2243** [Attack] Do not hold the bomb when running out; give or drop the bomb to a teammate; check the mini map first
+  - When: You are the spike carrier and are running out to contest space after smoking
+  - Why: The carrier dying with the bomb loses the plant and teammates get angry; running out is fine without the bomb
+  - VOD check: Look at who carries the bomb during a contest and whether the carrier fights
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=WDU3uidnF88&t=118s)
+- **W2455** [Attack] Start from the comfort zone: shift walk Arcade or Dish, the places you like to play, rather than trying to play strategy
+  - When: A Silver player playing Reyna on Fracture attack is unsure where to play
+  - Why: At this rank everyone focuses on the wrong thing (strategy), but comfort and gunfights decide; Arcade and Dish are linear and usually get less utility dumped on them
+  - VOD check: Check where the Reyna goes at round start and whether it is the same comfortable spot each round
+  - said by woohoojin (agreement 1); coached rank: Silver 3; [source](https://www.youtube.com/watch?v=xSTcj1wcY_I&t=179s)
+- **W2461** [Attack] Two seconds into the round flash into Dish and swing, and use the flashes much more; push with shift lock
+  - When: The attacking team wants to be more aggressive at the start of the round
+  - Why: Greedier assumptions (they were not there since we did not see them) with flashes lead to more kills
+  - VOD check: Count how often flashes are used when the team enters or swings
+  - said by woohoojin (agreement 1); coached rank: Silver 3; [source](https://www.youtube.com/watch?v=xSTcj1wcY_I&t=1051s)
+- **W2934** [Attack] Use Arcade or split A with your team, or come under and then Arcade if you are all B, and avoid Dish unless you have a flash or movement to come out of it.
+  - When: You play Brimstone on attack on Fracture
+  - Why: Dish is uncomfortable for Brimstone because he lacks good tools to come out, while Arcade and a split are comfort zones.
+  - VOD check: Look at which route the Brimstone takes and whether he has an exit tool.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PiMEHt4AWQE&t=1387s)
+- **W2938** [Attack] Prefer Arcade over Dish.
+  - When: You choose between Arcade and Dish when splitting on Fracture
+  - Why: Dish is a thin straight corridor that forces you to walk forward, while Arcade is angular so you can aim down sights and take early fights.
+  - VOD check: Look at which entrance the player picks and how the early fights go.
+  - Exception: It is fine to give up Dish with a big numbers advantage.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PiMEHt4AWQE&t=1830s)
+- **W2955** [Attack] Break the Sage wall or create a hole in it as an entry path before pushing, and do not throw a flash that only scares them away from a free fight.
+  - When: The enemy Sage wall on Fracture is still alive and you plan to enter or entry fragging
+  - Why: An unbroken wall tells them you cannot come that way, so they push out and chill; a hole forces them to spend resources holding Arcade.
+  - VOD check: Check whether the attackers break the wall before taking space.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=222s)
+- **W3062** [Attack] Bring utility such as a drone before pushing the Chamber, unless you are going all in.
+  - When: You are pushing arcade into a Chamber who has been playing there
+  - Why: Contesting space means less information, and an unscouted peek gives a Chamber a free shot.
+  - VOD check: Player entering arcade without recon utility while a Chamber is known there.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JOqLLnNrHiE&t=1363s)
+- **W3099** [Attack] Avoid a route that has danger all around you; prefer a route like ropes.
+  - When: You are routing through a smoke on offense on Fracture
+  - Why: Walking through a path where enemies can attack from many angles gives the defenders easy kills.
+  - VOD check: Attackers walking through a smoke or route with several enemy angles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3oh-2q7DZhE&t=421s)
+- **W3151** [Attack] Take the orb or break the trip to make noise to sell the fake A, because the orb has a large sound radius.
+  - When: You want to fake A on attack
+  - Why: Anyone playing site or rotating forward hears you and gets nervous about the hit.
+  - VOD check: Attackers taking an A orb while the real hit goes elsewhere.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=McEAathO6kY&t=1224s)
+- **W3154** [Attack] Zoom the mini-map out, take the gun, knife out, run and flash Tower, then contest Tower and peek site with the team about 15 seconds later.
+  - When: You killed a lurker and grabbed his gun on Fracture
+  - Why: Your impact comes from joining the fight with the team; passive play only gives impact after enemies come to you.
+  - VOD check: Lurk kill followed by waiting instead of flashing Tower and joining the site fight.
+  - Exception: A KD alone cannot tell you if you are low impact; you must check in the VOD.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=McEAathO6kY&t=1480s)
+- **W800** [Attack] Pick the fight with the Brimstone rather than the Reyna.
+  - When: You can fight either the enemy Reyna or the enemy Brimstone.
+  - Why: Reyna has tools to convert a 2v1 and escape trades more often; a teammate can trade you for a Brimstone fight, but not necessarily for a Reyna off angle.
+  - VOD check: Look at which enemy the player decides to fight.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=3473s)
+- **W801** [Attack] Start the round with your team; if you go A split, if B shift walk under; pushing arcade alone is fine only after you are in position with your team.
+  - When: Attacking on Fracture and starting the round alone on the dish side.
+  - Why: On Fracture teams often aggress on defense, and with two threats and no teammate you die; at higher ranks Brimstone ults the ropes and the enemy uses Breach and Satchel to run down dish.
+  - VOD check: Look at alone positions on the dish side at round start.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=3513s)
+
+## Attack execution
+
+- **C2267** [Attack execution] Do a 4-1 aggressive split: four players push through the Arcade area aggressively together, and one player lurks B main to catch enemies off guard
+  - When: Attacking on Fracture in the first round with any team composition
+  - Why: Coach calls this the number one best strategy on Fracture for any team composition
+  - VOD check: Check whether the team commits four to the Arcade area and has one lurker in B main on round one
+  - said by charlatan, dopai (agreement 2); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=100s)
+- **C2268** [Attack execution] Buy Frenzy, two smokes and two shrouded steps, smoke the chosen spots instantly when the round starts, and push aggressively with teammates clearing everything one by one
+  - When: Omen in the first attack round on Fracture doing a 4-1 split
+  - Why: A fast smoke start covers the push and lets the team clear together
+  - VOD check: Check Omen buy and whether smokes go down at round start
+  - Look for on screen: At round start check the Omen buy screen shows Shrouded Step at full (two charges) plus the smokes and Frenzy, then check smokes are thrown as soon as the round timer begins.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=124s)
+- **C2272** [Attack execution] Smoke the top of the site and teleport inside the smoke from a position that gives cover, or use a one-way smoke and drop on the enemy; always find cover before teleporting, never teleport into open ground, and do not waste your flash
+  - When: Omen wants to make an aggressive play on Fracture against a weak buy or at a site
+  - Why: Landing in open space without smokes or cover gets Omen killed, a smoke gives cover and surprise
+  - VOD check: Check whether the Omen has smokes or cover at the teleport destination and whether flash was wasted
+  - Look for on screen: Look for the Omen standing in or arriving at purple smoke, and check that a wall or box is next to the arrival spot and that no flash was thrown beforehand.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=289s)
+- **C2547** [Attack execution] Wait at an angle for an enemy swing or Operator, or if the Operator is likely take out your knife, run to the safety position and move slowly; smoke the CT area first (canteen is optional), then smoke the lower position on top of the site; flash the left side, teleport onto the lower or upper spot, and take back control, canteen control or stairs control
+  - When: Pushing B main on Fracture
+  - Why: CT smoke covers teammates first; the site smoke is for you and your allies
+  - VOD check: Look for first smoke priority on CT
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=790s)
+- **D0545** [Attack execution] Try a 3-2 split toward B (three arcade, two B main) instead of 4-1. Pair it with anti-flood utility on gen smokes. A B main hit is viable only with Neon and Tejo; otherwise an arcade split is better. Contacting A with no utility, or going one drop on eco, is a decent plan.
+  - When: Choosing how to split on Fracture attack in ranked
+  - Why: With 2 on B main it is comfortable to run through the B main smoke and hold gen to stop the spawn flood; with 4-1, the solo B main player has to play slowly and cannot hold gen.
+  - VOD check: Count how many players are on B main and arcade in the split and whether gen is held against the flood.
+  - Look for on screen: Do not look for this in footage; count players on B main versus arcade at the split (3-2 toward B), check that Neon and Tejo are present before a B main hit, and look for anti-flood utility on gen smokes
+  - Exception: Patch/meta dependent (2026 guide, Neon and Tejo comps; 4-1 is common on other maps like Haven).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=788s)
+- **D0546** [Attack execution] Use anti-flood utility to scale: for example, throw a stun at the flood so the enemy cannot flood, then pinch site or tower.
+  - When: Attacking B and defenders may flood from spawn
+  - Why: Dopai says the number one way he sees B splits lost is defenders smoking arcade and flooding onto site.
+  - VOD check: Check if an anti-flood stun or hold is used when the team scales.
+  - Look for on screen: Look at B Arcade in the first 15 seconds for a ground-targeted ability aimed down the flood lane toward defender spawn, then check whether the team pinches site or tower right after
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=899s)
+- **D0547** [Attack execution] Do not sprint past the gen smoke: shift walk if you have no utility on it and there is no one holding the smoke; or throw utility into it or have a teammate hold it.
+  - When: Running past the gen smoke on B without utility
+  - Why: Sprinting gives audio cues and timings to the defender on gen, who can flood-smoke and kill you as you scale out.
+  - VOD check: Check if the player sprints past the gen smoke.
+  - Exception: You can make full noise if someone holds the gen smoke or you threw utility into it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=920s)
+- **D0548** [Attack execution] Use double missiles (one for the box and one for the tower) and let Neon scale tower safely, then all take the space and fight the anti-flood together.
+  - When: Attacking B main with Neon and Tejo on Fracture
+  - Why: Tejo missiles clear box and tower and Neon stun hits tower and slant, so a five-man B main hit becomes viable.
+  - VOD check: Check the missile and stun order on the B main hit.
+  - Exception: Patch/meta dependent (2026 guide, Neon and Tejo comp).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1077s)
+- **D0549** [Attack execution] If they dump early utility on A, do not go fast: wait out the utility and then go; if they are dumping A, consider B because they will have less utility for the B retake. If there is no smoke on A, contact A with no noise, walking in, since this dodges the stun, missile, and smoke and avoids timing off your noise.
+  - When: Attacking A against defenders who are or are not dumping utility
+  - Why: Walking in lets you avoid the utility; defenders who use early utility on A have less for retakes.
+  - VOD check: Check whether the team contacts A when no smoke is up and waits otherwise.
+  - Look for on screen: Look for whether the attackers step into contact while the smoke sphere is up or wait for it to fade, and whether defenders are dumping utility in the same moment.
+  - Exception: It is risky if they have an Operator: you can die to it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1152s)
+- **D1302** [Attack execution] Use the boom bot to scale with the team into the first peek and throw the grenade at Tower to clear space, so teammates are not left waiting.
+  - When: Raze with a team entering Tower area on Fracture.
+  - Why: The boom bot and grenade make the space easier to take; the team was not scaling.
+  - VOD check: Check whether the team scales with the Raze's utility.
+  - Look for on screen: Look for the Raze sending the boom bot first into the tower-side entry while teammates are close behind, and the grenade thrown before the team peeks; check the team is not waiting out of line of sight
+  - said by dopai (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=fOAvugcZrLY&t=330s)
+- **D1422** [Attack execution] Match the pacing of your teammates. If the A main teammates are already up, go up too: throw the boombot, run up, flash with Breach and swing, or rocket to go faster. Dump util to take drop quickly.
+  - When: Attacking A on Fracture with a split, and one group goes A drop while teammates are already up A main
+  - Why: Timing is the most important thing in a split; if you go drop slowly your teammates die before you arrive.
+  - VOD check: Compare when the drop group arrives with when the A main group fights. Look for teammates dying while the player is still walking up.
+  - Look for on screen: Compare when the drop group arrives at A drop with when the A main teammates are fighting; look for teammates dying while the player is still walking up
+  - Exception: Dopai does not like going drop at all himself. Going drop with a rocket is fine.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0VAyOPHI-Fc&t=0s)
+- **D1424** [Attack execution] Land in the deep corner behind you, near the little ramp, where there is more cover and you are not exposed to Sand.
+  - When: Dropping down from A drop on Fracture
+  - Why: Landing in a corner with cover keeps you from being shot by the enemy at Sand while landing.
+  - VOD check: Check where the player lands after dropping and whether he is exposed.
+  - Look for on screen: Look at where the player lands after the drop: check whether they are in the back corner away from Sand or still in the open line of an enemy
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0VAyOPHI-Fc&t=201s)
+- **D1426** [Attack execution] Go back to A main, clear flanks, wait for noise, open the door, kill one and come back to play the post. Take A main space, clear it and fight Sand late.
+  - When: Attacking A on Fracture after killing the players at Sand
+  - Why: Take A main space first, then fight Sand later once flanks are cleared.
+  - VOD check: Check whether the team takes A main before fighting Sand.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0VAyOPHI-Fc&t=406s)
+- **D1427** [Attack execution] Do not send five to A main, especially through a smoke. Let them go A main, then bait and go Sand late, or go Sand solo, open the door, hold a bit and make a little pressure.
+  - When: The team is going to push A main and there is a smoke on it
+  - Why: Five manning A main through a smoke is hard and will never convert.
+  - VOD check: Check whether the whole team stacks on A main into a smoke.
+  - Look for on screen: Look for two or more teammates standing together in or right behind the A main smoke at the same moment, and whether anyone holds the sides instead.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0VAyOPHI-Fc&t=661s)
+- **D1494** [Attack execution] Aim the Aftershock at the bottom of the boxes, flash from the slant on the left high up, or high on the right wall, and smoke Rope.
+  - When: Attacking with Breach on Fracture, aiming Aftershock and flash for the site
+  - Why: These are the utility positions that take the site.
+  - VOD check: Check Breach util lines and what each ability hits.
+  - said by dopai (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=XNwYGGfD1_I&t=37s)
+- **D1506** [Attack execution] Kill the enemy on the left first before committing right, since there is always a player on the left. You can peek the site but then you must re-smoke after you spot the enemy.
+  - When: Attacking after a smoke and the player looks and commits to the right side up the ramp
+  - Why: Committing right while a left side enemy is alive loses the round; the coach said he knew the round was lost as soon as he saw it.
+  - VOD check: Check which side the player commits to after the smoke, and whether the left side enemy is still alive.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Je8MdcVy3R4&t=8s)
+- **D2010** [Attack execution] First stay alive and play reserved; when you notice one drop take space towards spawn or stay near Sand, clear Tower and Canteen and then pre-aim Top Gen.
+  - When: Player going out Sand to split A when the enemy plays drop
+  - Why: Pre-aiming Top Gen wins the fight more often since the holder has to hold in the middle, and you can use the smoke to contest rotates.
+  - VOD check: Look at the order of clears and whether the player pre-aims Top Gen.
+  - Look for on screen: Look at the minimap red-circled spot and the order of areas cleared before dying; check whether the player pre-aims the top gen.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=498s)
+- **D2012** [Attack execution] Avoid Tower and wait until your B Main teammate is all the way up and then pinch together; throw the nade before going up the rope; the person who knows the stun timing should call it.
+  - When: B split where the Breach stun goes up early
+  - Why: You do not need to force the space once the Arcade defender is dead.
+  - VOD check: Check how the B split is timed.
+  - Look for on screen: Look for the rope on the B side and whether the nade is thrown before going up it and the team pinches at the same time.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=620s)
+- **D2014** [Attack execution] Respect the Breach: wait about 10 seconds, hold for a little bit, spread out and hold map control, or break the timing of the stun, for example stim beacon and have Neon run past the stun.
+  - When: Playing against a Breach on Fracture
+  - Why: Breach stuns can cover many lines (Tower, Arcade, Dish) so early aggression gets punished.
+  - VOD check: Check whether the team walks into predictable Breach stun lines.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=745s)
+
+## Chamber
+
+- **D2016** [Chamber] Put the first teleport close so you can go as far as possible; tuck the second into a corner: on the left it can dodge the Breach stun if you run straight across and jump at the end, on the right it reaches the front door and lets you push up for a more aggressive angle; put the alarm bot on the floor and not tucked into the corner.
+  - When: Chamber setup on Fracture defense
+  - Why: A tucked alarm bot catches nobody off guard because the enemy can walk up and crouch beside it, while out in the open it gives them less time.
+  - VOD check: Look at where the teleports and alarm bot are placed.
+  - Exception: Tucking the first TP into a corner is OK but risky against a quick Sand split.
+  - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=0s)
+
+## Defense
+
+- **B0227** [Defense] Pre-place one or two stars (sometimes three, no more than that), for example one for a stun and one for a suck, to tell the enemy you can pull them out if they come that way.
+  - When: Astra defending Fracture does not pre-place any star at the start of the round
+  - Why: Pre-placed stars set up scenarios and pressure while you keep the rest of your stars available because your abilities are global and you want to be reactive.
+  - VOD check: Count the stars placed before contact in each defense round.
+  - Look for on screen: At round start on defense, check Astra's astral view and count the stars placed before the first contact: one or two should be set at the entrances, for example one for a stun and one for a pull
+  - Exception: Do not place all five; two to three is the sweet spot.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=40s)
+- **B0228** [Defense] Pick up your star and scale down to link up with your teammate when you hear them rotate, instead of staying with a stationary position.
+  - When: Astra hears enemies running a side and her teammate Waylay is flanking
+  - Why: Linking up with the flanking teammate makes the flank stronger and uses the star information.
+  - VOD check: Look at whether Astra picks up the star and moves with the teammate who is flanking.
+  - Look for on screen: Look for the map or astral view open during a defense, and whether Astra picks up the star and moves toward the flank route with the Waylay teammate.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=79s)
+- **B0236** [Defense] Remember the enemy Brimstone ult hits Tower, so it is good to shoot from there and then leave; a Bucky up in Tower is good; put stars before you leave so you can drop out; do not put yourself in a situation where the ult hits you.
+  - When: Playing in Tower on Fracture when the enemy has a Brimstone with utility
+  - Why: The enemy can use the ult on Tower so staying is dangerous.
+  - VOD check: Check whether the player leaves Tower after the first contact.
+  - Look for on screen: Check the player takes the first shot from Tower with a shotgun in hand, then leaves Tower right after first contact; look for stars already placed so she can drop out, and for her not standing in Tower when the enemy ultimate lands
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=507s)
+- **C1239** [Defense] Always control the A main area: smokes, Raze grenade to deny early peeks, Tejo guided salvo, Breach stun and aftershock to push enemies back. Do not play A site fully passively.
+  - When: Defending Fracture.
+  - Why: Giving enemies aim control lets them take sense control, kill a teammate, and you are cooked on the site.
+  - VOD check: Check A main presence.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=716s)
+- **D1754** [Defense] Ask your team in the pre-round to push the lanes, for example arcade, Dish or main, so the enemies are drawn into your setup, instead of changing your own position to adapt.
+  - When: You set up a strong Cypher site and want enemies to come into it
+  - Why: When teammates are fighting in front of the setup, the enemy rushes straight into it and you get value from the traps.
+  - VOD check: Check pre-round comms for any request about the team's pushes.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=800s)
+- **D1757** [Defense] Do not start the pinch until teammates are closer and grouped; get closer first so the fight is not 1v1s with none of them backing each other.
+  - When: You have cleared the area and are starting a retake or pinch but teammates are far away
+  - Why: Taking control first and then pinching is the best order, but the pinch fails when teammates have not closed the distance and every fight is a 1v1.
+  - VOD check: Check teammate distance at the moment the retake starts.
+  - Look for on screen: Check the minimap at the start of the retake for how far the teammate dots are from the player, and whether the player waits for them
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=1010s)
+- **D1791** [Defense] Double up with the initiators, for example on Dish, and ask them for utility and help instead of fighting alone; tell teammates what to do.
+  - When: You are a duelist playing Dish solo while your Fade and other initiators play elsewhere
+  - Why: The teammate left alone does not know whom to help and dies; the teammate acts according to what you are doing, so tell him what to do.
+  - VOD check: Check for solo fights where an initiator is near but not used.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5YadCiGL8a0&t=130s)
+- **D1795** [Defense] Coordinate a small fight with a teammate on defense, for example ask Kayo to flash or knife arcade for you, then fight arcade, and play defense as if it were attack.
+  - When: You play defense and your pace is much slower than on offense
+  - Why: Reyna thrives when she runs it down with help; a little coordination makes the entry on defense work.
+  - VOD check: Check whether the duelist asks for utility for a defense fight.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5YadCiGL8a0&t=515s)
+- **D1828** [Defense] Ask Raze or Neon to stun or throw the grenade behind the box, because Breach's stun usually comes from the middle area and does not hit the player deeper in the lane.
+  - When: Breach stun call on a cross lane
+  - Why: The stun called here hits the first lane but not the guy at the back, so it is not effective.
+  - VOD check: Check where the stun lands versus where the enemy is.
+  - Look for on screen: Look at where Breach's stun (or the Raze grenade) lands relative to the enemy's position behind the box on the cross lane: the red outline marks the box and lane where the stun should be thrown behind the box.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=275s)
+- **D1829** [Defense] Double up with the Raze and fight for arcade, and let Cypher deal with B main; do not take the unnecessary B main fight.
+  - When: Your Cypher sets up on the site and you can contest arcade
+  - Why: The round did not need that fight, and teammates cover B.
+  - VOD check: Check whether the player takes a needless fight on the lane covered by Cypher.
+  - Look for on screen: On the minimap check which lane near B is marked and whether the player joins the Raze at the arcade side while the Cypher covers the other lane (B main); look for the player taking a duplicate fight in the Cypher lane.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=315s)
+- **W081** [Defense] Keep access to Tower and coordinate a contest of B Main or Arcade.
+  - When: Choosing which B space to protect
+  - Why: Giving up both approaches makes holding B difficult.
+  - VOD check: Identify which approach remained controlled when the hit arrived.
+  - Exception: A planned retake can deliberately cede ground.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=CVynYnUkW5I&t=1021s)
+- **W1298** [Defense] Play Dish, because you can fight there and still contest A main decently, and Dish is very one-dimensional
+  - When: You play Reyna on Fracture defense and the enemy is running down A main
+  - Why: Straight linear thought process, nothing fancy
+  - VOD check: Reyna plays in a complicated position instead of Dish when A main is being hit
+  - Exception: They had not been using Breach stun there and were splitting their hits.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=5564s)
+- **W1504** [Defense] Play an aggressive playbook: place the teleporter far forward at the round start, push forward and take space, and if you do not see them keep pushing; do not play passively on the box
+  - When: On Fracture defense with Chamber when you have no Operator
+  - Why: The teleport makes aggressive space contest safe and gives powerful early control and info, and the student must learn the power of it by pushing to the limit
+  - VOD check: Check whether Chamber places his TP forward and takes space when no Operator is bought
+  - said by woohoojin (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=HD-prKiPzS0&t=324s)
+- **W1546** [Defense] Do not clear or jump spot an unlikely flank just because someone once got a lucky kill there; hold the positions the enemy most likely uses.
+  - When: Clearing or jump spotting a rarely held flank such as the Dish flank on Fracture after a teammate got a kill there once
+  - Why: A rare success rewards the player's brain and builds a bad habit; if you keep clearing it you stay stuck in your rank.
+  - VOD check: Player or teammate clearing the Dish flank with a Breach or jump spot repeatedly when enemies are on the main routes.
+  - Exception: If you have specific info the enemy is going there.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DnQF2q4NRIQ&t=42s)
+- **W1600** [Defense] Stay inside the area from which you can rotate fast to the site that is hit; if you are outside it, flank instead of rotating late to CT.
+  - When: Defending on Fracture when the enemy hits the other site
+  - Why: A late CT arrival after smokes and the plant means a retake with no info.
+  - VOD check: Defender stuck late rotating to CT after the plant, arriving after smokes are down.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=YVVpR7kwwuU&t=2114s)
+- **W1715** [Defense] Play closer to the area and throw the knife or nade near the rope even if you get stunned, instead of standing far back
+  - When: Playing KAY/O on Fracture pistol round near the rope and tower
+  - Why: Standing back means you get stunned anyway and are cut off from your own utility; up close the knife still lands full damage on the rope
+  - VOD check: KAY/O is far back and dies or is stunned without using the knife or nade, versus using it close
+  - Exception: On pistol rounds mostly, per the guest coach Fakeananas.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=OtNx5LlWv0c&t=302s)
+- **W1716** [Defense] Throw the grenade on the ground in tower so its damage covers all of the rope area; it no longer needs line of sight to the center
+  - When: Defending Fracture with KAY/O against a push onto the rope or up the tower
+  - Why: The explosion is now a sphere of damage, so people going up the rope also take it and it is strong against pushes
+  - VOD check: KAY/O nade placed on the ground in tower during an attacker push
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=OtNx5LlWv0c&t=383s)
+- **W1717** [Defense] Hold the rope angle further back with a small crouch instead of holding arcade or peeking out, and do not jiggle
+  - When: Holding tower or rope after the turret has been broken or when holding the arcade angle
+  - Why: It gives a higher conversion rate; players coming up the rope walk into your crosshair
+  - VOD check: Defender holds arcade or swings out wide instead of crouching on the rope
+  - Exception: He mentions that you can jiggle a couple of shots to punish a turret, but in general just hold the rope.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=OtNx5LlWv0c&t=828s)
+- **W1718** [Defense] Buy a shotgun (Shorty) more often for tower and pull it out when people come up the rope, even if you are stunned
+  - When: Buying on Fracture for the tower position, similar to pistol round
+  - Why: The shotgun still kills at close range with 70 to 80 health even while stunned, and the player down in tower is the one who can take the shotgun safely
+  - VOD check: KAY/O or tower player holding a rifle at close range and losing to a stun fight, versus using a shotgun
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=OtNx5LlWv0c&t=873s)
+- **W1913** [Defense] Swing wide on the angle and hold, and if the enemy swings you, snap your TP back onto the boxes and take another fight; be greedy
+  - When: You play Chamber on defense against a team with no Breach, so you have no stun to fear
+  - Why: If they have a Breach stun you almost always burn your TP when you swing wide, but with no stun you can swing out and retreat safely
+  - VOD check: Look for Chamber swings that burn the TP when the enemy had no stun utility
+  - Exception: Against a team with a Breach stun, do not swing wide this way.
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=5TBHMuI1W-U&t=419s)
+- **W2097** [Defense] Hold from the arcade side and take an angle where teammates can join the fight and where the enemy is exposed to all of your site, such as an angle that hits them in the back as they clear arcade; avoid duelling exposed to main with no help
+  - When: Defending Fracture when the enemy are coming out of Gen and canteen and you are low HP or alone, with full information from a Cypher
+  - Why: If you fight where your teammates cannot see the fight, you are alone in a 1v1 at low HP; a good angle makes it very hard for the enemy to peek you because they expose themselves to the whole site
+  - VOD check: Look for a low-HP defender who swings out into a duel on the wrong side of arcade with no teammates able to trade
+  - Exception: If the enemy count is far lower than yours and you have more HP, taking the angle is fine.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=QLlu5nN-WDQ&t=386s)
+- **W2104** [Defense] Hold and contain the enemy who is trying to help instead of leaving the position; if the enemies walk out you can shoot them in the back
+  - When: Defending Fracture when two enemies are already out of arcade and one has rotated, and your teammates are pushing them with utility
+  - Why: Those two are stuck arcade while your teammates push them, so the rotating guy will try to come back; containing them wins the round
+  - VOD check: Look for a defender who leaves the containing position and loses a trade when the enemies are stuck
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=QLlu5nN-WDQ&t=1036s)
+- **W2203** [Defense] Play door on non-Operator rounds so they stop stunning that path, then buy the Operator and use it there when they are not ready
+  - When: You play defense on Fracture and Breach tends to stun an angle where you play an Operator
+  - Why: It conditions the enemy; they fold to the routine and stop stunning the door
+  - VOD check: Look at what weapon and position the player has when playing door across rounds
+  - Exception: The student called it autopilot; it needs to be deliberate.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=aC94yeomX6E&t=1542s)
+- **W2238** [Defense] Play dish where the orb is easy to contest, flashing on the right timing, and tap the orb first in case the attackers are playing off it
+  - When: You are Phoenix on Fracture defense and the orb is an important part of your strategy
+  - Why: Once you understand your agent's win condition you find the right position; the orb at dish is easy for Phoenix to contest
+  - VOD check: Look at where the Phoenix plays on defense on Fracture and whether he contests the orb
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=706s)
+- **W2565** [Defense] Throw the Boom Bot lineup around the corner to scan arcade for info before rotating; if it sees one, you know the arcade count and can rotate safely.
+  - When: Playing Raze on Fracture defense when worried about arcade
+  - Why: It gives arcade information and lets you rotate nice and safe.
+  - VOD check: Look at Raze using Boom Bot lineup for info versus guessing.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=X3zXQeRaQvI&t=613s)
+- **W3102** [Defense] Do not keep watching your own smoke; look at the other angles, for example arcade, and use the mini-map.
+  - When: You are watching a smoke that a teammate already has covered
+  - Why: The Killjoy is already watching the smoke, and staring at it gives the attackers timing.
+  - VOD check: Defender looking at a teammate-covered smoke while the other side is open.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3oh-2q7DZhE&t=626s)
+- **W3134** [Defense] Take some bullets first, then smoke and teleport, instead of committing abilities and money before any information.
+  - When: Pistol round defense where you hold boxes as Omen and hear shots from B main
+  - Why: Playing the angle loses its value if you spend abilities after hearing only a few shots; first you must learn who is there.
+  - VOD check: Omen using smoke and teleport on pistol round after only hearing a ghost shot.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=McEAathO6kY&t=148s)
+- **W3135** [Defense] Buy Flash and Frenzy: hear them coming, smoke, then flash when the entry starts and fight the first player at close range with the Frenzy.
+  - When: Pistol round defense holding the boxes angle
+  - Why: The up-close Frenzy is very strong on this angle and the flash gives you the fights you want.
+  - VOD check: Pistol round with an unfocused buy for the angle held.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=McEAathO6kY&t=190s)
+- **W3137** [Defense] Stack a site and get aggressive: contest a lane, for example smoke and push out B main, dish or A main, or push arcade.
+  - When: You are on economic disadvantage on Fracture defense
+  - Why: It is very common on Fracture and it is how you convert these rounds; teams often buy Stingers anyway.
+  - VOD check: Eco defense where everyone plays passively instead of contesting a lane.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=McEAathO6kY&t=256s)
+- **W3235** [Defense] Come out off a Breach flash once they are on site; if you do not have that, do not come through Gen.
+  - When: You play retake or fast flood on Fracture
+  - Why: Without a flash you are exposed to B main with no info and no good fight.
+  - VOD check: Player coming out without a flash and dying exposed.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=3ILdyj9oRGs&t=623s)
+- **W512** [Defense] Take the flank deliberately when it is not expected, not only on the economy round where it is expected.
+  - When: A solo entry frag duelist plays passively on an aggressive defense map
+  - Why: Predictable flanks get read and punished.
+  - VOD check: Count how often the flank happens and its timing.
+  - Exception: Do not flank without information.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=DVGNTyOoxxQ&t=461s)
+- **W808** [Defense] Do not leave to grab the Vandal; wait until you see all attackers on the mini map or after the retake clock, and get the information before going instead of just trusting comms.
+  - When: There is a dropped Vandal and you are holding Tower with a Bucky shotgun.
+  - Why: The enemy expects you to want the rifle and may keep a player to kill you for it; a Bucky has no good fight outside Tower.
+  - VOD check: Look at players leaving the hold to grab a rifle early.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=4439s)
+
+## Defense setup
+
+- **C1955** [Defense setup] Play more aggressively and contest enemies instead of waiting on site; on Fracture when attackers have an AOE ultimate about 90 percent of the time they call a B push; reposition off the tower if enemies have Breach and Brimstone ultimates
+  - When: Defending Fracture when the enemy has Brimstone, Breach or Killjoy ultimates
+  - Why: Sitting on the site waiting to be stomped by ultimates loses the round
+  - VOD check: Check whether the player tracks enemy ultimates and repositions
+  - Look for on screen: Use the slide as source for the stat: the slide says 70 percent while the rule text says 90 percent, so treat the figure as roughly 70 percent; check the defense repositions off tower when enemies have AOE ultimates and expects a B push.
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=119s)
+- **C2273** [Defense setup] Call it to teammates, have one teammate watch the angle, and teleport on top of the position and watch it for the first five or six seconds of the round
+  - When: Defending on Fracture and the enemy Jet has her ultimate
+  - Why: Jet commonly uses the double updraft to kill you there, so the callout and a watched angle gives an easy kill; in the VOD the updraft was heard on that position
+  - VOD check: Check whether the team calls enemy ultimates and reacts to the updraft sound
+  - Exception: Only when the enemy Jet has an ultimate.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=329s)
+- **D0536** [Defense setup] Use the standard setup: the controller smokes A main immediately and a Tejo missile (or similar early utility) is thrown with it. A canteen player listens for B main, an arcade player fights for info, a tower player (Tejo or Breach) plays tower, one player holds A main, and a Jet or Neon plays drop. Keep A main control as the most important part.
+  - When: Setting up defense on Fracture at the start of the round
+  - Why: The smoke plus early utility gives you A main control, which you need on this map because defenders start in a pinch.
+  - VOD check: Check at round start whether A main is smoked with early utility and who is on canteen, arcade, tower, drop.
+  - Look for on screen: Look at round start for who stands in each circled zone (canteen, arcade, tower, drop) and whether early smoke utility is on A main.
+  - Exception: Patch/meta dependent (2026 guide, comps vary).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=110s)
+- **D0537** [Defense setup] Use two info sources: the canteen player hears B main on audio range, and the arcade player gets arcade info by fighting. With the info, teammates on A flank to take space or rotate to assist.
+  - When: Defending B on Fracture and getting info early
+  - Why: Early info that the enemy is on B lets A players flank or rotate on time.
+  - VOD check: Check whether the canteen and arcade players share information that triggers rotations or flanks.
+  - Look for on screen: At round start (1:40) check the HUD location label reads B Canteen for one defender and that the arcade defender is on the arcade side of the minimap; then see whether a teammate leaves A to flank or rotate after info is called
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=293s)
+- **D0538** [Defense setup] Check drop first, then rotate back to A before the smoke fades and post up; the missile buys time to take a little drop. This works if the attackers wait out the full smoke.
+  - When: The attackers hit A and your A main smoke plus Tejo missile is up
+  - Why: Attackers often wait out the smoke and util, so you have time to check drop and return.
+  - VOD check: Check whether the defender checks drop and returns in time before the smoke fades.
+  - Exception: Only works if the attackers wait out the full smoke.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=221s)
+- **D0543** [Defense setup] Push to flank and take space on defense; the more space you take, the less you get faked on. It also makes your rotates and retakes better.
+  - When: Defending on Fracture where defenders start in a pinch
+  - Why: Because defenders are in a pinch, space gives rotates and retakes more room; Dopai says this is seen time and time again.
+  - VOD check: Check whether the defense takes space and flanks versus staying in the pinch.
+  - Look for on screen: Check by about 1:30 on the round clock whether defenders are already forward in A Hall (not at spawn) and whether first contact or kills come from that forward space; compare to defenders waiting in spawn pinch
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=599s)
+- **D1983** [Defense setup] Continue through Tower to Arcade and hold the Arcade cross from Tower or from Arcade out of spawn; Tower is not where you want to fight.
+  - When: After killing at Tower and seeing an enemy come up Arcade
+  - Why: Continuing toward Arcade keeps you in the better position when looking for Brimstone.
+  - VOD check: Look for defenders who fight at Tower instead of Arcade.
+  - Look for on screen: Look for the defender at B Arcade (not B Tower) after a kill; check the minimap label and that the player holds the arcade cross instead of fighting at Tower.
+  - said by dopai (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=Z0sMZ6KTAJc&t=506s)
+- **D2004** [Defense setup] Be proactive: push to get info or rotate when you see no one at A Main, because Fracture has no info agents so you get info by pushing.
+  - When: Fracture defender in the mid round with no info and the enemy has not returned to the site
+  - Why: Nobody plays Fade or Sky so information comes from pushing, and you should walk into A Main when there is no one.
+  - VOD check: Look for passive sitting rounds with no info.
+  - Look for on screen: Look for defenders at A Main at round start and whether they push for info or rotate when A Main is empty.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=41s)
+
+## Entry
+
+- **W117** [Entry] Arrange pressure from opposite sides of the map.
+  - When: Planning an ordinary site hit
+  - Why: Two approaches force defenders to turn or relinquish positions.
+  - VOD check: Compare first contact from each group.
+  - Exception: A specific A Main plan can justify another formation.
+  - said by woohoojin (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=2VzDMaSO3uw&t=1540s)
+
+## Initiator
+
+- **W439** [Initiator] Tell the teammate which angle the dart pressures and who will hold Ropes when it breaks or the defender tucks.
+  - When: Sova plans recon toward Ropes while a teammate advances through Sands
+  - Why: A destroyed dart can still support a crossing if a teammate takes over the line.
+  - VOD check: Check which sightline was actually covered after contact with the dart.
+  - Exception: A destroyed dart is not proof that the area is clear.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jDLE5QX0NQ4&t=1348s)
+
+## Movement
+
+- **C2269** [Movement] Do not just climb the rope, because you cannot shoot precisely on it and it is a slow peek; instead pre-place your crosshair on the common enemy position, jump onto the ledge, and do a fast Ferrari swing from the wall where the enemies do not see you
+  - When: Going up the ropes to the tower on Fracture
+  - Why: Ropes slow your movement and give a slow peek, while the ledge and swing is faster and more fluid
+  - VOD check: Look at how the player enters the tower from the ropes and whether the crosshair is pre-aimed on the common position
+  - Look for on screen: Find the player at the B Bench/tower side of Fracture before going up; look for whether they climb the rope straight up or first jump to the ledge and swing out from the wall with the crosshair already on the common tower position
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=130s)
+- **W2239** [Movement] Shift walk off, stop your forward momentum by tapping S, and grab the rope while holding shift (fast fall)
+  - When: You are dropping or using the rope on Fracture and want to stay quiet and fast
+  - Why: It lets you get onto the rope quietly and quickly
+  - VOD check: Look at rope use: movement speed and noise when grabbing the rope
+  - Exception: It needs practice; the player went too fast the first time.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=763s)
+
+## Peeking
+
+- **D1978** [Peeking] Either insta-swing immediately, or if you walk up go wide left and play behind the box first before peeking out; take the extra time to do it safer.
+  - When: Reyna on Fracture needs to peek Arcade by walking up rather than swinging right away
+  - Why: Walking up already costs timing and enemies can just run up and kill you.
+  - VOD check: Look for walk-up peeks at Arcade that stop in the open.
+  - said by dopai (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=Z0sMZ6KTAJc&t=0s)
+
+## Positioning
+
+- **W2932** [Positioning] Push into one of the two spots, or hold from an angle where your back is covered; do not stand in the middle doing nothing.
+  - When: You stand between two threat spots such as Arcade and Dish on Fracture with nothing to do
+  - Why: If you stand in the middle the other spot can shoot you in the back; Brimstone plays Arcade and Reyna plays Dish so you cannot hold for them from the middle.
+  - VOD check: Look for a player standing in the middle between two threats who gets shot from the side.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PiMEHt4AWQE&t=1218s)
+
+## Post-plant
+
+- **W2245** [Post-plant] Plant more in the open, taking a few more steps so the spot is exposed to Gen too, and not at a place where a teammate cannot stop a defuse if you die
+  - When: You plant the bomb on Fracture in a spot where the teammates are not close
+  - Why: Planting in a corner means you gamble that the enemy Raze is not on site; if she kills you the teammates are too far to stop the defuse
+  - VOD check: Look at the planted spot and how close teammates are to it
+  - said by dopai, woohoojin (agreement 2); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=WDU3uidnF88&t=214s)
+- **B0263** [Post-plant] Save the molotov and play lineups for the bomb at the end of the round: you can have lineups from the smoke spot, from inside lobby, from sand and from outside, and toward B from anywhere outside; finding bomb lineups converts rounds on Fracture.
+  - When: Controller (Brimstone-style or Viper-type molotov user) with a molotov on Fracture after the plant
+  - Why: The molotov is super win-condition on Fracture and lineups on the spike deny the defuse.
+  - VOD check: Check whether the player saves the molotov for the spike and uses lineups.
+  - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=41s)
+- **C2026** [Post-plant] Avoid over-stacking the site because enemies can punish you with utility. Spread out on the map, take aim control if the spike is planted there, and play on retake potential. Watch the mini-map while your smoke recharges and choose the right moment to peek
+  - When: You play a post-plant on A site of Fracture after planting
+  - Why: Utility on stacked players kills many at once
+  - VOD check: Whole team stacks one corner of the bomb site
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=630s)
+- **D0554** [Post-plant] Do not default plant slant: tap early to bait utility, then plant between the boxes (off-center) so you can shift back into tower and reposition. If your smokes have faded, wait for smokes to be up or fight first before you plant.
+  - When: Planting on B on Fracture after clearing site
+  - Why: Defenders with damage utility such as Tejo, Raze, Brim, or Breach will dump utility on the planter; without smokes you cannot reposition and die.
+  - VOD check: Check for planting without smokes and plant spot.
+  - Look for on screen: Check route B main stairs then B tower with the spike carried, then see whether the plant happens before smokes have faded; look for the spike dropped between the boxes rather than at slant
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1613s)
+- **D1750** [Post-plant] The coach prefers planting at the spot that is faster than running to the far tower even though it can get spammed, but he hates being stuck at the plant spot after planting, so plant where the planter can fall back and rotate to another angle.
+  - When: Choosing a plant spot while the smoke is up
+  - Why: Being stuck after the planting animation with no cover gives the defenders free kills.
+  - VOD check: Check where the player plants and whether he is stuck with no exits.
+  - Look for on screen: Look at where the planter stands when planting with a wall or smoke up: near an exit to fall back from, not in a dead end
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=485s)
+- **W2966** [Post-plant] Play an angle under the rope on site so the enemy clears other spots first and cannot turn around in time.
+  - When: You are the last player on Fracture post-plant and face one remaining enemy
+  - Why: The enemy is exposed to everything while clearing and never clears that angle, and it relies on no teammates.
+  - VOD check: Check if the lone planter plays a hidden solo angle rather than a loud fight.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=1463s)
+- **W747** [Post-plant] Do not plant default for your own safety; plant at a spot that you can spam from A main and use the Omen ultimate or teleport to get to safety.
+  - When: On Fracture after taking A site, the enemy Breach has his ultimate, so the retake team cannot play on site.
+  - Why: Default plant has low spammability, so attackers had to walk out through a molly and lost the round without being able to fight back; a Breach ultimate shows the attackers will be unable to hold on site.
+  - VOD check: Look at plants on default when the enemy has a Breach ultimate and the plant leaves no spam angles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=la4N14frtfk&t=341s)
+
+## Raze
+
+- **D2003** [Raze] Play Sand even when they have no Breach: open the door and bounce the boom bot to the right, and nade with your breach stone if you have one; this is more consistent and maximizes your close-range encounters.
+  - When: Raze starting the round on Fracture defense against Neon and Raze that can beat your timing
+  - Why: Raze wants close-range fights, while the long-range fight at A main is worse and Neon stun or Raze satchel can beat your timing.
+  - VOD check: Look at whether Raze starts at A Main when Sand is better.
+  - Look for on screen: At round start on Fracture defense check whether Raze is standing at A Main (callout shown) or at Sand when the guide says Sand is better.
+  - Exception: The coach prefers A Main when the enemy has no Breach.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=1s)
+- **D2007** [Raze] Look straight down and place satchels on your feet to get the correct trajectory.
+  - When: Raze placing a satchel for a jump or entry
+  - Why: Looking elsewhere makes the satchel throw too far.
+  - VOD check: Look for satchels that fly too far.
+  - Look for on screen: At the moment of the satchel throw, check the crosshair is pointed almost straight down and the satchel lands at the feet; flag satchels that fly past the player before the detonate/jump
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=284s)
+
+## Retake
+
+- **C0288** [Retake] Clear the sand area first, as without it a proper retake on A site is impossible, and gather info with the drone before committing
+  - When: Retaking A site on Fracture
+  - Why: Sand is the area that enemies use to kill retaking players, so it must be controlled
+  - VOD check: Check that the retake starts by clearing sand and gaining info
+  - Look for on screen: Look at an A retake on Fracture: check whether defenders clear the highlighted sand area (between A site and mid) with the drone before committing onto A.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=564s)
+- **D0544** [Retake] Keep A main control, drone your teammates forward to set up a double flank while the enemy commits B, then retake B with the flank, ult, missile, and an arcade smoke. Flanking B main traps enemy players who are in B main.
+  - When: You committed three players and utility to A main and the attackers commit B
+  - Why: The double flank makes the retake much easier and leaves enemies only behind the box, close gen, and close canteen.
+  - VOD check: Check whether the defense flanks B main during the B hit and uses ult plus arcade smoke on the retake.
+  - Look for on screen: At about 1:35 on the clock look for an ally outlined through a wall on the flank route while another defender holds A main with utility; then check whether the retake on B uses an ult plus an arcade smoke
+  - Exception: Patch/meta dependent (2026 guide, Tejo and Breach).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=637s)
+- **D1399** [Retake] Keep in mind the two danger lines into spawn and arcade; flash so the enemy is blind and falls off the angle, then clear the site, using flashes before moving in rather than swinging in unflashed. Always worry about the player on arcade when you retake B.
+  - When: Retaking B site on Fracture when an enemy may be on arcade or tower
+  - Why: Retake B on Fracture has dangerous crossfires, and arcade is a common spot where an enemy waits, so you must clear it before taking the rest of the site.
+  - VOD check: Check whether the player looks at and clears arcade and the lines into spawn on a B retake, and whether he throws a flash before swinging them.
+  - Look for on screen: Check the retake path: the player should look at arcade and clear the lines into spawn, throwing a flash before swinging into B; the frame shows the B Canteen corridor and a Killjoy enemy.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ZZLYHLBvdhg&t=287s)
+
+## Retakes
+
+- **C2022** [Retakes] Use your smoke on a choke point to isolate an enemy Sage alone on the site, placing the smoke deeper toward A main than the coach did. If you are left in a 2v1 do not wait for the teammate to tap the spike
+  - When: You retake a site on Fracture as Omen (Brimstone is a better controller there but Omen works below Immortal 1)
+  - Why: A misplaced smoke gave up the advantage
+  - VOD check: Smoke placed too shallow on the site choke
+  - Look for on screen: Check where the Omen smoke lands relative to the site choke near A Drop and whether it is too shallow; look for the Sage left alone on site and the smoke sitting deeper toward A main
+  - Exception: Omen is weaker than Brimstone on Fracture; works up to Immortal 1.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=410s)
+
+## Rotations
+
+- **D0539** [Rotations] Flood to the site if you can make it in time. With the A main smoke not used, you have two smokes and can use B main and arcade smokes to get out far. If you used your early A main smoke every round, you may only have one smoke for B main or arcade, but still go for it.
+  - When: Defending on Fracture and attackers are going B; you can get onto the site in time
+  - Why: B floods are powerful and the whole team on site makes the round easier.
+  - VOD check: Check whether the controller makes the flood to B when nothing is heard.
+  - Look for on screen: In the first 10 seconds of a defender round look for the controller moving spawn to B Canteen and opening the map overlay; then check whether smokes land on B main and arcade and the player runs to B site without having heard anything
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=410s)
+- **D0541** [Rotations] Smoke B main, stun B main in front of the smoke to delay the enemy, then flood through and play the site hold.
+  - When: Flooding to B on Fracture with two smokes and a stun
+  - Why: The stun delay plus the smoke gets you onto site in time and your team can play with the whole server there.
+  - VOD check: Check the order of the smoke and stun on a B flood.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=474s)
+- **D0542** [Rotations] Use a canteen flood smoke so you go from your smoke into theirs and take an isolated fight.
+  - When: Rotating to B from canteen on Fracture against heavy B main
+  - Why: The canteen flood smoke isolates one angle for the fight.
+  - VOD check: Check that the canteen flood smoke is used to take an isolated fight.
+  - Look for on screen: Look for the smoke-placement map overlay opened in the first few seconds of the round, then watch where the smoke lands on the minimap (canteen flood side) and whether the player walks out of that smoke to isolate one enemy
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=516s)
+
+## Sentinel
+
+- **W083** [Sentinel] Use a fixed visual height reference and test both crouching and jumping underneath or over it.
+  - When: Reproducing a Cypher trip from a pro VOD
+  - Why: A tiny anchor shift can change the wire angle and leave a bypass.
+  - VOD check: Test both bypasses from the enemy side.
+  - Exception: A deliberate combat trip can have a different goal.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=leypoxRAvKk&t=1170s)
+- **W386** [Sentinel] Place the reachable anchor so destroying it pulls the attacker’s crosshair away from the intended swing.
+  - When: Cypher is setting a wire near Drop and plans to peek on the break
+  - Why: An anchor aligned with the defender lets the attacker break the wire and hold the peek with minimal adjustment.
+  - VOD check: Trace the attacker’s aim from the easiest visible anchor to Cypher’s position.
+  - Exception: Check both anchors and account for utility that destroys wires without aiming.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=leypoxRAvKk&t=2431s)
+
+## Smokes
+
+- **D0550** [Smokes] Without good control (no drop or sands control), use close smokes on A (blocking drop, spawn, and power) so you can cross the site and plant. With better guns or drop control, use deeper smokes (spawn and sands) and let the drop player hold rafters and scale site.
+  - When: Attacking A on Fracture and choosing smokes
+  - Why: The deeper sands smoke lets rafters hold an angle, so it is only good with better guns or drop control.
+  - VOD check: Check where the smokes are thrown against the control the team has.
+  - Look for on screen: Look for two smokes landing side by side in the lane and compare their depth with how much space the team already controls before the smokes.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1269s)
+- **D0551** [Smokes] Put the sands smoke at tower and a spawn smoke; do not place it shallow; place it out so an AD peek through it opens the defender to the other angle (door or site).
+  - When: Attacking A with a sands split on Fracture
+  - Why: A shallow smoke can be AD peeked at the door fight; a deeper placement makes it riskier for them.
+  - VOD check: Check how deep the sands smoke is.
+  - Look for on screen: Look at how far into the passage the smoke lands: a deeper smoke that hides the far side of the sands area versus one right at the entrance.
+  - Exception: You can min-max the smoke into the wall, but Dopai prefers the standard placement.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1341s)
+- **D0552** [Smokes] Do not throw the canteen smoke deep: make sure it covers the corner so your arcade players do not have to fight that angle. Gen smoke placement does not matter much.
+  - When: Attacking B on Fracture with the canteen smoke
+  - Why: A deep smoke leaves a gap that arcade players must fight and the defender can AD peek.
+  - VOD check: Check whether the canteen smoke covers the corner.
+  - Look for on screen: At round start look for the map-targeting overlay being used for the canteen smoke; check that the smoke lands on the corner near arcade rather than deep inside canteen
+  - Exception: Top gen angle stays open unless you smoke it with Brimstone.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1424s)
+
+## Trading
+
+- **W368** [Trading] Close the gap before the defender peeks so both guns can see the same fight.
+  - When: Two attackers are clearing toward a defender at Dish with a gap between them
+  - Why: An offset lets the Dish player isolate two separate duels.
+  - VOD check: Use the defender’s line of sight to check when the second gun becomes visible.
+  - Exception: Avoid lining up for a single burst or blocking the entry’s movement.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=B3W_1_6Bwtg&t=2220s)
+
+## Utility
+
+- **D0540** [Utility] Do not commit your utility to the A main smoke just to fake pressure if you are not going to fight there; save it.
+  - When: Defending on Fracture when your team is not set up to fight A main
+  - Why: If you do not have the missile and they are on A they will run through the smoke anyway, and the utility is more valuable for a B flood.
+  - VOD check: Check if the controller throws the A main smoke without a plan to hold A.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=444s)
+- **W082** [Utility] Place Orbital Strike to cover the back of Tower and remove the rope-side refuge.
+  - When: Brimstone supporting an Arcade rush
+  - Why: An uncovered sliver allows a defender to stay in Tower and hold the entry.
+  - VOD check: Check the far border of the ult against Tower and the exit your team holds.
+  - Exception: Verify current radius and geometry before using the setup.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=OB8fa_gKdL0&t=410s)
+- **W2200** [Utility] Place the Sage wall so that the left side is denied, which forces the enemy to take the slightly worse right side or give up the angle
+  - When: The enemy holds an angle behind boxes where a left side finesse peek is the better option
+  - Why: The box on the right side is bangable and the left side is the better one for the enemy, so the wall makes the fight worse for them
+  - VOD check: Look at where the Sage wall is placed relative to the angle the enemy will finesse
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=aC94yeomX6E&t=1181s)

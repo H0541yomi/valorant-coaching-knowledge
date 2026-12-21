@@ -1,0 +1,2196 @@
+# Agent: Raze
+
+362 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **C3137** [Agent usage] Clear the angle with the boombot and follow the drone or boombot into the area instead of clearing it with crosshair placement; the boombot clears four to five angles, the grenade clears one angle and lures or damages, and the C4 does damage, reaches spots other agents cannot and enables the Ferrari peek against Operators
+  - When: Playing Raze on attack and peeking an area
+  - Why: Raze's role is taking a site alone and clearing many corners with her utility
+  - VOD check: Check whether the Raze uses her abilities before entering a site or just peeks with her crosshair
+  - Exception: Ferrari and flying plays do not work against Immortal 3 and Radiant players because they have good map awareness and aim; fine to use in Diamond and below.
+  - said by charlatan, woohoojin (agreement 2); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=359s)
+- **W1595** [Agent usage] Treat the nade as a push or fight tool: if you use it, you are running in to fight, not playing passively.
+  - When: Using Raze's nade on defense
+  - Why: The nade should be tied to taking a fight or a push.
+  - VOD check: Raze throws the nade and then holds back instead of following up.
+  - said by dopai, woohoojin (agreement 2); coached rank: Radiant; [source](https://www.youtube.com/watch?v=YVVpR7kwwuU&t=1197s)
+- **B0120** [Agent usage] Give the duelist a reveal instead of just a shot dart on the cage so they get maximum value; come out with a dart for them even if the enemy does not one-way.
+  - When: Cypher cage is placed as a one-way smoke and the team has a Raze or Reyna-type duelist playing around it
+  - Why: A duelist is a win condition and the info gets them value.
+  - VOD check: Check whether Sova's darts match what the duelist needs.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=396s)
+- **C0130** [Agent usage] Treat it as a Raze satchel on steroids, not a Jet dash: for example from Haven A main into A tower or from tower into A short on retakes. Do a super dash by placing the anchor about 30 to 45 degrees from where you want to end up, then turn about 45 degrees further so the anchor is at the edge of the screen and press S plus D or S plus A for a sideways extended dash; jumping before activating levitates and extends distance
+  - When: You use Hush's dash (flow) to reach positions
+  - Why: The super dash gives extra distance and lets you execute through smokes and reach positions otherwise unreachable
+  - VOD check: Look for dashes in a straight line versus super dashes
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=5-lxi2vn3fY&t=674s)
+- **C0131** [Agent usage] Place the anchor close to the wall low at the ground, then use W plus A or W plus D to gain faster momentum and delete the enemy (a fast Raze-style Ferrari peak); no super dash needed. You can also dash on top of boxes (for example a cubby on the seaside) and cancel the inaccuracy by crouching and looking slightly to the side
+  - When: An enemy is stuck in a corner and you play Hush
+  - Why: Very hard for enemies to react to
+  - VOD check: Look for anchors placed on the wall or ground for a fast peek
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=5-lxi2vn3fY&t=749s)
+- **C0143** [Agent usage] Pick Hush on Bind, Corrode and Sunset (best), consider on Haven and Lotus (good, but early space can be harder), and Abyss is only okay. She is strong from Diamond 1 and above where team play exists; in Iron 1 to Platinum 3 the coach would rather use more selfish agents such as Raze, Jet and Phoenix
+  - When: You pick Hush for a map or rank
+  - Why: Bomb sites with a lot of cover favor her; she needs team play and thrives in claustrophobic corridors and maps with cover
+  - VOD check: Check map and rank before judging the pick
+  - Exception: Patch/meta dependent (video date, Hush release); the coach's map and rank opinions are personal.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=5-lxi2vn3fY&t=1792s)
+- **C0236** [Agent usage] Chamber, Iso and Jet are the best agents to tank the Raze ultimate (shield, dash, teleport); play a more passive setup that still gets a kill and lets you dodge or tank the ultimate; teleport away after the kill and reset the teleport
+  - When: The enemy Raze has her ultimate and you choose an agent or setup
+  - Why: Escape tools dodge the ultimate
+  - VOD check: Check setup choice into enemy ultimates
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=633s)
+- **C0497** [Agent usage] Use grenades against mid and main aggression, satchels to move in, boombot to scout
+  - When: Playing Raze on Summit
+  - Why: Many recon tools
+  - VOD check: Check use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2862s)
+- **C0632** [Agent usage] Prefer agents with high solo carry potential (such as Tejo, Omen, Jet, Raze, Veil, Chamber) in low elo (Iron 1 to Diamond 3) and consider team play controllers like Miks only in medium elo (Ascendant 1 to Immortal 2) where coordination can be expected
+  - When: Picking a main agent in ranked solo queue
+  - Why: In low elo teammates cannot use your support utility value, and Miks is team oriented rather than solo carry
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026); semi-aggressive support players or Clove and Brimstone mains may like Miks.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TOFSAVqvQf4&t=591s)
+- **C0854** [Agent usage] Prefer agents that are consistent, versatile and self-sustainable, such as Phoenix, Omen, Clove, Chamber, Jet, Reyna and Raze, which have consistent setups, can handle many scenarios and create outplays on their own
+  - When: Picking an agent to play in ranked solo queue
+  - Why: In solo queue you cannot rely on teammates, so a kit that works on its own makes you more reliable
+  - VOD check: Check whether the agent chosen has a solo-viable kit for the player's situation
+  - Exception: Team-play agents can be strong when the team coordinates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2l2xO0OVVDE&t=45s)
+- **C0857** [Agent usage] Use it in long range corridors, such as Bind B long, onto enemies pushing, and combine with a Raze grenade to demolish enemies at the start of the round and take space
+  - When: Using a slowing and nearsighting pool ability on a long corridor
+  - Why: It slows and nearsights, enabling easy kills
+  - VOD check: Patch/meta dependent (Harbor rework, 2026)
+  - Exception: Ability is hit or miss and Near sight has been nerfed.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2l2xO0OVVDE&t=408s)
+- **C0869** [Agent usage] Phoenix is a good first pick: he has heals, a second life for six ultimate points, a wall, a molotov and strong pop flashes, and executes follow a fixed pattern such as curving the wall and flashing; Raze is easy to get value with in low and medium elo
+  - When: Low elo player starting out on duelist or flash agents
+  - Why: Easy to learn and gets a kill minimum most rounds
+  - VOD check: Check whether the low elo player follows the simple pattern of the agent
+  - Exception: Patch/meta dependent (2025 agent tier list); not best on every map
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=1410s)
+- **C0969** [Agent usage] Consider Raze, Omen and Phoenix: Omen for outplays, and Phoenix or Raze for more mechanically gifted players
+  - When: Low elo player choosing two or three agents to climb
+  - Why: They give many outplay options and suit mechanical players
+  - VOD check: Check the agent and the player's strengths
+  - Exception: Patch/meta dependent (video 2025). The coach says choose what works for your play style.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lQXeS_mr2EQ&t=950s)
+- **C1074** [Agent usage] Learn double satchel settling for about 30 minutes in a custom server; use grenades, boom bot, satchels and ultimate to take kills without seeing enemies, and one grenade can wreck a Cypher setup on any site
+  - When: Playing Raze
+  - Why: Raze is self-sustaining and beginner friendly
+  - VOD check: Check satchel use
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1790s)
+- **C1232** [Agent usage] Move in clearing angles, and if you see an enemy and are not ready, reactivate refract and go back. You are fully invulnerable while returning, so ultimates such as Raze and Killjoy cannot hurt you. Getting two kills refreshes refract so you can use it two or three times in a round.
+  - When: Playing Waylay and getting into an unexpected fight while moving into a site.
+  - Why: Refract is a safe reset and info tool.
+  - VOD check: Check whether Waylay uses refract to retreat instead of dying.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Aci3fKRYDss&t=37s)
+- **C1286** [Agent usage] Support them with guided salvo and special delivery. For a Haven mid take, start on B, use special delivery for window and the rocket for bottom mid. If a Raze dies dry peeking B main on Split, use salvo on those two positions and save the stun to fight together. Tejo has a huge range so you can support teammates from far, such as from lamps on Bind to B short. Use aggressive teammates as a recon tool: after initial contact, use the stun lineup and bombard to take free kills.
+  - When: Tejo on defense with aggressive teammates who may die.
+  - Why: Salvo resets after 40 seconds.
+  - VOD check: Check whether the utility is used in support.
+  - Look for on screen: Check whether Tejo places stun and salvo markers together across Mid choke points to support aggressive teammates taking Mid control.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=961s)
+- **C1293** [Agent usage] Suppress cannot cancel abilities already deployed (Cipher, Killjoy, Viper, Skye, Phoenix, Vyse ultimate) but can cancel or prevent abilities being deployed (Jet, Neon, Raze, Sova, Gecko, Chamber ultimate) and disables their utility for 7 seconds. Yoru is invincible inside his ultimate and is the best counter.
+  - When: Using suppression from Tejo drone.
+  - Why: Know what suppress can stop.
+  - VOD check: Check suppress targets.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=281s)
+- **C1295** [Agent usage] Be careful because it can stun you and teammates. It detonates two seconds after landing, stuns in a bubble (also behind objects), and works best combined with other damage abilities: stun first then delay the damage ability a bit. Examples: stun a choke point on Fracture A plus Breach aftershock; bounce stun from lamps on Bind plus Raze nades against a dashing Jet; Ascent mid with Phoenix Molotov lineup.
+  - When: Using Tejo special delivery (stun).
+  - Why: Timing matters because it takes 2 seconds.
+  - VOD check: Check timing between stun and damage.
+  - Exception: Timing matters less for plain executes; patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=440s)
+- **C1323** [Agent usage] Tell your team to execute a bomb site together as five, and take the first opportunity to kill an enemy with the ultimate.
+  - When: You have Raze ultimate on attack
+  - Why: The ultimate works best when it supports a team execute and gets the first kill.
+  - VOD check: Look for the ultimate being used during a coordinated execute.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=qwjZZwHkeFU&t=680s)
+- **C1548** [Agent usage] Up to Immortal 3 master two agents and have two fill agents, and diversify yourself so you are a useful asset in every round and scenario; do not one-trick a single agent. Simple agents like Omen, Jett, Raze, Neon or Gecko-style picks are easier to climb with than Yoru.
+  - When: Player is a one-trick wanting to rank up toward Immortal
+  - Why: You need value to your team in every scenario; simple agents have more sustainability in low Elo.
+  - VOD check: Check whether the player only plays one agent and whether the pick fits the team need.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=20s)
+- **C1591** [Agent usage] Newcomers and players below Ascendant 1 should main movement and flash agents rated B plus or above; for duelists focus on Jett, Raze, Yoru, Neon; initiators Gecko, Breach, Fade or Sova; sentinels Cipher, Chamber, Killjoy; controllers Omen or Clove.
+  - When: Newcomers choosing a main
+  - Why: Matches the best learning agents for the Elo.
+  - VOD check: Check the agent fit.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1508s)
+- **C1618** [Agent usage] Main Chamber on Icebox and Breeze for now and consider duelists like Jett or Raze, Gecko, Breach, Clove, Omen on Ascent where those agents work better.
+  - When: Player has about 200 hours and plays Chamber on Ascent
+  - Why: Match the agent to the map.
+  - VOD check: Check agent choice.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=2027s)
+- **C1655** [Agent usage] Whenever you can support teammates with the air strike grenade, such as pressuring a plant with a lineup, do it; the splatter creates chaos and denies space while teammates kill enemies running away.
+  - When: Supporting teammates with the Raze grenade
+  - Why: The grenade denies space and gives easy kills.
+  - VOD check: Check grenade support at plant or push.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=284s)
+- **C1656** [Agent usage] Usually do not use satchels for faster rotations; do so only when certain it gives better timing to catch enemies off guard or get easy kills.
+  - When: Using Raze satchels to rotate faster
+  - Why: Satchels are a valuable combat tool.
+  - VOD check: Check satchel use on rotations.
+  - Exception: When the timing benefit is certain.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=325s)
+- **C1661** [Agent usage] Buy classic, two satchels and light shield; avoid unnecessary fights in main areas, close the gap with enemies on the bomb site while creating space for your team, and fight close or medium range. Drop the grenade on the bomb site to clear angles and deny space, reach two safe positions with satchels, wait for the team to push in and fight together.
+  - When: Raze first round on Ascent attack
+  - Why: The Raze job is to initiate and apply pressure at the right moment.
+  - VOD check: Check main-area fights and satchel positions.
+  - Look for on screen: Look for Raze avoiding fights in main areas and instead going onto the bomb site (A) to close the gap, with the grenade dropped on site and two satchel positions used; check on the minimap she is not fighting in the main lanes
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=627s)
+- **C1833** [Agent usage] Use satchels to displace their movement and crosshair placement for an easy kill
+  - When: You can anticipate or hear enemies pushing as Raze
+  - Why: Satchel disrupts their aim and positioning
+  - VOD check: Check whether satchels are used reactively on pushes
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=119s)
+- **C1836** [Agent usage] Raze is especially strong on claustrophobic maps like Lotus and Split because of her damaging and pressure-making kit
+  - When: Choosing maps for Raze
+  - Why: Her grenade pulls enemies from cover and the stun plus grenade combo kills on small sites
+  - VOD check: Check map and agent pairing
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=359s)
+- **C1883** [Agent usage] Position the teleport behind a box with a lineup and use it as a fake teleport to distract enemies when a teammate (for example Viper) goes alone; use a flash on the opposite side to fake your location when an Operator Raze is in the back site; use an improvised teleport to isolate and kill an Operator before the Jett connects
+  - When: Using Yoru teleport as a fake at round start
+  - Why: Fakes take attention off teammates and flashes from the opposite side fake your position
+  - VOD check: Check whether fakes are used to cover teammates
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1771s)
+- **C1886** [Agent usage] Use the grenade for a reason (pressure enemies, deny an objective, create an easier fight), not just for damage; remember the grenade resets after two kills so you have zero delay in decisions; combine with Breach stun or Fade seize to deny space, but track teammates' utility if they do not communicate
+  - When: Using the Raze grenade
+  - Why: Pure damage throws waste the utility; combos need timing
+  - VOD check: Check what each grenade achieved and whether combos use teammates' utility
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=78s)
+- **C1891** [Agent usage] Raze utility has five purposes: gather information, apply damage, apply pressure and clear angles, create space, and destroy enemy utility; the main purpose is easier gunfights; the satchel is the most important utility to master and in round one buy it before the Boom Bot on both attack and defense because it is more versatile; it has only 20 HP so be careful where you use it, it auto-detonates after 5 seconds, arms after 1.5 seconds for damage, and does 20 to 50 damage multiplied by 2.5 against objects and utility
+  - When: Raze utility purposes and the satchel
+  - Why: Satchel is flexible but fragile
+  - VOD check: Check round-one buys and satchel use
+  - Exception: Patch/meta dependent (2023)
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=315s)
+- **C1928** [Agent usage] Omen can be played as duelist, initiator, controller and Sentinel; Jett received heavy nerfs and is not recommended for Iron to Platinum 3 where Raze and Omen are better; Raze can clear angles and corners for teammates and create varied gunfights
+  - When: Choosing between Omen, Jett and Raze
+  - Why: Versatility suits the learning journey
+  - VOD check: Check agent choice
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=769s)
+  - ⚠ Coaches disagree: avoid Jett at low elo versus Jett among best agents to learn
+- **C1953** [Agent usage] Omen, Jett and Raze are the top three agents for grinding rank because they put you in many scenarios and improve all skill sets
+  - When: Choosing an agent to climb ranks
+  - Why: Variety of scenarios gives growth
+  - VOD check: Check agent choice
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=1193s)
+- **C1954** [Agent usage] Jett is still in the top three for ranking, but players below Platinum 3 improve and carry more easily with Omen and Raze; from Diamond 1 and above Jett is recommended; her skill ceiling is higher and you must think two steps ahead
+  - When: Choosing Jett after her nerfs
+  - Why: Jett requires more advanced decision making after the nerfs
+  - VOD check: Check agent choice versus rank
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=0s)
+- **C2088** [Agent usage] Avoid playing inside your smoke every round. Make enemies think it is your default smoke and sometimes play inside it when chances are higher that enemies do not expect you, for example because the previous round you played on the outer edge. Out-maneuver the Raze boombot through the smoke
+  - When: You are Omen and want to play in your own smoke
+  - Why: Enemies who think you are not in the smoke will not check it
+  - VOD check: Omen always stands in his smoke in the same way every round
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=500s)
+- **C2262** [Agent usage] Throw a smoke, then teleport with shrouded step to a spot like the box on the left and kill the pushing Chamber or Raze before they hit your teammates, using their predictable aggression against them
+  - When: Enemy Raze or Chamber are over aggressive and push the same way each round
+  - Why: When enemies repeat the same aggressive push every round, a one-time ambush from an unexpected spot punishes it
+  - VOD check: Check whether the player notices that enemies repeat the same push and uses a smoke plus teleport to ambush them
+  - Exception: Does not work against enemies who stop repeating the same push.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=PtkPZ8k2bSE&t=418s)
+- **C2380** [Agent usage] Learn the Satchel Ferrari swing before double satchel: combine Ferrari swing with the Satchel on the wall and detonate at the right moment for a bigger peeker's advantage
+  - When: Raze player wants to learn movement
+  - Why: It is the best peek in the game
+  - VOD check: Check whether the Raze uses the satchel on a fast peek
+  - Look for on screen: Check whether Raze positions underneath/beside the satchel and times the detonation during the swing for full speed.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=hsvuudeE4Rs&t=1309s)
+- **C2508** [Agent usage] Group agents by similar gameplay: recon (Sova, Fade), immobile map control (Brimstone, Sage, Viper, Killjoy, Cipher, Astra), pop flash (Reyna, Yoru, KAY/O, Phoenix) and high mobility (Omen, Chamber, Jett, Raze, Neon)
+  - When: Grouping agents by playstyle (not by role) when picking a main
+  - Why: For example Chamber plays more like Jett than Sage
+  - VOD check: Not visible
+  - Exception: Tier placements are Patch/meta dependent (video date, Act 3 era).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=350s)
+- **C2512** [Agent usage] Prefer movement based agents with map control and self sufficient utility for fast solo queue improvement; they can be passive or aggressive, abuse off angles and weapons, adapt to any situation and control rounds regardless of teammates
+  - When: High mobility agents (Omen, Chamber, Jett, Raze, Neon)
+  - Why: They put you in the widest range of learnable situations; Omen is best because of teleport, flash, two smokes and ultimate
+  - VOD check: Check whether the player uses vertical and off angle options
+  - Exception: Specific tier rankings are Patch/meta dependent (video date, Chamber and Jett lowered after nerfs).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=515s)
+- **C2697** [Agent usage] Smoke the tower and city areas and throw a fast Paranoia, then push in together with your allies as support
+  - When: Omen executing a site while teammates are pushing in quickly (for example a Jett dashing in, Raze satchelling, Cypher on tripwires)
+  - Why: Allies are already entering so enemies must be flashed as soon as possible; a slow Paranoia is useless here
+  - VOD check: Check that Paranoia lands while teammates are entering and not seconds after
+  - Exception: If the allies are not pushing, use the aggressive solo execute.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DBgZodaOp18&t=121s)
+- **C2700** [Agent usage] Use a slow Paranoia by throwing it while moving backward
+  - When: Omen defending when enemies rush into the site through choke points (smoke, Jett dash, Raze satchel, Sova lineups)
+  - Why: It gives your allies one or two more seconds to rotate and delays the enemy push, and the enemies at the back stay flashed longer after you finish the first fight
+  - VOD check: Check whether Omen throws a slow Paranoia when defending fast pushes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DBgZodaOp18&t=321s)
+- **C2905** [Agent usage] Play highly mobile agents (Jett, Omen, Raze) because they push you to take the first fights, stay in the action, and not sit behind teammates.
+  - When: Choosing an agent to improve fastest in solo queue
+  - Why: Mobility forces aggression and builds reflexes, mechanics, map awareness and game sense faster than any other group, per the coach.
+  - VOD check: Check whether the player is the one entering sites first or waiting for allies to go in.
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=359s)
+- **C2906** [Agent usage] Use your job as clearing corners: send the Boom Bot, grenade and satchel peeks to clear angles, then enter the site first and let allies follow you.
+  - When: Playing Raze on attack
+  - Why: Raze's value is clearing space and entering with satchel so teammates can follow, not mainly getting kills with abilities or ultimate.
+  - VOD check: Look for Raze using Boom Bot or grenade on angles before entering rather than holding back.
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=434s)
+- **C3150** [Agent usage] Use Raze abilities, except the boombot, to destroy the Killjoy ultimate device, such as dropping the C4 on it
+  - When: Facing an enemy Killjoy ultimate as Raze
+  - Why: Raze can destroy it with most of her abilities
+  - VOD check: Look for ignored Killjoy ultimates
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=1112s)
+- **C3162** [Agent usage] Be patient: wait until the smoke disappears or the plant starts before using the grenade, and do not use abilities prematurely
+  - When: Using Raze utility on defense when the bomb is not planted yet
+  - Why: Wasted abilities leave no tool for the actual push
+  - VOD check: Look for early ability use
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=2080s)
+- **C3232** [Agent usage] Pick Raze: drop satchel, grenade and boombot in the right direction to clear four to five angles alone, enter sites with her rocket launcher, double-satchel boost, and Ferrari peek
+  - When: Playing Raze in solo queue
+  - Why: She can enter bomb sites alone and clear many corners and clear and hold angles with her kit
+  - VOD check: Check the Raze utility use before site entry
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=948s)
+- **C3234** [Agent usage] The coach's best composition is Omen, Jett, Raze, Sova and Breach
+  - When: Building a team composition for solo queue
+  - Why: It gives three flashes, recon, smokes, a blind and firepower
+  - VOD check: Compare the team composition with this
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=1065s)
+- **C3300** [Agent usage] Prefer Killjoy, Raze, Jett, Brimstone or Omen in solo queue, and use Killjoy on defense where you control rotations and help both sites
+  - When: When picking agents for solo queue
+  - Why: On defense you control your own outcome, while attack in solo queue is random with four strangers; Killjoy gives control in your own hands
+  - VOD check: Check whether the player chooses agents that let them win defense rounds on their own
+  - Exception: Patch/meta dependent (Patch 1.04 era, mid 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=OJQflviB_Cg&t=720s)
+  - ⚠ Coaches disagree: C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+- **C3326** [Agent usage] Save the ultimate for one versus one or two versus two clutches, to secure a round, to trade kills when the bomb is planted, or when entering a bomb site
+  - When: When playing Raze and deciding when to use her ultimate
+  - Why: It gives a decisive advantage in small fights and entries, so equip time matters less in these moments
+  - VOD check: Check whether the Raze uses the ultimate in clutch or site-entry situations rather than early in a round
+  - Exception: Patch/meta dependent (Patch 1.05, 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RXB_FOpM9pI&t=372s)
+- **C3332** [Agent usage] Main one duelist or control or sentinel agent and have a backup; he recommends Raze or Jett as first picks and Brimstone or Omen as the backup if your pick is taken
+  - When: When choosing agents for ranked solo queue
+  - Why: These agents are forgiving, let you carry alone without relying on teammates, and each agent has a different playstyle, positioning and weapon usage; for example Jett can play more aggressively with close-range weapons because her dash closes the gap, while Cypher plays more passively on defense
+  - VOD check: Check whether the player's weapon choice and aggression match the agent's kit
+  - Exception: Patch/meta dependent (Act 1, 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KSNDoKUxJZA&t=254s)
+- **C3371** [Agent usage] With Jett, kill a target and dash back into the site to peek again; with Reyna, use a blind aimed at the corner so enemies must flick onto it, or use the dismiss with ultimate to reposition; with Raze, use explosives to close distance.
+  - When: Defending with Bucky as Jett, Reyna or Raze
+  - Why: These movement and escape abilities give a second chance or let you close the gap, which suits Bucky's short-range kill potential.
+  - VOD check: Check whether the Jett, Reyna or Raze player uses the escape or flash ability after the first shot with Bucky.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8izgCs5zBss&t=559s)
+- **C3372** [Agent usage] Use Judge only to close distance: smoke the enemy's sight line first, then dash or updraft or use Raze satchels to get into their face; never use it at mid or long range.
+  - When: Using Judge (the full spread shotgun) as Jett or Raze
+  - Why: Judge has no alternate fire and spreads too much at range, so it needs close range, and the play costs weapon, armor and abilities so it is high risk.
+  - VOD check: Check if Judge is fired beyond about 10 meters, or if the close-in play is made without smoke cover.
+  - Exception: Risky play that costs a lot of credits; the coach accepts it sometimes because you must risk to win rounds.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8izgCs5zBss&t=763s)
+- **C3379** [Agent usage] Prefer mobile aggressive agents such as Jett, Reyna, Raze or Brimstone, because mobility lets you take initiative and carry on your own.
+  - When: Choosing an agent in solo queue where the team does not coordinate
+  - Why: Stationary agents like Cypher, Sage, Sova and Viper have little mobility and rely on teammates working together.
+  - VOD check: Check whether the agent chosen suits the team setting (solo queue versus coordinated) and whether the player uses its mobility.
+  - Exception: Opinion of the coach in 2020 about the meta of the time.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cJa2ttFF-0k&t=92s)
+- **C3380** [Agent usage] Prefer Cypher, Sage, Brimstone, Omen, Breach, Sova or Viper over Jett, Raze or Reyna, since duelists add little to team compositions beyond personal firepower.
+  - When: Choosing an agent in a coordinated team environment
+  - Why: Utility agents help the team more in organized play; the coach says Reyna in particular gives little in team play.
+  - VOD check: Check whether the team composition has enough utility and control in a coordinated game.
+  - Exception: Raze gives some extra firepower; coach's opinion in 2020 meta.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cJa2ttFF-0k&t=131s)
+- **C3397** [Agent usage] Play very aggressively with them and commit to duels; passive play wastes their kit.
+  - When: Playing Reyna or Raze
+  - Why: These agents are heavily aggressive characters.
+  - VOD check: Check whether the Reyna or Raze player takes initiative and entry fights instead of holding back.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EMsSMiWZirM&t=420s)
+- **C3421** [Agent usage] Use Blast Pack to reach positions and surprise enemies with movement rather than only for damage.
+  - When: Playing Raze and using Blast Pack
+  - Why: Blast Pack's kill value is small; its main use is the mobility it gives to reach spots.
+  - VOD check: Check whether Raze uses Blast Pack to change position unexpectedly.
+  - Exception: Patch/meta dependent (2020-06-03).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=n7P6n0pUz6k&t=196s)
+- **C3423** [Agent usage] Use the blind (Leer) for entering and holding sites, and be thoughtful about when and how you use each ability since she is harder to use than Raze.
+  - When: Playing Reyna
+  - Why: Her blind is useful on both attack and defense but wasted if used carelessly.
+  - VOD check: Check how Reyna uses Leer relative to entries and holds.
+  - Exception: Patch/meta dependent (2020-06-03).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=n7P6n0pUz6k&t=397s)
+- **C3438** [Agent usage] Use Dismiss after a kill to disengage, avoid enemy abilities like Raze's ultimate, or return safely to your previous angle after taking a fight.
+  - When: Playing Reyna and using Dismiss (invulnerability)
+  - Why: It makes you untouchable for a short time and lets you reset positions safely.
+  - VOD check: Check whether Reyna uses Dismiss to reset after kills or wastes the soul.
+  - Exception: Patch/meta dependent (2020-06-02).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=OCZzGhbsm70&t=238s)
+- **C3457** [Agent usage] Use a fast movement peek: place the satchel, trigger it, jump and crouch, pre-aim where you think the enemy is and adjust your aim
+  - When: Raze or Jett entering an angle you want to take quickly
+  - Why: Accuracy resets quickly after landing and the enemy has to re-adjust to a fast peek, whereas slow peeking into an Operator or held angle gets you killed 99 percent of the time
+  - VOD check: Look for a slow peek into a known angle versus a movement based entry with pre-aimed crosshair
+  - Exception: Coach notes this only works if you pre-aim the likely enemy position rather than flailing the crosshair
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=1547s)
+- **C3461** [Agent usage] Use the ultimate to clear the usual hiding spots or to engage faster into the site, not only as a kill tool
+  - When: Raze with an ultimate available on attack
+  - Why: Lower and even higher ranks often hold the same weak angles; the ultimate also gives mobility
+  - VOD check: Check whether the ultimate use clears a spot or opens a site entry
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=1953s)
+- **C3545** [Agent usage] Pick agents with strong self-reliant abilities (Phoenix, Raze, Brimstone, Sage in the coach's list) for solo queue and agents that depend on coordination (Cypher, Sova, Viper, Breach) for a five stack or tournament play
+  - When: Choosing agents for solo queue versus a coordinated five stack
+  - Why: Team compositions and team play outweigh individual skill in coordinated play, while solo queue needs agents that carry without teammate follow-up
+  - VOD check: Check the agent picked vs the team's coordination level
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=82s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **C3613** [Agent usage] Have Sage place a wall to boost Raze to a high angle, then pick enemies from above and use the satchel or rocket after hearing footsteps to catch them off guard.
+  - When: Using a Sage and Raze combo on a map
+  - Why: Enemies never expect a player to appear from above and the combo can be used on many maps.
+  - VOD check: Check whether the team uses a Sage wall boost to take a high angle with Raze.
+  - Exception: Patch/meta dependent (2020 closed beta).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=1472s)
+- **D0398** [Agent usage] Satchel high instead of forward so you can shoot the rocket and go back into cover; do not go too far forward and land in the middle of everyone.
+  - When: Using Raze satchel to take a rocket shot
+  - Why: Going high lets you retreat to cover after the shot.
+  - VOD check: Check where the satchel sends the Raze.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=P3sEBKCD8fw&t=1584s)
+- **D0400** [Agent usage] Hold your rocket to burn more time from the enemy utility unless you see a guaranteed kill.
+  - When: Using a Raze rocket against enemy timed utility
+  - Why: Shooting early burns the time you could use.
+  - VOD check: Check whether the rocket is fired early without a clear kill.
+  - Exception: If you see a sure kill, shoot.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=P3sEBKCD8fw&t=1742s)
+- **D0640** [Agent usage] Use a single satchel forward after the kill to take space and scale quickly; pair with a rocket to almost guarantee the second kill
+  - When: Raze or Neon style duelist taking a kill after dog info
+  - Why: Satcheling forward with the kill uses the momentum to take the nearby space
+  - VOD check: Check whether the duelist uses a single satchel after the first kill instead of sitting still
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=130s)
+  - ⚠ Coaches disagree: keep satchel to escape after a kill versus satchel forward after a kill to take space
+- **D0933** [Agent usage] Pick a simple agent until you are above Gold, such as Raze, Gekko or Jett, and Brimstone or Killjoy as decent but passive choices, and do not play overly passive on them
+  - When: Playing in Iron to Gold
+  - Why: A simple agent lets you focus on shooting mechanics
+  - VOD check: Check the agent choice for complexity
+  - Exception: Passive agents such as Killjoy and Brimstone require not playing overly passive.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pV0w5ldGHvU&t=170s)
+- **D0964** [Agent usage] Look at your kit to see what you can use and tuck into cover to use utility to set up your second duel, instead of the Jett instinct of swinging wide again
+  - When: After getting a kill as Raze
+  - Why: Raze should use utility to set up the second duel, and swinging dry will not work at Radiant because players like Xand or in the top 250 will trade you
+  - VOD check: Check whether a Raze swings again with no utility after a kill
+  - Exception: Dry duels may work in Immortal 3, but not in Radiant.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=430s)
+- **D1031** [Agent usage] Learn the habits and best practice for each agent separately, and treat the smoke as Jett's main tool aside from the dash, becoming skilled and comfortable at it: get a kill, dash away, updraft, smoke again, go for another kill
+  - When: Learning Jett as a player who also plays Raze
+  - Why: The best Jett players hunt kills and spam smoke instead of taking one shot and leaving the teammate stranded. Dopai says the player lacks that Jett energy
+  - VOD check: Check whether Jett takes one shot then leaves the teammate or keeps playing around the smoke
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kAPXKMw_jq0&t=510s)
+- **D1090** [Agent usage] Combine abilities with the swing like a fighting-game combo: boombot then swing, Satchel then peek, nade then swing.
+  - When: Raze or any agent with flashes or damage utility swinging a fight
+  - Why: Comboing utility with the swing is what gives a Raze her kill potential.
+  - VOD check: Look for Raze swings made with no utility attached.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=479s)
+- **D1241** [Agent usage] Be cautious about boom bot plus grenade: the boom bot sound can alert the enemy and make him turn, which costs you grenade timing. Consider it only when you have extra time. The coach usually just throws the grenade and uses the teleporter.
+  - When: Raze player considers using boom bot together with the grenade to clear an angle.
+  - Why: The boom bot noise warns enemies and ruins the timing of the grenade.
+  - VOD check: Check the time left and whether the boom bot warned the enemy before the grenade landed.
+  - Exception: The coach says it would have helped in this specific round, so it can work with spare time.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7I36-PP54w&t=64s)
+- **D1242** [Agent usage] Use the grenade to stop a rush, then get close and take the fight; wasting it without a follow-up wastes the utility. Reposition after the grenade rather than staying in the same place.
+  - When: Raze player uses a grenade on defense when enemies are rushing or going to plant.
+  - Why: The grenade is for stopping a rush and getting the kill or stall; a grenade without a follow-up fight is wasted.
+  - VOD check: Check whether the player follows the grenade with a push or reposition instead of standing still.
+  - Exception: The coach notes that stalling with it was still useful.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7I36-PP54w&t=130s)
+- **D1245** [Agent usage] Use the satchel to speed up the play: satchel into site to match the pacing of an Arena, up to hold the spawn smoke, or when Skye's dog goes to catch the enemy while he shoots the dog or is stunned.
+  - When: Raze defender or attacker has a satchel after throwing the grenade on Bind A.
+  - Why: The satchel catches enemies while they are busy or stunned, which speeds up the fight; the player was too slow to follow the dog.
+  - VOD check: Check whether the satchel is used in time with the Skye dog or smoke or is left unused.
+  - Look for on screen: Look for the Raze using the satchel in time with the Skye dog or holding the spawn smoke (satchel up), instead of leaving it unused after the grenade throw.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7I36-PP54w&t=428s)
+- **D1300** [Agent usage] Throw the first satchel further back or run up a bit more instead of kissing the barrier, so you get enough speed on the first satchel.
+  - When: Raze double satchel is not getting enough speed on the first satchel.
+  - Why: Throwing the satchel too close to your feet gives less speed, so the second one is too high.
+  - VOD check: Check the position of the first satchel throw relative to the wall.
+  - said by dopai (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=fOAvugcZrLY&t=133s)
+- **D1304** [Agent usage] Use the boom bot to get confirmed info when you have no info anywhere on the map; do not just rotate on a guess. This is a Jett habit that Raze should drop.
+  - When: Raze with boom bot on defense when there is no info.
+  - Why: Raze has an info tool, so rotating blind is wasteful.
+  - VOD check: Check whether the player uses boom bot to confirm info before rotating.
+  - Exception: If you can see they are going to B (a Sage wall) you do not need the bot.
+  - said by dopai (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=fOAvugcZrLY&t=584s)
+- **D1367** [Agent usage] Pop dash anyway, take the early duel, then dash back when you see the Raze grenade come. Your job as Jett is to get first blood and make space.
+  - When: Jett attacks while the enemy Raze might use her grenade.
+  - Why: The dash lets you win the early duel and retreat from the nade.
+  - VOD check: Check whether the Jett uses the dash to fight and retreat.
+  - Look for on screen: Check whether Jett activates dash before taking the early duel at A Root and dashes back to safety if enemy grenade utility arrives.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=guOfPRpbnxI&t=122s)
+- **D1550** [Agent usage] Plan to fast rotate and take early fights so you do not have to play retake
+  - When: Playing a duelist (Raze) on defense
+  - Why: Retake is weak for a duelist; Dopai says retake is not a good position for the agent
+  - VOD check: Look at whether the duelist is sitting on site waiting for a retake instead of rotating early to fight
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=0s)
+- **D1690** [Agent usage] Play for site with the flood style only if your ramp player can flash through the smoke and fight with you.
+  - When: Playing site on defense when your ramp player is on a flash agent or a Raze who can flood
+  - Why: A flash agent helps you fight through the smoke; without that help the site setup is weaker.
+  - VOD check: Look at whether the ramp partner is a flash agent when the Cypher chooses a site-flooding setup.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=160s)
+- **D1753** [Agent usage] Adapt and fight with your teammates instead of only playing off your trips; your setups are good, the next step is adapting around them.
+  - When: Playing Cypher on defense, you are committed to your setup and do not fight with a teammate (for example a Raze) who is playing nearby
+  - Why: Being committed only to the setup means you do not trade or support your teammates when they fight nearby.
+  - VOD check: Check whether Cypher stays on his setup while a teammate fights nearby.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=760s)
+- **D1815** [Agent usage] Use only one Satchel, land faster and shoot faster.
+  - When: Raze uses a double Satchel to enter a site
+  - Why: The second Satchel is not needed and delays the shot.
+  - VOD check: Count Satchels used per entry.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=440s)
+- **D1834** [Agent usage] Either stop using the Operator and play a different duelist with better utility for a rifle (such as Raze, Neon, Phoenix or Reyna), or commit fully to Jett with the Operator and dedicate yourself to it.
+  - When: You do not feel comfortable with the Operator
+  - Why: Uncomfortable Operator use loses rounds and the coach is biased towards rifles.
+  - VOD check: Check the Operator results.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=735s)
+- **D1897** [Agent usage] Choose agents that have map control utility such as flashes (Phoenix, Arena, Raze or Skye or KAY/O) so you have control over the game.
+  - When: Player picking a main role to climb to Radiant
+  - Why: Map control utility gives the player control over the round instead of depending on teammates.
+  - VOD check: None.
+  - Exception: Personal choice of the coach; not a rule for everyone.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0PThH7Egols&t=121s)
+- **D1984** [Agent usage] Focus more on getting utility from your Brimstone and play with your Raze more; offense on Reyna is tough but defense is strong.
+  - When: Reyna offense is struggling
+  - Why: Reyna without teammate utility struggles on offense.
+  - VOD check: Check how often Reyna uses teammate utility to enter.
+  - said by dopai (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=Z0sMZ6KTAJc&t=506s)
+- **W1551** [Agent usage] Throw the satchel right after pressing the ultimate key; the satchel comes out within the animation cancel window.
+  - When: Using Raze's ultimate and wanting to cancel its animation quickly
+  - Why: Pressing the ultimate first and satchel right after cancels the slow equip animation.
+  - VOD check: Raze ultimate animation that takes too long to cancel before the satchel is used.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DnQF2q4NRIQ&t=576s)
+- **W1592** [Agent usage] Get repetitions on aggressive satchel plays and trust that they are the right play; dying while satcheling badly does not mean the play was wrong.
+  - When: Playing Raze and making aggressive satchel plays
+  - Why: Being bad at satcheling is the first step in being good at it, and the play is still correct.
+  - VOD check: Raze player passing on a satchel entry because they fear dying.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=YVVpR7kwwuU&t=448s)
+- **W1593** [Agent usage] Keep your satchels and use one as a get-out-of-jail card after a kill to dodge the refrag or crossfire instead of burning them early.
+  - When: Playing Raze after taking a kill on an attack
+  - Why: The satchel lets you navigate around and play with an off-angle advantage, similar to a Jet dash.
+  - VOD check: Raze with no satchel left after a kill and getting traded.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=YVVpR7kwwuU&t=673s)
+  - ⚠ Coaches disagree: keep satchel to escape after a kill versus satchel forward after a kill to take space
+- **W1598** [Agent usage] Throw the satchel onto the off angle (for example by default or long) to remove the enemy's off-angle advantage, then peek.
+  - When: Raze on defense wanting to stop an enemy using an off angle
+  - Why: Hitting the spot with a satchel pretends or deletes the off-angle advantage so they cannot hold you from there.
+  - VOD check: Raze peeks into an off angle without any utility and dies.
+  - Exception: It costs money and utility so use it where the fight matters.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=YVVpR7kwwuU&t=1952s)
+- **W1973** [Agent usage] Throw a quick satchel to get away or reposition immediately; if you have to fight, be mobile by crouching up and down to dodge their crosshair instead of planting your feet and crouch spraying.
+  - When: Raze is surprised by an enemy at very close range
+  - Why: A planted crouching spray turns your head into a completely stationary target; satchel is very fast and gets you out of danger.
+  - VOD check: Look for Raze players standing still and spraying at close range instead of using satchel or moving to dodge.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=538s)
+- **W1975** [Agent usage] Let Raze go first; Raze will at the very least get traded because of how long it takes to kill a mobile Raze, and often gets a kill.
+  - When: Attacking a site with a Raze on your team
+  - Why: Raze is mobile, so enemies take a long time to kill her, and that gives your team time to trade and take the site.
+  - VOD check: Check whether the Raze is entering first with teammates trading right behind, and look for slow teams where only one player is left.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=740s)
+- **W1984** [Agent usage] Satchel first before ulting and make the ultimate land on the ground near the enemies, not high in the air, so the explosion radius is centered on the horizontal plane where the enemies move.
+  - When: Using the Raze ultimate
+  - Why: The sphere radius is the same, but a rocket hitting up high loses horizontal reach because of the hypotenuse, and Valorant is a horizontal game, so the same circle centered at their feet kills many more players.
+  - VOD check: Look at where the Raze ultimate impacts relative to the enemies: the ground near their feet versus up in the air.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=1805s)
+- **W2057** [Agent usage] Do not take space aggressively with the utility; let enemies come into the site first, get the first kill off the passive hold, and only then use the utility to play the trap more
+  - When: Defending or attacking a site you have not yet played this half, holding a trap utility such as Raze-style satchel or rocket
+  - Why: The enemy has not seen your site yet so you do not need to be active; patience gets the kill and keeps the utility for later in the round
+  - VOD check: Look for a player who spends rocket or trap utility to push space early in a round when the site had not yet been contested and then loses the fight to an enemy flash
+  - Exception: Aggressive space-taking is acceptable when it is paired with a team push that cannot be stopped; here it only failed because a flash landed.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jm4eJRSKKpE&t=5s)
+- **W2234** [Agent usage] Try to be the guy who trades a fight so you get a guaranteed orb off the kill, and be careful about dying; avoid pushing a Raze with no support
+  - When: You are Phoenix and about to take a risky fight with Raze or another enemy while one point is needed for ultimate
+  - Why: A death can give an orb next round, but a risky push can leave you with no ultimate; you play a mini game with orbs all game
+  - VOD check: Check whether the Phoenix takes a risky fight alone for no orb
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=209s)
+- **W2267** [Agent usage] Focus on solid fundamentals (aim, positioning, trading, awareness) rather than relying on the agent kit, because an easy agent only rewards you for being good at the game itself
+  - When: Playing an easy agent like Sage or Raze at a rank where fundamentals decide rounds
+  - Why: Sage gives little preparation advantage (walls and lineups are already known to everybody), so winning or losing boils down to basics
+  - VOD check: Look at how many of the deaths come from basic mistakes (bad peeks, no trade, no awareness) instead of kit failures
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=248s)
+- **W2560** [Agent usage] Throw a satchel on the ground in front of you, wait until they peek and then pop it to launch them into the air so they lose gun accuracy; place it where they are not looking so they do not see it, and throw a second one.
+  - When: Playing Raze when you hear enemies coming at your position
+  - Why: The satchel disincentivizes a fast peek, and the enemy often has never seen this tech before; launching them makes them lose accuracy so you take a free kill.
+  - VOD check: Look for Raze players satchel-peeking away instead of using it to launch the enemy, and for satchels placed in plain view.
+  - Exception: A satchel can be shot by the enemy, so it works best when they are not that good; against good players they can break it.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=26z6PL2ZZZk&t=573s)
+- **W2755** [Agent usage] Give orb priority to ultimates that are easiest to get value from, for example Phoenix and Raze first, then Sage and Omen, because an ultimate's value depends on how easy it is to use
+  - When: Choosing whose ultimate orb to prioritize on the team
+  - Why: Phoenix ultimate is one of the easiest ultimates to use, Sage ultimate needs a dead teammate in a safe spot, and Omen ultimate has few situations where it is useful
+  - VOD check: Team gives the ultimate orb to an agent whose ultimate is hard to use while the easier one waits
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=p83w9CVhCUU&t=578s)
+- **W3253** [Agent usage] Use movement as the entry: Satchel out and jump while fighting so the enemy has a harder target, instead of standing still after the first nade
+  - When: Raze or other entry duelist takes the first fight of a round with a Satchel or boombot available
+  - Why: He says the main reason the player is stuck in Gold is movement, and entry duelist is the most mechanically demanding role, so a double Satchel buy should mean actual Satchel entries
+  - VOD check: Look for fights where a Raze with Satchels never moves through the air and fights from a standstill
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=ENAa0Cm6c30&t=261s)
+- **W3256** [Agent usage] Start by throwing the nade from the corner nearest the barrier, and throw the Satchel before the barrier drops so you can nade and then Satchel out for a faster entry; do not hand that corner to the slower teammate
+  - When: Raze at round start on an attacker side where the player is pushing up with a barrier in front
+  - Why: The player who pushes up should take the corner on the barrier so they can fight up faster than the enemy and not start too far back
+  - VOD check: Look at where the Raze stands at the barrier and whether the Satchel was already thrown before the barrier dropped
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=ENAa0Cm6c30&t=478s)
+- **W707** [Agent usage] Throw the grenade, come up into logs, dodge the Omen flash, then use the satchel to come up logs behind Jet instead of fighting from a normal peek.
+  - When: Raze attacking against Jet and Omen smokes, with the grenade thrown early at the Jet dash.
+  - Why: Jet dashes out and usually clears the other side first, so the Raze already behind her gets a strong flank where she is not looking; he found this more reliable after dying to the other route.
+  - VOD check: Look for Raze routes that dodge the flash and use the satchel to flank, compared to routes that peek in and die.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=49s)
+- **W710** [Agent usage] Keep moving along a path away from the angle while the boombot clears, with your gun out, and do not turn back toward the angle with the boombot still out and no gun in your hands.
+  - When: Raze using boombot to unpeek or clear a corner on a Haven site approach.
+  - Why: If your vector brings you toward the angle without your gun ready, you make contact with the enemy before you can fire.
+  - VOD check: Look for Raze deaths where the player was holding the boombot, not a gun, as the enemy came into view.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=258s)
+- **W712** [Agent usage] Put the gun back out and follow the dog as closely as possible instead of using the boombot, and take the kill while enemies shoot at the dog.
+  - When: Raze has a teammate Skye dog or another entry tool out and boombot is available.
+  - Why: Enemies aim at the ground at the dog, so it is a free kill; players in Diamond are not used to being followed that closely, and being far behind the dog is when you get peeked while moving forward.
+  - VOD check: Look at the distance between Raze and the dog and whether Raze follows it on entry.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=387s)
+- **W714** [Agent usage] Do not use the double satchel rocket animation cancel montage play on site; come up with one satchel and then a second to split the enemies. Keep double satchel plays for eco or pistol rounds, such as taking B site fast or a play into A short.
+  - When: Raze attacking and deciding how to use double satchels.
+  - Why: The double satchel and rocket combination is bad in normal rounds, mostly for style, but some double satchels are effective on eco.
+  - VOD check: Look at when double satchel plays are used and whether on full buy rounds.
+  - Exception: Double satchel plays are fine on eco rounds or pistol rounds.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=556s)
+- **W717** [Agent usage] Time executes with your teammates' utility, such as Omen flash timing and entry on C or A up short with Jet, and not only on your own satchel plays.
+  - When: Raze attacking on Haven rounds that need to go onto a site.
+  - Why: The player never fulfilled the biggest part of their role; satchels are used pre-round for cheese plays while site executes have bad timing.
+  - VOD check: Look at how often Raze enters the site with teammate flashes and utility on attack.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=801s)
+- **W718** [Agent usage] Use satchel mobility to draw the enemy crosshair, timed with a teammate flash, so a teammate gets an easier trade; use it on attack in some capacity in most rounds.
+  - When: Raze attacking against a site.
+  - Why: Mobility on site is very powerful and this dive duelist role is what makes Raze strong; routing can vary by short or main.
+  - VOD check: Look for satchel plays that draw crosshairs and combine with teammates.
+  - Exception: He does not need it every round.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=838s)
+- **W720** [Agent usage] Show up to the site that is being hit and fight the attackers; act like a middle blocker who appears where the action is.
+  - When: Playing Raze (a duelist) on defense and spending time on support.
+  - Why: Raze is explosive and fast; being too slow and far from the action means the role is not played correctly.
+  - VOD check: Look at where Raze is when contact is made on the site.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=1241s)
+
+## Agents
+
+- **W2472** [Agents] Aim to have a smoke agent (Omen, Astra, Clove or Brimstone), Skye and Raze on the team.
+  - When: Agent select in solo queue on Split
+  - Why: Without Skye or Raze the map gets much harder: Skye gives info and flashes, Raze breaks utility and flushes the many tucked angles.
+  - VOD check: Check team comp: is there a smoke agent plus Skye plus Raze, and are the missing roles felt in rounds lost to tucked angles or unbroken utility.
+  - Exception: He says a Clove or Brimstone is still viable as the smoke agent; the map is playable in ranked if you have these three roles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=155s)
+- **W2475** [Agents] Prefer Raze as the duelist: use her grenade to break trips and flush tucked angles,.
+  - When: Picking a duelist on Split
+  - Why: Split has many tucked angles that need flushing, and Raze grenade breaks trips, and he says her nade gives strong stall power on defense.
+  - VOD check: Check whether a Raze is on the team and whether tucked angles and trips are being cleared with her utility.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=558s)
+
+## Aim training
+
+- **C3527** [Aim training] Do not use too low a sensitivity; coach moved from 0.46 to 0.628 at 400 DPI because low sensitivity makes ability peeks, fast turns and flicks too slow
+  - When: Choosing sensitivity if you play movement agents like Raze or Jett and use fast peeks
+  - Why: A higher sensitivity gives fluency with satchel entries and faster target switching and flicks; lower sensitivity helps spray control but spraying is rare in Valorant
+  - VOD check: Check whether the player cannot turn or flick fast enough to catch enemies in close fights or after an ability peek
+  - Exception: Coach says it is personal preference and depends on grip, posture, equipment and past FPS experience; he aims with his whole arm
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XmOpGORtJKQ&t=205s)
+  - ⚠ Coaches disagree: D1067 and D0771 say lower sensitivity (cap about 40 cm per 360), C3527 says do not go too low for movement agents and fast peeks, C3596 chooses by playstyle
+
+## Attack
+
+- **W2502** [Attack] Have the Raze (or utility player) break the Cypher trips on A before the team commits in.
+  - When: Attacking A site into a Cypher with tripwires
+  - Why: Unbroken trips give the defenders free info or damage on the entry.
+  - VOD check: Check whether trips on A are broken by Raze nade before the group enters.
+  - said by charlatan, dopai, woohoojin (agreement 3); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1qVYWqgzWjc&t=1075s)
+- **C1200** [Attack] Buy classic, two satchels and a light shield. Drop the grenade to deny peeks from lamps, and use satchels above the truck directly into lamps to backstab enemies and clear the area. Practice in a custom server.
+  - When: First round on Bind attack, pushing A as Raze.
+  - Why: Clears the area for the team.
+  - VOD check: Check that the execute is timed.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=1133s)
+- **C2863** [Attack] Do not play A short as Jett. Let teammates with flashes or Raze and Sova utility clear it. Buy a light shield, a Classic and the updraft.
+  - When: Playing Jett on Haven attack, first round, while teammates clear A short
+  - Why: Every corner in A short is a pure 50/50 gunfight, with Bucky, Judge or Operator possible, and Jett's utility cannot safely clear that many angles.
+  - VOD check: Check whether Jett enters A short in round one or goes to A long.
+  - Look for on screen: At round start as Jett, check whether she leaves through the A Lobby toward A Long or walks into A Short; the rule wants her away from A Short in round one
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=157s)
+- **C3141** [Attack] Boost with the Raze C4 satchel or Jett updraft on top of the wall and peek the enemies from above after clearing one area first; never place the C4 in the wall so it does not get damaged
+  - When: Taking B with Sage, Jett and Raze while the enemy Sage uses a wall
+  - Why: It is one of the most surprising peeks because the enemy does not expect you from the top of the wall
+  - VOD check: Look at the boost positions
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=632s)
+- **C3143** [Attack] Boost up with Raze or another movement ability and peek the Operator from that high position to surprise the enemy in screens or elbow
+  - When: Enemy has an Operator on Split and you have a smoke
+  - Why: It is one of the best ways to engage an Operator holder
+  - VOD check: Look at Operator duels
+  - Look for on screen: Look for Raze movement ability used from A Main to get up high on the ledge to peek.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=829s)
+- **C3189** [Attack] Dash to the side rather than into the middle of the site so you only worry about one side, as players rarely play the left side in full buys, and let your Raze clear the other side
+  - When: Dashing into a site with Jett while a teammate pushes the other side
+  - Why: Dashing into the middle exposes you to multiple angles
+  - VOD check: Check the dash direction
+  - Look for on screen: Look for the Jett dash direction on B site entry: toward one side wall rather than the middle, with a teammate (Raze) clearing the other side; note the dash arc relative to the B marker on the wall.
+  - said by charlatan (agreement 1); coached rank: Immortal 3; [source](https://www.youtube.com/watch?v=hBRre1WR73s&t=1076s)
+- **D0857** [Attack] Throw a satchel onto the little box and hold the swing so the satchel timing shows you if anyone crosses, then take the orb
+  - When: Taking B control on Sunset attack as a Raze
+  - Why: The satchel timing lets you see whether anyone is on the left side, so there is no surprise from that direction
+  - VOD check: Check whether the player takes B control with a safe timed swing rather than a blind peek
+  - Look for on screen: Look for a satchel thrown on the little box before the swing, with a timed peek; flag a blind swing into B.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=195s)
+- **D0872** [Attack] Buy a shorty or Bucky in force rounds, throw the grenade early on the C entrance to close the gap, then satchel in. Save the grenade for the backside corner when you have a rifle
+  - When: Attacking Lotus as a Raze going C
+  - Why: The right side of the back pillar corner grenade is forgiving and lands back pillar which is strong in the execute
+  - VOD check: Check whether the Raze clears C entrance early and keeps the grenade for the backside during the execute
+  - Exception: On the forced Bucky rounds the player died pushing the smoke, so Dopai says it should have been a round win with better play.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=715s)
+- **D0969** [Attack] Do not only go A short, and add variety such as hookah, B long and showers
+  - When: Playing Bind attack with Raze for several rounds in a row
+  - Why: The player died at short four times and the lack of variety is predictable
+  - VOD check: Count the repeated attack choices in the VOD
+  - Exception: A short is a good spot for kills for Jett and for Raze with the grenade plus double satchel if teammates are going showers.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=600s)
+- **D0970** [Attack] Choose based on your teammates: if your Cipher goes showers and a teammate goes short then you split yourself and go showers. On Bind the Raze typically goes hookah in the old meta, and in the new meta hookah is hard and everyone goes long
+  - When: Deciding which player goes where on Bind attack
+  - Why: Know where Raze good spots are on the map, which depends on what teammates are doing
+  - VOD check: Check that the player positions around the team plan
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=640s)
+- **D1015** [Attack] Call out the plan before the round to cancel if the enemy uses certain utility: Dopai watches the enemy comp and if they use Omen or Skye flash A or the Raze A, they knife out and go C, and if they do not use that utility then fight A and take A
+  - When: Attacking Lotus when you expect the enemy to contest A main (with Raze, Jett and Skye on the enemy team)
+  - Why: Utility use is the indicator for which site they are contesting, and fighting into their utility plays into the enemy's hands. Calling the cancel gives an actionable step
+  - VOD check: Check whether the team has a pre-round plan to cancel or switch if the enemy uses utility on A
+  - Exception: Dopai notes it may not be up to you to call, but such a normal Lotus play should be called.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YnePM6xAmuo&t=25s)
+- **D1560** [Attack] Use the boom bot from the start toward A main or take A main with an instant satchel up and land in cover and peek; the satchel peek can be silent if you sprint then jump. Be careful of an Operator posted at that spot who will move to hold the new angle once you satchel
+  - When: Attacking Ascent as Raze and wanting control of A main
+  - Why: Getting A main control early is important on Ascent
+  - VOD check: Check whether the player takes A main control early and whether a posted Operator punishes the satchel
+  - Look for on screen: Check the Boom Bot is sent toward A main from the start, or Raze takes A main with an instant satchel, and whether an Operator is posted there.
+  - Exception: Ghost can be used for the pistol, but frenzy is better.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=506s)
+- **D1561** [Attack] Use a grenade run-through to take A main; securing A main control is how important it is on Ascent. If you struggle, commit your grenade to it
+  - When: Ascent attack where Jing-style Raze or Fade nade control of A main is possible
+  - Why: A main control lets the team execute A with space
+  - VOD check: Check whether the team has A main control before executing
+  - Look for on screen: On the run toward A main, check that Raze has the grenade equipped (not the knife or gun) and throws it ahead of the team before anyone enters A main; check team minimap dots stay behind her until the grenade lands.
+  - Exception: The boom bot was nerfed, so the old lineup no longer works.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=585s)
+- **D1562** [Attack] Jump peek first to see where defenders are, throw grenade toward dice or hell or the gen area, and go out after throwing; rarely double satchel into the site. Hold after the grenade and go in with the drone and the team
+  - When: Executing A site on Ascent as Raze after A main control
+  - Why: Jump peeking tells you where to throw, and running in with the team is more consistent than double satchels
+  - VOD check: Check peeks and utility order on the A execute
+  - Look for on screen: At the A Main callout look for the sequence: jump peek first, then grenade toward dice or hell or gen, then she holds; flag a double satchel into site or a grenade thrown after she has already entered.
+  - Exception: Double satchels can be learned if you want but you can still reach Radiant without them.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=706s)
+- **D1568** [Attack] Boom bot at the entry for B main, then clear the right side; after clearing the corner grenade market, spawn or stairs then go out with the gun or satchel and play close; I do not rely on double satchels because they are inconsistent
+  - When: Executing B site on Ascent as Raze
+  - Why: Consistent simple plays beat inconsistent fancy ones
+  - VOD check: Check B execute
+  - Look for on screen: On the B execute check order: boom bot enters B main first, corner cleared, then grenade market/spawn/stairs, then she goes out with gun or satchel; she stays close and does not double satchel.
+  - Exception: Double satchels into market exist but are not used.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=1307s)
+- **D1570** [Attack] Play tiles; use the grenade to get the tiles guy or jump cat and use boom bot on the steps to peek market; clear spawn carefully; rarely use utility to clear cat and rather take the duel
+  - When: Raze attacking mid on Ascent
+  - Why: Careful on the deep angle; teammates' utility helps
+  - VOD check: Check mid control
+  - Look for on screen: Look for the grenade being thrown on the tiles player or a Boom Bot sent up the steps before peeking market.
+  - Exception: Only use grenade if you want to.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=1545s)
+- **D1669** [Attack] Double satchel into Heaven more and buy the Shorty on Raze to take the fight; Jing does it often
+  - When: Raze on Split attack deciding how to enter Heaven
+  - Why: Jing's play shows the strong use of the double satchel and shorty
+  - VOD check: Check Raze's economy and entries into Heaven
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=opqP4DwAn_g&t=557s)
+- **D1811** [Attack] Take space on the site, use the grenade and boombot to fight before falling back, and do not fall back until your utility is used; play like a duelist and get in there.
+  - When: Raze takes B and fails to take space, then falls back before using her utility
+  - Why: Wasting the grenade or boombot and running away gives no benefit and loses the round.
+  - VOD check: Check whether grenade and boombot are used before the Raze falls back.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=125s)
+- **D1812** [Attack] Never start lower; go top pipes, which gives a bigger vantage point, and with Raze you can use the grenade to kill an enemy; lower is not bad sometimes.
+  - When: Choosing the route as a duelist (especially Raze) when starting on attack
+  - Why: There is no reason to go lower and die to an early peek; the only exception is a Viper who walls lower.
+  - VOD check: Check which route the player takes at the round start.
+  - Look for on screen: Check which lane the duelist takes at round start: the top pipes route (high ground, higher on the minimap) versus the lower route; the drawn red line on the board is the path the coach prefers, with the Raze grenade used from that vantage.
+  - Exception: With Viper, walling lower and crossing through the wall is a reason to go lower; going bottom can be good sometimes.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=210s)
+- **D1821** [Attack] Throw the grenade shallower so it lands in front of the default instead of deep gen, then Satchel toward the other side and go around; it is more consistent and you do not overexpose.
+  - When: Taking the right side after getting out of Rafters with Raze
+  - Why: The shallow grenade lands in the default position and is more reliable.
+  - VOD check: Check where the grenade lands relative to default.
+  - Look for on screen: Check where the Raze grenade lands after leaving Rafters: it should drop shallow in front of the default plant spot, not deep generator, then Satchel to the other side; look for the grenade impact relative to the default box and the Satchel direction.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=810s)
+- **W1591** [Attack] Use only one ability before you enter, such as the nade or the boombot right at the start of the round, then satchel out; do not use the boombot and the nade and then satchel.
+  - When: Playing Raze on a fast Haven attack
+  - Why: Using several abilities before the satchel makes the entry too slow.
+  - VOD check: Raze uses boombot, nade, and then satchel, arriving late at the contact.
+  - Exception: In a slower default round it is fine to use more utility.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=YVVpR7kwwuU&t=361s)
+- **W1968** [Attack] Use a simple flowchart: if the enemy has neither Raze nor Killjoy start slow with a smoke and end B; if they lack Raze end A; if they lack Killjoy end C; if they have both end B.
+  - When: Attack pistol round on Lotus when you have no read on the opponents
+  - Why: Pick the site where their key utility is missing, so you hit where their defense is weakest.
+  - VOD check: Check at pistol round whether the attacking team chooses a site based on the enemy agent composition.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=202s)
+- **W2406** [Attack] Be aware that people take mid control on Haven quickly, for example an aggressive Raze who starts Garage or B and pushes out mid after hearing noise at A
+  - When: The team fakes A and walks down C, and mid is open
+  - Why: If the enemy hears the noise at A they are likely to push out mid and catch the team from behind
+  - VOD check: Look at whether the team checks mid or leaves it open while making noise on the other site
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=137s)
+
+## Attack execution
+
+- **C0247** [Attack execution] Teleport toward the rubble to unlock two additional angles for your team and fight with your most aggressive teammates (with Raze or Jet in the comp); use a close Paranoia to blind enemy Veil or Jet and take the refrag
+  - When: Enemies fight for aim in area control on Lotus
+  - Why: Gives two extra angles and supports the aggressive teammates
+  - VOD check: Check teleport placement
+  - Look for on screen: Look for the Omen teleport landing near the rubble with aggressive teammates (Raze or Jett) swinging with him
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=1194s)
+- **C1796** [Attack execution] Use Shrouded Step instead of crossing a choke with the smoke by your feet; then teleport to support the Raze in a safe location, not on top but near the screens
+  - When: Teammates already executing a site and you hold information that nobody is on the elbow or a specific box
+  - Why: Crossing the choke risks spam through the smoke and Cypher trips or Neon molotov damage; the Shrouded Step is a safe relocation
+  - VOD check: Check the Omen's relocation method
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1034s)
+- **C1847** [Attack execution] Do a five-man push onto A, buy classic, light shield and two satchels; use the nade on the back site and the double satchel under the tower to create space and pressure; path through A long the same way as with every agent
+  - When: First round on attack on Haven as Raze when the enemies have two Sentinels
+  - Why: Two Sentinels make other sites harder; the nade and double satchel create space
+  - VOD check: Check first-round buy and A site utility
+  - Look for on screen: Look at a Haven first attack round with five on A: nade thrown onto the back site, double satchel under the tower area (Towers), and entry through A Long as with other agents.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=970s)
+- **C1888** [Attack execution] Check whether the enemy has Sage; if not you can abuse mid; otherwise usually push five-man A tower
+  - When: Attacking Split in round one with Raze
+  - Why: Without Sage the mid is open
+  - VOD check: Check round-one site choice and enemy composition
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=196s)
+- **C1898** [Attack execution] Boom Bot for waterfall drop, grenade behind the pillar on the site, then one satchel to take space in front of the double boxes and fight together, or two satchels to immediately contest enemies at the back site; double satchel mostly when playing with a close-range weapon
+  - When: Raze default execute on Lotus A site
+  - Why: These pieces of utility clear the site and create space
+  - VOD check: Check the sequence of utility on Lotus A
+  - Look for on screen: Look for Raze utility order on A: boombot for waterfall drop, grenade behind the pillar, then one or two satchels from this wall side toward the double boxes or the back site
+  - Exception: The map was reworked, so this may not apply exactly; patch/meta dependent (2023)
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=810s)
+- **C2910** [Attack execution] Place one smoke more aggressively but smartly, so you, Jett and Raze can enter the site with dash or satchel without repercussions. Flash the area for allies, then either check behind or push enemies from the smoke while watching the dangerous angles and keeping good crosshair placement as you enter.
+  - When: Playing Omen on an A Site execute on Split
+  - Why: That aggressive smoke lets you take fights once you have the gun, and is better than the deeper smokes the coach compared it to.
+  - VOD check: Check where the Omen smokes land and whether the team enters through them.
+  - Exception: Patch/meta dependent (video date). Omen executes are a bit slower than Jett's.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=707s)
+- **C3458** [Attack execution] Buy a Ghost and use Blast Pack or Updraft to take C long, using the movement to help clear the corners and join teammates in site
+  - When: First pistol round attacking with Raze or Jett on Haven
+  - Why: Coach trusts his aim for one taps and uses the movement ability to get into the site faster
+  - VOD check: Check the buy and whether the player uses the ability to move into the site rather than walking
+  - Exception: Coach says fights like this are about 50/50 so only do it if confident in aim
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=1669s)
+- **C3472** [Attack execution] Land on the bricks (an elevated spot) so your aim resets faster, then kill the enemy holding that angle
+  - When: Peeking with Raze satchel over bricks on Bind
+  - Why: Landing higher resets aim faster than landing low
+  - VOD check: Check where the player lands after a satchel jump
+  - Look for on screen: Look at where the Raze lands after the satchel jump: on top of the crates or bricks near B Lobby, an elevated spot, then check whether the player shoots the holder of that angle right after landing.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3026s)
+- **C3473** [Attack execution] Throw the Boom Bot at the stone so it bounces into the long area, check what it reveals, and then clear the rest of the angles; drop a grenade for the window angle as teammates come from window
+  - When: Taking B long on Bind with Raze
+  - Why: The bot bounces straight into the area you need to clear and spots enemies
+  - VOD check: Look for the Boom Bot's route and whether the player uses it before pushing
+  - Look for on screen: Look for the Boom Bot thrown at the stone so it bounces into long, then the player checking what it reveals before clearing angles; check a grenade is also thrown toward the window angle as teammates come from window
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3063s)
+- **C3476** [Attack execution] Send a Boom Bot and use satchel utility to clear close quarters, with a Classic and armor and use Raze's abilities to clear tight spots
+  - When: First round attacking on Split with Raze
+  - Why: Coach uses the abilities to fight in close quarters with a pistol
+  - VOD check: Check the buy and whether utility clears the tight corners before the entry
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3217s)
+- **C3477** [Attack execution] Push the site with the team while you satchel up to the rafters and surprise enemies from above
+  - When: Attacking A site on Split with Raze and two teammates
+  - Why: Enemies are looking at the main entrances so they are surprised from the rafters
+  - VOD check: Look for whether the player coordinates the rafter jump with the team entering
+  - Look for on screen: Look for a satchel jump up to the overhead rafter structure timed with teammates entering A site, and the Raze landing above to fire down; check the jump is not made before the team commits
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3217s)
+- **C3506** [Attack execution] Attack with two players from the sewers and one from the B link side who breaks the wall; use the penetrable box as cover, then all three spam the wall and drop Raze or Brimstone utility to clear it
+  - When: Contesting Split mid from the sewers and B link
+  - Why: Two from the sewers can trade each other against Raze or Brimstone setups and the third breaks the wall and covers them
+  - VOD check: Check the entry positions into mid and the trade distance between players
+  - Look for on screen: Look for attackers entering Mid Bottom next to the wooden crate stack and using it as cover while shooting at the wall ahead; check spacing between the three players.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=faGL3vgG1OU&t=473s)
+- **D0291** [Attack execution] Jump through the grenade before the barrier drops for max timing, land at rafters with a nade and double satchel. The nade pushes the rafters player into heaven where he cannot fight, or into the open for your rocket.
+  - When: Attacking Split with Raze and Jett
+  - Why: The combination of nade, satchels and timing makes the rafters defender lose the fight.
+  - VOD check: Check the nade, jump and satchel timing and whether the rafters player is pushed.
+  - Look for on screen: Check at round start that the Raze throws the grenade at rafters while jumping through it before the barrier drops and follows with two satchels.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=3227s)
+- **D0599** [Attack execution] Use one flash to take space and one flash for the execute, instead of flashing twice without a reason; double flash is fine against many holders
+  - When: Duelist with two flashes (for example Raze or Neon style duelist kit) entering a site
+  - Why: Spacing out flashes keeps implementation clean and gives you utility for the real execute
+  - VOD check: Check if both flashes are thrown together at the start of the hit
+  - Exception: Double flashing is fine when several enemies are holding you
+  - said by dopai (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=rumC0AEQ67k&t=735s)
+- **D0858** [Attack execution] Throw the grenade on the left side instead of the right, so your crosshair can stay on the right, then boom bot towards pillar, satchel into the corner, and watch the market smoke so nobody runs out
+  - When: Executing B on Sunset with a Raze
+  - Why: The right-side grenade is more common because it breaks more trips, but the left-side grenade lets you keep your crosshair on the right and not move it
+  - VOD check: Check for crosshair discipline during the execute and whether utility is used so the crosshair does not have to move
+  - Look for on screen: Check the grenade goes left, the Boom Bot goes toward pillar, and the market smoke (dark purple dome) is watched so nobody runs out.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=215s)
+- **D1045** [Attack execution] Default generic strong: a 1-3-1 with the controller or Sentinel on one wing, three toward mid (initiator, duelist, flex such as Raze) and one on the other wing, to establish mid control and break Sentinel utility. Another default is the Sentinel holds mid, the rest take space, such as a 2-2 with a Sova dart long and join short
+  - When: Calling a default on attack
+  - Why: The goal is to find out what is happening and what the defense setup is by burning utility, getting some kills and map control
+  - VOD check: Check what the default is trying to learn and whether it is executed
+  - Exception: The 1-3-1 is described for Haven as the example map.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=345s)
+- **D1098** [Attack execution] Entry behind the nade and take the space, rather than sitting on an angle; if enemies run out to spawn, kill them as they flee and then take site.
+  - When: Raze after throwing a nade on an execute while no spawn smoke is available
+  - Why: Your job is to take map control and space, and if you sit the nade dissipates and enemies simply leave.
+  - VOD check: Look for Raze that nades and then holds while the nade expires.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=1082s)
+- **D1100** [Attack execution] Use a single Satchel on a standard execute with smoke and long teammates to keep the cubby from swinging wide; use a double Satchel when there is no spawn smoke to take more space.
+  - When: B execute on Bind via Hookah as Raze, choosing between a single Satchel and a double Satchel
+  - Why: Single is safer on a standard execute since long teammates stop the wide swing; double takes more space but dies if someone is in tube or cubby.
+  - VOD check: Check the executes: whether the Satchel choice matches whether smokes are present and whether the long pressure exists.
+  - Look for on screen: Look for the Raze satchel landing in B from the Hookah window area, whether a spawn smoke was used, and whether it is a single or double satchel
+  - Exception: Many variants, whichever feels comfortable.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=1204s)
+- **D1227** [Attack execution] Double Satchel from the B main entrance to the right, as in this pro's B game; it differs from the common route where most players go the other way.
+  - When: Raze on a B execute on Split
+  - Why: The coach says the pro's route differs from most players including himself and he wants to try it.
+  - VOD check: Check the Satchel route on B executes.
+  - Look for on screen: Look for a Raze flying through the garage area with a Satchel near the B main entrance and check which direction the double Satchel goes (to the right of the entrance)
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8gxaSB846CM&t=227s)
+- **D1229** [Attack execution] Use double Satchel from the box up the ramp so that you are close to break the trip.
+  - When: Raze entry up the A ramp with trips (Cypher) on the enemy side
+  - Why: The pro always has a close nade and breaks the tripwires up close; both guns are weak at long range.
+  - VOD check: Check whether Raze breaks trips with a nade near and ramp entry.
+  - Look for on screen: Use as a diagram of the pro's Split plan: look in footage for the Raze starting on A ramp, jump peeking, then rotating to mid ropes when nothing is seen; the map board shows the intended icon positions
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8gxaSB846CM&t=394s)
+- **D1230** [Attack execution] Throw the boombot, ask for the Skye flash and double Satchel in with the flash on the site.
+  - When: Raze entering A site with a Skye teammate whose flash is available
+  - Why: The flash covers the Satchel entry so it works cleanly.
+  - VOD check: Check whether the Raze calls for a flash before the Satchel entry.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8gxaSB846CM&t=489s)
+- **D1240** [Attack execution] Use a single satchel to land on site only when teammates hold or take A long with you, so your back is covered. If you do not have long control, use a double satchel so you reach the back of the site and avoid dying to the angle behind you.
+  - When: Raze is attacking A site on Bind and has to choose between a single and a double satchel to enter the site.
+  - Why: With long control a single satchel can land you in a position where you fight the site without watching your back. Without it the enemy on the long side kills you.
+  - VOD check: Check whether teammates have long control when the Raze satchels in, and whether the satchel count matches that.
+  - Look for on screen: Look at Raze satchel entries into Bind A: check whether the player lands in front of long control with a single satchel or goes deeper with a double satchel, and from which angle the death happens.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7I36-PP54w&t=25s)
+- **D1297** [Attack execution] Use the double satchel pinch on retakes and executes to enter from an unexpected angle, and switch your sliding position often.
+  - When: Raze retakes or enters a site with double satchels.
+  - Why: A double satchel lets you reach a spot that enemies do not expect and that single-satchel players cannot reach.
+  - VOD check: Check whether the player uses a double satchel to reach an off-angle on retake.
+  - Look for on screen: Check during retakes whether the Raze uses a Blast Pack/double satchel entry into an off-angle near the wall corner while the defuse is active.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-PMsUtM21m8&t=132s)
+- **D1299** [Attack execution] Use the boom bot and grenade on executes; do not run into the site with an unused kit. Use the grenade to clear space and satchel in to kill the enemy as he runs away.
+  - When: Raze attacks a site with full kit available and runs in without using it.
+  - Why: Unused utility is wasted and Raze becomes an extension of the Breach that Jett does better.
+  - VOD check: Check whether the Raze has unused utility when she enters or dies.
+  - said by dopai (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=fOAvugcZrLY&t=0s)
+- **D1302** [Attack execution] Use the boom bot to scale with the team into the first peek and throw the grenade at Tower to clear space, so teammates are not left waiting.
+  - When: Raze with a team entering Tower area on Fracture.
+  - Why: The boom bot and grenade make the space easier to take; the team was not scaling.
+  - VOD check: Check whether the team scales with the Raze's utility.
+  - Look for on screen: Look for the Raze sending the boom bot first into the tower-side entry while teammates are close behind, and the grenade thrown before the team peeks; check the team is not waiting out of line of sight
+  - said by dopai (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=fOAvugcZrLY&t=330s)
+- **D1431** [Attack execution] Double satchel Rubble and fight Rubble, or satchel to the top level. A nade at the round start stops the enemy from pushing up too much. After Rubble control, break the door, boombot and take breakable, then go B from A side with a nade and Heaven.
+  - When: Attacking A on Lotus with Raze
+  - Why: Rubble control opens routes, and taking B from the A side is easy.
+  - VOD check: Check whether the Raze takes Rubble control before moving.
+  - Exception: Tree is hard to trade from with a good boombot.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_xvyKfVPiTU&t=244s)
+- **D1432** [Attack execution] Ego peek, then go around the left side and look for the angle, nade Bend or nade back right; combine a double satchel from top Mound with rocket. Be careful of the enemy on the right side, make space for the team and get your nade off.
+  - When: Attacking C on Lotus with Raze
+  - Why: Making space and getting the nade off sets up the site for teammates.
+  - VOD check: Check whether the player uses nades to clear Bend and makes space.
+  - Look for on screen: Look at Raze attack on Lotus C: grenade thrown to Bend or back right, and double satchel from top Mound combined with the rocket.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_xvyKfVPiTU&t=406s)
+- **D1487** [Attack execution] Use the double Satchel to short control because it is quick; if you miss, do it off a barrier. Do not Satchel into A site for an execute, it feels bad and does not work; use Satchel to take A short control quicker instead.
+  - When: Attacking A with Raze on Haven
+  - Why: The short Satchel is the faster way to take space; Satchel into the site is not good.
+  - VOD check: Check whether Raze tries to Satchel into the site.
+  - Exception: The slower option is to throw boombot and clear the side it bounces to.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=357s)
+- **D1813** [Attack execution] Be decisive: go B or fight the nearest enemy and take space; run up and plant, kill mid site, and do not waste time with the boombot out.
+  - When: Raze has the boombot out at the site and indecision
+  - Why: Hesitation with the boombot gives the enemy time and the boombot does nothing.
+  - VOD check: Check how long the player waits with the boombot out without acting.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=320s)
+- **D2011** [Attack execution] Split up to take your own fights and use your ultimate, for example a Raze ult kill at Sand to create space, rather than running it down together.
+  - When: Player is having a hot game and the team is stuck behind a hole on attack
+  - Why: The ult had not been used all half, and a Raze ult can open the area for teammates.
+  - VOD check: Check ult usage by round.
+  - Look for on screen: When the team is stalled behind a choke or smoke on Fracture, check whether the player uses their ultimate or splits to take an individual fight toward the open site area instead of stacking together
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=577s)
+
+## Awareness
+
+- **D1410** [Awareness] Do not watch the area your teammate just came from; clear the side that is still unknown, and with the spike down double push and clear with your Raze instead of playing split from your teammate.
+  - When: A teammate just came from a side and the player still watches that side for a flank
+  - Why: Looking at a side your teammate just cleared wastes attention, and splitting from your duo with spike down makes no sense.
+  - VOD check: Check where the player's crosshair points relative to where teammates just moved from, and whether duos stay together after the plant.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_KkClw25al0&t=686s)
+
+## Calling
+
+- **W290** [Calling] Assign Long control, send the scouting ability first, follow with Raze’s grenade and fight together before deciding whether to reset.
+  - When: Taking Hookah as a first step rather than committing to B
+  - Why: Taking Hookah forces a response without surrendering the option to change sites.
+  - VOD check: Check whether anyone outran the scout and whether the next call matched the information gained.
+  - Exception: If the defense gives up B entirely, take the space rather than resetting mechanically.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=A7cR05mf-7A&t=677s)
+
+## Clutch
+
+- **C0196** [Clutch] Isolate 1v1 duels before they connect: use a pillar, fight one first, or break the switch, rotate through spawn and plant the spike on the other site. Even if they connect, fight them one at a time up front. Be realistic about your chance
+  - When: You are in a clutch against two enemies (for example Jet and Raze) with low HP
+  - Why: Two enemies together beat you; low HP gives little margin
+  - VOD check: Check whether the player peeks into two enemies at once
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VZUogw_4XB8&t=81s)
+
+## Communication
+
+- **C1767** [Communication] Give your teammates the rotation call immediately, for example telling the team to rotate B when the enemy Raze with ultimate is on A
+  - When: In a clutch or retake when you know where the enemy player and ultimate are
+  - Why: Teammates cannot react without the call, and a rotation can save the round
+  - VOD check: Check whether callouts are made when info is gained
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1174s)
+- **D1576** [Communication] Tell teammates before you satchel in, for example say you are about to satchel and going in, so they can follow your entry; you can also throw the grenade first at the back side before satchelling
+  - When: Raze satchels into a site on attack
+  - Why: Teammates can trade or follow and the team enters together
+  - VOD check: Listen to comms before a satchel entry: did the player announce it
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0KdoNfglVgs&t=268s)
+- **W1555** [Communication] Call the retake with the team, ask them to wait for the dog, and satchel out with it to take space for the team.
+  - When: Retaking as Raze with a teammate using Gekko's dog
+  - Why: Coordinated calls with a teammate's utility take space safely and make the duelist's job effective.
+  - VOD check: Raze calls the retake and uses the dog with the team instead of going alone.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DnQF2q4NRIQ&t=928s)
+- **W1675** [Communication] Talk to each other to share utility status, such as asking whether you have Sky flash, smoke, and whether they have their Raze grenade, so the team works as one
+  - When: Team is trying to coordinate a hit or a defense at a high level
+  - Why: He said the difference between a radiant and a lower-rated team is not aim but strategy and teamwork through communication
+  - VOD check: Players call utility availability and ask each other before rounds instead of playing in silence
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=V7fmI8SBaRY&t=290s)
+- **W2322** [Communication] Call only the utility you will directly coordinate with (like a dog from Raze or a flash for a dash), name which duelist goes where, and let the teammate place smokes on their own
+  - When: Calling a team plan and telling each teammate where to place their utility or smokes
+  - Why: Telling teammates to smoke heaven and CT on pings makes them feel like chess pieces; call only things you play off
+  - VOD check: Listen to calls for micromanaged utility placements versus direct coordination
+  - Exception: He says calling a flash makes sense depending on when the duelist dashes.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=aNRmYdRI-_I&t=1335s)
+- **W2568** [Communication] Decide who goes first so you do not both prime dash and satchel at the same time and burn abilities with no result.
+  - When: Two movement duelists/agents (for example Jet and Raze) enter together
+  - Why: Both abilities got blocked by teammates and wasted when two players entered the same area together.
+  - VOD check: Look for simultaneous dash and satchel that bump into each other.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=X3zXQeRaQvI&t=1405s)
+- **W2668** [Communication] Tell the duelist about the dog before the round and agree on timing (for example pre-round call that the dog goes out for Raze to swing off), then play off it
+  - When: Initiator uses an ability such as a Prowler dog that can pair with a duelist's push
+  - Why: The duelist did not know about the dog, so it ended up behind the duelist and was wasted; initiators should coordinate utility with the team
+  - VOD check: Check whether the initiator's call before an ability throw matches what the duelist does in the round
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=ZmNZDxlqA4A&t=158s)
+
+## Crosshair placement
+
+- **C3618** [Crosshair placement] Pre-aim at head or neck level on the spot where you know the enemy is (from the mini-map) and use utility such as a Raze explosion as cover to spray through.
+  - When: Pre-aiming an enemy you know is behind a cover or explosion
+  - Why: The coach knows this is the height of the enemy head at that distance, and a lower neck-level placement lets you pull down to the head if they crouch or release a crouch.
+  - VOD check: Check where the crosshair sits at the moment an enemy is about to be shot and whether it moves to head height.
+  - Look for on screen: Check where the player keeps their crosshair height relative to cover or explosions when pre-aiming a known enemy behind utility.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=eHt7Uf1dRMg&t=474s)
+- **W3254** [Crosshair placement] Raise the crosshair to head height before you peek instead of leaving it low after throwing the nade
+  - When: Raze aims at the ground to throw a grenade and then peeks out for the gunfight
+  - Why: After aiming down to throw utility the crosshair never came back up, so the player peeked and shot at body height; the duelist must re-aim up for head height
+  - VOD check: Frame by frame, check whether the crosshair is at head height on the first frame of the peek after a nade throw
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=ENAa0Cm6c30&t=391s)
+
+## Decision making
+
+- **D1296** [Decision making] Recognize the open site quickly: open the door, see, double satchel in and plant. Read the minimap and recognize which defender died to know the site is open.
+  - When: Raze player on attack sees that a site has opened up in the middle of chaos, for example after a defender dies.
+  - Why: Zekken killed the C player and knew nobody was on C, so he took the free plant.
+  - VOD check: Check whether the player reacts to an opening on the minimap or kill feed.
+  - Look for on screen: Check whether the player moves directly through an open site archway with the spike after kill-feed eliminations open the site, instead of hesitating or missing the opening.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-PMsUtM21m8&t=8s)
+
+## Defense
+
+- **C1237** [Defense] Abuse close-range weapons. Never just sit in a corner and wait: first bait with the classic and get info, such as jiggling a single love tap at the window. If enemies use Skye dog or Raze boombot, destroy them, then pull out the Judge, Bucky, or shorty from the ground and keep jiggling in and out until you can stomp the choke point. In lamps jump spot first to get info for the team.
+  - When: Defending Bind with close-range weapons and a lack of economy.
+  - Why: Alone, static shotgun players get killed by a mini-map glance, a double swing, flash or boombot.
+  - VOD check: Check whether the player holds corners statically.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=439s)
+- **C1239** [Defense] Always control the A main area: smokes, Raze grenade to deny early peeks, Tejo guided salvo, Breach stun and aftershock to push enemies back. Do not play A site fully passively.
+  - When: Defending Fracture.
+  - Why: Giving enemies aim control lets them take sense control, kill a teammate, and you are cooked on the site.
+  - VOD check: Check A main presence.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=716s)
+- **C1285** [Defense] Drop the shorty on the left, hold the angle with classic to reveal, bait enemies and destroy recon such as Raze boombot, then switch to shorty. When enemies are at the beginning of the choke point split them with guided salvo so they run into your shotgun, then regroup.
+  - When: First round on Bind defense with classic light shield and shorty as Tejo.
+  - Why: Gives a numbers advantage.
+  - VOD check: Check shorty and salvo use.
+  - Look for on screen: Look at Bind defense round one: shorty dropped on the left, the player holding the angle with the classic first, then switching to shorty and using the salvo as enemies reach the start of the choke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=880s)
+- **C1527** [Defense] Buy classic, paranoia, one shrouded step and two smokes; when enemies push, smoke, flash dashing agents like Raze and Jett, take the kill, then pick up the pistol and continue. If enemies hit B just rotate; you have utility for the retake.
+  - When: Omen playing A site on Bind in round one
+  - Why: Paranoia and smokes let you win early fights and retake.
+  - VOD check: Check whether Omen uses paranoia and smoke on the contact.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=706s)
+- **C2072** [Defense] Smoke it off, fall back into the site to support Cipher, flash to delay the push after the tripwire broke, then pick off the enemy Raze instead of waiting for her to peek you. Change positions between fights, and hold a close angle with a shorty
+  - When: You hold a pixel angle in hookah and hear many enemies on long (Ascent)
+  - Why: Picking first counters the peeker's advantage; changing positions keeps enemies from knowing where you are
+  - VOD check: Defender holds the same spot for all fights and dies to a peeker's advantage
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=435s)
+- **C3131** [Defense] Buy the shorty, light shield and an ability (blast pack with Raze), have an ally bait, peek when the enemies cross the line for collateral damage, then switch to the pistol or use blast pack or grenade to escape; if the ally dies on A tower fall back to the site with classic or shorty and play around elbow; if B falls, retake with the classic pistol
+  - When: First round on defense with a baiting teammate on Split
+  - Why: The baiting plan takes the attention of the enemy and punishes the usual A push; the coach says to do some kind of baiting strategy on every map
+  - VOD check: Check whether the defender takes a baiting plan in round one and swaps to the classic for the retake
+  - Look for on screen: Check a defender at A Site in round one with a Shorty, positioned near the stairs and ready to bait.
+  - Exception: The coach says to think up your own plan; this is his personal strategy.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=117s)
+- **C3373** [Defense] Stand in the box position beside the site and wait for attackers coming through from heaven or B main; listen to footsteps, shoot the first enemy with right click, then dash or reposition into the site and smoke or reposition behind.
+  - When: Defending B site on Split on an eco round with Bucky and Reyna, Jett or Raze
+  - Why: This hidden position forces enemies to come within shotgun range and gives an escape route into the site after the first kill.
+  - VOD check: Check if the Bucky player is in a hidden close-range position on B site or standing out where attackers can shoot from distance.
+  - Look for on screen: Check the Bucky player fires from behind a box or wall corner (partly hidden body, only gun edge exposed) and not from open ground at distance
+  - Exception: Position names are garbled in captions; exact box position, heaven and tower relationship not confirmed.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8izgCs5zBss&t=882s)
+- **D0856** [Defense] Throw the grenade at close right to clear it, then send the boom bot towards pillar and keep your crosshair on pillar and main while the bot trails
+  - When: Retaking B on Sunset with a Raze when you rotate through spawn side
+  - Why: The grenade clears the right side and the boom bot moves where you are looking, so you can keep your eyes on one angle and clear the site almost fully, and most enemies are in B main
+  - VOD check: Watch a B retake: check that the player does not have to swing the crosshair away because the grenade and bot cover the clearing path
+  - Exception: Dopai normally throws the grenade at pillar for bomb denial, but notes Jing keeps his crosshair fixed by using close right plus boom bot.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=125s)
+- **D0860** [Defense] Start Rafters so you can jiggle the crack, throw the grenade if you see something, and if you see nothing rotate to ropes early
+  - When: Defending Split as a Raze with a Rafters start
+  - Why: The early rotation to ropes gives timing to fight mid and the Rafters start gives a free grenade and info
+  - VOD check: Check the Raze start position on Split and whether the grenade is thrown through the crack on contact
+  - Look for on screen: At the round start check the Raze is in A Rafters, jiggles the crack, and throws the grenade on contact; if nothing, she rotates to ropes early.
+  - Exception: Normal start is A ramp jump spot, Dopai notes the Rafters start was chosen because the opponent had a double flash.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=300s)
+- **D0864** [Defense] Rotate from A to ropes and push through the smoke on timing when you think they are going up B heaven
+  - When: Playing mid on Split as a Raze, after A fight settles
+  - Why: Aggressive timing pushes pay off over many games even though you die a lot doing it
+  - VOD check: Check whether the duelist uses early rotations to catch enemy timings rather than waiting
+  - Exception: Dopai notes it is a risk and the player will die often.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=415s)
+- **D0865** [Defense] Hold the grenade out and throw it when you hear the Skye dog, then push up with a boom bot to fight the space
+  - When: Starting B heaven on Split as a Raze while the enemy has a Skye dog or a drone
+  - Why: Timing the grenade against the dog stops the enemy from scaling with it, so a Raze should use the grenade to counter scouting utility
+  - VOD check: Check whether the Raze throws the grenade on the sound of the dog or drone
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=440s)
+- **D0869** [Defense] Vary your A fight: grenade right side, grenade rubble side, or satchel up, then sometimes set back. Know when to use each
+  - When: Fighting A as a Raze on Lotus defense
+  - Why: Right side grenade lets you push up for the orb and stops enemies from running over without mobility. Left side rubble grenade punishes TP or dash across (against Omen, Jett, Raze) and keeps rubble control when you push up
+  - VOD check: Check whether the Raze reads the situation and chooses the matching variation instead of the same one each time
+  - Look for on screen: Check the Raze has the grenade out and throws it to the correct side (right or rubble) when enemies are seen, rather than dry swinging.
+  - Exception: If you contest alone without a second duelist, pre-place a satchel on the floor, throw the grenade, run up, detonate the satchel, then the second satchel.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=555s)
+- **D0966** [Defense] Throw the grenade on the right side so you can jiggle and pre-fire the guy on the left. Use the left side only if you know a player is on the left, and place the grenade so it lands on top of the right side, which has two angles: top box and bottom box
+  - When: Defending Bind as Raze when holding B with no boombot
+  - Why: Killing the right side player is hard because of the box angle
+  - VOD check: Check which side the grenade lands in a hold
+  - Look for on screen: Check the defender holds B from the B Short side (HUD label B Short) and where the grenade lands, the rule says the right side, before an enemy appears in the far hallway.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=490s)
+- **D1154** [Defense] Play U-Haul or back tank at round start, peek short and nade the push if they come short; if they go B, quick rotate and flood; the coach notes Jinggg does not hold B.
+  - When: Raze defending on Bind, deciding where to stand at round start
+  - Why: This is a simple, repeatable plan that Jinggg used almost every round in the game.
+  - VOD check: Check Raze position at round start and whether she rotates quickly on a B hit.
+  - Exception: The coach says other games show Jinggg playing B, so it may be this game only.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3u0u41lrNlg&t=570s)
+- **D1155** [Defense] Show pressure at Hookah with boombot and nade to get the fight, then rotate back to long with teammates rather than committing alone into Hookah.
+  - When: Raze on defense on Bind wanting to pressure Hookah without dying to a Teleporter or shotgun
+  - Why: The coach assumes Jinggg is scared of the Teleporter and shotgun, so he uses utility at Hookah and returns without adding to the trap.
+  - VOD check: Look for solo Raze that commits utility and body into Hookah without team support.
+  - Exception: This is the coach's assumption about the pro's reasoning.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3u0u41lrNlg&t=528s)
+- **D1225** [Defense] Play A ramp: jump peek at the start of every round, and if you see nothing rotate to mid ropes; the coach notes this is the whole defense playbook of a pro Raze who went 10 and 1 on Split with 23 kills on defense, and it is the reverse of the usual mid-first order.
+  - When: Raze defending on Split
+  - Why: It is simple and repeatable; it gets kills while teammates die; the pro plays this every round and wins.
+  - VOD check: Look for the Raze jump peeking A ramp at round start and rotating to mid ropes without anything seen.
+  - Exception: The coach says he did not learn much else from the offense and that the style may be shaped by VCT play.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8gxaSB846CM&t=97s)
+- **D1243** [Defense] With four defenders on A and a Raze, do not just deny the plant; flank instead (for example through showers or short) and let them plant on A. Pushing them into the weaker site works because the teleporter lets them go to B where you have only one player.
+  - When: Defending A site on Bind with four players on A, where the enemy starts to plant and a defender could deny the plant.
+  - Why: If you only deny the plant the attackers simply take the teleporter and go to B, where you have one defender. At higher level B is held from garden or hookah so denying the plant works better there; here it does not.
+  - VOD check: Check where the attackers go after the plant is denied and how many defenders are on each site.
+  - Exception: In higher-level VCT play denying the plant can be right because the B anchor is already positioned.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7I36-PP54w&t=232s)
+- **D1551** [Defense] Use the barrier drop boom bot on the start, then walk off and rotate toward cat side. If contact comes, turn back and contest with grenade and bot. Fight from cat with grenade, peek for the first angle, then clear angles in order and re-clear after repositioning
+  - When: Playing Raze on A site on defense on Ascent, no contact yet
+  - Why: Rotating off to meet the attackers earlier gives the first fight on your terms, and re-clearing avoids being timed
+  - VOD check: Check Raze's position after the round start: whether she leaves A and takes the cat fight or sits waiting
+  - Exception: Does not rotate through A main to flank often because it takes longer and has many off angles.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=0s)
+- **D1552** [Defense] Go through the smoke side and play the off angle or box angle: hold for a while, then peek out; if there is no smoke, peek and jiggle for the player holding the first angle first, then clear the next angle, and do not worry about the player holding you from the wider side
+  - When: Attackers have an Omen smoke on cat on Ascent and you hold A as Raze
+  - Why: Killing the nearest threat first and moving in a set order stops you from being timed
+  - VOD check: Check peek order on cat and whether the player peeks the closest angle first
+  - Exception: If someone stands in the middle of the space you will likely die, and the coach says he accepts that gamble.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=107s)
+- **D1553** [Defense] Throw the grenade into a corner, and follow with the satchel for anyone who gets through the grenade, so the space is covered by both. Satchel in and pop it, then fight; use grenade deep and satchel close
+  - When: Attackers are pushing up cat on Ascent and you are Raze delaying them
+  - Why: The grenade-then-satchel layering means anyone near that space gets hit by one of them, giving a delay and a strong fight
+  - VOD check: Look at whether the player stacks utility (grenade then satchel) before peeking and how deep the grenade lands
+  - Look for on screen: At round start, check Raze holding the grenade and where it lands: deep in a corner first, then the satchel following for anyone who gets through; frame is only the ready position
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=225s)
+- **D1554** [Defense] Do not hold crack angles; if you want to fight on that angle, go a little wider and hold, take the kill, then satchel out and fall back
+  - When: Raze holding A on Ascent and you can see enemies are close
+  - Why: Crack angles are bad to play according to Dopai
+  - VOD check: Check whether Raze crouches in a crack angle instead of a wider angle
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=264s)
+- **D1555** [Defense] Shoot and break it, take one more fight if you can; if nothing, rotate to market or flank depending on how fast the attackers are
+  - When: Enemy turret is placed on B site and you are on A as Raze
+  - Why: Breaking the turret gives info and cuts the flank threat
+  - VOD check: Check whether the turret is destroyed and what the player does next
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=264s)
+- **D1556** [Defense] Rarely do this. Rotate through cat instead
+  - When: Raze considering a flank through A main to top mid on Ascent
+  - Why: Rotating through A main to top mid takes longer than cat, so you get contact later; there are also many off angles to clear such as the box; you may be killed by off angles and the extra time means less impact
+  - VOD check: Look for flanks through A main that take a long time before any contact
+  - Exception: If you have plenty of utility, a push through A main may be fine.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=305s)
+- **D1557** [Defense] Play safe, rarely play dice (the far spot). Contest mid and only reposition to dice if you need to
+  - When: Playing A site on Ascent on defense as Raze
+  - Why: Passive safe play keeps you alive
+  - VOD check: Check whether Raze overextends into dice
+  - Look for on screen: Read the callout text above the minimap and the minimap dot over the round: Raze standing at A Tree or mid is fine; flag it when the dot or callout moves to the far dice position and she dies there early without a mid contest.
+  - Exception: Dopai plays A the same way whether it is the strong or weak side.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=348s)
+- **D1558** [Defense] Fight cat more aggressively inside the smoke: take the first kill, then satchel out; if they go fast mid B, satchel up for a quick flank
+  - When: Jett (or Raze following Jing's example) on A site defense on Ascent with an Omen smoke on cat
+  - Why: Attackers shift focus onto the smoke so you can sit in it and get a first kill and leave
+  - VOD check: Look for the first-kill timing from smoke and escape
+  - Exception: Dopai notes this is Jing's approach, adopted into his own play.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=388s)
+- **D1565** [Defense] Go tree rather than heaven: heaven leaves you exposed; with a Flash agent you can flash to the smoke while you double satchel out. Boom bot bounces left, and grenade off the dice box can make the gen defender peek into you
+  - When: Retaking A site as Raze on Ascent
+  - Why: Tree gives you a better retake position
+  - VOD check: Check retake routes
+  - Look for on screen: On an A retake, check whether Raze enters from the tree side or from A Rafters (heaven) using the minimap callout; flag heaven peeks without a flash or double satchel exit ready.
+  - Exception: Double satchel flood is only for those good with satchels.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=871s)
+- **D1566** [Defense] Play close and jiggle with nade out or boom bot out. With bot, walk it up slowly while you peek the corner and crouch peek the angle where a defender has an advantage; if rush comes, nade deep, satchel close. Contest close mids and fight for the space
+  - When: Holding B site on Ascent as Raze
+  - Why: Contesting close space with grenade and satchel gives early fights; crouch peek takes away the advantage
+  - VOD check: Check whether Raze contests close mid on B with utility
+  - Look for on screen: On B hold, check Raze stands tight to the corner (callout B Site) with grenade or boom bot ready and crouch-peeks the angle; flag standing wide in the open with no utility out.
+  - Exception: You can fall back eventually.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=953s)
+- **D1567** [Defense] Go spawn side instead of market, use boom bot to isolate angles; use a single satchel to get past the angle and look for fights; from lane jump peek and nade the back side to clear corners
+  - When: Raze retaking B site on Ascent
+  - Why: Spawn route makes the boom bot effective and single satchels are more consistent than double satchels
+  - VOD check: Check retake path
+  - Look for on screen: On B retake check the minimap route: Raze going through spawn side rather than through Mid Market; flag it if the callout shows Mid Market while she is meant to be isolating angles with boom bot.
+  - Exception: Fade/others can retake from stairs but is harder.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=1105s)
+- **D1578** [Defense] Do not do the grenade and double satchel combo when enemies are rushing; it is too slow. Do one or the other; also keep discipline to clear corners on jump peeks
+  - When: Raze considering throwing a grenade and then double satchel when the enemy breaches or rushes
+  - Why: There is not enough time to do both before the enemy arrives
+  - VOD check: Look at timing of grenade then double satchel against a rush and whether she dies mid-sequence
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0KdoNfglVgs&t=432s)
+- **D1689** [Defense] Play at ramp with your team (double up on ramp) and retake A from two directions if they take the site, instead of playing for site.
+  - When: Defending with a team that has strong retake utility (Raze, Breach, Brimstone) and no strong site setup
+  - Why: The comp has enough utility to retake, and ramp holds are simpler and work better in ranked; a heavy duelist comp with weak retake would instead play for site and get as many kills as possible.
+  - VOD check: Check whether the team's retake utility is saved for retakes or spent early, and whether the defender plays site when the comp is retake-oriented.
+  - Exception: If the comp is heavy duelists with weak retake utility, play for site and trade kills. A flash agent or a Raze who floods on ramp can also play for site.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=110s)
+- **D1818** [Defense] Instead use a better start: look at the minimap, run through lower, boombot off a wall so it bounces to get aggro lower, break the dart if they use it, then fall back and use the grenade to fight.
+  - When: Raze starts the round on defense going to Nest with the rope and a random grenade
+  - Why: The coach calls the Nest rope plus random grenade a terrible play; the grenade you cannot peek off of wastes it and the position gives you nothing.
+  - VOD check: Check Raze utility and the starting route on defense.
+  - Look for on screen: During buy phase and the first seconds check the Raze route: running through lower and bouncing the boombot off a wall for aggro, not heading to Nest with the rope and a random grenade
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=695s)
+- **D1828** [Defense] Ask Raze or Neon to stun or throw the grenade behind the box, because Breach's stun usually comes from the middle area and does not hit the player deeper in the lane.
+  - When: Breach stun call on a cross lane
+  - Why: The stun called here hits the first lane but not the guy at the back, so it is not effective.
+  - VOD check: Check where the stun lands versus where the enemy is.
+  - Look for on screen: Look at where Breach's stun (or the Raze grenade) lands relative to the enemy's position behind the box on the cross lane: the red outline marks the box and lane where the stun should be thrown behind the box.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=275s)
+- **D1829** [Defense] Double up with the Raze and fight for arcade, and let Cypher deal with B main; do not take the unnecessary B main fight.
+  - When: Your Cypher sets up on the site and you can contest arcade
+  - Why: The round did not need that fight, and teammates cover B.
+  - VOD check: Check whether the player takes a needless fight on the lane covered by Cypher.
+  - Look for on screen: On the minimap check which lane near B is marked and whether the player joins the Raze at the arcade side while the Cypher covers the other lane (B main); look for the player taking a duplicate fight in the Cypher lane.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=315s)
+- **W1596** [Defense] Throw the nade slightly in front of the entrance (close left or close right of it) as the enemy enters, not directly into the main, and favor the fights where the Jet dashes into your side.
+  - When: Raze defending Haven against an entrance where the Jet usually dashes default
+  - Why: Nades into the main just make enemies disperse and flood the site anyway.
+  - VOD check: Raze nade lands on the main where enemies spread instead of in front of the entrance on the dash side.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=YVVpR7kwwuU&t=1407s)
+- **W1654** [Defense] Change the default with an alternate strat: have Omen flash the tiles on your ping while Raze double satchels into tiles at round start
+  - When: Defending against a team that always expects the standard one way default
+  - Why: Surprise at tiles catches attackers off guard when they have seen your default; he calls the default boring but reliable
+  - VOD check: Defenders run an identical default every round and attackers have a counter set up
+  - Exception: Return to the default after the variation; he says it works and is the baseline.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=t-icyzOLVkc&t=250s)
+- **W1674** [Defense] Keep track of whether the enemy Raze still has her grenade, because that is the most important ability on this map, and base the B retake plan on it
+  - When: Defending on Split against a team that may have a Raze
+  - Why: The grenade is key to clearing and taking space on the map, so knowing it is gone changes your retake options
+  - VOD check: Defenders ask or watch whether Raze used her grenade before committing to a retake
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=V7fmI8SBaRY&t=245s)
+- **W1900** [Defense] Split the roles: one initiator plays A, and another agent such as Raze or Omen plays with flank or anchor duty
+  - When: Both initiators are playing the same site on Bind defense and the enemy rushes A
+  - Why: Both initiators know to Recon B long, but you need an anchor on A; the result was that nobody held A against an A rush
+  - VOD check: Check the agent positions at the start of the round and whether both initiators are on the same site
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=xSvLpoUs1ds&t=348s)
+- **W2474** [Defense] Avoid relying on close site trips when the attackers have a Raze grenade lineup; Cypher needs the Raze to break trips himself.
+  - When: Cypher setting close tripwires on A site against a Raze
+  - Why: A Raze grenade bounced off the wall breaks all the close trips at once, so a Cypher can hard counter you if you have no Raze or other way to break trips.
+  - VOD check: Watch rounds where attackers have a Raze and the Cypher trips are all destroyed with one nade, or where your team has no trip breaker and gets hurt by them.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=517s)
+- **W2489** [Defense] Sit on the cam and do not tag anyone with it; wait until the attackers overextend then trap them with Omen blind and Raze nade. Stay in the cam all round.
+  - When: Cypher cam trap plays on A
+  - Why: Trap cams give info without them knowing, and leaving the cam or tapping over and over reveals it.
+  - VOD check: Check Cypher is in the cam and not leaving it and tapping.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1751s)
+- **W2565** [Defense] Throw the Boom Bot lineup around the corner to scan arcade for info before rotating; if it sees one, you know the arcade count and can rotate safely.
+  - When: Playing Raze on Fracture defense when worried about arcade
+  - Why: It gives arcade information and lets you rotate nice and safe.
+  - VOD check: Look at Raze using Boom Bot lineup for info versus guessing.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=X3zXQeRaQvI&t=613s)
+- **W3268** [Defense] Play a Smurf playbook: buy a single Satchel to top metal, take a Ghost, win one fight at front cross or window before dropping off metal, and if nobody peeks fast rotate and flood out with nade and Satchel
+  - When: Raze on B site defense
+  - Why: He plays this on Haven B as his favorite spot and says the plan is to win one fight then rotate fast
+  - VOD check: Check the Raze position on B defense and whether the player takes one fight then drops
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=213s)
+
+## Defense setup
+
+- **D1485** [Defense setup] Most of the time use a fast rotate and flood style: rotate to the attacked site, nade the flood deep or close depending on where they are, and flood in. Make sure you do not have to play a retake.
+  - When: Playing Raze on Haven B defense or in rotates
+  - Why: Retake on Haven feels terrible, so contest early and flood.
+  - VOD check: Check how quickly Raze rotates and whether the nade is used when the enemies come up on site.
+  - Exception: If you are forced to retake, use the C nade to stop the peek and Satchel out.
+  - said by charlatan, dopai, woohoojin (agreement 3); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=188s)
+- **C1014** [Defense setup] Use a passive setup with a default trip on tower, take one kill, bait out enemy Raze ultimate, and play the retake with teammates; you do not need to be a hero, just make a small advantage
+  - When: Predicting an A site execute on defense (rule of fear)
+  - Why: Making small advantages is enough
+  - VOD check: Check whether the player plays passively when predicting a hit
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=940s)
+- **C1835** [Defense setup] Abuse elevated off angles; predict the enemy's next move and rotate faster
+  - When: Playing movement agents such as Raze on defense
+  - Why: Elevated off angles give an angle advantage; defenders who give first blood need faster rotations to close rounds
+  - VOD check: Check for off-angle holds and rotation timing
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=320s)
+- **C1837** [Defense setup] Play A site in the first round and do not fight aggressively for A main; buy a Sheriff and grenade (or Ghost and Satchel, or the usual load-out of classic, light shield and two satchels); hold stairs for one or two shots using tight pixel angles and off angles, and use Lotus wallbang spots for body shot kills
+  - When: First round on Lotus defense as Raze
+  - Why: Taking A main in the first round is almost impossible due to lack of utility and guns, and keeping it is extremely hard
+  - VOD check: Check first round buy and position on Lotus A
+  - Look for on screen: Look at Lotus defense round one: check that the Raze is on A site and not contesting A main early, holding stairs from tight and off angles instead of pushing the main lane.
+  - Exception: Aggression is fine later in rounds
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=438s)
+- **C1843** [Defense setup] Fight aggressively for A main control on defense in every round except the first round and enemy eco rounds; with Raze taking it is easy; one player can hold the choke while the rest play B and C; adapt utility to what the enemy does (for example grenade plus Fade seize at the choke and push from the right side without satchel if enemies never satchel or teleport to rubble; otherwise grenade behind rubble and double satchel to the left)
+  - When: Defending Lotus beyond the first round
+  - Why: Giving enemies free A main allows splits onto A or B
+  - VOD check: Check A main control and the utility choice vs. enemy Raze and Omen
+  - Look for on screen: Check the minimap during defense rounds after round one: a defender should be pushing into A main with a teammate holding the choke while others play B and C; flag when nobody contests A main.
+  - Exception: Passive play is fine in round one and on enemy eco rounds
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=712s)
+- **C1910** [Defense setup] Play A site with every agent since it is your default; with Raze play a bit more aggressive and use the grenade to split enemies if you time it correctly; buy classic, light shield and two satchels
+  - When: First round on Ascent defense
+  - Why: Raze can pressure and split enemies
+  - VOD check: Check first-round setup on Ascent
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=1671s)
+- **C2836** [Defense setup] Play a double tower setup: you in the rafters, an ally below, on the same horizontal line but different vertical lines, double pick in short and A main; an extreme off angle for Raze, Omen and Jett.
+  - When: Defending Ascent A with allies in solo queue
+  - Why: Enemies in solo queue usually split A main and short at different times, with no teamplay; only enemy flashes can break the setup.
+  - VOD check: Check whether two defenders cover from different heights and trade.
+  - Exception: Do not use it if the enemies are using a lot of flash abilities.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zBNbIDTYnks&t=958s)
+- **C3448** [Defense setup] Take a middle position near B and C short instead of committing to A or C alone
+  - When: Playing Raze or Jett on defense on Haven
+  - Why: From mid it is easy to retake A and C quickly, while a lone A player loses the C site with a long rotation and no useful kills
+  - VOD check: Check whether the player's position allows reaching either side fast and how long rotations take when the other site falls
+  - Exception: Coach says this applies to his Raze and Jett play; use A only when the team needs it
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=685s)
+- **C3449** [Defense setup] Take a Vandal for it because a Vandal is a one-hit headshot at that distance; tap and fall back and then shift to another position
+  - When: Holding an angle on Haven where a single peek duel is likely, with Raze or Jett
+  - Why: One tap kills prevent multi-fight trades and moving each time denies enemies a pre-aim
+  - VOD check: Look for the same spot being held repeatedly and for the weapon chosen to hold it
+  - Look for on screen: Check which weapon the player holds the B-site window angle with (a Vandal for the long one-tap) and whether the same position is held round after round; the red-framed window opening in this view is the angle in question.
+  - Exception: Coach says the rule is for the Vandal; a Phantom does not one-tap at that distance
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=763s)
+- **C3451** [Defense setup] Use unusual spots such as a lower stair position, a crouch spot wedged between a wall and the doors, or boxes the enemy does not pre-aim; pair it with a Raze Boom Bot to make the enemy think the area is empty
+  - When: Defending a Haven site against players who pre-aim standard head-height angles (all ranks up to Immortal)
+  - Why: Enemies check the usual corners and heights so an off-angle gives free first shots; a lower position also makes your recoil control easier
+  - VOD check: Check whether the player holds the default standing angle or uses a non-standard height and position and whether enemies pre-aim it
+  - Look for on screen: Look for the defender holding from a lower or odd spot beside the boxes or the doors (crouch spot or lower stair) rather than a standing head-height spot; check whether enemies pre-aim the height
+  - Exception: Coach notes enemy smokes or flashes can change which spots work
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=843s)
+- **C3452** [Defense setup] Hold it only as Jett who can dash back after a missed shot; do not take the same spot as Raze
+  - When: Using an overexposed position on Haven
+  - Why: Jett has a dash escape and a second chance after a miss while Raze is too slow and usually dies if the first shot misses
+  - VOD check: Look for the agent played and whether the player dies right after missing in an overexposed position
+  - Look for on screen: Look for an Operator or rifle on C site aimed at the box across the site: if the agent is Jett with Dash it can hold the exposed angle and dash back; flag the player dying right after a miss when playing Raze.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=961s)
+- **C3453** [Defense setup] Throw the grenade into the push route and then trigger a satchel for extra damage so the enemies either retreat or take 50 to 70 damage, then take the weakened fights
+  - When: Raze defending B on Haven against a five-player push with smokes
+  - Why: Coach says this forces enemies back or damages them before the duel starts
+  - VOD check: Check whether the Raze lands the grenade and satchel damage before the fight and the buy of Classic plus light armor to afford it
+  - Look for on screen: Check the buy before defending B on Haven: Classic and light armor chosen so the Raze can afford grenade and satchel utility; then check the grenade and satchel are used on the push route before the fight
+  - Exception: Coach's buy for this was a Classic with light armor and Raze utility (closed beta 2020); Patch/meta dependent
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=1235s)
+- **C3464** [Defense setup] Pick a Vandal for the long distance one tap and take a position from which you can engage and move, relocating after each kill or Boom Bot clear
+  - When: Defending B site on Bind with Raze or Jett
+  - Why: A Vandal is a one-hit headshot at this distance and a Phantom is not; movement keeps you unpredictable
+  - VOD check: Check the weapon and whether the player changes position after a fight
+  - Look for on screen: Check for a Vandal on B site facing the window niche and the long opening, and whether the player relocates after each kill or Boom Bot clear instead of standing in the same spot.
+  - Exception: Coach says he never uses some standard B angles, preferring aggressive positions; only possible when teammates cover the window or long
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2268s)
+- **C3612** [Defense setup] Line the crosshair with the edge, move it up to the edge of the cloud and slightly above, and left-click the Showstopper or the Paint Shells so the bombs drop into the C cubby area; alternatively land between the cloud and the edge so the line of fire catches the pushing enemies.
+  - When: Raze defending C site on Haven against enemies coming from C long into C cubby
+  - Why: The bomb cluster covers the cubby and the lane they push through, killing or heavily damaging them.
+  - VOD check: Check where Raze's grenade lands when enemies enter C cubby on Haven.
+  - Look for on screen: Look at where the Raze Showstopper or Paint Shells lands in the C Cubby area when enemies push from C long, and whether it lands between the cloud and the edge
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=1393s)
+- **D0397** [Defense setup] Drop to the choke and use the nade so you can swing the Jett, or use the boom bot.
+  - When: Playing Raze on Split defense when an enemy dashes out
+  - Why: This uses your utility to get the fight.
+  - VOD check: Check whether the Raze uses a nade or boom bot instead of only dry swinging.
+  - Look for on screen: Check Raze has the grenade or boom bot equipped before swinging the choke; flag a dry swing with no utility in hand.
+  - Exception: The coach does not mind the swing.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=P3sEBKCD8fw&t=1547s)
+- **D0990** [Defense setup] Zekken does not take early duels off the barrier and plays behind tank on Bind, rotates to B, or plays top B site to rotate faster. Dopai says it differs from Jing who fights short and showers and jump peeks hookah
+  - When: Defending as Raze and deciding whether to take early duels
+  - Why: Zekken prefers the fast rotate play style and values staying alive
+  - VOD check: Check how the Raze defends early, with early duels versus rotating
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=pmkYrCQLuAo&t=358s)
+- **D1206** [Defense setup] Use the nade to hold the site down instead of giving them the site, so retake B happens less.
+  - When: Raze defender gives up B site when the nade is planted at a spot and plays retake B often
+  - Why: If he used his nade to hold down the site he would not have to play retake B so much.
+  - VOD check: Check how often the defender gives site and relies on retakes.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YLFEUBnAkNQ&t=481s)
+- **D1411** [Defense setup] Contest Rubble control on defense by dashing up Rubble and using Raze or other util. Neither team did, which made the game a struggle.
+  - When: Defending without Rubble control
+  - Why: Controlling Rubble gives space and map control.
+  - VOD check: Check whether the defense uses ability to take or hold Rubble control.
+  - Look for on screen: Check on the minimap whether defenders use utility or contest the outlined A Rubble area outside A site rather than giving it up for free.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_KkClw25al0&t=730s)
+- **D1428** [Defense setup] Contest A with a nade and either take the fight or sit up and play safe; do not contest A just to die. When no one is on A, rotate fast to retake. Dopai does not play B on defense with Raze and plays A or C.
+  - When: Playing Raze on Lotus A defense
+  - Why: A is the strongest fight spot for Raze on defense; B is not good with her.
+  - VOD check: Check the defender's position on A and whether the player rotates quickly when A is empty.
+  - Look for on screen: Check that a Raze defender at A Tree throws a nade toward A at the round start and then either takes the fight or sits back.
+  - Exception: He plays tree rarely, and on C he crosses right away and plays Mound.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_xvyKfVPiTU&t=41s)
+- **D1484** [Defense setup] If you hold A short, sit on a box and crouch, then spray their feet for an easy kill, or play close and take a fight with Satchel. Standing up lets you see less from the box, so crouch. If you hold A long, either use the grenade first or push up to surprise them by being close.
+  - When: Playing Raze on Haven A short or A long defense
+  - Why: Crouching on the box gives a small hitbox and a first shot; a close fight uses Raze's kit.
+  - VOD check: Check Raze's position and stance on A defense.
+  - Look for on screen: Check Raze position and stance at A short or A long: sitting on a box and crouching, or pushing close, with grenade in hand.
+  - Exception: Some Razes do an instant early Satchel off the barrier but Dopai does not do it himself.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=66s)
+- **D1688** [Defense setup] Use the enemy comp to predict their routes: a comp without movement agents such as Raze or Jett rarely goes heavy B main and is much more likely to take other, more direct routes; the wall-out B main style fits Sage comps and the double Satchel Jet dash style fits movement comps.
+  - When: Reading what the attacking comp will do on defense, for example an enemy comp with no movement abilities
+  - Why: Without movement abilities they have no way to run out B safely, so playing heavy for B main wastes resources.
+  - VOD check: Check the enemy agents in the scoreboard and whether the player's defensive setup matches the likely routes of that comp.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=5s)
+- **D1824** [Defense setup] Smoke or trip your side, go to the sands to fight with your Raze and be more active, instead of leaving Breach alone; recognize that Cypher has a Shorty and that your teammates flank.
+  - When: Your teammate flank (Raze) is pushing fast and the Cypher has only a Shorty
+  - Why: Cypher is useless for a double swing right now, so you need your own fights to support the Raze flank.
+  - VOD check: Check minimap positions of the teammates and the player's reaction.
+  - Look for on screen: Check the minimap when a teammate flanks or plays far forward to see whether the player rotates along the highlighted connector path to support the fight instead of holding passively.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=108s)
+
+## Economy
+
+- **W3252** [Economy] Buy light armor so the credits cover both Satchels instead of spending on heavy armor or other items
+  - When: Pistol round on defense where the player plans to buy two Raze Satchels
+  - Why: Woohoojin says that if you play two Satchels on the pistol round the correct buy is two Satchels with light armor, and he has never seen a full-utility Raze pistol buy on defense done differently
+  - VOD check: Check the pistol round buy screen on defense: two Satchels bought with light armor versus heavy armor or a single Satchel
+  - said by charlatan, woohoojin (agreement 2); coached rank: Gold; [source](https://www.youtube.com/watch?v=ENAa0Cm6c30&t=70s)
+- **W239** [Economy] Consider spending the ultimate to secure the round even with the numbers lead.
+  - When: A 5v3 win would force the opponents to save and Raze has a high-value rocket opportunity
+  - Why: Converting this round can materially improve the next one too.
+  - VOD check: Compare enemy reserves, the target and the value of keeping the ultimate.
+  - Exception: Do not automatically spend an ultimate on an already safe conversion.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=R9pGWKZ2uGQ&t=570s)
+- **W3274** [Economy] Buy heavy armor when you plan to Satchel into the site with the ultimate
+  - When: Raze with ultimate available choosing between light and heavy armor
+  - Why: When you are flying at high speed enemies hit the body not the head, so armor matters; the light armor argument is that you get one tapped anyway
+  - VOD check: Check the armor purchase when the Raze plans a Satchel entry
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=744s)
+
+## Economy and weapons
+
+- **D0960** [Economy and weapons] Use the ultimate to make the fight 2v3 or 1v1 rather than hold it, for example after a kill make it 2v3, then save the ultimate for 1v3 and use it to make the fight a 1v1, because holding it lets the enemies regroup
+  - When: When your team is playing a 2v1 or higher and you have a Raze ultimate
+  - Why: The player started the round with a half buy or eco mindset, but Dopai reminds that every round is winnable
+  - VOD check: Check whether the ultimate is held while the enemy regroups
+  - Exception: Dopai notes there is no perfect ult, he would rather get a bad ult and use it than save it.
+  - said by charlatan, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=150s)
+- **C1179** [Economy and weapons] Master every weapon so you can clutch any round with it.
+  - When: Any round with any weapon, especially with movement agents like Raze.
+  - Why: Practice with each weapon pays off in rounds with poor buys.
+  - VOD check: Check that the player is comfortable with Stinger and shorty.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=256s)
+- **C1230** [Economy and weapons] Use every weapon depending on your and enemy economy and map. Shorty, operator and Outlaw when you can punish, Judge, Bucky and Stinger on close-range maps or eco rounds. Avoid Frenzy and Spectre when Stinger exists.
+  - When: Buying weapons with mobile agents such as Jet, Raze, Omen, Chamber and Waylay.
+  - Why: Free kills.
+  - VOD check: Check weapon choices.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JqbHh3ymnjk&t=652s)
+- **C1657** [Economy and weapons] Play with shorty, heavy shield and the ultimate as a primary weapon on attack: use the ultimate on aggressive enemies at the choke, steal the enemy's gun. Master a variety of weapons instead of forcing the Sheriff in every eco or half-buy.
+  - When: Half-buy round as Raze with ultimate
+  - Why: Sheriff depends heavily on raw mechanical skill; shorty is powerful on claustrophobic maps like Bind.
+  - VOD check: Check weapon variety on eco and half-buy rounds.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=325s)
+- **C1876** [Economy and weapons] Prefer Shorty over other weapons with movement agents such as Omen, Raze, Jet and Yoru; use a safe teleport first so you can reposition after a kill; if outnumbered, use a smoke and pop flash to close the gap and get at least one more kill and a teleport to CT for repositioning
+  - When: Defender second round as an eco round with Yoru or movement agents
+  - Why: Movement agents can outplay and get free kills in eco
+  - VOD check: Check weapon choice and post-kill repositioning
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1328s)
+- **C1896** [Economy and weapons] Judge is an extremely good weapon on some maps even on attack; Jett, Omen and Raze share economy management and loadouts; on Lotus attack in bonus or eco rounds push C or B
+  - When: Raze in half-buy, bonus and anti-eco rounds
+  - Why: Judge in tight corners suits the Raze kit
+  - VOD check: Check bonus-round weapon choice
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=679s)
+  - ⚠ Coaches disagree: do not buy Judge on attack versus Judge is great even on attack
+- **C1907** [Economy and weapons] It is okay when teammates are too passive and you play for picks, when enemies are repetitive in positioning and you can punish one enemy for a numbers advantage, or on long maps like Breeze and Icebox; keep a Shorty as secondary so you can double satchel into the site; do whatever the team needs even if it means double satcheling with the Operator
+  - When: Playing Operator on attack with Raze
+  - Why: The Operator suits those situations and the Shorty keeps flexibility
+  - VOD check: Check Operator buys on attack
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=1430s)
+- **C2808** [Economy and weapons] Treat the Judge as a main weapon on defense or with Omen, Raze and Jett to close the gap using smokes in chokes and sites; Phantom and Vandal are equally good main guns.
+  - When: Choosing a main weapon for close range or mobile agents
+  - Why: Judge is very powerful at close range.
+  - VOD check: Check weapon choice versus agent.
+  - Exception: Patch and meta dependent (video date unknown).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tWxLQ_oTSjs&t=793s)
+- **C3089** [Economy and weapons] Take a half buy such as light shield with Bucky, Sheriff or Shorty; never a Ghost in a half buy; Judge only with Raze or Jet who can close distance
+  - When: Having about 3200 credits and not enough for a full buy
+  - Why: Saving 3200 credits is pointless because you will likely have enough for a full buy next round; Bucky, Sheriff and Shorty can one-shot better-geared enemies
+  - VOD check: Check whether the player saves or buys Ghost or Spectre when on a half buy
+  - Exception: The Judge is expensive; Bucky is better on defense. This applies to defenders.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1958s)
+- **C3366** [Economy and weapons] Buy Bucky plus heavy armor and abilities, and add a Sheriff if credits allow.
+  - When: Defending on round two after winning the pistol round with a shotgun-capable agent such as Jett, Raze or Reyna
+  - Why: Bucky and Sheriff together cover close, medium and long range cheaply and give strong firepower against enemy eco rounds.
+  - VOD check: Check the round two buy after a pistol round win and whether the weapon covers all ranges.
+  - Exception: Patch/meta dependent (2020-07-11, 2020 prices).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8izgCs5zBss&t=360s)
+- **C3720** [Economy and weapons] Choose Vandal if you hold long corridors or mid, play behind the team (for example Sova or Sage) and take mid to long range fights; it suits players good at aim and single taps. Choose Phantom if you are an entry fragger or camp near sites and fight close range in front of the team (for example Jett, Phoenix, Raze); it suits players good at spray control.
+  - When: Player picks the rifle for the role
+  - Why: Vandal gives one-shot headshots at any distance; Phantom gives better close-range time to kill and magazine.
+  - VOD check: Check whether the rifle matches the agent role and typical fight distance on the map in the VOD.
+  - Exception: Patch/meta dependent (closed beta video).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=m9rGUkt0F34&t=443s)
+- **D1228** [Economy and weapons] Buy Frenzy with the boombot and go A: jump around with boombot plus nade.
+  - When: Pistol round on Split attack as Raze
+  - Why: The coach suggests that is why the pro buys the Frenzy on pistol rounds and goes A with a boombot every pistol round.
+  - VOD check: Check pistol round buys and route.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8gxaSB846CM&t=313s)
+- **D1559** [Economy and weapons] Buy boom bot and frenzy on every pistol round
+  - When: Pistol round as Raze on any map
+  - Why: Dopai says boom bot plus frenzy is the pistol-round buy every time on Raze
+  - VOD check: Check the pistol-round buy for Raze
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=464s)
+
+## Entry
+
+- **W182** [Entry] Use a route you have landed reliably in a custom game.
+  - When: Raze wants to double satchel into a contested site
+  - Why: A missed landing separates the entry from the utility and players meant to support it.
+  - VOD check: Check launch point, trajectory, landing and time until the weapon is usable.
+  - Exception: A simple single satchel or grounded entry can be enough.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=gZJXuzoZesw&t=1898s)
+- **W244** [Entry] Plan how to use the satchel distance to take ground aggressively.
+  - When: A Jett player switches to Raze and keeps saving both satchels for an escape
+  - Why: A satchel can cross a large gap on entry but may be less reliable than a prepared Jett dash for escaping a hold.
+  - VOD check: Compare satchel use before contact with defensive use after exposure.
+  - Exception: Keep a satchel for retreat when the route genuinely needs it.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=RWOX4R2QPL4&t=1410s)
+
+## Gunfight technique
+
+- **C1330** [Gunfight technique] After a fight from one angle, immediately reposition to a different angle with the satchel, and use the satchel to take a better angle for supporting a flanking teammate.
+  - When: Taking fights as Raze with satchels
+  - Why: Changing angles makes it harder for enemies to know where you are and lets you engage more efficiently.
+  - VOD check: Look for satchel movement to a different angle after each fight.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=qwjZZwHkeFU&t=996s)
+- **D1061** [Gunfight technique] Keep good gun hygiene: do not crouch spray, move after a kill and line up the next target, because you can chain kills
+  - When: Watching a Raze (the player) crouch spray and then die instead of continuing a multi-kill
+  - Why: Dopai says that without the crouch the player would have instantly killed the target, moved, killed the Killjoy, lined up and won the 1v1 against Astra
+  - VOD check: Look for crouch sprays after a first kill that stop the chain
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tIBfQHYeboM&t=8s)
+- **D1102** [Gunfight technique] Jump peek with the boombot in hand to get info, then send it to the side that threatens you to zone that angle, peek the cleared angle and then execute with nade into cubby or tube.
+  - When: Raze jump peeking B site against a possible op with boombot in hand
+  - Why: This avoids dying to the op and uses the boombot to zone an angle rather than clearing close.
+  - VOD check: Look for boombots wasted on clearing close and deaths to the op from the unchecked side.
+  - Look for on screen: Check whether Raze deploys the Boombot to clear/zone a threatening side angle in B Long before peeking out.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=1399s)
+- **D2006** [Gunfight technique] Do not throw a grenade because it is too slow to detonate; instead throw a satchel at the rusher, swing dry, or pop your ult and finesse with the satchel.
+  - When: Raze in close quarters and the enemy is rushing you
+  - Why: The nade takes too long and rushers run past it and fight you while you pull the gun.
+  - VOD check: Look for grenades thrown in close fights when being rushed.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=245s)
+- **W1734** [Gunfight technique] Stay on the crouched off angle and let the enemy come into you instead of running and gunning at her
+  - When: A one-versus-one against an enemy who must push into you, such as a Raze without her grenade or pop flash, while you hold a Specter and have angle advantage
+  - Why: The fight is statistically bad if you swing wide; at the pro level odds matter more than mechanics, and you have an angle advantage and map control so waiting turns a losing round into about 50 percent or better
+  - VOD check: Player pushes or run-and-guns when the enemy has to come to them and loses the duel
+  - Exception: If your teammates die and you must fight, you can consider the fight then.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bu7B6uoEpns)
+- **W1964** [Gunfight technique] Peek tighter just off the boom bot and shoot the enemy better; do not peek wide or late.
+  - When: Peeking off a Raze boom bot that has already revealed an enemy
+  - Why: The boom bot opening should be exploited with tight peeks right after it, so the enemy cannot react.
+  - VOD check: Look for the delay or wide angle between the boom bot reveal and the player's peek.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=EZCk6ZNXJ_8&t=1421s)
+- **W2119** [Gunfight technique] Kill her right away, shooting her in the back while she is not looking at you, instead of staying quiet with trigger discipline
+  - When: An enemy Raze is using her ultimate and is about to launch the rocket at your teammate
+  - Why: If you kill her before she can launch the rocket you save your teammate; she is not looking at you so it is easy; if your teammate is already safe you may hold fire
+  - VOD check: Look for a player who holds fire while a Raze ult is running toward a teammate and the teammate dies
+  - Exception: If the teammate is safe you can hold trigger discipline and get your clip.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=1700s)
+
+## Info
+
+- **W2118** [Info] Learn which agents have different footsteps: Brimstone and Jet sound different; Breach and Brimstone sound identical, Jet and Raze are very hard to tell apart, Killjoy and Jet may be indiscernible, and KAY/O is different
+  - When: You hear footsteps of an enemy and want to identify the agent
+  - Why: Knowing the sound lets you predict who is coming and what they have, such as hearing that a team has Brimstone
+  - VOD check: Check whether the player reacts to the sound of a specific agent and positions accordingly
+  - Exception: Only some agents are distinguishable by footsteps.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=1232s)
+
+## Initiator play
+
+- **D1546** [Initiator play] Do not lurk when you hold your strongest site-taking utility; stay with the team and use it. Do not let a teammate's claim of lineups talk you out of the plan
+  - When: Raze with her rocket available is lurking, or a teammate says they have lineups so you lurk instead of fighting
+  - Why: The utility is meant to take site and create kills with the team, and a lurking player does not use it
+  - VOD check: Look for players with big utility such as rocket going off alone from the team
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0EDL5ljsKqY&t=576s)
+
+## Jett dash
+
+- **C2876** [Jett dash] Do not spend the dash to escape it. Use a lesser ability for that instead (the caption is garbled; do not guess which). Use dash only to close the gap or surprise, to take meaningful space, or to leave a gunfight going badly.
+  - When: Jett being hit by a Sova ultimate or Raze grenade
+  - Why: Dash is too valuable to spend on avoidable utility damage.
+  - VOD check: Check whether Jett dashes away from utility damage with no gun fight at stake.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=1085s)
+
+## Map control
+
+- **D1096** [Map control] Use the nade off a wall to land on the chokepoint and then Satchel checkmate; contesting map control is literally part of Raze's job.
+  - When: Raze defending against an enemy rush on a choke point
+  - Why: Same pattern works on Ascent A main, Sunset B main, Split ramp and other chokepoints.
+  - VOD check: Look for Raze not using the nade on chokepoint rushes and giving up space easily.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=960s)
+
+## Mindset
+
+- **C1663** [Mindset] Accept randomness: brush it off and move forward because some things are out of your control.
+  - When: Raze ultimate or other randomness fail
+  - Why: Dwelling on luck causes tilt.
+  - VOD check: Check tilted decisions after a bad round.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=754s)
+- **C1889** [Mindset] Adapt to teammates and enemies; for example when the call was a five-man push to A tower and Omen went through A main and took the spike, switch focus to A site to protect the Breach from a one-versus-one against Raze; improve adaptiveness by playing and by doing regular self VOD reviews
+  - When: Teammates do not follow your plan or callouts
+  - Why: Third-person review helps memorization and speeds up decisions
+  - VOD check: Check whether the player adapts when teammates deviate from the call
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=236s)
+- **C1911** [Mindset] Notice how enemies push and which utility they use (for example only Raze flash and Jet dash on A, no initiator, Gecko idle) and counter them, for example by playing more aggressively behind your smoke at the choke point; about 90 percent of players are repetitive
+  - When: Reading enemy patterns on execute
+  - Why: Reading patterns early gives counters
+  - VOD check: Check adaptation to enemy patterns
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=1713s)
+- **C3339** [Mindset] Switch from a team-reliant style to a solo-queue carry playstyle and learn agents suited to it; he moved to Raze, Brimstone, Jett and Omen for solo queue
+  - When: When solo queue teammates do not communicate, are toxic or leave
+  - Why: Relying on allies' communication and teamplay fails in solo queue where teammates are chat-banned, silent, toxic or leaving
+  - VOD check: Check whether the player's play depends on teammates acting in a coordinated way
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=uQfTxh69Ypg&t=645s)
+
+## Mini-map
+
+- **C2191** [Mini-map] Be aware of the mini-map. Look at it often because it shows the exact enemy position
+  - When: Rank tell, silver clip: a Raze game shows the exact enemy position on the mini-map but the player does not look at it
+  - Why: Mini-map information is free and the player ignored it
+  - VOD check: Player ignores mini-map callouts while enemies are visible
+  - Look for on screen: Check whether the player tracks enemy icons on the minimap while behind cover on A Site instead of keeping attention locked solely on the plant.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=BAVrfOjXJf8&t=392s)
+- **D0956** [Mini-map] Use the animation time as the moment to look at the mini map
+  - When: After using an ability with a long animation such as a Raze satchel throw
+  - Why: You miss info that appears on the map if you never look, and in the example a player was missed because of this
+  - VOD check: Check whether the player glances at the mini map after throwing utility
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=40s)
+
+## Positioning
+
+- **C1606** [Positioning] Choose a teammate to play with (refrag Raze or stay with Clove); never give the enemy one-versus-one or one-versus-two fights. Safety over anything else: remove luck and timing, reposition in CT together and cover angles, such as playing under the bomb site instead of in the open with exposure from rafters, CT, mid and short.
+  - When: Three versus two but still fighting for map control
+  - Why: Playing together makes refrag possible.
+  - VOD check: Check isolated fights in numbers advantage.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1099s)
+- **C2346** [Positioning] Play off angles as often as possible, especially below Immortal where enemies have poor crosshair placement and when fewer enemies are alive (lower chance of being traded), and especially on Jett, Reyna, Chamber or movement agents (Omen, Raze, Yoru, Neon); other controllers and Sentinels can create off angles with abilities (Viper wall, Sage wall)
+  - When: Deciding how often to play off angles
+  - Why: Lower ranks have poor crosshair placement and fewer enemies means fewer trades
+  - VOD check: Check for agent-appropriate off angles
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=600s)
+- **W2024** [Positioning] Do not solo push up and stand alone nine seconds into the round; if you plan to push call a plan that relies on a teammate such as Raze pushing with you.
+  - When: Early in the round on defense, with a team that has not agreed to push together
+  - Why: You end up alone in a spot with nobody supporting you; a Radiant Sky player does not do this.
+  - VOD check: Look at the time and distance of a solo push and whether a teammate is there to follow.
+  - Exception: If the plan relied on a teammate who ignored the call, it is not the caller's fault.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Cd_RRi6iQEQ&t=787s)
+
+## Post-plant
+
+- **C0571** [Post-plant] Stay on the Raze contact and take fights around the elbow rather than playing behind the screens; position near where you can swing with your Raze and support your Sage; reposition to the back site after finishing a fight; never play the forbidden screens area, especially if a teammate is already there
+  - When: Post-plant on Split A site after taking site control
+  - Why: The screens area is spammable by enemy utility and gets you stuck; staying close lets you trade for teammates
+  - VOD check: Check position after site take and whether the Jett is behind the screens
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=677s)
+- **C2114** [Post-plant] Pay attention to the mini-map and assume that your Raze will push alone into the city, so do not follow for a refrag. In ranked solo queue you need to babysit your allies and correct their mistakes
+  - When: You are in a post-plant and your teammate pushes alone
+  - Why: Teammates make mistakes; map awareness helps
+  - VOD check: Player follows an alone-pushing teammate without checking the mini-map
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=250s)
+- **D1019** [Post-plant] Hold drop rather than the box position, since you are the deepest player in site and drop controls more space. Raze should think more about satchel and instinct satchels at enemies in wraps
+  - When: Choosing a deep post-plant position as the first player in site
+  - Why: Drop gives control of more space. Dopai says his opinion may vary from others, and both spots are untradeable but that is not what he thinks about
+  - VOD check: Check which deep position the first player in takes
+  - Look for on screen: Check on the minimap after plant whether the first player in moves deep toward drop control rather than holding close near the front site boxes behind the smoke.
+  - Exception: Some players may disagree, and Dopai admits it is his opinion.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YnePM6xAmuo&t=290s)
+- **D1488** [Post-plant] Play default so you can trade your teammates, from graffiti or Hell, and throw a Satchel to delay.
+  - When: Post plant on Haven as Raze after the plant
+  - Why: Playing default lets you trade.
+  - VOD check: Check the Raze position after the plant and whether he trades.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=476s)
+- **D1564** [Post-plant] Sit near the spot watching the door and wait for contact, then jump up to help; if no contact, spam hell and reposition gen. Shift walk then crouch/uncrouch so you do not make noise and drop onto grass; never insta-go hell
+  - When: Post-plant on A site on Ascent as Raze
+  - Why: Silent movement keeps the position hidden and spam avoids overpeeking
+  - VOD check: Look at post-plant positions and footstep noise
+  - Look for on screen: On post-plant at A site, check Raze stands near the door (not on open ground), is crouch-walking or shift-walking (no footstep noise) and only repositions after contact; the door being closed or open is visible in frame.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=790s)
+- **D1569** [Post-plant] Play back site or close stairs; on contact throw satchel, wait for it to pop and peek again; jump up on lane and shift walk to hold a hidden angle that the enemy cannot see, or hold the off angle at market door when it is closed to kill players coming out of spawn
+  - When: Post-plant on B site on Ascent as Raze
+  - Why: The off angles are free kills when enemies run out on timing or noise
+  - VOD check: Look at post-plant positioning on B
+  - Look for on screen: After the plant, check Raze sits back site or close stairs (callout B Site) and holds a hidden angle; flag when she stands in the open in front of the covered structure.
+  - Exception: Play the off angle only if the market door is closed and they have not broken it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=1423s)
+- **W1987** [Post-plant] Post up with the Operator on the angle and use a Raze grenade to get half the damage for free, rather than Satchel-ing forward blindly into the contested space; take a safe fight and diffuse.
+  - When: You have the Operator and the spike is planted, with one enemy whose position you do not know
+  - Why: Contesting forward without information means you statistically die, turning the round into a worse 1v1; holding a position with an Operator makes the conversion free.
+  - VOD check: Look for a player with an Operator who dashes or satchels forward into an unknown position instead of holding the angle.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=2vXfUoMwI4s&t=2672s)
+- **W3279** [Post-plant] Throw the nade on the planter for free damage
+  - When: Enemy is about to plant and Raze has a nade out
+  - Why: The player gets guaranteed damage on a planting enemy
+  - VOD check: Check whether the nade lands during the plant
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=1290s)
+
+## Practice
+
+- **C3154** [Practice] Practice it in a custom server; drop the C4 vertically and time it so you gain momentum and do not just jump in the air
+  - When: Learning the Raze satchel or C4 jump
+  - Why: The mechanic cannot be learned in live games
+  - VOD check: Look at attempts in a live game
+  - said by charlatan, woohoojin (agreement 2); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=1349s)
+- **C2733** [Practice] Either open a new account and place again to reach Silver or Gold, or on a single account do much more aim training, improve crosshair placement, and improve positioning relative to enemies and allies; use simple agents such as Reyna, Jett, Omen, Raze, Phoenix, KAY/O and avoid sentinels.
+  - When: Player is placed in Iron and wants to rank up
+  - Why: Low ranks have many smurfs and trolls; mechanics, crosshair placement and positioning are the way out; sentinels are not needed in those lobbies.
+  - VOD check: Check crosshair height, positioning versus enemies and allies, and the agent pick.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3ioJCY4zvHE&t=792s)
+- **D1664** [Practice] Review your own VOD to find what you could have done better, and also watch a stronger player on the same agent and map (Dopai watches Jing's Raze VOD) and take plays to copy
+  - When: Player lost rounds and wants to improve
+  - Why: Comparing your decisions with a pro's shows habits you can change
+  - VOD check: Not a VOD check; ask whether the player reviews their own and pro VODs
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=opqP4DwAn_g&t=26s)
+- **W363** [Practice] Diagram alternative setups and keep the pro VOD reference beside each one.
+  - When: Raze repeats the same basic defensive position across rounds
+  - Why: A diagram records the positions while the clip preserves the timing and reason for the setup.
+  - VOD check: Ask which enemy behavior each setup addresses and whether it was tried.
+  - Exception: Verify the utility and geometry in the current version.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LKCoTT7Geco&t=1176s)
+- **W451** [Practice] Spend custom-lobby time reproducing strong Raze routes and developing variations for the next review.
+  - When: A Raze specialist has many matches but few usable movement or utility sequences
+  - Why: Match volume alone may never isolate the difficult satchel timing or throw.
+  - VOD check: Have the player demonstrate the setup and identify the intended situation before testing it in ranked.
+  - Exception: A novel route is only useful if it solves a real problem.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=lrvoL8EwK4I&t=1090s)
+- **W457** [Practice] Practice an Icebox double-satchel ultimate route in a custom lobby and preselect a usable launch when the ultimate is ready.
+  - When: A Raze player knows entry fundamentals but rarely combines satchels with Showstopper
+  - Why: The movement and timing need rehearsal before they can be coordinated with the team.
+  - VOD check: Check takeoff, destination, available cover and whether teammates can follow the disruption.
+  - Exception: This was a training challenge. Do not force an ultimate into clear counter-utility.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=tKBRprdzbus&t=432s)
+- **W503** [Practice] Practice satchel paths in a private server until you can reproduce the needed path on demand.
+  - When: A Raze player has hundreds of hours but little server time
+  - Why: Movement skill needs repeated deliberate attempts, not only matches.
+  - VOD check: Check that the same satchel path is reproduced repeatedly.
+  - Exception: Study a dedicated satchel guide for the lineups.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=iFxJpo1vu6w&t=835s)
+
+## Raze
+
+- **D2003** [Raze] Play Sand even when they have no Breach: open the door and bounce the boom bot to the right, and nade with your breach stone if you have one; this is more consistent and maximizes your close-range encounters.
+  - When: Raze starting the round on Fracture defense against Neon and Raze that can beat your timing
+  - Why: Raze wants close-range fights, while the long-range fight at A main is worse and Neon stun or Raze satchel can beat your timing.
+  - VOD check: Look at whether Raze starts at A Main when Sand is better.
+  - Look for on screen: At round start on Fracture defense check whether Raze is standing at A Main (callout shown) or at Sand when the guide says Sand is better.
+  - Exception: The coach prefers A Main when the enemy has no Breach.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=1s)
+- **D2007** [Raze] Look straight down and place satchels on your feet to get the correct trajectory.
+  - When: Raze placing a satchel for a jump or entry
+  - Why: Looking elsewhere makes the satchel throw too far.
+  - VOD check: Look for satchels that fly too far.
+  - Look for on screen: At the moment of the satchel throw, check the crosshair is pointed almost straight down and the satchel lands at the feet; flag satchels that fly past the player before the detonate/jump
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=284s)
+
+## Raze attack
+
+- **D1153** [Raze attack] After the kill, immediately double Satchel out, jumping with the Satchel to gain distance, and reposition to elbow when the enemy has no smokes.
+  - When: Raze gets a kill on the A or B site entry on Bind and wants to follow up
+  - Why: The coach calls this good technique from Jinggg: insta double Satchel gets you out of the fight and the jump adds distance.
+  - VOD check: Look for Raze that stays at the spot after a kill instead of instantly using Satchels to relocate.
+  - Look for on screen: Look for Raze using satchels right after a kill at the entry to jump away, rather than standing where the kill happened
+  - Exception: Reposition to elbow is good because they have no smokes.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3u0u41lrNlg&t=108s)
+- **D1156** [Raze attack] A jump throw lands the nade deep long; a running throw without a jump lands near front site; jump on the box to avoid spam, then double Satchel in.
+  - When: Raze on attack throwing the jump throw nade across Bind
+  - Why: The throw style changes where the nade lands; the jump on the box also avoids enemy spam.
+  - VOD check: Check how the nade is thrown and where it lands.
+  - Look for on screen: Look at the aim point of the Raze nade from spawn: a jump throw landing deep long and a running throw landing near front site
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3u0u41lrNlg&t=647s)
+
+## Raze defense
+
+- **D1084** [Raze defense] Throw the boombot early off the barrier toward the right of short, walk down short behind it and peek left; if you cannot get out, nade and fight there so the nade buys time to jump out.
+  - When: Raze holding A short on defense, with several teammates already on A so you can be proactive
+  - Why: The boombot clears your right side for you and the nade gives you time; this is one of the coach's favorite Raze plays on this map.
+  - VOD check: Look for Raze playing passive on A short when a boombot plus short peek was available; note whether the boombot clears the right and a nade is ready as backup.
+  - Exception: The boombot no longer travels the full length of short after a patch, so it is a partial clear only.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=121s)
+- **D1085** [Raze defense] Pick close positions for the nade spots, not just for the boombot; use the boombot as an extra option and the nade to stop the push, including against Sky Dog.
+  - When: Raze holding close range on A (top or near short) deciding why to stand there
+  - Why: The position is strong because a bounced nade at close range stops a rush; building the position around the boombot alone is a weaker reason.
+  - VOD check: Check whether Raze at close range has a nade ready for the rush and uses the boombot only as a supplement.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=199s)
+- **D1094** [Raze defense] Throw the nade early at the spot that lands where they would jump up on the box so the rush is cancelled, not a late nade that they push through; then place a Satchel so the Phoenix runs into a checkmate, and fight behind the nade.
+  - When: Enemy is rushing short with Phoenix, Sky Dog and flashes and you are Raze nearby
+  - Why: A slow nade only cancels Sky Dog; they keep swinging and push through it.
+  - VOD check: Check nade timing and landing spot relative to the enemy rush; late nades that land after they are already swinging are the mistake.
+  - Look for on screen: Look for the Raze nade thrown early at the box where the Phoenix would jump up, not a late nade after they are already swinging
+  - Exception: Nade position is the main change, not the idea of fighting.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=760s)
+- **D1226** [Raze defense] Jump throw the Satchel at the same time as the peek to gain extra movement and a swing from the jump.
+  - When: Raze jump peeking on Split A ramp
+  - Why: The coach sees the pro jump throw the Satchel on peek as a clean technique.
+  - VOD check: Check whether the Satchel is thrown with a jump during the peek.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8gxaSB846CM&t=185s)
+
+## Retake
+
+- **C1654** [Retake] Make fast and precise game decisions on retakes, especially with little time to defuse; save the grenade for a revive, or use a satchel from the rafters to kill the enemy.
+  - When: Retake with Raze that was slow
+  - Why: Slow retakes lose rounds even with kills.
+  - VOD check: Check retake speed and decisions.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=247s)
+- **C3158** [Retake] Rotate through CT and take CT or B tower, not through mid where you are very slow; retake B with Raze from Heaven rather than from CT or B alley
+  - When: Rotating to B site on Split as defender
+  - Why: It is easier and safer, and CT gives the upper ground; Raze grenade and C4 can rain fire on the enemies from Heaven
+  - VOD check: Check the rotation path
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=1708s)
+- **C3467** [Retake] Rotate through CT or Heaven (not through B itself) and throw the grenade at the plant spot to deny the bomb
+  - When: Retaking B site on Bind as Raze
+  - Why: Rotating through B means passing many enemy angles and a high chance to die without helping the team
+  - VOD check: Look for the rotation path used on a B retake
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2509s)
+- **D1429** [Retake] With boombot, go the control route and take breakable control, then retake. Without it, use timing to go site and look for fights, and grenade midsite. Taking breakable control is big.
+  - When: Retaking A on Lotus with Raze
+  - Why: Taking this space back gives a good chance to retake.
+  - VOD check: Check whether the retake takes breakable control or runs in without it.
+  - Look for on screen: Check the retaker comes from A Stairs and uses a boombot or utility to take breakable control before entering the site.
+  - Exception: If you are Heaven it is harder, so clear the corner.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_xvyKfVPiTU&t=118s)
+- **D1430** [Retake] Go via spawn, boombot the deep angle if wanted, and nade back or satchel out. Focus on Bend, since it is the hardest part of the retake. A deep grenade is good for that.
+  - When: Retaking C on Lotus with Raze
+  - Why: The Bend area is the hardest part of the C retake.
+  - VOD check: Check whether retakers clear Bend with utility.
+  - Look for on screen: Check retakers coming via C Hall or spawn send utility at Bend before entering (HUD label C Hall).
+  - Exception: Do not stand on the ledge, go from the box.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_xvyKfVPiTU&t=201s)
+- **D1486** [Retake] On C retake, use the nade to stop that peek, then Satchel out. For B you can use the nade and Satchel as well. You can also retake from Heaven because Raze can default and jump up to the ledge to peek.
+  - When: Forced to retake a site on Haven as Raze
+  - Why: Retake is hard on Haven, so use the nade and Satchel to create space.
+  - VOD check: Check retake utility usage.
+  - Exception: Dopai would rather flank through Link than retake.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=272s)
+- **D1668** [Retake] Use the grenade backside or bounce it toward default or the pillar instead of always going up Heaven with no utility; start nading back before the retake
+  - When: Raze retaking on Split and always coming up Heaven because it is safe
+  - Why: Always using the safe route makes you predictable and wastes utility
+  - VOD check: Check Raze grenade usage on retakes
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=opqP4DwAn_g&t=482s)
+
+## Retakes
+
+- **C1988** [Retakes] Use the ultimate to reposition to a spot where you can snipe, ideally a deeper spot so enemies do not know where you teleported. Predict where enemies will be pushed by your teammates' ultimate, and then use paranoia to take sensor-tower control and a shallow smoke at the choke so you can play inside it
+  - When: Retaking a site with an Operator, enemies have planted and you have Raze or Killjoy ultimates to use
+  - Why: Hidden position adds pressure and lets you use the Operator to snipe from city or tower
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=745s)
+- **C3455** [Retakes] Throw explosive utility (Raze grenade) at the plant spot or where you think the planter is to deny the plant
+  - When: Enemies are planting the bomb and you hear it
+  - Why: Denying the plant forces the enemy to retreat and replant under pressure
+  - VOD check: Check whether utility is thrown to the spot on the audio cue of a plant
+  - Exception: Coach says there is no exact lineup; he throws at where he thinks the enemy is
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=1391s)
+- **C3456** [Retakes] Take the direct route straight at the enemies (for example through Heaven) instead of long rotations around the map, and spam satchels at known positions before the push
+  - When: Retaking a site as Raze
+  - Why: Going directly keeps the retake fast, and satchels damage or kill players holding known angles
+  - VOD check: Check the retake route taken and whether utility is used before the entry
+  - Exception: Coach says to be unpredictable; the specific route depends on the site
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=1429s)
+- **W2566** [Retakes] Coordinate a retake plan with teammates before you commit; know what you will do after your first kill (look for the next enemy and think about their spam) instead of swinging blindly.
+  - When: Planning a retake with utility available (for example KO flash and Raze satchel)
+  - Why: He criticized spending the whole time thinking about nothing and then jumping without coordination; a plan after the first kill and covering utility from a teammate increases value.
+  - VOD check: Look at retakes where the Raze swings alone without waiting for flash or coordination.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=X3zXQeRaQvI&t=691s)
+
+## Rotations
+
+- **C2075** [Rotations] Do not rotate with the team if you need one orb or a kill to get ultimate so you can pick up the spike, and also because solo queue players are bad at tracking numbers. Flank from the lamps into the city to take A site control or backstab the enemies. If all enemies rotated to B give Raze a smoke to pick up the spike and rotate back to A
+  - When: You are Omen on Bind, take lamps control and teammates rotate to B site
+  - Why: Players have low game awareness of the numbers
+  - VOD check: Omen rotates with the whole team and loses the surprise flank
+  - Look for on screen: Check the minimap for the Omen sitting at A Lamps while teammate dots rotate to B; flag if the Omen follows the group instead of flanking from lamps toward city.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=610s)
+
+## Sentinel
+
+- **W350** [Sentinel] Bias the trip toward the sideways launch path around the window frame and test it in a custom game.
+  - When: Cypher expects Raze to satchel out of Hookah
+  - Why: The overhead obstruction can force a lateral exit that misses a wire aimed only at a normal drop.
+  - VOD check: Compare the wire height and angle to the airborne path.
+  - Exception: Recheck current collision, wire mechanics and alternate exits.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=aYo6E5ag0Ho&t=450s)
+
+## Settings
+
+- **C2590** [Settings] Put movement abilities (Jett dash and updraft, Raze satchel, Reyna dismiss, Chamber teleport) on mouse buttons and keep non-movement equip abilities on nearby keys like Q.
+  - When: Binding movement abilities
+  - Why: A movement ability on a far keyboard key makes you twist your fingers, miss the direction key, and dash the wrong way; on the mouse you can dash freely while WASD stays untouched.
+  - VOD check: Check for mistimed or wrong-direction dashes caused by finger gymnastics.
+  - Exception: Ability one can sit anywhere as long as it can be pressed instantly mid-fight.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kVz5yH3q6s8&t=628s)
+
+## Settings and setup
+
+- **C0608** [Settings and setup] Keep the three left-hand movement fingers mostly on WASD-level movement and reduce their workload; put movement abilities for agents like Jett and Raze on side mouse buttons; add a second jump key on the mouse wheel for bunny hopping; use number keys instead of the scroll wheel to select weapons
+  - When: Setting up keybinds
+  - Why: Less left hand workload gives fluid movement and makes it easier to settle and dash properly
+  - VOD check: Check keybinds if visible
+  - Exception: Controls are mostly personal preference.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=otNRjR4GU9k&t=389s)
+
+## Smokes
+
+- **C2389** [Smokes] Do not put the smoke straight on the angle or play inside it; create a cubby smoke position where your body is hidden behind the wall from enemy penetration and utility, and move in and out of the smoke when abilities like Raze boombot or Sky dog travel past
+  - When: Omen wanting to fight at close range with Judge, Shorty or Bucky around the smoke
+  - Why: Enemies penetrate the smoke or reveal you with boombot; the cubby protects from spam and utility
+  - VOD check: Check whether the Omen plays inside a plain smoke instead of a cubby
+  - Look for on screen: Check whether the Omen holds a close-range shotgun like the Judge behind the solid wall edge of a doorway (such as Bind B Window) instead of standing inside an exposed smoke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KfykW05Hv-g&t=630s)
+
+## Teamplay
+
+- **C2231** [Teamplay] Support that teammate with utility (a Raze mosh pit, a Gekko wingman for the site, flash for the Neon) and go in together because there is no going back at 3v5. Do not bait your team
+  - When: You push a site with a Neon teammate already going in and you are at a numbers disadvantage
+  - Why: Going in without support wastes the teammate
+  - VOD check: Player stays back with utility while a teammate pushes
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=VvAhr2R1uLo&t=404s)
+- **C3151** [Teamplay] Follow your Sova and protect the bomb and the planting instead of going alone to another position
+  - When: Raze or other player splits away from allies on attack
+  - Why: A player alone cannot be refragged and the team has fewer players on the site
+  - VOD check: Look for lone players on attack
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=1152s)
+
+## Teamwork
+
+- **C1670** [Teamwork] Do not take risky rep to kill an enemy Killjoy; fight together on refrag potential.
+  - When: Five versus three with Raze and Ascent attackers
+  - Why: You can easily win together.
+  - VOD check: Check team fights.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=948s)
+
+## Trading
+
+- **W2055** [Trading] Stay with your teammate and swing right with or behind them for a guaranteed trade; do not pincer from two sides.
+  - When: You and a teammate (for example Raze) are fighting one enemy together
+  - Why: A pincer is riskier since the enemy can isolate one of you, while being with your teammate makes a trade nearly guaranteed; the person who does the trade has the job that matters.
+  - VOD check: Look at the distance between teammates in a 2v1; two players apart at different angles versus together.
+  - said by bonkar, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=5yyqEbIvsBk&t=560s)
+- **C0598** [Trading] Do not peek first when the teammate is on a one-and-done angle; let the teammate take the peek, play stairs and swing wide to refrag; abuse fast peeks and high peek advantage to surprise close up
+  - When: Playing with a teammate (Raze) on a close angle, you take the first peek
+  - Why: The teammate's head is at the same level as yours and dies easily if he refrags; peeker's advantage gives surprise
+  - VOD check: Check who takes the first peek and positions
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=2700s)
+
+## Ultimate usage
+
+- **C3142** [Ultimate usage] Use it to trade in post-plant 2v2 or 1v1, or to enter a bomb site for free, not to chase kills
+  - When: Raze ultimate on attack
+  - Why: The enemies get scared and fall back or camp corners; use it to secure the round
+  - VOD check: Check ultimate use
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=671s)
+- **C3165** [Ultimate usage] Use it when the enemies push or on retakes, or at round start to hit an area where you expect the push
+  - When: Raze ultimate on defense
+  - Why: It controls the area under pressure
+  - VOD check: Look at the ultimate use
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=2440s)
+
+## Utility
+
+- **W3267** [Utility] Use the nade, boombot, Satchel or ultimate before taking the duel, because Raze utility gives a direct advantage in fights; use it when the enemy has to fight you
+  - When: As Raze, a duel against a known angle where the player dry peeks or stays passive instead of using utility
+  - Why: Most agents have no utility that gives a direct duel advantage but Raze does; you cannot respect a Raze, so you force the enemy into a worse fight
+  - VOD check: Look for Raze taking an angle with no utility thrown first
+  - said by dopai, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=5s)
+- **C0510** [Utility] Destroy nanoswarms with lineups (for example Raze grenade or Sova arrows) before entering, and in post-plant clear the spike by listening, looking at the ground, above and in corners to find the nanoswarms
+  - When: Entering a site or clearing the spike against Killjoy nanoswarms
+  - Why: Ranked players do not destroy utility in time, and wasting about 10 seconds searching is costly
+  - VOD check: Look for deaths to uncleared nanoswarms
+  - Exception: Patch/meta dependent (video date): duration change.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pc9AXMW6zso&t=160s)
+- **C0916** [Utility] Put it behind cover at the entrance so enemy Raze grenades, Fade Haunt and other abilities are destroyed, and take the area for free
+  - When: Using Veto Interceptor on attack to take space
+  - Why: It negates enemy projectiles in range
+  - VOD check: Check whether attackers take space under Interceptor
+  - Look for on screen: Check whether the attacker places the Interceptor tucked behind entrance corner cover on the minimap/POV before pushing through to take space.
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=1018s)
+- **C0917** [Utility] Hide it because enemies close to it can see and hear it, and they can sidestep it; use it like Killjoy Alarmbot and combine it with Raze utility, Odin or Phantom to finish enemies who are tethered and decayed
+  - When: Placing Veto Chokehold
+  - Why: Enemies inside the circle are tethered and lose HP, so two body shots kill instead of a headshot
+  - VOD check: Check whether the Chokehold is hidden and combined with damage
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=1058s)
+- **C1277** [Utility] Do not rely on suppress; it only lasts 7 seconds. Reveal the setup and destroy the utility first before anything else, using guided salvo if Sova or Raze do not do it. Be precise and careful not to hit your teammates, such as placing rockets on opposite ends of Cipher setups on Haven C garage. If one projectile can destroy multiple setups, do so and use the second to pressure.
+  - When: Enemy Sentinel guards the site with utility.
+  - Why: Suppress is too short.
+  - VOD check: Check whether Sentinel utility is cleared before the execute.
+  - Look for on screen: Check whether Tejo drones down the choke to reveal Sentinel setups and utility before spending salvo or entering.
+  - Exception: Good Ciphers reset trips before you destroy them.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=358s)
+- **C1690** [Utility] Jump spot the spike, waste time while the teleport and trademark recharge, then use the trademark as bait to peek the Raze.
+  - When: One versus one against an enemy Raze with a teleport and trademark
+  - Why: Trademark gives bait without risk.
+  - VOD check: Check use of bait.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=1414s)
+- **C1845** [Utility] Use the Raze ultimate close to enemies because the explosion radius can kill; if you only have an Operator for the retake play slower and wait for a mistake while pushing with teammates at a proper distance to refrag
+  - When: Retaking against a planted spike with an enemy Sage wall and Raze ultimate
+  - Why: The ultimate's big radius works even when a wall blocks a direct hit
+  - VOD check: Check ultimate usage in retakes
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=877s)
+- **C3147** [Utility] Drop it right on the ground at the spot to be certain you lure out the enemy; there are several lineups
+  - When: Raze grenade used to lure enemies
+  - Why: A grenade thrown too deep misses the target
+  - VOD check: Look at grenade placement
+  - Look for on screen: Check whether the Raze grenade lands directly on the floor at the target choke or box spot shown so enemies are forced off the angle rather than bouncing past it
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=951s)
+- **C3435** [Utility] When you hear enemies push B, use Jett ultimate or Raze satchel and ultimate creatively to kill them; think of unique uses for each agent.
+  - When: Defending B or A on Ascent with Jett or Raze
+  - Why: These utilities punish pushes in the close sites.
+  - VOD check: Check whether the Jett or Raze player makes good use of ultimates and satchels in defense.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=1165s)
+- **C3468** [Utility] Throw the satchel first to open the teleporter doors, then send the grenade, Boom Bot or ultimate through
+  - When: Using Raze abilities through the Bind teleporter
+  - Why: The satchel opens the doors instantly but the grenade and the ultimate stick on the doors until they open
+  - VOD check: Check whether the player throws abilities into closed teleporter doors with no effect
+  - Look for on screen: Look for the satchel being thrown first at the teleporter doors and the grenade, Boom Bot or ultimate thrown through only after the doors open; check the glow and doors open before the second ability is thrown
+  - Exception: Coach says this can waste abilities when the enemy is not there
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2586s)
+- **C3469** [Utility] Use Raze's utility to destroy the wall as soon as possible and engage the enemies behind it
+  - When: Enemy Sage places a wall as you attack with Raze
+  - Why: Raze counters Sage walls with her explosive abilities and that makes the engagement quick
+  - VOD check: Look for how long a wall stays up when an explosive agent is on the team
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2866s)
+- **C3584** [Utility] Use abilities around corners where enemies cannot see you, and bounce them off walls rather than throwing them directly into sight; ask whether it is safe to use the ability.
+  - When: Using Raze's Boom Bot, an arrow, a grenade or similar utility in early rounds
+  - Why: Showing yourself while using utility gets you killed by someone holding a Guardian or Sheriff.
+  - VOD check: Check whether the player is exposed to enemy lines of sight while throwing utility.
+  - Look for on screen: Check when Raze deploys the Boom Bot near the Split B Link doorway whether she stands safely behind the wall corner and bounces it off the wall rather than peeking into sight.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FI1SZjWa_uU&t=890s)
+- **C3712** [Utility] Throw Raze's cluster grenade through the teleporter so it opens the doors and goes straight into B window section; enemies will think someone opened the doors behind them.
+  - When: Defending or attacking Bind B with Raze when enemies are stuck at B window
+  - Why: Enemies cannot react in time to the cluster grenade coming from behind.
+  - VOD check: Check the grenade lineup through the teleporter and enemy positions at B window.
+  - Look for on screen: Look for a grenade thrown through the teleporter so the doors open and the blast lands in B window, with enemies at B window turning around.
+  - Exception: Patch/meta dependent (closed beta video, Bind and Raze kit changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=525s)
+- **D0945** [Utility] Swing right after you throw your own utility, such as a Deadlock net or Raze grenade, for example swinging after a grenade on short on Bind
+  - When: Taking a duel after using your own utility
+  - Why: It is a sure way to get kills after utility
+  - VOD check: Check whether the player swings immediately after their own utility lands
+  - Exception: Flash and swing is the obvious example but there is an exception covered later (see flash agent rule).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=155s)
+- **D0962** [Utility] Satchel inside the cage and after the kill throw the boombot to see what timings you can get, spam if there is one in the smoke, and satchel towards short to make chaos if the boombot goes straight
+  - When: After killing someone in a cage when you hold Raze utility
+  - Why: Boombot gives info and timings after a kill, and it was not used in this round
+  - VOD check: Check whether the player uses the boombot after a kill
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=240s)
+- **D0971** [Utility] Look down at your utility and use your entire kit, even if it is bad, until you get a feel for it
+  - When: Still using too little utility as Raze
+  - Why: You need to get a feel for what the utility looks like
+  - VOD check: Check how often the kit is used
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=675s)
+- **D0986** [Utility] Save your grenade for the execute so you can break trips, turrets and alarm bots instead of using it for early map control
+  - When: Using Raze grenade and utility on attack against Cypher or Killjoy
+  - Why: Executes convert more when you keep the extra util
+  - VOD check: Check whether the grenade is available when the execute needs to break utility
+  - Exception: In low Elo and rifle to rifle rounds this works even more.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=pmkYrCQLuAo&t=205s)
+- **D1089** [Utility] Lead most of your fights with the nade (it resets) and think in terms of utility combos rather than kills from positioning alone.
+  - When: Raze dies on defense with the nade still unused
+  - Why: The nade is Raze's most powerful ability; dying without it usually means a mistake.
+  - VOD check: Count how often Raze dies with the grenade not thrown, and whether swings follow a nade, Satchel or boombot.
+  - Exception: Not an absolute rule; generally true.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=439s)
+- **D1574** [Utility] Do not waste the boom bot on a jump peek; save it until you are inside the site
+  - When: Raze with boom bot on Lotus calling or thrown early to jump-peek at a site entrance
+  - Why: Dopai calls an early bot thrown at the entrance the worst use of it
+  - VOD check: Check where and when the boom bot is thrown in the round
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0KdoNfglVgs&t=176s)
+- **D1575** [Utility] Use a single satchel together with the grenade: the satchel is only meant to get you past the angle and let you kill the player the grenade hit. A double satchel lands too far and the defender can swing on you
+  - When: Raze throws a grenade at a site and then satchels in to get past an angle
+  - Why: The extra distance puts you in open space where a defender can swing onto you after the grenade
+  - VOD check: Check whether the player double satchels after a grenade and lands too far from the grenade
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0KdoNfglVgs&t=218s)
+- **D1577** [Utility] Either pre-nade early or satchel to Rubble early; do not do neither. If you do neither and they come, you will likely die
+  - When: Raze on A site on Lotus is hit by enemy pushes and has not used early utility
+  - Why: Without early utility, the enemy punishes the lazy positioning
+  - VOD check: Check whether Raze uses grenade or satchel early on A site in the rounds she died
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0KdoNfglVgs&t=350s)
+- **D1695** [Utility] Put a trip in the heaven area if the enemy starts B early, which is more common when they have Raze; without Raze, Skye or Fade they are less likely to default B and break it.
+  - When: Deciding whether to put a tripwire in a spot the camera already covers
+  - Why: With a Raze the enemy default B main and break the cam and trips, which makes your B heaven setup weaker; without those agents it matters less.
+  - VOD check: Check the enemy comp on the scoreboard and whether the Cypher's trips match the likely enemy default.
+  - Look for on screen: Check whether Cypher's tripwire on B Site covers the upper heaven/walkway or split lane rather than duplicating the area already watched by the camera.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=640s)
+- **D1814** [Utility] Use the grenade on mid site and push, using your gun advantage; fight the enemy at snowman; do not let a scout scale up on you.
+  - When: Raze with a grenade and Satchel and an enemy at mid site and snowman
+  - Why: Pushing and dying is better than playing passively at yellow; if getting beaten, work on being more aggressive instead of stopping.
+  - VOD check: Check whether the grenade is used on a known enemy position.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=360s)
+- **D1819** [Utility] Do not throw the grenade for about 50 damage; the grenade is valuable and should be saved.
+  - When: Raze with a grenade deciding to throw it for a small amount of damage
+  - Why: Wasting grenades for little damage loses the value of the kill.
+  - VOD check: Count grenades thrown for little effect.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=735s)
+- **D1919** [Utility] Do not throw the wall up if your Raze or teammate is flanking and will clear mid; the wall would cut off the refrag.
+  - When: Teammate is flanking from A and clearing mid for you and you are about to throw a wall
+  - Why: A wall in front of a flanking teammate cuts off the refrag.
+  - VOD check: Look for a wall that blocks the teammate's refrag.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=396s)
+- **D2005** [Utility] Throw the nade from a standing position with a left click from a good range, instead of running and clicking, and ping the position on the map.
+  - When: Raze throws a grenade and runs to throw it
+  - Why: Throwing while walking is inconsistent.
+  - VOD check: Look at nade accuracy.
+  - Exception: Coach says it is worth testing.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=phGxtEKfgN8&t=124s)
+- **W1072** [Utility] Spend the utility, for example Raze remote or Jett knives, on the high-odds fight; accept that you may waste it and take a decision that wins most of the time.
+  - When: Having a strong utility play available but fearing that the enemy may not be there to be hit
+  - Why: Burning utility for a fight that has about a 70 percent chance of converting is worth it; waiting for certainty leaves you with a worse position and unused utility.
+  - VOD check: Player dying with unused utility, or holding utility in a fight that clearly called for it.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=r-s0jk0m_yc&t=82s)
+- **W119** [Utility] Assign one defender to destroy the bot while the other holds the swing.
+  - When: Two defenders contest Hookah against Raze’s Boom Bot
+  - Why: The entry cannot rely on both defenders turning to the bot.
+  - VOD check: Verify the pair’s crosshair assignments when the bot appears.
+  - Exception: Reassess if the attackers layer other clearing utility.
+  - said by woohoojin (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=2VzDMaSO3uw&t=104s)
+- **W1203** [Utility] Use the Gekko flash with the Sky flash so both land together and Brimstone can jiggle and throw the molly immediately; also throw the Brimstone molly default and add a Raze grenade lineup to Hell instead of wasting util
+  - When: You flood out with Sky and Gekko flashes together with Brimstone on defense
+  - Why: Combining the flashes with the molly start gives a faster and cleaner flood out, and dropping Hell with no util is suboptimal
+  - VOD check: Util is thrown in separate moments instead of together, and Hell is left without a grenade
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=771s)
+- **W1929** [Utility] Do not support flash for teammates at the start of the round; keep your flash for your own fight after a kill or for a clear off angle.
+  - When: Phoenix or Raze style flashes thrown to help a teammate peek around a corner (support flashing) at round start in low ELO
+  - Why: Flashing early telegraphs the push and slows you down, which gives the enemy time to counter; player coordination is not reliable at this ELO.
+  - VOD check: Look for flashes thrown at round start that reveal the site being pushed and result in the enemy countering.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=s9CAD6UXU0A&t=1829s)
+- **W1961** [Utility] Throw the boom bot when the enemy does not know your position yet; skip it on rounds where they already know you are coming, as giving it away reveals nothing new, but also do not send it through a smoke that you will never peek with because it then does nothing.
+  - When: Deciding whether to throw Raze boom bot at the start of a push or retake
+  - Why: The boom bot reveals your presence, so it only matters when position has not been revealed; sending it through a smoke you never peek with wastes it.
+  - VOD check: Look for boom bots thrown in rounds where enemies clearly already know the attack (aink or retake), or thrown into a smoke the team will not use.
+  - Exception: He notes this is explained after rounds from specific situations, such as retakes where the enemy expects the rotation.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=EZCk6ZNXJ_8&t=715s)
+- **W211** [Utility] Plan who will swing or take the vacated ground before the grenade lands.
+  - When: Raze throws a grenade into a contested position
+  - Why: The damage zone is brief and a displaced enemy may simply return.
+  - VOD check: Check follow-up during the displacement window.
+  - Exception: If the grenade forces a trapped player into your held line, hold the exit instead.
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=zjPw22eycag&t=1530s)
+- **W2264** [Utility] Place the grenade so it blows up right where the fight happens, close enough that the second man can swing out on the explosion
+  - When: A Raze throws a grenade to help a Phoenix teammate who is second man, but it lands too far back from where the enemy actually stands
+  - Why: A grenade that lands far back is not good enough for a Phoenix who has no dash, no satchel and no speed buff, so he cannot beat the enemy timing
+  - VOD check: Watch the damage or explosion location of the teammate's grenade versus where the enemies are standing when the teammate peeks
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=95s)
+- **W3269** [Utility] Aim up and press Satchel immediately after contact, then re-peek to fight; sometimes Satchel before the nade
+  - When: Close range fight within about ten meters right after contact as Raze
+  - Why: Good Raze players do this instinctively after contact and the Satchel gives the advantage in a close fight
+  - VOD check: Look at close range contacts and whether the Satchel is thrown right away
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=297s)
+- **W3271** [Utility] Be ready to double press the Satchel button instantly after the kill to escape the trade
+  - When: Raze gets a kill and is likely to be traded in a close fight
+  - Why: The delay was why the player died after getting the kill
+  - VOD check: Look at the time between the kill and the Satchel press
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=465s)
+- **W3272** [Utility] Angle the boombot slightly toward the left so it sees everyone over there, then throw the nade and gun out; the boombot turns around after a bounce
+  - When: As Raze, a close fight where you suspect an enemy on the left side
+  - Why: The boombot has a wide vision cone and takes a fight from 50 and 50 to better; it can scan an enemy who thinks he dodged it
+  - VOD check: Check where the boombot is aimed relative to the likely enemy positions
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=587s)
+- **W3278** [Utility] Take the duel head on with your own utility instead of waiting for a flash that the enemy can dodge
+  - When: Raze has a numbers advantage and asks Skye for a flash to take the duel
+  - Why: In high elo the Skye flash is easy to look away from and gives them a duel; Raze can fight with her own utility
+  - VOD check: Check how the player gets the duel with a teammate flash versus own util
+  - Exception: He says the flash is fine for other agents.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=1212s)
+- **W3281** [Utility] Cancel the ultimate animation by using the Satchel immediately, and take duels with utility instead of dry
+  - When: Raze with ultimate and Satchel ready in a fight
+  - Why: The player used no ultimate, positioned so he could not use it and took fights dry
+  - VOD check: Look for Raze ultimate use and Satchel cancel timing
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=1374s)
+- **W3284** [Utility] Wait for the teammate knife or flash before you enter, and do not use your own boombot or clear space already cleared by the knife
+  - When: Entering a space as Raze when a KAY/O knife or an Omen flash is about to give info
+  - Why: The player cleared back platform that the knife already covered, panicked and got shot in the back
+  - VOD check: Look for entries that happen before the teammate utility lands
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=1663s)
+- **W3287** [Utility] Bounce the boombot so the enemy thinks he has timing on you and then fight him
+  - When: Raze boombot used against a jump peek timing at a corner
+  - Why: The bounce makes him swing wide or jump peek at the wrong moment and gives you an advantage in a duel
+  - VOD check: Look at whether the boombot bounces off a wall before the fight
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=2380s)
+- **W3288** [Utility] Count how many threats remain after teammate utility; do not enter while too many defensive options are available to the enemy
+  - When: Raze entering a site with Satchel without enough information
+  - Why: Watching pro Raze, he does not enter if all threats are live; the player was dying for free from entering with insufficient info; study by pausing a Raze VOD when he throws Satchel and list the threats
+  - VOD check: Pause footage right when the Raze throws Satchel and count the unchecked angles
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=2460s)
+- **W346** [Utility] Prefer a grenade informed by contact when cheaper utility can do the first job. Use it now if waiting risks losing the chance.
+  - When: Raze can spend Paint Shells on an unconfirmed position or wait for a cue
+  - Why: The tradeoff is between a better target later and dying with the grenade unused.
+  - VOD check: Check what was known at the throw and whether holding it would have been safe.
+  - Exception: A planned denial grenade can have value without damage.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LKCoTT7Geco&t=935s)
+- **W706** [Utility] Aim the grenade lower so it damages Jet where she dashes out, and not where it bounces into the smoke, so Jet is isolated and fighting alone.
+  - When: Attacking with Raze when the enemy Jet is about to dash out of a smoke after an Omen blind, with other enemies close behind her in the smoke.
+  - Why: The teammates behind Jet will not walk out into the grenade, so Jet has to fight for her life alone.
+  - VOD check: Look at where the Raze grenade lands relative to the dashed out Jet and how much damage it deals.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=10s)
+
+## post-plant
+
+- **C0477** [post-plant] Plan to fight more aggressively because there is no passive spot, and use lineups from A main with Brimstone, Viper, Sova or any grenade or Molotov except Raze
+  - When: Post-plant on A site on Summit
+  - Why: The skybox is open from spawn to the site
+  - VOD check: Check post-plant lineups
+  - Look for on screen: Look for post-plant utility thrown from A main toward the site (grenade or molly lineups) while players fight forward and do not sit passive after planting
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1249s)

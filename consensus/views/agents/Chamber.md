@@ -1,0 +1,1419 @@
+# Agent: Chamber
+
+232 rules. Rules said by more coaches come first in each topic.
+
+## Adaptation
+
+- **W3061** [Adaptation] Update your mental map using what the enemy actually did in the previous rounds, such as a Chamber that has been on arcade three rounds in a row.
+  - When: On later rounds you keep assuming enemy agents play their usual spots from earlier games
+  - Why: Your read in round four should come from this game, not from habits of past opponents; clearing for ghosts of games past wastes time.
+  - VOD check: Player clearing the usual rat spot when the enemy has been elsewhere all game.
+  - Exception: Round one reads should follow the expected agent positions.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JOqLLnNrHiE&t=1578s)
+
+## Agent usage
+
+- **B0001** [Agent usage] Do not put the trip on the flank every pistol round. Take aggressive plays when you take site, and save the trip for the post-plant where a trip plus pistol is very annoying to clear.
+  - When: Playing Chamber on a pistol round and tempted to place the trip on the flank
+  - Why: A flank trip only pays off if the enemy actually flanks. Saving it gives more reliable value.
+  - VOD check: Check whether Chamber places the trip on a flank on pistol rounds and whether it ever triggers or is simply wasted.
+  - Exception: Maybe the enemy flanks pistol rounds, in which case the trip could get value.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=38s)
+- **B0004** [Agent usage] Do not place teleports very early in every round. Use deeper, more annoying spots and place them when you are pushing or fighting; early short teleports are fine sometimes.
+  - When: Placing teleports for Chamber on attack
+  - Why: A deep teleport is harder for the enemy to deal with, and placing it with team pressure gets more value than placing it by habit.
+  - VOD check: Check when and where the teleport is placed each round, and whether it is placed at the same early spot every time.
+  - Exception: Short teleports can be very strong in the right spot.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=198s)
+- **B0231** [Agent usage] Smoke the bomb and keep annoying the enemy with stars and the Chamber moving in; so as soon as the enemy shoots the player on the bomb, they are annoyed and you can play off each other.
+  - When: Astra smokes the spike while a teammate has to shoot the player defusing and a Chamber is close
+  - Why: The smoke and the Chamber together give a safe way to contest the spike.
+  - VOD check: Check how the player uses stars around the spike and whether teammates are close.
+  - Look for on screen: In a post-plant situation around B Site/Arcade as Astra, check whether she keeps stars placed on the spike/angles and activates smokes/utility while a teammate stays close to fight anyone tapping the bomb.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=214s)
+- **B0259** [Agent usage] Use pathing: dash on top of your Chamber for an over-under on the left side while he peeks right; land in your smoke, spot things and play on top; use an updraft in the cage for a high position.
+  - When: Jett with an entry Chamber peeking on one side
+  - Why: Over-under with a teammate gives double angles and Jett's tools let you get on top.
+  - VOD check: Look at whether Jett uses vertical pathing with a teammate.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FZESsnkwUyw&t=605s)
+- **B0321** [Agent usage] Pop the Seekers so they follow the Chamber, and flash while he shoots at the seeker.
+  - When: Skye against a Chamber with an Operator.
+  - Why: The Chamber has to shoot the seeker, which opens him to the flash; this is very annoying for an Operator player.
+  - VOD check: Check whether Seekers and flashes are combined against an Operator player.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=308s)
+- **B0361** [Agent usage] Vary the TP and sometimes put it at a forward angle to take the first angle and force utility; buy the Shorty to answer a diver dropping in.
+  - When: Chamber on defense against a Waylay dive.
+  - Why: Forcing early utility out of them and a shotgun against a shotgun is solid; the forward TP risks being dived.
+  - VOD check: Check whether the TP is always in the same place and whether a Shorty is bought versus a diver.
+  - Look for on screen: Across defense rounds against dive agents, check on the minimap whether Chamber varies his teleport marker across forward A-site angles rather than keeping it in the same passive spot, and check the buy HUD for a Shorty.
+  - Exception: A forward TP can be dived by Waylay.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=231s)
+- **B0364** [Agent usage] Decide ahead how much your TP is worth versus that comp; trading it for two enemy abilities (Prowler and slide) is probably worth it.
+  - When: Chamber playing aggressive in lobby against a specific comp or team.
+  - Why: It changes the execute and gives information one to two seconds earlier, so the Molotov for the choke can be used.
+  - VOD check: Check when the player uses TP in lobby.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=343s)
+- **B0368** [Agent usage] Stand in the open and tank the Prowler, then TP out slightly before it hits you so you are not blinded.
+  - When: Chamber when the enemy has no flashes and uses Prowler.
+  - Why: Many players peek before the Prowler is broken; waiting on the TP wastes the Prowler.
+  - VOD check: Check how long the player stands before the TP.
+  - Exception: If the enemy has flashes this does not work.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=470s)
+- **B0370** [Agent usage] Take more first picks and play up; tell the Waylay to shoot the Prowler for you; make the enemy communicate and think.
+  - When: Chamber on defense against a dive comp where the player is too passive.
+  - Why: They cannot force you away: they cannot flash you; the teammate helps you in fights.
+  - VOD check: Check whether the player starts too deep.
+  - Exception: If Neon slides or Waylay dashes immediately it is a win.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=552s)
+- **B0444** [Agent usage] Look at the mini-map, jiggle and make yourself big so the enemy has to look at you; if they do not, kill them.
+  - When: Duelist entering while teammates (Waylay, Chamber) have not arrived yet.
+  - Why: It forces attention on you and gives teammates time to come around.
+  - VOD check: Check whether the player uses the mini-map to time the entry with teammates.
+  - said by bonkar (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=A7j5PtROtJw&t=172s)
+  - ⚠ Coaches disagree: Jiggle and make yourself big versus swing instead of jiggling
+- **C0037** [Agent usage] You do not always need Headhunter and Trademark; you can take a Trademark and Headhunter light shield with a Classic. Place the teleport in the right corner of the choke point so it lets you take any fight with teammates
+  - When: You play Chamber on an execute into a cramped site like Lotus C
+  - Why: Claustrophobic sites favor the Classic triple shot
+  - VOD check: Check teleport placement and weapon choice
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=600s)
+- **C0084** [Agent usage] Still take the fight: use the teleport peeker advantage for a dead-zone shot with the Headhunter. Do not skip a safe chance to get a kill
+  - When: You are Chamber with a teleport and Headhunter and you just spent shots from the Outlaw, and one enemy position is already known
+  - Why: Every safe opportunity you skip is a missed opportunity
+  - VOD check: Look for passive rounds where the Chamber had the teleport and Headhunter ready but did not take a safe shot
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=74s)
+- **C0085** [Agent usage] Do not lose the timing to fight with teammates by reloading; the Headhunter reload is about 3.8 seconds. Pull the Headhunter out and go fight with the team
+  - When: Chamber teammates are moving out to fight and your Headhunter is not loaded
+  - Why: Treat the Headhunter like any other weapon (Operator, Vandal, Phantom); there is no time for a long reload when enemies are already out
+  - VOD check: Look for reloading while teammates are in contact
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=108s)
+- **C0096** [Agent usage] Practice having a finger on the teleport key while you shoot, so you teleport as the bullet leaves the weapon. Do not commit to the fight
+  - When: You take a peek with a one-tap weapon (Guardian, Headhunter, Marshal, Outlaw or Operator) with Chamber teleport
+  - Why: Fast teleport keeps you alive and gives you a free kill
+  - VOD check: Check the time between the shot and the teleport
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=795s)
+- **C0236** [Agent usage] Chamber, Iso and Jet are the best agents to tank the Raze ultimate (shield, dash, teleport); play a more passive setup that still gets a kill and lets you dodge or tank the ultimate; teleport away after the kill and reset the teleport
+  - When: The enemy Raze has her ultimate and you choose an agent or setup
+  - Why: Escape tools dodge the ultimate
+  - VOD check: Check setup choice into enemy ultimates
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=633s)
+- **C0238** [Agent usage] Put the Trademark for flanks and lurks, place the teleport in a corner so you can fight enemies on tower if your team goes there; support your teammates when they run it down and fight together
+  - When: You play Chamber on a first round attack execute with a Bandit
+  - Why: Chamber setup supports teammates
+  - VOD check: Check setup placement
+  - Look for on screen: On a Split attack execute with Chamber, check that the Trademark trip is placed across the Sewers doorway choke to catch flanks and lurks.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=753s)
+- **C0277** [Agent usage] Use the teleport to get onto a secondary off angle or safe angle from which you can take a second pick
+  - When: Playing Chamber after getting a first pick
+  - Why: Efficient teleport use lets you follow the first kill with another pick from an angle enemies do not expect
+  - VOD check: Check that after a Chamber kill he teleports to a safe off angle instead of staying on the same spot
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=10s)
+- **C0367** [Agent usage] Play semi-aggressively with a teleport setup that lets you surprise enemies on timing, and cover the teleport spot with your Trademark so you cannot be killed there
+  - When: Playing Chamber on attack or defense
+  - Why: The setup gives a safe trading position with teammates and a safe reset
+  - VOD check: Check where the teleport is placed and whether it is covered
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=50s)
+- **C0378** [Agent usage] Chamber and the Operator work well because you can abuse the peeker's advantage and one body shot is one kill, rather than gambling on headshots
+  - When: Choosing a weapon or agent on high ping
+  - Why: Operator is the most consistent weapon on high ping
+  - VOD check: Check ping against agent and weapon
+  - Exception: Only on high ping.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=511s)
+- **C0384** [Agent usage] Play more passively with the Operator but with teleport available take fights and peeks without fear
+  - When: Playing Operator on attack as Chamber
+  - Why: The teleport gives a safe reset
+  - VOD check: Look for Operator deaths
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=716s)
+- **C0443** [Agent usage] Use the freedom the agent gives: lurk, flank, anchor sites or play with the team, use the teleport as a free potential kill and abuse the free Operators
+  - When: Playing Chamber in ranked solo queue
+  - Why: Your team is not reliant on what you do, and the Operator is a very strong weapon everyone should master
+  - VOD check: Check whether Chamber uses teleport and Operator for solo impact
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=236s)
+- **C0632** [Agent usage] Prefer agents with high solo carry potential (such as Tejo, Omen, Jet, Raze, Veil, Chamber) in low elo (Iron 1 to Diamond 3) and consider team play controllers like Miks only in medium elo (Ascendant 1 to Immortal 2) where coordination can be expected
+  - When: Picking a main agent in ranked solo queue
+  - Why: In low elo teammates cannot use your support utility value, and Miks is team oriented rather than solo carry
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026); semi-aggressive support players or Clove and Brimstone mains may like Miks.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TOFSAVqvQf4&t=591s)
+- **C0645** [Agent usage] Use the teleport for the initial duel to take space, info, first contact and the first pick; use Trademark to reveal enemies, cover flanks and lurks; Chamber relies heavily on mechanical skill
+  - When: Playing Chamber in ranked
+  - Why: The teleport gives the value; the Operator ultimate and Sheriff make a strong weapon economy
+  - VOD check: Check whether the Chamber teleports for first contact or for escape
+  - Exception: Patch/meta dependent (2026): bottom of S tier; not for every player.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=960s)
+- **C0647** [Agent usage] Pick Cypher or Chamber if you want a sentinel; play aggressive with cages and a shotgun, or passive; place trips in tricky spots because in low elo players rarely react in time to destroy them
+  - When: Playing Cypher in ranked
+  - Why: Cipher's kit is versatile for info, space and both playstyles
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): top of A tier after trip wire nerfs.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=1242s)
+- **C0818** [Agent usage] Do not sit passively around the Teleport watching teammates die; use it for initial space and safe fights, and reset it if it is not useful; play with your teammates, refrag and get impactful kills
+  - When: Playing Chamber on attack after setting a Teleport
+  - Why: The Teleport is an escape and space tool like Jett dash; your priority is winning the round with your team, not staying near the circle
+  - VOD check: Check whether the Chamber stays idle around the Teleport while teammates fight
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=140s)
+- **C0854** [Agent usage] Prefer agents that are consistent, versatile and self-sustainable, such as Phoenix, Omen, Clove, Chamber, Jet, Reyna and Raze, which have consistent setups, can handle many scenarios and create outplays on their own
+  - When: Picking an agent to play in ranked solo queue
+  - Why: In solo queue you cannot rely on teammates, so a kit that works on its own makes you more reliable
+  - VOD check: Check whether the agent chosen has a solo-viable kit for the player's situation
+  - Exception: Team-play agents can be strong when the team coordinates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2l2xO0OVVDE&t=45s)
+- **C0862** [Agent usage] Chamber is strong for solo queue because his global Trip covers the flank and lurk, his Teleport gives a second chance to take another fight in low and medium elo, he works off angles and vertical positions, and he has a free sniper ultimate when utility is low
+  - When: Playing Chamber in solo queue
+  - Why: It makes it easier to make solo space, take solo picks and dodge abilities
+  - VOD check: Check whether the Chamber uses Trip for flank cover and Teleport for a second fight
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=481s)
+- **C0864** [Agent usage] Do not main Deadlock or Sage as a solo sentinel in solo queue; use them only in high elo (after Immortal 3) on some maps or as a secondary sentinel paired with another that holds flanks and lurks, for example Chamber, Veto or Vyse
+  - When: Playing Deadlock or Sage as a solo sentinel
+  - Why: They lack solo carry impact, versatility and flank cover
+  - VOD check: Check whether the sentinel on the team can cover the flank
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=706s)
+- **C0918** [Agent usage] Use it to tank enemy ultimates or utility, such as standing in Brimstone ultimate and killing with a Vandal or Phantom, or running through Breach ultimate with a teammate to reach a site; take many small duels in tight corridors and off angles and regen between fights; it does not counter Jett knives or Chamber Operator
+  - When: Using Veto ultimate
+  - Why: The ultimate gives immunity to abilities and regen between fights for the whole round
+  - VOD check: Check whether the ultimate is used to tank utility and take many duels
+  - Look for on screen: When the Veto ultimate ("EVOLUTION") bar is active above the health HUD, check whether the player uses it to push through enemy utility and take consecutive duels rather than playing passively.
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=1191s)
+- **C0925** [Agent usage] Pick Cipher or Chamber as sentinel, Gekko (then Breach or Fade) as initiator, Omen as controller, and Jett or Yoru as duelist; avoid Vyse and Sova below Immortal 1 and avoid double controller (Viper) below Immortal 3
+  - When: Solo queue pick on Corrode, rank below Immortal 1
+  - Why: Cipher tripwires and camera suit the paper-thin walls and setups; Chamber's teleport covers a choke; Gekko is versatile and self-sustaining; Omen has the highest win rate; Yoru teleports solve the slow rotations; Vyse and Sova are hard to carry with and double controller costs win rate in lower lobbies
+  - VOD check: Check the agent picks against the map and the player's rank and whether the pick fits the team
+  - Exception: Patch/meta dependent (Corrode guide). Almost any agent can work on this map; Sova is strong at Immortal 1 and above, Vyse is strong at Immortal 1 and above, and Clove or Astra are alternatives at high rank.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=30s)
+- **C0979** [Agent usage] Choose the agents that suit your play style and not just the tier list: a mechanically strong player can pick Iso, Chamber or Clove; a passive player with strong lurking and clutch timings can pick Cypher
+  - When: Player choosing an agent pool
+  - Why: No perfect agent pool exists, and the best pick is the one that fits the player's strengths
+  - VOD check: Check whether the agent fits the player's strengths
+  - Exception: Patch/meta dependent (video 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lQXeS_mr2EQ&t=2735s)
+- **C0991** [Agent usage] Choose agents by play style rather than role category: for a Yoru main (misdirection, repositioning, mind games) the best secondary is something like Omen rather than Cipher; Chamber and Killjoy are both sentinels but support very different play styles
+  - When: Player picking a secondary agent or choosing agents by role
+  - Why: Agents sharing patterns and instincts let you carry experience across and learn win conditions faster
+  - VOD check: Check whether the agent pool shares a common play style
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kfwmxAVeMbA&t=300s)
+- **C1025** [Agent usage] Do not main Chamber above Immortal 3; the teleport takes a bit long and you die in the middle of teleport even after a one second fight; Omen is a better choice there; Chamber is still strong in low and medium elo if mechanics are above average
+  - When: Chamber main in high rank
+  - Why: Players above Immortal 3 have reaction time and mechanics that punish the teleport delay
+  - VOD check: Check deaths mid-teleport
+  - Exception: Patch/meta dependent (video date unknown).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1425s)
+- **C1079** [Agent usage] Play her in a cheesy way on claustrophobic maps with careful dashing and teleport; her teleport works in mid-air, so shotguns and Chamber and Jett setups can be abused safely
+  - When: Playing Veil
+  - Why: Veil lacks cover when taking space on attack so you must be careful where to dash
+  - VOD check: Check Veil positions on claustrophobic maps
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=2300s)
+- **C1205** [Agent usage] Use the teleport to bait enemy utility or to dodge it. While you have it you can play a bit more aggressive and make enemies waste abilities before teammates die to them. Always pay attention to the teleport reset time and use it when you expect a gunfight.
+  - When: Playing Chamber with teleport available on attack.
+  - Why: Dying without using the teleport means you could have done better.
+  - VOD check: Check whether the player dies with teleport unused.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=39s)
+- **C1225** [Agent usage] Use refract to escape rocket and ultimate damage, since you are invulnerable while traveling back. It also works mid-jump, unlike Chamber's teleport.
+  - When: Waylay is about to take damage from a big projectile or ultimate.
+  - Why: Invulnerable during the return.
+  - VOD check: Check whether the player escapes damage with refract.
+  - Exception: Suppression such as Kay/O chaos knife blocks it.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JqbHh3ymnjk&t=119s)
+- **C1293** [Agent usage] Suppress cannot cancel abilities already deployed (Cipher, Killjoy, Viper, Skye, Phoenix, Vyse ultimate) but can cancel or prevent abilities being deployed (Jet, Neon, Raze, Sova, Gecko, Chamber ultimate) and disables their utility for 7 seconds. Yoru is invincible inside his ultimate and is the best counter.
+  - When: Using suppression from Tejo drone.
+  - Why: Know what suppress can stop.
+  - VOD check: Check suppress targets.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=281s)
+- **C1297** [Agent usage] Use guided salvo to destroy any utility including Killjoy ultimate and Cipher setups (not Sage or Deadlock wall), cancel Gecko ultimate and counter Sova ult if you know the location. Against Chamber, put one rocket on the teleport and one on him. Players cannot heal while being bombarded.
+  - When: Salvo against specific abilities.
+  - Why: One projectile destroys most setups.
+  - VOD check: Check counters.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=755s)
+- **C1356** [Agent usage] Use the trip to reveal enemies, not just tag them. Place it so you get a large circle to play around while it still gives info, and so it is hard for enemies to smoke or walk past it. On a Haven C execute, place it where it still works while you support the back site or the post-plant.
+  - When: Placing the Chamber Trademark trip
+  - Why: A trip placed in a spot that is hard to cross keeps giving flank information for the whole round.
+  - VOD check: Look for trips that are easy for enemies to smoke off or pass, or that stop covering the flank during the execute.
+  - Look for on screen: On Haven C side, check whether Chamber's Trademark trip is placed where it remains active and hard to smoke or walk past while the player supports back site or post-plant.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=196s)
+- **C1357** [Agent usage] On attack use the trip as a recon tool instead of covering flanks, and on defense cover the choke points that your main sentinel is not covering.
+  - When: Playing Chamber as a secondary sentinel
+  - Why: It adds information the main sentinel does not already give.
+  - VOD check: Check whether the trip overlaps with the main sentinel's coverage.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=235s)
+- **C1358** [Agent usage] Reset the trip, and reset it also when it is no longer useful and use it for a different purpose. On attack during the post-plant it can distract enemies.
+  - When: Your Chamber trip has been inactive for more than 3 or 4 seconds
+  - Why: That is enough time for enemies to pass it, and lurkers who see an inactive trip gain confidence to take space. A reset also gets it ready sooner for retakes. If the enemy destroys it you cannot use it again that round.
+  - VOD check: Look for trip that stays inactive for long periods and for trips destroyed by enemies.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=250s)
+- **C1364** [Agent usage] Place the teleport if there is even a 5 percent chance you will fight or you are moving through enemy territory. Every time you die without having used your teleport before the fight, you could have done better.
+  - When: Chamber with the first teleport available
+  - Why: Teleport gives you a safe way out of the fight, same as Jet's dash.
+  - VOD check: Check for deaths where the teleport was never placed.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=611s)
+- **C1365** [Agent usage] Stay in the fight for only one bullet or one burst, then teleport to reset for the next fight. Reset the ability when you leave its range or it is no longer useful, so you have it sooner.
+  - When: In a gunfight with the Chamber teleport ready
+  - Why: Overcommitting and teleporting late can mean you die mid-teleport, and this mostly happens against strong aimers in high elo.
+  - VOD check: Look at how many bullets are fired before the teleport is used.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=653s)
+- **C1366** [Agent usage] Use the Chamber ultimate.
+  - When: 1 versus 1 against an enemy with an Operator whose location you know
+  - Why: It is a better operator that is faster and has faster scope in time.
+  - VOD check: Check for the ultimate used against a known Operator position.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=695s)
+- **C1376** [Agent usage] Maximize its efficiency. It should either grant another off angle, let you defend multiple areas at once, or let you quickly support teammates wherever you start the round.
+  - When: Using the Chamber teleport
+  - Why: It is a versatile movement tool.
+  - VOD check: Check whether the teleport position creates a second angle or support route.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=1347s)
+- **C1523** [Agent usage] For a Platinum player: use an agent pool tied to the map. On Bind use Omen with Chamber secondary, Ascent Omen main with Chamber secondary, Split and Lotus Omen with Chamber secondary, Breeze Chamber with Viper secondary, Icebox Chamber main, and Sunset Omen or Chamber. Omen works up to Immortal 3 with good play; above that Viper is better.
+  - When: Player picks agents on different maps and wants a pool
+  - Why: Pick agents that fit the map so utility and the teleport suit the layout.
+  - VOD check: Check agent choice against the map being played.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=394s)
+- **C1591** [Agent usage] Newcomers and players below Ascendant 1 should main movement and flash agents rated B plus or above; for duelists focus on Jett, Raze, Yoru, Neon; initiators Gecko, Breach, Fade or Sova; sentinels Cipher, Chamber, Killjoy; controllers Omen or Clove.
+  - When: Newcomers choosing a main
+  - Why: Matches the best learning agents for the Elo.
+  - VOD check: Check the agent fit.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1508s)
+- **C1598** [Agent usage] Buy shorty, light shield, classic and head hunter, drop the shorty and place the teleport at short; start by jiggle-peeking main to bait for one kill, or peek from short, then reposition to short as enemies close in and teleport away to make a numbers advantage. If enemies push B, reset the teleport, pick the classic from the ground and retake with a ghost from teammates.
+  - When: Chamber first round on Ascent defense
+  - Why: Chamber cannot hold the site alone; his job is to create numbers for the team.
+  - VOD check: Check shorty drop, teleport and utility.
+  - Look for on screen: Look at the buy phase of the first defense round on Ascent: check what was bought (shorty, light shield, classic, Head Hunter), whether the shorty is dropped, and where the player heads afterward (short vs main).
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=403s)
+- **C1618** [Agent usage] Main Chamber on Icebox and Breeze for now and consider duelists like Jett or Raze, Gecko, Breach, Clove, Omen on Ascent where those agents work better.
+  - When: Player has about 200 hours and plays Chamber on Ascent
+  - Why: Match the agent to the map.
+  - VOD check: Check agent choice.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=2027s)
+- **C1676** [Agent usage] As a solo Sentinel buy a trademark and put the rest into Head Hunter; place the trademark where enemies cannot pass without destroying it (more visible but it still gives the info that enemies are behind you). With a second Sentinel such as Cipher or Killjoy skip the trademark and buy light shield, classic and four Head Hunter bullets.
+  - When: Chamber first round attack on Icebox pushing A
+  - Why: Even a destroyed trademark does its job of giving info; other placements can be smoked and passed.
+  - VOD check: Check the buy and trademark location.
+  - Look for on screen: Look at the first attack round on Icebox: check what is equipped and where the card-shaped ability (trademark) lands on the route to A; does it sit where enemies must destroy it to pass.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=362s)
+- **C2262** [Agent usage] Throw a smoke, then teleport with shrouded step to a spot like the box on the left and kill the pushing Chamber or Raze before they hit your teammates, using their predictable aggression against them
+  - When: Enemy Raze or Chamber are over aggressive and push the same way each round
+  - Why: When enemies repeat the same aggressive push every round, a one-time ambush from an unexpected spot punishes it
+  - VOD check: Check whether the player notices that enemies repeat the same push and uses a smoke plus teleport to ambush them
+  - Exception: Does not work against enemies who stop repeating the same push.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=PtkPZ8k2bSE&t=418s)
+- **C2508** [Agent usage] Group agents by similar gameplay: recon (Sova, Fade), immobile map control (Brimstone, Sage, Viper, Killjoy, Cipher, Astra), pop flash (Reyna, Yoru, KAY/O, Phoenix) and high mobility (Omen, Chamber, Jett, Raze, Neon)
+  - When: Grouping agents by playstyle (not by role) when picking a main
+  - Why: For example Chamber plays more like Jett than Sage
+  - VOD check: Not visible
+  - Exception: Tier placements are Patch/meta dependent (video date, Act 3 era).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=350s)
+- **C2512** [Agent usage] Prefer movement based agents with map control and self sufficient utility for fast solo queue improvement; they can be passive or aggressive, abuse off angles and weapons, adapt to any situation and control rounds regardless of teammates
+  - When: High mobility agents (Omen, Chamber, Jett, Raze, Neon)
+  - Why: They put you in the widest range of learnable situations; Omen is best because of teleport, flash, two smokes and ultimate
+  - VOD check: Check whether the player uses vertical and off angle options
+  - Exception: Specific tier rankings are Patch/meta dependent (video date, Chamber and Jett lowered after nerfs).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=515s)
+- **C2630** [Agent usage] Play only Jett, Omen and Chamber; Jett is the best overall agent to carry games alone.
+  - When: Climbing to Gold quickly as a low-rank player
+  - Why: The coach says these agents let you carry games by yourself all the way up.
+  - VOD check: Check whether the player picks agents the team needs but does not know.
+  - Exception: Patch/meta dependent (video date unknown, circa 2022); Raze also named as acceptable.
+  - said by charlatan (agreement 1); coached rank: Iron to Gold; [source](https://www.youtube.com/watch?v=CFBZKrNRJ_8&t=655s)
+- **D0304** [Agent usage] If you take the early peek on Chamber and miss the kill, you get run down; do not rage peek the barrier every round, and use other layers.
+  - When: Playing Chamber and peeking early
+  - Why: The downside of an early peek is being run down when you do not get the kill.
+  - VOD check: Check whether the Chamber swings early every round and loses fights.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NcrC6_HyDsI&t=1659s)
+- **D0585** [Agent usage] Choose a role that fits how you want to play: Dopai's client wanted to play more solo and independent so he moved from duelist to Chamber, a sentinel that fits the 20 percent playstyle.
+  - When: A player's playstyle does not match their role (for example a 20 percent player on duelist)
+  - Why: Duelist roles tend to ask for the 80 percent pack playstyle; the player wanted impact through his own decisions.
+  - VOD check: Compare the role the player picks with the way they actually want to play.
+  - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=395s)
+- **D1709** [Agent usage] Pick Chamber to fight and get kills; if you want to play safe, pick a safer agent like Killjoy; if you pick Chamber, go fight.
+  - When: Playing Chamber while being passive or overthinking
+  - Why: Chamber is chosen to get kills, a passive Chamber contributes nothing.
+  - VOD check: Check whether the Chamber player takes fights or just plays passively behind teammates.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=6a-vcncUvag&t=110s)
+- **D1714** [Agent usage] Swing the angle instead of jiggling, because the teleport gives you a way out if it goes wrong.
+  - When: Player has Chamber's teleport (an escape tool) but only jiggles at an angle
+  - Why: The teleport works as a get-out-of-jail card, so passive jiggling wastes it.
+  - VOD check: Check whether Chamber has the teleport ready when he jiggles instead of swinging.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=6a-vcncUvag&t=760s)
+  - ⚠ Coaches disagree: Jiggle and make yourself big versus swing instead of jiggling
+- **D1896** [Agent usage] Ask teammates for utility, because you can only carry without utility up to a point; you will be Operatored over and over or killed by a Judge and take dry duels.
+  - When: High-rank player on an agent with little utility such as Jett or Chamber
+  - Why: Without utility you take dry duels all the time and die.
+  - VOD check: Look for dry duels where the player had no teammate utility.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0PThH7Egols&t=81s)
+- **W1087** [Agent usage] Give your teammate a call and ask when to wall; do not wall off the teammate's Operator angle, and wall after they take a shot if they prefer.
+  - When: Playing Viper while a teammate such as Chamber is holding an angle
+  - Why: Walling your own Operator or letting enemies cross through a gap loses fights; Woohoojin says he works with the teammate first before blaming them.
+  - VOD check: Viper wall that blocks a teammate's sightline or that goes up with no call during a rush.
+  - Exception: If the teammate does not respond after you have communicated, it is fine to blame them.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=557s)
+- **W2464** [Agent usage] Take the fights up close and around the corner rather than at long range, as the Jett does; do not play an entry fight at range against a Chamber
+  - When: A Jett plays a duel against a Chamber at long range with a Sheriff
+  - Why: Chamber's Headhunter has no damage fall-off even at 47 meters, so he wins the long range fight and it makes entry hard
+  - VOD check: Look at the distance of the Jett's fights against a Chamber
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=92s)
+- **W2466** [Agent usage] Do your job: dash out, take fights and space, and tell your team to play it; do not worry about the flank, as the Chamber or Sage is responsible
+  - When: A Jett is playing solo duelist and worries about a flank or the other roles
+  - Why: If you die to the flank it is your Chamber's or your Sage's problem, not the duelist's job; this is why he tells people to stick to one role
+  - VOD check: Check whether the Jett is entering or holding back to watch the flank
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=225s)
+- **W2548** [Agent usage] Place the teleporter where you can both fall back into cover and travel far across; slightly more to the side of the pillar allows off angle plays.
+  - When: Placing the Chamber teleporter on defense
+  - Why: A better spot allows you to take off angle shots and still reach safety and teleport far across.
+  - VOD check: Check teleporter position relative to cover and the angle you are holding.
+  - Exception: The detriment is being one step slower on rotation, which he says is minor.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=835s)
+- **W2550** [Agent usage] Place the trip so it spots enemies early; if the trip spots them, teleport early and fight before they come around the corner; keep the door unbroken so they think they are safe and you can play an off angle from there.
+  - When: Setting up Chamber teleporter and trip on a site you want to defend with an off angle
+  - Why: An early trip spot lets you fight before they arrive; unbroken door makes enemies relax, and teleport gives you a way to escape.
+  - VOD check: Check whether the player uses the trip to trigger a fight on their own terms.
+  - Exception: If the trip is on the open they can break it from far away and run, so a deeper tucked trip works as a trap while a forward trip is for info only.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=1206s)
+- **W2551** [Agent usage] Wait about five seconds before placing the flank trip; enemies cannot flank instantly.
+  - When: Placing the Chamber trip to cover a flank at the start of a round
+  - Why: A trip gives no value for the first seconds and it is inactive if Chamber dies, so waiting avoids wasting it.
+  - VOD check: Look at trip timing at round start: is it placed immediately or after the flank time passes.
+  - Exception: He says the only argument for placing it early is saving time later.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=1680s)
+- **W2553** [Agent usage] Mostly play strong side, occasionally C to keep pressure of a floating operator and rarely B; take off angle engagements and use the teleport to escape.
+  - When: Playing Chamber on defense
+  - Why: The teleport removes the usual off angle weaknesses (flash, no close cover, trades, util dumps) so off angles are the core of the agent; he inflates kills if used well.
+  - VOD check: Check Chamber positioning and use of off angles with a teleport placed behind.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=2447s)
+
+## Attack
+
+- **D1717** [Attack] Do not push alone through the smoke because you lose Tree control; either run in with your team, or stay behind the smoke and hold Tree while the Chamber comes late.
+  - When: The site looks clear and you are the only player at Tree control
+  - Why: Moving through the smoke alone gives up the control you already have and it feels unnecessary.
+  - VOD check: Check whether the player gives up control by pushing the smoke alone when teammates are not near.
+  - Look for on screen: Check the player holding A Tree behind the smoke and not walking alone into it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rzo7zepGNNI&t=141s)
+- **W2555** [Attack] Focus on coordination and finding their weakest site and patterns in their holds instead of individual tricks; you can still lurk and use teleports for off angles.
+  - When: Playing Chamber or any agent on attack
+  - Why: Offense is more about macro than individual play, and no solo play replaces coordination.
+  - VOD check: Check whether attacks are coordinated hits versus solo plays.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=2408s)
+- **W3062** [Attack] Bring utility such as a drone before pushing the Chamber, unless you are going all in.
+  - When: You are pushing arcade into a Chamber who has been playing there
+  - Why: Contesting space means less information, and an unscouted peek gives a Chamber a free shot.
+  - VOD check: Player entering arcade without recon utility while a Chamber is known there.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JOqLLnNrHiE&t=1363s)
+- **W784** [Attack] Exploit the rotation: walk B long and take a pick, let them all teleport to A, and then take A; have the Chamber call the switch.
+  - When: Attacking against a team that rotates very fast and contests every site hit.
+  - Why: A fast rotating team all goes where the hit happens, so a fake that draws them leaves the other site open.
+  - VOD check: Look at whether the attacking team reads the rotation and swaps site.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=260s)
+
+## Attack execution
+
+- **B0007** [Attack execution] Push with the team to scale the take, for example rage push topside together with the team and place the teleport there, so the enemy gets an awkward angle. Hold smoke despawn timing on the follow-up.
+  - When: Team is taking a site and Chamber can push alongside the team
+  - Why: Scaling with the team and having your teleport ready gives much closer rounds and real value to teammates, compared to playing a separate lurk.
+  - VOD check: Compare rounds where the Chamber scales with teammates against rounds where he works alone, in terms of round results and trades.
+  - Look for on screen: Check whether Chamber scales along the topside push path shown toward B site alongside teammates rather than playing separately.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=404s)
+- **B0374** [Attack execution] Scale closer behind your teammates; be instant, not slow.
+  - When: Playing Chamber on attack with teammates scaling ahead.
+  - Why: Chamber has no attack utility except the trip, so being late loses the value of the push.
+  - VOD check: Check the player's distance behind teammates.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=795s)
+- **C0670** [Attack execution] Priorities: B site first, A site second, mid third; persuade teammates to five-man executes on B and A; with no hard sentinels (only Chamber or Vyse) five-man B three rounds then fake or switch on round four; with one sentinel (Sage, Cipher or Vyse) go A three rounds then change; with two or more sentinels split A with three or four through mid and one or two taking A main
+  - When: First four to six rounds on Breeze attack
+  - Why: This tests strengths and what you do depends on enemy composition
+  - VOD check: Check whether the team plays together and adapts to composition
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=53s)
+  - ⚠ Coaches disagree: C0671 focus on A site, C0670 B site first and A second on Breeze attack
+- **C0932** [Attack execution] Use rechargeable or low-value utility such as Omen paranoia or a recon or flash to take the first space; jump spot the area and still expect a Chamber teleport and clear angles one at a time
+  - When: Clearing the initial space for B site
+  - Why: Using cheap utility keeps the valuable utility for the execute, and an empty jump spot does not prove the angle is empty
+  - VOD check: Check what utility is used for the first clear and whether angles are cleared one at a time
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=555s)
+- **C0938** [Attack execution] Expect enemy utility and aggression (Breach stun or flash, Kayo, Chamber), clear one angle at a time, check behind boxes and short, then execute with teammates; if pushed back, use pop flash, paranoia and recon to retake
+  - When: Taking A main (the aiming area) on Corrode attack
+  - Why: Attackers peek defenders first in this area and there are no one-way smokes at the start of the round, so regaining control is easier than on Ascent A main
+  - VOD check: Check whether players clear angles one at a time and whether they push into A main while ignoring enemy utility
+  - Look for on screen: At round start check the HUD label 'A Lobby' then watch the push into A main: one angle cleared at a time, with the player waiting for enemy utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1070s)
+- **C1608** [Attack execution] Look for chances to lurk, flank and take solo fights with the teleport because chamber has limited support options on attack. Default site is A, secondary mid, third B; test A and mid in the first three to five rounds and use B as last resort.
+  - When: Chamber on Ascent attack
+  - Why: Chamber is worse at executing than on defense.
+  - VOD check: Check lurking chances.
+  - Exception: Depends on team composition.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1398s)
+- **C1614** [Attack execution] You should close the doors as Chamber: use the teleport radius, go out with teammates, close the doors and teleport away, so the Jett does not need to dash to do it. Closing the doors leaves you overexposed from many angles.
+  - When: Closing the doors on Ascent as Chamber
+  - Why: The door-closing job is dangerous and Chamber can do it safely.
+  - VOD check: Check who closes the doors.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1735s)
+- **C2002** [Attack execution] Be unpredictable. Change your play or execute slightly if a play fails twice in a row, and apply small micro-changes even when something works
+  - When: The enemy team has run the same execute that already failed two times (same Jett updraft, Viper wall, plant spot and Chamber lurk)
+  - Why: You cannot execute a site five times the same way, enemies counter predictable plays
+  - VOD check: Team repeats the identical execute after it failed twice
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=577s)
+- **C2328** [Attack execution] Do not contest B main directly; teleport to a position and clear the angles for teammates, surprising the Chamber with Operator; if the Chamber played aggressive A in the previous round and you won the previous round on B, expect him to play B
+  - When: Attacking Pearl B main with Omen against a Chamber who could hold with the Operator
+  - Why: Contesting B directly is too dangerous with Omen against an Operator
+  - VOD check: Check how the player enters B main
+  - Look for on screen: Compare the orange icon position (likely the enemy Chamber hold) with where the attackers teleport and clear angles; look for no direct B main contest
+  - Exception: Based on a read of previous rounds.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=364s)
+- **D0119** [Attack execution] Take the top mid fight while the wall is up instead of forcing B main, because a lone Chamber cannot break the wall quickly or safely on a pistol round.
+  - When: Pistol round attack on Sunset when the defense has walled B main
+  - Why: Breaking the B main wall alone takes too long or gets the player killed, so the mid fight is the better use of time.
+  - VOD check: Check whether the attackers force into a walled B main or contest top mid while the wall is up.
+  - Look for on screen: Look at a Sunset pistol round: attackers contest Mid Courtyard (top mid) while B main wall is active, rather than going into the walled B main.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=167s)
+- **D0132** [Attack execution] Hold at round start and work with a pair of two on one lane while the others freeze; avoid taking solo B long and solo shower, and avoid hookah and short pops against Chamber, since the extremities were punished.
+  - When: Attacking Bind with a group that holds at the start of the round
+  - Why: Solo and pop plays were punished by the Chamber, while pairs worked better.
+  - VOD check: Check whether the attackers send solo players into B long or shower.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=2755s)
+- **D0271** [Attack execution] Take the drop fight when the defenders have no player who can hold top B site, such as Jett, Omen or Chamber.
+  - When: Dropping into Haven B site on attack and deciding whether to take the fight
+  - Why: The drop fight is normally 50/50 or worse because of the top site off angle. With nobody there, you do not need to worry about that angle.
+  - VOD check: Look at the enemy agents and whether anyone can cover top B site before the team drops in.
+  - Look for on screen: At the moment of the drop check the enemy agent portraits in the top bar for Jett, Omen or Chamber before taking the fight.
+  - Exception: Against Jett, Omen or Chamber on defense, the top site angle makes the fight worse than 50/50.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=545s)
+- **D0412** [Attack execution] Dash early into main to push the enemy Chamber back, dash A-line off information from the left side, and save the dash for the site if the information is not broken.
+  - When: Attacking with Waylay on Sunset
+  - Why: Early pressure forces the Chamber back and information tells you where the dash is safe.
+  - VOD check: Check the dash timing against information that was gained or not.
+  - Exception: Based on the takeaways list read at the end; auto-caption is unclear on exact positions.
+  - said by dopai (agreement 1); coached rank: Radiant (leaderboard rank 2); [source](https://www.youtube.com/watch?v=Ifo6BlKsvfI&t=1129s)
+- **D0588** [Attack execution] Tell the team to go mid while you hold A with the OP and look for a kill; use your teleport to fall back safely.
+  - When: Attacking Haven with a Chamber and OP
+  - Why: You get kills or at least hold space, and your teammates can fall back to you if mid does not work.
+  - VOD check: Check whether the player holds A and the teammates go mid.
+  - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=473s)
+- **D0615** [Attack execution] Use the rope smoke to counter the Operator because the line is deeper
+  - When: Defenders have an Operator or Chamber money and open the round holding in line with rope
+  - Why: Mail smoke lets the Operator player get a free fight at the start
+  - VOD check: Check which smoke was used against an Operator player and whether the Operator got a free pick
+  - Look for on screen: Look for an Omen dropping Dark Cover on rope in line with mid when the defenders open with an Operator, and check whether the Operator gets a pick.
+  - Exception: Good defenders will stand in front of the smoke at round start and swing through it; only Chamber, Jett or a rare few can do it without being traded
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lSxYHTNABuo&t=270s)
+- **D1958** [Attack execution] Save a teleport for Pillar, put the first at Pillar and use the second to scale into the site, and place one at the choke point before you enter; use teleports aggressively as an entry tool, not just safe.
+  - When: Chamber attacker placing teleports for an execute on B
+  - Why: Placing them safe means you never use them into the execute.
+  - VOD check: Look at where the teleports are placed and used.
+  - Exception: One teleport may be placed early to retain space when you teleport backwards.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PZbOyNNmE6c&t=479s)
+
+## Chamber
+
+- **D1961** [Chamber] Place the kitchen teleport where it makes your rotation much faster; a bottom-side TP keeps you safe from kitchen but is slower.
+  - When: Chamber on Icebox defense deciding where to place the teleport
+  - Why: A faster rotate is the main benefit of the kitchen teleport.
+  - VOD check: Look at where the teleport is placed on defense and the rotation time.
+  - Exception: The bottom-side teleport is not bad.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=0s)
+- **D1969** [Chamber] Push out and put the teleport down later or at a spot like pipes or top, because the only safe aggressive play is to push A and take a fight without the teleport early when a teammate has used utility for you; on A putting the TP up early is also fine.
+  - When: Chamber on Icebox A wants to push aggressively out of teleport range
+  - Why: Teammates making space with utility lets you push without the teleport.
+  - VOD check: Check whether the Chamber takes advantage of teammate utility.
+  - Look for on screen: Check that after a teammate uses utility into the outlined lane the Chamber pushes forward and takes the fight before placing the Teleport, instead of putting it down first at spawn.
+  - Exception: Unorthodox; depends on being comfortable playing without TP early.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=583s)
+- **D1974** [Chamber] Put a teleport and hide, then take a timing peek; or hold the TP and put it down later, or put a trip on the wall and fight mid or A.
+  - When: Chamber playing alone on B on defense
+  - Why: Playing Chamber solo on B is tough.
+  - VOD check: Look at the Chamber's positioning on B.
+  - Look for on screen: Check Chamber at B Link and whether a teleport or trip is placed there with a timing peek.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=soHs6t0DoME&t=325s)
+- **D2016** [Chamber] Put the first teleport close so you can go as far as possible; tuck the second into a corner: on the left it can dodge the Breach stun if you run straight across and jump at the end, on the right it reaches the front door and lets you push up for a more aggressive angle; put the alarm bot on the floor and not tucked into the corner.
+  - When: Chamber setup on Fracture defense
+  - Why: A tucked alarm bot catches nobody off guard because the enemy can walk up and crouch beside it, while out in the open it gives them less time.
+  - VOD check: Look at where the teleports and alarm bot are placed.
+  - Exception: Tucking the first TP into a corner is OK but risky against a quick Sand split.
+  - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=0s)
+
+## Clutch
+
+- **C0162** [Clutch] Reset the Trademark if you do not need it, place it on one side to give info, and clear the other side yourself. After revealing the enemy on one side, fake a rotation to the other side and play cat and mouse; play the timer slowly rather than forcing the fight
+  - When: You are in a 1v1 post-plant as Chamber
+  - Why: Experienced players play slowly; the enemy is in panic mode while you can wait and relax
+  - VOD check: Check whether the player forces the 1v1 or waits for the timer
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=818s)
+- **C1367** [Clutch] Rely on consistent weapons such as the Operator, Outlaw, Marshall or Chamber ultimate rather than rifles.
+  - When: Clutching a round or playing a 1 versus 1
+  - Why: First-bullet inaccuracy makes a Vandal risky.
+  - VOD check: Look for the weapon choice in clutches.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=740s)
+- **D1980** [Clutch] After killing with Dismiss, reopen the door so enemies cannot tell you dismissed away; also do not hold the reload-for-Chamber walk-up because time is against you.
+  - When: Clutching with Reyna after using dismiss
+  - Why: Enemies knew the player had dismissed because the door stayed closed, and holding for a Chamber walk-up almost never works when time is short.
+  - VOD check: Look for a closed door after a dismiss and whether the player wastes time reloading.
+  - said by dopai (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=Z0sMZ6KTAJc&t=117s)
+
+## Communication
+
+- **C0427** [Communication] Ask a teammate such as Chamber to destroy the utility before you take space
+  - When: Enemy has a utility like Gekko flash you must handle
+  - Why: Paying attention to the enemy agents and utility on attack prevents aggression with no gain
+  - VOD check: Check utility awareness
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=960s)
+- **D0339** [Communication] Ask your teammates for numbers and what they heard, for example whether Chamber was heard on the air.
+  - When: At the start of a round or after info is called
+  - Why: Asking confirms the information and numbers so you decide accordingly.
+  - VOD check: Check if the player asks teammates for numbers and info.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=498s)
+- **D1202** [Communication] Call "I'm swinging" so teammates can trade.
+  - When: Player swings a peek without telling teammates and the Chamber teammate is not fighting
+  - Why: Swinging in front of a teammate who is not fighting loses the round.
+  - VOD check: Look for peeks not matched by teammate fighting.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tKJS43x3yjc&t=122s)
+- **D1975** [Communication] Do not call where you are going; ask a teammate for help, such as telling the initiator you will fight mid and asking for an eye or slow; this changes the setup and puts teammates in place.
+  - When: Chamber wants to change the defense setup but teammates stay in place
+  - Why: Chamber's identity on defense is getting first bloods and asking for help is standard teamwork, so teammates fall into place.
+  - VOD check: Check whether the Chamber asks initiators for help.
+  - Exception: If teammates do not respond you still have mid control by double fighting mid.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=soHs6t0DoME&t=404s)
+- **W1974** [Communication] Update the call; if the flank call has to sit for ten seconds the lone teammate gets nervous, so tell them quickly when it is safe and who is coming (for example the Chamber first).
+  - When: You call a flank for a lone teammate who is holding while the spike is being defused
+  - Why: A teammate alone watches their crosshair, hears the spike tap, and after four or five seconds panics and peeks because of the time that has passed, not because they ignore your call.
+  - VOD check: Look for a player peeking too early after a call and how long ago the call was made.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=620s)
+- **W716** [Communication] Call a high low to pull enough teammates over, or tell the Killjoy that the Chamber always pushes that site and let them use it.
+  - When: You are holding a position because you expect a Chamber or other flanker to push.
+  - Why: Holding the position alone turns you into the lurker; passing the read to the team lets teammates deal with it.
+  - VOD check: Look at whether the player calls the read out and gets help, or just holds alone.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=762s)
+
+## Defense
+
+- **C0816** [Defense] Put the Teleport on an off angle or elevated spot, most often on top of the roof, rather than a common angle; in the first round use the roof as a secondary position, take a short fight, drop behind the roof, and isolate fights left and right
+  - When: Defending B site on Corrode as Chamber and placing the Teleport
+  - Why: The Teleport is a tool to reach off angles and elevated positions so you can take one fight and then fall back; sitting at a one-and-done angle wastes it
+  - VOD check: Check whether the Chamber Teleport is placed on an off angle or roof versus a common angle, and whether the player uses it for a second safe angle
+  - Look for on screen: At round start on defense check where the Teleport lands: on the roof or an off angle on B site rather than on the open common line; later in the round see whether the Chamber uses that roof spot for a short fight and then drops back behind it.
+  - Exception: Teleport placements that are very risky should be avoided.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=0s)
+- **C0820** [Defense] Buy a Classic, light shield and Headhunters (or light shield, two Headhunters and a Trademark); put the Teleport on the roof and hold an aggressive tight angle wide; if recon hits you, eat it and try to kill one enemy; then take the off angle, drop toward top mid, take another headshot and slowly return to your team for the retake
+  - When: First round Chamber defense on Corrode as the solo sentinel
+  - Why: The Teleport lets you scale to an off angle and hold a tight angle wide for a pick
+  - VOD check: Check the buy and the first round position of the Chamber
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=302s)
+- **C0821** [Defense] Play top mid and contest mid aggressively: buy an Outlaw with the best shield available and a Trademark, place the Teleport at start, put the Trademark for the beam, Teleport top mid, reset the Teleport, then use a one-way smoke from the controller; check the left side deep as enemies have better timing to push into the corner
+  - When: Second round on Corrode defense after winning pistol round with Chamber
+  - Why: Contesting mid early gives map control and early info; use the one-way smoke when enemies are on an eco or low buy and a standard smoke when they are full buying
+  - VOD check: Check the buy and whether the Chamber contests mid with the Teleport and smoke call
+  - Look for on screen: Check the round-start buy (Outlaw, best shield, Trademark) and then watch for the Teleport placed at start, the Trademark set for the beam, and the Chamber moving to top mid rather than staying at B site.
+  - Exception: The one-way smoke is for low-buy rounds; full-buy rounds use a standard smoke.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=381s)
+- **C0827** [Defense] Do not place the Teleport on the line of sight at A short if you cannot trust teammates to hold that line; instead put it on a position that lets you aggress mid with teammates, fall back to a safe angle, and Teleport back toward the site; if you go deep to mid, place the Teleport deeper in that corner and commit
+  - When: Chamber on Corrode A short defense
+  - Why: If you Teleport in front of an unsupported line you get stuck and die
+  - VOD check: Check the Teleport placement versus teammate support
+  - Look for on screen: Check where the Teleport is placed from A Yard: not on the A short sightline unless teammates hold it, otherwise deeper in the corner toward mid, with the Chamber later falling back to a safe angle and teleporting toward the site.
+  - Exception: Deep placement is only when you plan to fight on mid a lot.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=817s)
+- **C0872** [Defense] Do not take the initial angle at round start unless it is a double tower setup with a teammate; use it as a secondary spot: first spot take one or two shots, reload Outlaw, then peek again, reload again, Teleport up as a third position to surprise enemies, then play default
+  - When: Chamber on Haven defense picking a first position with the Teleport
+  - Why: Using several positions surprises the enemy and each spot is only used briefly
+  - VOD check: Check how many different positions the Chamber uses and when
+  - Exception: Double tower setup with a teammate is the exception.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=0s)
+- **C1161** [Defense] Always have information about whether enemies are in tube mid or lurking through A kitchen, with a setup for kitchen, tube or mid. Do not allocate too many resources to mid, but have information. Chamber places a trademark in kitchen almost every round, Killjoy places setups for tube and mid. Keep at least one teammate guarding mid with utility.
+  - When: Defending Icebox, A site is the default priority.
+  - Why: Information on mid stops backstabs and flanks.
+  - VOD check: Check whether the team has info on mid and kitchen.
+  - Look for on screen: Check whether the defense has a mid, tube and kitchen setup and info before the first contact, e.g. a trademark in kitchen and a Killjoy setup on tube and mid.
+  - Exception: If no utility, count enemies on the mini-map and track their push patterns and lurk tendencies.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=953s)
+- **C1162** [Defense] Use crosshair placement and angle abuse: play the off angle at top mid when enemies do not smoke off mid, because they rarely clear it, then drop off with a knife to reset. Chamber or Jet can use teleport or dash to an off angle under the window since enemies clear the window. Use double tower setups with one teammate above and one below, dropping down at round start. Play the off angle on A site in low and medium elo for headshots.
+  - When: Defending mid on Icebox.
+  - Why: Enemies rarely expect off angles and cannot kill two players on a double tower.
+  - VOD check: Check whether the player uses off angles.
+  - Look for on screen: Look for a mid defender holding the high off angle then dropping down with the knife out to reset, rather than staying exposed on the same angle.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1066s)
+- **C1207** [Defense] Buy a classic, shorty, three Headhunters and trademark. Play B site. Place the teleport inside the tube as an escape onto the site, drop a shorty on site for close-range kills if enemies dive, place the trademark for B long, and start in hookah holding a tight pixel angle with Headhunter. Fire one bullet, take an off angle and fire one more, then teleport into the tube. Never die before you teleport.
+  - When: First round on Bind defense with Chamber.
+  - Why: Surprise enemies with the shorty on site without taking pointless 50/50 fights.
+  - VOD check: Check whether the player dies before using the teleport.
+  - Look for on screen: Look at the Bind defense round one buy: classic, shorty, three Head Hunters and trademark; then check teleport inside the tube and a shorty dropped on site.
+  - Exception: If enemies execute A, reset utility and retake with classic and three Headhunters.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=118s)
+- **C1211** [Defense] Punish them by holding a tight angle. Place crosshair for the furthest enemy peek, such as slightly left if they peek from right, so they run into it on a wide swing and you micro-correct for a jiggle. Never look at your crosshair when holding angles; watch for the first pixels or color changes of the enemy outline instead.
+  - When: Enemies jiggle peek A main or B main on Split and you hold operator or Chamber ultimate.
+  - Why: Reaction time and vision placement beat jiggle peeks.
+  - VOD check: Check crosshair position and whether the player reacts to pixel changes.
+  - Look for on screen: Check the defender with an Operator or Chamber ultimate holds a tight angle on A main or B main; look at crosshair placed for the furthest peek edge, not at crosshair itself, and the reaction to the first pixels of the enemy.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=372s)
+- **C1217** [Defense] Buy the trademark and place it on top mid. Start in market and place the teleport on top of the off angle. At round start close the market doors to bait enemies into thinking you are passive but go aggressive on mid. Use the teleport as an escape. If enemies execute A, flank or rotate through top mid; if B, use the off angle to see them rushing. Hold the off angle all the way to the right behind cover to dodge enemy utility.
+  - When: Aggressive Chamber setup on Sunset defense in the first round if you are the only Sentinel.
+  - Why: B is the default bomb site on Sunset, and the teleport gives another safe angle.
+  - VOD check: Check use of market doors and teleport.
+  - Exception: Market doors should always be closed when your team is not fighting for mid or when rotating from B to A.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=625s)
+- **C1363** [Defense] Use Stinger, Shorty and a few Head Hunters as combos, starting in B window holding a tight angle with the Head Hunter, then Shorty for the narrow choke, then Stinger for close to medium range.
+  - When: Playing Chamber on defense on Bind with a half buy
+  - Why: Bind is claustrophobic, so you have a good weapon for each range and are unpredictable.
+  - VOD check: Look for weapon swaps matched to the range of each fight.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=535s)
+- **C1373** [Defense] Setup one: buy Classic, Shorty, light shield and one Head Hunter, put the teleport into elbow, and ask a teammate to bait and destroy recon utility, then take kills with Shorty as enemies enter the choke point, swap to Classic with the drop button and reset by teleport. Setup two: buy Classic, four Head Hunters and a light shield, put the teleport behind the box on tower, play behind the pillar on A site and surprise rushers with a fast peek.
+  - When: First round defense as Chamber on Split
+  - Why: It is a claustrophobic map where those weapons are enough to win the round.
+  - VOD check: Look for the first round buy and positions.
+  - Look for on screen: On the round-one buy screen look for Classic, Shorty, light shield and one Head Hunter, then the teleport placed into elbow; setup two is Classic, four Head Hunters and light shield with the teleport behind the box on tower
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=1061s)
+- **C1375** [Defense] Get the Operator as soon as you can and play semi-aggressive, using the teleport in main A, main B and mid peeks to get kills, gather info, or pressure. Do not play passively and give map control away.
+  - When: Chamber on Split defense from the first full buy
+  - Why: Even when you get no kills, info and pressure are worth it.
+  - VOD check: Look for aggressive info plays rather than passive holds.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=1267s)
+- **C1693** [Defense] Place the teleport closer to the wall even though it cuts some area of the map you can play.
+  - When: Chamber teleport placement on B site
+  - Why: Enemies dashing in can catch you without your gun if the teleport is too far.
+  - VOD check: Check teleport location.
+  - Look for on screen: Look at where the Chamber teleport marker sits on B site: check whether it is placed close to the wall or container edge rather than in open floor.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=1738s)
+- **C1698** [Defense] Vary the teleport setups: put it at the box to shoot the enemies, hold a tight pixel angle, or play behind the boxes; do not stick to one.
+  - When: Chamber teleport setups
+  - Why: Predictable setups get punished.
+  - VOD check: Check variety.
+  - Look for on screen: Look across several Icebox B defense rounds for teleport placement varying between box-top, tight pixel angle and behind boxes; check the marked spot is not the only one used.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=1980s)
+- **C2199** [Defense] Always track mentally where enemies were last seen and where the rest of the enemies could be, so you do not get flanked. Use utility to control flanks: ask Chamber to set a trip, Killjoy an alarm bot, Cipher a tripwire
+  - When: You defend on Ascent and enemies can flank through several routes
+  - Why: Getting flanked through the same routes is avoidable
+  - VOD check: Defender is flanked from unwatched routes with no flank-watch utility placed
+  - Look for on screen: Look for flank-watch utility on Ascent (Chamber trip, Killjoy alarm bot, Cypher tripwire) on the unwatched routes, and flag a defender being hit from a route with none placed
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=196s)
+- **D0135** [Defense] Use a Skye flash on B long or insta shower to mask the Chamber OP, use Yoru in place of the Chamber on some rounds so it seems like the OP is there, and use the OP on the opposite sites. Use the Yoru TP and jump in mid round for info, and contest the A short lurk with Yoru at the start, then take the hookah TP to pressure splitting attackers. Hold hookah better once the enemy pops it. Do not play for a full retake on either site.
+  - When: Defending Bind with a team that wants to mask the Chamber OP
+  - Why: Masking the OP prevents the attackers from reading where the OP is.
+  - VOD check: Check whether the defense hides the OP position and adapts to the hookah pop.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=3317s)
+- **D0413** [Defense] Use Vulnerable early on the Chamber at C.
+  - When: Playing C side on defense with Vulnerable
+  - Why: Dopai calls an early Vulnerable on Chamber really strong.
+  - VOD check: Check if the C defender debuffs Chamber early in the round.
+  - Look for on screen: Look for the pink Vulnerable-style beam landing on the enemy Chamber near C Lobby early in the round (timer around 1:37 left), from the C-side defender
+  - said by dopai (agreement 1); coached rank: Radiant (leaderboard rank 2); [source](https://www.youtube.com/watch?v=Ifo6BlKsvfI&t=335s)
+- **D0587** [Defense] Trip hookah and OP long on B while four teammates stack A; rotate with the teleporters to help B.
+  - When: Defending Bind with a Chamber and OP as a solo anchor
+  - Why: Bind has no mid, so the four teammates can rotate quickly with the TPs to help the solo anchor on B.
+  - VOD check: Check the trip placement and the OP position on B and the team's rotations.
+  - Look for on screen: Look for the Chamber placing a trap in the corridor leading toward hookah on Bind and then holding the long angle with the Operator; check the teammates rotate through the teleporters to B
+  - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=450s)
+- **W1504** [Defense] Play an aggressive playbook: place the teleporter far forward at the round start, push forward and take space, and if you do not see them keep pushing; do not play passively on the box
+  - When: On Fracture defense with Chamber when you have no Operator
+  - Why: The teleport makes aggressive space contest safe and gives powerful early control and info, and the student must learn the power of it by pushing to the limit
+  - VOD check: Check whether Chamber places his TP forward and takes space when no Operator is bought
+  - said by woohoojin (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=HD-prKiPzS0&t=324s)
+- **W1913** [Defense] Swing wide on the angle and hold, and if the enemy swings you, snap your TP back onto the boxes and take another fight; be greedy
+  - When: You play Chamber on defense against a team with no Breach, so you have no stun to fear
+  - Why: If they have a Breach stun you almost always burn your TP when you swing wide, but with no stun you can swing out and retreat safely
+  - VOD check: Look for Chamber swings that burn the TP when the enemy had no stun utility
+  - Exception: Against a team with a Breach stun, do not swing wide this way.
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=5TBHMuI1W-U&t=419s)
+- **W2547** [Defense] Place a Chamber trip far forward on A to get early info so you can rotate back in time if they return.
+  - When: You are rotating off A site when the enemy is playing slower
+  - Why: Early information lets you leave the site safely and still return.
+  - VOD check: Look at whether a trip gives early warning when the player rotates off a site.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=701s)
+- **W556** [Defense] Be an aggressive, confident duelist early: peek, drop down, flash and take the fight, because low-rank attackers never counter early aggression with proper utility like a fast Sova dart or a Chamber updraft belt
+  - When: Defending on Icebox against a low-rank attacking team, where early aggression on A is the expected meta
+  - Why: A low-rank team has never faced an aggressive duelist and just throws suboptimal utility and lazy clears; higher-rated players are far more careful when peeking this early aggression
+  - VOD check: Look at whether the Icebox defender contests the A entry early or waits passively
+  - Exception: At higher Elo, opponents counter early aggression with Sova or Chamber, so this applies to low rank.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=7433s)
+  - ⚠ Coaches disagree: Icebox defense: Charlatan says be passive and hold from the site; Woohoojin says be aggressive early and do not fall back.
+
+## Defense setup
+
+- **B0360** [Defense setup] Put the trip in the choke so it slows everyone down and isolates the first diver; kill that diver and let teammates come and hold the choke.
+  - When: Defending against a double-dive comp (for example Waylay and Neon) as Chamber.
+  - Why: You deal with one dueller instead of four people running you down.
+  - VOD check: Check whether the trip is placed in the choke the divers must pass through.
+  - Look for on screen: When defending against a multi-duelist dive at a site choke (as marked by the orange circle), check whether Chamber's trip is placed inside that choke to slow and isolate the first entry.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=192s)
+- **B0362** [Defense setup] Take forward (extremity) peeks with the trip down so the second duelist cannot follow; spot them 2 seconds earlier so rotates come faster.
+  - When: Chamber on defense against a team that sends two duelists through a choke.
+  - Why: Early information makes rotates faster and the trip makes it hard for the team behind to follow.
+  - VOD check: Check whether the player gets early information from forward peeks.
+  - Look for on screen: On the minimap during early defense rounds, check whether the player steps forward to take early extremity peeks for info while their trip covers the choke behind them.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=271s)
+- **C0094** [Defense setup] Pick one of three plans: (1) hold a tight angle, take the first shot or a shot through the smoke, then wait for enemies to overswing and take a fast crouch shot from the closer wall, (2) drop onto the off angle at round start, take a shot and jump out, (3) jump to cover and use the teleport on a timing to surprise and peek. Do not blend plans mid-round
+  - When: You start a Chamber round with no plan
+  - Why: Plan one can fail as an enemy Jet can pass on the other side; a clear plan decides where you are and what you do
+  - VOD check: Ask the player what the plan was before the round and check whether he switched mid-round
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=675s)
+- **C0232** [Defense setup] Use the Chamber teleport as a fast rotation tool: after taking a kill from the vents, teleport to B tower; defending B tower matters more than vents and you never want to get stuck in the vents; enemies do not expect you to be on B tower so quickly. After using the teleport, reset it so you have it again for the retake
+  - When: You defend the mid area of Split as Chamber and need to gamble or rotate fast
+  - Why: Surprise rotation gives free kills and a second teleport for the next fight
+  - VOD check: Check rotation use of the teleport
+  - Look for on screen: After a kill from the vents check that the next frames show the Chamber on B Stairs or B tower within a few seconds (Teleport used), and that the Teleport is put back down again for the retake.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=426s)
+- **C0251** [Defense setup] Start around a teleport that you place under the Hell, take fights and teleport into the smoke under the Hell when blinded, retrieve the teleport so enemies do not see it, then keep silent and surprise the enemies; destroy a Sova drone with a shot; this works in some full-buy rounds against flash and recon heavy teams
+  - When: It is an eco round and you play Chamber on the A site
+  - Why: Enemies do not expect the teleport at that position
+  - VOD check: Check use of the setup
+  - Exception: Needs good aim; the coach played on high ping.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=1317s)
+- **C0431** [Defense setup] Ask a teammate for a one-way smoke on the C long and use dash to bait a pick, hide the teleport so the Chamber survives
+  - When: Defending Lotus against a C push
+  - Why: Without the one-way smoke the Chamber dies every round
+  - VOD check: Check smoke use
+  - Look for on screen: Check the Lotus defence round where the attackers hit C: look for a one-way smoke on C long being thrown by a teammate and a Chamber who dashes to bait then teleports away and survives
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=1075s)
+- **C0952** [Defense setup] With movement agents (Chamber teleport, Omen, Jett) take an off angle on the edge of the top of the little house, as far to the edge as possible; with non-movement agents play a safer spot around the box with pop flash, stun or smoke; use tight off angles as third positions because lurking enemies are never aware of them
+  - When: Choosing secondary positions on B defense on Corrode
+  - Why: Enemies who clear B main place crosshair on the usual spot but may not be ready for the edge, and off angles give 1 fight then you can reset
+  - VOD check: Check the secondary and third positions in the VOD and whether they are off angles or predictable
+  - Exception: Non-movement agents should use the safer secondary spots.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1840s)
+- **C0998** [Defense setup] Hold an off angle that counters Omen and Jett players who climb the boxes every round; if nobody gets on the high angles for five or six seconds, reposition and use the teleport to fight elsewhere
+  - When: Defending Ascent mid with Chamber while enemies keep climbing the high double boxes
+  - Why: The angle punishes the habit of climbing these boxes every round
+  - VOD check: Check whether the player stays on an angle for a long time with no enemies
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=185s)
+- **C1006** [Defense setup] Place the teleport in the corner on top of the screens, start the round hiding on tower, surprise enemies pushing through belt or A main (or when they are unaware of the peek), take a kill, teleport to screens, and pick one more safe fight before committing to 50/50s or fighting with teammates
+  - When: Chamber on A site of Icebox on defense
+  - Why: It gives a free early kill and safe retreat
+  - VOD check: Check the teleport placement and tower hide timing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=510s)
+- **C1018** [Defense setup] Use the trademark mostly for A or B tower because that information is extremely important; use bomb-site traps only when nobody guards those two choke points
+  - When: Chamber on Split defense
+  - Why: Information from towers is the most valuable
+  - VOD check: Check where the traps are placed
+  - Look for on screen: Look at where the Chamber places traps in the opening seconds on Split: on the A or B tower choke points first, and only on the bomb site if no one guards those two chokes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1090s)
+- **C1021** [Defense setup] Hold the off angle in Bind window with the teleport, replicating the crosshair placement and position shown in the clip; always place a trap for areas that you and teammates are not guarding
+  - When: Defending Bind with Chamber when enemies do not use recon on the window area
+  - Why: Enemies without recon do not clear this angle
+  - VOD check: Check if the window angle is held with a teleport and trap coverage
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1230s)
+- **C1823** [Defense setup] Do not start in vents if passive, because vents get smoked, molotoved, slowed and walled; start on B tower; if enemies push mid, teleport onto B tower to connect with teammates; the exception is Chamber with the Operator or when enemies are not smoking it
+  - When: Starting in vents on Split defense
+  - Why: Losing B tower gives enemies control of an important area
+  - VOD check: Check start positions and rotations
+  - Look for on screen: Check the defender's spawn-time position: callout reads Mid Vent at 1:40 means they chose to start in vents; look for whether they stay there or move to B Tower when a smoke or wall lands on vents.
+  - Exception: Chamber with Operator or when enemies do not smoke vents
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2788s)
+- **D1091** [Defense setup] Play fairly passive and anti-rush, avoid hard peeking the Chamber, and prefer a position like U-Haul where you can nade the push; also consider holding B to stop a B split instead of A.
+  - When: Defending a round where the enemy has money for an op, Chamber and Phoenix ult
+  - Why: With a strong enemy buy and flash agents, a hard peek into a Chamber is risky, and holding the side that stops their split limits their options.
+  - VOD check: Check the scoreboard credits at round start and whether the player takes wide peeks against an op or Chamber that is likely to be bought.
+  - Look for on screen: Check the TAB scoreboard credits during buy phase to see whether the enemy can afford an Operator or key ultimates before choosing an aggressive peek.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=519s)
+- **D1952** [Defense setup] Leave early, reposition toward double doors and get mid control earlier, then flank with the Operator.
+  - When: Chamber defender when double Brimstone smokes go up on the enemy side
+  - Why: The enemy will not push through the smoke and delays, and their post-plant is strong so flanking matters.
+  - VOD check: Look for a defender who sits still while the enemy is smoked.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PZbOyNNmE6c&t=96s)
+- **D1964** [Defense setup] Only one of you plays Yellow (the one with the Marshal) and the other plays closer; the Chamber with the teleport should be the close player; do not both hold Yellow unless you are baiting.
+  - When: Two defenders both want to hold Yellow on Icebox
+  - Why: One player should be close and the other far to cover the angles.
+  - VOD check: Look for two defenders in the same area.
+  - Exception: If one fights for the Yellow and the other goes after, it can work as a bait.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=159s)
+- **D1965** [Defense setup] Avoid playing top yellow every round unless you can one-tap; play close with a gun, or play your timing behind yellow and peek late for more consistency.
+  - When: Chamber considering holding top yellow
+  - Why: The angle from top yellow is hard to get kills from, and a jump peek, drone or jiggle forces a teleport that loses the position.
+  - VOD check: Check how often the Chamber loses the top yellow position to a single jiggle.
+  - Exception: If your crosshair placement is very good it can work.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=199s)
+- **D1976** [Defense setup] Play with teammates more and get supporting utility, because initiators are carrying your utility; play an Operator more and float around the map and be unpredictable.
+  - When: Chamber lone-wolfs on defense and rotates back to spawn every time
+  - Why: Lone wolfing means you get no support for first bloods and rely on yourself.
+  - VOD check: Look at rounds without any supporting utility.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=soHs6t0DoME&t=445s)
+- **D1998** [Defense setup] Open the door or pinch at the same time as your teammates execute, pressuring so the enemy Chamber turns around; time your pinch faster and ask for utility.
+  - When: Enemy Viper wall goes up and the Skye dog is clearing back site
+  - Why: Pressure while teammates execute can make an enemy look at you and die.
+  - VOD check: Check the pinch timing compared to the execute.
+  - Look for on screen: Check whether the A Hall player times their door push/pinch with the teammates executing on site on the minimap.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=847s)
+
+## Economy and weapons
+
+- **B0002** [Economy and weapons] Do not buy and place the trip on an eco round. Use it on site if you get into a fight; if the chance never comes, keep the credits.
+  - When: Chamber on a full eco or save round wondering whether to place the trip
+  - Why: Saved credits are the difference between an Operator with light shields and an Operator with no armor. Placing it gives a lower win chance than using it in a real take.
+  - VOD check: Check the eco rounds where Chamber spends credits on a trip that is placed far from any fight, and what the next buy looks like.
+  - Exception: A trip could win a round in rare cases, but that is not the reliable play.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=97s)
+- **B0359** [Economy and weapons] Buy a Vandal or Outlaw with light shields, or save by buying only Chamber utility so you can afford an Operator next round.
+  - When: Chamber player wins a 3-kill pistol round and has a lot of money.
+  - Why: An Outlaw conditions the enemy to buy full shields next round; a Vandal with light shields gives a much better gun for the bonus round; saving gives an Operator.
+  - VOD check: Check what the player buys after a big pistol win.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=119s)
+- **C0086** [Economy and weapons] Round two: buy a Marshal, heavy shield and one Trademark. Round three: bonus round with that Marshal. Round four: you will have the money for the Operator. Outlaw in round two is fine only if the enemy did not plant or you are sure they will not force
+  - When: Chamber wins the pistol round on attack or defense and plans the round-four Operator purchase
+  - Why: Saves credits so you reach the Operator as soon as possible
+  - VOD check: Check the round-two purchase and whether the money reaches the Operator in round four
+  - Exception: Buy the Outlaw if you expect a force buy from the enemy.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=229s)
+- **C0229** [Economy and weapons] Buy a Marshal with a Trademark (save the Bandit from round one) and farm enemy body shots because the enemy has no shields; the Marshal plus Bandit also gives you a good bonus round three, and then you get the Operator in round four
+  - When: You are Chamber on defense and won the pistol round (anti-eco round two)
+  - Why: Managing the economy so you have the Operator in round four
+  - VOD check: Check round-two purchase
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=35s)
+- **C0762** [Economy and weapons] Choose the pistol based on the agent: Jett and Velocity-style kits that only need one smoke can buy Bandit plus smoke; Sage should keep money for her wall; Chamber should not buy it because of his Headhunter and combos; Omen cannot afford it with his smoke
+  - When: Deciding on the first round buy on attack or defense
+  - Why: Buy decisions depend on how much utility the agent needs in the first round, and the wall or smoke often matters more than the pistol
+  - VOD check: Check whether the first round buy fits the agent kit and utility needs
+  - Exception: Patch/meta dependent (Bandit weapon release, early 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AgR9y4iW7pM&t=391s)
+- **C0822** [Economy and weapons] Buy the Outlaw rather than a Bulldog with a light shield; if you buy a Bulldog always get a heavy shield and spend the rest on utility; the other option is saving for an Operator in round four, or a heavy shield with Stinger and four Headhunters or a Trademark with six or seven Headhunters
+  - When: Defending against an eco round with 3000 credits as Chamber
+  - Why: The Outlaw plus Headhunters kills fast with two body shots and gives the best chance of winning round three; Bulldog with light shield is never an option
+  - VOD check: Check the weapon and shield bought in the second round against eco enemies
+  - Exception: Saving for an Operator is possible if you want it in round four.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=500s)
+- **C0826** [Economy and weapons] Choose between a glass cannon Operator, asking an Omen to buy the Operator while you buy a Vandal and heavy shield, or a Vandal or Phantom with heavy shield, utility and a Shorty; when you know enemies go A, adapt the Teleport accordingly
+  - When: Round four on defense with around 4750 credits as Chamber
+  - Why: Different buy options depend on teammates and the enemy plan
+  - VOD check: Check the buy against the economy and plan
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=779s)
+- **C1010** [Economy and weapons] Prioritize Headhunter with a heavy shield if you can afford it; choose between a five-man execute on an area where eco weapons work, a fake to make the enemy over-rotate, or a default hoping for an enemy mistake or a win in 50/50s; use the default if enemies play very aggressively and you expect an overextension
+  - When: Chamber on attack in eco rounds in solo queue
+  - Why: The options use eco weapons at their strongest
+  - VOD check: Check the plan in eco rounds
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=770s)
+- **C1017** [Economy and weapons] Buy Judge plus Headhunter; it gives a tricky play style so enemies do not know what to expect and easy kills if you position properly; in the clip a teleport in the vents would have been better with this combo than the first setup
+  - When: No money for a Phantom or Vandal as Chamber on defense, especially on claustrophobic maps like Split
+  - Why: It is a strong low-economy combo
+  - VOD check: Check the buy and position
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1000s)
+- **C1230** [Economy and weapons] Use every weapon depending on your and enemy economy and map. Shorty, operator and Outlaw when you can punish, Judge, Bucky and Stinger on close-range maps or eco rounds. Avoid Frenzy and Spectre when Stinger exists.
+  - When: Buying weapons with mobile agents such as Jet, Raze, Omen, Chamber and Waylay.
+  - Why: Free kills.
+  - VOD check: Check weapon choices.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JqbHh3ymnjk&t=652s)
+- **C1362** [Economy and weapons] Buy four Head Hunters unless you must save economy. When you miss an Operator or Outlaw shot or run out of bullets in your main gun, pull out the Head Hunter.
+  - When: Almost every round, as Chamber or on any agent that uses sniper-type weapons
+  - Why: The Head Hunter has a much faster pullout time than other secondary weapons.
+  - VOD check: Look for the pistol swap speed after a missed Operator or Outlaw shot or empty gun.
+  - Exception: Save economy rounds.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=495s)
+- **C1374** [Economy and weapons] Prioritise a Classic with a light shield or regen shield, plus Head Hunters, a Shorty, or a trip. If you buy a trip, place it on tower.
+  - When: First round buy for Chamber on Split
+  - Why: Split is extremely narrow with many close corridors, so other pistols are not worth it. Information and control of tower matter more than the bomb sites.
+  - VOD check: Check the pistol round buy.
+  - Look for on screen: Look at the pistol-round buy: Classic with a light shield plus Head Hunters, Shorty or a trip, and a trip placed on tower
+  - Exception: If nobody holds towers, place trips on both tower positions.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=1142s)
+- **C1379** [Economy and weapons] Consider buying the Odin for spam.
+  - When: Playing Chamber on open maps like Lotus, Ascent and Haven when there is a chance for free kills
+  - Why: It can pick up free kills in some situations.
+  - VOD check: Look for the weapon buy on these maps.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=1521s)
+- **C1610** [Economy and weapons] With a secondary Sentinel use classic, light shield and four head hunters; as the main Sentinel use light shield, two head hunters and trademark, or ghost, trademark and head hunter, or only head hunters and trademark.
+  - When: Chamber buys on Ascent attack
+  - Why: Less trademark need when another Sentinel is there.
+  - VOD check: Check the buy.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1524s)
+- **C1684** [Economy and weapons] Drop your main gun to teammates and use the ultimate in that round, as you would use the Jett ultimate.
+  - When: Chamber ultimate is built up
+  - Why: It converts the ultimate into a primary weapon and gives your team a gun.
+  - VOD check: Check the ultimate economy decision.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=985s)
+- **D1963** [Economy and weapons] Buy what you can on the second round, at least a good gun such as a Marshal or Stinger, then rely on Deagle bullets in the third round if needed, so you secure the round; this applies to every agent but more so to Chamber.
+  - When: Second round after a pistol round loss or win as Chamber
+  - Why: Teammates will probably not buy a good gun, and you want to secure the round.
+  - VOD check: Check what the player buys on round two.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=120s)
+
+## Entry
+
+- **D2052** [Entry] Do not make getting the orb a priority; follow the dog early and scale with it, because the dog clears the left and the Chamber is on the right.
+  - When: Fade dog is clearing the left side and the Jett wants to take orb before scaling
+  - Why: Picking the orb costs tempo; by the time you go out the dog dies and you peek nothing.
+  - VOD check: Look at whether Jett uses the dog's scan or stops for an orb.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=89s)
+- **D2056** [Entry] Peek the gap on the right of the smoke backside instead of swinging through the smoke, or wait your smoke out; throwing the second smoke early to force the fight gains no tempo and encourages their Chamber to swing through the Viper wall.
+  - When: Jett has a smoke that is not flush and wants to take a fight
+  - Why: Swinging through smoke gives you the disadvantage.
+  - VOD check: Look for peeks through your own smoke.
+  - Look for on screen: Check whether Jett peeks the open right-hand gap along the outside edge of a non-flush smoke instead of walking straight through the smoke.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=333s)
+
+## Game plan
+
+- **C0553** [Game plan] Make a plan based on the map and enemy composition before round one; example: attack C site three rounds in a row, then fake C push on the fourth round, when only the sentinel (Chamber) tends to defend C early
+  - When: Loading screen before the match, when map and agent compositions are known
+  - Why: Ranked defenders often put only the sentinel on that site, so it is easy to take; C area is simpler for teammates to play post plant and retake without mistakes; repeating three times builds pressure so enemies overrotate on the fake
+  - VOD check: Check whether the player or team entered the match with a plan and adapted it as rounds went on
+  - Exception: Applies to a specific composition on a specific map described in the video (the map name is not clear in the captions).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0q_AxntJ5EM&t=415s)
+
+## Gunfight technique
+
+- **C0044** [Gunfight technique] Use a semi-automatic weapon (Headhunter) instead of the ultimate to finish, because even if you miss one shot you still have six more
+  - When: You are in a 2v1 round finish situation with a Chamber
+  - Why: More consistent than a single-shot ultimate
+  - VOD check: Check weapon choice when finishing the last enemy
+  - Exception: Not specified.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=862s)
+- **C2015** [Gunfight technique] Do a fast jiggle peek, burst fire the moment you release your D key, press A to go back, and make sure your crosshair is placed and ready to engage. Mastering this movement matters a lot
+  - When: You hold a Vandal or Phantom and want a quick peek-kill like Jett or Chamber players do, with any agent
+  - Why: The play is not exclusive to Jett or Chamber; with one-tap weapons and good mechanics any agent can do it
+  - VOD check: Player peeks and shoots while moving instead of stopping to burst, or never uses jiggle peeks
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=150s)
+- **D1954** [Gunfight technique] Do not go wide; tuck back and play the cover, since enemies know you pushed and will re-fight, and take first-kill then information.
+  - When: Chamber with no teleport ready who just killed the first enemy
+  - Why: Without a getaway ability the second kill is not worth the risk.
+  - VOD check: Look for wide pushes without teleport after the first kill.
+  - Exception: If you have a teleport down or are playing Jett or Raze going wide is right.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PZbOyNNmE6c&t=217s)
+- **D1972** [Gunfight technique] Do not peek the angle the Jet is dashing away from, and after you get kills wait longer, swing after the smoke fades, and do not take greedy extra fights; a clean two kills is the perfect play.
+  - When: Chamber is on an anti-flash bait setup and the Jet dashes away
+  - Why: Going for more against better players gets punished and turns a won round into a winnable one.
+  - VOD check: Look for greedy extra peeks after kills.
+  - Look for on screen: After a teammate dashes away into a smoke or after getting kills on an anti-flash setup, check whether the player holds patiently until the smoke fades instead of greedily swinging out
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=soHs6t0DoME&t=205s)
+- **W1897** [Gunfight technique] Do not stay out jiggling; come up closer so you are not exposed, ask a teammate to cover your other angle (for example heaven), or play tighter and jiggle only occasionally
+  - When: You jiggle an angle against a Chamber with a Headhunter and stay exposed the whole time
+  - Why: Staying exposed on a jiggle gives the chamber a roughly 50-50 fight that gets worse in higher elo; each engagement should be min-maxed, without being passive
+  - VOD check: Check how long the player stays exposed and whether other angles are covered by a teammate
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=xSvLpoUs1ds&t=76s)
+- **W3162** [Gunfight technique] Hold your angle still and tap the enemy when you see them, instead of jiggling in front of the Operator.
+  - When: You hold an angle against an enemy Chamber with an Operator
+  - Why: A jiggle into a Chamber Operator hold gives them an easy shot.
+  - VOD check: Player jiggling at an angle an Operator-holding enemy has covered.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=NvrWNmZB1Bo&t=586s)
+- **W3257** [Gunfight technique] Have the weapon out and ready before the enemy fast swinger can see you; the swing can reach you around 1:38 on the clock before your nade explodes or the Satchel lands
+  - When: Taking space with the knife out or the gun not ready against an enemy Reyna or Chamber who can swing fast
+  - Why: At higher rank the Reyna or Chamber swings past the nade, fights, then dismisses or teleports back, and a player with the knife out is already dead
+  - VOD check: Look at whether the player has the gun out and aim ready when entering contact range right after a nade is thrown
+  - Exception: He notes lower rank lobbies rarely do this, so it is less likely to punish at low elo.
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=ENAa0Cm6c30&t=562s)
+- **W570** [Gunfight technique] Do not flash at the start of the round; walk up to the corner first, throw the flash before you peek so the holder has to shoot at it, then swing; also make the swing itself faster instead of hopping and stretching out
+  - When: An enemy Chamber or another duelist is holding you from an off angle on defense
+  - Why: A flash is the counter to an off angle: the enemy has to react to the flash and you swing with an advantage; slow, stretched swings get you killed
+  - VOD check: Look at flash timing relative to the corner and the swing speed and stretching of the peek
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=10489s)
+
+## Lurking
+
+- **B0005** [Lurking] Do not lurk. Stay with the team and get kills from good angles, or tell the team to give you time on the flank.
+  - When: Chamber on attack with very aggressive teammates who are rushing sites, in a rushy rank (Diamond to low Immortal)
+  - Why: Chamber has no utility to help the team take site, only angles and teleport escapes, so a far lurk with aggressive teammates gives nothing and he gets stuck waiting.
+  - VOD check: Check rounds where teammates dive a site and the Chamber is alone on the other side with no impact.
+  - Exception: When the team is slow and you have called a lurk, a passive hold can work.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=270s)
+- **B0011** [Lurking] Be more aggressive looking for kills, or scale with the team. If you give no utility, give firepower.
+  - When: Chamber lurks on the opposite side from the team and gives no cross-map smokes or reveals
+  - Why: You are not giving the team anything except a flank trip and shooting, so passive play wastes a player.
+  - VOD check: Check whether the lurker takes proactive fights or just waits with a passive trip while his team loses the round.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=613s)
+- **B0014** [Lurking] Be satisfied with the space you have and read the round better rather than taking the deepest angle. You can take back your teleport silently so the enemy does not hear a Chamber teleport and is less alarmed.
+  - When: Setting up a lurk with a trap and teleport at a good spot
+  - Why: If the enemy trips your trap and does not see a Chamber teleport, they assume the player may be elsewhere and are not strongly aware of the lurk.
+  - VOD check: Check whether the player takes unnecessary deep angles when his team already has the space.
+  - Look for on screen: Check the minimap position to see whether the lurker holds the highlighted space near the site edge instead of overextending deep.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=847s)
+- **B0329** [Lurking] Pop your ult and run with it, making yourself big on the flank so the enemy has to look at you; do not wait.
+  - When: Flanking as Skye with a Chamber trip nearby.
+  - Why: Forcing the enemy to respect the flank makes teammates (Reyna) find more value; utility used too early does nothing.
+  - VOD check: Check how the flanker uses ult and utility relative to the enemy execute.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=749s)
+- **D1803** [Lurking] Take kitchen control, call your teammates back, and hold the rotate from there: you can hear the rotators move from spawn to snowman and contest by going off the ledge, bouncing between the two angles.
+  - When: You killed the B anchor (Chamber) while lurking
+  - Why: Understand what opening you created: the B anchor is dead so B is open and the rotate is yours to hold; if it is a 3v2, take the free site and be vocal.
+  - VOD check: Check whether the lurk uses the opening after a kill or goes back the wrong way.
+  - Look for on screen: Check minimap dots after the Chamber kill: the player should be moving into the kitchen or left side of the map and not back toward A or spawn; red scribbles mark the area the coach cares about.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XK3oUsySayM&t=195s)
+- **D1992** [Lurking] After hitting the trip, jump peek and play safe, holding your spot so your teammates get time on site to close the distance.
+  - When: Flanking into an Operator holding the angle after hitting a Chamber trip
+  - Why: Fighting the Operator is a hard fight and the trip warns them.
+  - VOD check: Look at what the flanker does after the trip breaks.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=333s)
+
+## Mind games and reads
+
+- **C0777** [Mind games and reads] Use enemy patterns and ultimates: for example, if an enemy jump spots a position each round, place the crosshair there next round with the Operator; avoid fighting from lamps or back site on Bind if the enemy has Brimstone ultimate; be ready for aggressive Chamber or Jet Operator peeks on Split A main and B area when they have the money
+  - When: Tracking enemy habits, utility and economy to anticipate fights
+  - Why: Anticipating common habits lets you be mentally and physically ready for fights
+  - VOD check: Check whether the player adapts crosshair and positioning to what the enemy did earlier in the match
+  - Exception: Depends on that habit repeating.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=o-Hf7_6wmLs&t=796s)
+
+## Mindset
+
+- **B0071** [Mindset] Move on from mistakes and keep using Prowler or utility to remove the Chamber from lines; do not sit and think about the last round.
+  - When: Player is thinking about last round's mistake while a Chamber is on the other side doing the same thing each round
+  - Why: Overthinking a mistake makes you lazy and passive for the next round.
+  - VOD check: Look for passive or hesitant utility use right after the player makes an error.
+  - Exception: If the enemy is already pushed up, do not use Prowler since it has no point.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=380s)
+- **B0258** [Mindset] Do not spectate your teammates: keep running left or take the smoke, be snappy and go with the entry; be active instead of watching the Sage and Chamber do the entry.
+  - When: Teammates are planting and the player stands still in a corner after taking some space
+  - Why: You are not playing the game anymore when you only spectate.
+  - VOD check: Count how much time the player stands in a corner while teammates take space.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FZESsnkwUyw&t=573s)
+- **C0829** [Mindset] Be less passive, pick off angles instead of common angles even with a Teleport, improve Trademark and Teleport setups, and learn to read the enemy
+  - When: Review summary for Chamber on defense
+  - Why: The diamond Chamber's Teleport efficiency was close to zero and the enemies were unreadable to him
+  - VOD check: Check the Chamber's positions across rounds
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=1006s)
+- **C1026** [Mindset] The more versatile you become the more success you will find; play Chamber in multiple ways and not only with Headhunter tips
+  - When: Chamber player relies only on Headhunter
+  - Why: Versatility with strong fundamentals reaches high ranks even with mediocre mechanics
+  - VOD check: Check whether the player uses only one play style
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1480s)
+- **D1617** [Mindset] Do not be scared of the lurker: when you spot him on the jump peek, smoke and hold, flash him and take the fight; use your flash and smoke to fight rather than abandon the space
+  - When: Player is scared of a lurker (for example on Chamber or a flanker) and gives them space
+  - Why: The lurker has no advantage a flash and smoke cannot beat; giving him all space gets you killed from behind
+  - VOD check: Check whether the player retreats or leaves space when a single enemy appears
+  - Look for on screen: When an enemy lurker is spotted on a jump peek along the contested route, check whether the player smokes, flashes, and fights for that space rather than retreating down the lane.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YHYTJjWUKOo&t=79s)
+- **D1968** [Mindset] Be more active: push up with teammates and use their utility, for example peek the backside to get the second kill and hold the aggressive space with the Operator.
+  - When: Chamber is playing passive angles and waiting for the enemy
+  - Why: Sitting on a passive angle for a minute means you never get the duel.
+  - VOD check: Look at how often the Chamber moves up when teammates make space.
+  - Look for on screen: With Chamber's Operator on Icebox B Yellow, check whether the player moves up past Yellow to hold the forward lane circled on the minimap alongside pushing teammates instead of staying passive behind cover.
+  - Exception: Playing within TP range is the comfortable choice and fair when a teammate runs it down alone.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=503s)
+- **D2026** [Mindset] Get more confidence, take more wide swings and take more fights in general.
+  - When: Chamber player who plays timid
+  - Why: The coach's overall read is that the player is too cautious.
+  - VOD check: Count wide swings and fights taken.
+  - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=608s)
+
+## Mini-map
+
+- **B0006** [Mini-map] Adapt to what the enemy is doing. Hold a read for a couple of rounds, then if they are not aggressive, move deeper or scale with your team and make your presence felt.
+  - When: Chamber is holding a passive teleport or lurk, but the enemy team has not been aggressive and your own team is the one pushing
+  - Why: You get no value from a passive position against a team that does not peek. Letting them know you are aggressive and can teleport out forces them to fight you.
+  - VOD check: Check whether the player holds the same passive position across many rounds even when the enemy shows no aggression.
+  - Exception: Against very aggressive enemies a passive hold can give value.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=343s)
+- **C0248** [Mini-map] Keep the information about enemy positioning in every round (for example Chamber always plays C so he is far from A) to know how fast he can rotate and what he will do
+  - When: Rank solo queue and you track enemy habits
+  - Why: Future rounds use this info
+  - VOD check: Check whether the player updates info
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=1233s)
+
+## Operator
+
+- **C0027** [Operator] Keep the Operator out, not the Headhunter; if you miss the Operator shot, switch instantly to the Headhunter to finish the enemy
+  - When: You are in a 1v1 with very low HP and hold an Operator on Chamber
+  - Why: The Operator kills with one shot while the Headhunter is the follow-up
+  - VOD check: Check weapon choice in low HP 1v1
+  - Exception: Not specified.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=280s)
+- **C0042** [Operator] Take aggressive Operator peeks and punish the repetitive defenders, since you still have a teleport to escape if you miss
+  - When: You are attack side with an Operator on Chamber and the enemy defenders are repetitive
+  - Why: Safe because of the teleport; repetitive defenders are easy to punish
+  - VOD check: Check peek frequency against repetitive defenders
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=790s)
+- **C0045** [Operator] Place the teleport toward B stairs, hug the wall and pre-aim the top for a pick on lurkers or enemies coming from the stairs
+  - When: You play Chamber on Lotus mid
+  - Why: Gives an aggressive setup against mid
+  - VOD check: Look for this setup
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=880s)
+
+## Peeking
+
+- **D2000** [Peeking] Be more thorough: peek the near angle first, then peek the deep angle in case he is holding it; you knew the chamber was there so clear deeper.
+  - When: Defender peeking out of spawn toward a known Chamber position
+  - Why: A Chamber holding the deep line kills a player who only clears the near one.
+  - VOD check: Look at how many angles the player clears.
+  - Look for on screen: Check whether the player clearing out of B Elbow checks both the nearer edge and the deeper archway opening where the enemy silhouette stands.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=975s)
+
+## Positioning
+
+- **C1700** [Positioning] Do not force yourself to always play inside the range of the trip and teleport; if there is a better play or an angle to hold for your teammates, do that.
+  - When: Playing near the Chamber tripwire and teleport
+  - Why: Support teammates over staying near utility.
+  - VOD check: Check positions.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=2066s)
+- **C2346** [Positioning] Play off angles as often as possible, especially below Immortal where enemies have poor crosshair placement and when fewer enemies are alive (lower chance of being traded), and especially on Jett, Reyna, Chamber or movement agents (Omen, Raze, Yoru, Neon); other controllers and Sentinels can create off angles with abilities (Viper wall, Sage wall)
+  - When: Deciding how often to play off angles
+  - Why: Lower ranks have poor crosshair placement and fewer enemies means fewer trades
+  - VOD check: Check for agent-appropriate off angles
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=600s)
+
+## Post-plant
+
+- **B0036** [Post-plant] Tuck a bit deeper and look for an off angle on the Chamber; use teleport to reposition, and do not peek out of the angle since he has to come to you.
+  - When: Omen post-plant after planting the spike, with a Chamber breaking the market door and pushing in
+  - Why: The Chamber will look at the first angle and then run to the spike, so a slightly tucked spot becomes an off angle, and you do not need to peek.
+  - VOD check: Check whether the player peeks when he has a good post-plant position with time on his side.
+  - Look for on screen: Look for the Omen tucked deeper in an off angle after the plant while an enemy comes through the market door, using teleport to reposition instead of peeking
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xPU0EgL5pMo&t=215s)
+- **B0373** [Post-plant] Do not just sit; keep a plan and look for a pick, playing more in the open with your TP.
+  - When: Attack post-plant as Chamber after the bomb is down.
+  - Why: Just because the bomb is down does not mean the round is over; the enemy takes actions and you just sit.
+  - VOD check: Check whether the player sits passively post-plant.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=763s)
+- **C0040** [Post-plant] Before planting, close the doors to remove extra angles; scout with the Chamber teleport to see how many enemies rotated
+  - When: You plant after a rotate with a 2v2 or fewer players
+  - Why: Fewer angles around the plant and more info on enemy numbers
+  - VOD check: Look for door closure and scouting before plant
+  - Look for on screen: Check whether Chamber places a teleport anchor to scout enemies/angles in a low-player post-plant or retake scenario.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=720s)
+- **D1195** [Post-plant] Preset the orb after the fight because you know where the bomb is, throw the Molly on the bomb off the wall, spam the defuser, then drop into the orb you set earlier to pick it up and orb peek the defuser.
+  - When: Viper retake after taking a fight on Chamber, knowing where the bomb is planted
+  - Why: It uses knowledge of the plant location with geometry for a safe retake; the coach calls it a very smart play.
+  - VOD check: Check orb placement before the retake and whether Molly lands on the bomb.
+  - Exception: Exact lineup depends on the geometry.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=378s)
+- **D2024** [Post-plant] Look for a replay straight away: throw down your teleports and swing to even up the numbers, then try to get on site; do not take it too slowly.
+  - When: Chamber is down numbers after picking up the bomb and enemies know where he is
+  - Why: Being slow got the player smoked off and the Raze did everything.
+  - VOD check: Check how long the player waits before taking a fight when behind.
+  - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=519s)
+
+## Practice
+
+- **B0079** [Practice] Play some games on agents with no abilities (Chamber, Reyna, Jett) in ranked and only focus on gunfights, then return to Fade or Sova and use abilities only occasionally.
+  - When: Player is stuck because mechanics are the weak point and the player leans on abilities
+  - Why: Leaning on abilities avoids gunfights, so you do not practice them, and mechanics fall further behind in a spiral.
+  - VOD check: Check whether the player avoids fights and how often they bait with abilities.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=747s)
+
+## Retake
+
+- **C1593** [Retake] Use the trademark as an aggro and scouting tool to reveal enemies and clear angles, including through enemy smokes, then move out without worrying about those angles. Reset your teleport before the retake so you have it for the site.
+  - When: Chamber on a retake with no need to flank or lurk
+  - Why: Revealed enemies let you cross faster and fight with known positions.
+  - VOD check: Check whether the trademark sits unused while the team retakes.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=7s)
+- **C2299** [Retake] Throw a default smoke, teleport into it, help Fade kill Sage, or wait for the Chamber below the window, drop on him, kill him and take the gun, then go to Sage; always keep the play of teleporting around the window area in mind
+  - When: Omen on Bind B side when Fade and teammates are in trouble against Chamber and Sage
+  - Why: Window teleport lets Omen outmaneuver enemies on B site
+  - VOD check: Check if Omen has a plan of using the window teleport when the team is in trouble
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=201s)
+- **D1920** [Retake] Throw utility to get the enemy's attention (mollies, wall or orb) so you can close the distance while the flank comes; mollies that imply the retake make enemies come out.
+  - When: Retaking a site against a Chamber looking for a peek
+  - Why: With no pressure on the retake the enemies feel safe and aware of the flank, and a wall makes them scared and pushes them out.
+  - VOD check: Look for retakes with no pressure that die on the flank.
+  - Look for on screen: When retaking through the Mid Top arch tunnel against a Chamber, check whether utility (wall, orb, or molly) is used to pressure the archway line before committing to the dry peek.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=438s)
+
+## Retakes
+
+- **C0093** [Retakes] Have Brimstone or Raina clear garage and you hold inside. Do not walk into the garage with the Operator
+  - When: A 3v5 retake where you hold the Operator on Chamber
+  - Why: One dead-zone shot reveals you and you lose the Operator; you have no info on whether someone is there
+  - VOD check: Look for the Operator holder clearing a dark corner alone
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=632s)
+
+## Rotations
+
+- **W1785** [Rotations] Let the enemy fake you the first time: rotate to the called site and ask your team to pick up the other; then start reading their fakes
+  - When: Solo queue and you see enemy info, such as a Chamber mid and a Sova dart on A
+  - Why: Solo queue teammates may not coordinate, and it is better to learn how they play after letting them fake once
+  - VOD check: Player stays on a site against info or rotates late after an obvious A pressure
+  - Exception: If they fake and win the round, then you start reading into it.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=462s)
+
+## Settings
+
+- **C2590** [Settings] Put movement abilities (Jett dash and updraft, Raze satchel, Reyna dismiss, Chamber teleport) on mouse buttons and keep non-movement equip abilities on nearby keys like Q.
+  - When: Binding movement abilities
+  - Why: A movement ability on a far keyboard key makes you twist your fingers, miss the direction key, and dash the wrong way; on the mouse you can dash freely while WASD stays untouched.
+  - VOD check: Check for mistimed or wrong-direction dashes caused by finger gymnastics.
+  - Exception: Ability one can sit anywhere as long as it can be pressed instantly mid-fight.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kVz5yH3q6s8&t=628s)
+
+## Space control
+
+- **W3051** [Space control] Use utility first, such as a dart, and take space only if no one is there; do not just swing.
+  - When: You want to take more space and an enemy Chamber could be holding it
+  - Why: Peeking without information gives a Chamber a free shot at about 70 percent and he teleports away, so you kill him zero percent of the time.
+  - VOD check: Player swinging into a Chamber position with no utility.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JOqLLnNrHiE&t=548s)
+
+## Teamplay
+
+- **C0090** [Teamplay] Play with the team: do not take unnecessary 50/50 fights or overextend. Let a teammate make first contact (bait with the Brimstone) and play refrags together. Save your weapon for the next bonus round
+  - When: You hold Chamber with a damaged weapon investment and your Brimstone and Gecko teammates are nearby
+  - Why: Enemies with a Sheriff can kill you with one body shot at 47 HP; being first contact is a bad trade. Losing the weapon forces a bonus round with weak guns and your clutch chance drops to about 10 to 20 percent
+  - VOD check: Look for solo fights taken while teammates are not in position, and weapon loss from over-extending
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=437s)
+- **C0416** [Teamplay] Follow up your teammate and do not leave them alone; rotate with the knife out when the timing is gone
+  - When: A teammate Chamber is fighting and you are nearby
+  - Why: The coach calls not following the Chamber a huge mistake
+  - VOD check: Check the distance to the teammate
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=483s)
+- **C2352** [Teamplay] Play with the team with trade potential (someone to trade you or bait); solo plays are fine when you think they benefit the team, for example Omen on Bind smoking an enemy Chamber's position after the spike is planted on A and flanking; do not be a passive potato because you learn by failing
+  - When: Playing solo versus with the team
+  - Why: Playing together gives trades and you learn by trying
+  - VOD check: Check for solo plays with no trade support
+  - Exception: Solo plays with controllers and Sentinels such as Cypher are poor.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=1000s)
+
+## Teamwork
+
+- **D1962** [Teamwork] Push up with your teammate (double flank) instead of teleporting back, so you keep your space and can trade; a rotate teleport that goes backward gives no benefit.
+  - When: Teammate pushes a lane and the Chamber holds the angle then teleports backwards when the push starts
+  - Why: The TP back loses space, and if the teammate dies you have to run all the way back, while pushing with him lets you trade and keep the space.
+  - VOD check: Look for a Chamber who teleports backward when a teammate pushes.
+  - Look for on screen: On Icebox B site around Yellow, check whether Chamber pushes forward up the lane with the teammate visible ahead instead of teleporting backward when the push begins.
+  - Exception: A teleport helps if you are going toward another contested area.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=41s)
+
+## Trading
+
+- **B0153** [Trading] Move left toward your teammates so you are tighter and your spacing is better; the number one priority is to play with and off your teammates, and jump corners with a movement speed boost.
+  - When: Player stands far right on a site while the team swings left to fight a Chamber
+  - Why: Spacing of 0.2 seconds instead of 2.5 seconds between you and teammates is a massive difference; you cannot help when you are far away.
+  - VOD check: Measure the distance between the player and teammates when the team swings.
+  - Exception: The player is not wrong about the corner threat, but position is the problem.
+  - said by bonkar (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=0K-ZJEXSvIg&t=576s)
+- **B0275** [Trading] Fight with your teammate instantly: if the Chamber is shooting, jump the next angle and shoot aggressively; stop thinking too much and go.
+  - When: Teammate is spraying in a fight and the player is moving away toward city spawn
+  - Why: Backing away while the teammate goes forward makes the teammate die alone.
+  - VOD check: Check the direction of movement relative to the fighting teammate.
+  - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=757s)
+- **W1130** [Trading] Cover your teammate's option even if your read says the odds are low, such as holding a spot to cover the Chamber.
+  - When: You think an enemy might not be where you expect, for example Fade solo lurking, and your teammate has an exposed option
+  - Why: Covering costs little because there is no negative for the team if you are wrong, while ignoring a flank option can get a teammate killed.
+  - VOD check: Player gambling that a flank is not coming and leaving a teammate uncovered.
+  - said by woohoojin (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=iD5At8kjTLY&t=1423s)
+- **W2178** [Trading] Stay near the teammate who is facing the lone enemy, for example next to Chamber, with your knife out to trade
+  - When: Your team has more players than the enemy in an area and you are deciding whether to rotate
+  - Why: With 3 players against 1 the round is a complete win unless the enemy picks you off one by one; staying close prevents that and makes any 1v1 a trade
+  - VOD check: Check whether the player leaves a teammate alone to rotate to a site when an advantage exists
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=c26pvXHbUtY&t=864s)
+
+## Utility
+
+- **B0069** [Utility] Use the Prowler to make the enemy look at it; the enemy shooting the Prowler gives your team free information and kills, and a Prowler is the safer option than peeking.
+  - When: Sova holds a lane with Prowler against Sova and Chamber positions
+  - Why: Enemies who look toward the Prowler get distracted and killed by teammates.
+  - VOD check: Look for enemies who shoot the Prowler and whether the Sova player follows up on it.
+  - Look for on screen: Check whether the player sends the Prowler through the arched A Main doorway and follows up when an enemy shoots or looks at it.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=257s)
+- **B0166** [Utility] Do not tether too early: wait for Reyna and Chamber to get into position, then tether, Prowler and scale out with the Phoenix; tether to get them low and then spam; use Prowler to do something if the tether is wasted.
+  - When: Fade throws a tether early with Reyna and Chamber not yet in position
+  - Why: Tethering too early wastes it and does not help your team win the fight.
+  - VOD check: Check the timing of the tether relative to teammates getting in position.
+  - Exception: You cannot control the Phoenix.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=148s)
+- **B0290** [Utility] Get the info instead of looking for a timing and killing everyone; the teammates play the round; with an eco do not randomly walk up where the Chamber has painted the picture; just chill if four teammates are playing the round.
+  - When: Sky or entry player with a flash on an eco round walks into the unknown while teammates are leaning
+  - Why: The role of this player is information for teammates; random walking does not lead to anything.
+  - VOD check: Check what the player does during an eco when teammates are already playing.
+  - Exception: You can win eco rounds with a classic if a timing is found.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qj0FHPDN_-c&t=766s)
+- **C0035** [Utility] Get the maximum from utility instead of its basic purpose: for example place the Chamber teleport on top of the double boxes to take an off angle when you go for the aggressive Operator peek
+  - When: You use a mobility or utility ability like Phoenix or Chamber teleport
+  - Why: A surprise off angle gives an extra fight and a kill
+  - VOD check: Look for utility placed to create off angles rather than only for escape
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=549s)
+- **C0083** [Utility] Choose one of two plans: peek and trade the enemies before the recon reveals your angle (then teleport away), or hide behind cover until the recon passes and then kill the enemies who follow it. Never wait for the recon to tag you or hold an angle the recon is clearing right now
+  - When: An enemy recon ability (drone or dart) is flying toward you and you play Chamber with a teleport
+  - Why: Diamond and Ascendant players misuse recon: enemies swing together with the recon instead of waiting for it to clear angles, so about 80 percent of the time you get a free pick on that timing
+  - VOD check: Look for the player standing in the recon path and getting tagged, instead of swinging early or hiding until it passes
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=0s)
+- **C0089** [Utility] Place it diagonally on the open side where enemies can peek without being spotted from the garden, not behind the cover in front of garage
+  - When: You place the Chamber Trademark to cover garage on Haven
+  - Why: Behind the cover it does not scout garage and enemies get triggered or avoid it
+  - VOD check: Check the Trademark placement angle
+  - Look for on screen: Check the Trademark is placed at an angle toward the open side and not behind cover; it should be on the ground by the end of the buy phase.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=393s)
+- **C0121** [Utility] Place the teleport toward the market behind the pillar, wait for the enemy recon abilities to be inside the B main choke point, then peek for a kill when the recon is very close and reset to the market
+  - When: You play Chamber and the enemy uses recon abilities such as a Sova drone in B main
+  - Why: Surprise passive setup that uses the recon timing
+  - VOD check: Check the teleport placement and timing against recon
+  - Look for on screen: Look for the Chamber teleport placed behind the tall pillar in the market area, then a peek on B main choke when a recon tool is close, and a reset to that pillar spot.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ibdzEGPZGi4&t=700s)
+- **C1000** [Utility] Reset the utility as soon as it is deactivated or useless and use the teleport for as many gunfights as possible in a round
+  - When: Chamber trademark or other utility becomes deactivated or useless
+  - Why: Enemies see a deactivated trap and know the area is left open
+  - VOD check: Check for deactivated traps left unrebuilt and unused teleports
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=295s)
+- **C1004** [Utility] Use the trademark to eliminate one rotation path (CT), and take an easy kill if she goes through the other; her other route is slow and leaves her in a poor position for the retake
+  - When: Chamber knows an enemy is on a site and wants to deny her escape (example with Fade on B)
+  - Why: Closing one route makes the rotation predictable
+  - VOD check: Check where the trap is placed relative to the enemy's possible routes
+  - Look for on screen: Check whether Chamber places the Trademark at the stair base to lock off that rotation route while holding the alternate escape angle.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=430s)
+- **C1012** [Utility] Use the teleport first for safety and then take the fight; if you die without using the teleport you could have done something better
+  - When: Fighting in open areas with multiple enemy angles as Chamber
+  - Why: The teleport gives a safe retreat
+  - VOD check: Check whether the teleport is used before and after fights
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=830s)
+- **C1024** [Utility] It is fine to use the teleport to avoid a gunfight and reposition safely
+  - When: Chamber wants to avoid an unnecessary gunfight
+  - Why: Not every fight is necessary
+  - VOD check: Check unnecessary fights
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1370s)
+- **C1369** [Utility] Place the trip in a position that is almost impossible to cross when doing a full push onto A or B site, instead of the default ones, and deny the fast flank through the link.
+  - When: Playing Chamber post-plant or defaulting on attack on Bind A site when enemies keep smoking or teleporting past the default trip
+  - Why: The default trip is easy to cross with a smoke or an Omen teleport, and enemies rarely use the other path to flank.
+  - VOD check: Look at where the trip is placed on Bind and whether enemies pass it.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=823s)
+- **C1601** [Utility] With two Sentinels (for example Chamber and Killjoy or Cipher) place the tripwire at its main spot every round, because you can play around it wherever you are, while the other Sentinel stacks a site. As a solo Sentinel it depends on what you guard.
+  - When: Placing the Chamber tripwire
+  - Why: A tripwire gives information with no need to be there.
+  - VOD check: Check whether the trip is in a reasonable spot.
+  - Look for on screen: In Ascent A Tree, verify whether the Chamber Trademark is placed inside the archway floor path with a fallback anchor near the room wall.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=647s)
+- **C1617** [Utility] Use the teleport only for one bullet or one burst, then leave; a second burst is too risky because the teleport takes about 750 milliseconds and staying longer raises the chance of dying in mid-teleport.
+  - When: Using the Chamber teleport in a fight
+  - Why: The teleport delay is slow.
+  - VOD check: Check the number of shots before teleporting.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1948s)
+- **C2275** [Utility] Flash the area first before moving, because Operator holders punish exposed Omen
+  - When: Omen faces a Jet with an Operator or Chamber with an Operator
+  - Why: Blinding the angle takes away the Operator's shot
+  - VOD check: Check whether flashes are used before the player exposes to Operator angles
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=409s)
+- **D1295** [Utility] Flash toward where the enemy will be, not the wrong angle: peek the first angle and flash around the other one so the Chamber is blind. Do not flash the angle where nobody stands.
+  - When: Phoenix flash peek against a Chamber.
+  - Why: The enemy is blinded when the flash is thrown where he stands; the wrong flash does nothing.
+  - VOD check: Check where the flash lands relative to the enemy.
+  - Look for on screen: Check whether the player curves the Phoenix flash around the active enemy doorway opening rather than flashing an empty angle.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iM9Qtuupfqk&t=351s)
+- **D1647** [Utility] Get as much value as you can out of the setup every round, and in early round fights as the lurker you are expecting the next duel and the enemy is not ready, which is easier than a duelist's 50/50 where both are ready; if you want early round fights, play something like Chamber
+  - When: Cipher player gets setup value and aggressive lurk fights
+  - Why: The setup is the strength of the agent; lurk fights are not equal to duelist fights
+  - VOD check: Check how Cipher uses the setup and whether the player takes early duels
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1IgegXmdFM8&t=965s)
+- **D1745** [Utility] Run up close and use the dog to guide your teammate through the entry instead of letting him go in blind.
+  - When: A teammate (such as Chamber) is entering a site and could die to a corner
+  - Why: The Chamber should not die there because the dog can clear the way.
+  - VOD check: Check for teammates dying to a corner that the dog could have cleared.
+  - said by dopai (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=LB3uoln3LaM&t=650s)
+- **D1970** [Utility] Punish the enemy who breaks the trip, as it is common for someone to peek a head through the door and break it; use it as a distraction.
+  - When: Chamber has a trip near a door and an enemy is likely to break it
+  - Why: A broken trip gives the position of the enemy.
+  - VOD check: Check whether the Chamber punishes the trip breaker.
+  - Look for on screen: When Chamber has a trip placed near a choke or doorway, check whether he holds the highlighted peek angle ready to punish the enemy who swings out to shoot the trip
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=soHs6t0DoME&t=39s)
+
+## attack execution
+
+- **C0481** [attack execution] Jump spot, jiggle peek and use utility on off angles, check up and down angles, watch for Chamber Operator or Jett Operator and pop flashes, clear the tower and then destroy the doors
+  - When: Clearing B site on Summit
+  - Why: Many off angles exist
+  - VOD check: Check clearing order
+  - Look for on screen: Check B Main clearing: the double doors on the right and the B mural ahead are the landmarks; see whether the player jump spots and checks up and down angles before destroying the doors.
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1541s)
+
+## utility
+
+- **C0487** [utility] Throw grenades through the gap to deny the peek
+  - When: Enemy Chamber puts a teleport and peeks aggressively on A short
+  - Why: You push enemies back while teammates take top mid
+  - VOD check: Check lineups
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1981s)

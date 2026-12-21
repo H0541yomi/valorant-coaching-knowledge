@@ -1,0 +1,1074 @@
+# Map: Bind
+
+173 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **C1526** [Agent usage] Buy classic, light shield, shorty and one shrouded step with smoke; drop the shorty, pick it up and listen. If teammates make contact on A, give them a smoke and rotate with the classic. If B main is quiet or you hear contact around 7 to 8 seconds, place a smoke from a safe cubby on the push through hookah, and teleport into the site if all five enemies are B long. Stay adaptive.
+  - When: Omen defending Bind B round one with a classic and shorty
+  - Why: Someone always pushes hookah in the first round; a smoke from a hidden position avoids enemy recon and spam.
+  - VOD check: Check Omen smoke placement and timing around 7 to 10 seconds into the round.
+  - Look for on screen: Look at the round-one defense: Omen smoke on B around 7 to 10 seconds, then whether the team follows the 1 then 2 sequence drawn on the board.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=626s)
+- **C1760** [Agent usage] Throw the teleport so it lands somewhere safe in the lamps area where enemies on the site do not see it, then flash the lamps area and the angle beyond before taking the fight; place it in the corner of a box for safety and avoid placing it behind yourself
+  - When: Yoru in lamps on Bind attack side with a teleport
+  - Why: A teleport that lands in view of the site gets killed and a flash that only hits one angle leaves other enemies free to shoot
+  - VOD check: Check where the teleport lands and whether it is visible to enemies; check that flashes cover both the lamps and the connected angle
+  - Look for on screen: Look at the Yoru ability that was just thrown in A Short: whether it lands in the corner of a box and out of sight of the enemies, and whether flashes follow before the player moves in
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=803s)
+- **C3707** [Agent usage] Hide in a corner and activate the ultimate, then go through the B teleporter to attack the bathrooms enemies from behind; if you die or survive, you return to the ultimate start position (B site) after the ultimate ends.
+  - When: Phoenix with ultimate on Bind when enemies attack A bathrooms
+  - Why: The ultimate's return mechanic makes the trade free and the teleporter gives a surprise angle.
+  - VOD check: Check whether the Phoenix ultimate is used on information that enemies are pushing a bathrooms.
+  - Look for on screen: Look for the Run It Back bar on screen and the Phoenix route through the B teleporter toward bathrooms or A exit; check the ultimate was started in a corner while enemies were known to be at bathrooms.
+  - Exception: Patch/meta dependent (closed beta video, Phoenix ultimate changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=290s)
+- **C3711** [Agent usage] Start channeling Shrouded Step to a point on the bomb site just before you enter the teleporter; the door sound signals you went through but you appear at the marked site spot and surprise them.
+  - When: Omen in a 1v2 with both enemies on A site on Bind and a teleporter nearby
+  - Why: Enemies react to the teleporter sound and look away from where you appear.
+  - VOD check: Look for baits using audio from the teleporter before a teleport.
+  - Look for on screen: Look for the Shrouded Step cast bar and green destination marker before the player enters the teleporter, then check whether the Omen appears on site and kills or surprises the enemies.
+  - Exception: Patch/meta dependent (closed beta video, Bind teleporter and Omen changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=486s)
+- **D1245** [Agent usage] Use the satchel to speed up the play: satchel into site to match the pacing of an Arena, up to hold the spawn smoke, or when Skye's dog goes to catch the enemy while he shoots the dog or is stunned.
+  - When: Raze defender or attacker has a satchel after throwing the grenade on Bind A.
+  - Why: The satchel catches enemies while they are busy or stunned, which speeds up the fight; the player was too slow to follow the dog.
+  - VOD check: Check whether the satchel is used in time with the Skye dog or smoke or is left unused.
+  - Look for on screen: Look for the Raze using the satchel in time with the Skye dog or holding the spawn smoke (satchel up), instead of leaving it unused after the grenade throw.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7I36-PP54w&t=428s)
+- **W779** [Agent usage] Buy the Molly only if you will use the strong A site plant lineup and play for it; otherwise buy a stim or an extra smoke instead.
+  - When: Playing Brimstone on a pistol round and considering buying the incendiary Molly.
+  - Why: A Molly thrown without a plan wastes 250 credits and gets no value; the A lineup is one of the only lineups he considers good because it is close to the action and covers the flank.
+  - VOD check: Look at what the Brimstone Molly did on pistol and whether it was part of a lineup plan.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=52s)
+
+## Attack
+
+- **W1838** [Attack] Avoid pushing hookah in a B hit, since it is hard to deal with (enemies hop out to avoid the dog and then hop up to fight, high-low); bias B hits toward long and toward the teleporter, and A hits more short with showers also viable
+  - When: You attack B on Bind and are deciding whether to push hookah
+  - Why: Hookah is very difficult to push even with a dog; scaling just long is an easy fix that the pro uses most of the time
+  - VOD check: Check which lanes the team uses for B hits and whether the player pushes hookah without a clear reason
+  - Exception: The pro scales hookah on occasion when the situation calls for it.
+  - said by bonkar, charlatan, woohoojin (agreement 3); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=2089s)
+  - ⚠ Coaches disagree: W1838 avoid pushing hookah, D0968 take showers or hookah control
+- **B0277** [Attack] Do not run straight into U-Haul; get space first and crunch them, and adapt to the info: if you learn only two defenders are on A, go faster with a flash and a dog and take it.
+  - When: Pistol round attack on Bind against a team that stacks B and leaves one or two defenders at A (U-Haul)
+  - Why: Running straight in is slow and loses to a Bucky or Frenzy; the team's general issue is not adapting to the information.
+  - VOD check: Check whether the team changes its plan after getting info on defender numbers.
+  - Look for on screen: On the pistol round, check where the team first goes: look for the attackers taking space toward B first and then changing to a fast A hit with flash and dog once info shows only two defenders on A; the small box on A is probably U-Haul
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qj0FHPDN_-c&t=73s)
+- **B0279** [Attack] Clear U-Haul eventually with a sky flash or dog and trade off each other so that a death from the Bucky is traded; do not ignore it because it is a key position; do it as a team always together.
+  - When: Team has pistols versus Bucky holders and U-Haul is a key position
+  - Why: Key positions need to be cleared and trades make it safe.
+  - VOD check: Check whether U-Haul clears are done together with trades.
+  - Look for on screen: Look for a clear of the marked position next to A site done by two players together with trades and a sky flash or dog.
+  - Exception: You can choose not to clear it, but then Bucky peeks into long range will be annoying.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qj0FHPDN_-c&t=143s)
+- **C1200** [Attack] Buy classic, two satchels and a light shield. Drop the grenade to deny peeks from lamps, and use satchels above the truck directly into lamps to backstab enemies and clear the area. Practice in a custom server.
+  - When: First round on Bind attack, pushing A as Raze.
+  - Why: Clears the area for the team.
+  - VOD check: Check that the execute is timed.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=1133s)
+- **C1238** [Attack] Do a fast push through B long: it is the safest and easiest execute because teammates cannot make many mistakes. Clear the area properly, then smoke window and CT and fight for elbow and site control. After two such rounds, in the third do a four-man B long push while one teammate slowly takes showers, then use the teleporter to rotate and fight one or two enemies on A.
+  - When: Enemy defense is eco, half buy or bonus or you have no idea what to do.
+  - Why: It is the only area on Bind where you are never stuck, because the teleporter lets you reset.
+  - VOD check: Check mixed strategy use.
+  - Look for on screen: Look for a fast B long push with a smoke on window and CT, then elbow control; the board shows the intended outer route on B long.
+  - Exception: Do not use it 24/7.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=598s)
+- **D0967** [Attack] Take map control by putting more focus on utility, for example B long by jump peeking and throwing the grenade and boombot, and showers or hookah the same way
+  - When: Attacking Bind when the defense plays slowly and you are not taking map control
+  - Why: Dry duels on Bind attack in B long, showers and short favor the defenders if they have an angle with a knife, so you must be more utility-centered
+  - VOD check: Check whether attackers take map control or just look for duels
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=520s)
+- **D0968** [Attack] Take showers or hookah control as the focus points
+  - When: Choosing where to default on Bind attack
+  - Why: They are the most powerful positions because they influence the teleporters: if you take hookah while teammates press short, the enemy can TP to you but this is less likely, and taking showers control stops them from TP and coming back. Raze is very good at both
+  - VOD check: Check default positions on attack
+  - Look for on screen: Look for attackers taking showers or hookah as default focus and using utility to take map control on the lanes marked on the planner.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=555s)
+  - ⚠ Coaches disagree: W1838 avoid pushing hookah, D0968 take showers or hookah control
+- **D0969** [Attack] Do not only go A short, and add variety such as hookah, B long and showers
+  - When: Playing Bind attack with Raze for several rounds in a row
+  - Why: The player died at short four times and the lack of variety is predictable
+  - VOD check: Count the repeated attack choices in the VOD
+  - Exception: A short is a good spot for kills for Jett and for Raze with the grenade plus double satchel if teammates are going showers.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=600s)
+- **D0970** [Attack] Choose based on your teammates: if your Cipher goes showers and a teammate goes short then you split yourself and go showers. On Bind the Raze typically goes hookah in the old meta, and in the new meta hookah is hard and everyone goes long
+  - When: Deciding which player goes where on Bind attack
+  - Why: Know where Raze good spots are on the map, which depends on what teammates are doing
+  - VOD check: Check that the player positions around the team plan
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=640s)
+- **W1066** [Attack] Fake B with a teleporter, make plenty of B noise with a nade, and once the defenders rotate off, hit A. Call the fake first thing when attacking Bind.
+  - When: Attacking Bind against a team with fast-rotating agents such as Gekko, Skye, and Yoru
+  - Why: Bind teleporters make fakes cheap, and fast-rotating defenders rotate off and give you free sites; pros get free sites in the same way.
+  - VOD check: Attack always hitting the same site (for example B) every round with no fake or noise to pull rotations.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=14pAaugt3So&t=760s)
+- **W1188** [Attack] Do a micro-optimized entry: teleport into the corner (crouched) before your flash pops, throw the flash so it blinds the player in cubby, teleport into the default spot where you cannot be cleared until you peek, and use the clone to cover close Hookah
+  - When: You play Yoru entering the B site on Bind
+  - Why: Enemies look toward the teleport sound while the flash lands and you cannot be cleared at the TP spot; the entry blinds the key defender and isolates fights
+  - VOD check: Yoru throws a bounce flash off a wall and teleports in before it pops, with the clone covering a close angle, instead of just winging the entry
+  - Exception: The flash line is not a fixed lineup; he is aiming roughly into the area, so it can change.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dYH78vIYFA4&t=751s)
+- **W1311** [Attack] Follow your teammates but split the sites: if they want to go B, have at least two players long and two players hookah; if only one other is long, go long with that player
+  - When: You hit sites on Bind with teammates of unknown intentions
+  - Why: Splitting the pressure on B avoids dying to a single lane
+  - VOD check: Only one player long and nobody on hookah during a B hit
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=6314s)
+- **W1315** [Attack] Do not walk with your utility (smoke) equipped; have your gun out, because a defender can peek you from octagon; assume the proper play of the enemy is two at hookah when you see one
+  - When: You walk up B long and the enemy has shown only one defender at hookah
+  - Why: Good defenders would double up on hookah, so a single hookah guy may mean the others are elsewhere, and a peek from octagon can catch a player with the smokes out
+  - VOD check: Player walks long with abilities in hand and is peeked from octagon
+  - Exception: He says this pattern is almost never correct in Gold, but it is better to understand it early.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=6564s)
+- **W1321** [Attack] Use front-site smokes when you are taking front-site control and expect resistance (for example your team is contesting the front); use back-site smokes only when you are confident there is almost no resistance and you will take the whole site, such as after two picks and seeing no one else
+  - When: You attack a Bind site with Viper or controller smokes
+  - Why: The team is contesting front site and nobody pushes back site, so front-site smokes fit that round
+  - VOD check: Smokes are thrown to back site while the team is fighting in the front or the other way round
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=6933s)
+- **W1449** [Attack] Reset the round after the fight: fall back, let the wall recharge and then hit either site; throw the wall closer so the defenders cannot rotate to help
+  - When: On Bind attack when you take hookah control and kill the defenders there with a Harbor wall or similar cover
+  - Why: After killing both hookah defenders it is five versus three and the info on the board is gone; a reset is a fresh round and defenders cannot rotate without opening the other site
+  - VOD check: Check whether the team resets after a won fight or tries to rush on low utility
+  - Exception: He says there is no rush because the reset gives the enemy time but also removes their info.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=NY4WBM1Ujwc&t=564s)
+- **W1450** [Attack] Do not send one player to a contested spot where the enemy has stacked, and send numbers to the spot where the defenders have doubled up
+  - When: On Bind attack when sending four players to B long and one player to hookah, or the opposite split
+  - Why: A lone player pushing hookah dies and gets traded, and the defenders keep control and then the attack becomes annoying; he says Brimstone players often make this mistake with the orbital strike on A short and one player on showers
+  - VOD check: Check whether a single player is pushing a contested spot while four go to the other lane
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=NY4WBM1Ujwc&t=686s)
+- **W1531** [Attack] Have two players make noise and presence on showers, send a drone or recon through the teleporter, and have Jet stay quiet on long and dash up on the enemy who reacts to the teleporter, getting a free kill.
+  - When: Attacking Bind with a team that has a drone or recon, a Jet, and wants to beat the teleporter rotation
+  - Why: The noise and recon draw the defender into reacting at the teleporter, and the quiet dasher punishes it.
+  - VOD check: Attackers pressing showers with utility while one player stays silent on the opposite side and dashes in after the enemy shows.
+  - Exception: Needs the quiet player to stay unseen; if the defenders hear that player the plan fails.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xf-W-yz6pWk&t=1101s)
+- **W1712** [Attack] Gamble that nobody dry walks short; players there almost always make noise to contest, so do not spend resources or time on that fear, or use a Killjoy turret if you are really scared
+  - When: Attacking Bind and you worry about an enemy dry walking A short around the U-Haul corner
+  - Why: Rounding that junction exposes a defender to two threats from two sides so players use utility first; a smart player trusts opponents not to make dumb decisions
+  - VOD check: Attackers waste utility or hesitate over a dry short that never comes
+  - Exception: You can watch it with a turret if you really want.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=C0cNoA-tpnI&t=766s)
+- **W2280** [Attack] Before lurking, check the mini map: only take space or push when your team has enough control on the other site to put pressure on the defenders there
+  - When: Lurking on Bind while the team has no control of the other site (for example A or Showers) and you take space too ambitiously
+  - Why: If the defenders on the lurked site are not worried by the team, they just fight the lurker and kill them; lurking on Bind is strong only when the other site is under pressure
+  - VOD check: Check whether the lurker moves into space when the team has already pushed the other site or when the team is not doing anything
+  - Exception: He says to wait at a safe place near the wall and ask the team to take control, then watch what happens.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=rUzpQTiSi4A&t=746s)
+- **W2798** [Attack] Double up on showers with your Reyna rather than sending one player there; do not use four players to take short control
+  - When: Attacking Bind and sending players to take A short and showers
+  - Why: If a lone showers player gets killed untraded, planting the spike becomes very difficult, and short control does not need four people
+  - VOD check: Attackers send one player alone into showers while four sit on short
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=103s)
+- **W2799** [Attack] Look at where the enemy pop flashes are and hit the site where they have none; for example if both flashes are on A and B has none, push B long
+  - When: Choosing which Bind site to hit based on what the enemy team has
+  - Why: The defenders cannot flash your push into the site where they have no pop flash
+  - VOD check: Attackers hit the site where defenders have flashes while the other side has no flash
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=264s)
+- **W2804** [Attack] Read the Sage slow together with a knife that finds nothing in hookah: hookah is empty and defenders are probably stacked long, so do not hit B; send three players showers instead
+  - When: Attacking Bind with a Cipher or KAY/O and the enemy Sage throwing a slow from the B side
+  - Why: A Sage slow plus an empty hookah shows two players are long and you would be hitting strong side with no lane control, which loses the round
+  - VOD check: Attackers hit B into strong side with no control of the lane after the enemy revealed their setup
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=668s)
+- **W784** [Attack] Exploit the rotation: walk B long and take a pick, let them all teleport to A, and then take A; have the Chamber call the switch.
+  - When: Attacking against a team that rotates very fast and contests every site hit.
+  - Why: A fast rotating team all goes where the hit happens, so a fake that draws them leaves the other site open.
+  - VOD check: Look at whether the attacking team reads the rotation and swaps site.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=260s)
+- **W785** [Attack] At round start toss the ultimate at tiny corners where enemies take damage as they run out, swing, then as the team rushes up throw the smokes and the stim.
+  - When: Brimstone on A hits on Bind with a teammate close by.
+  - Why: The ult forces defenders to run out in front and take damage, and the smokes and the stim arrive with the right timing.
+  - VOD check: Look at ultimate timing at the start of the A hit and whether the smokes land as the team rushes.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=367s)
+
+## Attack execution
+
+- **C0076** [Attack execution] Clear and keep lamps control, especially in the post-plant; jump spot the backsite from lamps and wait for the next gunfight
+  - When: You execute A site on Bind
+  - Why: Whoever controls lamps has a higher chance of winning on A site; mentioned for attack and retake and post-plant
+  - VOD check: Check lamps control in the A site execute
+  - Look for on screen: Look at Bind A post-plant: check whether the attacker stays at lamps and jump spots the backsite, rather than leaving lamps open.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YMryVozNwpA&t=925s)
+- **C1305** [Attack execution] Scout first with the drone to find and suppress the Viper or other controller, then bombard the common defender angles with missiles and add a stun inside the lamps or on the site.
+  - When: Attacking A site on Bind with Tejo
+  - Why: Combining reveal, suppress, missile denial and stun takes extra space in a safe way and removes the defender's smoke or wall utility from the fight.
+  - VOD check: Look for the order drone, then missiles on common angles, then stun, before the team enters A.
+  - Look for on screen: Look for the Tejo opening the circular map overlay and placing missile strikes on common defender angles in A site after the drone scout; check stun placement near the lamps follows the missiles before the team enters A
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=961s)
+- **C1319** [Attack execution] Take it with full caution, expect pop flash peeks, ask initiators for support or use an anti-flash bait setup, and if teammates are passive use boombot or a nade to pressure the enemy back.
+  - When: Taking B long on Bind against a team with pop flash agents
+  - Why: Long range corridor kills are easy for defenders against players who sprint forward.
+  - VOD check: Look for attackers who sprint into B long without checking for flashes or without support.
+  - Look for on screen: In the narrow B long lane, look for the boom bot or a grenade thrown ahead of the attackers to push enemies back, and for attackers waiting for the bot instead of sprinting in unsupported
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=qwjZZwHkeFU&t=476s)
+- **C1368** [Attack execution] Place your teleport and then take the fight. Clear half of B long from the lower ground, then jump and crouch on the bench to go for a full swing.
+  - When: Taking a duel in B long on Bind
+  - Why: This makes you a less predictable target for enemies holding the angle from garden.
+  - VOD check: Check if the player places the teleport and varies the swing.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=781s)
+- **C1539** [Attack execution] Clear long properly, put a one-way smoke on top of the doorway, and then teleport into a smoke on the B site; or drop and take elbow control. On A, smoke the site and the truck plus lamps and teleport in from behind.
+  - When: Omen attacking B on Bind in round one
+  - Why: Gives the team a safe push and kills the enemy in lamps.
+  - VOD check: Check the Omen smoke and teleport positions.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=1548s)
+- **C1545** [Attack execution] Tell teammates to push fast B, throw a one-way smoke at the start, a second smoke into elbow, and teleport into the corner in elbow because the sound is identical to an elbow walk; commit into the teleport and put your crosshair at the likely angle; clear site, under hookah and long.
+  - When: Omen ultimate on Bind attack
+  - Why: About half of enemies rotate into elbow, about 30 percent anchor hookah and garden and give you the site, about 20 percent wait and may kill you.
+  - VOD check: Check if the player commits on ultimate teleport.
+  - Look for on screen: Look for the blue map sphere in the Omen's hands, then check whether he actually teleports and fights or backs out after placing it.
+  - Exception: Statistics are the coach's estimates.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=2008s)
+- **C1758** [Attack execution] Decide the site from team compositions: with a Sage wall push A with a five-man execute; with no Sage on your team, prefer B and use A only as a fake; if the enemy has a Sentinel such as Cypher, Deadlock, Killjoy or Sage, still push A because the Cypher usually plays B in round one
+  - When: Attacking Bind in round one or other rounds, choosing which site to hit
+  - Why: B is the easier site to attack and harder to defend on Bind, and rank solo queue has the lowest retake success on Bind B; planting A without a Sage wall is very hard
+  - VOD check: Check whether the attack site choice fits the teams' agents and that all five commit to one site
+  - Exception: Enemy Sentinel on A can change the pick
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=473s)
+- **C1763** [Attack execution] Use utility such as a sky flash or Yoru flash first to push enemies back, jump-spot the angle before peeking, then take the fight based on what you saw; never peek the angle in a clean gunfight
+  - When: Pushing B long on Bind attack
+  - Why: Peeking blind into long gives enemies the crosshair advantage
+  - VOD check: Check whether the player peeks B long with no flash or jump spot
+  - Look for on screen: Look for a flash (sky flash or Yoru flash) thrown first and a jump spot before peeking, with the player not peeking the angle clean.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1015s)
+- **C1770** [Attack execution] Place the teleport inside the site rather than behind it: flash first, then teleport after the flash pops to clear the angle and make a sandwich; first clear the site so your team can live; fight the map in segments (main area, then area for teammates, then site, then elbow, then CT)
+  - When: Pushing B on Bind and deciding where to place the Yoru teleport
+  - Why: The first job is to clear the site and let the team take space; you do not know how many enemies are on site
+  - VOD check: Check whether the teleport is dropped behind the team or into the site and that flashes lead it
+  - Look for on screen: Check the Yoru flash is thrown first and the teleport lands inside the site after the flash pops, not behind the team.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1426s)
+- **C1893** [Attack execution] Do a fast satchel peek: hug the wall, place the crosshair inside the wall at head height, deploy the satchel at torso verticality and activate it about 4 meters away; if the enemy holds lamps with a close-range weapon, pressure them with the nade, then use a satchel from short boxes or double satchel to go behind truck and backstab; use a jiggle satchel on an enemy in the short cubby to displace his aim
+  - When: Peeking an enemy on top of truck on Bind revealed by jump spotting, or another close-range duel
+  - Why: These peeks give a huge peeker's advantage and are hard to track
+  - VOD check: Check how the player peeks with satchels
+  - Look for on screen: Look for Raze holding the satchel hugging the wall and activating it about 4 meters from the enemy, then a second satchel to go behind truck; check she takes space or repositions after the peek rather than standing still
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=436s)
+- **C2073** [Attack execution] Buy Classic, light shield, two teleports and two smokes. Place one smoke in the middle of the bomb site and one on top of the truck to cover all angles where your team can die when pushing from short. Use shrouded step on top of the truck while jumping into the teleporter at the same time to mask the sound. Enemies think you are rotating to B, so their B to A rotation is slower. Then make outplays, for example jump into lamps and kill enemies between your team
+  - When: You are Omen on attack on Bind in the first round
+  - Why: The sound mask hides where you are and splits enemy attention
+  - VOD check: Omen on Bind attack does not use the truck setup or the hidden teleport on the first round
+  - Look for on screen: Look at the first attack round buy: classic, light shield, two teleports and two smokes bought; then check for smokes on the truck and site middle on the push.
+  - Exception: The coach says it works in any round, especially the first.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=501s)
+- **C2124** [Attack execution] Bind is the best map for Omen in ranked solo queue; if you have below 60 percent win rate there you are unlucky or do not know the agent. To clear B long: stand by the barrier, equip your teleport, aim underneath the line on the billboard, teleport as soon as the barrier drops and pre-aim at the head level
+  - When: You play Omen on Bind
+  - Why: Enemies never expect this play and you shoot faster
+  - VOD check: Omen enters B long without pre-aim
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=740s)
+- **C2125** [Attack execution] Think about prioritization and order of smokes. The most important single smoke is city on B, throw it as a one-way. The first smoke goes at the first angle where your most aggressive teammate will engage. If kale in the window is more aggressive than the Cipher in B long, throw city first and then the elbow smoke. These are the perfect default smokes for a B push
+  - When: You are Omen pushing B site on Bind and setting default smokes
+  - Why: Smoke order should follow who will fight first
+  - VOD check: Omen throws the elbow smoke first with no consideration
+  - Look for on screen: Check smoke order on a B push: city one-way smoke thrown first when the window teammate is the most aggressive, then the elbow smoke; look at which angle the first teammate engages and which smoke goes down first
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=815s)
+- **C2126** [Attack execution] Do not take a 50-50 1v1. Use smoke on that angle to force her push and wait inside the smoke with a shorty for an easy kill. Tell the Sage teammate not to shoot, because enemy Sage can shoot back and kill you by accident. Look for high-percentage gunfights
+  - When: You know an enemy Sage is at elbow on Bind
+  - Why: Taking kills with shorties is 10 times easier than with a Vandal
+  - VOD check: Player takes an equal gunfight instead of waiting in a smoke
+  - Look for on screen: Look for the player waiting inside or beside the purple smoke aimed at elbow (not stepping out to a 50-50), with the Sage teammate told not to fire; check that the enemy Sage has to push into the smoke
+  - Exception: The coach could also have played on refrag with his Sage.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=870s)
+- **C2134** [Attack execution] Use the Judge to pressure enemies in lamps and get easy map control for your team. Fight for map control on A side. Pushing lamps with Jett is the most broken play on this map. Wait for recon agents to reveal enemies before executing a short push
+  - When: You play Jett on Bind, you won the first round, and it is round two or a bonus round against full buys
+  - Why: Jett can abuse any close-range weapon in main areas; the Judge is also useful in bonus rounds against full buys
+  - VOD check: Jett pushes lamps on Bind without close-range weapon or recon info
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LxHsVBKTNlM&t=40s)
+- **C2136** [Attack execution] Use the smart ping to precisely place a curved smoke on top of the choke point from a safe position, which makes your push safe. Then use the second smoke with the dash to execute the bomb site
+  - When: You play Jett on Bind against enemies on a full buy
+  - Why: Smart ping makes a precise curved smoke from a safe spot
+  - VOD check: Jett throws smokes standing in the open at the choke
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LxHsVBKTNlM&t=105s)
+- **C2292** [Attack execution] Place the side smoke deeper towards the enemies, use the teleport at the same time as shrouded step to mask the sound, and nail down the jump from the truck into the Lamps so the enemies do not hear you; after smoking, extend the push, even toward A Short
+  - When: Omen on Bind attack using the truck smoke and teleport
+  - Why: The sound of your teleport and jump gives away the position
+  - VOD check: Check noise while moving to teleport positions
+  - Look for on screen: Look for the Omen aiming a smoke near the truck right at round start, and for footstep noise while he walks to the teleport spot.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=613s)
+- **C2293** [Attack execution] Teleport on top of the wall and clear the long area first with the crosshair high and slightly left, wait for the barrier to go down, then peek and kill the enemy; after clearing long, throw the flash for the window push
+  - When: Omen clears the Bind B long area before the execute
+  - Why: Teammates will not push into the window until the long area is cleared
+  - VOD check: Check clearing order and flash timing
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=659s)
+- **C2306** [Attack execution] Use Paranoia and push from the right side, not from the left over the boxes, to eliminate one angle and close the gap, aiming for a closer range where a Judge can get a three-tap kill
+  - When: Omen pushing from the smoke on Bind attack and the enemy is in the window area
+  - Why: Closing the distance to a closer range suits the shotgun and removes an angle
+  - VOD check: Check whether the player uses Paranoia and chooses the side of the smoke to push
+  - Look for on screen: Check the push toward B Window from the smoke: the player should use Paranoia and take the right side of the smoke, not climb the box on the left; see the box on the left and the open orange hall on the right as the two options.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=437s)
+- **C2308** [Attack execution] Use the teleporter while using shrouded step to mask footsteps; it also delays enemy pushes toward B as they must worry that someone is in the teleporter; about 95 percent of the time enemies do not counter it
+  - When: Omen on Bind attack doing the truck play
+  - Why: The teleport covers footsteps and creates doubt for the enemy
+  - VOD check: Check footsteps and teleport sounds
+  - Look for on screen: Look for Omen using the teleporter while Shrouded Step is active (footstep sound masked) and check whether enemies delay toward B after hearing it; the ally silhouette marks a teammate near the truck play
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=513s)
+- **C2310** [Attack execution] Smoke two spots, flash the enemies, teleport inside the cubby location and engage the enemies at close range, using audio and the minimap and the enemy positions from previous rounds
+  - When: Omen aggressive play through the window on Bind
+  - Why: The cubby gives close-range advantage and it works many times
+  - VOD check: Check the use of audio and minimap before the play
+  - Look for on screen: Look for Omen using two smokes then a flash then a teleport into the cubby to fight at close range; check on the minimap that the enemy position matches earlier rounds
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=554s)
+- **C2550** [Attack execution] Use one smoke and another smoke, flash the left side, leave position with pressure, clear angles, teleport up and drop down immediately to kill the enemy in lamps
+  - When: Half buy with a Spectre, light shield, one shroud step, two smokes and Paranoia on Bind
+  - Why: You gain full front and lamps control
+  - VOD check: Check the same sequence
+  - Look for on screen: Look for Omen with the blue teleport ring placed on the upper spot after smokes and flash, then check he teleports up and drops down immediately to hit the enemy in lamps
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=1180s)
+- **C2914** [Attack execution] Start placing smokes from the earlier position the coach points at, and put the first smoke at the spot he shows, since without it you cannot enter the site.
+  - When: Playing Omen when pushing and smoking A site on attack (the match is on Bind)
+  - Why: The first smoke is what makes entering A site possible.
+  - VOD check: Look at the Omen smoke order before the A site entry and whether the first smoke lands in the key entry spot.
+  - Look for on screen: Look for Omen holding the smoke orb at the archway and the first smoke landing on the entry spot of A site before the team walks in.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pb8juULzc94&t=251s)
+- **C3048** [Attack execution] Do not smoke heaven because that smoke is pointless; smoke truck and the bomb site instead if you are the only or main smoker of your team, and teleport behind the enemies
+  - When: Playing Omen on Bind and engaging onto A site
+  - Why: It is the best way to engage a site as Omen; Heaven smoke does not block the useful angles
+  - VOD check: Check where the Omen smokes on A site and whether the smokes block the real defender angles
+  - Look for on screen: Look at where the Omen places the teleport ring and smokes on Bind A: check that smokes cover truck and the bomb site and not heaven, and that the teleport lands behind the defenders
+  - Exception: If another smoker covers it.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gPuV7yso3_Q&t=166s)
+- **C3472** [Attack execution] Land on the bricks (an elevated spot) so your aim resets faster, then kill the enemy holding that angle
+  - When: Peeking with Raze satchel over bricks on Bind
+  - Why: Landing higher resets aim faster than landing low
+  - VOD check: Check where the player lands after a satchel jump
+  - Look for on screen: Look at where the Raze lands after the satchel jump: on top of the crates or bricks near B Lobby, an elevated spot, then check whether the player shoots the holder of that angle right after landing.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3026s)
+- **C3473** [Attack execution] Throw the Boom Bot at the stone so it bounces into the long area, check what it reveals, and then clear the rest of the angles; drop a grenade for the window angle as teammates come from window
+  - When: Taking B long on Bind with Raze
+  - Why: The bot bounces straight into the area you need to clear and spots enemies
+  - VOD check: Look for the Boom Bot's route and whether the player uses it before pushing
+  - Look for on screen: Look for the Boom Bot thrown at the stone so it bounces into long, then the player checking what it reveals before clearing angles; check a grenade is also thrown toward the window angle as teammates come from window
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3063s)
+- **C3600** [Attack execution] Charge Fault Line through the walls toward the B short area at the start of the round to push enemies toward the B short side, then enter the teleporter; flash around the corner so the flash lands behind the box on the other side of the wall without blinding your teammate, then attack mid and B short with your teammate while the other teammate takes B long, with no ultimate needed, only a flash and Fault Line.
+  - When: Attacking Bind with Breach and two aggressive teammates, wanting to take B short and B lobby area
+  - Why: Enemies see you in the teleporter but do not know a teammate is coming from the B window; the flash blinds the defenders at those corners and gives strong control of the map and a rotation to A through the teleporter exit if enemies go to A.
+  - VOD check: Check whether Breach uses his stun/flash and Fault Line in sync with teammates entering from B long and B window, and where the flash lands.
+  - Look for on screen: Look for Breach charging Fault Line through the wall at the start, then going through the teleporter and flashing around the corner toward B short
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=41s)
+- **C3704** [Attack execution] Combine a smoke on the mid area, the ultimate at lamps/truck and connector, and a molotov into the sniper's nest, then attack from short and bathrooms so the only threat is the site hiding spots.
+  - When: Attack on Bind A site with Brimstone and teammates entering from A short and bathrooms
+  - Why: Three abilities from one agent cover the entrances and the sniper so teammates can enter.
+  - VOD check: Check whether the A execute covers mid, sniper nest and entrances before entering.
+  - Look for on screen: Look for the orange ultimate circle placed on the lamps/truck and connector area before the A execute, with a molotov and smoke also thrown before the team enters from short and bathrooms.
+  - Exception: Patch/meta dependent (closed beta video; ultimate and layout changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=169s)
+- **D0131** [Attack execution] Throw all the utility to make it seem as if the OP is not there and mask the OP, then commit once the defenders respond.
+  - When: Attacking Bind B long with an OP defender on the other side
+  - Why: The defenders think the OP is not there and give up the angle.
+  - VOD check: Check whether the attackers use a mask play with utility to hide the OP location.
+  - Look for on screen: Look at B Long for several overlapping smoke and gas clouds thrown before anyone swings (HUD label B Long). Check attackers hold utility on the OP side and only commit once a defender shot or ability response appears.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=2549s)
+- **D0132** [Attack execution] Hold at round start and work with a pair of two on one lane while the others freeze; avoid taking solo B long and solo shower, and avoid hookah and short pops against Chamber, since the extremities were punished.
+  - When: Attacking Bind with a group that holds at the start of the round
+  - Why: Solo and pop plays were punished by the Chamber, while pairs worked better.
+  - VOD check: Check whether the attackers send solo players into B long or shower.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=2755s)
+- **D1100** [Attack execution] Use a single Satchel on a standard execute with smoke and long teammates to keep the cubby from swinging wide; use a double Satchel when there is no spawn smoke to take more space.
+  - When: B execute on Bind via Hookah as Raze, choosing between a single Satchel and a double Satchel
+  - Why: Single is safer on a standard execute since long teammates stop the wide swing; double takes more space but dies if someone is in tube or cubby.
+  - VOD check: Check the executes: whether the Satchel choice matches whether smokes are present and whether the long pressure exists.
+  - Look for on screen: Look for the Raze satchel landing in B from the Hookah window area, whether a spawn smoke was used, and whether it is a single or double satchel
+  - Exception: Many variants, whichever feels comfortable.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=1204s)
+- **D1101** [Attack execution] Match the nade to the timing of the execute: back site is quickest, cubby clears more and lets you take top site, tube is slowest and best positional value; pick slower ones when teammates are slow.
+  - When: Choosing which B nade to throw into the site on Bind from Hookah (back site, cubby, or tube)
+  - Why: Timing of the execute matters more than anything; the cubby nade clears the corner so the fight going top site is favorable.
+  - VOD check: Check whether the nade spot is consistent with how soon teammates arrive from long.
+  - Exception: Not a hard rule; can use enemy tendencies.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=1283s)
+- **D1128** [Attack execution] Do not walk up holding W on an angle; zigzag between cover, jiggle first and tuck into wall cover, then come back out to clear left and close, so the enemy cannot time a flash or a swing; a flash and a swing can kill a player holding W.
+  - When: Walking up long on Bind against a flash agent
+  - Why: Holding W moves you forward along the line while the enemy moves sideways, and zigzagging denies timing.
+  - VOD check: Look for straight W walks up long or showers into possible flash and swing.
+  - Look for on screen: Use the key overlay: look for W held straight up the lane versus strafing, jiggling and tucking behind cover, especially into a flash agent.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=JkY2CGD158s&t=245s)
+- **D1130** [Attack execution] Hug the far left wall, jump up there and peek out from the ledge rather than jumping up where you expose to an enemy angle (for example a Cypher), so you never take a duel without a proper peek.
+  - When: Taking Hookah on Bind by jumping up to the ledge
+  - Why: Jumping up in the open exposes you to the angle and gives info for free; higher rank players punish this.
+  - VOD check: Look for jumps up to the ledge that are seen by an enemy, versus hugging the left wall.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=JkY2CGD158s&t=396s)
+- **D1240** [Attack execution] Use a single satchel to land on site only when teammates hold or take A long with you, so your back is covered. If you do not have long control, use a double satchel so you reach the back of the site and avoid dying to the angle behind you.
+  - When: Raze is attacking A site on Bind and has to choose between a single and a double satchel to enter the site.
+  - Why: With long control a single satchel can land you in a position where you fight the site without watching your back. Without it the enemy on the long side kills you.
+  - VOD check: Check whether teammates have long control when the Raze satchels in, and whether the satchel count matches that.
+  - Look for on screen: Look at Raze satchel entries into Bind A: check whether the player lands in front of long control with a single satchel or goes deeper with a double satchel, and from which angle the death happens.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7I36-PP54w&t=25s)
+- **D1891** [Attack execution] For phase one take control of B Long and of Hookah before executing, for example with a Fade dog long and a Sova drone hookah, so both areas are cleared without a fight.
+  - When: Attacking B site on Bind
+  - Why: Without initiator utility to clear B Long and Hookah you are forced into dry duels there.
+  - VOD check: Look for attackers pushing B Long or Hookah with no utility.
+  - Look for on screen: Use the planner as an orientation aid: in footage check on the Bind minimap that one attacker group is clearing B Long and another is on Hookah, each with utility such as a dog or drone, before the B execute begins.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TCphGrvROT8&t=0s)
+
+## Calling
+
+- **W273** [Calling] Call the cancel promptly and evaluate the teleporter route to A.
+  - When: An attacking group sees four B defenders including both sentinels
+  - Why: Most of the denial tools are already identified at B, opening a temporary numbers advantage elsewhere.
+  - VOD check: Count distinct defenders, check time and account for the remaining A player’s ultimate.
+  - Exception: Check the exit is safe and account for defenders already rotating.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SrXFGW71-m0&t=869s)
+- **W290** [Calling] Assign Long control, send the scouting ability first, follow with Raze’s grenade and fight together before deciding whether to reset.
+  - When: Taking Hookah as a first step rather than committing to B
+  - Why: Taking Hookah forces a response without surrendering the option to change sites.
+  - VOD check: Check whether anyone outran the scout and whether the next call matched the information gained.
+  - Exception: If the defense gives up B entirely, take the space rather than resetting mechanically.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=A7cR05mf-7A&t=677s)
+
+## Defense
+
+- **C1198** [Defense] Buy a Sheriff with a Judge: bait enemies with the Sheriff to make them think you have nothing else, then pull out the Judge when they rush. Destroy a dog with the Sheriff before using the Judge.
+  - When: Defending on Bind with a pistol or full buy.
+  - Why: You have a weapon for each range.
+  - VOD check: Check weapon swaps.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=1052s)
+- **C1207** [Defense] Buy a classic, shorty, three Headhunters and trademark. Play B site. Place the teleport inside the tube as an escape onto the site, drop a shorty on site for close-range kills if enemies dive, place the trademark for B long, and start in hookah holding a tight pixel angle with Headhunter. Fire one bullet, take an off angle and fire one more, then teleport into the tube. Never die before you teleport.
+  - When: First round on Bind defense with Chamber.
+  - Why: Surprise enemies with the shorty on site without taking pointless 50/50 fights.
+  - VOD check: Check whether the player dies before using the teleport.
+  - Look for on screen: Look at the Bind defense round one buy: classic, shorty, three Head Hunters and trademark; then check teleport inside the tube and a shorty dropped on site.
+  - Exception: If enemies execute A, reset utility and retake with classic and three Headhunters.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=118s)
+- **C1208** [Defense] Look at the wall corner because Yoru's common B execute combines teleport in this corner with a flash for the back site. Think two steps ahead and predict plays from both enemies and teammates, while keeping an eye on the mini-map and teammate positions.
+  - When: Defending B site on Bind against a Yoru.
+  - Why: Predicts the Yoru execute.
+  - VOD check: Check whether the player anticipates Yoru plays.
+  - Look for on screen: Check the defender watching the wall corner on the left side of B and look for Yoru teleport marker or flash used from that corner; the check is the defender's crosshair and minimap attention on that corner.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=210s)
+- **C1220** [Defense] Buy a Judge with Headhunters, which is deadly and rarely abused. Fight smart, not hard.
+  - When: Defending Bind on half-buy rounds.
+  - Why: Easy kills.
+  - VOD check: Check weapon choices.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=877s)
+- **C1237** [Defense] Abuse close-range weapons. Never just sit in a corner and wait: first bait with the classic and get info, such as jiggling a single love tap at the window. If enemies use Skye dog or Raze boombot, destroy them, then pull out the Judge, Bucky, or shorty from the ground and keep jiggling in and out until you can stomp the choke point. In lamps jump spot first to get info for the team.
+  - When: Defending Bind with close-range weapons and a lack of economy.
+  - Why: Alone, static shotgun players get killed by a mini-map glance, a double swing, flash or boombot.
+  - VOD check: Check whether the player holds corners statically.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=439s)
+- **C1285** [Defense] Drop the shorty on the left, hold the angle with classic to reveal, bait enemies and destroy recon such as Raze boombot, then switch to shorty. When enemies are at the beginning of the choke point split them with guided salvo so they run into your shotgun, then regroup.
+  - When: First round on Bind defense with classic light shield and shorty as Tejo.
+  - Why: Gives a numbers advantage.
+  - VOD check: Check shorty and salvo use.
+  - Look for on screen: Look at Bind defense round one: shorty dropped on the left, the player holding the angle with the classic first, then switching to shorty and using the salvo as enemies reach the start of the choke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=880s)
+- **C1310** [Defense] Use the side gaps next to the smoke as off angles to get free kills, then reposition back into the smoke or drop down after a kill or short fight. Do this especially when your teammates are fighting attackers from the bomb site.
+  - When: Defending Bind and the enemy puts a smoke on the tower
+  - Why: Attackers do not expect players on these off angles, and the position is safe because you can fall back quickly.
+  - VOD check: Look for the defender holding a gap beside the tower smoke at the moment teammates trade with the site, and retreating after the first fight.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=qwjZZwHkeFU&t=20s)
+- **C1363** [Defense] Use Stinger, Shorty and a few Head Hunters as combos, starting in B window holding a tight angle with the Head Hunter, then Shorty for the narrow choke, then Stinger for close to medium range.
+  - When: Playing Chamber on defense on Bind with a half buy
+  - Why: Bind is claustrophobic, so you have a good weapon for each range and are unpredictable.
+  - VOD check: Look for weapon swaps matched to the range of each fight.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=535s)
+- **C1511** [Defense] Win as many defense rounds as possible. Bind attack is about ten times harder than defense.
+  - When: Bind in solo queue
+  - Why: The map is very hard on attack.
+  - VOD check: Check the defense win rate.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=rxBHvpX0HRc&t=689s)
+- **C1518** [Defense] Use utility to hold hookah: destroy the enemy dog or utility, flash, throw a one-way smoke, then reposition into the site. Make the enemy spend flashes and gadgets just to take hookah.
+  - When: Defending Bind B site and the player gives hookah or the site control without trade-offs
+  - Why: Enemies waste utility to take control, so defending the site becomes easier for you.
+  - VOD check: Look for the player letting enemies take hookah and long control for free, without trading utility or damage.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=1175s)
+- **C1527** [Defense] Buy classic, paranoia, one shrouded step and two smokes; when enemies push, smoke, flash dashing agents like Raze and Jett, take the kill, then pick up the pistol and continue. If enemies hit B just rotate; you have utility for the retake.
+  - When: Omen playing A site on Bind in round one
+  - Why: Paranoia and smokes let you win early fights and retake.
+  - VOD check: Check whether Omen uses paranoia and smoke on the contact.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=706s)
+- **C2001** [Defense] Use the primary default smoke for the short choke to stop the enemy push, making a small one-way that stops enemies from walking through or peeking from the top of the box. Use the close smoke when you want to play inside it with a close-range weapon for an outplay. Keep the third smoke only for retakes on the site and never as your main smoke to stop aggression. Use optional one-ways or deep setups only when you want to be aggressive and take more space
+  - When: Defending the short choke on Bind and choosing which smoke to use
+  - Why: Each smoke has its own purpose and using the wrong one wastes utility and gives up control
+  - VOD check: Omen throws the retake smoke in the first round or uses a deep smoke when playing passively
+  - Look for on screen: Look for the primary default smoke ring aimed at the short choke to make a small one-way, and check the smoke is not the third retake smoke; on the minimap see which of the three short smoke spots is used
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=494s)
+- **C2169** [Defense] Do not start the round passively at the back of the B site. Jump spot or jiggle peek the B long and window angles for information, take one tap kill if possible and go back onto the site, play an off angle. Even as Cipher do not sell the info to your team
+  - When: You defend B site on Bind at the start of a round (common mistake in Diamond)
+  - Why: Starting far back gives up map control to enemies, who can crawl up, and gives your teammates on A no info to rotate, so enemies can execute the site aggressively
+  - VOD check: Defender stands at the back of the site at round start and takes no information
+  - Exception: On an equal-economy half buy with shorty or Judge, a more passive start in the first round is acceptable.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tw-FMyHXdfw&t=2s)
+- **C2251** [Defense] Put two players on A and three on B, and prefer defending B over A when you have no idea where enemies will go
+  - When: Choosing how to split players on Bind defense in the first round
+  - Why: B site on Bind is one of the hardest sites to retake in solo queue, roughly 40 percent retake success, so do not plan to retake B in round one
+  - VOD check: Check the first-round split and whether the team ever sets up to retake B
+  - Exception: Enemies may still push A, so keep the ability to rotate and retake.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rzs6l0oXkbU&t=401s)
+- **C2264** [Defense] Play Classic and Shorty with light shield, two smokes and shrouded step; when you hear enemies push, smoke yourself to create a cubby location that hides you from enemy utility and random spam, then kill them as they push, pick up the Classic and reposition with shrouded step to a better angle
+  - When: First round defense on Bind with Omen, Classic and Shorty, hearing enemies push
+  - Why: The cubby smoke protects from reveal abilities and spam, and enemies pushing are easy kills at close range
+  - VOD check: Look for whether the Omen smokes himself in the window and gets kills or reacts late and dies to spam
+  - Look for on screen: Look for Omen on Bind defense throwing a dark smoke on his own position near the window and standing inside it when enemies push, then repositioning with Shrouded Step after kills.
+  - Exception: Reposition rather than stay if the position is exposed.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=PtkPZ8k2bSE&t=494s)
+- **C2291** [Defense] When positioning the cubby smoke, hug the wall so the smoke does not block your own vision
+  - When: Omen defending on Bind holding a cubby smoke position
+  - Why: The cubby smoke blocking your vision defeats the purpose
+  - VOD check: Check whether Omen sits in a spot where the smoke blocks his sight
+  - Look for on screen: Look for the purple Omen aiming view and where the circle lands relative to the cubby, and whether the Omen's own sight line is blocked by that smoke.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=574s)
+- **C2303** [Defense] Jump spot from the position to get information on both long and window areas
+  - When: Holding B alone on Bind
+  - Why: Jump spotting gives information with little risk
+  - VOD check: Check whether the player takes information with a jump spot when alone on B
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=322s)
+- **C2972** [Defense] Use smokes so Sova cannot see you in the showers, then come out with a Bucky and fight up close
+  - When: Defending against a Sova who may dart through the wall into the showers
+  - Why: The smokes stop his recon dart from revealing you in the showers
+  - VOD check: Check whether the defender smokes so the Sova dart sees nothing then pushes with a shotgun
+  - Look for on screen: Look for a smoke dropped across the corridor so a dart sees nothing, then the defender stepping out of it with a shotgun at close range
+  - Exception: Coach says if you do not hit the head you die, so it is risky.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x0eVg8vwQ6s&t=390s)
+- **D0058** [Defense] Send the Prowler through the short area to get recar info, then walk to your Jet and be ready to take the TP with him. Use utility as an extension to reach your teammate.
+  - When: Rotating on Bind with your Jet going for a teleporter attack
+  - Why: The Prowler lets you safely reach your Jet, because players in rank often go for fights.
+  - VOD check: Check whether the player gets to the Jet and joins the TP fight.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=2185s)
+- **D0060** [Defense] Use your utility off the hookah contact, such as the trap, so enemies in the tunnel have to look away. Then take the TP immediately, without waiting for the scan, because the utility opens the door for you.
+  - When: Fighting enemies in the tunnel on Bind with a hookah trip contact
+  - Why: Enemies are in danger from the hookah angle and the TP angle, so they choose forward or back, and you get free kills.
+  - VOD check: Check whether the player takes the fight before there is hookah contact.
+  - Look for on screen: Look at the tunnel fight: check that utility goes out as soon as hookah contact happens and that the player takes the teleporter right after, rather than waiting for a scan.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=2315s)
+- **D0068** [Defense] Use the hookah TP off contact, such as when the teammates fight. If no one plays hookah and there is no contact, flank through market or rotate to spawn instead.
+  - When: Defending Bind when the enemy is hitting and you are rotating from the hookah side
+  - Why: The TP gives a flank only when there is contact to open the fight.
+  - VOD check: Check whether the player uses the TP when there is contact.
+  - Exception: On Lotus, the equivalent is spinning the door when teammates fight off of contact.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=2868s)
+- **D0095** [Defense] Use the trap and a one way flash around the corner in choke points such as the short, hookah, and the other small areas, because good timing with the pull nearly guarantees kills there.
+  - When: Playing Hush on Bind defense with trap and flash
+  - Why: The choke points on Bind are small, so pull timing is guaranteed to give value.
+  - VOD check: Check whether the Hush player uses the pull and trap at choke points with good timing.
+  - Look for on screen: Look for an ability sphere or burst placed down a short Bind corridor on A side (short, hookah area) and whether it triggers or detonates right as an enemy comes through; check timing of the pull against the enemy arrival.
+  - said by dopai (agreement 1); coached rank: Radiant (ladder rank 4); [source](https://www.youtube.com/watch?v=B--827re5gw&t=954s)
+- **D0135** [Defense] Use a Skye flash on B long or insta shower to mask the Chamber OP, use Yoru in place of the Chamber on some rounds so it seems like the OP is there, and use the OP on the opposite sites. Use the Yoru TP and jump in mid round for info, and contest the A short lurk with Yoru at the start, then take the hookah TP to pressure splitting attackers. Hold hookah better once the enemy pops it. Do not play for a full retake on either site.
+  - When: Defending Bind with a team that wants to mask the Chamber OP
+  - Why: Masking the OP prevents the attackers from reading where the OP is.
+  - VOD check: Check whether the defense hides the OP position and adapts to the hookah pop.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=3317s)
+- **D0587** [Defense] Trip hookah and OP long on B while four teammates stack A; rotate with the teleporters to help B.
+  - When: Defending Bind with a Chamber and OP as a solo anchor
+  - Why: Bind has no mid, so the four teammates can rotate quickly with the TPs to help the solo anchor on B.
+  - VOD check: Check the trip placement and the OP position on B and the team's rotations.
+  - Look for on screen: Look for the Chamber placing a trap in the corridor leading toward hookah on Bind and then holding the long angle with the Operator; check the teammates rotate through the teleporters to B
+  - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=450s)
+- **D0947** [Defense] Throw the barrier wall while Brimstone smokes short, and ask for the Brimstone smoke on short at the round start
+  - When: Defending Bind as Deadlock with a Brimstone, at the start of the round
+  - Why: The wall inside the smoke stops fast rushes because it is hard to shoot the wall in the smoke, unlike a Sage wall, since you must aim at the orbs
+  - VOD check: Check whether wall and smoke are combined on short
+  - Look for on screen: Look for a wall and a smoke both landing on short at round start on Bind, and whether the Deadlock throws her barrier while the Brimstone smoke goes down
+  - Exception: On attack, the same trick works by throwing the wall into the smoke during an execute to stop people from running out or flooding the site. Patch/meta dependent (2024 Deadlock buffs).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=235s)
+- **D0966** [Defense] Throw the grenade on the right side so you can jiggle and pre-fire the guy on the left. Use the left side only if you know a player is on the left, and place the grenade so it lands on top of the right side, which has two angles: top box and bottom box
+  - When: Defending Bind as Raze when holding B with no boombot
+  - Why: Killing the right side player is hard because of the box angle
+  - VOD check: Check which side the grenade lands in a hold
+  - Look for on screen: Check the defender holds B from the B Short side (HUD label B Short) and where the grenade lands, the rule says the right side, before an enemy appears in the far hallway.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=490s)
+- **D1007** [Defense] Smoke between default and triple, the showers area, so teammates can sit in it or fight on site
+  - When: Defending Bind A as a controller with a mid site smoke
+  - Why: Mid site smokes are popular in VCT and with high-level streamers
+  - VOD check: Check where the controller places smokes on Bind A
+  - Exception: Haven A site: smoke front short on the choke, blooming toward default, so teammates sit behind graffiti.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=185s)
+- **D1125** [Defense] Before the round, list the angles you may have to fight (for example Heaven, triple, pocket, and the aggressive short push) and check each of them while moving up, not only the one you expect; do not just shift walk into an angle.
+  - When: Defender starts the round at A short on Bind and shift walks up looking for a fight
+  - Why: The student was ready for U-Haul but was not checking the shorty who pushed aggressively on short, which can kill you in the first two seconds of the round.
+  - VOD check: Look for a player who walks up with only one expected angle in mind and gets killed from an unchecked angle in the first seconds.
+  - Look for on screen: Use the key overlay: look for shift held with W pressed continuously toward the corner, i.e. a straight shift walk into one expected angle with no check of other angles.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=JkY2CGD158s&t=46s)
+- **D1132** [Defense] Holding a little closer is fine at showers because it is a long far angle; do not expect to rotate them through spawn, as it almost never works in lower ranks.
+  - When: Holding showers on Bind and being unsure whether to hold wide or close
+  - Why: Both players can be far back on the wall, so it is a far fight.
+  - VOD check: Check the hold distance on a long far angle.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=JkY2CGD158s&t=482s)
+- **D1150** [Defense] Do not start at spawn; play a position in front of the smoke or a top side angle, which is the coach's favorite on B, and bang the push; you can also play on the box with an angle depending on the angle your teammate has.
+  - When: Defender on Bind starting at spawn in a passive angle (rotator position)
+  - Why: Starting at spawn means you will have to run through the smoke if the attackers smoke you off.
+  - VOD check: Look for a defender in the spawn area at round start.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=JkY2CGD158s&t=1372s)
+- **D1154** [Defense] Play U-Haul or back tank at round start, peek short and nade the push if they come short; if they go B, quick rotate and flood; the coach notes Jinggg does not hold B.
+  - When: Raze defending on Bind, deciding where to stand at round start
+  - Why: This is a simple, repeatable plan that Jinggg used almost every round in the game.
+  - VOD check: Check Raze position at round start and whether she rotates quickly on a B hit.
+  - Exception: The coach says other games show Jinggg playing B, so it may be this game only.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3u0u41lrNlg&t=570s)
+- **D1155** [Defense] Show pressure at Hookah with boombot and nade to get the fight, then rotate back to long with teammates rather than committing alone into Hookah.
+  - When: Raze on defense on Bind wanting to pressure Hookah without dying to a Teleporter or shotgun
+  - Why: The coach assumes Jinggg is scared of the Teleporter and shotgun, so he uses utility at Hookah and returns without adding to the trap.
+  - VOD check: Look for solo Raze that commits utility and body into Hookah without team support.
+  - Exception: This is the coach's assumption about the pro's reasoning.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3u0u41lrNlg&t=528s)
+- **D1243** [Defense] With four defenders on A and a Raze, do not just deny the plant; flank instead (for example through showers or short) and let them plant on A. Pushing them into the weaker site works because the teleporter lets them go to B where you have only one player.
+  - When: Defending A site on Bind with four players on A, where the enemy starts to plant and a defender could deny the plant.
+  - Why: If you only deny the plant the attackers simply take the teleporter and go to B, where you have one defender. At higher level B is held from garden or hookah so denying the plant works better there; here it does not.
+  - VOD check: Check where the attackers go after the plant is denied and how many defenders are on each site.
+  - Exception: In higher-level VCT play denying the plant can be right because the B anchor is already positioned.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7I36-PP54w&t=232s)
+- **W076** [Defense] Plan an early Long or Showers smoke and contest the orb with support.
+  - When: Brimstone repeatedly starts Elbow and gets smoked out of B
+  - Why: Starting deep can surrender the approach and leave only a retake.
+  - VOD check: Track early space contested and whether the defender was cut off.
+  - Exception: Choose the lane that matches teammate intent.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=Onaq2HBsJ5c&t=465s)
+- **W077** [Defense] Contest the lane without automatically chasing all the way to Fountain.
+  - When: Weak-side defense on B Long
+  - Why: The defender can contest access while staying close enough to fall back.
+  - VOD check: Check the deepest position and retreat route.
+  - Exception: An organized push with support can go farther.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=CVynYnUkW5I&t=920s)
+- **W1069** [Defense] Have someone flank or take space around back so a retake is not forced alone; Bind is among the hardest sites to retake without a flanker.
+  - When: Retaking a Bind site with no teammate flanking
+  - Why: Retaking without a flank leads to a weak 50/50 fight at the site; the other team also repeats this pattern each round.
+  - VOD check: Retake with all defenders taking the same route and no one playing a flank route or using the teleporter.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=14pAaugt3So&t=1149s)
+- **W1306** [Defense] Take the teleporter right away and fight in showers control rather than rotating through CT; toss a smoke on short to slow the push, run through showers, and hold showers control
+  - When: The attackers hit A on Bind and you are on B or weak side
+  - Why: If you rotate through CT you will never get to A in time and you play a retake blind; showers control is the best way to hold A when A is hit, and teams do not take showers control properly even up to Immortal
+  - VOD check: Defender rotates through CT after the hit starts instead of taking the TP, and arrives after the plant
+  - Exception: If you are strong side you are fine to stay; weak side should take B long with the orb.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=5993s)
+- **W1307** [Defense] Keep long control and do not worry about them coming through the smoke; worry about them walking up long, and swing them; the attackers who plant in tube or sight cannot walk through the smoke without you hearing it
+  - When: You hold B site on Bind with long control
+  - Why: Long control makes it easy to hold B, and he says it works in Gold
+  - VOD check: Defender leaves long and is surprised by a push from long
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=6064s)
+- **W1317** [Defense] Once you have showers control they cannot hit A, so you can come out or keep controlling showers; if the enemy keeps teleporting to B and planting for free, delay your own TP: stay long and anchor, check the map, and only TP when they come out killing your friends
+  - When: You took showers control after the A hit and you are on defense
+  - Why: Showers control stops the A plant; but if they play B dynamically, you must anchor
+  - VOD check: Defender keeps teleporting every round while the enemy plants B unopposed
+  - Exception: He says it is unlikely people will play that dynamically at this rank.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=6700s)
+- **W1510** [Defense] Hide behind the boxes with a shotgun or play on top of the tube with a Vandal or Phantom, hear their flash into hookah and swing out to take the fight
+  - When: On Bind B defense against a team with no drone, no Dash and no Satchel that needs to flash into hookah to take early space
+  - Why: Without a drone they cannot see you, and they spend utility to take early space, so a swing after the flash catches them in hookah
+  - VOD check: Check whether defenders swing right after the enemy flash into hookah from a hidden position
+  - Exception: The prediction can be wrong about who throws the flash; the idea was to be ready for a flash into hookah.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TwVJ5TEGfd0&t=258s)
+- **W1900** [Defense] Split the roles: one initiator plays A, and another agent such as Raze or Omen plays with flank or anchor duty
+  - When: Both initiators are playing the same site on Bind defense and the enemy rushes A
+  - Why: Both initiators know to Recon B long, but you need an anchor on A; the result was that nobody held A against an A rush
+  - VOD check: Check the agent positions at the start of the round and whether both initiators are on the same site
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=xSvLpoUs1ds&t=348s)
+- **W227** [Defense] Contest one approach together and be willing to concede the other to a retake.
+  - When: Only two defenders are assigned to the weak side
+  - Why: One player per lane can lose two isolated fights against a split, while a pair can preserve a route back in.
+  - VOD check: Check whether the pair can fight the same target and what lane remains controlled.
+  - Exception: Coordinate with the other defenders so they know which lane is open.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7rf5oBmWr4M&t=5s)
+- **W2516** [Defense] Do not fight for long control at 20 meters; tuck closer to hookah on an off angle and shoot enemies at close range when they walk out, or walk a bit left so you cover the area and spam the tucked spot.
+  - When: Defending B long area with a Stinger or short-range weapon
+  - Why: A weapon like Stinger does best at about 10 meters and loses at long range, and you also need to hold the same lane as your teammate.
+  - VOD check: Look for the player taking long range peeks with a Stinger, versus close off angle position.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=V-M6zbigw9o&t=724s)
+  - ⚠ Coaches disagree: W2809 die fighting for Bind long control, W2516 do not fight for long control and tuck near hookah
+- **W2808** [Defense] Use the teleport and a molly to fight from the teleport side rather than retaking B through CT and a Brimstone smoke
+  - When: Defending Bind when the spike is planted on B and you have a teleport
+  - Why: Retaking B through a CT smoke is uncomfortable, and being comfortable in the game is the key to consistency
+  - VOD check: Defender rotates CT and retakes through a Brimstone smoke and dies
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=1061s)
+- **W2809** [Defense] Do not give up long control and back up to elbow; die fighting for control if needed
+  - When: Contesting B long on defense when the enemy flashes you
+  - Why: You cannot hold the site without lane control, and once you back up to elbow the smoke drops and you have no idea how to come out
+  - VOD check: Defender backs out of long after a flash and then loses the round to a smoke and plant
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=1138s)
+  - ⚠ Coaches disagree: W2809 die fighting for Bind long control, W2516 do not fight for long control and tuck near hookah
+- **W2811** [Defense] Commit to the CT rotation very early in the round with the knife out so you can come out as the attackers jump out of hookah, or flank into showers instead; do not rotate late
+  - When: Avoiding retaking B from CT as Brimstone defender
+  - Why: A late CT rotation means the retake happens with no lane control, while an early commit lets you fight as they come out
+  - VOD check: Defender rotates through CT late in the round and is stuck retaking with no lane control
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=1276s)
+- **W293** [Defense] Use the early information to set a close ambush under Hookah or in the site cubby if time allows.
+  - When: B Long is quiet, the second B defender has rotated and the attackers often double back
+  - Why: A late rotating entry can emerge into an unexpected close fight before help arrives.
+  - VOD check: Check travel time from Long, remaining coverage and which angle the entry clears first.
+  - Exception: Do not cross a live lane to reach this position.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=PMXGWjhEX1M&t=1161s)
+- **W329** [Defense] Let one defender take contact from cover and re-peek off their shots, or prepare a flash for an off-angle.
+  - When: Two defenders can contest A from U-Hall
+  - Why: Coordinated pressure offers a path to a kill with both defenders still alive.
+  - VOD check: Check whether the second player can see the opponent as the first fires.
+  - Exception: If utility splits the pair, reset instead of swinging late.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=HHZL7OwcDsA&t=753s)
+- **W348** [Defense] Consider doubling up around Octagon and B Long instead of stacking Hookah.
+  - When: Defending B pistol against attackers with scouting utility but little fast flash pressure
+  - Why: Recon clears Hookah naturally. A drone coming down Long gives warning and can be broken before falling back.
+  - VOD check: Check the opposing composition, the first scouting path and the defenders’ escape.
+  - Exception: Reassess if they have quick flashes, displacement utility or a strong split.
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=r9WJy7ixsHc&t=197s)
+- **W547** [Defense] Take the early long-range fight, using the teleporter and a flash to fight enemies that are not at the first spot, to maximize the number of fights you take
+  - When: A low-rank player on defense choosing a setup, with the early long-range position available
+  - Why: He wants to maximize the fights taken since the opponents at this rank lose them; the simple plan gets the player into duels where their aim is better
+  - VOD check: Check whether the Bind defender takes a long-range duel early instead of passively waiting
+  - Exception: His simple plan is intended for the low-rank student only.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=6268s)
+- **W786** [Defense] Throw the smoke further back, not deep and instant, and if they rush in, throw the Molly only once the Reyna flash comes through the smoke and fight the Reyna.
+  - When: Playing Brimstone on Bind defense with limited smokes on a pistol round, facing an A rush.
+  - Why: Brimstone smokes do not recharge, so popping smoke off rip is risky; the Reyna will not have a refractor when she comes through.
+  - VOD check: Look at early deep smokes and instant Molly use on defense.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=468s)
+- **W787** [Defense] Only throw instant smokes at showers (for a teammate to get the orb) or at B long when on B; do not throw an instant smoke at short.
+  - When: Playing Brimstone on Bind defense and deciding to throw an instant smoke.
+  - Why: Those smokes let you control showers and B long and take the orb, but the short smoke does not control enough space and you end up giving it up.
+  - VOD check: Look at instant smokes thrown on defense and whether they take control.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=523s)
+- **W788** [Defense] Always keep an anchor on the other site, even if you are five on B; the anchor can play passively, come out to angles, or take the strongest anchor spot.
+  - When: On Bind defense with most of your team on B and a risk of the enemy teleporting to rotate quickly.
+  - Why: Teleporters make it easy for teams to rotate quickly, so an unattended site can be hit for free.
+  - VOD check: Look at whether an anchor is left on A when the team stacks B.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=605s)
+
+## Defense setup
+
+- **C0081** [Defense setup] Always fight with them; do not let them die alone
+  - When: On Bind defense when teammates fight for showers
+  - Why: Gives teammates a trade
+  - VOD check: Check whether the player joins the showers fight
+  - Look for on screen: Look at Bind defense when teammates fight at showers: check whether the player swings with them or holds back after a teammate wall goes up and lets them die alone.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YMryVozNwpA&t=1055s)
+- **C1021** [Defense setup] Hold the off angle in Bind window with the teleport, replicating the crosshair placement and position shown in the clip; always place a trap for areas that you and teammates are not guarding
+  - When: Defending Bind with Chamber when enemies do not use recon on the window area
+  - Why: Enemies without recon do not clear this angle
+  - VOD check: Check if the window angle is held with a teleport and trap coverage
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1230s)
+- **C1774** [Defense setup] Play hookah with a clone if alone; if a teammate baits for you, buy classic pistol, shorty and a light shield; with eight seconds left drop the teleport to the A site back area to support A; do not teleport CT in round one; if nobody is pushing hookah, pick up the classic pistol early
+  - When: First defender round with Yoru on Bind
+  - Why: Yoru can outplay with a clone by killing enemies who shoot it, and the teleport helps support A when enemies push
+  - VOD check: Check the first-round Yoru buy and where the teleport is placed
+  - Look for on screen: Look for the Yoru dropping the teleport toward A back area about eight seconds before the end of the buy and not placing it CT in round one; the board shows only the rough zone.
+  - Exception: Without a teammate to bait, skip the shorty
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1669s)
+- **C2654** [Defense setup] Crouch down on the off angle position.
+  - When: Holding an off angle on top of B site on Bind
+  - Why: Enemies who clear you there may place their crosshair slightly above your head, making you harder to hit.
+  - VOD check: Check whether the player's off angle holds crouch correctly.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Aa3raOUyF_k&t=238s)
+- **C3464** [Defense setup] Pick a Vandal for the long distance one tap and take a position from which you can engage and move, relocating after each kill or Boom Bot clear
+  - When: Defending B site on Bind with Raze or Jett
+  - Why: A Vandal is a one-hit headshot at this distance and a Phantom is not; movement keeps you unpredictable
+  - VOD check: Check the weapon and whether the player changes position after a fight
+  - Look for on screen: Check for a Vandal on B site facing the window niche and the long opening, and whether the player relocates after each kill or Boom Bot clear instead of standing in the same spot.
+  - Exception: Coach says he never uses some standard B angles, preferring aggressive positions; only possible when teammates cover the window or long
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2268s)
+- **C3465** [Defense setup] Only take it when a teammate is covering the other side (long or window) for you, and fall back to the site after the shot
+  - When: Holding an aggressive angle on B site window on Bind
+  - Why: Without support you are exposed to a trade from the other direction
+  - VOD check: Check for a teammate covering the second angle before the player peeks
+  - Look for on screen: Look for the player taking an aggressive position next to the box at B window or long only if a teammate holds the other opening; check whether the player steps back to the site after the shot.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2349s)
+- **C3466** [Defense setup] Use a satchel jump onto the boxes or the pillar to hold a high angle over enemies checking the elbow or window
+  - When: Defending B on Bind in lower ranks
+  - Why: Enemies check the low position and aim at head level, so a high angle gets free headshots and they shoot your legs
+  - VOD check: Look for the player's position height versus enemy pre-aim
+  - Look for on screen: Check the player's height against enemy pre-aim around the arch and platform on B site: look for a Raze or Jett satchel or dash to the high box or pillar, and whether enemies checking the elbow or window aim at the floor level and miss.
+  - Exception: Coach says it is a bad angle against Boom Bot or aware players, since they clear it with utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2389s)
+
+## Flashes
+
+- **W308** [Flashes] Test the flash with a partner standing inside Showers and burst it just outside their sightline while exposing the deeper defenders.
+  - When: Skye is flashing a teammate out of Showers
+  - Why: A flash too far inside the doorway forces the friendly entry to unpeek.
+  - VOD check: In a custom, put the partner on the opposite team at the friendly starting position and verify they remain unblinded.
+  - Exception: Also test actual defender positions. A safe flash that blinds nobody has little value.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LYXYbUl-3CQ&t=10s)
+
+## Lurking
+
+- **D1268** [Lurking] Do not try to kill the site player; your job is to contain the rotators. After the kill, run spawn, place the cage on the crossing, and go into heaven to slow the rotation so teammates can kill the site player at U-Haul.
+  - When: Cipher lurker on Bind attack has killed a player and the team is hitting site.
+  - Why: Slowing the rotators means their only retake path is from pipes and the B players rotate a lot slower; this makes the site easier for your team.
+  - VOD check: Check whether the lurker's actions slow the rotation or just go for kills on the site.
+  - Exception: The coach notes many people think killing the site player is better, and he does not say it is wrong.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mpMme_QWRRM&t=79s)
+- **W235** [Lurking] Keep a player near B Long during A pressure or Showers during B pressure to enable a teleporter cancel.
+  - When: Direct hits repeatedly stall against a strong hold
+  - Why: An ally already controlling the destination makes the alternate hit faster and less blind.
+  - VOD check: Check the exit-side control before taking the teleporter and whether the lurker can help the new hit.
+  - Exception: Do not funnel everyone through an exit the enemy has already secured.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7rf5oBmWr4M&t=1362s)
+- **W246** [Lurking] Consider taking Hookah space as the information player commits utility toward Showers.
+  - When: Defenders repeatedly skip early information on the opposite lane
+  - Why: The defender may be busy guiding utility and unable to check the walk-up.
+  - VOD check: Check for a repeatable pattern, the audio cue and any remaining watcher.
+  - Exception: Slow down if the team changes the recon timing or adds a trap.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=J8wO-mv3kyk&t=1490s)
+
+## Mini-map
+
+- **B0286** [Mini-map] Treat it as a big call and highlight it: paint the picture; the first time they put the orb down B long they push; if it repeats say so; Viper's job is to paint as much as possible so decisions are calculated; without it you do not know what happens toward B long.
+  - When: Enemy Viper puts the orb down B long and the enemy pushes for the second time
+  - Why: Repeated patterns reveal enemy plans and calling them lets the team plan.
+  - VOD check: Check whether the team calls the repeated Viper orb pattern.
+  - Look for on screen: Look for a Viper orb sitting in B long on the minimap and the enemy pushing behind it; the second time it appears, check whether a teammate calls the repeated pattern aloud
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qj0FHPDN_-c&t=547s)
+
+## Pistol rounds
+
+- **W1624** [Pistol rounds] Do not peek Showers with a Classic; control Showers from close, jiggle only if the spike is tapped, and right click if they come close.
+  - When: Peeking Showers on Bind on a pistol round while holding a Classic and light armor
+  - Why: The Classic is very inaccurate at long range and an enemy with a Ghost or Sheriff on the head angle wins that fight easily.
+  - VOD check: Player peeking a long-range angle like Showers with a Classic and missing most bullets.
+  - Exception: If the weapon is a Ghost or other accurate pistol, the same play can be fine.
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=sEvZQxegwFQ&t=34s)
+
+## Post-plant
+
+- **D1247** [Post-plant] Take either bench control or U-Haul control before planting, so you have space for the post-plant. If you have neither, you plant and then have nowhere to play from and die.
+  - When: Attackers on Bind A plant with little control around the site.
+  - Why: Without extended space, the whole team falls back into short and gets killed by a triple push through U-Haul.
+  - VOD check: Check which side areas the team controls at plant time and where the post-plant positions are.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7I36-PP54w&t=574s)
+- **W1837** [Post-plant] Plant on top of the tube when you will hold from hookah and long, or when you must give up site (enemy ultimate such as Brimstone or Fade, or a flood) so you can smoke the bomb
+  - When: You plant on a site where the higher spot on top of the tube is available (tube plant) and your post plant is going to play hookah and long
+  - Why: The bomb is visible from hookah and long so you can tell if they are defusing, and it is hard to spam from elbow; the tube plant has weaknesses (enemy can defuse far up and avoid elbow spam)
+  - VOD check: Look at where the player plants and where the team holds the post-plant
+  - Exception: The tube plant is worse if the post plant relies on elbow spam.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=1958s)
+- **W1881** [Post-plant] Choose the plant position and play positions that are exposed to heaven, back site, short and showers so you keep options, instead of limiting yourself
+  - When: You hold full control of the site after taking it
+  - Why: When you have full control of everything there is no reason to limit your options
+  - VOD check: Look at the plant position relative to the angles the team can cover
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=EXH0UJbgFlc&t=427s)
+
+## Raze attack
+
+- **D1153** [Raze attack] After the kill, immediately double Satchel out, jumping with the Satchel to gain distance, and reposition to elbow when the enemy has no smokes.
+  - When: Raze gets a kill on the A or B site entry on Bind and wants to follow up
+  - Why: The coach calls this good technique from Jinggg: insta double Satchel gets you out of the fight and the jump adds distance.
+  - VOD check: Look for Raze that stays at the spot after a kill instead of instantly using Satchels to relocate.
+  - Look for on screen: Look for Raze using satchels right after a kill at the entry to jump away, rather than standing where the kill happened
+  - Exception: Reposition to elbow is good because they have no smokes.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3u0u41lrNlg&t=108s)
+- **D1156** [Raze attack] A jump throw lands the nade deep long; a running throw without a jump lands near front site; jump on the box to avoid spam, then double Satchel in.
+  - When: Raze on attack throwing the jump throw nade across Bind
+  - Why: The throw style changes where the nade lands; the jump on the box also avoids enemy spam.
+  - VOD check: Check how the nade is thrown and where it lands.
+  - Look for on screen: Look at the aim point of the Raze nade from spawn: a jump throw landing deep long and a running throw landing near front site
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3u0u41lrNlg&t=647s)
+
+## Raze defense
+
+- **D1084** [Raze defense] Throw the boombot early off the barrier toward the right of short, walk down short behind it and peek left; if you cannot get out, nade and fight there so the nade buys time to jump out.
+  - When: Raze holding A short on defense, with several teammates already on A so you can be proactive
+  - Why: The boombot clears your right side for you and the nade gives you time; this is one of the coach's favorite Raze plays on this map.
+  - VOD check: Look for Raze playing passive on A short when a boombot plus short peek was available; note whether the boombot clears the right and a nade is ready as backup.
+  - Exception: The boombot no longer travels the full length of short after a patch, so it is a partial clear only.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=121s)
+- **D1085** [Raze defense] Pick close positions for the nade spots, not just for the boombot; use the boombot as an extra option and the nade to stop the push, including against Sky Dog.
+  - When: Raze holding close range on A (top or near short) deciding why to stand there
+  - Why: The position is strong because a bounced nade at close range stops a rush; building the position around the boombot alone is a weaker reason.
+  - VOD check: Check whether Raze at close range has a nade ready for the rush and uses the boombot only as a supplement.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=199s)
+- **D1094** [Raze defense] Throw the nade early at the spot that lands where they would jump up on the box so the rush is cancelled, not a late nade that they push through; then place a Satchel so the Phoenix runs into a checkmate, and fight behind the nade.
+  - When: Enemy is rushing short with Phoenix, Sky Dog and flashes and you are Raze nearby
+  - Why: A slow nade only cancels Sky Dog; they keep swinging and push through it.
+  - VOD check: Check nade timing and landing spot relative to the enemy rush; late nades that land after they are already swinging are the mistake.
+  - Look for on screen: Look for the Raze nade thrown early at the box where the Phoenix would jump up, not a late nade after they are already swinging
+  - Exception: Nade position is the main change, not the idea of fighting.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=760s)
+
+## Reads
+
+- **W426** [Reads] Combine the kill-feed assist and new smoke locations with the controller’s cast range to narrow possible positions.
+  - When: A Brimstone supporting Hookah or B Long is unaccounted for
+  - Why: A distant cast can exclude parts of the map even when nobody saw the caster.
+  - VOD check: At the moment of placement, test which positions can reach that smoke and how far the player could have moved since.
+  - Exception: Verify the current cast range and distinguish smoke evidence from other possible assist sources.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=PG2WCwzjSTg&t=1472s)
+
+## Retake
+
+- **C1221** [Retake] Take space in lamps with the teleport to safely engage. Shotguns let you close the gap in lamps. Shoot or avoid the trap. During a defuse, pressure the Cipher with utility instead of doing nothing, and use the reset trademark as a reveal. If a Cipher uses both cages, close the gap through smokes and delete him with the Judge.
+  - When: Retaking A site on Bind with a Judge while the middle of the site is blocked by a wall.
+  - Why: Teleport escape makes it less risky.
+  - VOD check: Check retake utility use.
+  - Look for on screen: Look at the retake start for the spike planted icon, then check the minimap for the player moving into lamps with the teleport and using utility on the Cipher; check the Judge used after closing the gap.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=918s)
+- **C1651** [Retake] With an Operator (long-range weapon) retake from Tower first and look for long-range picks before dropping down onto the site.
+  - When: Three versus five retake on A site on Bind with a long-range weapon
+  - Why: Tower gives long-range angles.
+  - VOD check: Check the retake route with a sniper.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=166s)
+- **C2297** [Retake] Fake the teleport: use the smoke so enemies think you are inside it; place the smoke slightly toward the enemy to create a one-way; teleport only to kill the plant or extend the push, but if the spike is already planted just fake it, take Lamps control, and in the first round focus on clearing Lamps quickly
+  - When: Omen retaking A site on Bind and smoking, especially in higher rank lobbies
+  - Why: Faking it puts mental pressure on enemies, the real teleport is too expected at higher elo
+  - VOD check: Check whether the Omen's smoke and teleport pattern is predictable
+  - Look for on screen: Check the retake after the plant: the Omen should hold the smoke as a fake near the retake entrance and only walk or teleport to kill the plant when needed; look for the planted-spike banner with the Omen standing in or beside the smoke rather than teleporting out of it.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=82s)
+- **C2299** [Retake] Throw a default smoke, teleport into it, help Fade kill Sage, or wait for the Chamber below the window, drop on him, kill him and take the gun, then go to Sage; always keep the play of teleporting around the window area in mind
+  - When: Omen on Bind B side when Fade and teammates are in trouble against Chamber and Sage
+  - Why: Window teleport lets Omen outmaneuver enemies on B site
+  - VOD check: Check if Omen has a plan of using the window teleport when the team is in trouble
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=201s)
+- **C3467** [Retake] Rotate through CT or Heaven (not through B itself) and throw the grenade at the plant spot to deny the bomb
+  - When: Retaking B site on Bind as Raze
+  - Why: Rotating through B means passing many enemy angles and a high chance to die without helping the team
+  - VOD check: Look for the rotation path used on a B retake
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2509s)
+- **W228** [Retake] Consider a paired Showers flank while the reinforcements retake from the front.
+  - When: Two A defenders still own Showers while attackers plant from Short
+  - Why: The plant alone does not remove the value of retained Showers control.
+  - VOD check: Compare flank time and retaker arrival, and check possible traps.
+  - Exception: Do not force a long flank if the timer or utility makes it too late.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7rf5oBmWr4M&t=67s)
+
+## Rotations
+
+- **C1195** [Rotations] Rotations are slow, so do not rotate until you are certain the enemy commits to the other site, using info from teammates or the mini-map. B site is your default and one of the hardest sites to retake in ranked solo queue; if you must gamble on initial position, start at B.
+  - When: Defending on Bind.
+  - Why: Slow rotation map.
+  - VOD check: Check unnecessary early rotations.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=963s)
+- **C2075** [Rotations] Do not rotate with the team if you need one orb or a kill to get ultimate so you can pick up the spike, and also because solo queue players are bad at tracking numbers. Flank from the lamps into the city to take A site control or backstab the enemies. If all enemies rotated to B give Raze a smoke to pick up the spike and rotate back to A
+  - When: You are Omen on Bind, take lamps control and teammates rotate to B site
+  - Why: Players have low game awareness of the numbers
+  - VOD check: Omen rotates with the whole team and loses the surprise flank
+  - Look for on screen: Check the minimap for the Omen sitting at A Lamps while teammate dots rotate to B; flag if the Omen follows the group instead of flanking from lamps toward city.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=610s)
+- **D1087** [Rotations] Rotate with the nade already in hand while watching the mini-map; two enemies on Hookah means a likely B split, so be ready to throw a jump-throw nade at long or front side when you arrive.
+  - When: Rotating on Bind defense after two Hookah enemy players are seen dead or spotted (likely a B split) or when rotating generally
+  - Why: Having the nade out lets you react instantly to contact during the rotate; aiming low and jumping sends the nade deep toward long, while a running throw aimed higher lands closer to front side.
+  - VOD check: Look for Raze rotating with no nade ready and getting contacted before she can use it.
+  - Exception: The throw line depends on the aim point shown on screen.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=241s)
+- **W1833** [Rotations] Rotate quickly and lightly: leave for the other site as soon as the info shows they are not there, without waiting for the scan or for the utility to finish, and do not move heavier than the pro would
+  - When: You are a controller or Fade playing defense on Bind and the enemy site hit starts to show (a dog or eye gives early info)
+  - Why: The pro (ZT0L) rotates as the dog does not tag and gets to the next site before the enemy hits, so a retake is avoided and the team is already in position
+  - VOD check: Look at the time between first info and the start of the rotation; look at whether the player waits for the full scan or utility before moving
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=506s)
+- **W315** [Rotations] Consider the quick route toward Showers and use Trailblazer through the teleporter to scout the exit.
+  - When: A fast A hit threatens to overrun a ranked defense while Skye is B near the teleporter
+  - Why: A slow rotation that works behind a rehearsed pro hold may arrive after teammates die in ranked.
+  - VOD check: Compare arrival time against first site contact and check the exit threat.
+  - Exception: Verify the current teleporter geometry and account for enemies holding the sound cue.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=uQP1Dg9zYSo&t=39s)
+- **W362** [Rotations] Move early enough to flood during the plant. If CT will be sealed before arrival, consider an alternate flank.
+  - When: Rotating through CT toward a committed Bind site hit
+  - Why: Late rotators can be trapped behind successive CT smokes while the attackers settle into post-plant positions.
+  - VOD check: Compare arrival with the plant start and first CT smoke.
+  - Exception: Check available time and flank security before taking the longer route.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9TyolMdIjsg&t=811s)
+- **W445** [Rotations] Consider a fast rotation toward A once remaining B coverage can detect a recommit.
+  - When: An Operator pick at B makes the attackers reluctant to continue into the same line
+  - Why: The visible sniper can deter the original hit long enough to get ahead of the pivot.
+  - VOD check: Compare rotation time to the attacker’s earliest plausible arrival and inspect who still watches B.
+  - Exception: This is a probability read. Continued utility or pressure at B can reverse it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=o1Xi4IqVfUs&t=1524s)
+
+## Sentinel
+
+- **W350** [Sentinel] Bias the trip toward the sideways launch path around the window frame and test it in a custom game.
+  - When: Cypher expects Raze to satchel out of Hookah
+  - Why: The overhead obstruction can force a lateral exit that misses a wire aimed only at a normal drop.
+  - VOD check: Compare the wire height and angle to the airborne path.
+  - Exception: Recheck current collision, wire mechanics and alternate exits.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=aYo6E5ag0Ho&t=450s)
+
+## Smokes
+
+- **C1546** [Smokes] Never smoke Tower in a normal attack; use it only in post-plant or when one enemy is on A, as a one-way smoke combined with another smoke, to cut off the rotation.
+  - When: Placing smoke on Tower on Bind attack
+  - Why: It is the most useless smoke on Bind.
+  - VOD check: Check Tower smoke use.
+  - Exception: Post-plant or one enemy on A.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=2089s)
+- **W1880** [Smokes] Prefer the deeper smokes, not the close ones
+  - When: You are attacking Bind with a big gun advantage and no Sage on the enemy team, and you are deciding where to place smokes
+  - Why: Close smokes give the enemy counterplay, because they can use a pop flash to close the gap and find cheap kills
+  - VOD check: Check where the smokes land relative to the enemy positions and the economy situation
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=EXH0UJbgFlc&t=391s)
+
+## Utility
+
+- **C1369** [Utility] Place the trip in a position that is almost impossible to cross when doing a full push onto A or B site, instead of the default ones, and deny the fast flank through the link.
+  - When: Playing Chamber post-plant or defaulting on attack on Bind A site when enemies keep smoking or teleporting past the default trip
+  - Why: The default trip is easy to cross with a smoke or an Omen teleport, and enemies rarely use the other path to flank.
+  - VOD check: Look at where the trip is placed on Bind and whether enemies pass it.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=823s)
+- **C2091** [Utility] Use the one-ways such as the one shown, because the map has many useful one-ways
+  - When: You are on Bind against enemies stuck inside teleporters
+  - Why: One-ways on Bind deal with enemies using the teleporters
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=700s)
+- **C3468** [Utility] Throw the satchel first to open the teleporter doors, then send the grenade, Boom Bot or ultimate through
+  - When: Using Raze abilities through the Bind teleporter
+  - Why: The satchel opens the doors instantly but the grenade and the ultimate stick on the doors until they open
+  - VOD check: Check whether the player throws abilities into closed teleporter doors with no effect
+  - Look for on screen: Look for the satchel being thrown first at the teleporter doors and the grenade, Boom Bot or ultimate thrown through only after the doors open; check the glow and doors open before the second ability is thrown
+  - Exception: Coach says this can waste abilities when the enemy is not there
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2586s)
+- **C3605** [Utility] Throw Jett's smoke through the teleporter and it will also open the teleporter doors, so the enemy thinks you came through teleporter; use mid-round when attackers are busy at B short.
+  - When: A teammate on Bind is attacking B short and you want to mislead the enemy
+  - Why: The doors open and make enemies turn around, though the sound is not the same.
+  - VOD check: Check whether the player uses the smoke through the teleporter to bait a rotation.
+  - Exception: Patch/meta dependent (2020 closed beta).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=720s)
+- **C3606** [Utility] Use two Molotov lineups: stand at the wall, line the crosshair between two edges slightly below a corner and throw so the Molotov goes up and drops straight onto the boxes; for the other corner, use the other edge, line up between two edges slightly above the angle, and throw.
+  - When: Attacking Bind with Phoenix, clearing the bathroom area where enemies hold boxes or a specific corner
+  - Why: Molotov clears those spots so you can focus on other sides of the map.
+  - VOD check: Check where Phoenix's Molotov lands when clearing the bathroom area and whether enemies were holding those spots.
+  - Look for on screen: Check that Phoenix throws the Molotov from the wall in this corridor so it lands on the boxes and corner, and whether enemies were holding that spot
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=802s)
+- **C3703** [Utility] Use Brimstone's molotov lineup from the corner of A link: hug the wall side, aim in the sky just above the buildings, line the right part of the gun's iron sight between the 5th and 6th visible brick, jump and throw to land it on the sniper's nest. This forces the sniper to fall back or commit.
+  - When: Attack on Bind A site and an enemy sniper sits in the A short window
+  - Why: Removes the sniper threat looking at the site entrance so the team can take A.
+  - VOD check: Look for attackers pushing A site with no utility on the window sniper position.
+  - Look for on screen: Look in footage for attackers lining up on the Bind short window sniper nest with a molotov or other utility from the link corner; the frame shows the window shape but not the brick-count lineup.
+  - Exception: Patch/meta dependent (closed beta video, Bind and Brimstone kit changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=100s)
+- **C3705** [Utility] Drop Cypher cage traps inside the teleporter: they open the teleporter doors on the other side permanently and can be activated through the teleporter, which helps teammates across the map or confuses enemies with open doors.
+  - When: Defending Bind with Cypher and the teleporter
+  - Why: The open doors give false information to enemies and a view for your teammates.
+  - VOD check: Check teleporter door states and cage placements.
+  - Exception: Patch/meta dependent (closed beta video, teleporter behavior may have changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=208s)
+- **C3710** [Utility] Jump on the box, aim at the top corner between the 5th and 6th brick, and throw to make a one-way smoke over A site entrance; enemies from bathrooms will not see you as they enter.
+  - When: Attacking Bind A site before a push from short and bathrooms with a smoke agent
+  - Why: The one-way smoke hides the player while giving a view, so he can get kills.
+  - VOD check: Check whether a smoke at this location allows free kills on the A entrance.
+  - Look for on screen: Look for a smoke placed over the A site entrance from the crate position and attackers or enemies walking through it; the frame shows the box area but not the brick aim point.
+  - Exception: Patch/meta dependent (closed beta video; agent name garbled in captions and one-ways were later patched).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=446s)
+- **C3712** [Utility] Throw Raze's cluster grenade through the teleporter so it opens the doors and goes straight into B window section; enemies will think someone opened the doors behind them.
+  - When: Defending or attacking Bind B with Raze when enemies are stuck at B window
+  - Why: Enemies cannot react in time to the cluster grenade coming from behind.
+  - VOD check: Check the grenade lineup through the teleporter and enemy positions at B window.
+  - Look for on screen: Look for a grenade thrown through the teleporter so the doors open and the blast lands in B window, with enemies at B window turning around.
+  - Exception: Patch/meta dependent (closed beta video, Bind and Raze kit changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=525s)
+- **D0112** [Utility] Let the Skye flash fly for a little bit before popping it, instead of double tapping, so it pops on the enemy as they come out of the smoke or the corner.
+  - When: Playing Skye and throwing the flash when the enemy attacks B on Bind
+  - Why: A short delay lands the flash after the enemy is already in view, so they cannot turn away.
+  - VOD check: Check whether the Skye flash pops too soon and blinds nobody.
+  - Look for on screen: Check the time between the green flash bird leaving the hand and popping; the pop should happen a beat later near the smoke edge and not right at the throw.
+  - said by dopai (agreement 1); coached rank: Radiant (NA ladder rank 18); [source](https://www.youtube.com/watch?v=yVV89rVas3E&t=957s)
+- **D0113** [Utility] Look for spots where the flash gets stuck on a wall and pop it there as you swing.
+  - When: Playing Skye on Bind and trying to flash through a corner
+  - Why: The stuck flash pops where you want it and gives you a free swing.
+  - VOD check: Check whether the player uses fixed flash spots on the wall.
+  - Look for on screen: Look for the green flash orb stuck on the wall of the corner and popped there as the player swings, ahead of the corner.
+  - said by dopai (agreement 1); coached rank: Radiant (NA ladder rank 18); [source](https://www.youtube.com/watch?v=yVV89rVas3E&t=1059s)
+- **W119** [Utility] Assign one defender to destroy the bot while the other holds the swing.
+  - When: Two defenders contest Hookah against Raze’s Boom Bot
+  - Why: The entry cannot rely on both defenders turning to the bot.
+  - VOD check: Verify the pair’s crosshair assignments when the bot appears.
+  - Exception: Reassess if the attackers layer other clearing utility.
+  - said by woohoojin (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=2VzDMaSO3uw&t=104s)
+- **W1834** [Utility] Use the dog for quick, easy info on showers and short, and keep the eye (Haunt) for the retake, which is the opposite of how Skye uses her dog
+  - When: You play Fade on Bind defense and need early info from a long or short side
+  - Why: Fade uses her dog like a drone for information while the eye is more valuable for fighting on retake; a Skye pattern (flash the position, keep dog for the retake) is different
+  - VOD check: Check which utility a Fade player uses for first info versus retake and whether the eye is still available on retake
+  - Exception: Not always, use your brain, this is only a pattern.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=818s)
+- **W3418** [Utility] Use one smoke right away if you buy the third
+  - When: Brimstone on Bind buys three smokes
+  - Why: Two smokes are enough to smoke a side off so the third smoke only matters if used early
+  - VOD check: Check the smoke purchases and uses
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=-qCQplbcgoE&t=306s)

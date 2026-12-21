@@ -1,0 +1,1738 @@
+# Map: Ascent
+
+285 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **C1070** [Agent usage] Remember Kayo is a support who flashes for teammates and is not a solo carry; in solo queue you do not know whom you are supporting; he is still meta on Ascent
+  - When: Playing Kayo in solo queue
+  - Why: You play far from teammates and cannot control who benefits from your flashes
+  - VOD check: Check whether flashes help teammates
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1480s)
+- **C1407** [Agent usage] Do not pick a sentinel on attack on Ascent unless your mechanics are excellent for 50 versus 50 fights.
+  - When: Playing a sentinel on attack on Ascent in solo queue below about 450 to 500 rank rating
+  - Why: If your duelists, controllers and initiators are weak it is hard to have impact, and 99 percent of players lack that mechanical level.
+  - VOD check: Check agent selection against team composition on Ascent attack.
+  - Exception: Very strong mechanical skill.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1128s)
+- **C1447** [Agent usage] Play Killjoy rather than Cypher on Ascent.
+  - When: Choosing between Killjoy and Cypher on Ascent
+  - Why: Killjoy is better than Cypher on this map.
+  - VOD check: Check agent choice.
+  - Exception: Patch/meta dependent (video date not stated).
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=165s)
+  - ⚠ Coaches disagree: C1447 play Killjoy rather than Cypher on Ascent, W2717 prefer Cypher over Killjoy
+- **C1598** [Agent usage] Buy shorty, light shield, classic and head hunter, drop the shorty and place the teleport at short; start by jiggle-peeking main to bait for one kill, or peek from short, then reposition to short as enemies close in and teleport away to make a numbers advantage. If enemies push B, reset the teleport, pick the classic from the ground and retake with a ghost from teammates.
+  - When: Chamber first round on Ascent defense
+  - Why: Chamber cannot hold the site alone; his job is to create numbers for the team.
+  - VOD check: Check shorty drop, teleport and utility.
+  - Look for on screen: Look at the buy phase of the first defense round on Ascent: check what was bought (shorty, light shield, classic, Head Hunter), whether the shorty is dropped, and where the player heads afterward (short vs main).
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=403s)
+- **C1661** [Agent usage] Buy classic, two satchels and light shield; avoid unnecessary fights in main areas, close the gap with enemies on the bomb site while creating space for your team, and fight close or medium range. Drop the grenade on the bomb site to clear angles and deny space, reach two safe positions with satchels, wait for the team to push in and fight together.
+  - When: Raze first round on Ascent attack
+  - Why: The Raze job is to initiate and apply pressure at the right moment.
+  - VOD check: Check main-area fights and satchel positions.
+  - Look for on screen: Look for Raze avoiding fights in main areas and instead going onto the bomb site (A) to close the gap, with the grenade dropped on site and two satchel positions used; check on the minimap she is not fighting in the main lanes
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=627s)
+- **C3222** [Agent usage] Pick Omen on Ascent; you need smokes to enter every bomb site and to take mid, and you can peek mid from the boxes and other odd angles
+  - When: Playing Omen on Ascent
+  - Why: Omen's smokes are needed for each site entry on this map
+  - VOD check: Look for smoke use on site entries on Ascent
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=60s)
+- **D0695** [Agent usage] Fast rotate: mollying early to show pressure then knifing out and running toward spawn, rotating immediately on first contact, as Nats does
+  - When: Playing Sentinel or Viper on defense
+  - Why: Fast rotating on Sentinel and Viper lets you catch fights on the real site
+  - VOD check: Check whether the sentinel player rotates early and has a second molly to rotate back
+  - Look for on screen: Look for the nAts sentinel playing the fast rotate in this Masters Tokyo 2023 Liquid round: molly thrown early, knife out, running back toward spawn, then a second molly to rotate back
+  - Exception: If the enemy waits out the molly and hits the other site, the turret shows it and you can use the second molly to rotate back
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=0s)
+- **D1248** [Agent usage] Do not throw the recon dart blindly at the start; hold a shock dart for the rush and use it on the entrance, and take the scans when the attackers are in the dart's area. Different bounces and charge levels land in the same area but with different timing, so pick the one that matches the timing you need.
+  - When: Sova defender on Ascent at the start of the round against an enemy rush.
+  - Why: The pro lands shock and recon darts as timed utility on the rush instead of spending them early, and he lets the enemy walk into the scan.
+  - VOD check: Check whether the Sova uses the dart on the rush timing or throws it before enemies arrive.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LcoFo97mQnc&t=44s)
+- **D1249** [Agent usage] Use a recon dart aimed at the revealing area so the scan clears the lurk and shows the window and B Main push, and use the info to decide where to go.
+  - When: Sova defender on Ascent wants to find or clear a lurker or the push coming through a window area.
+  - Why: A dart placed on the lane the lurker uses gives you the info without exposing yourself.
+  - VOD check: Check whether the recon dart covers the lurk lane before the player rotates or holds.
+  - Look for on screen: Look for a Sova recon or scan blue effect over the window area and B main and check the player decides rotate or hold based on it.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LcoFo97mQnc&t=88s)
+- **D1250** [Agent usage] Learn a set of different dart lines for each site and entrance (A site, B site, mid), and spam the ultimate down known lanes for the mid walk-up and the catwalk. The pro has a different dart for each push.
+  - When: Sova defender on Ascent has the ability to hold darts and Hunter's Fury through the round.
+  - Why: The pro plays off his utility and ultimate spam instead of relying on aim, and he gets multiple scans or damage from known lanes.
+  - VOD check: Check whether the Sova uses practiced line-ups per push and lands damage or info, or throws random darts.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LcoFo97mQnc&t=177s)
+- **D1252** [Agent usage] Aim a bit lower for the dart landing in the intended area, since aiming higher makes the dart travel farther. Check the landing spot and adjust.
+  - When: Sova throws a shock dart from spawn or a distance toward the A site on Ascent.
+  - Why: A higher aim carries the dart farther, so you overshoot.
+  - VOD check: Check where the dart lands relative to the intended spot.
+  - Look for on screen: Check the crosshair height at release: dart aimed a bit lower lands in the intended spot; compare where the dart ends relative to the aim point.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LcoFo97mQnc&t=506s)
+- **D1253** [Agent usage] Throw a recon dart onto A from your position even from a random corner; the coach notes you can throw an A dart from almost anywhere, so use it to help your teammates.
+  - When: Sova attacker needs to help his team take A site on Ascent.
+  - Why: A dart on site gives info for the teammates entering.
+  - VOD check: Check whether the Sova throws a dart onto the site before the team enters.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LcoFo97mQnc&t=806s)
+
+## Attack
+
+- **W855** [Attack] Take control of mid and use it to hit either site; if the enemy contests mid, contest back and do not give up and go B main; use smokes and splits.
+  - When: Losing rounds on Ascent and mid control is not there.
+  - Why: Mid control favors the attackers; defenders only fight mid to make you burn utility, and then they give it up.
+  - VOD check: Look at who holds mid and at how the team reacts when the enemy contests mid.
+  - said by charlatan, woohoojin (agreement 2); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=13547s)
+- **C1094** [Attack] Send the teleport with a lineup to the back of site, tuck into the box, aim your flash at the corner above A main wall using the crosshair, and when teammates go in jump and throw the flash. Then teleport in with the team or use the teleport as a bait if enemies may have seen it.
+  - When: Executing A site on Ascent with Yoru.
+  - Why: The flash blinds enemies on almost every position on site.
+  - VOD check: Check whether Yoru flash lineup is used with a teammate execute.
+  - Look for on screen: Look for Yoru standing tucked beside a wall or box on A with the flash aimed up at the corner above the A main wall, throwing it as teammates enter, then teleporting in with them or sending the teleport as bait
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=783s)
+- **C1155** [Attack] Abuse fast executes and splits onto A site, which is easier to execute and post-plant. Expect a Phoenix Molly flash setup, wait for enemy utility, peek at contact and take a kill; when teammates are on the line, drop down and push together.
+  - When: Attacking Ascent where the enemy has one or zero Sentinels.
+  - Why: A is easier to play, and teammates make fewer mistakes there.
+  - VOD check: Check enemy comp read and site choice.
+  - Exception: If five-man executes are not working, default instead.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=553s)
+- **C1156** [Attack] Default: push enemies back from main choke points and take mid control, such as smoke short and take the full mid or smoke bottom mid, take short and mid control, then decide.
+  - When: Executes are not working for you on Ascent attack.
+  - Why: Players lose many rounds on attack by not defaulting.
+  - VOD check: Check whether the team repeats failed executes.
+  - Look for on screen: At the round start, check whether the team opens with smokes on short or bottom mid and moves out from A Lobby toward mid and short, rather than repeating the same failed A/B execute
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=592s)
+- **C1158** [Attack] Prioritize the pathing that gets you into the safe two positions and fight from there. Never path from the right side unless you have cover such as Jet smoke or Cipher cages, because you are overexposed. Leave closing the switch to teammates since it is dangerous, and expect a peek out of the smoke. Develop lineups with Viper or Phoenix to flush enemies out of smoke.
+  - When: Pathing onto A site on Ascent.
+  - Why: Pathing from the right exposes you to many angles.
+  - VOD check: Check pathing into A.
+  - Look for on screen: Check that the attacker enters A along the arrowed lane into the two safe positions rather than from the right side, with cover (Jett smoke or Cipher cage) if they do use the right.
+  - Exception: Cover from utility changes this.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=690s)
+- **C1182** [Attack] Your first priority is clearing the main area of that site, such as A main for teammates swarming A, then focus on other objectives.
+  - When: You push a site through an alternative or short entry while teammates swarm the site.
+  - Why: Teammates are usually unaware that an enemy may be there.
+  - VOD check: Check whether the player ignores the main area behind the team.
+  - Look for on screen: Look for the player clearing the main lane behind the team (the circled main area on the side being swarmed) before moving on to other objectives, instead of ignoring it while teammates push the site
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=370s)
+  - ⚠ Coaches disagree: C0165 and C1182 push or clear through main first, C2708 says do not push A or B main
+- **D1560** [Attack] Use the boom bot from the start toward A main or take A main with an instant satchel up and land in cover and peek; the satchel peek can be silent if you sprint then jump. Be careful of an Operator posted at that spot who will move to hold the new angle once you satchel
+  - When: Attacking Ascent as Raze and wanting control of A main
+  - Why: Getting A main control early is important on Ascent
+  - VOD check: Check whether the player takes A main control early and whether a posted Operator punishes the satchel
+  - Look for on screen: Check the Boom Bot is sent toward A main from the start, or Raze takes A main with an instant satchel, and whether an Operator is posted there.
+  - Exception: Ghost can be used for the pistol, but frenzy is better.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=506s)
+- **D1561** [Attack] Use a grenade run-through to take A main; securing A main control is how important it is on Ascent. If you struggle, commit your grenade to it
+  - When: Ascent attack where Jing-style Raze or Fade nade control of A main is possible
+  - Why: A main control lets the team execute A with space
+  - VOD check: Check whether the team has A main control before executing
+  - Look for on screen: On the run toward A main, check that Raze has the grenade equipped (not the knife or gun) and throws it ahead of the team before anyone enters A main; check team minimap dots stay behind her until the grenade lands.
+  - Exception: The boom bot was nerfed, so the old lineup no longer works.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=585s)
+- **D1562** [Attack] Jump peek first to see where defenders are, throw grenade toward dice or hell or the gen area, and go out after throwing; rarely double satchel into the site. Hold after the grenade and go in with the drone and the team
+  - When: Executing A site on Ascent as Raze after A main control
+  - Why: Jump peeking tells you where to throw, and running in with the team is more consistent than double satchels
+  - VOD check: Check peeks and utility order on the A execute
+  - Look for on screen: At the A Main callout look for the sequence: jump peek first, then grenade toward dice or hell or gen, then she holds; flag a double satchel into site or a grenade thrown after she has already entered.
+  - Exception: Double satchels can be learned if you want but you can still reach Radiant without them.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=706s)
+- **D1563** [Attack] Throw satchel into the smoke, close the door, run and gun past the satchel; the satchel disrupts them so they cannot spam you as you close the door
+  - When: A execute on Ascent with an Omen smoke and an open or closed door
+  - Why: The satchel stops them from spamming you while you close the door
+  - VOD check: Check how the player enters and uses satchel to disrupt
+  - Look for on screen: At the A execute, look for Raze throwing a satchel into the smoke, then the door closing, then running past the satchel; the door is the cyan-striped metal door shown on screen; flag closing the door without a satchel thrown first.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=790s)
+- **D1568** [Attack] Boom bot at the entry for B main, then clear the right side; after clearing the corner grenade market, spawn or stairs then go out with the gun or satchel and play close; I do not rely on double satchels because they are inconsistent
+  - When: Executing B site on Ascent as Raze
+  - Why: Consistent simple plays beat inconsistent fancy ones
+  - VOD check: Check B execute
+  - Look for on screen: On the B execute check order: boom bot enters B main first, corner cleared, then grenade market/spawn/stairs, then she goes out with gun or satchel; she stays close and does not double satchel.
+  - Exception: Double satchels into market exist but are not used.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=1307s)
+- **D1570** [Attack] Play tiles; use the grenade to get the tiles guy or jump cat and use boom bot on the steps to peek market; clear spawn carefully; rarely use utility to clear cat and rather take the duel
+  - When: Raze attacking mid on Ascent
+  - Why: Careful on the deep angle; teammates' utility helps
+  - VOD check: Check mid control
+  - Look for on screen: Look for the grenade being thrown on the tiles player or a Boom Bot sent up the steps before peeking market.
+  - Exception: Only use grenade if you want to.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=1545s)
+- **D1608** [Attack] Follow up immediately: run up cat, use the early Prowler (the dog) to take space and fake, and show presence on A main instead of watching a flank; if you win mid and kill the Marshal or Operator, take A main control
+  - When: Initiator who wins a mid fight on Ascent and takes top mid or mid
+  - Why: The kill gives free space and the player has to capitalize with the next move
+  - VOD check: Check what the initiator does in the 5 seconds after the mid kill
+  - Look for on screen: At Mid Top check what happens in the 5 seconds after the kill: early dog or recon goes up cat, presence on A main; flag the player just holding or watching a flank.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=168s)
+- **D1609** [Attack] Only take top mid if you have a plan, such as to go up the catwalk right away and take cat control; peeking market and then scaling the catwalk should be the plan. Otherwise, if your Sova dart is on B side, pressure A main instead
+  - When: Initiator starting top mid on Ascent while the other initiator is bottom mid
+  - Why: Top mid is the shortest route to cat and being there without a plan does nothing for the team
+  - VOD check: Check what the initiator does after reaching top mid and whether they go to cat
+  - Look for on screen: After the kill at Mid Top check the player goes up cat right away (minimap path to cat) or goes to A main pressure; flag standing on top mid with no plan.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=209s)
+- **D1716** [Attack] Send three players to Catwalk, not two, and hold Catwalk rather than relying on the mid smoke; the player might be in mid with the Kayo or the team.
+  - When: Attack pistol round on Ascent with smoke on mid and a typical default setup
+  - Why: The coach would gamble that the defender swings Catwalk, and two players leave a gap there.
+  - VOD check: Count how many teammates go Catwalk at the start of attack pistol rounds.
+  - Look for on screen: Count players leaving spawn toward Catwalk at round start (should be three) and check that they hold Catwalk rather than rely on the mid smoke
+  - Exception: Coach admits this setup is overused, and says it is ok because it is unlucky.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rzo7zepGNNI&t=60s)
+- **D1717** [Attack] Do not push alone through the smoke because you lose Tree control; either run in with your team, or stay behind the smoke and hold Tree while the Chamber comes late.
+  - When: The site looks clear and you are the only player at Tree control
+  - Why: Moving through the smoke alone gives up the control you already have and it feels unnecessary.
+  - VOD check: Check whether the player gives up control by pushing the smoke alone when teammates are not near.
+  - Look for on screen: Check the player holding A Tree behind the smoke and not walking alone into it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rzo7zepGNNI&t=141s)
+- **W1152** [Attack] Back up toward Hell after the kill because they will try to trade you.
+  - When: You just got a kill on A on Ascent and expect an enemy to trade
+  - Why: Enemies try to trade after the first kill, so retreating toward Hell denies them.
+  - VOD check: Player standing in the same spot after a kill and getting traded.
+  - Exception: He says this is an intuition call and not a hard rule.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=c386L7DL75s&t=222s)
+- **W1201** [Attack] Start Brimstone on the A side so he can set up the cat and pillar smokes and have them land the moment Lockdown expires, with Yoru in position at the main as it ends, and send the Yoru teleport earlier so the room is not spotted
+  - When: You execute onto A with Killjoy Lockdown, Brimstone smokes and Yoru's teleport in an eco or coordinated hit
+  - Why: The smokes need to come out right as the Lockdown ends so defenders cannot push you, and Brimstone in mid loses the timing; late or exposed teleport gives away info
+  - VOD check: The Brimstone starts in mid instead of near the A site setup, the smoke lands after Lockdown has ended, and the Yoru teleport is spotted early
+  - Exception: He says the plan itself was good; the problem was execution.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=403s)
+- **W1393** [Attack] Throw the KAY/O knife at Cypher and then take the other site quickly while he is panicking
+  - When: On attack when you suspect where an enemy Cypher is sitting, for example on a high camera
+  - Why: Knifing Cypher disables his cages and trips, takes away his info and calls everybody over, which opens the other site
+  - VOD check: Check whether KAY/O uses the knife on Cypher and whether the team hits right after it
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=521s)
+- **W1396** [Attack] Send only one or two players mid, not three; keep one duelist and one initiator in the lanes and let the Brimstone go with one of the groups, for example two mid and three together
+  - When: On Ascent attack when your read is that the enemy does not fight for mid
+  - Why: If the enemy does not fight for mid you do not need three players there, and sending three leaves too few for the site
+  - VOD check: Check how many players go to mid when the team's own read says the enemy does not contest it
+  - Exception: One lurker is acceptable if the agents fit, but Brimstone is not really a lurker.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=768s)
+- **W1405** [Attack] Take the space instead of waiting; apply the rule of the mains: if the enemy pushes one main, the other main is likely open, so take map space there
+  - When: On Ascent attack when the info says one main is open and the other is pressured
+  - Why: Both sides usually pressure one main and not the other; passive play gives the enemy control of both mains and the clock runs out for retakes
+  - VOD check: Check whether the team takes map space after hearing one main is pushed or waits and burns utility
+  - Exception: He says you should not take too much space, but the student took too little.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=1944s)
+- **W1455** [Attack] Pair the Sova Recon dart into tiles with a KAY/O flash that pops at the same time so they cannot break the dart, and have a player on catwalk with a Guardian or Operator spam the tagged spot; without an Odin use a second player to break the armor
+  - When: On Ascent attack when you expect an enemy to be tucked in tiles and the team has Sova and KAY/O
+  - Why: The half-blinded enemy cannot break the dart, the dart tags them in the tuck, and the spam from catwalk kills them without anyone else having to come out
+  - VOD check: Check whether the Recon and the flash are thrown together and whether a player is ready to shoot the revealed spot
+  - Exception: This is a gamble that expects them to tuck in tiles.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=23s)
+- **W1462** [Attack] Do not split off to flank through the long route; play together and smoke one spot instead
+  - When: On Ascent attack when your team is already up in numbers and plans to take market or mid
+  - Why: The long flank spends time and is unnecessary when you are already up numbers
+  - VOD check: Check whether a player takes a long solo route while the team has numbers
+  - Exception: You can also clear B main with utility if you are really worried.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=1049s)
+- **W1466** [Attack] Apply the rule of the mains: teams aggress one main and not both, so if your team pushes A main the enemy is almost certainly pushing B main, which means somebody is probably there at about 80 odds
+  - When: On Ascent attack when your team pushes one main and the other main shows nothing
+  - Why: Every team does this without noticing; if the attackers are in A main they will be unwilling to also push B main at the same time
+  - VOD check: Check whether the player assumes the other main is open when his team is pushing one main
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=1807s)
+- **W1511** [Attack] Play slower and lurkier: for example send two up B main and three up A main and hold, expecting them to swing one main for info
+  - When: On Ascent attack against a comp with weak Recon, for example no hard Recon and only a turret
+  - Why: Without Recon they must peek angles early to find out where you are, and you can punish those peeks
+  - VOD check: Check whether the team uses a slower pace against a team that cannot gather info
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TwVJ5TEGfd0&t=420s)
+  - ⚠ Coaches disagree: W3008 says commit to one main; W1511 says send players up both mains
+- **W1512** [Attack] Throw smokes on catwalk and mid to pressure the Operator, then clump all five in one main ready to explode on contact after a pick
+  - When: On Ascent attack against a team with an Operator agent that has a weak info game
+  - Why: The smokes make them worry that you might be mid and they have no way to check, so they have to peek into you to get info
+  - VOD check: Check whether smokes are used to deny the Operator and the team is grouped for a contact explode
+  - Exception: It assumes the team has the smokes for it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TwVJ5TEGfd0&t=467s)
+- **W1695** [Attack] Have one player, such as Omen, lurk slowly through tiles and control B main, and arrive late through catwalk while the team sends smokes that sell that he is not in tiles
+  - When: Attacking Ascent while your team rushes A main
+  - Why: It gets a lot of value because defenders think the whole team is on A and do not expect the lurker; he noted it from a pro VOD
+  - VOD check: Omen or another player takes a slow, quiet tiles lurk and arrives late via catwalk while teammates rush A main
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=4s)
+- **W1704** [Attack] Spam the turret in B main for one free spam at the start instead of using the Molly lineup first
+  - When: Attacking B main against a defender with a Killjoy turret and Odin
+  - Why: The turret is nearly always in the same spot; you get one free spam, then they move it and you can use other utility
+  - VOD check: Attacker shoots through the turret spot immediately on contact
+  - Exception: After the first spam they move the turret so you then need a Molly lineup.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=1236s)
+- **W2283** [Attack] Throw the smokes for Tree and Heaven the same way as a normal A hit, throw the fast A dart for noise, and use a satchel on Catwalk to split the enemy attention
+  - When: The attack team wants a fast A hit and needs it to look like a normal A execute
+  - Why: Making the fast hit look like the default A execute makes the defenders hold their usual positions and gives the team time to take space
+  - VOD check: Check the timing and placement of Tree and Heaven smokes in the fast A round versus the default A rounds
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7k1UhXiQCfQ&t=938s)
+- **W2505** [Attack] Pop a flash high over mid so any Operator posted there must tuck for a moment, then step out and hold the angle.
+  - When: Peeking out of mid on Ascent when the enemy has an Operator holding mid
+  - Why: The flash briefly forces the Operator to unpeek, so they cannot take a free shot while you take space, which matters when the enemy has operator economy.
+  - VOD check: Look at attackers peeking mid with no flash into a known Operator, versus a high flash first then a hold.
+  - Exception: He calls it situational and says the flash also forces any other Operator posted deep mid to unpeek for a moment.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7OlhVBTHmck&t=675s)
+- **W2707** [Attack] Take the tree fight first: moving out past the smoke line exposes you to tree, so isolate the tree duel while swinging away from heaven; do not try to fight the heaven player first because every route to them is exposed to tree
+  - When: Attacking A site out of smoke with enemies known at heaven and tree and the player wanting to isolate a duel
+  - Why: There is no way geometrically to unswing from the heaven player without being seen by tree, so tree is the only duel you can isolate and tree is the only angle that actually needs smoke
+  - VOD check: Player fights the heaven player first from a line that is exposed to tree and gets traded out or killed from tree
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=XQj3LtKpNfs&t=1963s)
+- **W2775** [Attack] Do not five-stack push on Ascent; send some players A main and some mid so you take control of more than one lane
+  - When: Team of five attackers pushing only one lane of Ascent
+  - Why: Taking only one lane gives the defenders a free rotate and you lose, so control more than one part of the map
+  - VOD check: Whole attacking team walks into a single lane with no one taking another lane
+  - said by woohoojin (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=LmZ_uuhWd-A&t=305s)
+- **W2793** [Attack] Curve a smoke towards cat and get into an unexpected position to fight the Reyna, closing the gap; avoid a normal peek at range
+  - When: Low on health facing an enemy Marshall at cat
+  - Why: At long range the Marshall body shot kills you, while an odd position takes away their easy shot
+  - VOD check: Player peeks cat at range with the enemy Marshall and dies to a body shot
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=moIM8VU4JKI&t=921s)
+- **W2795** [Attack] Hug one of the sides when you route in, and prefer the generator route unless you know heaven is safe
+  - When: Entering A site
+  - Why: If you route through the middle, you are exposed to enemies on either side when you clear
+  - VOD check: Player enters A in the middle of the open space and gets shot from both sides
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=moIM8VU4JKI&t=1142s)
+- **W2849** [Attack] Send Jet and a teammate such as Omen to take mid, with Jet taking Market with her dash.
+  - When: Your team attacks Ascent and wants to split B instead of five-stacking B
+  - Why: It is much easier to split B than to hit a five-stack B, and Market is the harder part of mid to take, which suits Jet's dash; taking it makes the B hit easier.
+  - VOD check: Look for Ascent attack rounds where nobody takes mid control and all five go to the same site.
+  - Exception: If you do not have flushes you can just play mid.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=W5d1sfPCUcY&t=183s)
+- **W2850** [Attack] Treat the scanned mid area as clear and take the space right away, hold angles on Market and scale in with one smoke, instead of waiting.
+  - When: On Ascent attack, your Sova recon dart lands in mid and does not tag anyone
+  - Why: Taking mid control creates pressure and lets you smoke and hit on a moment's notice, while without it you get funneled toward B main and stay slow.
+  - VOD check: Check whether the team takes mid right after a clear dart and whether they fight for Market.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=W5d1sfPCUcY&t=225s)
+- **W2853** [Attack] Play slowly and take Market and CT first; do not hit the site until Omen and the team are ready, and there is no need to go faster.
+  - When: Your team is on attack and some teammates such as Omen are not yet in position and you have little info
+  - Why: It is not time to hit the site without the team in place and without collected info.
+  - VOD check: Look for rushed site hits before teammates are in place and before info is gathered.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=W5d1sfPCUcY&t=662s)
+- **W2854** [Attack] Commit to hitting the site you chose instead of expecting to rotate away; consider splitting or rushing A, since pro teams like Loud rush A more often than B.
+  - When: You five-stack one main on Ascent attack against a strong team
+  - Why: At higher Elo defenders take space from you decently often, so rotating away from the main you stack is hard, while A is easier to rush.
+  - VOD check: Look for five players stacking one main and then rotating late or stalling there.
+  - Exception: In lower Elo you can get away with rotating.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=W5d1sfPCUcY&t=756s)
+- **W2872** [Attack] Do not flash and push tiles without a plan; scale up with a smoke, or throw the tiles flash for your cat player to spam, or have Jet throw her own Cloudburst while holding an Operator.
+  - When: You flash and push tiles without any extra plan
+  - Why: Without a follow-up you just walk out and die.
+  - VOD check: Look for players who flash and then push tiles alone with no smoke or support.
+  - Exception: Jet dash out to fight is risky but can work with her own cloudburst.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=5z_4FOrPEO4&t=841s)
+- **W3006** [Attack] Have Jet dash toward Market with your smoke while Reyna comes out B main, and use an entry flash such as an Omen flash toward Market; the Jet should come mid with you.
+  - When: You split B on Ascent attack
+  - Why: B main is quite easy to enter and Jet is good at taking Market.
+  - VOD check: Check which agents take Market and B main on a B split.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=168s)
+- **W3008** [Attack] Avoid pushing into both mains; commit to one main side with the rest of the team.
+  - When: You push both A main and B main at the same time on Ascent
+  - Why: You give away too much information about your formation, because the enemy sees two sides pushing and knows people are in mid and that you are defaulting.
+  - VOD check: Check whether the team pushes both mains at once.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=258s)
+  - ⚠ Coaches disagree: W3008 says commit to one main; W1511 says send players up both mains
+- **W3009** [Attack] Take A main space quickly and call the team to A off that pick, instead of playing passive.
+  - When: The enemy pushes into B main on Ascent and makes contact
+  - Why: If they pushed into B main naturally they are less likely to be in A main, so A should be open.
+  - VOD check: Check if the team shifts to the open main after contact on the other main.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=352s)
+- **W3108** [Attack] Let the Reyna-type player take B main with her flash while the Jett dashes up to fight for Market control, and do the same for tree.
+  - When: You hit B on Ascent as an attacker
+  - Why: Mid control favors attackers on Ascent and pressure from two lanes opens the site; B main is straightforward for the flash player and Jett can fight for Market with her dash.
+  - VOD check: Jett skipping Market control and instead trying fancy plays like updraft dashing over the top.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=255s)
+- **W3113** [Attack] Have Brimstone smoke deep mid, Sova dart Market, and Jett dash off the dart to appear in a surprising spot.
+  - When: You are on attack on Ascent with Brimstone, Sova, Killjoy, Reyna and Jett and want mid control on an economic disadvantage round
+  - Why: The enemy aims at the dart to shoot it and Jett arrives elsewhere with surprise.
+  - VOD check: Jett taking Market or mid without a smoke and dart setup.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=784s)
+- **W3114** [Attack] Smoke one of the top mid or catwalk positions, then pressure the other with a recon dart and take mid.
+  - When: You want mid control on Ascent
+  - Why: The player at cat has linear peeking options and the top mid player gets stuck with no good escape routing; once smoked and recon is on them, it is hard to push out.
+  - VOD check: Attackers fighting for mid with no smoke and no recon.
+  - Exception: Pop flashing out of the smoke is possible but a coin flip.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=954s)
+- **W3124** [Attack] Leave quickly: someone will walk into A main or mid in the first five seconds, so go instead of waiting, like Tens does.
+  - When: The first five seconds of an attack round on Ascent
+  - Why: Waiting makes you slow; Tens accepts losing the rare fake round to win the other nine.
+  - VOD check: Jett taking more than a few seconds to leave spawn with a retake round following.
+  - Exception: The rare round where they have a fake called on pistol.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=2475s)
+- **W3126** [Attack] Do not peek into them; stay off angle, crouch and hold with dash primed, because the enemy will check you.
+  - When: You saw one enemy top mid and you are lurking with a knife out
+  - Why: The top mid player will be nervous of an A main lurk, so he will peek you and die.
+  - VOD check: Player peeking a known angle instead of holding off angle.
+  - Exception: Be sure you jump spot or have information.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=2819s)
+- **W839** [Attack] Take mid space most rounds: smoke Catwalk and block Tiles at the start, push up Market to match the pace of their mid push, and walk quietly through your own smoke; do not rush out onto the site.
+  - When: Attacking on Ascent and the team is rushing a site without mid control.
+  - Why: Rushing out on the site loses rounds on this map; mid control allows easy hits to either site.
+  - VOD check: Look at whether mid is taken before the site hit.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=11184s)
+- **W903** [Attack] Smoke Market outside and smoke CT, then teleport onto the edge outside your own smoke and peek into it. If Main is smoked off by the enemy, smoke top Gen and teleport up, then drop down to fight them from safety
+  - When: Attacking Ascent B side with Omen
+  - Why: These overly aggressive teleports are fair play and let you fight safely from a surprising angle
+  - VOD check: Omen who teleports into a smoke and fights, or a passive Omen who never uses the teleport on attack
+  - Exception: Needs practice to do this consistently.
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=SgL0LwzxYH4&t=1087s)
+
+## Attack execution
+
+- **C0165** [Attack execution] Push a site only through its main area and clear main first; do not plant before clearing main. Clear garden, then tower, then site, and then plant; with 50 seconds left do not force the plant. Plant from a spot that is not exposed to many angles, or drop a smoke first when you do not know where the last two enemies are
+  - When: You hit a site on Ascent
+  - Why: Planting wide open without clearing exposes you to many angles; in a 2v2 everything is better than dying alone or to luck and timings
+  - VOD check: Look for plants in open positions without clearing the main
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=34s)
+  - ⚠ Coaches disagree: C0165 and C1182 push or clear through main first, C2708 says do not push A or B main
+- **C1397** [Attack execution] Priority is A site first, mid second, B site last as a full five-man push, depending on the enemy team composition. Test enemies on A first.
+  - When: Attacking on Ascent in the first four to six rounds
+  - Why: A push gets stopped by spammable utility, high-penetration weapons, pop flashes and mid players pinching you from behind, so B is the last resort.
+  - VOD check: Check which site the attackers try first and why.
+  - Exception: Depends on enemy composition.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=434s)
+- **C1398** [Attack execution] Push A together as five for the first three rounds in a row to test the enemy and create unpredictable pressure so they rotate faster, then in the fourth round fake A and go B.
+  - When: Attacking Ascent in the first rounds against a team with zero or one sentinel
+  - Why: Mental pressure on A makes enemies rotate to A quickly, which opens other options.
+  - VOD check: Look for repeated A pushes followed by a fake in round four.
+  - Exception: Against two sentinels, split the map from the first round instead.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=553s)
+- **C1400** [Attack execution] Buy Classic, light shield, alarm bot and one Nanoswarm, and use an aggressive setup that commits to opening the site. Place the alarm bot for the flank, throw the Nanoswarm up behind the generator while moving, activate it when it drops, and place the turret diagonally so it sees A short, then push with the aggressive teammate.
+  - When: Playing Killjoy on attack in the first round of Ascent
+  - Why: You cannot trust solo queue teammates to open the site, so a Killjoy using her kit aggressively helps open the site together.
+  - VOD check: Look for Killjoy placing the bot, swarm and turret before pushing with the team.
+  - Look for on screen: Check the buy screen at round start: Killjoy with alarm bot, nanoswarm and turret all charged and light shield selected, then look for placing bot, swarm and turret before the push.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=632s)
+- **C1406** [Attack execution] Split the map. Do a 1 and 4 split onto B site through market and B main, or a 2 and 3 split onto A, and if enemies sell main areas walk up to the choke point and then do a fast execute.
+  - When: The team's five-man push on A and B are not working because of utility, timings or teammates
+  - Why: Straight five-man executes are not working, and mid is your secondary priority.
+  - VOD check: Check whether the team keeps repeating a failed full push.
+  - Look for on screen: In the first 15-20 seconds after a failed full push, look for the team splitting into two groups (1 and 4 to B through market and B main, or 2 and 3 to A) and holding at the choke before a fast execute, rather than all five taking the same lane again
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1087s)
+- **C1409** [Attack execution] Drop the secondary Molotov onto the garden peek, the market peek and the stairs, so that enemies cannot peek your teammates from there as you enter, then clear the remaining angles. A Molotov also stops a jiggle peek from the common position.
+  - When: Killjoy pushing B site unsure whether the site can be taken or a post-plant will be played
+  - Why: You deny the common angles so teammates can enter safely.
+  - VOD check: Look for Molotov used to deny peeks before the entry.
+  - Look for on screen: Look at where the Killjoy stands at round start (Mid Top) and whether the Molotov is thrown to the garden, market and stairs peeks before the team enters B.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1211s)
+- **C1450** [Attack execution] Buy Classic, light shield, one trip wire, two cages and a camera. Put the trip for the flank or lurk, use the camera to scout the site with allies, and use cages to enter the site together with teammates.
+  - When: Playing Cypher in round one on Ascent attack against one sentinel
+  - Why: The tools help your team enter the site together.
+  - VOD check: Check buy and utility use.
+  - Look for on screen: Look at the round-one buy with Classic and shield and the first utility thrown or set: a trip wire on the flank or lurk route, a camera set to scout the site, and cages used when entering with teammates
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=317s)
+- **C1451** [Attack execution] Expect an early Kayo knife and an early Fade reveal for information and dodge them while pushing A. When you meet a one-way smoke on A, use a cage so teammates can cross it, and use a second cage to cover.
+  - When: Attacking A on Ascent against Kayo and Fade
+  - Why: These are very common early plays on Ascent.
+  - VOD check: Look for the team dodging these abilities.
+  - Look for on screen: Look for the team walking into a one-way smoke on Ascent A and a cage thrown to let teammates cross it, with a second cage covering; check that early knife and reveal abilities are dodged
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=354s)
+- **C1461** [Attack execution] Use the camera to scout the site and logs and reveal enemies, or adjust depending where enemies commonly play based on the previous rounds.
+  - When: Your team pushes B site and you have the Cypher camera
+  - Why: Info from the camera helps you enter.
+  - VOD check: Look at the camera position and use.
+  - Look for on screen: Look for the Cypher camera placed overlooking the site and the camera view on screen with enemies revealed in the logs or on site; check it is placed where enemies played in previous rounds
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1167s)
+- **C1608** [Attack execution] Look for chances to lurk, flank and take solo fights with the teleport because chamber has limited support options on attack. Default site is A, secondary mid, third B; test A and mid in the first three to five rounds and use B as last resort.
+  - When: Chamber on Ascent attack
+  - Why: Chamber is worse at executing than on defense.
+  - VOD check: Check lurking chances.
+  - Exception: Depends on team composition.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1398s)
+- **C1614** [Attack execution] You should close the doors as Chamber: use the teleport radius, go out with teammates, close the doors and teleport away, so the Jett does not need to dash to do it. Closing the doors leaves you overexposed from many angles.
+  - When: Closing the doors on Ascent as Chamber
+  - Why: The door-closing job is dangerous and Chamber can do it safely.
+  - VOD check: Check who closes the doors.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1735s)
+- **C1616** [Attack execution] Do not ignore short while peeking top mid; cross the segment toward the next angle fast rather than staying on top mid. Contest enemies in mid link first, keeping the trademark for a flank, then split A through short, because it gives info and the trademark supports the team in short.
+  - When: Peeking top mid on Ascent
+  - Why: Top mid gives you attention from short.
+  - VOD check: Check how long the player stays on top mid.
+  - Look for on screen: Check the player does not stay on top mid long; the minimap dot should move to short or mid link quickly; flag standing on top mid for many seconds.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1904s)
+- **C1986** [Attack execution] Slow down. Wait, spam the smoke and use recon like a Sova drone to reveal enemies instead of pushing through a choke guarded by close-range weapons such as Judges
+  - When: A fast push into a site where the enemy Omen instant-smoked main and your own suppression showed enemies inside it, and a teammate already called that enemies play close to the smoke
+  - Why: A delay of a few seconds is better than walking into a choke held by shotguns, a mistake that cannot be fixed after you commit
+  - VOD check: Team pushes through a smoke choke after an info call that enemies are holding it close-range
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=580s)
+- **C1994** [Attack execution] Place the smoke for garden instead of smoking the switch, so you do not isolate your teammates in main from the ones in short
+  - When: You split a set on Ascent with two or more teammates going through short (A short)
+  - Why: Keeps both groups connected to the same site fight
+  - VOD check: Omen smokes the wrong spot and leaves one group isolated
+  - Look for on screen: Check the attacker split on Ascent: groups going A main and A short; the Omen smoke should land on garden (towards short) rather than switch so main and short groups stay connected, and look for a smoke that leaves one group alone.
+  - Exception: If only one teammate goes alone through short or mid, support the teammates carrying the spike and pushing main instead.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=161s)
+- **C2187** [Attack execution] Dash into your generator smoke and push out from left to right clearing the whole site. Make left and right flicks in the middle of your dash to clear as many angles as possible for your team because the dash is also recon. Aggressively peek again when the dash resets
+  - When: You are Jett on Ascent attack site entry (classic entry)
+  - Why: Dash also works as recon
+  - VOD check: Jett dashes into the site without flicking angles
+  - Look for on screen: Look for the Jett dashing into the smoke and clearing left then right with flicks during the dash, then peeking again when the dash resets.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yfq58dRyET4&t=625s)
+- **C2416** [Attack execution] The default smoke on the market area is fine, but when supporting teammates a one-way smoke up there prevents peeking the market, and in an execute you can smoke two spots and teleport below the one-way; the one-way also works in post plant when enemies push from market or CT
+  - When: Omen on attack on Ascent B pushing with smokes
+  - Why: One-way setups cannot be peeked and enemies are dead if they try
+  - VOD check: Check the market smoke
+  - Look for on screen: Check that an Omen smoke sphere sits in the market-side passage (dark purple dome filling the archway); one-way variant: smoke sits high so the player can stand below it and see out, and no enemy peeks the market through it
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=916s)
+- **C2540** [Attack execution] Smoke to protect teammates picking market, smoke CT, flash the stairs, then teleport onto the small cubby area you created instead of directly into the smoke, because enemies may be inside the smoke or on its edge; from there clear the nearby angles for teammates and use the second teleport behind enemies or push through the smoke
+  - When: Pushing B site on Ascent with passive teammates as Omen
+  - Why: Your job is to make pressure so teammates can enter the front area of the site; you do not need to be the entry fragger
+  - VOD check: Look for the three smokes plus flash plus teleport sequence and where the teleport lands
+  - Exception: One enemy may stand in the teleport spot, which is a gamble based on previous rounds.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=150s)
+- **C2708** [Attack execution] Do not push A main or B main; take mid or the short area instead
+  - When: First round on attack on Ascent against a team with Viper, Killjoy and Sage
+  - Why: The coach says pushing the main entrances into Viper, Killjoy and Sage utility in round one is a bad idea (his sentence is cut off, the reason is implied)
+  - VOD check: Check whether the team runs into A main or B main on round one against that composition
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AnHDMOUjZ4c&t=70s)
+  - ⚠ Coaches disagree: C0165 and C1182 push or clear through main first, C2708 says do not push A or B main
+- **C2755** [Attack execution] Place the smoke so enemies can only pick you from one area and are at a disadvantage when peeking through it; avoid the smoke that lets enemies play inside it and drop on you.
+  - When: Omen smoking the B market area
+  - Why: In a good smoke the peekers cannot see you but you can see them in the middle of the smoke; the bad smoke gave enemies several angles.
+  - VOD check: Check B market smokes and where enemies can peek from.
+  - Look for on screen: Look for the smoke at the market awnings and check from which single side enemies can peek the player, and whether enemies can stand inside the smoke.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=525s)
+- **C2756** [Attack execution] Smoke the area of the map your allies will engage first; with Sova, smoke a bit deeper around the pizza area and ask Sova to recon the front of mid, then penetrate enemies back toward market.
+  - When: Allies push mid only from the mid link
+  - Why: The smoke covers the push and the recon reveals and damages the enemies on the first contact.
+  - VOD check: Check mid smoke location and whether Sova recon follows.
+  - Look for on screen: Look for a dark navy smoke sphere blocking the lane at the front of mid, placed slightly deeper than the entry point, with allies entering right after it.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=445s)
+- **C2785** [Attack execution] Attack A site in that round.
+  - When: First attack round on Ascent where the enemy has only one sentinel (only Sage, Cipher or Killjoy)
+  - Why: That sentinel most likely plays B; B site is closed and a Killjoy nano swarm in speedway kills your allies unless you do an aggressive execute; A is wider open and easier to take.
+  - VOD check: Check whether the team attacks B into a Killjoy or Cipher with no aggressive plan.
+  - Exception: Probabilities, not certainty.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=160s)
+- **C2786** [Attack execution] Attack B site in the first round.
+  - When: First attack round on Ascent where the enemy has none of Killjoy, Sage or Cipher
+  - Why: Without those sentinels B is the better target.
+  - VOD check: Check first-round target vs enemy agents.
+  - Exception: Probabilities, not certainty.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=200s)
+  - ⚠ Coaches disagree: C2786 attack B in round one, C2979 do not attack B and go A against Killjoy
+- **C2789** [Attack execution] Do not wide swing; let allies go first but stay close enough to refrag them, and use utility or a jump spot and the minimap to see whether enemies hold with an Operator or double setup.
+  - When: Clearing the B main or A main areas as Omen on attack
+  - Why: Wide swinging gets you killed alone; clearing angles safely is how you enter.
+  - VOD check: Check whether the Omen swings wide ahead of allies.
+  - Look for on screen: Check Omen stays behind teammates at B main near the shutter and not wide-swinging; use the minimap to see allies ahead.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=324s)
+- **C2790** [Attack execution] Smoke the stairs, teleport into your own smoke, then use it to push enemies into market, kill them in speedway, or teleport back into the smoke and close the doors for allies; do not teleport on top of the wrong spot.
+  - When: Omen aggressive B execute in the first round
+  - Why: The smoke covers the teleport and gives pressure; it is high risk and high reward, so read enemy movement, the minimap and sound.
+  - VOD check: Check smoke and teleport positions and whether the Omen reads the minimap.
+  - Look for on screen: Check the Omen Shrouded Step lands in or near the stairs smoke (not on a wrong spot) and that the minimap is read before teleporting.
+  - Exception: Coach calls his own teleport onto the wrong position a monkey move.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=364s)
+- **C2794** [Attack execution] Throw the first smoke to cover the top and bottom of the rafters, the second smoke on the edge of the doorway at the short area toward enemy lines, then flash allies at the generator and push in together closing the doors.
+  - When: Default A site execute as Omen
+  - Why: A smoke that does not cover the rafters is bad because enemies can pick you from the wall up there.
+  - VOD check: Check where the rafters smoke lands.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=565s)
+- **C2796** [Attack execution] Throw the smoke in the generator or short area, a second smoke inside the generator or on the box, flash enemies, then teleport on or under the generator to give space for allies pushing A main.
+  - When: Aggressive A site execute as Omen
+  - Why: It puts pressure on the enemies; you do not need to entry frag, but watch the minimap and listen to where allies are being killed to help them.
+  - VOD check: Check smoke, flash and teleport timing.
+  - Look for on screen: Check order: smoke on the generator or short, second smoke inside the generator or on the box, flash, then teleport onto or under the generator.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=685s)
+- **C2979** [Attack execution] Do not attack B site; go A site against Killjoy, and always go A when the enemy has both Cypher and Killjoy
+  - When: Attacking Ascent against a team that has Killjoy, especially Killjoy plus Cypher
+  - Why: B site into Killjoy utility gets the attackers killed very easily, so A site is the better choice
+  - VOD check: Check the enemy agent list on Ascent attack rounds and see whether the team goes B into Killjoy setups
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=qeiU3TRycTM&t=686s)
+  - ⚠ Coaches disagree: C2786 attack B in round one, C2979 do not attack B and go A against Killjoy
+- **C3040** [Attack execution] Ask the teammate to smoke the site and the market, then dash or updraft over the roof and kill the player holding the site
+  - When: Executing onto B site on Ascent with Jett and a teammate who can smoke
+  - Why: The smokes block the main angles so Jett can enter and fight the defender from above
+  - VOD check: Check whether the Jett combines teammate smokes with a roof dash into the site
+  - Exception: The site may be empty, as the coach found, so be ready to fall back.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=P5PBXsgdyFo&t=42s)
+- **C3043** [Attack execution] Use the updraft at the very start of the round to reach the box without making unnecessary noise for the enemies in mid
+  - When: Jett at the start of the round on Ascent mid with a long range weapon
+  - Why: Noise gives away your position to mid defenders
+  - VOD check: Check timing and noise of Jett updraft at round start in mid
+  - Look for on screen: Watch the first seconds after the buy phase: the Jett uses Updraft to reach the mid box; flag the Updraft sound being triggered early near enemies in mid.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=P5PBXsgdyFo&t=215s)
+- **C3428** [Attack execution] Use Sage wall to boost two or three teammates up so they can check many angles on the site, then smoke and enter.
+  - When: Attacking B on Ascent with Sage on the team
+  - Why: Sage wall boosts let teammates see over many defender angles, which punishes a single defender.
+  - VOD check: Check whether attackers use a Sage wall boost on B before entering.
+  - Exception: If the enemy has no Sage, one defender can usually hold B.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=335s)
+- **C3433** [Attack execution] Take mid control first, then split A with some players via A long and others via catwalk and A short, clearing the corners one by one while one or two players watch the other approach; do not take A with five players through one corridor.
+  - When: Attacking A on Ascent
+  - Why: A single corridor is almost impossible against a sniper or Brimstone ability, and the mid area has many exposed angles.
+  - VOD check: Check whether attackers have mid control before taking A and clear angles one at a time.
+  - Look for on screen: Check that attackers have mid control first, then split from A Lobby via long and via catwalk/short, not all five through one corridor
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=972s)
+- **D0263** [Attack execution] Smoke the red ping spot and dart the blue ping spot so the dart scans the library peak and clears the green walk down, then fight that angle with your team.
+  - When: Taking mid on Ascent as Sova.
+  - Why: The common smoke on blue and dart on red lets enemies walk down the green ping.
+  - VOD check: Look at the mid default and whether the walk-down is covered.
+  - Look for on screen: Look for Sova on Ascent mid with the map open or utility thrown: a smoke on the red-ping spot and a scan dart on the blue-ping spot, then check the library peak and the walk-down are covered before the team fights
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=2379s)
+- **D0326** [Attack execution] Dash and insta one-way smoke so the Clove cannot trade after you get the kill.
+  - When: Jett entering Ascent when you know the enemy is scaling lane
+  - Why: The one-way smoke after the dash stops the trade and counters their positioning.
+  - VOD check: Check whether the Jett throws the smoke immediately after the dash and the enemy cannot trade.
+  - Look for on screen: Look for Jett dash and an immediate smoke thrown in the same moment next to the crates; check whether a Clove can trade after the kill or the smoke blocks the line
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=2071s)
+- **D0329** [Attack execution] Use the smoke that extends their smoke and blocks the mid site angles, smoke the edge, dash through and isolate out for a fight.
+  - When: Flooding Ascent out of heaven with a Jett
+  - Why: The smoke gives space and blocks the mid site angles so you can play the edge and have good peeks.
+  - VOD check: Check the smoke position and whether the Jett plays the edge of the smoke.
+  - Look for on screen: Check where the Jett smoke lands (edge of the enemy smoke) and whether the Jett dashes through and plays the edge.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=2278s)
+- **D0330** [Attack execution] Flood into the market smoke with a double dash into the market smoke, which occupies the position the defenders flood from.
+  - When: Entering Ascent with a Jett flooding into the market smoke
+  - Why: It cancels one of the fast floods and separates the site hold.
+  - VOD check: Check whether the entry goes into the market smoke and whether the defenders lose their flood.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=2540s)
+- **D0331** [Attack execution] Do not waste the dash: double smoke and scale with the Neon, and dash forward to get better spacing with the Neon while the dash is active. A solo Jett might smoke dash to pull the crosshair of the market player instead.
+  - When: Jett on Ascent attack with a Neon teammate
+  - Why: With a Neon teammate you do not need to use the dash on your own.
+  - VOD check: Check whether the Jett scales with the Neon and keeps the dash.
+  - Look for on screen: Look for Jett throwing smokes and then moving forward with visible speed streaks while a Neon is alongside; check whether the dash is still available afterwards
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=2574s)
+- **D0333** [Attack execution] Dash across before your smoke fades, and swing back before the smoke fades to get the kill. Doing it reactively is too late because the rotator is already there.
+  - When: Jett dashing across a smoke in the middle of an execute
+  - Why: Dashing as part of the execute lets you get the kill before the rotator arrives.
+  - VOD check: Check when the smoke fades versus the dash and whether the rotator is already there.
+  - Look for on screen: Check the dash prompt and the smoke fade time, and whether the Jett swings back before the smoke fades.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=2670s)
+- **D0705** [Attack execution] Take space aggressively: wide swing cat and mid, molly to clear pizza, use an Omen smoke and dart, and walk up mid to catch the Killjoy; do not be defined by your role
+  - When: Sentinel who is not five manning a rush
+  - Why: Roles do not matter to Nats; he knows what to do and flexible players catch the enemy off guard
+  - VOD check: Check whether the player stays in a role instead of adapting
+  - Look for on screen: Check the sentinel walks up mid with a smoke or molly placed ahead (pink dome) and clears pizza, wide swinging cat and mid rather than holding passive.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=597s)
+- **D0706** [Attack execution] Shift walk up quietly as a soft split and speed up if teammates are fighting in A main
+  - When: Attackers going to cat on Ascent
+  - Why: Walking silent gets you in position and then you speed up for the fight
+  - VOD check: Check whether the player shifts and then reacts to team noise
+  - Look for on screen: Check the player walking (shift) quietly through Mid Cubby toward the catwalk side, and speeding up when teammates are in a fight in A Main; this frame does not show the catwalk itself
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=674s)
+- **D1200** [Attack execution] Keep tree control; do not close or break the door and give up tree; set a crossfire from tree to the other angle or from late cat; fight the Killjoy to trade your Reyna and play for a trade rather than playing awkwardly open to Heaven and tree.
+  - When: A split on Ascent with the team down 4v5 and you control tree
+  - Why: By A splitting you already control tree and by breaking the door you give up that control and expose yourself to Heaven and tree.
+  - VOD check: Look for door closes or breaks that give up tree control.
+  - Look for on screen: Look at the A Tree position and whether the door is closed or broken, giving up Tree control.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tKJS43x3yjc&t=408s)
+- **D1201** [Attack execution] Contest tree actively after the Heaven smoke; the coach says holding tree in this situation typically leads to a round win.
+  - When: A execute on Ascent with updraft Dash and Heaven smoke
+  - Why: Active tree control gives the team advantage after the plant.
+  - VOD check: Check whether the team contests tree after the Heaven smoke.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tKJS43x3yjc&t=122s)
+- **D1439** [Attack execution] Smoke off Cat, stim, then smoke Mid, so enemies think you are going B and rotate; then go A and use a late timing when the smoke fades. Only two smokes are needed to hit the site, so one can be saved for the fake. Early in the match, holding smoke for the post plant is fine if teammates do not understand the smoke signals.
+  - When: Brimstone on Ascent offense wants to hit A through the Main while appearing to go B
+  - Why: The Cat smoke signals a B execute, so it can bait a rotation to B.
+  - VOD check: Check whether smoke placement matches the real execute or fakes.
+  - Look for on screen: Look for the Brimstone map open at round start and the smokes placed on Cat, then mid, matching the callouts the cursor selects.
+  - Exception: Teammates may not understand the plan, so skip it early in the game.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rk_CeQ-3TJU&t=669s)
+
+## Defaults
+
+- **W314** [Defaults] Try one player on each extremity and three pressuring Mid, with a route back to cover.
+  - When: Attacking with room to work Mid
+  - Why: The central group can exploit Top Mid cover while flank players keep the defense spread.
+  - VOD check: Check whether both outside lanes were monitored while Mid advanced.
+  - Exception: Adapt if the defense consistently wins Mid with superior weapons or utility.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=8MBezXjfxMg&t=811s)
+- **W389** [Defaults] Retain a player or utility contesting Mid so the team can still pivot toward A.
+  - When: An attack repeatedly groups B Main and loses the ability to rotate
+  - Why: Defensive Mid control can expose even the fallback through attacker spawn.
+  - VOD check: Trace the path back to A and identify which Mid sightlines threaten it.
+  - Exception: A fully committed hit may deliberately give up that route.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=E8OAiSDTcHU&t=2735s)
+
+## Defense
+
+- **C1149** [Defense] Prioritize team play and refrag over map control. Never die alone defending a position or take 50/50 fights; retaking A and B many rounds in a row is fine if teammates stay alive and you have a numbers or economy advantage. Play like a kamikaze only when in a disadvantage.
+  - When: Defending on Ascent at any rank below Radiant.
+  - Why: Ascent is a fast rotation map by design (like Dust 2) and keeping teammates alive makes retakes win rounds.
+  - VOD check: Check whether the player dies alone holding a site instead of preserving numbers for a retake.
+  - Exception: Play aggressive 50/50s only when in a disadvantage; in full buy, first round and eco rounds the coach says to be willing to retake 5v5 to 2v2 at any time.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=39s)
+- **C1150** [Defense] Value control of market, garden and short over the bomb sites. Close the switch doors to remove one angle, hold control, kill enemies with a teammate, then retake with a numbers advantage.
+  - When: Teammates are split between A site and a short while you are in main or mid and left alone there.
+  - Why: Enemies think the closed doors mean a site fight, not a short, so it works as a bait and makes them think you are separated.
+  - VOD check: Check whether the player gives up short and market control for the sites.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=238s)
+- **C1151** [Defense] Do not start passively (for example in B site with a Judge). Give your team information on how many enemies go through B main or A main, then use sites as secondary, third or fourth positions.
+  - When: Starting position on Ascent defense.
+  - Why: Giving too much space with no information makes rounds ten times harder.
+  - VOD check: Check starting positions and whether the player gives space without information.
+  - Look for on screen: At round start on defense, check whether the player has started at B Boat House with the Judge, a passive B-site start, instead of holding information on B Main or A Main
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=354s)
+- **C1152** [Defense] Camp behind a box that is no longer cleared, smoke enemies pushing A, wait for the switch hitter, peek him and kill him, teleport away, and play a retake. With Cipher use trips and a cage and play from short smoke. Works with Omen, Yoru, Jet or Viper dash.
+  - When: A passive setup with teleport or movement agents, when you cannot fight for market control.
+  - Why: Players do not expect anyone to play there and it gives a free kill, then you retake with teammates.
+  - VOD check: Check whether the player uses passive setups when team will not fight for control.
+  - Look for on screen: On a passive setup, check whether the player sits near A Rafters behind a box in a safe off-angle with a teleport or smoke for escape, instead of fighting for market control
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=393s)
+- **C1159** [Defense] On attack clear inside the smoke or spam it. On defense play inside the smoke: players in low elo will not expect it and your feet are not visible.
+  - When: Playing or clearing the A site default smoke.
+  - Why: Rarely do players clear inside the smoke.
+  - VOD check: Check whether the player clears inside smoke.
+  - Look for on screen: Look for a defender standing inside the A default smoke with feet hidden and an attacker who clears or sprays into it; check the player is not visible below the smoke edge.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=789s)
+- **C1160** [Defense] Focus on stairs, since the right side (speedway) makes noise when enemies drop. Use the boxes for off angles and play post-plants around the boxes holding off angles hidden from stairs or killing enemies in speedway, and spam through the wall at positions players will not expect.
+  - When: Playing B site alone or retaking on Ascent.
+  - Why: Stairs is silent entry, speedway drop is loud, and players below Immortal 3 rarely expect spam.
+  - VOD check: Check B site positioning around the boxes.
+  - Look for on screen: Check the B-site defender watches the stairs with crosshair held there and uses box off angles, versus standing in view of the stairs.
+  - Exception: Silent drop from speedway is possible with shift but rare in fast retakes.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=829s)
+- **C1177** [Defense] Play passive with the operator on rafters, because even one kill lets the Killjoy setup make a bigger numbers advantage. Then wait for the enemy execute and put them in bad fights with the site utility. Choose the site based on enemy patterns from previous rounds.
+  - When: Defending A site on Ascent with an operator and a full Killjoy setup on the site.
+  - Why: One kill plus the setup turns into a big numbers advantage.
+  - VOD check: Check whether the operator holder plays passively when the site is set up.
+  - Exception: If enemies seem scared, flush them out with a grenade when they are inside smoke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=41s)
+- **C1190** [Defense] In low and medium elo, Omen often teleports on top of tower, which is a bad play. Start on tower yourself to counter it, since the enemy Omen will not expect you to be so close.
+  - When: Enemies will push a site and have Omen ultimate.
+  - Why: Players use the same teleport spots.
+  - VOD check: Check whether the player reads enemy ultimates.
+  - Look for on screen: Look for the defender starting round inside A Tower (by the window and doorway) when the enemy has the Omen ultimate, instead of waiting elsewhere.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=782s)
+- **C1328** [Defense] Use an off angle behind cover far to the left to surprise enemies and to dodge flashes. Do not only hold the common angle.
+  - When: Defending on Ascent with a close-range weapon like the Bucky
+  - Why: Surprise from an unexpected position gives a kill, and keeping your location secret matters.
+  - VOD check: Look for the player in the off angle position at the right moment of the push.
+  - Look for on screen: Look for the player holding a shotgun tucked beside the wall or cover on the far left of the lane, not in the common angle, at the moment the enemy push arrives
+  - Exception: Avoid the common angle that even low level players prefire.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=qwjZZwHkeFU&t=873s)
+- **C1403** [Defense] Gamble on a B site push and start around the market. Read enemies with the AB pattern and rule of fear because many players autopilot, and you can read them 60 to 70 percent of the time.
+  - When: Defending after stopping the enemy A push in the first round and the enemy is on an eco round
+  - Why: Many players push the other site after being stopped, so patterns are predictable.
+  - VOD check: Look at what site attackers choose after a failed push and where the defender sets.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=892s)
+- **C1413** [Defense] Priority is A site first, B site second, but do not die defending them. Get a pick, delay the push and play the retake with teammates. Your highest priority is market and A short, where you should always have information on whether enemies can be there.
+  - When: Defending sites on Ascent in the first round or full buy rounds
+  - Why: If attackers take market or garden control they gain many ways to hurt you and apply pressure.
+  - VOD check: Check whether defenders die on site and whether market and A short are watched.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1581s)
+- **C1414** [Defense] Apply pressure in main areas, never sell A main, B main and mid control for nothing. Reveal enemies, jump spot, hold an off angle or tight pixel angle, and ask your smoker for one-ways.
+  - When: Full buy rounds on Ascent defense
+  - Why: The worst thing is passive play, because enemies reach the choke points without spending a single ability and then execute and surprise you while your team cannot rotate.
+  - VOD check: Look for ability use in the main areas and info at the choke points.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1622s)
+- **C1415** [Defense] On A, buy Classic, light shield and two Nanoswarms, and place the turret to scout both A main and A short, and stack Nanoswarms on a corner where enemies get stuck. On B, buy Classic, light shield and Shorty, put the turret looking at the market, jiggle peek mid, and if enemies push drop the Classic and use the Shorty in close range.
+  - When: Playing Killjoy on defense in round one on Ascent
+  - Why: Placing utility to scout and lock down choke points makes entry costly.
+  - VOD check: Check Killjoy setup in round one.
+  - Look for on screen: Open the round-one buy menu or scoreboard credits: look for Classic only, light shield and two Nanoswarms (A plan) or Shorty (B plan), and then the turret placed to see A main and A short or the market
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1702s)
+- **C1417** [Defense] Clear angles methodically, jiggle peek, and destroy the enemy Killjoy turret before dropping back. Do not pre-aim at the turret from the open, and scout and destroy it before it gives enemies information.
+  - When: Defending B main on Ascent with a Sova dart or recon utility
+  - Why: You deny the enemy team information and may delay their executes.
+  - VOD check: Look for angle clearing before destroying the turret.
+  - Look for on screen: Check defender starting at B Main and whether they clear angles by jiggle before shooting the turret, with the callout B Main shown in the minimap corner.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1867s)
+- **C1419** [Defense] Play more aggressive in B main with a jiggle peek or a tight angle to get information for your team. Do not sell the area without knowing whether enemies can be there.
+  - When: You have turret, alarm bot and Nanoswarms set up for B and speedway on defense
+  - Why: The enemies must not be allowed to walk up to that position for free.
+  - VOD check: Look for information plays in B main.
+  - Look for on screen: Look for the defender with turret, alarm bot and Nanoswarms placed holding B main with a jiggle peek or tight angle (an information play) rather than standing back on site selling the area
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1991s)
+- **C1420** [Defense] Fight aggressively for B main. Ask Omen for a one-way, or Astra for a smoke or pull, then use smoke and Nanoswarm and push with a Shorty. Do not just play passively on B site.
+  - When: Enemy Killjoy has her ultimate or is close to it, and you are on an eco half round
+  - Why: About 80 percent of the time this tells you enemies are one point away from the ultimate or have it.
+  - VOD check: Look for utility in B main when the enemy Killjoy has the ultimate.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=2044s)
+- **C1465** [Defense] Buy Classic, light shield, two cages and a trip. Place the trip where an attacker usually goes during an A push, play inside the enemy smoke passively, take the easy kill and then play the retake. Alternatively buy two trips and play a passive setup.
+  - When: Playing Cypher in round one on Ascent defense, A site
+  - Why: Nobody expects a trip there, and two cages allow outplays.
+  - VOD check: Look for the trip placement and the buy.
+  - Look for on screen: Look for a tripwire beam set across an archway or the usual attacker path on A site, and check the Cypher is positioned passively inside the smoke after placing it
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1374s)
+- **C1466** [Defense] Play around A short, buy the Outlaw with a shield and spend the rest on utility. Give the team the full setup for B with a trip for B main, use a camera for A main and A short, and hold mid with an aggressive Outlaw peek. Expect about 80 percent that enemies will do something on B or mid or play default.
+  - When: After you win round one on Ascent defense
+  - Why: Enemies who lose an A push often change site.
+  - VOD check: Look for the second round buy and setup.
+  - Look for on screen: Look for a tripwire beam stretched across a street opening toward B main or the push route, and check a camera is placed for A main and A short in round two
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1414s)
+- **C1468** [Defense] Always have info on mid. A trip in mid is mandatory, the second trip goes on a choke point or to counter the push, and use the camera for short.
+  - When: Playing a sentinel on Ascent defense in Gold to Diamond
+  - Why: Players in these ranks have bad timing perception and map awareness, so lurks and flanks through mid are often unseen.
+  - VOD check: Look for trip placement in mid.
+  - Look for on screen: Look for a Cypher tripwire visible as a thin blue line across the Mid Market lane or choke, placed before the round starts or early.
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1537s)
+- **C1604** [Defense] Expect a B push about 80 percent of the time; contest B main heavily and position on B. Counter with an Odin spam, an Omen one-way smoke, or a double base setup with a teleport and a teammate bait. Always check the scoreboard (tab) for ultimates.
+  - When: Enemy Killjoy has her ultimate or is one point away
+  - Why: The Killjoy ultimate on B is ten times more dangerous than on A because teammates on A can escape but on B they cannot.
+  - VOD check: Check whether the player checks the scoreboard and adapts to enemy ultimate status.
+  - Look for on screen: Look for the defender positioning on or near B main (pizzeria sign) in rounds where the enemy Killjoy ultimate is up, plus utility thrown toward B main; check whether the scoreboard is opened at round start.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=847s)
+- **C1998** [Defense] Use the smoke in that position to split the enemies apart or to create a safe passage to escape into CT
+  - When: You are stuck on B site of Ascent defending while enemies push from stairs and Speedway
+  - Why: Gives an outplay opportunity or a safe exit
+  - VOD check: Omen on B site of Ascent defends without a smoke plan and is trapped by a two-way push
+  - Look for on screen: Look for the defender on B site using a smoke as cover and either splitting the stairs and Speedway pushers apart or slipping out toward CT through it; check the smoke sits between the two pushing lanes and the player leaves before being trapped
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=375s)
+- **C2036** [Defense] Buy a shorty with light shield and drop the shorty in the corner of A. Take information with jiggle peeks from mid with Classic and trade blows without wasting your dash, then fall back into the corner and hold. When enemies give you a smoke for the doors, pick up the shorty, and when they close the doors use your dash. Wait for someone to activate the switch and peek in at that moment, because someone will always come to the switch and you will win the gunfight and make a numbers advantage
+  - When: You defend Ascent in the first round and nobody can bait for you
+  - Why: It guarantees at least one kill if enemies push the site and you can also use it in any other round such as equal or lower rounds
+  - VOD check: Jett on A site ascent sits on site without a plan instead of using the corner shorty trick
+  - Look for on screen: Look for the Jett holding the shorty in the A corner, and at the moment the door closes check whether she peeks when someone turns the wheel/switch rather than standing on site without a plan
+  - Exception: Works against pushing enemies; it is the coach's chosen alternative to the classic shorty strategy.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rvRABXGw3AU&t=265s)
+- **C2044** [Defense] Use the cross smoke (default smoke or a one-way at the choke point) to stop or delay the push, and also at the stairs if enemies took the switch. If enemies smoke CT, connect the two smokes to make a safe passage for your team to escape the site, survive and retake
+  - When: You defend B site on Ascent as Omen and are hard pushed, or enemies already took the switch while teammates are stuck on site
+  - Why: Lets you outmaneuver the enemy and isolate them into 1v1 gunfights
+  - VOD check: Omen has no smoke plan when pushed on B Ascent and the team dies on site
+  - Look for on screen: Look at Ascent B defence when pushed: check for a smoke at the choke point or stairs and, if the enemy has smoked CT, whether the two smokes are connected for an escape lane
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=84s)
+- **C2072** [Defense] Smoke it off, fall back into the site to support Cipher, flash to delay the push after the tripwire broke, then pick off the enemy Raze instead of waiting for her to peek you. Change positions between fights, and hold a close angle with a shorty
+  - When: You hold a pixel angle in hookah and hear many enemies on long (Ascent)
+  - Why: Picking first counters the peeker's advantage; changing positions keeps enemies from knowing where you are
+  - VOD check: Defender holds the same spot for all fights and dies to a peeker's advantage
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=435s)
+- **C2112** [Defense] Use the off angle shown to get easy kills onto enemies pushing from the top of the rafters
+  - When: You defend on Ascent against enemies pushing over the rafters
+  - Why: Enemies do not expect this angle
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=150s)
+- **C2199** [Defense] Always track mentally where enemies were last seen and where the rest of the enemies could be, so you do not get flanked. Use utility to control flanks: ask Chamber to set a trip, Killjoy an alarm bot, Cipher a tripwire
+  - When: You defend on Ascent and enemies can flank through several routes
+  - Why: Getting flanked through the same routes is avoidable
+  - VOD check: Defender is flanked from unwatched routes with no flank-watch utility placed
+  - Look for on screen: Look for flank-watch utility on Ascent (Chamber trip, Killjoy alarm bot, Cypher tripwire) on the unwatched routes, and flag a defender being hit from a route with none placed
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=196s)
+- **C2200** [Defense] Buy Classic, shorty, light shield, one smoke and two shrouded steps. Drop the shorty on the ground, pick it up, ask a teammate to bait for you (and tell him not to die), position at the cubby in the smoke, wait for the push, peek and kill, take the Classic, then reposition (toward generator or short) or outmaneuver enemies
+  - When: First round on Ascent defense as Omen
+  - Why: The cubby smoke setup guarantees value for the shorty
+  - VOD check: Omen first round does not use the shorty setup
+  - Look for on screen: Look for the Omen dropping a shotgun on the ground and picking it back up in the opening seconds on defence, then standing in the cubby inside his smoke with a teammate baiting in front
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=273s)
+- **C2203** [Defense] Instantly throw a one-way smoke, then use shrouded step to kill them and go back on the site and play with your team
+  - When: You know enemies are in B main and have not picked up the area yet
+  - Why: Delays the enemy push completely
+  - VOD check: Omen waits and lets enemies take B main for free
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=400s)
+- **C2207** [Defense] Learn to throw the smoke on the lamp (there is a green triangle there) or a nearby spot to delay enemies, especially in equal and half-buy rounds or when teammates are heavily pushed in mid and short. This makes your teammates not take stupid peeks and gives them an easier fight
+  - When: You are Omen not on A site, and see on the mini-map that enemies are on mid and pushing teammates on short
+  - Why: The smoke slows the push and helps teammates
+  - VOD check: Omen does not support short from afar
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=522s)
+- **C2209** [Defense] Do not sit passively on stairs and let a Sova dart reveal you. Position early at a good spot, hold an angle, deny space, kill an enemy, reposition, surprise, throw a one-way and peek from the third angle. At the start of the round put a one-way up there and hold, to control the full B main area. Space for B main should always be contested
+  - When: You are on B site of Ascent and do not want to play passively (number one mistake on Ascent)
+  - Why: Passiveness gives the enemy free space
+  - VOD check: Defender sits on the stairs and is pushed for nothing
+  - Look for on screen: Look for the defender standing on the B stairs or low cover for long stretches versus repositioning; check whether a one-way or smoke is put up early to cover B main.
+  - Exception: Alternative is to play Brimstone.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=565s)
+- **C2211** [Defense] Play short this round, because enemies are most likely to abuse that area. Make a fast rotation between short, top mid and B
+  - When: In the last round you demolished the enemy B push, you have a Cipher setup and a Sova on B and two teammates controlling A main
+  - Why: They took a beating on B so they will go to the weakest area
+  - VOD check: Player repeats the same site setup instead of adapting
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=675s)
+- **C2212** [Defense] Avoid the position shown (a suicide angle). There are many better off angles. It is worth playing only when you have a close-range weapon or when you play it in a setup with a teammate
+  - When: You defend the push of enemies on B site
+  - Why: It is an easily-countered exposed position
+  - VOD check: Defender sits in the exposed spot
+  - Look for on screen: Look for a defender standing in that exposed spot in front of the crates or low wall without a close-range weapon or partner.
+  - Exception: Close-range weapon or a teammate setup.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=726s)
+- **C3046** [Defense] Close the doors and kill the enemies coming through the short area and secure that area; use a turret as bait
+  - When: Defending A site on Ascent when enemies are splitting your team apart
+  - Why: Closing the doors cuts off the flank and secures the split push
+  - VOD check: Check whether the defenders use doors and turret to hold the short area
+  - Look for on screen: Check on A site defence that the doors are closed and the short area is covered; the lattice windows give a visual cue of the A site garden side.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=P5PBXsgdyFo&t=330s)
+- **D0259** [Defense] Throw an early shock dart at B, fall back to the lane, shock again, then fall back to the site and dart when they come out.
+  - When: Defending B on Ascent as Sova against a B rush.
+  - Why: It is the best cancel-B-rush utility you can have.
+  - VOD check: Look at the Sova's B hold util sequence.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1820s)
+- **D0260** [Defense] Ult down catwalk, because it is a straight line, and teammates mid can kill any hit enemy.
+  - When: Defending as Sova on Ascent with an Odin ult.
+  - Why: It makes sense since it is a straight line.
+  - VOD check: Look at where the ult is placed.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1903s)
+- **D1002** [Defense] Smoke A main a little deeper than the entrance so they must walk out of it and use your flash to keep them in the choke. Time the flash when they come out, such as when a Jett dashes, because she then has to refresh her smoke and it lasts only 2.5 seconds
+  - When: Holding Ascent A site as Omen
+  - Why: It buys time for your teammates to rotate and lets you isolate the Jett after the engagement
+  - VOD check: Check whether the Omen smoke is deeper than the entrance and the flash timed on exit
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=50s)
+- **D1003** [Defense] Try to get a kill but mostly stall as long as possible and stay alive, and do not over peek
+  - When: Anchoring A site on Ascent as a controller
+  - Why: If you die, teammates cannot run through the smokes to help you
+  - VOD check: Check whether the anchor dies by over peeking
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=75s)
+- **D1551** [Defense] Use the barrier drop boom bot on the start, then walk off and rotate toward cat side. If contact comes, turn back and contest with grenade and bot. Fight from cat with grenade, peek for the first angle, then clear angles in order and re-clear after repositioning
+  - When: Playing Raze on A site on defense on Ascent, no contact yet
+  - Why: Rotating off to meet the attackers earlier gives the first fight on your terms, and re-clearing avoids being timed
+  - VOD check: Check Raze's position after the round start: whether she leaves A and takes the cat fight or sits waiting
+  - Exception: Does not rotate through A main to flank often because it takes longer and has many off angles.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=0s)
+- **D1552** [Defense] Go through the smoke side and play the off angle or box angle: hold for a while, then peek out; if there is no smoke, peek and jiggle for the player holding the first angle first, then clear the next angle, and do not worry about the player holding you from the wider side
+  - When: Attackers have an Omen smoke on cat on Ascent and you hold A as Raze
+  - Why: Killing the nearest threat first and moving in a set order stops you from being timed
+  - VOD check: Check peek order on cat and whether the player peeks the closest angle first
+  - Exception: If someone stands in the middle of the space you will likely die, and the coach says he accepts that gamble.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=107s)
+- **D1553** [Defense] Throw the grenade into a corner, and follow with the satchel for anyone who gets through the grenade, so the space is covered by both. Satchel in and pop it, then fight; use grenade deep and satchel close
+  - When: Attackers are pushing up cat on Ascent and you are Raze delaying them
+  - Why: The grenade-then-satchel layering means anyone near that space gets hit by one of them, giving a delay and a strong fight
+  - VOD check: Look at whether the player stacks utility (grenade then satchel) before peeking and how deep the grenade lands
+  - Look for on screen: At round start, check Raze holding the grenade and where it lands: deep in a corner first, then the satchel following for anyone who gets through; frame is only the ready position
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=225s)
+- **D1554** [Defense] Do not hold crack angles; if you want to fight on that angle, go a little wider and hold, take the kill, then satchel out and fall back
+  - When: Raze holding A on Ascent and you can see enemies are close
+  - Why: Crack angles are bad to play according to Dopai
+  - VOD check: Check whether Raze crouches in a crack angle instead of a wider angle
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=264s)
+- **D1555** [Defense] Shoot and break it, take one more fight if you can; if nothing, rotate to market or flank depending on how fast the attackers are
+  - When: Enemy turret is placed on B site and you are on A as Raze
+  - Why: Breaking the turret gives info and cuts the flank threat
+  - VOD check: Check whether the turret is destroyed and what the player does next
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=264s)
+- **D1556** [Defense] Rarely do this. Rotate through cat instead
+  - When: Raze considering a flank through A main to top mid on Ascent
+  - Why: Rotating through A main to top mid takes longer than cat, so you get contact later; there are also many off angles to clear such as the box; you may be killed by off angles and the extra time means less impact
+  - VOD check: Look for flanks through A main that take a long time before any contact
+  - Exception: If you have plenty of utility, a push through A main may be fine.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=305s)
+- **D1557** [Defense] Play safe, rarely play dice (the far spot). Contest mid and only reposition to dice if you need to
+  - When: Playing A site on Ascent on defense as Raze
+  - Why: Passive safe play keeps you alive
+  - VOD check: Check whether Raze overextends into dice
+  - Look for on screen: Read the callout text above the minimap and the minimap dot over the round: Raze standing at A Tree or mid is fine; flag it when the dot or callout moves to the far dice position and she dies there early without a mid contest.
+  - Exception: Dopai plays A the same way whether it is the strong or weak side.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=348s)
+- **D1558** [Defense] Fight cat more aggressively inside the smoke: take the first kill, then satchel out; if they go fast mid B, satchel up for a quick flank
+  - When: Jett (or Raze following Jing's example) on A site defense on Ascent with an Omen smoke on cat
+  - Why: Attackers shift focus onto the smoke so you can sit in it and get a first kill and leave
+  - VOD check: Look for the first-kill timing from smoke and escape
+  - Exception: Dopai notes this is Jing's approach, adopted into his own play.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=388s)
+- **D1565** [Defense] Go tree rather than heaven: heaven leaves you exposed; with a Flash agent you can flash to the smoke while you double satchel out. Boom bot bounces left, and grenade off the dice box can make the gen defender peek into you
+  - When: Retaking A site as Raze on Ascent
+  - Why: Tree gives you a better retake position
+  - VOD check: Check retake routes
+  - Look for on screen: On an A retake, check whether Raze enters from the tree side or from A Rafters (heaven) using the minimap callout; flag heaven peeks without a flash or double satchel exit ready.
+  - Exception: Double satchel flood is only for those good with satchels.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=871s)
+- **D1566** [Defense] Play close and jiggle with nade out or boom bot out. With bot, walk it up slowly while you peek the corner and crouch peek the angle where a defender has an advantage; if rush comes, nade deep, satchel close. Contest close mids and fight for the space
+  - When: Holding B site on Ascent as Raze
+  - Why: Contesting close space with grenade and satchel gives early fights; crouch peek takes away the advantage
+  - VOD check: Check whether Raze contests close mid on B with utility
+  - Look for on screen: On B hold, check Raze stands tight to the corner (callout B Site) with grenade or boom bot ready and crouch-peeks the angle; flag standing wide in the open with no utility out.
+  - Exception: You can fall back eventually.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=953s)
+- **D1567** [Defense] Go spawn side instead of market, use boom bot to isolate angles; use a single satchel to get past the angle and look for fights; from lane jump peek and nade the back side to clear corners
+  - When: Raze retaking B site on Ascent
+  - Why: Spawn route makes the boom bot effective and single satchels are more consistent than double satchels
+  - VOD check: Check retake path
+  - Look for on screen: On B retake check the minimap route: Raze going through spawn side rather than through Mid Market; flag it if the callout shows Mid Market while she is meant to be isolating angles with boom bot.
+  - Exception: Fade/others can retake from stairs but is harder.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=1105s)
+- **W1159** [Defense] Hold A main or B main with the Operator instead of mid.
+  - When: Playing Operator on Ascent defense when the enemy pushes A main and B main and does not take mid control
+  - Why: Operating mid puts you into a retake for either site, since teammates are not locking sites down; holding a main means you cannot be forced into the B retake.
+  - VOD check: Operator holding mid, then ending up on a retake with no support after each lost round.
+  - Exception: Operating mid requires trusting teammates not to put you on retakes too quickly.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=c386L7DL75s&t=645s)
+- **W1196** [Defense] Timing-peek her as she walks out into the area exposed to two angles instead of holding a normal angle, because she cannot look at both sides at once
+  - When: An enemy walks out of tiles where she is exposed to both catwalk and mid at the same time
+  - Why: If you hold tiles she already cleared the standard peek; timing means she cannot look at both angles, and the defenders would have to smoke mid to counter, which gives up that the enemy is on tiles
+  - VOD check: You peek the enemy on timing as she steps out, not when she is looking at you
+  - Exception: If the enemy smokes mid to counter, the defenders give up the fact that they are tiles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SQkWOo94ik0&t=1083s)
+- **W1197** [Defense] Be wary of the lone lurker who tags along with the push; killing that player is usually the full clear
+  - When: The attackers push A main hard and you can see them executing
+  - Why: When they do an A main push like that, one extra player lurking is the usual threat that you have to find
+  - VOD check: Defender watches for a lone player lurking while the rest of the attackers hit A main
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SQkWOo94ik0&t=987s)
+- **W1202** [Defense] Start the round on the left side of Heaven so you can jiggle out and launch the molly short and flood out with the team's flashes, instead of starting on the right side and having to cross
+  - When: You play Brimstone on defense and plan to throw a molly to A short from Heaven
+  - Why: Starting on the right requires crossing Heaven, which is slower and costly if Heaven is not smoked; starting left means no free crossing needed
+  - VOD check: Brimstone begins the round on the wrong side of Heaven and spends time crossing before the molly
+  - Exception: Not needed if the enemy smokes Heaven or you have another way to get the molly short.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=610s)
+- **W1210** [Defense] Route toward CT or tree immediately instead of continuing to hold or peek mid, and use a primed Dash to jump spot or move to help
+  - When: You killed an attacker in mid on defense and you are in Market with one player holding B alone
+  - Why: One player in Market area cannot hold B against a hard execute; playing mid is not best once it is smoked and they know you are there
+  - VOD check: Player stays in market area after the kill while attackers are executing B, then arrives too late
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=172s)
+- **W1211** [Defense] Do not simply fight for mid; attackers normally take mid with decent utility, so defenders keep them honest, fight back when attackers use no util, and only contest mid with a gun advantage such as Sheriff on a pistol round or an Operator
+  - When: The attackers take mid control on Ascent and you are the defender
+  - Why: Defenders cannot really take mid on Ascent because it is relatively easy for attackers to do so with utility, and you rarely face a better gun than a Sheriff on a pistol round
+  - VOD check: Defenders contesting mid on an equal buy and dying one by one into Vandals
+  - Exception: If the attackers take mid without proper util or you have a gun advantage you can fight back.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=254s)
+- **W1214** [Defense] Break the Sage wall immediately; your instinct on seeing a wall should be to break it
+  - When: You are retaking a spike and the attackers put a Sage wall to block part of the site
+  - Why: The wall isolates the only retake threat to one lane and lets the attackers focus all their efforts on that lane, which is a major problem because it gives them info and safety
+  - VOD check: A Sage wall stays standing during the retake and teammates keep pushing into one lane
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=507s)
+- **W1215** [Defense] Hold with a player who takes an off angle controlling the drop onto site, such as Brimstone crouched, and make sure someone covers stairs; at Immortal level assume you can dodge a KAY/O flash and fear Phoenix flashes
+  - When: The attackers rush B and you have committed to a hold rather than a retake because they used both Phoenix flashes
+  - Why: Players who drop onto site run into the off angle, which is hard to peek into; the angle has one weakness, stairs, where a player who gets stairs control wins the fight
+  - VOD check: The player on the off angle dies from stairs because nobody holds stairs, or defenders play for a retake when they are strong side
+  - Exception: He notes this is difficult without a Sova and that stairs is hard to hold from CT because you get smoked off.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=633s)
+- **W1402** [Defense] Keep your chain connected: when you close the door have one player holding back and one holding main, and do not leave a teammate on an island
+  - When: On Ascent defense when you consider closing the door or leaving a teammate alone on one side
+  - Why: Closing the door breaks your own chain, so the teammate such as Reyna is isolated and the Omen route is open
+  - VOD check: Check whether defenders are spread so that no one is isolated and whether the door is closed without support
+  - Exception: Only Immortal and higher players may break the chain on purpose, as a gamble with numbers advantage or low health, after proving they can play by the rules.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=1426s)
+- **W1457** [Defense] Place the Killjoy turret further up to get earlier and more aggressive info, and use a Sova smoke so you can get info after it
+  - When: On Ascent defense on an eco round of the enemy
+  - Why: Against an eco team the enemy is unlikely to fight for control, so early info is safe and cheap; he also notes the Sova smoke gives info afterwards
+  - VOD check: Check where the turret is placed on eco rounds and whether it gives early info
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=342s)
+- **W1468** [Defense] Stand slightly elevated, for example on the plant box or on a barrel, so you add verticality to the Operator hold, with one barrel being his favorite
+  - When: On Ascent defense when you hold with an Operator and want to control space
+  - Why: Enemies do not peek the head but peek the body, so they die; verticality controls the space better than holding in the open
+  - VOD check: Check whether the Operator holds from an elevated position or just in the open
+  - Exception: It is harder to shoot from the highest spot, so the barrel is the compromise.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=2025s)
+- **W1472** [Defense] Use a triangle set-up outside B, such as the three corners with a turret, to punish any B push
+  - When: On Ascent defense against teams that dash into tiles with a flash play
+  - Why: The setup punishes a B push and the Killjoy turret adds to it, while a simple holding of the corner fails because they break the turret
+  - VOD check: Check whether defenders have a prepared setup outside B for the flash push
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=2548s)
+- **W1696** [Defense] Use the turret to spot main for free and have the teammate bounce a shock dart onto the contact for free 75 damage, then fight
+  - When: Defending Ascent with a Killjoy and a Sova or other initiator on the same side
+  - Why: The turret warns you of the contact and the dart weakens the enemy, which also makes him easy to kill by another teammate; this is common in radiant lobbies
+  - VOD check: Defenders use the turret to spot a push and a shock dart lands right after the contact is announced, then they peek the damaged enemy
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=84s)
+- **W1698** [Defense] Do not hug the back wall when peeking and fighting; stand off it so the known spam line slightly misses you
+  - When: Peeking heaven (A heaven) against an enemy who will spam along the wall line
+  - Why: The enemy spam travels along that wall line, so standing off it makes the spam miss
+  - VOD check: Defender peeks heaven against a spammer while hugging the wall and gets hit by the spam
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=389s)
+- **W1699** [Defense] Use Sova as the B anchor rather than Killjoy, with fast rotation by the rest; use drone on suspicious timings and hold an angle with the Odin to get one kill and then another from a tricky angle
+  - When: Choosing the B anchor on Ascent
+  - Why: Sova can help A site with recon while still on B, and his Odin is immobile so it holds space well but is worse on retake; this is what an anchor should do, get one or two kills
+  - VOD check: Sova is the one holding B with drone and Odin and rotating helps are fast
+  - Exception: Anchoring is mostly fake in solo queue, but he still wants you to fast rotate.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=434s)
+- **W1702** [Defense] Call a Sova dart high up on the wall or sign so attackers coming out cannot easily shoot it without looking at an awkward angle, then play off the dart and isolate the player who shoots it
+  - When: Holding a site with a Sova teammate against a rush
+  - Why: The dart makes the enemy look at an odd angle while exposed to market lever and CT lane, giving you a free fight
+  - VOD check: Sova sends a dart at the call and teammates peek the enemy just as it appears
+  - Exception: He says it works about half the time even if the lineup is not perfect.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=989s)
+- **W2253** [Defense] Line up the one way before the round starts, because it is hard to throw it fast; tell a teammate to hold the site when you throw it early
+  - When: You want to throw a one way smoke early in the round on defense as Omen
+  - Why: Throwing it late or without a plan leaves the site uncovered; pre-round alignment makes the throw fast
+  - VOD check: Check whether the one way is thrown in the first seconds and whether the teammate was told
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=37s)
+- **W2255** [Defense] Always have a flash; do not skip it and go for light armor if needed; when you hear the rush, such as a satchel or dash, throw the flash to split their team
+  - When: You play Omen on defense on Ascent on a round where the enemy is rushing
+  - Why: The flash lets you take the fight with the entry without being traded; without a flash it is very hard not to be traded when they rush on their bonus round
+  - VOD check: Check the flash purchase and its timing against a rush
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=118s)
+- **W2260** [Defense] Throw the smoke deeper, as seen on pro Omen play; use the deep cover so you can come across safely
+  - When: You throw the one way smoke and the enemy has no drone or their drone agent is dead
+  - Why: When the enemy has no recon, a deeper smoke protects you from nothing else and lets you cross; pros do this commonly
+  - VOD check: Look at the smoke placement relative to the enemy's drone status
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=378s)
+- **W2354** [Defense] Wallbang the B main line from the side past the box so your bullets are not blocked by the box, along the line where players actually walk, and line up the angle with two reference marks to hit the line where they walk
+  - When: Defending Ascent B main and enemies are coming through B main with a Sentinel or initiator, with lots of space to spam
+  - Why: Players rarely walk along the center line; they sneak to the corner to dodge wallbangs, so you hit the line where they are; standing too close to the box blocks your bullets
+  - VOD check: Check where the wallbang is placed and whether the bullets hit the box or the player lane
+  - Exception: Do this when you are confident they cannot counter spam the same line.
+  - said by woohoojin (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=332s)
+- **W2365** [Defense] Gamble that there is no catwalk or mid pressure, because A hits rarely have mid pressure and B hits rarely have catwalk pressure; kill the A hitters, then if it gets suspiciously quiet turn around and check
+  - When: You are defending against a commit to an A hit, and you worry about an enemy flank from mid or catwalk
+  - Why: The enemy usually splits like that and you can usually clear all of tree or heaven and A before the flanker is a threat
+  - VOD check: Check whether the defender turns around early to check for flanks while the A hit is happening
+  - Exception: He says the flank is not zero percent possible.
+  - said by woohoojin (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=1466s)
+- **W2504** [Defense] Throw the knife tight so it lands deep and suppresses the area, and tell teammates exactly which spot is now safe (for example that switch is clear) or which spot the knife tag implies the enemy is in.
+  - When: Defending with KAY/O knife against attackers on Ascent
+  - Why: A deep knife stops defenders from reaching switch quickly, so peeking A main does not give them time to take the switch; a tag also tells you what they are likely playing, such as close right or close door.
+  - VOD check: Look at where the knife lands and whether the call to teammates matches what the knife actually covers.
+  - Exception: He notes some knife lineups do not clear certain spots (for example pizza), so call the limits.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7OlhVBTHmck&t=464s)
+- **W2717** [Defense] Prefer Cypher over Killjoy; default Cypher cages on the A-side approaches so attackers have to gather information the hard way
+  - When: Playing a sentinel on Ascent defense and choosing between Cypher and Killjoy
+  - Why: Cypher cages deny the attackers' information on A, whereas Killjoy cannot lock down as much from a macro perspective on this map
+  - VOD check: Sentinel on Ascent defense who ignores setting cages to deny info or picks an agent whose utility does little on the defense layout
+  - Exception: He is describing his preference; the call is about the macro value of the sentinel on this map
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xFdfanpI828&t=638s)
+  - ⚠ Coaches disagree: C1447 play Killjoy rather than Cypher on Ascent, W2717 prefer Cypher over Killjoy
+- **W2722** [Defense] Aim the knife slightly to the right of the middle of the usual line so it lands deep where even a Jet updraft with a Sheriff cannot break it
+  - When: KAY/O on B main defense wanting a knife that enemy players cannot break
+  - Why: A knife placed too shallow can be shot and broken; this spot makes it effectively unbreakable
+  - VOD check: KAY/O knife for B main is thrown too close and is broken by the enemy early in the round
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=307s)
+- **W2731** [Defense] If a three-one-one setup is likely, a mid player is probably near tiles close to the B players and the lurker is in the box; do not fear top mid, because the mid player's job is to stop you worming into A main
+  - When: Defenders see at least two attackers going B main and need to read whether mid is likely occupied
+  - Why: The one mid player is positioned close to the B players, and a silent jump spot player is more likely patient on A main
+  - VOD check: Defender hesitates at a safe timing for fear of a top mid enemy that makes no sense for a three-one-one
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=1185s)
+- **W2732** [Defense] Throw the frag grenade earlier than normal because the sound cues show a five-stack rush; this is the plus-one timing
+  - When: KAY/O hears a fast rush signs like Jet updraft and dash after Omen has used flash
+  - Why: Using the updraft plus dash sound as evidence that the enemy is rushing A main means you can punish before they come out
+  - VOD check: KAY/O waits for the rusher to appear and loses the timing, or throws nade with no sound confirmation
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=1357s)
+- **W2734** [Defense] Play mostly tree, use the knife on B and A, use the frag against fast rushes and fight for A main space when a teammate is on site; in retakes use flash and knife
+  - When: Ascent defense as KAY/O with a simple playbook
+  - Why: A simple defensive playbook with one or two reliable utility uses is enough to win rounds
+  - VOD check: Defender uses random utility with no consistent defensive plan on Ascent
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=1435s)
+- **W2777** [Defense] Do not commit most of the team to a single lane: if four go mid and one holds A main, keep one on B main as well; teams usually push one of the mains, so if A main is empty, assume they are pushing B main
+  - When: Defending Ascent when sending many players to one lane
+  - Why: Committing too many resources to a single lane leaves another lane open, and an empty A main means B main is likely the target
+  - VOD check: Defenders stack mid and A with nobody on B main while the attackers hit B
+  - said by woohoojin (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=LmZ_uuhWd-A&t=440s)
+- **W2783** [Defense] Stand in the usual spots such as dice and throw the flash from further back so it covers the whole lane; the flash should be parallel to the attackers' exit path, not perpendicular
+  - When: Omen throwing his flash on A site defense
+  - Why: Parallel flash catches the attackers as they come out, while a perpendicular flash from the side hits them poorly
+  - VOD check: Omen stands to the side and throws a flash across the exit path instead of along it
+  - said by woohoojin (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=LmZ_uuhWd-A&t=1057s)
+- **W2784** [Defense] Play Omen on A rather than B: his flash is strong along the exit path and he is a good A anchor with a one-way for A main and a one-way for tree
+  - When: Omen on Ascent defense choosing which site to play
+  - Why: The flash and one-ways suit A, and Omen players generally do not play B for that reason
+  - VOD check: Omen anchors B site on Ascent instead of A where his utility fits
+  - said by woohoojin (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=LmZ_uuhWd-A&t=1199s)
+- **W2785** [Defense] Line up the corner on the ground with the matching part of your HUD, then smoke and updraft in and peek out at tiles, which keeps you safe from top mid
+  - When: Jett on Ascent defense with an operator at cat that gets smoked off and you want to peek mid
+  - Why: The smoke blocks top mid, so the updraft peek at tiles is protected
+  - VOD check: Jett op player at cat is smoked off and just steps into the open with no way to peek mid safely
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=moIM8VU4JKI&t=98s)
+- **W2867** [Defense] Throw your Kay/O or similar nade so it lands as the rush arrives, or knife earlier or not at all; do not stand holding the knife until they are already out.
+  - When: Pistol round defense on Ascent and the enemy rushes A with a smoke on tree while you hold a knife or recon tool
+  - Why: You need to hit the molly timing; if they make full noise you already know they are there and the nade is too late, which is the rare too-late call versus the usual too-early one.
+  - VOD check: Check the time between the enemy rush noise or smoke and the nade landing on defense.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=5z_4FOrPEO4&t=187s)
+- **W292** [Defense] Use the boxes to block Stairs, hold the Lane exit and prepare a smoke and dash toward spawn after the shot.
+  - When: Jett holds B Lane with an Operator while Stairs may expose her
+  - Why: Cover removes the second threat and the planned exit avoids deciding under fire.
+  - VOD check: Verify both sightlines and whether dash was available before contact.
+  - Exception: Do not rely on a historical alignment without checking current geometry.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=_YRTBeyhau0&t=300s)
+- **W3005** [Defense] Go to the boxes by the stairs and crouch there; hold the stairs from this off angle and swing to fight when your teammates start fighting.
+  - When: You play Omen on B site on Ascent against a rush and Killjoy plays backsite
+  - Why: It is a great off angle that shields you from the lane enemy; pros cannot easily bang you there and the angle lets you swing out if the fight starts.
+  - VOD check: Check where the Omen holds B site against a rush and whether he crouches behind the box.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=4s)
+- **W3016** [Defense] Hold an off angle against the wall so the player closing the door does not see you until it is too late.
+  - When: The enemy has no smokes alive and comes to close the door while you defend
+  - Why: They look at generic angles, not the off angle, and without smokes they cannot smoke off the tree.
+  - VOD check: Check whether the defender holds a wall off angle against the door closer.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=1046s)
+- **W3017** [Defense] Spot enemies as they come in over the small Brimstone smoke by hopping up on the box.
+  - When: The enemy throws a Brimstone smoke and you are on a box
+  - Why: The smoke is small, so you can see over it and fight them as they enter.
+  - VOD check: Check if the player uses height over a small smoke.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=1326s)
+- **W3164** [Defense] Expect the enemy to peek either A main or B main early, usually not both, and prepare for being peeked in about five seconds.
+  - When: You are defending on Ascent and want to predict the early enemy peek
+  - Why: Teams for whatever reason tend to pick one of the two mains.
+  - VOD check: Defender surprised by the early peek.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=NvrWNmZB1Bo&t=820s)
+- **W3202** [Defense] Play A or B main and fight for it; if nothing is there, knife out and flank through mid.
+  - When: You consistently end up on retakes like this on Ascent
+  - Why: It minimizes the retake threat and gets you into action.
+  - VOD check: Defender waiting on retakes instead of contesting the main.
+  - Exception: Beware of the Reyna ultimate on A.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gjn-FMuW8RM&t=946s)
+- **W3208** [Defense] Break the door down to about one bullet, tap reload, switch back to the gun without committing, then reload for real when the enemy does not come.
+  - When: You break a door and think about reloading while an enemy may rush in
+  - Why: If they sneak in as you reload, you kill them for free; a true reload gets you killed.
+  - VOD check: Player breaking the door and then fully reloading as the enemy sneaks in.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gjn-FMuW8RM&t=1349s)
+- **W548** [Defense] Come out to the catwalk side and fight the enemies in the Tiles area; if nobody is there, walk out and flag the flank, but only flank more when you keep dying to predictable holds
+  - When: A low-rank player on Ascent defense, deciding where to take the first fight
+  - Why: Fighting at a forward spot gets the player fights, and flanking away from fights is only needed when enemies punish predictable play, which is rare at this rank
+  - VOD check: Check where the Ascent defender takes the opening duel
+  - Exception: He only gives permission to hold back when you are predictable and being punished.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=6311s)
+
+## Defense setup
+
+- **C0175** [Defense setup] Close the market doors and focus only on defending A short, so one position from which you can die is eliminated; you cannot die based on timing and luck
+  - When: You defend A site alone on Ascent with nobody else on site and enemies can come through A main and short
+  - Why: One less angle
+  - VOD check: Look for the player holding both main and short alone
+  - Look for on screen: Look on the map for one defender alone on A and the yellow-outlined A main and short lanes both open to enemies at the same time.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=661s)
+- **C0254** [Defense setup] Use the Speedway off angle at least one to three times per match: hide far left and go for picks on timing with the teleport; even if the enemy flashes or uses a drone you can swing out with the teleport and make the numbers advantage
+  - When: You defend on Ascent with a teleport and the enemy has a lot of utility
+  - Why: It is a really powerful position for free picks
+  - VOD check: Check the use of the off angle
+  - Look for on screen: Look for a Chamber holding the far-left off angle, swinging out on the teleport after the enemy flash or drone, and making the numbers advantage
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=1468s)
+- **C0998** [Defense setup] Hold an off angle that counters Omen and Jett players who climb the boxes every round; if nobody gets on the high angles for five or six seconds, reposition and use the teleport to fight elsewhere
+  - When: Defending Ascent mid with Chamber while enemies keep climbing the high double boxes
+  - Why: The angle punishes the habit of climbing these boxes every round
+  - VOD check: Check whether the player stays on an angle for a long time with no enemies
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=185s)
+- **C1020** [Defense setup] Place the teleport in short, wait for enemies to smoke off the switch, pop out as they run to close the doors, take an easy kill for a numbers advantage, teleport away and reset with the team; if a lurker comes through short there is no need to complicate things with a Shorty
+  - When: Eco rounds on Ascent defense with a shotgun or close-range weapon when you expect enemies to go A
+  - Why: It exploits the moment enemies are busy with the doors
+  - VOD check: Check the teleport position and timing
+  - Look for on screen: Look for Chamber holding a pistol near the short entrance with the teleport anchor already placed; check he pops out to kill when enemies run to close the doors, then teleports back and resets
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1150s)
+- **C2764** [Defense setup] Think up a baiting or surprising strategy and try hard to win the first round; A site is a bit harder to retake than B.
+  - When: First round on defender side on Ascent
+  - Why: Teammate morale depends on winning early rounds; losing the first round may make them give up.
+  - VOD check: Check whether the first defense round has a plan.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=881s)
+- **C2773** [Defense setup] Do not play close to enemies; hold from a distance or jiggle then pull back to a good site position.
+  - When: Player with a long-range weapon like the Phantom on A site
+  - Why: Close positions give away the advantage of range.
+  - VOD check: Check where the player stands.
+  - Look for on screen: Check where the long-range weapon player stands on A site: back from the entrance, holding or jiggling from distance
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=1434s)
+- **C2774** [Defense setup] Smoke the entrance and the middle of the site, play between the two smokes, flash from the second smoke or teleport behind the enemies.
+  - When: Omen defending when enemies push the site
+  - Why: The smokes protect you from flashes and recon, disorient the enemies and give surprise options.
+  - VOD check: Check use of two-smoke setups on retake.
+  - Look for on screen: Look for an Omen with one smoke on the entrance and one in the middle of the site, and the Omen standing between the two
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=1434s)
+- **C2828** [Defense setup] Choose an off angle with an angle perception advantage, an unusual position that enemy utility cannot easily clear; for example as Jett with a Phantom hold short only from three set positions.
+  - When: Holding A short or other angle statically on Ascent
+  - Why: Enemies will not expect you and cannot clear you easily.
+  - VOD check: Check whether the static hold is a common predictable spot.
+  - Look for on screen: Check the first-frame position: whether the Jett stands in a repeated common spot at the arch or uses a different hold from one of the three off-angle positions.
+  - Exception: When no one is on A site or short and you must hold several angles, this three-position spot is used.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zBNbIDTYnks&t=279s)
+- **C2829** [Defense setup] Hold multiple angles and corridors at once and position to be useful for allies; do not be passive.
+  - When: Alone on A site after teammates died in short or garden
+  - Why: Enemies can split you from main and short, go through garden, and shoot you from the rafters and the CT position.
+  - VOD check: Check whether a lone defender sits in one spot and is split.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zBNbIDTYnks&t=361s)
+- **C2834** [Defense setup] Avoid these positions; they are suicide.
+  - When: Holding logs or B boathouse on Ascent
+  - Why: They are easily cleared by utility, offer no perception or angle advantage, cannot surprise anyone, are very common, enemies see your gun and arm 0.5 to 1 second sooner, can double pick you and have peeker's advantage.
+  - VOD check: Check whether the defender stands in logs or B boathouse when enemies arrive.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zBNbIDTYnks&t=717s)
+- **C2835** [Defense setup] Tell one ally to play short and watch A main and short; put another ally on rafters with you as pure bait; stay patient, let allies fight, and kill the enemy planting the bomb before dashing away.
+  - When: Enemies on attack use a lot of flashes on Ascent A site so you cannot be aggressive in A main or on site
+  - Why: You get an easy kill on the planter and survive after enemies commit and the setup counters their flashes.
+  - VOD check: Check whether defenders stay patient or peek early.
+  - Look for on screen: Look for defenders spread as the rule says: one on short, one on rafters with the Jett and nobody peeking at the generator or crates before enemy flashes are used.
+  - Exception: Weak if enemy flashes are not the problem.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zBNbIDTYnks&t=880s)
+- **C2836** [Defense setup] Play a double tower setup: you in the rafters, an ally below, on the same horizontal line but different vertical lines, double pick in short and A main; an extreme off angle for Raze, Omen and Jett.
+  - When: Defending Ascent A with allies in solo queue
+  - Why: Enemies in solo queue usually split A main and short at different times, with no teamplay; only enemy flashes can break the setup.
+  - VOD check: Check whether two defenders cover from different heights and trade.
+  - Exception: Do not use it if the enemies are using a lot of flash abilities.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zBNbIDTYnks&t=958s)
+- **C2844** [Defense setup] Do not peek B main from market; if you hold a position with different vertical angles narrow it down so enemies cannot pick you together, or retreat with the knife out.
+  - When: Holding B main from market on Ascent defense
+  - Why: Enemies can double swing you, can pick from different heights, and can smoke or flash you out so you are useless for the site.
+  - VOD check: Check whether the defender holds B main from market.
+  - Look for on screen: Look for a defender sitting at market peeking B main and being traded or killed, versus holding narrowed or retreating with the knife out.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=172s)
+- **C2851** [Defense setup] Do not use one-way smokes in mid; the only useful mid smoke on defense is the middling; other smokes are for retakes or to distort the map.
+  - When: Defending mid on Ascent
+  - Why: The other mid smokes do not help you defend and can be used against you.
+  - VOD check: Check mid smoke placement.
+  - Look for on screen: Look at the round-start smoke placement for Omen on defence: check it is the middling mid smoke and not a one-way in mid
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=573s)
+  - ⚠ Coaches disagree: C2851 says do not use one-way smokes in mid, C2412 gives one-ways in mid link and top mid
+- **C2852** [Defense setup] Be a bit more aggressive in A main and B main with allies or alone to get info, then fall back; if no enemies hit A at the start, they probably default or push B and mid.
+  - When: Playing A main and B main defense in solo queue on Ascent
+  - Why: Solo queue strategies are shallow and communication is usually zero; playing with allies is worth more than holding one area.
+  - VOD check: Check whether the defender gets info early and rotates.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=573s)
+- **C2853** [Defense setup] Avoid the common corridor position people pre-fire; use the pillar as a jump spot to see mid pushes, penetrate enemies through the wall, then take off angle narrow chokes and reposition to play with allies; if smoked or walled, move to CT or market.
+  - When: Defender in mid on Ascent
+  - Why: The common position is pre-fired and double engaged, which opens mid for enemies; penetration makes pressure and damage.
+  - VOD check: Check where the mid defender stands and whether they commit to the corridor gunfight.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=654s)
+- **C2859** [Defense setup] Place the wall diagonally so it blocks the whole short or B main; avoid straight wall placement; ask Sage for a wall when you have no answer to the push.
+  - When: Sage placing a wall on Ascent
+  - Why: Enemies must break all four blocks to push speedway and you can stand on top; a flat wall is poor.
+  - VOD check: Check wall angle.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=1063s)
+- **C3426** [Defense setup] Play at most two players on B (one is enough if he holds a safe angle he can fall back from), set up a crossfire with a deeper off-angle, and do not stand in the very close corner area.
+  - When: Defending B site on Ascent
+  - Why: One player in a close corner dies to a five-man rush; a crossfire stops the push, and the second defender rotates from A or mid as backup.
+  - VOD check: Check how many defenders are on B and whether they are crossfired and able to fall back.
+  - Look for on screen: Look at the green crate stack on B site: count defenders there (two at most), check that they are crossfired from a deeper off-angle and not in the close corner by the archway
+  - Exception: An aggressive close surprise position can work on force rounds or in lower ranks (coach says below Diamond), but is bad in Immortal and above.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=166s)
+- **C3427** [Defense setup] Do not go for the orb or space alone; use smoke or vision-blocking ability first, and remember enemies on the box can see you even through smoke.
+  - When: Defenders considering taking the B long orb or space without cover
+  - Why: The area is exposed to many angles and enemies can shoot through smoke from the box.
+  - VOD check: Check whether a defender takes that area alone without cover.
+  - Exception: Coach says it is very risky for both sides.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=249s)
+- **C3429** [Defense setup] Close the doors to cut off mid, fall back to passive positions and hold angles with the remaining players; the doors only delay for a short time.
+  - When: Defending on Ascent after losing a player or being down in numbers
+  - Why: The doors cut one area off from attackers so you can hold with fewer players, but they can be broken.
+  - VOD check: Check whether the defense is adjusted to the player count after a man loss and whether doors are used.
+  - Look for on screen: Look for defenders closing doors like this one after losing a player, then pulling back to passive angles
+  - Exception: The doors are for stopping pushes and not meant for post-plant.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=453s)
+- **C3430** [Defense setup] Put one player in mid holding the long area, two players on A short (one watching the long corridor, one close to a box to support), and keep three in the mid area for control; if B is hit, the mid player does a fast rotation with grenades and smokes.
+  - When: Normal defense setup on Ascent
+  - Why: Three players around mid keep control and let the team rotate to either site quickly.
+  - VOD check: Check how many defenders are around mid and how fast they rotate.
+  - Look for on screen: Check the minimap for one defender in mid and others spread around mid bottom, and watch how fast the mid player rotates when B is hit
+  - Exception: Setup is the coach's early opinion in 2020; adapt to the enemy and the agents.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=575s)
+- **C3431** [Defense setup] Do not hold corners that a single Molotov or other utility can clear; use passive spots and surprise angles instead, and for the A long angle at the reactor rotate behind the reactor, which cannot be penetrated, rather than holding a corner you cannot retreat from.
+  - When: Holding mid or A on defense on Ascent
+  - Why: Common angles get cleared by one utility use and a player with no retreat is killed.
+  - VOD check: Check whether defenders sit in utility-clearable corners and whether they have an escape route.
+  - Look for on screen: Look for the defender standing behind the dark reactor structure on the A long side rather than in an open corner, with an escape route behind it.
+  - Exception: Surprise play of the risky angle is okay a few times or with a shotgun to get one kill.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=736s)
+- **C3432** [Defense setup] Do not play a smoke and run recklessly; try to play smart and unpredictable, because enemies spam through smokes and you die about nine times in ten.
+  - When: Defending the A long area in Ascent
+  - Why: Attackers fire through the smoke when you push it.
+  - VOD check: Check if the defender pushes through their own smoke into spam.
+  - Look for on screen: Look for a defender smoking A long and running into it; check whether they hold the angle off the smoke or push into spam
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=933s)
+- **D0299** [Defense setup] Use the main cage instantly and then fight heaven; a late cage on main costs the player the fight.
+  - When: Playing Cypher on Ascent defense when contact is made on main
+  - Why: A cage thrown too late on main does not slow the enemy and the player dies.
+  - VOD check: Check how fast the cage on main goes down after the first contact.
+  - Look for on screen: Check how fast Cypher throws the cage after first contact on main (ability icon used); flag a cage thrown only after the first duel is lost.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NcrC6_HyDsI&t=274s)
+- **D0700** [Defense setup] Fight for extremities: ask the Sova for a deep recon so you can take the fight; or play anti flash walking up and wide swing on eco
+  - When: Defending an extremity (like B main on Ascent) after the molly was shot
+  - Why: Contesting extremities pays off and the turret gives first contact
+  - VOD check: None observable
+  - Exception: It is a risk, as one tap kills from two players
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=340s)
+- **D1859** [Defense setup] Stay on the Lane, shock dart and jiggle the angle looking at B main, take a few shots, then fall back after, instead of surrendering Lane immediately.
+  - When: Defender scans with the dart and then immediately falls back from B Lane
+  - Why: Leaving right after the scan gives up Lane for free and is too passive.
+  - VOD check: Look for defenders who leave the angle right after the scan.
+  - Look for on screen: Look for fire or scan pulses landing on the lane and whether the defender steps back out of the angle in the first second afterward.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=412s)
+
+## Economy and weapons
+
+- **C1402** [Economy and weapons] Take mid control, and consider forcing a Sheriff or Marshall for about 800 credits to one-tap enemies in mid and get kills.
+  - When: Attacking Ascent with no dive duelist or movement agent, in a round with limited money
+  - Why: Without a movement agent you cannot close the gap to enemies.
+  - VOD check: Check what the team buys when no duelist can take space.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=839s)
+- **C1600** [Economy and weapons] If you lost round one, gamble on A short and A site with the classic and shorty again to kill enemies switching, buying a shorty and putting the rest into head hunter. If you won round one, buy an Outlaw with a light or heavy shield and spend the rest on utility.
+  - When: Round two on Ascent defense
+  - Why: Anti-switch shorty plays are repeatable against rounds where the enemy tries to switch.
+  - VOD check: Check buys after round one result.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=609s)
+- **C1610** [Economy and weapons] With a secondary Sentinel use classic, light shield and four head hunters; as the main Sentinel use light shield, two head hunters and trademark, or ghost, trademark and head hunter, or only head hunters and trademark.
+  - When: Chamber buys on Ascent attack
+  - Why: Less trademark need when another Sentinel is there.
+  - VOD check: Check the buy.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1524s)
+
+## Flashes
+
+- **W073** [Flashes] Prepare for a flash out of the smokes as the team enters.
+  - When: Double smokes obscure Heaven and Phoenix is defending
+  - Why: The smoke edge can hide a pop flash until it bursts.
+  - VOD check: Check Phoenix’s last location and who can play anti-flash.
+  - Exception: Do not assign a flash threat to an eliminated agent.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=1IjI3CLw2wE&t=169s)
+
+## Initiator
+
+- **W075** [Initiator] Choose recon that checks Logs and the route out of Market.
+  - When: Taking B against a potential Market smoke push
+  - Why: A defender can exit the smoke early and tuck into Logs.
+  - VOD check: Review the dart’s actual scan coverage and entry timing.
+  - Exception: Verify the exact dart in a current custom game.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=heWbu828AIc&t=3220s)
+- **W302** [Initiator] Hold recon for contact and prepare a moving dart that supports the A rotation toward Heaven.
+  - When: Sova expects a grouped pistol hit and has little support for an early Tiles dart
+  - Why: An early empty scan can leave no recon available during the decisive first rush.
+  - VOD check: Compare the dart’s arrival with the defenders’ first fight and time spent stationary.
+  - Exception: Use early recon when a teammate can act on it or a known contest requires it.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=qejf4t66muY&t=20s)
+
+## Lurking
+
+- **D0707** [Lurking] Ask teammates to create massive pressure (such as asking a duelist to spam from market and the rest to run mail) so you can walk through the smoke and take a timing on a flank
+  - When: Lurking on attack with a plan
+  - Why: The pressure from teammates creates the timing; lurk success comes from waiting for it
+  - VOD check: Check whether the lurker times the flank with teammates pressure
+  - Exception: It is not always effective (a Killjoy can wait at window); it is a risk you must take
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=706s)
+- **W153** [Lurking] Speed up enough to catch the A rotator before they reach Market.
+  - When: A Tiles-to-Mid lurk on a B split repeatedly trails the fight
+  - Why: A lurker arriving after the rotator kills the B group has missed the main window.
+  - VOD check: Compare the lurker’s first pressure with the defender’s arrival in Market.
+  - Exception: An unseen lurker can still contribute by holding a real escape or flank route.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=obspv94ExfU&t=1600s)
+
+## Mid
+
+- **D1435** [Mid] After closing the door, do not stand on the off angle. Either close it and jump across instantly to avoid the spam, or tuck fully into a corner so the enemy cannot spam you. Make sure the smoke is flush when you close it.
+  - When: Closing a door on Ascent mid with a smoke on the other side
+  - Why: An enemy can spam the smoke on your off angle position; a fully tucked player cannot be sprayed, though wallbangs from a good line are still possible.
+  - VOD check: Check the position of the player after he closes the door and whether he dies to spam.
+  - said by dopai, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rk_CeQ-3TJU&t=128s)
+
+## Mid control
+
+- **C3425** [Mid control] Treat mid as the key area and contest or hold it, because whoever controls mid can split the other team across both sites.
+  - When: Playing either side on Ascent
+  - Why: The coach says mid control is mandatory and will decide the map, like classic CS:GO maps.
+  - VOD check: Check who owns mid early in the round and what the team does after losing it.
+  - Exception: Coach's first impression in 2020 before ranked play.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=82s)
+- **D1858** [Mid control] Do not take the 1v1 right away; regroup and take your time, or pick a corner for the duel if your teammate is far away.
+  - When: Spike down in mid and your Omen has mid control, with one enemy left
+  - Why: The teammate with mid control makes the situation safer for you, and you are only forced to take the duel when they are far.
+  - VOD check: Check whether the player takes an unnecessary 1v1 when a teammate is near and the area is clear.
+  - Exception: If the teammate is far away, pick a corner and take the 1v1.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=372s)
+- **W390** [Mid control] Change how you challenge them with support or utility before abandoning Mid entirely.
+  - When: Defenders repeatedly commit several players to deny Mid
+  - Why: Repeated aggression can be anticipated and punished from favorable attacker positions.
+  - VOD check: Compare the next contest’s timing, guns and support against the previous failed one.
+  - Exception: Brief defensive pressure intended to draw utility does not require a chase.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=E8OAiSDTcHU&t=2767s)
+
+## Movement
+
+- **W275** [Movement] Test a secondary jump key also bound to walk while keeping a normal jump available.
+  - When: Practicing the historical silent hop onto the A bike or nearby props
+  - Why: The demonstration synchronizes walk and jump without a separate manual timing step.
+  - VOD check: Verify the landing from another player’s audio in a current custom game.
+  - Exception: Credit goes to the contributor named in the video. This is historical tech, not proof all jumps or drops are silent.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=i0Bw7UCtyck&t=15s)
+
+## Pistol round
+
+- **C3045** [Pistol round] Buy a Shorty, Classic and abilities and play close angles to surprise the enemies
+  - When: First round on Ascent in solo queue
+  - Why: Close angles with a Shorty catch enemies off guard on the pistol round
+  - VOD check: Check pistol round buys and angles held on Ascent
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=P5PBXsgdyFo&t=303s)
+
+## Planting
+
+- **W349** [Planting] Choose a plant exposed to safe post-plant fire from the ground already held.
+  - When: Attacking B with Lane and Market secured and a teammate covering Stairs
+  - Why: Players can interrupt the defuse without leaving their protected positions.
+  - VOD check: Trace lines from surviving allies to the actual defuse spot.
+  - Exception: Use a safer plant if the crossing or plant animation can be punished.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=rUzzLd3ll_A&t=332s)
+
+## Post-plant
+
+- **C0190** [Post-plant] Use a teleport to take an off angle such as behind the boxes: take cover from speedway or from the stairs, hold the angle and get one kill, then reposition and play the refrag with allies; avoid the spot the student used and if you want that spot play on timing to kill enemies going through speedway
+  - When: You are in a passive post-plant on the B side of Ascent with a teleport
+  - Why: Enemies path through and may not see you in time
+  - VOD check: Check positions in the B post-plant
+  - Look for on screen: Look at where the teleporting player holds on B site: behind the boxes with cover from speedway or the stairs, and whether they take one kill then reposition
+  - Exception: Avoid the position the student used as it is not optimal.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=1646s)
+- **C1095** [Post-plant] Send one of your teleports into A site for an easier post-plant if the round goes bad.
+  - When: Spike planted in front of the generator on Ascent A.
+  - Why: Gives a fall-back position and a post-plant angle.
+  - VOD check: Check whether the player places a teleport at site when planting generator-side.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=825s)
+- **C1183** [Post-plant] Take the off angle against the tower peek; they cannot get proper crosshair placement, and it is easier to control spray and spam enemies above you. Notice that closed doors were not destroyed, which allows you to focus on only one angle.
+  - When: Post-plant clutch on Ascent where the enemy Sage rotated from A main to short and enemy Astra is on tower.
+  - Why: Players on tower cannot place crosshair for this off angle.
+  - VOD check: Check use of off angles against tower.
+  - Look for on screen: Look for a post-plant defender taking the off angle against the tower peek instead of the standard angle, with the doors still intact so only one angle needs watching
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=435s)
+- **C2746** [Post-plant] Plant at the front of the site.
+  - When: Planting the spike on Ascent B site
+  - Why: Allies playing from B boathouse or market can shoot through the boat with wall penetration onto the bomb.
+  - VOD check: Check where on B the spike lands and whether allies can cover it.
+  - Look for on screen: Check where the planter stands: the front of B site, not boat or market, and that teammates and utility cover the spike
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=164s)
+- **C2795** [Post-plant] Position on top of the generator, look at the minimap, close the doors, and use smart pings to penetrate the CT area.
+  - When: Post-plant on Ascent A site
+  - Why: It is the best post-plant position with a perfect off angle on rafters, short and main; it builds game sense and awareness.
+  - VOD check: Check where the planter stands after planting A.
+  - Look for on screen: After the plant check Omen stands on top of the generator (the black box with orange fan) and closes doors; flag a position on the ground beside it.
+  - Exception: It is wide open, so rely on the minimap and your allies covering angles.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=646s)
+- **C3044** [Post-plant] Take the position the coach calls the best post-plant position on B site and use off angles
+  - When: After planting on B site on Ascent
+  - Why: Off angles are really good in post-plant as enemies do not expect them
+  - VOD check: Check where the post-plant player stands and whether they use off angles
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=P5PBXsgdyFo&t=251s)
+- **D0709** [Post-plant] Throw mollies into the smoke to play anti flood so the enemy cannot run out to help site players, and stay in A main to play the post plant
+  - When: Post plant after an A rush on Ascent
+  - Why: In A main on Ascent you avoid utility and can still take fights; it is not too far from the bomb
+  - VOD check: Check where the post plant player stands
+  - Look for on screen: Check the post plant player stays in A main beside the smoke with mollies into the smoke to stop a flood out.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=786s)
+- **D0710** [Post-plant] Double molly spawn to anti flood and stay in main; after hearing them come out ask for Sova dart and Omen to take kills
+  - When: Teammate cleared the site and enemies can only flood
+  - Why: Mollies stop the flood and the main position punishes players who do not clear you
+  - VOD check: None observable
+  - Look for on screen: After the ALLY PLANTING banner appears, check the player stays in B Main with molly lines on the spawn and calls for a Sova dart and Omen to kill flooding enemies
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=854s)
+- **D1436** [Post-plant] You must cover Heaven, Tree and Main, so cover two and use the Molly on one choke point so you only worry about the other. Pick up Molly Heaven then watch Tree.
+  - When: Post planting on Ascent A site with Brimstone and several choke points to watch
+  - Why: You cannot look at three places at once; the Brimstone Molly lasts a long time, so a good Molly removes a choke point.
+  - VOD check: Check how many angles the post plant player looks at and whether Molly is used on a choke point.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rk_CeQ-3TJU&t=423s)
+- **D1564** [Post-plant] Sit near the spot watching the door and wait for contact, then jump up to help; if no contact, spam hell and reposition gen. Shift walk then crouch/uncrouch so you do not make noise and drop onto grass; never insta-go hell
+  - When: Post-plant on A site on Ascent as Raze
+  - Why: Silent movement keeps the position hidden and spam avoids overpeeking
+  - VOD check: Look at post-plant positions and footstep noise
+  - Look for on screen: On post-plant at A site, check Raze stands near the door (not on open ground), is crouch-walking or shift-walking (no footstep noise) and only repositions after contact; the door being closed or open is visible in frame.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=790s)
+- **D1569** [Post-plant] Play back site or close stairs; on contact throw satchel, wait for it to pop and peek again; jump up on lane and shift walk to hold a hidden angle that the enemy cannot see, or hold the off angle at market door when it is closed to kill players coming out of spawn
+  - When: Post-plant on B site on Ascent as Raze
+  - Why: The off angles are free kills when enemies run out on timing or noise
+  - VOD check: Look at post-plant positioning on B
+  - Look for on screen: After the plant, check Raze sits back site or close stairs (callout B Site) and holds a hidden angle; flag when she stands in the open in front of the covered structure.
+  - Exception: Play the off angle only if the market door is closed and they have not broken it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=1423s)
+- **W3015** [Post-plant] Play a one-way smoke setup and play from the main side if you get there untagged, with Heaven not bad; do not fall into an awkward angle.
+  - When: You play post-plant on Ascent as Omen and the enemy falls toward A main
+  - Why: Omen is usually cozy falling into A main and the one-way smoke is hard for defenders to deal with.
+  - VOD check: Check which angle the post-plant player picks.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=870s)
+- **W897** [Post-plant] Take exit frags on enemies leaving the B site, because they have to cross a line to get out either way
+  - When: Defending Ascent B site after the enemy plants, holding B main
+  - Why: Enemies who stay near the bomb die to the explosion, so you can guarantee contact as they try to leave
+  - VOD check: Defender on Ascent B who does not take contact on enemies leaving the planted site
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=SgL0LwzxYH4&t=398s)
+
+## Practice
+
+- **W422** [Practice] Find an experienced high-level Phoenix player on this map and log attack and defense routines, or use a more familiar pick with usable examples.
+  - When: A Phoenix specialist on Ascent rarely uses abilities during the site hit
+  - Why: An unusual choice is harder to learn when the player has no repeatable way to convert its abilities into space.
+  - VOD check: Compare the first utility and path in each example to the student’s actual hits.
+  - Exception: This is a preparation problem. An unconventional pick alone is not an error.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=gDsCw9HJV9g&t=1188s)
+
+## Retake
+
+- **C1593** [Retake] Use the trademark as an aggro and scouting tool to reveal enemies and clear angles, including through enemy smokes, then move out without worrying about those angles. Reset your teleport before the retake so you have it for the site.
+  - When: Chamber on a retake with no need to flank or lurk
+  - Why: Revealed enemies let you cross faster and fight with known positions.
+  - VOD check: Check whether the trademark sits unused while the team retakes.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=7s)
+- **C1605** [Retake] Rotate to CT to spray and spam the enemies and play with teammates; if two teammates are already in CT, move closer to them. Support teammates fighting on the site quickly.
+  - When: Pulling out of market during a retake
+  - Why: Fighting alone gives free kills.
+  - VOD check: Check the rotation after leaving market.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1016s)
+- **C1607** [Retake] Save the teleport for the site fight when possible; use the trademark to scout main when you know enemies are not there, then move out with teammates and use the teleport to contest on site.
+  - When: Retaking B on Ascent
+  - Why: Teleport on site is more useful than using it to check sectors.
+  - VOD check: Check teleport use.
+  - Look for on screen: Gameplay cue is a B retake: the player walks to B site with teammates, keeps the teleport unspent until the site fight, and uses the trademark to scout B main before moving out.
+  - Exception: If you need it for checking sectors with numbers disadvantage.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1265s)
+- **D1854** [Retake] Retake from Tree instead of Heaven rather than blind shocking, because a retake from Tree is generally good.
+  - When: Retaking A without line-ups for a double shock
+  - Why: Without shock line-ups the Heaven shock is unreliable, while Tree gives a stronger retake angle.
+  - VOD check: Look for retakes through Heaven with random shocks that do no damage.
+  - Look for on screen: Look in the retake for each shock dart hitting an empty spot with no damage dealt, and whether the arrows come from a fixed lineup or are thrown at random.
+  - Exception: Needs line-ups to make the shock worthwhile.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=150s)
+- **W2254** [Retake] Skip the B main smoke and place smokes so you can walk into your own smoke and go on site safely, fight from lane or sight, or swing out with teammates from the side of the smoke
+  - When: You have two smokes on a B retake as Omen and one is a smoke on B main that does little
+  - Why: A smoke on B main only stops a player hiding there; the retake smoke creates more pressure and is hard for the enemy to deal with
+  - VOD check: Look at smoke placement on a retake and whether the Omen can enter site in it
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=75s)
+
+## Retakes
+
+- **C0104** [Retakes] Retake from more than one area: have someone destroy the doors and fight from short while the others come from the other side. Pre-aim the most common enemy positions after breaking the doors, then use the chaos to teleport away and keep your location secret
+  - When: Your team retakes a site on Ascent and most teammates come from one area such as tower
+  - Why: Retaking through one area makes the retake easy to hold; common spots are hit by crosshair placement rather than raw aim; team play is the highest priority
+  - VOD check: Look for all players retaking through the same entrance
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ibdzEGPZGi4&t=10s)
+- **C1988** [Retakes] Use the ultimate to reposition to a spot where you can snipe, ideally a deeper spot so enemies do not know where you teleported. Predict where enemies will be pushed by your teammates' ultimate, and then use paranoia to take sensor-tower control and a shallow smoke at the choke so you can play inside it
+  - When: Retaking a site with an Operator, enemies have planted and you have Raze or Killjoy ultimates to use
+  - Why: Hidden position adds pressure and lets you use the Operator to snipe from city or tower
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=745s)
+
+## Rotations
+
+- **C2765** [Rotations] Get early info on whether the attack goes A or B from the narrow mains, then position with allies or rotate right away; be lighter on rotations, as both sites are easy to retake.
+  - When: Defending Ascent or Split
+  - Why: Playing with allies on Ascent is worth more than playing alone and both mains are narrow so intel comes early.
+  - VOD check: Check whether the defender rotates late or splits away from allies.
+  - Exception: Coach says this holds for Ascent and Split specifically.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=1002s)
+  - ⚠ Coaches disagree: C2765 says both Ascent sites are easy to retake, C2110 says A is much harder to retake than B
+- **C2846** [Rotations] Teleport immediately to the stairs, delay the push through speedway, kill some enemies and never let enemies take B for nothing.
+  - When: Omen gets smoked in the market or CT and enemies push B
+  - Why: B is a bit easier to retake than A because defenders usually stack in boathouse and site, and its outer areas are cleared one by one; A is wide open from many angles.
+  - VOD check: Check whether the Omen reacts to the smoke or pushes fast.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=329s)
+- **W074** [Rotations] Exploit the newly opened Mid route before defenders reconnect.
+  - When: B Main aggression, a Mid pick and B-side recon locate multiple defenders
+  - Why: The eliminated player may have been the only link covering that lane.
+  - VOD check: Mark last sightings, utility origin and time since the pick.
+  - Exception: Check for a replacement, trip or unconfirmed player.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=hwBL9m8COsA&t=295s)
+- **W1705** [Rotations] Rotate fast: mid player rotates quickly through mid and the slow B player knifes out and runs through B main; do not clear unlikely corners on the way, because rarely is anyone there
+  - When: Defending Ascent and the attackers' utility shows the hit is all A main
+  - Why: Radiants track enemy positions and the rotation hands the lurking Omen tiles player free value if it is too slow; clearing unlikely corners costs more than it gains
+  - VOD check: Rotator takes slow clearing steps on an A hit instead of knife running
+  - Exception: When there is noise or info showing a flank is there, clear as needed.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=1521s)
+- **W298** [Rotations] Lean toward the likely group before the first duel while preserving coverage.
+  - When: A known default leaves a very passive solo player on one side and an exposed teammate on the other
+  - Why: The isolated player’s lack of pressure can suggest where the rest of the formation is concentrated.
+  - VOD check: Check prior defaults, observed utility and whether the move arrived in time.
+  - Exception: Treat this as a read that can be faked, not a certain count.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=TQ3d-Z87QTs&t=618s)
+
+## Smokes
+
+- **W848** [Smokes] Normally smoke flush against the wall so they cannot peek on either side; you can bulb it out only when a prop such as the fridge blocks one side; put your crosshair on the side they will peek from.
+  - When: Smoking an entry point where enemies can peek both ways.
+  - Why: The usual flush smoke stops peeks on both sides, and the prop allows an exception.
+  - VOD check: Look at smoke placement with respect to props.
+  - said by charlatan, dopai, woohoojin (agreement 3); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=12488s)
+- **C1153** [Smokes] Give them a smoke so they can outmaneuver enemies, possibly get a kill, and survive longer before rotating.
+  - When: On defense, teammates are stuck on A site behind the box behind the generator or under the site.
+  - Why: It lets them out of a swarm.
+  - VOD check: Check controller smoke use for stuck teammates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=472s)
+- **C1154** [Smokes] Besides the default smoke, give a smoke on the back side, and a smoke that connects with the enemy B push smoke so teammates can go in and out of the site freely.
+  - When: On defense, one or two teammates are stuck on B site (especially at stairs) and enemies swarm them.
+  - Why: They can play around the smoke and outplay enemies, because the enemy smoke usually goes to push B.
+  - VOD check: Check whether the controller helps the stuck teammate.
+  - Look for on screen: Look for Astra in astral/star-placement view during a B-site defense and whether stars or smokes land behind the stuck teammate and connect to the enemy push smoke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=513s)
+- **C2405** [Smokes] Use the regular A main one-way smoke to apply pressure when teammates take A main, forcing enemies to waste abilities, and use a second one-way to stop the push into A main when the enemy has many pop flash agents
+  - When: Omen on Ascent while teammates take A main control or enemies push A main
+  - Why: Stops or delays enemy pushes
+  - VOD check: Check smoke timing against teammate pushes on A main
+  - Look for on screen: Look for the Omen smoke circle landing on the A main lane just before or as teammates enter or enemies push, not several seconds earlier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=117s)
+- **C2406** [Smokes] Use one-way smokes that cover the bomb site, short and generator area to delay pushes through short and give teammates picks; these also work if the Omen is pushed into the Garden
+  - When: Omen on Ascent supporting teammates on A site, generator or short
+  - Why: Delays the enemy and gives free kills
+  - VOD check: Check smoke targets relative to teammate positions
+  - Look for on screen: Look for the smoke placed close to where teammates are playing on A site, generator or short, and not in empty space away from them.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=156s)
+- **C2407** [Smokes] Use fake failed one-way smokes: place the smoke slightly higher than the regular one-way so it looks like a failed smoke (enemy can still seem to see you) while it is a complete one-way for your elevated angle; for example in A main a higher smoke looks bad to enemies
+  - When: Omen on Ascent against smart enemies in higher ranks
+  - Why: Smart players think the one-way failed and walk into it
+  - VOD check: Look for smoke height relative to the player's elevated position
+  - Look for on screen: Look at whether the smoke top sits above the player's elevated head height so enemies cannot see over it.
+  - Exception: Do not put it too high so it still looks like a failure.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=237s)
+- **C2409** [Smokes] Use the smoke as cover from the flashes, then surprise the enemies; also use a high one-way smoke when enemies push from both short and A main to block that push, on defense or in post plant
+  - When: Enemy has pop flash agents such as Sky, KAY/O or Phoenix and pushes toward A main on Ascent
+  - Why: Pop flashes are thrown close to A main and the smoke blocks them
+  - VOD check: Check the smoke at the time of the enemy flash
+  - Look for on screen: Look for the smoke landing between the enemy and the teammates at the time the enemy flash goes off, cutting A main from A short.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=435s)
+- **C2410** [Smokes] Place a one-way smoke on the pole (red triangle) to get a one-way for the rafters position; use it in post plant or instead of the regular smoke when pushing A
+  - When: Omen pushing A or planting on A on Ascent
+  - Why: One-way on the rafters allows kills while enemies cannot push easily
+  - VOD check: Check the smoke at the pole and position
+  - Look for on screen: Look for the smoke placed at the arch or pole area on A before the plant or push, and where the player stands relative to it.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=477s)
+- **C2412** [Smokes] Give teammates a one-way smoke in the mid link and top mid so enemies cannot pick them from top mid or the box
+  - When: Omen on Ascent defending mid when teammates peek bottom mid or short
+  - Why: Gives a full one-way experience for allies
+  - VOD check: Check smokes in mid vs teammate peeks
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=632s)
+  - ⚠ Coaches disagree: C2851 says do not use one-way smokes in mid, C2412 gives one-ways in mid link and top mid
+- **C2413** [Smokes] Use a high one-way smoke in B main to take control and pressure enemies, one-way from the stairs and CT elevated positions that also fits pushing through the smoke; use one-ways more than regular smokes when enemies have many pop flash agents like Sky and KAY/O
+  - When: Taking B main control on Ascent
+  - Why: Pop flashes beat regular smokes
+  - VOD check: Check B main smoke choice vs enemy composition
+  - Look for on screen: Look at the B main smoke placement and height against the enemy agents' abilities such as flash or recon.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=672s)
+- **C2415** [Smokes] Use one-way smokes up and the smoke there to defend B in post plant and defense against pushes from the stairs; for a retake with taken control and two smokes, block the vision at the back of the boathouse and focus on fighting on the site, or play behind a smoke where enemies cannot see your legs because of the stairs
+  - When: Defending B on Ascent from the boathouse area or retaking B
+  - Why: Hidden positions and delayed vision give kills
+  - VOD check: Check retake smokes
+  - Look for on screen: Look for the retake smokes blocking sight to the boathouse side and whether teammates move while the smoke is still up.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=795s)
+- **C2842** [Smokes] Do not throw the top mid smoke; it has no purpose.
+  - When: Omen uses a smoke on top mid at the start of the round on attack
+  - Why: It does nothing and can be countered by teleporting to mid at round start; it wastes a smoke.
+  - VOD check: Check whether an early top-mid smoke is used.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=47s)
+- **C2843** [Smokes] Use a middling (mid link) smoke to delay the enemy push; or smoke the corridor, teleport to its outer edge as cover, and surprise enemies from top mid or elsewhere.
+  - When: Omen smoke use in mid
+  - Why: Players going in and out of a smoke edge can be seen before they see you, so smokes disorient and delay; Omen is about creativity.
+  - VOD check: Check mid smoke and teleport follow-up.
+  - Look for on screen: Look at where the Omen smokes in the mid area on Ascent: whether a smoke at the middling (mid link) delays the push, and whether he then teleports to the outer edge of the smoke rather than inside it
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=91s)
+- **W179** [Smokes] Choose a remote smoke that lets an ally move from spawn toward Stairs or isolate Lane from Stairs.
+  - When: Omen is away from B when teammates are being rushed
+  - Why: A smoke supporting the defender’s route can get another gun into the hold before you arrive.
+  - VOD check: Trace the ally’s actual intended path and the blocked sightline.
+  - Exception: Avoid sealing the very angle that teammate is actively using.
+  - said by woohoojin (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=rOknfvfSA4A&t=1544s)
+- **W739** [Smokes] Do not smoke Heaven; smoke at a place that locks down the area where defenders can isolate fights, since both of the fights taken were where he would have smoked.
+  - When: The team is contesting A main and Garden at the same time and a smoke on Heaven is considered.
+  - Why: The Heaven smoke gives defenders cover to isolate duels against your teammates from two fronts that cannot help each other.
+  - VOD check: Look at whether the smoke gives cover for the defenders to isolate duels.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=1284s)
+
+## Trading
+
+- **W125** [Trading] Consider swinging out of Heaven as the attackers turn to fight your teammates.
+  - When: A defenders are fighting on site and Tree while you are smoked off in Heaven
+  - Why: An attacker already committed to another angle has trouble covering the elevated swing too.
+  - VOD check: Verify simultaneous friendly contact and the last known attacker facing.
+  - Exception: Stay in cover if the fights are over or a dedicated player holds the exit.
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=8QF-I_muGtQ&t=10s)
+- **W289** [Trading] Consider staying near Tree to swing with him or smoke the flood instead of automatically going Heaven.
+  - When: Brimstone has moved to hold Tree during an A defense
+  - Why: A nearby player can respond to a Tree rush before Brimstone gets isolated.
+  - VOD check: Compare response time from the two positions and who covers the remaining lanes.
+  - Exception: Heaven may still be needed if nobody else can address a live threat there.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=mQ_oHbHpPwU&t=840s)
+- **W312** [Trading] Move far enough up Lane to help Stairs fight Market and catch opponents dropping toward Logs.
+  - When: Holding B after planting with allies watching CT, the flank and Market
+  - Why: A deep Lane player can be isolated from every first fight. A forward line also catches the landing before accuracy returns.
+  - VOD check: Freeze on Market contact and check whether Lane can contribute immediately.
+  - Exception: Keep the deeper position if it protects an otherwise uncovered plant or route.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=KkpUdKDU8Gw&t=416s)
+
+## Utility
+
+- **C1460** [Utility] Place a trip wire for B main and keep trip wires ready for a potential lurk or flank. Delay placing it if the enemy keeps destroying them with a recon dart, and save one for post-plant.
+  - When: Your team attacks B on Ascent as Cypher
+  - Why: Trip wires give early info about lurks and flanks.
+  - VOD check: Look for trips used or saved.
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1126s)
+- **C3435** [Utility] When you hear enemies push B, use Jett ultimate or Raze satchel and ultimate creatively to kill them; think of unique uses for each agent.
+  - When: Defending B or A on Ascent with Jett or Raze
+  - Why: These utilities punish pushes in the close sites.
+  - VOD check: Check whether the Jett or Raze player makes good use of ultimates and satchels in defense.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=1165s)
+- **W1568** [Utility] Stand a bit back from the corner, throw the flash so it bounces off the wall and pops in front of the peek, then swing out after it; throw it low or high depending on the pop you want.
+  - When: Yoru taking a peek with a bounced flash on Ascent
+  - Why: From a back position the flash pops in front of the enemy and you will not blind yourself.
+  - VOD check: Yoru throws a bounce flash from a close position and blinds himself or throws it too late.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NuJvuU385g4&t=309s)
+- **W1574** [Utility] Do not put the teleporter into their spawn via A Main on Ascent; the A default player will see it.
+  - When: Throwing a Yoru teleporter into the enemy spawn through A Main on Ascent
+  - Why: Ascent is a default-heavy map, so there is a presence on both sides most rounds and the teleporter is seen.
+  - VOD check: Teleporter thrown through A Main that is seen immediately by the A default player.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NuJvuU385g4&t=1114s)
+- **W2852** [Utility] Send the Boom Bot toward tree rather than using it randomly.
+  - When: You killed an enemy on Ascent A site and want to use a Boom Bot
+  - Why: Someone could be rotating from mid toward that area.
+  - VOD check: Check where the Boom Bot goes after a kill and whether it covers a likely rotation.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=W5d1sfPCUcY&t=575s)
+- **W2869** [Utility] Pair the tiles flash with a Sova recon into cat that reveals the enemies tucked after the flash, then spam them with an Odin.
+  - When: You throw a tiles flash with a Sova available to recon cat
+  - Why: The flash makes them tuck into cover, and the Sova scan plus Odin spam punish that side effect.
+  - VOD check: Check whether a tiles flash is paired with a scan and spam or thrown within two seconds of round start for nothing.
+  - Exception: A tiles flash only has value if they run out into tiles, which almost nobody does within the first second.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=5z_4FOrPEO4&t=306s)
+- **W305** [Utility] Coordinate an Omen teleport toward Generator as the zone clears and blind the remaining refuge for the team.
+  - When: An attacking Killjoy Lockdown leaves a playable pocket on A
+  - Why: Lockdown narrows the possible defender positions and the blind can cover the area it misses.
+  - VOD check: Verify the actual ult boundary, teleport safety and blind path before attempting it.
+  - Exception: Abort if Lockdown is broken or the landing is still held.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VRlWjYmDQ_Y&t=5s)

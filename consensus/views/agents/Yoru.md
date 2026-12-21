@@ -1,0 +1,924 @@
+# Agent: Yoru
+
+152 rules. Rules said by more coaches come first in each topic.
+
+## Adaptation
+
+- **C0713** [Adaptation] Predict the push site using the A-B rule, rule of three executes, economy patterns; expect another five-man push; follow enemy patterns of pushing
+  - When: Ranked solo queue enemies with Phoenix and Yoru ultimates after an A push
+  - Why: These rules are based on stats about how average ranked players think, not feelings
+  - VOD check: Check whether the player predicted the site from earlier rounds
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=970s)
+
+## Agent usage
+
+- **C1355** [Agent usage] Call for a full team push onto a bomb site, reveal enemies with the ultimate for teammates and then push them back or engage with utility together.
+  - When: You have Yoru ultimate on attack
+  - Why: The ultimate gives the team the information needed to take the fight.
+  - VOD check: Look for a coordinated site push when the ultimate is ready.
+  - said by charlatan, woohoojin (agreement 2); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=W-gIeZZuOu8&t=964s)
+- **C1869** [Agent usage] Buy a Shorty as a secondary whenever you have or are close to the Yoru ultimate; combine the ultimate with another ability such as getting behind an enemy and dropping the clone in front for a backstep kill, or pop flash then exit and delete; place the teleport on a safe location so you can escape after a kill; Shorty effective range is about 0 to 4 meters
+  - When: Yoru ultimate and clutch with a Shorty
+  - Why: The ultimate with a shotgun is hard to counter when you isolate one enemy
+  - VOD check: Check the secondary weapon and ultimate position
+  - Exception: Not for 2v1 where a long rotation is better
+  - said by charlatan, woohoojin (agreement 2); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=844s)
+- **C0634** [Agent usage] Be very efficient with Yoru's utility after the nerf (gate crash duration 15 seconds and a single flash); Clove remains a flex pick because of overheal, speed boost and ultimate even though post-death smoke is only 6 seconds and Meddle area is 4 meters
+  - When: Playing Yoru or Clove after the patch nerfs
+  - Why: The nerfs reduce solo carry options but Clove's value comes from the overheal, speed and ultimate rather than smokes after death
+  - VOD check: Check whether the Clove or Yoru uses the reduced utility efficiently
+  - Exception: Patch/meta dependent (2026).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TOFSAVqvQf4&t=877s)
+- **C0667** [Agent usage] Be ready for high game knowledge, situational awareness, trial and error and a steep learning curve; he is second only to Omen in versatility
+  - When: Playing Yoru in ranked
+  - Why: Yoru requires a lot of experimentation
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): S tier after the nerfs.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=3748s)
+- **C0871** [Agent usage] Yoru is highly versatile with two flashes, a fake out, two teleports and an ultimate, which gives options to switch sites and play with the enemy's mind
+  - When: Considering Yoru in ranked
+  - Why: Having several options to fake and switch helps in ranked
+  - VOD check: Check whether the Yoru player uses fakes and switches
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=2018s)
+- **C0905** [Agent usage] Always shoot the clone first; never get bamboozled by the fake clone
+  - When: Facing a Yoru clone or fake out
+  - Why: Shooting the clone prevents being fooled by a fake
+  - VOD check: Check whether the player shoots Yoru's fake or clone before committing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tHinNdWvBnA&t=989s)
+  - ⚠ Coaches disagree: C0905 says always shoot the Yoru clone first; W1618 says do not shoot the clone
+- **C0912** [Agent usage] Pair Veto with agents that have aggressive utility such as Omen, Yoru, Jet or Breach, and combine his Teleport with teammates' utility to execute together rather than walking through chokes; he can work with any composition, even as solo sentinel
+  - When: Choosing team composition around Veto
+  - Why: Aggressive utility plus his Teleports allow combined executes
+  - VOD check: Check the composition around Veto
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=196s)
+- **C0925** [Agent usage] Pick Cipher or Chamber as sentinel, Gekko (then Breach or Fade) as initiator, Omen as controller, and Jett or Yoru as duelist; avoid Vyse and Sova below Immortal 1 and avoid double controller (Viper) below Immortal 3
+  - When: Solo queue pick on Corrode, rank below Immortal 1
+  - Why: Cipher tripwires and camera suit the paper-thin walls and setups; Chamber's teleport covers a choke; Gekko is versatile and self-sustaining; Omen has the highest win rate; Yoru teleports solve the slow rotations; Vyse and Sova are hard to carry with and double controller costs win rate in lower lobbies
+  - VOD check: Check the agent picks against the map and the player's rank and whether the pick fits the team
+  - Exception: Patch/meta dependent (Corrode guide). Almost any agent can work on this map; Sova is strong at Immortal 1 and above, Vyse is strong at Immortal 1 and above, and Clove or Astra are alternatives at high rank.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=30s)
+- **C0959** [Agent usage] Main Omen to learn the game, because he is the most versatile agent and puts you in the widest variety of situations; after mastering him other agents are easy to learn (except maybe Yoru)
+  - When: Player choosing a main agent for solo improvement
+  - Why: He exposes you to many scenarios you can learn from, so you grow as a player, even if he is not always the best agent for pure rank gain
+  - VOD check: Check whether the player's agent choice exposes them to varied situations and whether they play it consistently
+  - Exception: Omen may not suit every player or be the best agent for ranking up.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lQXeS_mr2EQ&t=45s)
+- **C0991** [Agent usage] Choose agents by play style rather than role category: for a Yoru main (misdirection, repositioning, mind games) the best secondary is something like Omen rather than Cipher; Chamber and Killjoy are both sentinels but support very different play styles
+  - When: Player picking a secondary agent or choosing agents by role
+  - Why: Agents sharing patterns and instincts let you carry experience across and learn win conditions faster
+  - VOD check: Check whether the agent pool shares a common play style
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kfwmxAVeMbA&t=300s)
+- **C1080** [Agent usage] Learn at least 9 or 10 setups per map and practice them constantly; Yoru needs high game knowledge and game sense and is very forgiving
+  - When: Playing Yoru
+  - Why: He has the most creativity left
+  - VOD check: Check whether setups are used
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=2390s)
+  - ⚠ Coaches disagree: different recommended lineup counts for Yoru (9 to 10, 6 to 8, 1 to 2)
+- **C1085** [Agent usage] Think from the enemy's perspective, let them see a teleport, fake the plant or teleport, and set up a post-plant position that they do not expect. Decide fast, there must be no lag in decisions.
+  - When: Yoru in a clutch against a player who watches the teleport location.
+  - Why: Enemies who camp the teleport waste time clearing every position, and you pick angles where they cannot backstab you.
+  - VOD check: Check whether the player uses teleport and fake teleport to mislead the last enemy instead of just peeking.
+  - Exception: Needs good game knowledge of Yoru; coach says it takes about 300 hours to master.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=238s)
+- **C1087** [Agent usage] Use the first teleport for a fast rotation or to escape danger. Place the clone in advance and have a teammate bait the default position and destroy recon utility, then take the fight with a pop flash after enemies reveal the clone.
+  - When: Yoru on defense when you do not know what the enemy will execute this round.
+  - Why: Keeps your location hidden and lets you rotate quickly if the read is wrong.
+  - VOD check: Check whether the first teleport is spent as an escape or rotation tool and whether the clone is pre-placed on a bait spot.
+  - Look for on screen: On Haven defense, check the minimap early in the round to verify Yoru has a teleport positioned to rotate or escape away from A Long and a clone icon pre-placed on the default bait spot behind cover
+  - Exception: Only if enemies actually destroy the clone; the coach notes they did not and he should have popped the flash instead of self-blinding.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=360s)
+- **C1093** [Agent usage] Place an aggressive teleport in the enemy main area and combine it with flash if enemies are close, to pressure them back and maybe get free kills. Use the clone as a bait before swinging from a smoke so enemies must watch the stairs.
+  - When: Yoru on attack with the enemy holding a main area.
+  - Why: Forces enemies to react and opens space for the team.
+  - VOD check: Check whether teleport and clone are used to pressure enemies before a take.
+  - Look for on screen: Check on the minimap whether Yoru places an aggressive teleport marker toward the enemy-held main area and uses utility or clone pressure before swinging out of the choke
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=749s)
+- **C1109** [Agent usage] Pick Yoru if you are Ascendant or higher and have good game knowledge. You need around 300 hours, a few lineups per map and a lot of adaptiveness.
+  - When: Choosing Yoru to climb.
+  - Why: He relies on game knowledge and situational awareness, and a lot of win conditions.
+  - VOD check: Check the player's rank and experience with the agent.
+  - Exception: Not the best pick for beginners and low elo.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=1538s)
+- **C1231** [Agent usage] Waylay is good on maps with many medium and close-range corridors: Lotus, Haven, Fracture, Bind, Sunset, Ascent, Split. She is worse than Yoru or Jet on Breeze and Abyss and a bit worse on Icebox and Pearl.
+  - When: Choosing Waylay by map.
+  - Why: Map design suits her kit.
+  - VOD check: Check agent-map fit.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JqbHh3ymnjk&t=733s)
+- **C1293** [Agent usage] Suppress cannot cancel abilities already deployed (Cipher, Killjoy, Viper, Skye, Phoenix, Vyse ultimate) but can cancel or prevent abilities being deployed (Jet, Neon, Raze, Sova, Gecko, Chamber ultimate) and disables their utility for 7 seconds. Yoru is invincible inside his ultimate and is the best counter.
+  - When: Using suppression from Tejo drone.
+  - Why: Know what suppress can stop.
+  - VOD check: Check suppress targets.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=281s)
+- **C1342** [Agent usage] Take more risk, such as setting a Yoru teleport for an outplay, instead of playing the default way.
+  - When: Numbers disadvantage in a post-plant, for example 3 versus 5 against a Viper ultimate
+  - Why: A default post-plant when behind will not give higher chances to win the round.
+  - VOD check: Check whether a team that is behind plays default or tries something.
+  - Look for on screen: When at a numbers disadvantage on Breeze A post-plant against Viper utility, check whether Yoru uses his teleport/outplay utility from angles like A Switch instead of holding passively.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=W-gIeZZuOu8&t=390s)
+- **C1344** [Agent usage] Use the ultimate to scout for the remaining enemies, and search for the best angles and utility combos for free kills. Take your time and do not rush.
+  - When: 2 versus 2 and you have Yoru ultimate
+  - Why: You can control the fight with information and a good combo.
+  - VOD check: Look for patience and utility combos after the ultimate is used.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=W-gIeZZuOu8&t=437s)
+- **C1349** [Agent usage] Use the extra teleport charge wisely.
+  - When: Yoru getting two kills in a round
+  - Why: Two kills give an additional teleport.
+  - VOD check: Check for the teleport charge after two kills.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=W-gIeZZuOu8&t=722s)
+- **C1505** [Agent usage] Hide the flash trail as much as possible, and use a one-way or fast flash from the ground instead of bouncing it off the wall, which is easier to dodge. Combine the flash with a quick peek.
+  - When: Using the Yoru flash
+  - Why: Enemies have a lower chance to dodge a hidden or fast flash.
+  - VOD check: Look for flash trail visibility and bounce use.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=rxBHvpX0HRc&t=409s)
+- **C1507** [Agent usage] Flash the enemy, such as in lamps, close the gap with the ultimate, leave the ultimate, pull out the Shorty and kill. Wait for the team to engage together instead of wasting the ultimate potential.
+  - When: Retaking with Yoru ultimate and Shorty
+  - Why: Gather information, close the gap and combine the utility for easy fights.
+  - VOD check: Look for utility combined with the ultimate and a Shorty.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=rxBHvpX0HRc&t=490s)
+- **C1510** [Agent usage] Place your teleport for fast rotation on the opposite part of the map, especially with a numbers advantage, and reposition to cover the whole map.
+  - When: On defense you lose information about enemies, as Yoru
+  - Why: Yoru can cover everything with teleports.
+  - VOD check: Look for teleports placed on the opposite side.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=rxBHvpX0HRc&t=645s)
+- **C1515** [Agent usage] Use a passive teleport and wait for the right moment to strike with your ultimate to get a free weapon. When enemies have bad smokes and push Shorty players into close fights, you can skip the ultimate and just master the Shorty.
+  - When: Eco round with Yoru ultimate, Shorty and a shield
+  - Why: The ultimate plus Shorty gives free kills in eco rounds.
+  - VOD check: Look for the eco round buy and kill timing.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=rxBHvpX0HRc&t=1056s)
+- **C1548** [Agent usage] Up to Immortal 3 master two agents and have two fill agents, and diversify yourself so you are a useful asset in every round and scenario; do not one-trick a single agent. Simple agents like Omen, Jett, Raze, Neon or Gecko-style picks are easier to climb with than Yoru.
+  - When: Player is a one-trick wanting to rank up toward Immortal
+  - Why: You need value to your team in every scenario; simple agents have more sustainability in low Elo.
+  - VOD check: Check whether the player only plays one agent and whether the pick fits the team need.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=20s)
+- **C1555** [Agent usage] Buy classic, light shield, fakeout and a flash; avoid gunfights in main areas and execute with a teleport, flash and fakeout. Sunset gunfights are medium and close range so you do not need a Ghost or Sheriff.
+  - When: Yoru on Sunset first attack round
+  - Why: Yoru avoids the main fights and creates fights on his terms.
+  - VOD check: Check the Yoru buy and whether he avoids fights in main areas.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=440s)
+- **C1591** [Agent usage] Newcomers and players below Ascendant 1 should main movement and flash agents rated B plus or above; for duelists focus on Jett, Raze, Yoru, Neon; initiators Gecko, Breach, Fade or Sova; sentinels Cipher, Chamber, Killjoy; controllers Omen or Clove.
+  - When: Newcomers choosing a main
+  - Why: Matches the best learning agents for the Elo.
+  - VOD check: Check the agent fit.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1508s)
+- **C1715** [Agent usage] Yoru ultimate lasts 12 seconds and Phoenix ultimate lasts 10 seconds, so use your own ultimate as soon as Phoenix uses his to backstab him when he returns; when the spike is planted, use the ultimate to distract him from the defuse and kill him on return.
+  - When: One versus one against Phoenix ultimate as Yoru
+  - Why: Ultimate length gives timing advantage.
+  - VOD check: Check timing in this matchup.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0NHjEM_7Nw&t=806s)
+- **C1753** [Agent usage] Learn the teleport by feel on the go so you know how fast it travels and where it ends up; keep only about six to eight lineups per map for specific uses like rotating into enemy spawn on eco or half-buy rounds
+  - When: Player uses Yoru teleport and wonders whether to memorize lineups for it
+  - Why: Utility feel adapts to any situation, while strict lineups need an exact position you may not be able to reach in the moment
+  - VOD check: Check whether the player drops teleports from rigid spots or adapts the throw to where he actually is, and whether teleports land somewhere useful
+  - Exception: Lineups are useful for defender-side rotations and teleporting into enemy spawn on eco or half-buy rounds
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=0s)
+  - ⚠ Coaches disagree: different recommended lineup counts for Yoru (9 to 10, 6 to 8, 1 to 2)
+- **C1755** [Agent usage] Use map-based picks: Omen first on Bind and Split, Omen and Phoenix on Lotus, Phoenix first on Ascent with Omen second, Yoru first on Haven, Yoru only on Breeze with Viper as the fill; on Sunset treat Omen and Phoenix equally and avoid Yoru
+  - When: Choosing between Omen, Yoru and Phoenix per map in solo queue
+  - Why: Omen has many executes and strategies on Bind and Split; Phoenix is a better duelist than Yoru on Lotus and Ascent; Yoru is underwhelming on Sunset; Breeze needs Viper
+  - VOD check: Check agent choice against the map being played
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=290s)
+- **C1760** [Agent usage] Throw the teleport so it lands somewhere safe in the lamps area where enemies on the site do not see it, then flash the lamps area and the angle beyond before taking the fight; place it in the corner of a box for safety and avoid placing it behind yourself
+  - When: Yoru in lamps on Bind attack side with a teleport
+  - Why: A teleport that lands in view of the site gets killed and a flash that only hits one angle leaves other enemies free to shoot
+  - VOD check: Check where the teleport lands and whether it is visible to enemies; check that flashes cover both the lamps and the connected angle
+  - Look for on screen: Look at the Yoru ability that was just thrown in A Short: whether it lands in the corner of a box and out of sight of the enemies, and whether flashes follow before the player moves in
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=803s)
+- **C1768** [Agent usage] Immediately plan the next safe teleport spot: towards teammates, towards the lamps, or an aggressive flash plus fake teleport; do not stay in the open for more seconds
+  - When: Yoru is in an open position after an execute
+  - Why: Standing there with no escape means a quick death to sniper or other angles
+  - VOD check: Check how long the player stays in an exposed spot before using the teleport
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1300s)
+- **C1780** [Agent usage] Use either a safe teleport placed in lamps so you can get out, or an aggressive teleport into the short B area; add a fake teleport to distract enemies then swing with a pop flash; avoid teleports that are neither safe nor aggressive
+  - When: Using Yoru teleport in a clutch or last-player situation
+  - Why: A teleport that is neither safe nor a rotation tool does nothing, while an aggressive fake teleport can pull enemy attention
+  - VOD check: Check what the teleport achieves each time it is deployed
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=2109s)
+- **C1875** [Agent usage] Use the Yoru ultimate to delete that enemy and give your team a free site
+  - When: Only one enemy guards a bomb site
+  - Why: The ultimate is good against Sentinels and lone anchors
+  - VOD check: Check ultimate use on lone defenders
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1255s)
+- **C1883** [Agent usage] Position the teleport behind a box with a lineup and use it as a fake teleport to distract enemies when a teammate (for example Viper) goes alone; use a flash on the opposite side to fake your location when an Operator Raze is in the back site; use an improvised teleport to isolate and kill an Operator before the Jett connects
+  - When: Using Yoru teleport as a fake at round start
+  - Why: Fakes take attention off teammates and flashes from the opposite side fake your position
+  - VOD check: Check whether fakes are used to cover teammates
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1771s)
+- **C1933** [Agent usage] Astra needs a team built around her and is a monster in Immortal 3 and Radiant; KAY/O flashes are weaker than Skye, Breach or Yoru and his ultimate is easy to waste in solo queue
+  - When: Astra and KAY/O in solo queue
+  - Why: Astra has low solo carry potential and KAY/O relies on team
+  - VOD check: Check agent value versus teamplay
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=1041s)
+- **C2508** [Agent usage] Group agents by similar gameplay: recon (Sova, Fade), immobile map control (Brimstone, Sage, Viper, Killjoy, Cipher, Astra), pop flash (Reyna, Yoru, KAY/O, Phoenix) and high mobility (Omen, Chamber, Jett, Raze, Neon)
+  - When: Grouping agents by playstyle (not by role) when picking a main
+  - Why: For example Chamber plays more like Jett than Sage
+  - VOD check: Not visible
+  - Exception: Tier placements are Patch/meta dependent (video date, Act 3 era).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=350s)
+- **C2511** [Agent usage] They are worth maining around Platinum or Diamond but need good smokes and sentinel teammates because they rely on positioning, mechanics and space control
+  - When: Pop flash agents (Reyna, Yoru, KAY/O, Phoenix)
+  - Why: They offer fewer scenarios and adapt less
+  - VOD check: Check team composition fit
+  - Exception: Tier placement is Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=470s)
+- **C2903** [Agent usage] Hold off on flash-type initiators (Breach, Phoenix, Reyna, Skye, Yoru) until roughly Diamond skill, and learn them after a mobile agent.
+  - When: Choosing a main agent below Diamond
+  - Why: Coach says they are better for improvement than immobile agents but still depend on allies entering and are less useful for growth than high-mobility agents.
+  - VOD check: Check whether a flash agent player is using flashes to enter first or only supporting from behind.
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=241s)
+- **D0134** [Agent usage] Use Yoru to get info with the TP, since he is useful not only for fast rotation but also for the slow rounds.
+  - When: Playing Yoru in slow rounds
+  - Why: The TP info and jump spots stay valuable in slow rounds.
+  - VOD check: Check whether the Yoru uses the TP to get info.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=3203s)
+- **D0646** [Agent usage] Break the trap first then TP back, or throw the TP past the trap so you pass it and get past the angle of the enemy holding you
+  - When: Yoru fast flank to heaven or B on Abyss when a trap is placed in the path
+  - Why: Gets you past the angle of the enemy under the window and lets you kill the planter who does not expect it
+  - VOD check: Check how Yoru handles trips in a flank
+  - Look for on screen: Look for Yoru throwing the blue teleport orb past a tripwire on the flank route (heaven or B) on Abyss, or shooting the trap first before teleporting.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=361s)
+- **D0648** [Agent usage] Instead of mid flanks, play extremities and throw the TP off rip, then drop silently and later jump to see nothing before a fast rotate; hold crouch while in the air and uncrouch at the edge so you do not make noise
+  - When: Playing Yoru and wanting a fast rotate on Abyss
+  - Why: A silent drop and fast TP rotate catches teammates' push
+  - VOD check: Check whether the player's drop makes noise
+  - Exception: It is hard to hit and needs practice
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=446s)
+- **D0649** [Agent usage] Do not blind your teammates with deep flashes; throw the high flash behind your teammates and jump around the corner while pulling out your gun so you do not get instantly killed
+  - When: Playing Yoru (flash character) near teammates
+  - Why: Flashes that blind teammates or leave you stationary lose the fight
+  - VOD check: Check where the flash lands relative to teammates and whether the player jumps while pulling out the gun
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=520s)
+- **D0713** [Agent usage] Use the time while the TP travels to throw the clone and flash, or hold an angle, and time your entry from the mini map info once the TP is far enough
+  - When: Yoru entering a site on attack
+  - Why: Yoru's TP travels so you get to stack three abilities with your execute while other agents must prioritize spacing and pull the gun
+  - VOD check: Check whether the Yoru uses the TP travel downtime to throw util or hold space
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=35s)
+- **D0724** [Agent usage] Use the Yoru clone as a bodyguard: block one side with the clone while fighting the other, then flick back
+  - When: Fighting two sides and need to block one
+  - Why: The clone buys time to kill both
+  - VOD check: Check how the clone blocks bullets
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=644s)
+- **D0725** [Agent usage] Hold W so the clone keeps speed, strafe left and right so it stays in front of you to block bullets, then pull out your gun and jump out for the kill; cancel the ult at the right distance
+  - When: Yoru using the clone with ult to isolate a solo duelist
+  - Why: If you cancel too far you cannot close the distance, if too close they run past the clone
+  - VOD check: Check the distance at which the ult is cancelled
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=650s)
+- **D0726** [Agent usage] Ult off rip to see enemies, isolate a duel you can win, kill and TP back to spawn
+  - When: Yoru has a Bucky and ult and early in defense
+  - Why: Early ult gives playmaking, fights isolation
+  - VOD check: Check how early the ult is used
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=690s)
+- **D0728** [Agent usage] Take the TP out of heaven combined with a flash, and keep track of where the TP is traveling the entire time
+  - When: Retaking a site on Split as Yoru, groups are too far away
+  - Why: Tracking the TP lets you pilot it freely and get kills
+  - VOD check: Check whether the player tracks the TP
+  - Look for on screen: Check whether the retaking Yoru sends his TP orb out of Split A Tower down toward site and tracks its travel path before taking it.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=764s)
+- **W1190** [Agent usage] Take advantage of the enemy not being used to Yoru: use teleports to cross the awkward line that players normally need to fight across and isolate fights, because the enemy cannot predict it if they do not play against Yoru often
+  - When: You play Yoru and the enemy team rarely faces your agent
+  - Why: Yoru is an uncommon pick so enemies are unlikely to expect his plays, and it is a strong pick at the same time
+  - VOD check: Yoru teleports across a long fight line and isolates an enemy that had no idea he was in that spot
+  - Exception: If the agent were more common the play might become predictable.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dYH78vIYFA4&t=840s)
+- **W1193** [Agent usage] Fake a teleport onto your clone to make the enemy believe they hear a real TP and shoot the clone, which can fool solo queue players who are not sure of the visual difference
+  - When: You play Yoru in solo queue and want to bait enemies
+  - Why: Enemies who know the tech tempt to shoot the clone, and most solo queue players are not fully certain whether a real TP and a fake leave different visual effects
+  - VOD check: The player teleports or fakes a teleport next to their clone, and the enemy shoots the clone instead of the player
+  - Exception: It is a solo queue gimmick; in organized play enemies may be more certain.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dYH78vIYFA4&t=1282s)
+- **W1569** [Agent usage] Place the teleporter behind you as a back-up escape when taking a one-and-done fight, and pair the position with the teleporter, not with the flash.
+  - When: Yoru taking a single aggressive fight
+  - Why: The teleport gives you a way out after the first pick.
+  - VOD check: Yoru with a teleporter set close behind a one-shot aggressive position.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NuJvuU385g4&t=357s)
+- **W1572** [Agent usage] Buy an Operator when you can instead of saving or underbuying.
+  - When: Playing Yoru in solo queue and wanting to reach a high rank
+  - Why: Yoru can pick on both sides, so not buying the Operator wastes the agent's strength.
+  - VOD check: Yoru player not buying up while having enough credits.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NuJvuU385g4&t=651s)
+- **W1681** [Agent usage] Use clone out of smoke, flash and shotgun, lurk or entry as the team needs, move from mid to side lane when the enemy is not contesting mid, and use the teleport to rejoin the team
+  - When: Playing Yoru on attack
+  - Why: Yoru is effective as both lurker and entry, and the teleport lets him change role quickly with the team's needs
+  - VOD check: Yoru stays in mid when no one is contesting and does not rejoin the team
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=V7fmI8SBaRY&t=822s)
+- **W1683** [Agent usage] Bounce a flash off a corner to give your teammate a line on an attacker, then leave quickly and use the teleport to rotate; adjust the plan immediately on the minimap if the hit changes site
+  - When: Yoru on defense who needs to help a teammate and then rotate quickly
+  - Why: A flash gives your teammate a free line and likely a kill, and rotating fast with the teleport lets you be where the hit is
+  - VOD check: Yoru flashes for a teammate, then leaves and ends up on the correct site with the teleport anchor
+  - Exception: He mentions the plan changes if the hit is on the other site.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=V7fmI8SBaRY&t=1266s)
+- **W2572** [Agent usage] Hug the wall, tuck behind cover, and wait a bit before teleporting so the enemies pick up their main first, then place the TP and call teammates in to execute; do not fight the main push.
+  - When: Using a Yoru teleport to take a forward position (Tower) while teammates play for the main push
+  - Why: Waiting lets enemies commit to another area so you land behind them, and you get to call the team back for a coordinated hit.
+  - VOD check: Look at Yoru TP timing: immediate teleports into a ready defender versus waiting for the enemy to leave.
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZ1TeW9mDqw&t=237s)
+- **W2710** [Agent usage] Peek or make contact first and then take the teleport, rather than popping the teleport and swinging; make contact with a jiggle then teleport to the other side
+  - When: Yoru using teleport on attack when the enemy already knows your location
+  - Why: Popping the teleport and then swinging is insecure and relies on enemies being bad if they hear it; teleporting after contact forces them to turn around and abandon their game
+  - VOD check: Yoru throws the teleport then swings out the same angle and dies, or teleports without ever making contact first
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=XQj3LtKpNfs&t=2353s)
+- **W2712** [Agent usage] Make more calculated decisions about when to go, and when it is time to go, run more teleport and flash plays; do not overthink it, just do your role
+  - When: Yoru on attack deciding whether to take a fight or be passive
+  - Why: A duelist who runs it down at the right moments is doing the job of taking space, and overthinking it makes you hesitate
+  - VOD check: Yoru rarely uses teleport and flash plays on attack and spends rounds sitting in corners
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=XQj3LtKpNfs&t=2473s)
+- **W2773** [Agent usage] Equip your flash in your hand before you see the enemy; then the enemy team does not see the indicator that tells them you can see them
+  - When: Yoru in his ultimate (Dimensional Drift) near enemies that have not seen him
+  - Why: The seen indicator on the enemy screen does not show when you already have the flash out before you see them, so you can run anywhere without them knowing you see them
+  - VOD check: Yoru pulls out the flash only after spotting an enemy and the enemy gets the indicator, or runs around in the ultimate with a different item out
+  - said by woohoojin (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=LmZ_uuhWd-A&t=30s)
+- **W2883** [Agent usage] Call Breach over before the round, tell him you will use the ultimate and run at them, and have Breach stun or flash to go with it.
+  - When: You play Yoru, your ultimate is up and your team has a Breach
+  - Why: A Yoru ultimate with a Breach is a luxury pairing you should be excited about, and skipping it throws away a rare setup.
+  - VOD check: Check whether Yoru communicates the ultimate plan to Breach in the pre-round and uses the ultimate with him.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FDLudhAQ8Fw&t=45s)
+- **W759** [Agent usage] Throw it into the enemy spawn or another useful spot as insurance, since it will go away anyway.
+  - When: Playing Yoru with an extra teleporter that is yellow (a free ability that will expire).
+  - Why: It is a free ability and you do not need to get a kill from it for it to be valuable.
+  - VOD check: Look for unused Yoru teleporters that expire.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=410s)
+- **W761** [Agent usage] Plan the transitions in advance: lurk to team to lurk, or team to lurk to team; throw your teleporter before taking the flank or lurk role so you can switch roles again, and keep the last teleporter ready to return to the team.
+  - When: Playing Yoru with the teleporters over a round.
+  - Why: Yoru swaps between entry with the team and lurk or flank cover, covering two options at once; players such as Tens on Pearl push B with the team, leave the second teleporter back, take mid, and rejoin.
+  - VOD check: Look at where the player places the teleporter before they split, and whether they can rejoin quickly.
+  - Exception: It could be as simple as a teleporter that lands on default so you can get back to the team.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=597s)
+- **W764** [Agent usage] Throw the teleporter toward the bomb or the plant spot before you jump out of garage, so that if you get the bomb you can plant fast.
+  - When: Yoru on attack on Haven who does not have the bomb.
+  - Why: Planning for the future lets a plant be fast and safer.
+  - VOD check: Look at whether the player sets the teleporter toward the plant.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=783s)
+- **W771** [Agent usage] Buy an Operator on defense, and with a duo teammate, such as Breach, post a teammate at a corner to lock down A while you lock down C with the Operator; do the same on C long and mid with window and grass.
+  - When: Playing Yoru on Haven defense and deciding what to buy.
+  - Why: Yoru Operator is dominating the meta on defense because every other agent is getting worse after the Chamber nerfs, so Yoru is relatively stronger.
+  - VOD check: Look at the defense buy and the positions of the Yoru and the duo.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1430s)
+
+## Attack
+
+- **C1094** [Attack] Send the teleport with a lineup to the back of site, tuck into the box, aim your flash at the corner above A main wall using the crosshair, and when teammates go in jump and throw the flash. Then teleport in with the team or use the teleport as a bait if enemies may have seen it.
+  - When: Executing A site on Ascent with Yoru.
+  - Why: The flash blinds enemies on almost every position on site.
+  - VOD check: Check whether Yoru flash lineup is used with a teammate execute.
+  - Look for on screen: Look for Yoru standing tucked beside a wall or box on A with the flash aimed up at the corner above the A main wall, throwing it as teammates enter, then teleporting in with them or sending the teleport as bait
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=783s)
+- **C1107** [Attack] Look for kills in the mid area using close-range weapons such as shorty, bucky or stinger, especially with movement agents like Yoru. Make sure the controller gives at least one smoke for vents or mail.
+  - When: Eco or half-buy rounds on attacker side of Split.
+  - Why: Close-range weapons are easy to abuse in mid.
+  - VOD check: Check whether the player takes mid on eco with close-range weapons and a smoke.
+  - Look for on screen: On Split attack eco rounds look for a controller smoke dome in the Mid Bottom area and the player peeking close range with a Stinger or shotgun.
+  - Exception: Assuming there is a controller on the team.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=1374s)
+- **W1066** [Attack] Fake B with a teleporter, make plenty of B noise with a nade, and once the defenders rotate off, hit A. Call the fake first thing when attacking Bind.
+  - When: Attacking Bind against a team with fast-rotating agents such as Gekko, Skye, and Yoru
+  - Why: Bind teleporters make fakes cheap, and fast-rotating defenders rotate off and give you free sites; pros get free sites in the same way.
+  - VOD check: Attack always hitting the same site (for example B) every round with no fake or noise to pull rotations.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=14pAaugt3So&t=760s)
+- **W1188** [Attack] Do a micro-optimized entry: teleport into the corner (crouched) before your flash pops, throw the flash so it blinds the player in cubby, teleport into the default spot where you cannot be cleared until you peek, and use the clone to cover close Hookah
+  - When: You play Yoru entering the B site on Bind
+  - Why: Enemies look toward the teleport sound while the flash lands and you cannot be cleared at the TP spot; the entry blinds the key defender and isolates fights
+  - VOD check: Yoru throws a bounce flash off a wall and teleports in before it pops, with the clone covering a close angle, instead of just winging the entry
+  - Exception: The flash line is not a fixed lineup; he is aiming roughly into the area, so it can change.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dYH78vIYFA4&t=751s)
+- **W1201** [Attack] Start Brimstone on the A side so he can set up the cat and pillar smokes and have them land the moment Lockdown expires, with Yoru in position at the main as it ends, and send the Yoru teleport earlier so the room is not spotted
+  - When: You execute onto A with Killjoy Lockdown, Brimstone smokes and Yoru's teleport in an eco or coordinated hit
+  - Why: The smokes need to come out right as the Lockdown ends so defenders cannot push you, and Brimstone in mid loses the timing; late or exposed teleport gives away info
+  - VOD check: The Brimstone starts in mid instead of near the A site setup, the smoke lands after Lockdown has ended, and the Yoru teleport is spotted early
+  - Exception: He says the plan itself was good; the problem was execution.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=403s)
+- **W2450** [Attack] Pick a spot where neither of the two defenders can swing you and you are not exposed to A link, and then sit there and plan how to continue the attack
+  - When: You enter on attack (for example with Yoru dash or teleport) and need a safe place
+  - Why: You are safe from two sides and it is very uncomfortable for them; you can take your time
+  - VOD check: Check the entry position and how many angles can hit the player
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=1ZU2rv9NZxE&t=944s)
+
+## Attack execution
+
+- **B0400** [Attack execution] Fake with bodies: make footsteps and throw utility at A, then TP across mid and take a peek, then TP to B; after a Sova dart and insta rotate, swing with two people at the real site with confidence.
+  - When: Faking a site as Veto with a Yoru and Sova.
+  - Why: Fakes with bodies that actually fight are the most powerful in ranked; people see two people insta swing and rotate.
+  - VOD check: Check whether fakes are only utility or include actual bodies.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=i4OskUOAS7w&t=185s)
+- **C0800** [Attack execution] Stay close enough to the site that your Omen Paranoia can flash for the Yoru, drop the Paranoia, clear left and right angles, and pinch with Yoru's ultimate; play with the group rather than far behind
+  - When: Playing a 4v3 post-plant style fight with Omen Paranoia and Yoru ultimate
+  - Why: Paranoia timing sets up the Yoru ultimate for a pinch and it decides the round
+  - VOD check: Check whether the Omen position is close enough to flash for the Yoru
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=1472s)
+- **C1562** [Attack execution] Wait a few seconds for teammates to be ready before executing; best execute is to send the teleport in front, then flash and teleport, bounce the flash so it flashes the back site and corner enemies, clear the angle, then extend with a pop flash. Pick up the ultimate orb.
+  - When: Executing B site on Sunset as Yoru
+  - Why: Even enemies who turn away still get flashed by the bounce.
+  - VOD check: Check the flash bounce and teammates' timing.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=937s)
+- **C1718** [Attack execution] When faking do not overextend and lose numbers for no reason; it is a fake, not an execute. With Yoru it is good to be the one faking since you have utility to fake and can reposition with the teleport. If you cannot trust teammates, kill overextending enemies yourself.
+  - When: Team calls a fake on a site
+  - Why: Fake with utility, not bodies.
+  - VOD check: Check overextension in fakes.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0NHjEM_7Nw&t=888s)
+- **C1763** [Attack execution] Use utility such as a sky flash or Yoru flash first to push enemies back, jump-spot the angle before peeking, then take the fight based on what you saw; never peek the angle in a clean gunfight
+  - When: Pushing B long on Bind attack
+  - Why: Peeking blind into long gives enemies the crosshair advantage
+  - VOD check: Check whether the player peeks B long with no flash or jump spot
+  - Look for on screen: Look for a flash (sky flash or Yoru flash) thrown first and a jump spot before peeking, with the player not peeking the angle clean.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1015s)
+- **C1770** [Attack execution] Place the teleport inside the site rather than behind it: flash first, then teleport after the flash pops to clear the angle and make a sandwich; first clear the site so your team can live; fight the map in segments (main area, then area for teammates, then site, then elbow, then CT)
+  - When: Pushing B on Bind and deciding where to place the Yoru teleport
+  - Why: The first job is to clear the site and let the team take space; you do not know how many enemies are on site
+  - VOD check: Check whether the teleport is dropped behind the team or into the site and that flashes lead it
+  - Look for on screen: Check the Yoru flash is thrown first and the teleport lands inside the site after the flash pops, not behind the team.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1426s)
+- **C1881** [Attack execution] Buy Ghost, flash and fake out, or fake out and two teleports; push B for three rounds in a row to create an unpredictable pattern, then fake in the fourth round
+  - When: Attacking Breeze round one with Yoru and when the enemy has no Sentinel or Viper
+  - Why: Repeating one site three times builds mental pressure on one site and the fake works in the fourth round
+  - VOD check: Check pattern of site pushes
+  - Exception: Only when map design and compositions allow
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1652s)
+- **D0161** [Attack execution] Rarely take the TP on the site hit; use fake TPs and scale out with the team and initiator utility, and play together with your teammates in the post plant.
+  - When: Hitting sites as Yoru on attack
+  - Why: Fake TPs and teamwork work better than a TP into the site.
+  - VOD check: Check whether the player takes the TP into the site every round.
+  - said by dopai (agreement 1); coached rank: Radiant (ladder rank 7); [source](https://www.youtube.com/watch?v=XNQpuOoDRwc&t=1665s)
+- **D0207** [Attack execution] Play a slower round and walk up A with a duo instead of opening with heavy pressure.
+  - When: First round of a game on Sunset against a team with a Yoru.
+  - Why: You use up the Yoru teleport and early rounds tend to cause enemies to over rotate.
+  - VOD check: Look at the first-round pace and whether the team forces the enemy to burn teleports before committing.
+  - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=169s)
+- **D0264** [Attack execution] Use a Sova dart and a Yoru flash each round on A, then hit A or teleport back and go B.
+  - When: Running a default on Abyss attack.
+  - Why: Dopai thinks this is probably the best default you can do on the map.
+  - VOD check: Look at the default utility and where the team ends.
+  - Exception: From another team.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=2481s)
+- **D0650** [Attack execution] Put the TP on the edge toward B while taking A main, use the Yoru flash with Skye dart, farm ult orbs and then TP back to your teammates or into the site
+  - When: Yoru on Sunset taking A main control
+  - Why: Lets you gain control and info, orb farm and reposition
+  - VOD check: Check whether the Yoru is placing TPs for escape and info
+  - Look for on screen: Look for Yoru on Sunset A main throwing the teleport toward the B-side edge and flashing, then using the teleport back to teammates or the site.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=545s)
+- **D0731** [Attack execution] Take the TP to draw attention while your teammate scales, jump so you stay alive, even without a flash; the teammate then gets the kill
+  - When: Yoru and a teammate scaling for a pinch on a split A hit
+  - Why: Selfless play makes space even at the risk of dying
+  - VOD check: Check whether the Yoru TPs to create a pinch
+  - Look for on screen: Check the minimap during the Split A hit to verify Yoru's TP pulls defender attention on one side while the teammate scales in from the opposite angle.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=958s)
+- **D0959** [Attack execution] Be quicker on the site take and do not tunnel vision on the Yoru, because the elbow guy kills you
+  - When: When playing as a duelist in the entry squad
+  - Why: The whole entry squad has to be quick since rotators arrive soon after an early kill
+  - VOD check: Check the speed of entry and awareness of other angles
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=120s)
+
+## Communication
+
+- **C2146** [Communication] Enable the tactical callouts setting in the chat (auto-captions call it tactical quality) so you can tell a real Yoru clone from a fake one. A real clone does not trigger a chat callout, but a fake clone triggers a callout such as Jett spotted an enemy
+  - When: Setting up your communication settings to spot enemy clones (Yoru)
+  - Why: The chat tells you which one is the clone
+  - VOD check: Player cannot tell which enemy is the real one
+  - Look for on screen: Check the bottom-left chat box when a teammate spots a Yoru clone for an automated tactical callout message ("<Agent> spotted an ENEMY in <area>") to distinguish the fake clone from the real Yoru.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LxHsVBKTNlM&t=490s)
+
+## Crosshair placement
+
+- **C0814** [Crosshair placement] Review recorded deathmatches and screenshot every fight with bad crosshair placement on a common or off angle; then make a custom server on the same map with Yoru, use his clone to mimic enemy position and movement, and repeat each peek at least five times to memorize correct placement; do 15 minutes daily
+  - When: Fixing recurring crosshair placement mistakes
+  - Why: Picture memory with mindful repetition fixes crosshair placement better than relying on feeling or mindlessly playing hundreds of deathmatches
+  - VOD check: Check whether the player has specific recurring angles where the crosshair is too low or too high
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zVoAmdKQayM&t=891s)
+- **W2027** [Crosshair placement] Keep your crosshair on the likely peek spot and do not look at the mini map while first in line; ask a teammate for information (are we pushing B, do we have a Yoru) or back up behind the Arena.
+  - When: You are first in line when pushing, with enemies likely to peek the tube tightly
+  - Why: If an enemy peeks tight they only see you, and looking at the mini map takes your crosshair away from the spot.
+  - VOD check: Look at where the first player's crosshair is and whether they are looking at the mini map while peeking.
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=SMcs4j7gaEQ&t=205s)
+
+## Defense
+
+- **C1089** [Defense] Start close to A main, make first contact, then reposition behind screens or around elbow. Use the clone and flash to make enemies think you are peeking from elbow, then pick fights while they are blind. When enemies are close, send the second flash toward the teleport and activate the fake teleport before the flash pops. Keep a second teleport charge to escape.
+  - When: Defending A site on Split as Yoru.
+  - Why: Gives you safe fights and plays from rafters or screens, and the second teleport lets you avoid unwanted fights.
+  - VOD check: Check whether the player keeps a teleport charge back when playing this setup.
+  - Look for on screen: Check the defender's start position around A Back/A main and whether they hold a teleport charge back after first contact.
+  - Exception: If the enemy pushes mid instead of A, adapt.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=488s)
+- **C1152** [Defense] Camp behind a box that is no longer cleared, smoke enemies pushing A, wait for the switch hitter, peek him and kill him, teleport away, and play a retake. With Cipher use trips and a cage and play from short smoke. Works with Omen, Yoru, Jet or Viper dash.
+  - When: A passive setup with teleport or movement agents, when you cannot fight for market control.
+  - Why: Players do not expect anyone to play there and it gives a free kill, then you retake with teammates.
+  - VOD check: Check whether the player uses passive setups when team will not fight for control.
+  - Look for on screen: On a passive setup, check whether the player sits near A Rafters behind a box in a safe off-angle with a teleport or smoke for escape, instead of fighting for market control
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=393s)
+- **C1208** [Defense] Look at the wall corner because Yoru's common B execute combines teleport in this corner with a flash for the back site. Think two steps ahead and predict plays from both enemies and teammates, while keeping an eye on the mini-map and teammate positions.
+  - When: Defending B site on Bind against a Yoru.
+  - Why: Predicts the Yoru execute.
+  - VOD check: Check whether the player anticipates Yoru plays.
+  - Look for on screen: Check the defender watching the wall corner on the left side of B and look for Yoru teleport marker or flash used from that corner; the check is the defender's crosshair and minimap attention on that corner.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=210s)
+- **C1706** [Defense] Put the clone in front of yourself behind a box, send the teleport toward A before the round for fast rotation, and when enemies push back site use the clone with one flash to make enemies think you are pushing and destroy the clone; once flashed by it, peek behind or on top of the back site boxes to take an easy kill and reposition with the teleport.
+  - When: Yoru defensive setup on B site on Breeze
+  - Why: The clone and flash fake a push.
+  - VOD check: Check clone and flash setup on B.
+  - Look for on screen: Look for the clone placed behind a box in front of the Yoru and the teleport sent toward A, then the flash with the clone as the enemy pushes back site.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0NHjEM_7Nw&t=212s)
+- **D0130** [Defense] Play market to break the Fade utility, use the TP to get info with the jump spot and rotate with the TP based on pressure, and stay aware of the lurker.
+  - When: Playing Yoru on defense on Sunset
+  - Why: The player read the enemy habit of always using Fade utility when going mid, and used it.
+  - VOD check: Check whether the Yoru uses the TP for info and rotation and checks the lurker.
+  - Look for on screen: Check Yoru starts in market (not mid or A), uses the TP or jump spot for info in the first seconds, TPs to the site under pressure, and checks for an A lurker. Look for a mid walkout after enemy Fade utility goes off.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=2069s)
+- **D0135** [Defense] Use a Skye flash on B long or insta shower to mask the Chamber OP, use Yoru in place of the Chamber on some rounds so it seems like the OP is there, and use the OP on the opposite sites. Use the Yoru TP and jump in mid round for info, and contest the A short lurk with Yoru at the start, then take the hookah TP to pressure splitting attackers. Hold hookah better once the enemy pops it. Do not play for a full retake on either site.
+  - When: Defending Bind with a team that wants to mask the Chamber OP
+  - Why: Masking the OP prevents the attackers from reading where the OP is.
+  - VOD check: Check whether the defense hides the OP position and adapts to the hookah pop.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=3317s)
+
+## Defense setup
+
+- **B0388** [Defense setup] Start more aggressively, for example knife in hand run, so you can TP out; make them respect your presence.
+  - When: Playing with an escape tool (Yoru TP) against lazy enemies.
+  - Why: If you start there once, you get a free pick; they must think about what you will do each round.
+  - VOD check: Check whether the player has a safe escape when starting aggressively.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=YHe6LC-mQi0&t=444s)
+- **B0421** [Defense setup] Do not start in the same position each time; plan with your Waylay, for example when they do a ramp use the Yoru TPs, if he does this go through the Viper wall.
+  - When: Starting in the same position every round, including on pistol round.
+  - Why: It is a bad habit and makes you predictable.
+  - VOD check: Check the player's start position across rounds.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro; [source](https://www.youtube.com/watch?v=UvY6LeJYz18&t=297s)
+- **C0706** [Defense setup] Be ready for two Yoru plays: teleport toward elbow, flash the elbow and teleport in; and teleport toward the back site; start closer to the choke point on A and hold angles that can kill the teleport
+  - When: Playing against Yoru's default executes on Split defense
+  - Why: Both plays are common
+  - VOD check: Check Yoru counter positioning
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=465s)
+- **C0710** [Defense setup] Start going for dead zone peeks in A main and B main areas to apply pressure; passive play gives up the site for free
+  - When: Full buy fourth round with enemy ultimates (Astra and Yoru)
+  - Why: Passivity against big ultimates cedes site and main control
+  - VOD check: Check whether the player applies pressure
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=680s)
+  - ⚠ Coaches disagree: Do not get aggressive on defense versus semi-aggressive dead zone peeks.
+- **C0711** [Defense setup] Put yourself in their shoes: if Yoru has the ultimate and enemies pushed A before, expect Yoru to take the main area to clear the site; start directly on site rather than the ramp, and hold angles closer with jiggle peeks to react to Phoenix flashes
+  - When: Choosing a start position when enemies have an ultimate like Yoru
+  - Why: Ultimate users in ranked solo queue will go through main (90 percent of the time) to clear the site
+  - VOD check: Check start choice vs ultimate status
+  - Look for on screen: Check the HUD location label and minimap at round start: the rule wants the Neon directly on A site, not on A Ramps; look for the player on the site and jiggle peeking toward main when an enemy Yoru ultimate is up
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=799s)
+- **C1566** [Defense setup] Play more aggressively toward B main or A main to find picks, especially with Yoru if the enemy has no Cipher camera.
+  - When: Passive defense early in the game is not working
+  - Why: If passivity fails you must test aggression.
+  - VOD check: Check how many rounds the player persists with passive play.
+  - Exception: Early rounds can be passive.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=1264s)
+- **C1774** [Defense setup] Play hookah with a clone if alone; if a teammate baits for you, buy classic pistol, shorty and a light shield; with eight seconds left drop the teleport to the A site back area to support A; do not teleport CT in round one; if nobody is pushing hookah, pick up the classic pistol early
+  - When: First defender round with Yoru on Bind
+  - Why: Yoru can outplay with a clone by killing enemies who shoot it, and the teleport helps support A when enemies push
+  - VOD check: Check the first-round Yoru buy and where the teleport is placed
+  - Look for on screen: Look for the Yoru dropping the teleport toward A back area about eight seconds before the end of the buy and not placing it CT in round one; the board shows only the rough zone.
+  - Exception: Without a teammate to bait, skip the shorty
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1669s)
+- **C1776** [Defense setup] Change the Yoru teleport placement for the likely next site (for example from B back site towards CT or tower) and be deeper so you can play with teammates
+  - When: Enemies attack the same site twice in a row and fail
+  - Why: Enemies who failed twice on one site tend to switch
+  - VOD check: Check whether the player adapts teleport positions after repeated failed pushes
+  - Look for on screen: Compare Yoru's teleport placement on the minimap across consecutive defense rounds after repeated attacks on one site to see if he repositions it deeper toward CT/spawn or tower.
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1893s)
+- **C1863** [Defense setup] Use the first teleport for one of three purposes: a fast rotation to the other site when you cannot read which site they hit; an outplay on your site when you are about 90 percent sure they hit it; or a fast flank or lurk if you can backstab them; then use the clone to apply pressure so they do not hear your second teleport
+  - When: Defending passively with Yoru's first teleport
+  - Why: A planned first teleport gives each round a purpose
+  - VOD check: Check what the first teleport does in defense
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=366s)
+- **C1871** [Defense setup] Start around market with every agent because B is default and keeping market and top mid control is important; if not fighting for mid close the doors at the start and rotate fast on first contact; with Yoru buy classic, light shield, teleport, clone and flash, except on Breeze and Icebox; use fake teleports to distract enemies pushing mid
+  - When: First defender round on Sunset
+  - Why: Yoru closes the gap easily and abuses the classic pistol; keeping mid prevents a free push
+  - VOD check: Check first-round starting spot and whether doors are closed
+  - Exception: Breeze and Icebox exception
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1006s)
+  - ⚠ Coaches disagree: Sunset door: do not close the door immediately versus close the mid or market doors at round start when not fighting for mid.
+- **C1879** [Defense setup] Play Sheriff or Ghost with utility, start on B (default site) and use a fast rotation teleport; Shorty and close range weapons are not viable
+  - When: First defender round on Breeze with Yoru
+  - Why: Breeze is a very long range map
+  - VOD check: Check first round buy and start on Breeze
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1529s)
+- **D0716** [Defense setup] Anchor an extremity and recar into the enemy rather than always fast rotating; take the TP afterwards in case of a split and TP back
+  - When: Yoru defending
+  - Why: Playing extremity and anchoring finds the lurker early and wins fights you would not win on fast rotate
+  - VOD check: Check whether the player recars an extremity and then uses TP to adjust
+  - Exception: Risky play with high reward; typical result is one or two kills
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=310s)
+- **D0730** [Defense setup] Contest an extremity hard, fast rotate when the other site is anchored by a teammate, and combo the Yoru util with teammates util (for example early ult followed by ISO for a kill, then TP back)
+  - When: Pro level Yoru defending with an anchor on the other site
+  - Why: Anchor teammates let you rotate freely; comboing util disorients attackers
+  - VOD check: None observable
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=882s)
+
+## Economy
+
+- **W2571** [Economy] Buy a Shorty and sell the Judge, since you only need a fast shotgun for the close kill.
+  - When: Buying a weapon for a Yoru style ultimate dive round with a plan to take an enemy gun
+  - Why: Shorty has the fastest pullout animation; the plan is to ult, kill one enemy up close and take their gun.
+  - VOD check: Check that the buy matches the ult plan: shotgun with the quickest equip rather than a heavier shotgun.
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZ1TeW9mDqw&t=409s)
+
+## Economy and weapons
+
+- **C1769** [Economy and weapons] Buy the gun for yourself first: a light shield with a Vandal and utility, then drop for teammates only with extra credits; avoid Ares in Platinum and Diamond
+  - When: Player buys an Ares as Yoru on attack with 6400 credits
+  - Why: Ares is an easy weapon in low ranks and does not fit Yoru's needs; the player had the money to buy a rifle
+  - VOD check: Check the buy: was an Ares bought instead of a rifle
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1385s)
+- **C1818** [Economy and weapons] Do not play aggressively with the Outlaw; hold off angles or play from tower because the enemy Yoru can teleport and flash and enemy Jett can dash with a Breach stun; use enemy and team composition to judge what is safe
+  - When: Second round on Split after winning round one, with Outlaw
+  - Why: There is no reason to die in an anti-eco round
+  - VOD check: Check aggressive plays in anti-eco rounds
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2334s)
+- **C1876** [Economy and weapons] Prefer Shorty over other weapons with movement agents such as Omen, Raze, Jet and Yoru; use a safe teleport first so you can reposition after a kill; if outnumbered, use a smoke and pop flash to close the gap and get at least one more kill and a teleport to CT for repositioning
+  - When: Defender second round as an eco round with Yoru or movement agents
+  - Why: Movement agents can outplay and get free kills in eco
+  - VOD check: Check weapon choice and post-kill repositioning
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1328s)
+
+## Gunfight technique
+
+- **C0708** [Gunfight technique] Do not take that fight with Outlaw
+  - When: Neon holding an angle with Outlaw against Phoenix flashes and Yoru clones
+  - Why: Phoenix can flash and the Yoru clone makes it unclear who is who
+  - VOD check: Look for fights taken against Phoenix and Yoru with a slow weapon
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=632s)
+- **W1618** [Gunfight technique] Do not shoot the clone; train the flick away to avoid the flash instead of reacting to the decoy.
+  - When: Lurking mid and hearing a Yoru clone approach
+  - Why: Shooting the clone gives away your position and wastes your attention while the real flash comes.
+  - VOD check: Player shooting at a clone while lurking and getting flashed or killed.
+  - said by woohoojin (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=6qxDapvpZMc&t=352s)
+  - ⚠ Coaches disagree: C0905 says always shoot the Yoru clone first; W1618 says do not shoot the clone
+- **W760** [Gunfight technique] Fight from close cover and flash around the corner when they come out, bait them to push into you, then teleport into their spawn as you jump away.
+  - When: Fighting in the open with a Yoru and a playbook that is just to fight the enemy.
+  - Why: Staying in cover makes your position comfortable; fighting in the open without cover is no fun and costs you.
+  - VOD check: Look at whether the player fights in the open when cover was nearby.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=459s)
+
+## Lurking
+
+- **W328** [Lurking] Consider sending the remaining Gatecrash toward a safe lurk route before showing on site.
+  - When: Yoru has teleported back to teammates who already control the entry
+  - Why: Showing with the group can reset defenders’ expectations before Yoru returns to the flank.
+  - VOD check: Check where the tether will end and whether the team still needs another body.
+  - Exception: Preserve the teleport for survival if the site is contested.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7ewfGGi7z8c&t=284s)
+- **W397** [Lurking] Create credible presence by scaling or using a clone before rejoining. Do not wait indefinitely for a duel.
+  - When: Yoru intends to show on one side and teleport back to the team
+  - Why: An unseen lurk may draw no attention and leave the team short on the hit.
+  - VOD check: Check for an observable cue and compare teleport timing to the main group.
+  - Exception: A silent information lurk has a different purpose.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cVs2BhWpFYk&t=559s)
+
+## Mindset
+
+- **C1343** [Mindset] Keep your location a secret and wait for enemies to be undisciplined, for example solo peeks. Do not waste your ultimate in a 2 versus 4.
+  - When: After using a Yoru teleport in a 2 versus 4
+  - Why: Enemies do not know whether the teleport was real or a fake, and the ultimate is wasted in that scenario.
+  - VOD check: Check if the player holds position and ultimate until a better moment.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=W-gIeZZuOu8&t=405s)
+
+## Mini-map
+
+- **C1862** [Mini-map] Develop mini-map awareness, game sense and a feeling for timings, including the spike timer
+  - When: Playing Yoru or any agent needing timing
+  - Why: These are needed for aggressive plays like teleports and defuse timing
+  - VOD check: Check time-on-clock decisions
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=366s)
+- **D0714** [Mini-map] Take the TP only after it has crossed the choke point and after checking the mini map and the dog info to be sure the angle is safe; use the open door and dog info to know which defenders have fallen back
+  - When: Taking a Yoru TP into a position during an execute
+  - Why: If you take it too early you have to worry about both left and right angles; reading info while it travels is what gives safe timing
+  - VOD check: Check whether the TP is taken after crossing the choke and whether mini map info is used
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=116s)
+- **W1065** [Mini-map] Score each enemy agent from one to five on how fast they rotate using the mini-map and sound, and use the results, for example that Yoru, Skye, and Gekko rotate fast, to plan your attack and calls.
+  - When: Playing an initiator and trying to understand how the enemy defends or rotates
+  - Why: Knowing who rotates fast lets you fake and exploit it; without it you cannot call a good play, as the initiator's job is information.
+  - VOD check: Initiator calls that ignore which enemies rotate quickly, or no attempt to track enemy positions through the round.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=14pAaugt3So&t=480s)
+
+## Positioning
+
+- **C1084** [Positioning] Stay closer to allies and deal with a flank later or from a position near the team. Be ready to refrag for teammates, for example by sending the Yoru teleport toward the flanker and then teleporting back to the team.
+  - When: On attack rotations or after taking a kill, the player is far from teammates who are taking site.
+  - Why: Alone and far away you cannot influence what happens on the site, and you end up in a bad clutch without the spike.
+  - VOD check: Check whether the player chases a flank kill far away from teammates and then cannot support the site take or later ends up in a solo clutch.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=116s)
+- **C2346** [Positioning] Play off angles as often as possible, especially below Immortal where enemies have poor crosshair placement and when fewer enemies are alive (lower chance of being traded), and especially on Jett, Reyna, Chamber or movement agents (Omen, Raze, Yoru, Neon); other controllers and Sentinels can create off angles with abilities (Viper wall, Sage wall)
+  - When: Deciding how often to play off angles
+  - Why: Lower ranks have poor crosshair placement and fewer enemies means fewer trades
+  - VOD check: Check for agent-appropriate off angles
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=600s)
+
+## Post-plant
+
+- **C1874** [Post-plant] Have a plan; play on refrag potential; use teleports as fakes (for example teleport into the drop and play the opposite direction) to keep your location secret and outplay Cypher
+  - When: Numbers advantage on attack as Yoru after the plant
+  - Why: Wasted teleports with no plan lose the advantage you built
+  - VOD check: Check whether utility is used with a plan after the plant
+  - Look for on screen: In a post-plant numbers advantage on B Site as Yoru, check whether his teleport is placed as a fake/misdirection toward one exit while he holds or plays from the opposite side.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1175s)
+- **W762** [Post-plant] Stop hunting fights aggressively; play like a rat, stay back, pick some fights from cover, fake the teleporter, and use your utility.
+  - When: The bomb is planted and your team holds site control and you are playing Yoru or a duelist.
+  - Why: When the bomb is down the defenders must come to you; being aggressive wastes the advantage and loses five versus one rounds.
+  - VOD check: Look at post plant rounds where the player pushes up into the defenders.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=663s)
+
+## Practice
+
+- **C1113** [Practice] Play regular deathmatch for highest repetition, review your own Rank 10 deathmatch demos to find where placement is wrong, and practice that in a custom server. Use hide and seek with friends, post-plant and retake scenarios, objects at agent height as lineups, Yoru clone, or aim trainers like Aim Labs.
+  - When: Training crosshair placement.
+  - Why: Practice with repetition and review turns into real habits.
+  - VOD check: Check whether the player trains placement, not just plays unrated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CwiZZRZ3CNc&t=325s)
+- **W2659** [Practice] Learn and practise one or two reliable lineups per map (for example a Yoru teleport or clone lineup into the enemy spawn or flank route) and use them every round, since players at that rank do not adapt to them
+  - When: Player is in a low-rank lobby and has only a few practised lineups
+  - Why: Low-rank players rarely counter repeated lineups, so each prepped lineup gives free value
+  - VOD check: Check whether the player uses practised lineups consistently and lands them correctly under pressure
+  - Exception: The lineup must be thrown from the exact spot; sloppy positioning misses it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9PxEDBlVXpg&t=503s)
+  - ⚠ Coaches disagree: different recommended lineup counts for Yoru (9 to 10, 6 to 8, 1 to 2)
+
+## Retake
+
+- **C1352** [Retake] Set a teleport in the easy-to-throw corner on the bomb site, no specific lineup needed. Send a flash toward the teleport, use a fake teleport before the flash hits so enemies turn toward it and get blinded. Or combine the teleport with a flash while teammates distract enemies to blind enemies under tower and behind the back site.
+  - When: Retaking A site on Haven as Yoru
+  - Why: Most players check the teleport position by instinct, so they look into the flash.
+  - VOD check: Look for a teleport in the corner combined with a flash during a retake.
+  - Look for on screen: Look for a teleport thrown into an easy corner of the site on the A retake with a flash sent at it, and enemies turning toward the fake teleport sound before being blinded.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=W-gIeZZuOu8&t=840s)
+- **W1575** [Retake] Wait for the team to be ready, then use the ultimate to get vision and stand next to the enemies so teammates can spam you and the whole site gets cleared.
+  - When: Retaking a site as Yoru after an initial pick
+  - Why: The spammable utility on the site lets teammates clear around you, and the ultimate gives vision.
+  - VOD check: Yoru pops ultimate before the team is ready or goes alone.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NuJvuU385g4&t=1207s)
+
+## Retakes
+
+- **C1353** [Retakes] Wait for the enemy to get closer before using the ultimate to reveal enemies on the site.
+  - When: 2 versus 4 retake with Yoru ultimate
+  - Why: The ultimate then reveals as many as possible and gives your retake the info.
+  - VOD check: Look for the timing of the ultimate on a retake.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=W-gIeZZuOu8&t=879s)
+
+## Rotations
+
+- **C1778** [Rotations] Rotate when teammates lose an important area or one dies; do not rotate when teammates are alive, holding and stopping the push, especially as Yoru who can rotate fast with the teleport
+  - When: Deciding when to rotate on defense
+  - Why: Unneeded rotations leave your site weak when teammates are doing fine
+  - VOD check: Check rotation timing relative to teammate deaths and lost areas
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1979s)
+- **W773** [Rotations] Collect information fast, pop the ultimate if useful, decide if they are threatening A, and if not just join the team; do not be passive.
+  - When: You are Yoru on a retake with a teleporter that brings you to the team.
+  - Why: Pacing: the passivity gives the enemy time; the teleporter already gets you to the team.
+  - VOD check: Look at retake timing and information gathering.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1611s)
+
+## Smokes
+
+- **C2332** [Smokes] Avoid default choke smokes against many pop flash agents and rely on one-way setups
+  - When: Choosing between default smokes and one-way smokes against a composition with Yoru, KAY/O, Skye or other pop flash agents
+  - Why: Pop flashes punish regular default smokes
+  - VOD check: Check enemy composition and smoke choice
+  - Exception: Default smokes are fine versus other compositions.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=488s)
+
+## Teamplay
+
+- **C1999** [Teamplay] Reposition to play safe and wait for your teammate so you can fight together, because fighting together is better than fighting alone. Do not get baited by the Yoru teleport into disconnecting from your teammate
+  - When: You have killed two enemies on a site and are in a 2v2 with your teammate Fade, and an enemy Yoru teleport baits you
+  - Why: Playing on retake potential keeps both players alive and connected
+  - VOD check: Player leaves his teammate to chase a baited Yoru teleport
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=417s)
+
+## Teamwork
+
+- **W765** [Teamwork] Put the teleporter in a spot to deal with the expected flank before the push.
+  - When: Pushing with the team as Yoru when you have no trip or Cypher on your side.
+  - Why: The enemy will take space and flank, so be prepared before it happens.
+  - VOD check: Look at where the teleporter is when the team starts the push.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=838s)
+- **W768** [Teamwork] Work with the duo and set up plays together, such as a Breach stun with your Yoru play.
+  - When: You are queuing with a duo teammate who has complementary abilities.
+  - Why: A duo lets you combine utility like a stun and a teleport which is almost undodgeable.
+  - VOD check: Look for duo setups using combined utility.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1206s)
+
+## Trading
+
+- **B0402** [Trading] Be at the barrier hip to hip with the teammate so you are in position to trade.
+  - When: Start of the round when you and a teammate (Yoru) go out and you are one second behind.
+  - Why: If both of you swing together, the enemy who solo swings (Reyna) gets killed.
+  - VOD check: Check the distance between the two players at the round start.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=i4OskUOAS7w&t=359s)
+- **C1534** [Trading] Support and trade your allies; sell a bit of site to keep control and kill the enemies in the main area; do not leave teammates alone.
+  - When: Teammate Yoru dies while the player ignores the fight
+  - Why: Low KAST comes from not trading allies.
+  - VOD check: Check if the player trades his teammate within a second.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=1363s)
+- **C1772** [Trading] Go in front of your teammates, jump-spot angles and send the fake out when you expect them to die; and stay ready to refrag
+  - When: Teammates push a main area of the map and you are the Yoru
+  - Why: Teammates peeking the main area blind can be traded if you are positioned to refrag
+  - VOD check: Check whether the player trails the team or entry and whether he trades
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1582s)
+
+## Utility
+
+- **C1090** [Utility] Send your recon tool first, such as the Yoru clone. Use a flash to stop enemies from picking you and use the teleport to link up with teammates and avoid solo fights.
+  - When: Pushing through smoke when you do not know what is behind it.
+  - Why: The clone reveals info before you commit.
+  - VOD check: Check whether the player shoulder-pushes into smokes without any recon.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=575s)
+- **C1705** [Utility] Remember you get one additional teleport for every two kills; use the second as a fake before peeking back site and use a third aggressive teleport behind an enemy. Do not do blind teleports into a one-versus-one; use the clone to distract and wait for the perfect moment, such as an enemy with an Operator and classic who has to reload a second bullet.
+  - When: Yoru teleport count and fakes
+  - Why: Operator has slow fire rate so the enemy will rely on the secondary.
+  - VOD check: Check use of teleport count.
+  - Look for on screen: In post-plant or execute frames around elevated positions like Breeze A Pyramids/stairs, check whether the Yoru tracks remaining teleport charges and fakes before committing to a duel.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0NHjEM_7Nw&t=168s)
+- **C1711** [Utility] Use two flashes at stairs to fake your location, and use fake teleports to push slowly; keep playing with the enemy's mind and stay relaxed.
+  - When: One versus two retake as Yoru
+  - Why: Fakes make enemies guess your location.
+  - VOD check: Check fake utility.
+  - Look for on screen: During an Ascent B retake after spike plant, check whether the Yoru uses flashes and fake teleports around stairs/boathouse to manipulate enemy positioning before peeking.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0NHjEM_7Nw&t=630s)
+- **C1717** [Utility] Cancel teleports as soon as they are not useful, or use a better one to distract enemies or reposition.
+  - When: Cancelling a Yoru teleport
+  - Why: A stale teleport is wasted.
+  - VOD check: Check teleport management.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0NHjEM_7Nw&t=846s)
+- **C1723** [Utility] Use a pop flash or one-way flash instead of randomly throwing flashes at her face.
+  - When: One versus one against Astra with Yoru flashes
+  - Why: Flash technique kills.
+  - VOD check: Check flash method.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0NHjEM_7Nw&t=1220s)
+- **C1771** [Utility] Pop flash in the ground, clear every angle with it, then second flash, and go; do not hold smoke with time on the clock
+  - When: Coming out of a smoke with Yoru under time pressure
+  - Why: With few seconds left, hesitating loses the round; the flash gives the entry the time to clear
+  - VOD check: Check time on the clock and whether the player flashes out of smoke
+  - Look for on screen: When a Yoru player is inside or near smoke with low round time (e.g., under 20 seconds on the clock), check whether they immediately flash out to clear angles rather than waiting passively in the smoke.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=1543s)
+- **D0951** [Utility] Use flashes mainly to get info and clear space, not to win duels, and trust your crosshair placement and peeking to win duels
+  - When: Playing a flash agent like Skye or Yoru
+  - Why: Curry did not need the flash to win duels because of good crosshair placement and peeking. Dopai notes he saves utility and uses it as an extension of gunfights instead of a crutch
+  - VOD check: Check whether the player over-relies on flashes to win duels
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=385s)
+- **W1519** [Utility] Hold Breach's stun off the minimap and throw it at the enemy the moment Yoru sees them, then let Yoru kill the stunned player; secure the orb first so Yoru can ultimate.
+  - When: Breach and Yoru on the same team vs a Cipher or a holder that Yoru can see
+  - Why: The stun cannot miss if aimed at the spotted position, and the stunned enemy is easy to kill.
+  - VOD check: Breach stun thrown onto a spotted enemy on the minimap with a teammate ready to trade or kill, not thrown early.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lAAniifBG-w&t=1091s)
+- **W1568** [Utility] Stand a bit back from the corner, throw the flash so it bounces off the wall and pops in front of the peek, then swing out after it; throw it low or high depending on the pop you want.
+  - When: Yoru taking a peek with a bounced flash on Ascent
+  - Why: From a back position the flash pops in front of the enemy and you will not blind yourself.
+  - VOD check: Yoru throws a bounce flash from a close position and blinds himself or throws it too late.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NuJvuU385g4&t=309s)
+- **W1573** [Utility] Throw flashes to make presence and pull the defenders' attention to one side instead of peeking with them.
+  - When: Attacking with a Yoru flash that is not meant for a peek
+  - Why: Defenders are not used to the play because Yoru is rare, so the fake pulls them to the wrong side.
+  - VOD check: Flash thrown to make noise or presence on one site while the team goes to another.
+  - Exception: If Yoru were common, the trick would be less effective.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NuJvuU385g4&t=693s)
+- **W1574** [Utility] Do not put the teleporter into their spawn via A Main on Ascent; the A default player will see it.
+  - When: Throwing a Yoru teleporter into the enemy spawn through A Main on Ascent
+  - Why: Ascent is a default-heavy map, so there is a presence on both sides most rounds and the teleporter is seen.
+  - VOD check: Teleporter thrown through A Main that is seen immediately by the A default player.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NuJvuU385g4&t=1114s)
+- **W1791** [Utility] Throw the clone while walking diagonally toward the orb so the clone lands wider than you, so the enemy sees the clone first before they see you
+  - When: Entering a site with a decoy/clone ability (Yoru style) and flash together
+  - Why: If you walk straight forward the clone would not be wider than your body and loses its purpose; the diagonal path puts the clone on the wide line
+  - VOD check: Check that the clone is thrown wider than the player's own position and that the throw is made during a diagonal step toward the orb
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Ez-MGBx2V-s&t=452s)
+- **W2573** [Utility] Throw your flash before the teleport so enemies are blinded when you arrive, then fight.
+  - When: You are about to use a Yoru teleport into a fight
+  - Why: The flash covers the arrival.
+  - VOD check: Check flash and TP sequence in the VOD.
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZ1TeW9mDqw&t=526s)
+- **W2708** [Utility] Wait until the drone expires or finishes and the team is up, back the drone to clear angles that are dangerous for your entry, and only then clone or flash out
+  - When: Info agent like Yoru or a recon duelist about to go out solo with a drone still in the air and teammates not up yet
+  - Why: Going out before information is complete means you cannot isolate a duel safely, and you may die with no trade
+  - VOD check: Duelist goes out while the teammate's drone is still active and gets no trade because the team is not yet up
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=XQj3LtKpNfs&t=2042s)
+- **W2890** [Utility] Do not trust the clone flash to be valid; wait until a teammate can trade you and swing with them.
+  - When: You rely on a Yoru clone as a flash without a trade
+  - Why: If the enemy ignores the flash you are in a lot of trouble.
+  - VOD check: Look for swings off a clone with no teammate close enough.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FDLudhAQ8Fw&t=651s)
+- **W379** [Utility] Use the camera cue to set up the first shot and teleport once safe.
+  - When: Yoru is alone with a Gatecrash available and an allied camera covering the lane
+  - Why: The teleport takes time. An enemy already aiming at Yoru can force a fight before he escapes.
+  - VOD check: Compare first exposure with the camera cue and time needed to leave.
+  - Exception: Verify tether safety and current activation time.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=eK-SYKFXVAY&t=581s)

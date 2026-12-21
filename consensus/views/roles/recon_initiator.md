@@ -1,0 +1,3282 @@
+# Role: recon_initiator
+
+556 rules. Rules said by more coaches come first in each topic.
+
+## Adaptation
+
+- **C0741** [Adaptation] Develop all pillars rather than abusing one playstyle or strength; improve situational awareness, for example when a Sova is on tower, Clove at back site and enemy Astra pushes A main, nobody should take the fight; reconnect with the Sova, hide on tower and wait for Astra to tap the spike for a kill
+  - When: Late Immortal players relying on one playstyle
+  - Why: Their situational awareness is poor
+  - VOD check: None.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=1252s)
+- **W3057** [Adaptation] Adapt to the opponent: wait a few seconds, use a recon or scout, and then swing together rather than repeating the same entry.
+  - When: You keep repeating the same play you tried in round one by round seven
+  - Why: Opposing humans become predictable and you can exploit them by changing timing.
+  - VOD check: Same peek or push at the same timing in multiple rounds.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JOqLLnNrHiE&t=907s)
+
+## Agent usage
+
+- **C3137** [Agent usage] Clear the angle with the boombot and follow the drone or boombot into the area instead of clearing it with crosshair placement; the boombot clears four to five angles, the grenade clears one angle and lures or damages, and the C4 does damage, reaches spots other agents cannot and enables the Ferrari peek against Operators
+  - When: Playing Raze on attack and peeking an area
+  - Why: Raze's role is taking a site alone and clearing many corners with her utility
+  - VOD check: Check whether the Raze uses her abilities before entering a site or just peeks with her crosshair
+  - Exception: Ferrari and flying plays do not work against Immortal 3 and Radiant players because they have good map awareness and aim; fine to use in Diamond and below.
+  - said by charlatan, woohoojin (agreement 2); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=359s)
+- **W2623** [Agent usage] Use the eye like a flash for peeks: hold it and throw it onto something that the enemy must aim at while your teammate or you peeks, rather than just throwing it at a known position
+  - When: Fade is planning to throw the Haunt eye at an enemy whose position is already known
+  - Why: The eye is not only for info but a way to bait aim away from the peek; thrown at a known target alone it only gets broken
+  - VOD check: Look for eye throws at known positions that do not coincide with a peek
+  - Exception: If you would not throw a rain-of-flash there, do not use the eye there.
+  - said by dopai, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=YYs5_-ijcoU&t=580s)
+- **B0076** [Agent usage] Use the tether (Fade) or damaging ability to trap the Jett when she dashes; a tether denies the one-versus-three situation.
+  - When: Fade or Sova anchoring or holding and an enemy Jett dashes in while a teammate Clove smokes
+  - Why: Tether stops the Jett from scaling and is an extremely strong ability on a dashing enemy.
+  - VOD check: Check if the player uses the tether on a dashing enemy instead of only scanning with eyes.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=614s)
+- **B0103** [Agent usage] Flash around the corner and keep flashing the next corner; show the enemy you are in this space so they must use utility and bodies to clear you, which makes the post plant easier.
+  - When: Phoenix at a corner while teammates use a drone and smoke
+  - Why: Phoenix is a utility spam agent and putting him in positions where he wins duels is the goal.
+  - VOD check: Check how many corners Phoenix flashes before and during the post plant.
+  - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=304s)
+- **B0116** [Agent usage] Counter the cage by droning immediately; you can drone straight through the cage; stay synced with your team and do not become fully AFK in the drone while teammates scale and take space.
+  - When: Cypher or Sova-type initiator facing an enemy who pops a cage after the first shot dart
+  - Why: The number one priority is to scale and go in with teammates; a drone far from the lobby makes you unable to help.
+  - VOD check: Check whether the player is stuck droning far from teammates when they take space.
+  - Look for on screen: Check on screen whether Sova uses the drone immediately through the cage while keeping pace near teammates rather than stalling far behind.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=223s)
+- **B0120** [Agent usage] Give the duelist a reveal instead of just a shot dart on the cage so they get maximum value; come out with a dart for them even if the enemy does not one-way.
+  - When: Cypher cage is placed as a one-way smoke and the team has a Raze or Reyna-type duelist playing around it
+  - Why: A duelist is a win condition and the info gets them value.
+  - VOD check: Check whether Sova's darts match what the duelist needs.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=396s)
+- **B0131** [Agent usage] Play initiators: support utility (wallhacks, drone, space) is powerful for ranked and you can reach Radiant without fragging if you use it correctly; initiators are the hardest role to frag on because the enemy knows where you come from, so you must set up teammates and trade them with good spacing.
+  - When: Solo queue player asks whether playing Sova or Fade initiators is sustainable for climbing
+  - Why: You give your teammates information like cheats; initiators are hard to frag on because their utility reveals their position.
+  - VOD check: Check whether the initiator uses utility to set up fights and trades after.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=965s)
+  - ⚠ Coaches disagree: play initiators and recon as main versus only as fill until Immortal 3
+- **B0184** [Agent usage] Learn to be a high-level scan initiator on all agents: hit Radiant with it and be a consistent Fade player that gives support utility; be more than one-agent.
+  - When: Player wants to go pro and only plays Sova as initiator but not Fade
+  - Why: Having a rare Radiant scan initiator makes a massive difference for pro and you get exponential value from practicing.
+  - VOD check: Check whether the player's stats come from one agent only.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=901s)
+- **B0207** [Agent usage] Use distance: tag the target with the drone or dart, run forward then ult; when ulting back off and keep moving backwards to gain range so you can sweep the ult across the area; learn to hit enemies every time.
+  - When: Sova using the ultimate (Hunter's Fury) with limited range
+  - Why: The ult is all about range and the more range you have the more you can move it.
+  - VOD check: Check how the player positions before and during ult.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=906s)
+- **B0404** [Agent usage] Activate yourself: put the TP off the barrier in a corner and TP across or into mid, and ask Sova for a dart or drone above the smoke before you TP into the smoke.
+  - When: Veto running back and forth in the start of a round.
+  - Why: Taking initiative with your TP lets you dodge an ult or kill people who run past.
+  - VOD check: Check whether the player uses the TP early.
+  - Look for on screen: Check whether the player places the TP off the barrier to move toward mid/smoke early instead of shuffling passively.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=i4OskUOAS7w&t=405s)
+- **B0446** [Agent usage] Use updraft first and then dash so you float in your smoke; with a Sova drone reveal, spam people through the smoke.
+  - When: Playing Jet and dashing only on the floor toward your smoke.
+  - Why: You get information through the drone and you are a hard target as you drop down when the smoke fades.
+  - VOD check: Check whether the Jet stays on the floor.
+  - said by bonkar (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=A7j5PtROtJw&t=256s)
+- **B0456** [Agent usage] Throw the smoke while the dart is in the air; it blocks line of sight to the reveal so you are not revealed; or smoke the floor and hide in it.
+  - When: Jet being scanned by Sova recon dart in a 180 situation.
+  - Why: The Sova dart reveals along line of sight; the smoke blocks it. It needs to be snappy, so smoking the floor is easier.
+  - VOD check: Check whether the Jet smokes the line of sight or the dart's flight.
+  - Look for on screen: Check the corner position behind the B site box on minimap/footage to verify whether Jett throws smoke to break recon line of sight.
+  - Exception: Smoke on the floor reveals position and the box can still be wall banged.
+  - said by bonkar (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=A7j5PtROtJw&t=776s)
+- **C0152** [Agent usage] Place the wall and hide behind it as the enemies move in, which also blocks recon abilities, and destroy enemy flashes and recon abilities yourself in solo queue; one or two rounds per half you can pick free kills from this wall outplay
+  - When: You play Sage on defense
+  - Why: Wall gives cover from recon and the surprise outplay
+  - VOD check: Check whether the player destroys enemy utility
+  - Look for on screen: Look for Sage angling her wall preview diagonally from a corner edge to create a hide spot blocking the hallway lane.
+  - Exception: Do not rely on teammates to destroy enemy utility.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=439s)
+- **C0331** [Agent usage] Have a recon initiator like Fade or Sova on the team, and take one as a flex or fill if needed
+  - When: Picking agents on Summit in ranked
+  - Why: This is the one map where composition matters a lot and you are at a large disadvantage without recon
+  - VOD check: Check composition for recon
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=960s)
+- **C0398** [Agent usage] Pull out the Operator and take it
+  - When: Playing Tejo or another utility agent on defense when you can get a free pick
+  - Why: It gives a free numbers advantage
+  - VOD check: Check weapon choice
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=1388s)
+- **C0447** [Agent usage] Use them from Ascendant 1 and above or with a good team, since in low elo their utility is predictable and they are support characters
+  - When: Using scan-style initiators like Fade or Breach in ranked solo queue
+  - Why: They excel in team environments and are hard to carry solo with
+  - VOD check: Check team coordination with scan initiators
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=444s)
+- **C0455** [Agent usage] Be honest about how often teammates start taking space before your utility is used
+  - When: Playing Sova or other team-dependent initiators
+  - Why: Niche and heavily dependent on your teammates, which you cannot rely on in solo queue
+  - VOD check: Check whether utility is used before teammates take space
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=1126s)
+- **C0479** [Agent usage] Use the dog to clear A main and the other to clear corners, and place the eye or dart to scout the back site, A link and boxes
+  - When: Fade or Sova on Summit
+  - Why: It lets you clear the site by abilities
+  - VOD check: Check initiator use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1417s)
+- **C0496** [Agent usage] Use the wall, Molotov and flash to take a site alone and treat the ultimate as a free recon every four to five attack rounds, but have a second duelist
+  - When: Playing Phoenix on Summit
+  - Why: Needs a secondary pick
+  - VOD check: Check use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2821s)
+- **C0632** [Agent usage] Prefer agents with high solo carry potential (such as Tejo, Omen, Jet, Raze, Veil, Chamber) in low elo (Iron 1 to Diamond 3) and consider team play controllers like Miks only in medium elo (Ascendant 1 to Immortal 2) where coordination can be expected
+  - When: Picking a main agent in ranked solo queue
+  - Why: In low elo teammates cannot use your support utility value, and Miks is team oriented rather than solo carry
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026); semi-aggressive support players or Clove and Brimstone mains may like Miks.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TOFSAVqvQf4&t=591s)
+- **C0638** [Agent usage] Movement agents have the highest solo carry potential; flash agents second; immobile support agents are static supports for players who want to assist; recon agents gather information
+  - When: Choosing a sub role (movement, flash, immobile support, recon)
+  - Why: Mobility is extremely valuable and lets players get away with outplays that need little mechanical skill; good flashes are hard to dodge
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=329s)
+- **C0649** [Agent usage] Use dogs to take space, combos with teammates, learn reveal lineups instead of throwing it randomly, and use Seize and Tether with teammate setups; avoid Fade on maps with long corridors like Haven
+  - When: Playing Fade in ranked
+  - Why: Dogs and reveal are easy to destroy in high elo and alone she gives less value; Haven's long corridors cannot be cleared by her utility
+  - VOD check: Check how Fade's utility is used with the team
+  - Exception: Patch/meta dependent (2026): B tier, A in high elo.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=1405s)
+- **C0661** [Agent usage] Learn at least 10 to 20 lineups per map for default plays; Sova is best after Ascendant 1 or Immortal 1
+  - When: Playing Sova in ranked
+  - Why: Playing Sova without lineups limits you, and while using lineups and the drone your teammates may already die; he suits high elo
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): middle of B tier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=3003s)
+  - ⚠ Coaches disagree: C0661 says learn 10 to 20 lineups per map; W1368 says learn only a few
+- **C0662** [Agent usage] Use his ultimate and utility to execute or retake sites and always get at least one kill with the ultimate; drone value is higher in low ranks
+  - When: Playing Tejo in ranked
+  - Why: It covers a huge area; drone is more valuable lower in the ranks
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): A tier across all ranks, B tier in high elo.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=3156s)
+- **C0865** [Agent usage] Gecko is a versatile self-sustaining initiator suited to low and medium elo; switch to something like Fade or Sova after Immortal because he performs poorly in high elo
+  - When: Learning an initiator in low or medium elo
+  - Why: He can be played on nearly every map and composition but gets countered by stronger players
+  - VOD check: Check whether the initiator matches the player's rank
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=860s)
+- **C0870** [Agent usage] Do not play Sova below Ascendant 1 and avoid Skye in low and medium elo; they are initiators for higher elo on maps where they are meta such as Abyss or Icebox
+  - When: Playing Sova or Skye in low elo
+  - Why: Sova lacks versatility and self-sustainability, and the common failure is using drone and arrows while teammates move in and die, leaving you 1v5
+  - VOD check: Check whether the Sova player uses info and then supports a push
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=1700s)
+- **C0925** [Agent usage] Pick Cipher or Chamber as sentinel, Gekko (then Breach or Fade) as initiator, Omen as controller, and Jett or Yoru as duelist; avoid Vyse and Sova below Immortal 1 and avoid double controller (Viper) below Immortal 3
+  - When: Solo queue pick on Corrode, rank below Immortal 1
+  - Why: Cipher tripwires and camera suit the paper-thin walls and setups; Chamber's teleport covers a choke; Gekko is versatile and self-sustaining; Omen has the highest win rate; Yoru teleports solve the slow rotations; Vyse and Sova are hard to carry with and double controller costs win rate in lower lobbies
+  - VOD check: Check the agent picks against the map and the player's rank and whether the pick fits the team
+  - Exception: Patch/meta dependent (Corrode guide). Almost any agent can work on this map; Sova is strong at Immortal 1 and above, Vyse is strong at Immortal 1 and above, and Clove or Astra are alternatives at high rank.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=30s)
+- **C1060** [Agent usage] Use his fast flashes and utility for yourself and your team; he is strong with other initiators such as Tejo and in duo queue with a friend who plays duelist; good control or initiator depending on the map pool
+  - When: Playing Breach
+  - Why: His flashes are fast and his utility works for you and your team
+  - VOD check: Check how utility is used with teammates
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=930s)
+- **C1066** [Agent usage] Remember her utility is easy to destroy and she needs the right map pool; compared with Breach she lacks versatility; try her from Platinum 1 to Radiant but below Platinum there are better initiators
+  - When: Playing Fade
+  - Why: Dogs and reveal can be shot and enemies can one tap you inside the seize
+  - VOD check: Check if utility is shot and how it is used
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1250s)
+- **C1075** [Agent usage] Do not just watch the drone while teammates wait at a choke point; Sova is much stronger in teams than in solo queue
+  - When: Playing Sova in solo queue
+  - Why: Teammates may not move in while you scout
+  - VOD check: Check whether info is used by teammates
+  - Exception: Patch/meta dependent (2025 tier list). Strong in VCT and team environments.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1990s)
+- **C1076** [Agent usage] Remember his utility activates after about 1.5 to 2 seconds, so play him in a specific way with a specific mindset; his guided salvo can clear sentinel setups from afar and drone, suppress and recon are useful; he works best with team play
+  - When: Playing Tejo
+  - Why: His utility is strong but slower than other initiators
+  - VOD check: Check how Tejo utility timing is used
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=2025s)
+- **C1087** [Agent usage] Use the first teleport for a fast rotation or to escape danger. Place the clone in advance and have a teammate bait the default position and destroy recon utility, then take the fight with a pop flash after enemies reveal the clone.
+  - When: Yoru on defense when you do not know what the enemy will execute this round.
+  - Why: Keeps your location hidden and lets you rotate quickly if the read is wrong.
+  - VOD check: Check whether the first teleport is spent as an escape or rotation tool and whether the clone is pre-placed on a bait spot.
+  - Look for on screen: On Haven defense, check the minimap early in the round to verify Yoru has a teleport positioned to rotate or escape away from A Long and a clone icon pre-placed on the default bait spot behind cover
+  - Exception: Only if enemies actually destroy the clone; the coach notes they did not and he should have popped the flash instead of self-blinding.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=360s)
+- **C1227** [Agent usage] Choose one dash or a double dash. The first dash can go up vertically; the second is horizontal only and must be committed. Use double dash to take space and one dash to close the gap on close enemies, such as with a Judge. If angles are cleared by utility (Sova drone, Skye, Fade, Gecko), you can enter with dash and use refract to kill from the new space instead of using refract to go in.
+  - When: Waylay's dash in two parts (light speed).
+  - Why: You do not need to enter with every ability.
+  - VOD check: Check whether the player uses full kit unnecessarily.
+  - Look for on screen: Check whether Waylay uses double dash (Fire) when needing space or single dash (Alt Fire) to close short gaps, and uses the vertical option only on the first dash rather than wasting the full kit.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JqbHh3ymnjk&t=328s)
+- **C1274** [Agent usage] Push them back with special delivery or guided salvo. Keep the drone to reveal and suppress enemies on the bomb site, and use salvo and special delivery to pressure enemies backwards and keep teammates alive. For example on Bind A, one rocket for lamps and one on top of the truck, stun for lamps, and the drone to pressure the site.
+  - When: Tejo on attack when enemies play aggressively in main areas and kill teammates before the execute.
+  - Why: Your number one priority on attack is making sure teammates do not die in main areas.
+  - VOD check: Check Tejo utility and whether teammates die in main.
+  - Exception: Rockets reset after about 40 seconds, so you can have one or two more later; patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=100s)
+- **C1275** [Agent usage] First use the drone to scout and gather information. If revealed enemies are stuck in a corner and you are smoked off, use special delivery to stun, then bombard with two separated rockets, and spam the corner through the smoke. With clear vision you do not need the stun. Flush enemies from cover into disadvantage by placing the two rockets so they move to an exposed side, and stun that side. This works wherever an enemy can only move in two directions.
+  - When: Tejo on attack with passive teammates and you can reach choke points with all abilities.
+  - Why: Even if teammates do not push, you get a numbers advantage.
+  - VOD check: Check the utility sequence.
+  - Look for on screen: Check whether Tejo follows up his recon or stun throw with separated rockets to flush enemies out of cover through the choke.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=200s)
+- **C1276** [Agent usage] Do not use all your utility on one enemy. Use salvo first and then the stun to cover as many positions as possible, for example one rocket on the art smoke so the enemy cannot support, and one rocket plus a stun gamble to flush the back site on Pearl.
+  - When: Tejo on attack where there are multiple enemy positions on the site.
+  - Why: Cuts support between enemies.
+  - VOD check: Check whether Tejo spends everything on one kill.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=320s)
+- **C1279** [Agent usage] Use game knowledge and previous round information: bombard the positions enemies played before and enemy Sentinel setups from previous rounds. With no info pressure the most common locations on that site, before teammates move out of choke points. Develop default Tejo setups for each site and map.
+  - When: Tejo on attack with super aggressive teammates and no time to scout.
+  - Why: Enemies are repetitive.
+  - VOD check: Check utility timing relative to teammates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=518s)
+- **C1286** [Agent usage] Support them with guided salvo and special delivery. For a Haven mid take, start on B, use special delivery for window and the rocket for bottom mid. If a Raze dies dry peeking B main on Split, use salvo on those two positions and save the stun to fight together. Tejo has a huge range so you can support teammates from far, such as from lamps on Bind to B short. Use aggressive teammates as a recon tool: after initial contact, use the stun lineup and bombard to take free kills.
+  - When: Tejo on defense with aggressive teammates who may die.
+  - Why: Salvo resets after 40 seconds.
+  - VOD check: Check whether the utility is used in support.
+  - Look for on screen: Check whether Tejo places stun and salvo markers together across Mid choke points to support aggressive teammates taking Mid control.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=961s)
+- **C1287** [Agent usage] Do not do it if enemies are on an eco on attacker side. Use stun then salvo, salvo then stun, or one ability at a perfect timing to make enemies panic then peek them. Gather early information safely with jiggle peek, jump spotting or tight angles. On Lotus use two projectiles to put enemies in the middle of the choke and stun. On Bind short, jump spot first, use two rockets left and right and stun the middle. On Ascent A main jiggle peek, then bounce the stun when enemies pick up the orb and top off with salvo.
+  - When: Tejo solo aggression on defense when teammates do not give utility.
+  - Why: Do it where enemies cannot escape your utility.
+  - VOD check: Check info gathering style.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=1043s)
+- **C1290** [Agent usage] Remember it is not truly stealth: enemies within about 15 m can see, hear and destroy it, it has about 50 HP and dies to two normal bullets or one shotgun or sniper shot, and once revealed it stays visible. Detonating the pulse before it is destroyed reveals and suppresses enemies in line of sight (up to about 30 m) for about 7 seconds. Crouch and hide your head while controlling it, because your body stays where you activated it.
+  - When: Using Tejo's stealth drone.
+  - Why: Smokes or cover block the pulse, and enemies pre-aim the ground.
+  - VOD check: Check whether the player's body is exposed when droning and whether the pulse is used too late.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=40s)
+- **C1291** [Agent usage] Jump around corners or through smokes and press left click instantly to detonate the pulse, as this is harder for enemies to destroy. Use the reveal to let teammates spam enemies through smokes and paper-thin walls for a free kill, rather than spamming yourself, since the reveal is short and weapon pull-out is slow.
+  - When: Tagging enemies with the drone in close quarters.
+  - Why: The reveal is not reliable for your own spam.
+  - VOD check: Check whether teammates are told to spam revealed enemies.
+  - Look for on screen: Check the minimap for the stealth drone detonating inside A site while teammates are positioned to spam revealed targets through walls or smokes.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=121s)
+- **C1293** [Agent usage] Suppress cannot cancel abilities already deployed (Cipher, Killjoy, Viper, Skye, Phoenix, Vyse ultimate) but can cancel or prevent abilities being deployed (Jet, Neon, Raze, Sova, Gecko, Chamber ultimate) and disables their utility for 7 seconds. Yoru is invincible inside his ultimate and is the best counter.
+  - When: Using suppression from Tejo drone.
+  - Why: Know what suppress can stop.
+  - VOD check: Check suppress targets.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=281s)
+- **C1295** [Agent usage] Be careful because it can stun you and teammates. It detonates two seconds after landing, stuns in a bubble (also behind objects), and works best combined with other damage abilities: stun first then delay the damage ability a bit. Examples: stun a choke point on Fracture A plus Breach aftershock; bounce stun from lamps on Bind plus Raze nades against a dashing Jet; Ascent mid with Phoenix Molotov lineup.
+  - When: Using Tejo special delivery (stun).
+  - Why: Timing matters because it takes 2 seconds.
+  - VOD check: Check timing between stun and damage.
+  - Exception: Timing matters less for plain executes; patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=440s)
+- **C1296** [Agent usage] Remember it cannot be destroyed, only dodged, and it destroys objects in its path. Rockets detonate after 2 seconds and the explosion bubble hits above and below such as top and inside of Bind B tube. On Haven tower you can dodge it by crouching below. Do not stand in the circle: damage is 70, 61 and 57 on the edge. Two rockets in the same spot do double damage. It resets after 40 seconds, so it can be used more than once. Enemies can see the direction, so avoid it if you want to hide your location.
+  - When: Using Tejo guided salvo.
+  - Why: It is perfect for post-plants, retakes, clearing angles, and destroying Sentinel utility.
+  - VOD check: Check whether the player moves out of the circle with movement agents.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=597s)
+- **C1297** [Agent usage] Use guided salvo to destroy any utility including Killjoy ultimate and Cipher setups (not Sage or Deadlock wall), cancel Gecko ultimate and counter Sova ult if you know the location. Against Chamber, put one rocket on the teleport and one on him. Players cannot heal while being bombarded.
+  - When: Salvo against specific abilities.
+  - Why: One projectile destroys most setups.
+  - VOD check: Check counters.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=755s)
+- **C1298** [Agent usage] Make death traps with Vyse walls, and bombard enemies tagged by Cipher tripwires, Deadlock sensors or Vyse razorvine. Remember rockets need to travel and have a 2 second delay, so teammates should delay their utility by 1 to 1.5 seconds, and you need a clear path for rockets.
+  - When: Defending with Tejo and Vyse or Cipher, Deadlock tags.
+  - Why: Delay and path matter.
+  - VOD check: Check utility timing with teammates.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=835s)
+- **C1299** [Agent usage] It works like Breach ultimate but you control the start position and direction. It lands after 3 seconds, deals 60 damage per bomb, and is almost impossible to dodge vertically. The only consistent counter is to leave the ultimate completely. It combines with Breach and Fade ultimates and with or against Viper ultimate: it can cover the whole pit.
+  - When: Using Tejo ultimate.
+  - Why: Strong combination.
+  - VOD check: Check ultimate coverage.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=873s)
+- **C1301** [Agent usage] Tejo is a strong counter on open maps such as Abyss and Breeze against meta agents such as Cipher, Deadlock and Viper but not the best pick on those maps. The best maps are the claustrophobic ones: Bind, Sunset, Ascent, Split. On Fracture, Lotus, Haven, Pearl and Icebox he has decent solo carry potential.
+  - When: Choosing Tejo by map.
+  - Why: Map layout suits his delayed abilities.
+  - VOD check: Check agent-map fit.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=1147s)
+- **C1302** [Agent usage] Save the stealth drone for the site execute to scout, reveal and suppress defenders. Use the stun to take the initial space instead.
+  - When: Playing Tejo on attack while executing a bomb site
+  - Why: Spending the drone on initial space wastes the utility that stops defender sentinels and other utility from breaking your team's entry.
+  - VOD check: Check whether the Tejo drone is used before the execute starts for early space, or kept for the moment the team enters the site.
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=839s)
+- **C1303** [Agent usage] Fire the stealth drone so its large radius tags every enemy in line of sight, which reveals and suppresses them, then enter behind it.
+  - When: Tejo attacker about to enter a site that has defender sentinel or controller utility
+  - Why: Suppressed defenders cannot use their abilities to hold the push, and the drone is not seen so defenders do not know where you are coming from.
+  - VOD check: Look for the drone landing in the middle of the site and defenders being revealed and suppressed, with teammates entering right after.
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo). The drone only tags enemies in line of sight, not behind walls.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=878s)
+- **C1304** [Agent usage] Use the stun to deny a rotation route or a hold angle, then move up and take the extra space with the team.
+  - When: Tejo attacker wanting to stop a defender rotation or a peek during a push
+  - Why: The stun pushes defenders back and denies the choke point so the team gains space safely.
+  - VOD check: Check the stun is thrown at a rotation path or hold angle before the team moves up, not thrown randomly.
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo). The stun radius is small, so enemies can walk out of it or it can miss.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=921s)
+- **C1306** [Agent usage] Call for a full team push and combine the ultimate with the missiles and stun, since the whole kit together makes it very hard for defenders to hold.
+  - When: A Tejo player has the ultimate available on attack
+  - Why: The ultimate denies a line, the missiles deny the angles around it, and even weaker teammates can open the site with that much utility.
+  - VOD check: Check whether the team commits to a coordinated site push when the Tejo ultimate is ready, and whether the utility is used together.
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=1000s)
+- **C1307** [Agent usage] Use the two missiles to pressure the dashing entry player and deny her supporting teammates, which isolates her in a one versus one that you win. Use the stun to let teammates peek.
+  - When: Tejo defending a site passively against a dashing entry player
+  - Why: Splitting the attackers apart as they execute lets you take free kills even though Tejo is weaker on defense.
+  - VOD check: Check whether missiles are used to split the attackers apart and create isolated fights.
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo). He is stronger on retakes than on holding a site.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=1118s)
+- **C1357** [Agent usage] On attack use the trip as a recon tool instead of covering flanks, and on defense cover the choke points that your main sentinel is not covering.
+  - When: Playing Chamber as a secondary sentinel
+  - Why: It adds information the main sentinel does not already give.
+  - VOD check: Check whether the trip overlaps with the main sentinel's coverage.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=235s)
+- **C1590** [Agent usage] Use recon agents only as fill-in picks, not as mains, until Immortal 3; they are necessary and good in high Elo on many maps.
+  - When: Recon agents such as Sova and Fade
+  - Why: Below Immortal 3 better agents improve you faster.
+  - VOD check: Check pick type.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1469s)
+  - ⚠ Coaches disagree: play initiators and recon as main versus only as fill until Immortal 3
+- **C1591** [Agent usage] Newcomers and players below Ascendant 1 should main movement and flash agents rated B plus or above; for duelists focus on Jett, Raze, Yoru, Neon; initiators Gecko, Breach, Fade or Sova; sentinels Cipher, Chamber, Killjoy; controllers Omen or Clove.
+  - When: Newcomers choosing a main
+  - Why: Matches the best learning agents for the Elo.
+  - VOD check: Check the agent fit.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1508s)
+- **C1886** [Agent usage] Use the grenade for a reason (pressure enemies, deny an objective, create an easier fight), not just for damage; remember the grenade resets after two kills so you have zero delay in decisions; combine with Breach stun or Fade seize to deny space, but track teammates' utility if they do not communicate
+  - When: Using the Raze grenade
+  - Why: Pure damage throws waste the utility; combos need timing
+  - VOD check: Check what each grenade achieved and whether combos use teammates' utility
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=78s)
+- **C1934** [Agent usage] Avoid them as mains when your goal is improvement because they engrave bad mentality and playstyle and teach little; Harbor needs high game knowledge, Iso lacks versatility and forces 50/50 duels, Deadlock was underpowered
+  - When: Agents with poor solo carry or poor lessons (Reyna, Sage, Sova, Harbor, Iso, Deadlock)
+  - Why: They do not build adaptiveness
+  - VOD check: Check whether the agent teaches adaptiveness
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=1160s)
+  - ⚠ Coaches disagree: Iso recommended for ranked improvement versus Iso to be avoided as a main
+- **C2508** [Agent usage] Group agents by similar gameplay: recon (Sova, Fade), immobile map control (Brimstone, Sage, Viper, Killjoy, Cipher, Astra), pop flash (Reyna, Yoru, KAY/O, Phoenix) and high mobility (Omen, Chamber, Jett, Raze, Neon)
+  - When: Grouping agents by playstyle (not by role) when picking a main
+  - Why: For example Chamber plays more like Jett than Sage
+  - VOD check: Not visible
+  - Exception: Tier placements are Patch/meta dependent (video date, Act 3 era).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=350s)
+- **C2700** [Agent usage] Use a slow Paranoia by throwing it while moving backward
+  - When: Omen defending when enemies rush into the site through choke points (smoke, Jett dash, Raze satchel, Sova lineups)
+  - Why: It gives your allies one or two more seconds to rotate and delays the enemy push, and the enemies at the back stay flashed longer after you finish the first fight
+  - VOD check: Check whether Omen throws a slow Paranoia when defending fast pushes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DBgZodaOp18&t=321s)
+- **C2838** [Agent usage] Use lineups mainly at the start of the round and in post-plant; otherwise shoot arrows by feel.
+  - When: Sova player
+  - Why: Lineups used all the time make you predictable.
+  - VOD check: Check arrow use.
+  - Exception: Coach only describes his own habit.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zBNbIDTYnks&t=1152s)
+- **C3226** [Agent usage] Prefer Sova mostly on defense in solo queue; on attack you rely on your own crosshair placement and shooting and on teammates to take the site
+  - When: Playing Sova in solo queue
+  - Why: Lineups and recon pay off most in a coordinated five versus five, not in solo queue
+  - VOD check: Check whether the Sova reaches value from lineups in solo queue
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=395s)
+- **C3234** [Agent usage] The coach's best composition is Omen, Jett, Raze, Sova and Breach
+  - When: Building a team composition for solo queue
+  - Why: It gives three flashes, recon, smokes, a blind and firepower
+  - VOD check: Compare the team composition with this
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=1065s)
+- **C3356** [Agent usage] Use his ultimate to hit the enemy defusing, wait for the defuse attempt and shoot that enemy
+  - When: When playing Sova in a one versus one with the bomb planted
+  - Why: Sova's ultimate is one of the best at holding plants
+  - VOD check: Check whether the Sova uses ultimate in post-plant instead of earlier
+  - Exception: Patch/meta dependent (Patch 1.04, 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Gwk4iWt2Lz8&t=610s)
+- **C3380** [Agent usage] Prefer Cypher, Sage, Brimstone, Omen, Breach, Sova or Viper over Jett, Raze or Reyna, since duelists add little to team compositions beyond personal firepower.
+  - When: Choosing an agent in a coordinated team environment
+  - Why: Utility agents help the team more in organized play; the coach says Reyna in particular gives little in team play.
+  - VOD check: Check whether the team composition has enough utility and control in a coordinated game.
+  - Exception: Raze gives some extra firepower; coach's opinion in 2020 meta.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cJa2ttFF-0k&t=131s)
+- **C3462** [Agent usage] Use the drone ultimate only if your team is willing to follow it, because the team has to push right behind the drone
+  - When: Playing Sova in solo queue
+  - Why: Sova relies on teammates and has less firepower alone; the drone tag only helps when the team pushes with it
+  - VOD check: Check whether the team follows the drone tag or the ultimate is used without a follower
+  - Exception: Coach's view from the closed beta; Patch/meta dependent (2020 closed beta)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2111s)
+- **C3545** [Agent usage] Pick agents with strong self-reliant abilities (Phoenix, Raze, Brimstone, Sage in the coach's list) for solo queue and agents that depend on coordination (Cypher, Sova, Viper, Breach) for a five stack or tournament play
+  - When: Choosing agents for solo queue versus a coordinated five stack
+  - Why: Team compositions and team play outweigh individual skill in coordinated play, while solo queue needs agents that carry without teammate follow-up
+  - VOD check: Check the agent picked vs the team's coordination level
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=82s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **C3550** [Agent usage] Use the recon bolt to reveal enemies across the map; expect to miss the ultimate against players who dodge or dash
+  - When: Using Sova's recon bolt and ultimate
+  - Why: The recon gives team value but the shock bolt does little damage and the ultimate is easy to avoid
+  - VOD check: Check whether recon info is used by teammates
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=643s)
+- **C3551** [Agent usage] Use the smokes and the wall to retake or take sites, and plant with the ultimate; remember enemy reveal abilities (Cypher, Sova) expose you
+  - When: Playing Viper in a team
+  - Why: Viper has strong site control but is not invisible against reveal agents
+  - VOD check: Check whether the Viper plays around enemy reveal utility
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=724s)
+- **D0210** [Agent usage] Take initial space with the dart, then jump spot and jiggle with hands out each layer, and stun the side from which timing peeks could come.
+  - When: Taking space as Neon without enough teammate utility.
+  - Why: Jiggling lets you take space safely instead of running down and dying to a player who dodges the util.
+  - VOD check: Look at how many layers of space the Neon takes by jiggling and jump spotting versus running straight in.
+  - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=323s)
+- **D0250** [Agent usage] Use the drone to tag even from inside the smoke; a quick drone tag is worth the risk.
+  - When: Playing Sova on a site in a clutch or when you have drone available.
+  - Why: Rarely done by Sova players but it gives info and damage.
+  - VOD check: Look for drone tags from inside a smoke.
+  - Exception: It is pretty scary to do.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=879s)
+- **D0268** [Agent usage] Save the dart for the site hold.
+  - When: Defending as Sova.
+  - Why: It is so good for sight holds.
+  - VOD check: Look at when the dart is used.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=3426s)
+- **D0934** [Agent usage] Focus on agent mastery and identity: learn your role and your agent's specifics (for example Sova lineups, wall bangs, rotate timings, starting positions and how to stop a rush on Ascent), and build a playbook for each map
+  - When: Playing in Platinum to Ascendant
+  - Why: Roles are duelists entry and make space, initiators support teammates, controllers smoke and lurk or anchor, and sentinels hold space and lurk. Agent knowledge makes you more impactful than teammates and enemies
+  - VOD check: Check agent-specific knowledge such as lineups, timings and positions
+  - Exception: Mechanics training should continue but is less of a focus.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pV0w5ldGHvU&t=215s)
+- **D1032** [Agent usage] Know that your teammates are rotating with you and that if your teammate dies you are in a retake, and retaking with an Operator is not ideal
+  - When: Rotating as the B supporter or mid player after your Sova dies
+  - Why: The mid player is effectively the B rotator, so leaving a teammate alone costs the round
+  - VOD check: Check the behavior after taking a shot and dashing away leaving a teammate alone
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kAPXKMw_jq0&t=560s)
+- **D1035** [Agent usage] Know the entry pathing and dash before the smoke or drone pops, using common entries such as the up dash at top gen, and time the dash and execute with teammates
+  - When: Entering a site as Jett
+  - Why: Dopai says the best Jetts know entry pathing and pop dash before the drone, and the bar should be higher for an Ascendant player
+  - VOD check: Check when the dash is used relative to the drone and smoke
+  - Look for on screen: Check whether Jett times her entry dash onto the Ascent A site generator/box area before teammate smoke or drone utility pops.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kAPXKMw_jq0&t=715s)
+- **D1248** [Agent usage] Do not throw the recon dart blindly at the start; hold a shock dart for the rush and use it on the entrance, and take the scans when the attackers are in the dart's area. Different bounces and charge levels land in the same area but with different timing, so pick the one that matches the timing you need.
+  - When: Sova defender on Ascent at the start of the round against an enemy rush.
+  - Why: The pro lands shock and recon darts as timed utility on the rush instead of spending them early, and he lets the enemy walk into the scan.
+  - VOD check: Check whether the Sova uses the dart on the rush timing or throws it before enemies arrive.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LcoFo97mQnc&t=44s)
+- **D1249** [Agent usage] Use a recon dart aimed at the revealing area so the scan clears the lurk and shows the window and B Main push, and use the info to decide where to go.
+  - When: Sova defender on Ascent wants to find or clear a lurker or the push coming through a window area.
+  - Why: A dart placed on the lane the lurker uses gives you the info without exposing yourself.
+  - VOD check: Check whether the recon dart covers the lurk lane before the player rotates or holds.
+  - Look for on screen: Look for a Sova recon or scan blue effect over the window area and B main and check the player decides rotate or hold based on it.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LcoFo97mQnc&t=88s)
+- **D1250** [Agent usage] Learn a set of different dart lines for each site and entrance (A site, B site, mid), and spam the ultimate down known lanes for the mid walk-up and the catwalk. The pro has a different dart for each push.
+  - When: Sova defender on Ascent has the ability to hold darts and Hunter's Fury through the round.
+  - Why: The pro plays off his utility and ultimate spam instead of relying on aim, and he gets multiple scans or damage from known lanes.
+  - VOD check: Check whether the Sova uses practiced line-ups per push and lands damage or info, or throws random darts.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LcoFo97mQnc&t=177s)
+- **D1251** [Agent usage] Play for your dart to land on the site and use known Hunter's Fury spams, because this pro defends mostly with utility and spam instead of taking raw aim duels.
+  - When: Defender with a Sova on defense is viewing the whole round.
+  - Why: A Sova who plays off his utility gets value without taking risky duels; the pro wins rounds this way.
+  - VOD check: Check whether the Sova's kills come from dart and spam damage or from open gunfights.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LcoFo97mQnc&t=361s)
+- **D1252** [Agent usage] Aim a bit lower for the dart landing in the intended area, since aiming higher makes the dart travel farther. Check the landing spot and adjust.
+  - When: Sova throws a shock dart from spawn or a distance toward the A site on Ascent.
+  - Why: A higher aim carries the dart farther, so you overshoot.
+  - VOD check: Check where the dart lands relative to the intended spot.
+  - Look for on screen: Check the crosshair height at release: dart aimed a bit lower lands in the intended spot; compare where the dart ends relative to the aim point.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LcoFo97mQnc&t=506s)
+- **D1253** [Agent usage] Throw a recon dart onto A from your position even from a random corner; the coach notes you can throw an A dart from almost anywhere, so use it to help your teammates.
+  - When: Sova attacker needs to help his team take A site on Ascent.
+  - Why: A dart on site gives info for the teammates entering.
+  - VOD check: Check whether the Sova throws a dart onto the site before the team enters.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=LcoFo97mQnc&t=806s)
+- **D1416** [Agent usage] Throw the eye while running down so you can see more enemies and follow up with Prowler, instead of being stuck. Get on site with the team; do not stay back the whole round.
+  - When: Fade throws the Haunt eye while standing in one spot and only scans some enemies
+  - Why: Scanning three people but only being able to shoot one wastes the info, and staying back means you cannot help the team.
+  - VOD check: Check where the player stands when throwing the eye and whether he gets on site or sits back and survives last.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XMvbXNlxtiA&t=110s)
+- **D1418** [Agent usage] Use the ultimate to add a Prowler to the trail, combining ult with Prowler and swing with it, instead of using it only to know where enemies are.
+  - When: Fade uses her ultimate
+  - Why: The ult gives free trails for the Prowler, which is its main benefit in the coach's opinion.
+  - VOD check: Check whether the Fade player uses Prowler with the ult for the push.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XMvbXNlxtiA&t=317s)
+- **D1479** [Agent usage] Pick agents that can fight off their own utility and are self-sufficient, such as Skye (self flash, smokes, dog) or Fade (dog, swing, eye), rather than those that rely on teammates. Skye is better than Breach for a selfish initiator, since Breach is encouraged to use util for teammates.
+  - When: Choosing an agent in solo queue
+  - Why: In solo queue you cannot count on teammates to use your utility.
+  - VOD check: Check whether the player's agent works without teammates.
+  - Exception: Patch/meta dependent (video date unknown); Breach is good with global long range utility if teammates use it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LQ9BBahlJf0&t=161s)
+- **D1481** [Agent usage] Use the Fade util close range and peek off it: dog, swing, eye, in an easy combo.
+  - When: Fade in solo queue
+  - Why: All of her util is close range and easy to use.
+  - VOD check: Check whether Fade peeks off her own util.
+  - Exception: Patch/meta dependent (video date unknown).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LQ9BBahlJf0&t=243s)
+- **D1657** [Agent usage] Treat Skye as a fighting agent: flash, fight, dog, fight; if you want to play for info, play Sova or Fade. If you want early info on Skye, dog early or flash early on A; do not throw info in the middle unless you are fighting
+  - When: Skye player plays for info most of the time
+  - Why: The info Skye gets from mid is not worth the cost, and Skye's kit is made for fighting
+  - VOD check: Check what Skye's utility does: whether the dog and flash are followed by a fight
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EOb8U5UykqM&t=188s)
+- **D1837** [Agent usage] Pop Dash early, before rounding the corner, because you already know they are fighting there; and when you see the fade eye call cancel or speed up.
+  - When: Jett attacking when the enemy Fade throws her eye and you decided to speed up
+  - Why: Dash needs to be active before the fight starts or it is useless; the player decided to speed up but did not have Dash ready.
+  - VOD check: Check when the Dash is primed relative to the contact.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=945s)
+- **D1856** [Agent usage] Know the better timings for each ability and be comfortable with your util, because Sova cannot set himself up for duels as easily as other agents: the drone cannot peek for you and shock deals at most 75 damage and may miss.
+  - When: Sova player taking their own duels
+  - Why: Lack of comfort with utility makes you lose timing on duels.
+  - VOD check: Check whether the player's duels start before their utility has landed or after it is gone.
+  - Exception: Dart plus shock peek can still work.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=286s)
+- **D1862** [Agent usage] Play more aggressively with more useful utility, or pick an agent whose utility is close range, like Fade, so you can take space with it.
+  - When: Player has good aim but loses duels because utility is not useful or aggressive enough
+  - Why: Close-range utility lets you take space and duels more easily than Sova's.
+  - VOD check: Look at which of the player's utility actually creates duels.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=530s)
+- **D1949** [Agent usage] Consider Fade, which is strong on Icebox, because the dog is more intuitive and she can take a fight herself afterward.
+  - When: Player cannot use the drone well and wants a similar agent
+  - Why: Fade can take the gunfight after her utility.
+  - VOD check: Check whether the player is comfortable with the drone.
+  - Exception: Patch/meta dependent (video date 2022-10-29).
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=485s)
+- **W1064** [Agent usage] Use your shock darts proactively and on time instead of delaying them; hook known enemy positions early because they are the hardest ability to use well and very valuable.
+  - When: Playing Sova and you have a clear target for shock bolts
+  - Why: Delaying the shock dart means the moment of value has passed; he calls hoarding or late use a common silver mistake.
+  - VOD check: Sova player with unused shock darts at round end, or throwing them seconds after the target has already moved.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=14pAaugt3So&t=453s)
+- **W1124** [Agent usage] Hold your haunt for a short while instead of throwing it immediately; listen for B contact in the first five seconds, and use it to get value if they come, or leave if they do not.
+  - When: Playing Fade on pistol round with a haunt available
+  - Why: On pistol rounds teams generally five stack and make noise to hit a site, so you can tell quickly; throwing it instantly counters only a slow play.
+  - VOD check: Fade throwing haunt at round start on pistol round when the enemy is likely to rush.
+  - said by woohoojin (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=iD5At8kjTLY&t=1030s)
+- **W1404** [Agent usage] Treat the knife as two outcomes: if it tags nothing, have the duelist peek behind your flash; if it tags someone, have the duelist take space freely
+  - When: When playing KAY/O or another Recon initiator with a duelist on your team
+  - Why: The knife gives the info that decides what the duelist does, and knife without planning the result wastes the information
+  - VOD check: Check whether the duelist and KAY/O coordinate on the result of the knife
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=1629s)
+- **W1835** [Agent usage] Dog from a bit further back so you can pull out your gun in time and follow the dog, and release the dog early once it will clear the corner so you are ready to shoot if it tags someone; do not dog too far back because the dog is faster than you
+  - When: You send Fade's dog (Prowler) into an angle and want to follow it with your gun
+  - Why: You are ready to shoot immediately if it tags an enemy and the dog still gets around the corner
+  - VOD check: Check if the player's gun is out and aimed when the dog reaches the enemy or tags
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=1110s)
+- **W2086** [Agent usage] Play the position and role the pros give that agent on that map and do not freestyle your plan; make your pre-round plan consistent and reproducible, and only adapt mid-round to what the enemy does; for example on Haven an Omen jump spots C long, flashes, and anchors flank and short smoke
+  - When: It is the pre-round on a map and you have chosen an agent such as Omen or Sova style roles
+  - Why: If your initial plan strays from high level play it limits your potential like making up chess openings; consistent plans allow the team to follow them
+  - VOD check: Check whether pre-round setups and agent positions match pro defaults, or if the player uses a position no pro uses (for example Omen on A at ramps)
+  - Exception: Adapt freely in the middle of the half when the enemy does something unexpected.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=10mUnrhmp7s&t=825s)
+- **W2361** [Agent usage] Do not use utility that only advertises your position when you already know where the enemy is; instead pick whether to push the enemy toward one site and set up accordingly
+  - When: A Sentinel uses a recon or camera that reveals nothing and only shows the enemy that you are there
+  - Why: The recon in his example was only advertising to the enemy team, telling them not to push; when the enemy explodes out you must choose a site, so you cannot keep them back all round
+  - VOD check: Check what the recon or camera revealed and whether the enemy reacted to it
+  - said by woohoojin (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=1179s)
+- **W2618** [Agent usage] Point out the problem in the enemy formation (for example a hold that does not fight cat) and propose how to attack it; if the team ignores you, go with them since playing with the team matters most
+  - When: Recon initiator has a good read on an enemy weakness but the team ignores the plan
+  - Why: The initiator's job is to identify patterns and point out issues; team play beats a lone plan
+  - VOD check: Look for rounds where the initiator's call goes unheard and the player then breaks from the team
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JHN4yjv4hh4&t=1842s)
+- **W2621** [Agent usage] Use one dog for info and hold the second for fighting, ideally on a known enemy location to help a teammate peek; do not throw both just for the same info
+  - When: Fade player is deciding whether to use both Haunt dogs on an enemy position
+  - Why: Like Skye's two flashes, one is for info and the other is a fight ability, and the second dog did not add anything the first did not already give
+  - VOD check: Look for rounds where both dogs are used for info on a main and nothing is left to support the fight
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YYs5_-ijcoU&t=293s)
+- **W2669** [Agent usage] Use the dog for contesting space (for example when the enemy plants) and jump out right after it tags, rather than using it for info; use the eye for recon
+  - When: Enemy is planting and the initiator has a dog available
+  - Why: If the dog hits the planting enemy, they cannot see or fight back while planting and a jump out gets a free kill; the dog's role is to contest space
+  - VOD check: Look for dogs thrown during a plant with the player staying back instead of jumping out
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=ZmNZDxlqA4A&t=213s)
+- **W2840** [Agent usage] Use the drone to take space for the team onto the site rather than sitting back covering the flank, and ask the controller to give you the spike so you can plant after you drone.
+  - When: Your team has smokes set and you have a drone available in a duelist-heavy composition
+  - Why: With three duelists, the job fits you as a bodyguard who clears space so the main entry player can dash out and survive, and covering flank does not suit this round.
+  - VOD check: Check whether the drone user uses recon before the team execute or only watches teammates fight for space.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x2jWLdEhUd4&t=727s)
+- **W3408** [Agent usage] Throw the Recon about two seconds later than normal
+  - When: Sova versus a pipes push
+  - Why: They cannot walk up and break it
+  - VOD check: Check the Recon timing
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=OcV-kZnClrc&t=1232s)
+- **W701** [Agent usage] Consider playing Sova on this map because the agent has a lot of impact here, and Viper often struggles against the trips.
+  - When: Playing solo queue on Breeze when trying to climb.
+  - Why: Sova's recon and lineups break traps and have a large impact on the map.
+  - VOD check: Check the agent choice of the player on Breeze.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1307s)
+- **W875** [Agent usage] Send the Prowler toward the spot where the lone defender usually hangs back, and fight with it, even crouching behind it for cover
+  - When: Playing Fade on defense when attackers are hitting one site and a defender commonly hangs back at the far link position
+  - Why: You do not have to keep steering the Prowler once it is sent, and it works as a body block because your bullets pass through your own Prowler while enemy bullets do not
+  - VOD check: Fade player who throws the Prowler and then ignores it, or fights without using it as cover or a blocker
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JipByQrA-gU&t=36s)
+
+## Agents
+
+- **W3322** [Agents] Pick a flash initiator such as Skye or Gekko instead of a Recon agent
+  - When: Choosing an initiator on Split
+  - Why: Woohoojin says Split is the worst map for a Recon initiator, and what matters is whether the agent has a flash because that changes positioning
+  - VOD check: Check the initiator pick on Split and flash availability
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8FgzmwJhUAo&t=734s)
+
+## Aim training
+
+- **C2498** [Aim training] Go to the drones in the practice range, track a drone while it strafes; if you skip pixels and miss a lot lower sensitivity, otherwise raise it as long as control stays
+  - When: Testing tracking sensitivity
+  - Why: It lets you set sensitivity as high as your tracking allows
+  - VOD check: None
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QxtfkSMwcGA&t=400s)
+
+## Attack
+
+- **C1242** [Attack] Destroy enemy Sentinel utility on B site and in garage as a default play: Sova shock the tripwire, Killjoy nanoswarm the turret, take garage control, smoke, destroy the turret, and reset.
+  - When: Executes are not working on Haven attack.
+  - Why: Defenders win by having too much information.
+  - VOD check: Check utility clear.
+  - Look for on screen: Look for the player damaging a robot or turret in front of them with a bolt or nanoswarm before pushing; flag a push into B or garage with the turret or tripwire still alive.
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=914s)
+- **C1282** [Attack] Place the ultimate from the tower covering the whole back site so the enemy cannot run, then guided salvo on the two locations combined with the stun to cover every position.
+  - When: Executing A site on Lotus with Tejo after the drone reveals one enemy at the back site and one in the drop.
+  - Why: Everyone is put in a bad position and cannot run.
+  - VOD check: Check utility coverage.
+  - Look for on screen: Look for the attacker placing the area ultimate from the tower over the whole back site, followed by rocket (salvo) hits on the two revealed enemy spots combined with the stun.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=720s)
+- **C1294** [Attack] Use the drone to reveal enemies and let teammates in CT spam through the paper walls for free kills; the same works on any map with penetrable walls.
+  - When: Enemies push B site on Lotus.
+  - Why: The drone is a better Recon Dart.
+  - VOD check: Check team spam.
+  - Look for on screen: Look for Sova or another initiator revealing an enemy behind the green panel wall and teammates shooting through the wall
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=398s)
+- **C2863** [Attack] Do not play A short as Jett. Let teammates with flashes or Raze and Sova utility clear it. Buy a light shield, a Classic and the updraft.
+  - When: Playing Jett on Haven attack, first round, while teammates clear A short
+  - Why: Every corner in A short is a pure 50/50 gunfight, with Bucky, Judge or Operator possible, and Jett's utility cannot safely clear that many angles.
+  - VOD check: Check whether Jett enters A short in round one or goes to A long.
+  - Look for on screen: At round start as Jett, check whether she leaves through the A Lobby toward A Long or walks into A Short; the rule wants her away from A Short in round one
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=157s)
+- **D1561** [Attack] Use a grenade run-through to take A main; securing A main control is how important it is on Ascent. If you struggle, commit your grenade to it
+  - When: Ascent attack where Jing-style Raze or Fade nade control of A main is possible
+  - Why: A main control lets the team execute A with space
+  - VOD check: Check whether the team has A main control before executing
+  - Look for on screen: On the run toward A main, check that Raze has the grenade equipped (not the knife or gun) and throws it ahead of the team before anyone enters A main; check team minimap dots stay behind her until the grenade lands.
+  - Exception: The boom bot was nerfed, so the old lineup no longer works.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=585s)
+- **D1562** [Attack] Jump peek first to see where defenders are, throw grenade toward dice or hell or the gen area, and go out after throwing; rarely double satchel into the site. Hold after the grenade and go in with the drone and the team
+  - When: Executing A site on Ascent as Raze after A main control
+  - Why: Jump peeking tells you where to throw, and running in with the team is more consistent than double satchels
+  - VOD check: Check peeks and utility order on the A execute
+  - Look for on screen: At the A Main callout look for the sequence: jump peek first, then grenade toward dice or hell or gen, then she holds; flag a double satchel into site or a grenade thrown after she has already entered.
+  - Exception: Double satchels can be learned if you want but you can still reach Radiant without them.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=706s)
+- **D1609** [Attack] Only take top mid if you have a plan, such as to go up the catwalk right away and take cat control; peeking market and then scaling the catwalk should be the plan. Otherwise, if your Sova dart is on B side, pressure A main instead
+  - When: Initiator starting top mid on Ascent while the other initiator is bottom mid
+  - Why: Top mid is the shortest route to cat and being there without a plan does nothing for the team
+  - VOD check: Check what the initiator does after reaching top mid and whether they go to cat
+  - Look for on screen: After the kill at Mid Top check the player goes up cat right away (minimap path to cat) or goes to A main pressure; flag standing on top mid with no plan.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=209s)
+- **W1146** [Attack] Do not leave one player alone to push a split such as Fade by herself; pair players, for example Fade with Reyna or Jet, and coordinate the utility so a second person can contest the space.
+  - When: Attacking Pearl A with a split
+  - Why: Putting the whole round in one player's hands means that if she dies you almost surely lose the round; pros call the split and the util to take A main.
+  - VOD check: A split where a lone player contests an area with no partner, followed by a loss when that player dies.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Y_7LG5uCK3Y&t=1198s)
+- **W1168** [Attack] Throw the Recon dart and drone out together: as you drone out the dart lands back and scans the Operator, so the Operator must break your drone and fall back, letting the team scale up.
+  - When: Attacking Breeze against an Operator holding A while the enemy plays Viper orb and trips on B
+  - Why: The Operator cannot fire two bullets at once, so the dart plus drone forces them to react and fall back and your team can push the site.
+  - VOD check: Sova on attack throwing only a drone and not using a dart combo against a known Operator.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=678s)
+- **W1455** [Attack] Pair the Sova Recon dart into tiles with a KAY/O flash that pops at the same time so they cannot break the dart, and have a player on catwalk with a Guardian or Operator spam the tagged spot; without an Odin use a second player to break the armor
+  - When: On Ascent attack when you expect an enemy to be tucked in tiles and the team has Sova and KAY/O
+  - Why: The half-blinded enemy cannot break the dart, the dart tags them in the tuck, and the spam from catwalk kills them without anyone else having to come out
+  - VOD check: Check whether the Recon and the flash are thrown together and whether a player is ready to shoot the revealed spot
+  - Exception: This is a gamble that expects them to tuck in tiles.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=23s)
+- **W1511** [Attack] Play slower and lurkier: for example send two up B main and three up A main and hold, expecting them to swing one main for info
+  - When: On Ascent attack against a comp with weak Recon, for example no hard Recon and only a turret
+  - Why: Without Recon they must peek angles early to find out where you are, and you can punish those peeks
+  - VOD check: Check whether the team uses a slower pace against a team that cannot gather info
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TwVJ5TEGfd0&t=420s)
+  - ⚠ Coaches disagree: W3008 says commit to one main; W1511 says send players up both mains
+- **W1531** [Attack] Have two players make noise and presence on showers, send a drone or recon through the teleporter, and have Jet stay quiet on long and dash up on the enemy who reacts to the teleporter, getting a free kill.
+  - When: Attacking Bind with a team that has a drone or recon, a Jet, and wants to beat the teleporter rotation
+  - Why: The noise and recon draw the defender into reacting at the teleporter, and the quiet dasher punishes it.
+  - VOD check: Attackers pressing showers with utility while one player stays silent on the opposite side and dashes in after the enemy shows.
+  - Exception: Needs the quiet player to stay unseen; if the defenders hear that player the plan fails.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xf-W-yz6pWk&t=1101s)
+- **W1633** [Attack] Put up the Viper wall, then shift walk out of it; the enemy has to fight you and cannot pop flash through the wall to punish you.
+  - When: Attacking Breeze against a team with no initiator, no pop flash and no drone or recon
+  - Why: Without initiators the defenders cannot clear or flash through the wall, so the wall gives a safe walk-out.
+  - VOD check: Attackers using a wall and shift walking out against defenders with no initiator.
+  - Exception: Does not apply if the defenders do have initiator utility.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=47s)
+- **W1669** [Attack] Smoke the bricks area and walk up with no noise, then take contact together
+  - When: Attacking when the enemy has no Sova or other info tool and you want mid pressure
+  - Why: With no recon on their team, a quiet walk up cannot be scouted and gets you in with surprise
+  - VOD check: Attackers shift walk behind a smoke into the area without sprinting, then get the first kills
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=h818VLmDrhE&t=119s)
+- **W2283** [Attack] Throw the smokes for Tree and Heaven the same way as a normal A hit, throw the fast A dart for noise, and use a satchel on Catwalk to split the enemy attention
+  - When: The attack team wants a fast A hit and needs it to look like a normal A execute
+  - Why: Making the fast hit look like the default A execute makes the defenders hold their usual positions and gives the team time to take space
+  - VOD check: Check the timing and placement of Tree and Heaven smokes in the fast A round versus the default A rounds
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7k1UhXiQCfQ&t=938s)
+- **W2401** [Attack] Route so that the whole back site is exposed to you at once and keep all the danger in view; do not squeeze in between boxes unless sure nobody is on the back platform
+  - When: The team enters a site with no info (no recon) and routes between boxes
+  - Why: Entering between boxes exposes you to enemies on both sides; the good route kept the Omen threat in view with two knives and a Shorty
+  - VOD check: Look at the entry route and from how many sides the entering player can be shot
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X0IIk2HcyLI&t=1480s)
+- **W2418** [Attack] Shoot the dart from a safe place: start in a spot, break the dart and teleport across, or have your teammate shoot the dart for you, then throw the smoke and flash; do not shoot from the island side
+  - When: The team plays C side and the Sova is shooting recon darts from a place that reveals that the team is there
+  - Why: You do not want them to know you are on that side, because it is like an island and you can get stuck there
+  - VOD check: Check the dart location and whether the team has an escape from the island
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=1483s)
+- **W2425** [Attack] Do not throw the smoke that locks back site control when your team already has site control; save it for when you need to buy time or fight for back site
+  - When: Omen smokes the back site where teammates already have control and Sova is already on site
+  - Why: That smoke gives you back site control at the cost of giving the enemy some front site control, so it helps teammates exit CT; when the team already has the site, it is a needless reduction of your own control
+  - VOD check: Check the context of the smoke: who controls the site, and where teammates are
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=1921s)
+- **W2482** [Attack] Use target utility: dog or drone first to see where the enemy is, then target your smoke or stun where the info appeared.
+  - When: Executing with a Viper, Omen and recon agent comp
+  - Why: A smoke off the spot where the enemy was spotted isolates that player, whether there are one or two mid defenders, and forces help calls.
+  - VOD check: Look for smokes thrown blindly versus smokes placed where drone or dog just saw an enemy.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1044s)
+- **W2850** [Attack] Treat the scanned mid area as clear and take the space right away, hold angles on Market and scale in with one smoke, instead of waiting.
+  - When: On Ascent attack, your Sova recon dart lands in mid and does not tag anyone
+  - Why: Taking mid control creates pressure and lets you smoke and hit on a moment's notice, while without it you get funneled toward B main and stay slow.
+  - VOD check: Check whether the team takes mid right after a clear dart and whether they fight for Market.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=W5d1sfPCUcY&t=225s)
+- **W3062** [Attack] Bring utility such as a drone before pushing the Chamber, unless you are going all in.
+  - When: You are pushing arcade into a Chamber who has been playing there
+  - Why: Contesting space means less information, and an unscouted peek gives a Chamber a free shot.
+  - VOD check: Player entering arcade without recon utility while a Chamber is known there.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JOqLLnNrHiE&t=1363s)
+- **W3113** [Attack] Have Brimstone smoke deep mid, Sova dart Market, and Jett dash off the dart to appear in a surprising spot.
+  - When: You are on attack on Ascent with Brimstone, Sova, Killjoy, Reyna and Jett and want mid control on an economic disadvantage round
+  - Why: The enemy aims at the dart to shoot it and Jett arrives elsewhere with surprise.
+  - VOD check: Jett taking Market or mid without a smoke and dart setup.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=784s)
+- **W3114** [Attack] Smoke one of the top mid or catwalk positions, then pressure the other with a recon dart and take mid.
+  - When: You want mid control on Ascent
+  - Why: The player at cat has linear peeking options and the top mid player gets stuck with no good escape routing; once smoked and recon is on them, it is hard to push out.
+  - VOD check: Attackers fighting for mid with no smoke and no recon.
+  - Exception: Pop flashing out of the smoke is possible but a coin flip.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=954s)
+- **W673** [Attack] Do not stop to break enemy utility when you are the one who must peek first or follow; leave it to the teammates behind you, and keep your priority on peeking the first angle
+  - When: You are second in line behind a bodyguard player and an enemy utility such as a Recon dart or a boombot or eye appears
+  - Why: The player faced backwards reloading and shooting the eye in the first-in-line position; he gives his own example of dying to a boombot because it was not his job to shoot it and the teammates behind should have
+  - VOD check: Look at whether the player in first or second position wastes time on utility such as breaking a Recon
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=36548s)
+- **W870** [Attack] Smoke key spots and insert the Sage first to take away the enemy's info
+  - When: Attacking Haven against a team that has no recon or info utility
+  - Why: The enemy team has no recon, so denying all their info wins the Haven mini game
+  - VOD check: Attack where the team slowly walks in without sending Sage or smokes first when the enemy has no info agents
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mIf6sqEH7uE&t=568s)
+- **W886** [Attack] Throw the eye deep enough to reveal both the close waterfall and back default spots, practice it until it is reliable, and tell the team pre-round that it clears these spots
+  - When: Fade eye on a C hit when you want to reveal the defenders
+  - Why: If the eye does not clear both spots your team gets fake information, so you must only call it when you are sure
+  - VOD check: Fade player who throws an eye that misses one of the common defender spots, or calls clear without being sure
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JipByQrA-gU&t=1296s)
+- **W888** [Attack] Treat the smoke as the trigger to cancel the fast A and hit B fast, and sell it with utility such as your Fade eye
+  - When: Attacking with a neutral smoke thrown down that makes A hard to push for both teams
+  - Why: A smoke makes pushing through it hard for both sides, so it is a good time to change the hit. You can use the same idea on defense
+  - VOD check: VOD where the team hits one site and cancels after a smoke goes down, versus one that commits into the smoke
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JipByQrA-gU&t=1585s)
+
+## Attack execution
+
+- **B0400** [Attack execution] Fake with bodies: make footsteps and throw utility at A, then TP across mid and take a peek, then TP to B; after a Sova dart and insta rotate, swing with two people at the real site with confidence.
+  - When: Faking a site as Veto with a Yoru and Sova.
+  - Why: Fakes with bodies that actually fight are the most powerful in ranked; people see two people insta swing and rotate.
+  - VOD check: Check whether fakes are only utility or include actual bodies.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=i4OskUOAS7w&t=185s)
+- **B0461** [Attack execution] Trade space: take space on their weak side of the map, even without full information.
+  - When: The enemy takes space on one side and your team's Sova falls back.
+  - Why: It forces them to react and speeds up your decisions; you can do it everywhere on the map.
+  - VOD check: Check whether the player takes space after the enemy does.
+  - said by bonkar (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=A7j5PtROtJw&t=1168s)
+- **C0055** [Attack execution] Swing for kills immediately in these windows (for example a jet stuck in a corner and the Cipher pin removed, with enemies under Sova dart pressure) and finish the round
+  - When: Enemies are heavily pressured or distracted by your teammate or your own utility
+  - Why: Enemies distracted by utility cannot take clean fights
+  - VOD check: Look for opportunities where enemies are pressured and the player acts
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YMryVozNwpA&t=235s)
+- **C0579** [Attack execution] Abort and regroup to a different site, keeping your location secret; go A again
+  - When: Your fake plan is compromised, for example enemy drone sees your team on the planned site
+  - Why: The enemy now knows where you are and at least one or two enemies rotate; hiding your location keeps them guessing
+  - VOD check: Look for continuing a compromised plan
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=1358s)
+- **C0675** [Attack execution] Buy Ghost, two smokes and Shrouded Step; clear A main by jump spotting or info, spam the box position if you expect enemies to peek, ask a recon or flash agent to scout A main if enemies might be aggressive
+  - When: First round Omen on Breeze A attack
+  - Why: The box is spammable with medium and high penetration weapons
+  - VOD check: Check pre-round utility requests
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=333s)
+- **C0844** [Attack execution] Jump spot, move to the next angle, engage from there, scale up and clear off angles, jump spot again; always clear the two angles at A long even with recon; reveal enemies on the left and right mid-dash, dash into the position, hold it until teammates enter, focus on short, and then fight together; precision over speed; never isolate a fight when your team is elsewhere
+  - When: Executing Haven A site as Jett
+  - Why: Scaling faster than teammates leaves you alone and exposed
+  - VOD check: Check whether Jett dashes in before teammates arrive
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=uKVmaIN_Bes&t=839s)
+- **C0932** [Attack execution] Use rechargeable or low-value utility such as Omen paranoia or a recon or flash to take the first space; jump spot the area and still expect a Chamber teleport and clear angles one at a time
+  - When: Clearing the initial space for B site
+  - Why: Using cheap utility keeps the valuable utility for the execute, and an empty jump spot does not prove the angle is empty
+  - VOD check: Check what utility is used for the first clear and whether angles are cleared one at a time
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=555s)
+- **C0938** [Attack execution] Expect enemy utility and aggression (Breach stun or flash, Kayo, Chamber), clear one angle at a time, check behind boxes and short, then execute with teammates; if pushed back, use pop flash, paranoia and recon to retake
+  - When: Taking A main (the aiming area) on Corrode attack
+  - Why: Attackers peek defenders first in this area and there are no one-way smokes at the start of the round, so regaining control is easier than on Ascent A main
+  - VOD check: Check whether players clear angles one at a time and whether they push into A main while ignoring enemy utility
+  - Look for on screen: At round start check the HUD label 'A Lobby' then watch the push into A main: one angle cleared at a time, with the player waiting for enemy utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1070s)
+- **C0939** [Attack execution] Smoke the front, focus on taking elbow control rather than pushing through A short, and let one teammate lurk and surprise late; keep in mind high-pen spam through the wall from recon agents
+  - When: Attacking A site in the first round or in eco, half-buy, force and bonus rounds
+  - Why: Pushing through A short with a smoke is risky because enemies can peek out; taking elbow makes pressure on the site easier
+  - VOD check: Check whether the team prioritizes elbow control rather than short in these rounds
+  - Look for on screen: Look for the dark purple smoke at the elbow lane in the opening seconds and check that the team takes elbow control before moving to short.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1180s)
+- **C0941** [Attack execution] Use a default execute: smoke short, use recon or flash for the left side and for elbow, and play with teammates; do not try to clear box and elbow alone
+  - When: Taking A site sectors in full buy rounds without recon
+  - Why: Without recon you are sandwiched between the box and the elbow and cannot clear one first without being hit from the other
+  - VOD check: Check whether a lone player tries to clear box or elbow without utility or teammates
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1290s)
+- **C1278** [Attack execution] Destroy Sentinel setups as soon as the round starts, such as Cipher trips on Bind A, using the salvo directly or the drone to reveal first. Then the salvo recharges after 40 seconds and you can have it again for the actual execute. Take space or destroy setups, cut the noise for 40 seconds, then execute.
+  - When: Teammates play slow or default a lot and you have Tejo.
+  - Why: It puts pressure on enemies and resets cheaply.
+  - VOD check: Check whether the player resets executes.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=437s)
+- **C1305** [Attack execution] Scout first with the drone to find and suppress the Viper or other controller, then bombard the common defender angles with missiles and add a stun inside the lamps or on the site.
+  - When: Attacking A site on Bind with Tejo
+  - Why: Combining reveal, suppress, missile denial and stun takes extra space in a safe way and removes the defender's smoke or wall utility from the fight.
+  - VOD check: Look for the order drone, then missiles on common angles, then stun, before the team enters A.
+  - Look for on screen: Look for the Tejo opening the circular map overlay and placing missile strikes on common defender angles in A site after the drone scout; check stun placement near the lamps follows the missiles before the team enters A
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=961s)
+- **C1428** [Attack execution] Buy a Classic, light shield, two smokes and two shrouded steps. Teleport into the corner and use the teleport as a recon tool, reveal yourself and see where the enemies are. Smoke the screens and the top of the generator, move up inside the smoke and isolate enemies into 1 versus 1 gunfights, before they hurt your teammates.
+  - When: Omen first round on Icebox attack, safe option with Classic
+  - Why: You make space for your allies and can also flank from behind.
+  - VOD check: Look for teleport use as recon and smokes used to isolate fights.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=515s)
+- **C1451** [Attack execution] Expect an early Kayo knife and an early Fade reveal for information and dodge them while pushing A. When you meet a one-way smoke on A, use a cage so teammates can cross it, and use a second cage to cover.
+  - When: Attacking A on Ascent against Kayo and Fade
+  - Why: These are very common early plays on Ascent.
+  - VOD check: Look for the team dodging these abilities.
+  - Look for on screen: Look for the team walking into a one-way smoke on Ascent A and a cage thrown to let teammates cross it, with a second cage covering; check that early knife and reveal abilities are dodged
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=354s)
+- **C1556** [Attack execution] Tell the Cipher to place a camera at a spot and the Gecko to flash through the window for elbow; if teammates do this you need no utility, otherwise use a pop flash. Without recon or flash do not die in the main areas or choke.
+  - When: Pushing A on Sunset with a Cipher and a Gecko
+  - Why: Teammate utility makes your own utility unnecessary and saves it.
+  - VOD check: Check calls to teammates.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=479s)
+- **C1679** [Attack execution] Always pre-aim the top position because an Omen teleport or a Jett or Neon using the ropes can kill you; never peek from the belt without recon and initiator utility; do not swing 50/50 without the teleport. Keep the crosshair higher on top-to-bottom clearing.
+  - When: Pushing onto the belt
+  - Why: Enemies can come from above by ropes or teleport.
+  - VOD check: Check pre-aims at the belt.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=560s)
+- **C1749** [Attack execution] Path safely: with two pop flash characters (Phoenix, Skye) do not path through B main where you can be pop flashed; hold until Sova's drone clears, and if the drone is destroyed before, use a smoke as cover and contest. Expect pop flash characters to play aggressive toward main positions.
+  - When: Pathing onto B main with enemy pop flash agents
+  - Why: Pop flash characters easily flash, kill and leave.
+  - VOD check: Check pathing choice.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1520s)
+- **C1909** [Attack execution] Clear properly: first jump spot to bait shots and reveal enemies, then contest with proper crosshair placement; second push enemies back with utility such as flash, dog, recon drone; third cut the pie if enemies can hold multiple horizontal and vertical positions; if teammates do not cooperate use your Boom Bot or nade to push enemies back
+  - When: Teammates push fast through a main area of the map such as A main, B main or mid
+  - Why: Pointless deaths in main areas are the most common; always expect enemies anywhere and play as if paranoid
+  - VOD check: Check main-area deaths and whether teammates use jump spot and utility
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=1555s)
+- **C1915** [Attack execution] Make sure nobody dies in B main before your execute: clear every corner, use a double bait, pop flashes, Cypher camera, Skye flash, jump spots, and your own Boom Bot or nade; on A use Cypher camera, Omen flash on contact, Sova recon dart at elbow; take the elbow first about 90 percent of the time and then execute
+  - When: Pushing B main or A on Sunset
+  - Why: Dying early in the main area ruins executes
+  - VOD check: Check utility used before execute
+  - Look for on screen: Look for recon or camera utility (Cypher camera, Skye flash or hawk, Sova dart) placed before anyone walks into B main or A elbow; check no teammate dies in B main before the execute and elbow is taken first
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=2004s)
+- **C1986** [Attack execution] Slow down. Wait, spam the smoke and use recon like a Sova drone to reveal enemies instead of pushing through a choke guarded by close-range weapons such as Judges
+  - When: A fast push into a site where the enemy Omen instant-smoked main and your own suppression showed enemies inside it, and a teammate already called that enemies play close to the smoke
+  - Why: A delay of a few seconds is better than walking into a choke held by shotguns, a mistake that cannot be fixed after you commit
+  - VOD check: Team pushes through a smoke choke after an info call that enemies are holding it close-range
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=580s)
+- **C2103** [Attack execution] Always clear the spot behind the wooden box even if you are not the first one pushing, because enemies like to hide there. If you have no Sova or recon, use Jett's updraft ability to clear angles and scout for enemies
+  - When: You go through A main on Pearl
+  - Why: Enemies hide behind the box and trigger-discipline kills
+  - VOD check: Team pushes through A main without clearing behind the wooden box
+  - Look for on screen: Look for the attacker clearing right behind the wooden box and an updraft or recon used to scout it before the team passes.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=M-dZx7ogq9w&t=473s)
+- **C2134** [Attack execution] Use the Judge to pressure enemies in lamps and get easy map control for your team. Fight for map control on A side. Pushing lamps with Jett is the most broken play on this map. Wait for recon agents to reveal enemies before executing a short push
+  - When: You play Jett on Bind, you won the first round, and it is round two or a bonus round against full buys
+  - Why: Jett can abuse any close-range weapon in main areas; the Judge is also useful in bonus rounds against full buys
+  - VOD check: Jett pushes lamps on Bind without close-range weapon or recon info
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LxHsVBKTNlM&t=40s)
+- **C2187** [Attack execution] Dash into your generator smoke and push out from left to right clearing the whole site. Make left and right flicks in the middle of your dash to clear as many angles as possible for your team because the dash is also recon. Aggressively peek again when the dash resets
+  - When: You are Jett on Ascent attack site entry (classic entry)
+  - Why: Dash also works as recon
+  - VOD check: Jett dashes into the site without flicking angles
+  - Look for on screen: Look for the Jett dashing into the smoke and clearing left then right with flicks during the dash, then peeking again when the dash resets.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yfq58dRyET4&t=625s)
+- **C2190** [Attack execution] Do not enter a site like this with Jett. Do not overexpose yourself. When dashing flick left and right to clear all angles and corners for your team since the dash is a recon tool. This execute is the worst you can do with that agent
+  - When: Rank tell, Platinum clip as Jett: the player enters a site in the open with too much crouching and the enemy could be anywhere
+  - Why: The player overexposes himself and dies very easily, and did not clear anything with his dash
+  - VOD check: Jett dashes into a site without flicks and without smoke
+  - Look for on screen: Check on Haven C site entries whether Jett dashes into the open around the default box without smoking first or flicking to clear both sides of the box.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=BAVrfOjXJf8&t=239s)
+- **C2756** [Attack execution] Smoke the area of the map your allies will engage first; with Sova, smoke a bit deeper around the pizza area and ask Sova to recon the front of mid, then penetrate enemies back toward market.
+  - When: Allies push mid only from the mid link
+  - Why: The smoke covers the push and the recon reveals and damages the enemies on the first contact.
+  - VOD check: Check mid smoke location and whether Sova recon follows.
+  - Look for on screen: Look for a dark navy smoke sphere blocking the lane at the front of mid, placed slightly deeper than the entry point, with allies entering right after it.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=445s)
+- **D0045** [Attack execution] Have your utility routine set before the round: where you shock, where you place the dart (high enough to scan behind the box and the right side), where you pre-smoke based on info, and your post-plant routing. Decide routings and post-plant positions before the game.
+  - When: Rushing a site on attack with a fast exec
+  - Why: If your exec utility is automatic, you do not need to think mid-round and your mental stack stays free.
+  - VOD check: Check whether the player uses the same exec utility in the same order each round.
+  - Look for on screen: Check whether Sova fires a practiced recon bolt setup from B Main (rather than improvising) as part of a fast B execute.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=1175s)
+- **D0089** [Attack execution] Play dynamically off drone info, keep diving heaven while the jet clears the site, and make sure the player on heaven cannot get free kills from spam.
+  - When: Attacking Abyss with a double dive composition
+  - Why: Diving heaven denies free spam kills, and the double dive makes entries easier.
+  - VOD check: Check whether the attackers hard entry every round or use the dive options.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=1828s)
+- **D0106** [Attack execution] Use a mid eye lineup to scan the mid area and steal the mid fight, and know which spots it misses, since it does not scan a player hugging bottom mid or going wide left.
+  - When: Attacking Corrode with a Fade or Sova style info lineup into mid
+  - Why: A mid scan gives your team a fight in mid, but it has blind spots.
+  - VOD check: Check whether the mid scan lands and which defenders it misses.
+  - Look for on screen: Check that the lineup is aimed from the spawn toward the small hut-like block on the wall ledge and that the scan lands over mid; note which players at bottom mid are missed.
+  - said by dopai (agreement 1); coached rank: Radiant (NA ladder rank 18); [source](https://www.youtube.com/watch?v=yVV89rVas3E&t=170s)
+- **D0208** [Attack execution] Use that safe window to fight the other angle together with your teammates, such as the A link fight.
+  - When: A dart or scan gives you several seconds of safety from one angle while a teammate fights another.
+  - Why: The dart buys about five to ten seconds of safety from CT, so you can fight with your homies.
+  - VOD check: Look for a player committing to a teammate fight right after a dart gives safety from another angle.
+  - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=218s)
+- **D0230** [Attack execution] Wide swing onto the ledge for head elevation, check with the drone, smoke, updraft dash, clear close left and close right, then go to the top site to hold the spawn flood.
+  - When: Entering the site on Abyss as Jet.
+  - Why: This sequence checks for close enemies first and then holds flood from a safe spot.
+  - VOD check: Look at the order of the entry and whether the close angles are cleared first.
+  - Look for on screen: Look for Jett standing at the wall edge next to an already-placed smoke on Abyss, then check the order: wide swing to the ledge, drone check, smoke, updraft dash, close left and close right cleared before going to top site
+  - said by dopai (agreement 1); coached rank: Radiant (rank 2 in EU, rank 1 earlier that day); [source](https://www.youtube.com/watch?v=kpAtOcli4yk&t=1092s)
+- **D0234** [Attack execution] Either five-man rush or play a 1-3-1 to deny early info, and call for teammates utility if you want to go quick.
+  - When: Attacking on Sunset against a defense with an early recon on A and an early camera on C.
+  - Why: It beats the defense's early info and gets the team in sync.
+  - VOD check: Look at what the attackers do against early recon and camera and whether utility is called.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 2 in EU, rank 1 earlier that day); [source](https://www.youtube.com/watch?v=kpAtOcli4yk&t=1882s)
+- **D0249** [Attack execution] Learn a fixed rush utility sequence: aim the dart at the branch with one bounce and half charge, jump around the corner with the team, start back site and shock the mid site trip, then rush.
+  - When: Initiator rushing C on Haven.
+  - Why: It is super important for initiators to know the rush util so they can execute quickly.
+  - VOD check: Look at the initiator's utility sequence during a rush.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=778s)
+- **D0256** [Attack execution] Use an early drone tag and then dart for the rush, and run the tagged enemy down.
+  - When: Rushing A on Haven as Sova.
+  - Why: An early drone tag is really good for rushes.
+  - VOD check: Look at the early drone and dart before a rush.
+  - Look for on screen: Look for Sova using drone or dart early in the round on Haven A approach and an enemy being tagged on the minimap before the team rushes; check the player runs the tagged enemy down
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1294s)
+- **D0258** [Attack execution] Use the drone mid-exec to get tags to continue pushing through smokes.
+  - When: Executing a site as Sova against smokes.
+  - Why: Tags let your team keep pushing.
+  - VOD check: Look at when the drone is used during an exec.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1596s)
+- **D0263** [Attack execution] Smoke the red ping spot and dart the blue ping spot so the dart scans the library peak and clears the green walk down, then fight that angle with your team.
+  - When: Taking mid on Ascent as Sova.
+  - Why: The common smoke on blue and dart on red lets enemies walk down the green ping.
+  - VOD check: Look at the mid default and whether the walk-down is covered.
+  - Look for on screen: Look for Sova on Ascent mid with the map open or utility thrown: a smoke on the red-ping spot and a scan dart on the blue-ping spot, then check the library peak and the walk-down are covered before the team fights
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=2379s)
+- **D0264** [Attack execution] Use a Sova dart and a Yoru flash each round on A, then hit A or teleport back and go B.
+  - When: Running a default on Abyss attack.
+  - Why: Dopai thinks this is probably the best default you can do on the map.
+  - VOD check: Look at the default utility and where the team ends.
+  - Exception: From another team.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=2481s)
+- **D0265** [Attack execution] Give the bomb to someone else.
+  - When: You carry the bomb while playing a utility-heavy role such as Sova on Abyss.
+  - Why: Carrying the bomb while using the whole kit playbook feels awkward and gets you killed.
+  - VOD check: Look at who carries the bomb.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=2810s)
+- **D0274** [Attack execution] Walk down first with shift so you do not give your position away, use the dart info, then preaim and peek tight so you are not exposed to the outside.
+  - When: Taking a short or tight peek on attack with a recon dart available
+  - Why: Walking in and preaiming off info is safer than instantly swinging off a barrier and keeps you from being exposed to far angles.
+  - VOD check: Check that the player walks, uses recon info before the peek and takes the angle tightly rather than wide.
+  - Look for on screen: When pushing down Haven A Short toward the arched doorway, check whether the player shift-walks to stay silent, uses recon info before clearing, and peeks tightly along the doorframe instead of swinging wide into outside angles.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=998s)
+- **D0313** [Attack execution] You can insta peek out of your smoke on one side to look at one angle while the smoke covers the other side, then flick back to look at the first angle after the smoke fades. Works better with a drone tag, dart or flash to peek off.
+  - When: Jett entering a site with a smoke and dash
+  - Why: The smoke gives cover from the right while you look left. Coach does not normally advise instant swings out of smoke because you do not buy time.
+  - VOD check: Check whether the swing out of smoke is covered on the other side and whether recon or a flash supports it.
+  - Exception: Patch dependent (2026): the coach does not like doing it after the Jett smoke nerf.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=606s)
+- **D0346** [Attack execution] Take the fight off the timing instead of waiting to use the smoke first; worry about smoke later.
+  - When: A teammate dart has found an enemy and someone is fighting but you wait for your smoke
+  - Why: The player pulled out the device at the wrong time every time and lost the swing.
+  - VOD check: Check whether the player takes the fight off the teammate info or delays for a smoke.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=1041s)
+- **D0436** [Attack execution] Let the drone make first contact so you do not die, then smoke dash out. If you make a bad entry dash, just throw another smoke.
+  - When: Starting an execute on attack with drone and smoke dash
+  - Why: First contact by the drone keeps the entry alive, and a re-smoke fixes a bad dash.
+  - VOD check: Check whether the drone or the Jett takes the first contact.
+  - said by dopai (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=YczrbYeeQHg&t=223s)
+- **D0439** [Attack execution] Re-smoke and sit in the smoke, let your teammate scale, then move to the right side.
+  - When: Executing against a dart or other utility that forces a slowdown
+  - Why: Slowing down kept the Jett alive, and lack of space leads to panic about every angle.
+  - VOD check: Check whether the Jett panics when there is no space.
+  - said by dopai (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=YczrbYeeQHg&t=334s)
+- **D0442** [Attack execution] Send the Fade prowler early to clear B main, then wall, back up, jump out, throw molly, smoke, throw a high flash, jump out, and clear close right.
+  - When: Executing B on Summit attack with Phoenix, Fade, and Clove or Omen-style smokes
+  - Why: Dopai calls the Phoenix B execute really strong; the wall and flash clear anyone close so you can scale out.
+  - VOD check: Check the order of utility in the B execute: prowler, wall, molly, smoke, flash, jump out.
+  - Exception: Patch/meta dependent (video date, Phoenix recently returning to the meta; Summit is new).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=496s)
+- **D0467** [Attack execution] Plan in steps. Step one is to peek off the drone and take space. Step two is to scale to back site and drop smokes. Then pick one route (for example the right side), plan where to go for the post plant, and set up a crossfire there, such as holding the walk up and then peeking out.
+  - When: Planning a Breeze execute with Clove and a drone
+  - Why: Having steps means you know what to do after you make it through the choke.
+  - VOD check: Check if each step of the plan happens in order: drone peek, scale, smokes, post-plant crossfire.
+  - Look for on screen: On footage look for the steps in order: drone peek, scale to back site, smokes, then a post-plant crossfire; compare the route with the lines on the strategy board.
+  - Exception: Example only; Dopai chose the right-side route just for the example. Callouts in captions are garbled.
+  - said by dopai (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=ze8hjbrOI-U&t=658s)
+- **D0476** [Attack execution] Wait for the drone to give info, then peek, then hold; do not hold the angle or watch the mini map and AD strafe in place.
+  - When: Waiting for information before peeking, with a drone
+  - Why: The drone info gives you the first contact and makes the peek safer.
+  - VOD check: Check that the player peeks after the drone info and not before.
+  - said by dopai (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=ze8hjbrOI-U&t=467s)
+- **D0480** [Attack execution] If the drone cleared close left, scout right side with Clove, or go left and scale with the drone since it cleared the close space. If you know you won the round, play safe.
+  - When: Using the drone to decide where to scale
+  - Why: Using drone info avoids random decisions; when ahead, you do not need risky plays.
+  - VOD check: Check whether the player's route matches where the drone cleared.
+  - said by dopai (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=ze8hjbrOI-U&t=587s)
+- **D0545** [Attack execution] Try a 3-2 split toward B (three arcade, two B main) instead of 4-1. Pair it with anti-flood utility on gen smokes. A B main hit is viable only with Neon and Tejo; otherwise an arcade split is better. Contacting A with no utility, or going one drop on eco, is a decent plan.
+  - When: Choosing how to split on Fracture attack in ranked
+  - Why: With 2 on B main it is comfortable to run through the B main smoke and hold gen to stop the spawn flood; with 4-1, the solo B main player has to play slowly and cannot hold gen.
+  - VOD check: Count how many players are on B main and arcade in the split and whether gen is held against the flood.
+  - Look for on screen: Do not look for this in footage; count players on B main versus arcade at the split (3-2 toward B), check that Neon and Tejo are present before a B main hit, and look for anti-flood utility on gen smokes
+  - Exception: Patch/meta dependent (2026 guide, Neon and Tejo comps; 4-1 is common on other maps like Haven).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=788s)
+- **D0548** [Attack execution] Use double missiles (one for the box and one for the tower) and let Neon scale tower safely, then all take the space and fight the anti-flood together.
+  - When: Attacking B main with Neon and Tejo on Fracture
+  - Why: Tejo missiles clear box and tower and Neon stun hits tower and slant, so a five-man B main hit becomes viable.
+  - VOD check: Check the missile and stun order on the B main hit.
+  - Exception: Patch/meta dependent (2026 guide, Neon and Tejo comp).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1077s)
+- **D0650** [Attack execution] Put the TP on the edge toward B while taking A main, use the Yoru flash with Skye dart, farm ult orbs and then TP back to your teammates or into the site
+  - When: Yoru on Sunset taking A main control
+  - Why: Lets you gain control and info, orb farm and reposition
+  - VOD check: Check whether the Yoru is placing TPs for escape and info
+  - Look for on screen: Look for Yoru on Sunset A main throwing the teleport toward the B-side edge and flashing, then using the teleport back to teammates or the site.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=545s)
+- **D0663** [Attack execution] Clear every angle with intention: trace the edge of each angle, add pauses, and commit to a wide swing at the end; use jump spot on an angle that the dart will clear
+  - When: Clearing angles with thorough peeks
+  - Why: Very thorough clears let you kill with less micro adjustment and set you apart from many duelists
+  - VOD check: Check whether the duelist cleared angles in small slices and with pauses
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=79lUKMUr5iM&t=377s)
+- **D0705** [Attack execution] Take space aggressively: wide swing cat and mid, molly to clear pizza, use an Omen smoke and dart, and walk up mid to catch the Killjoy; do not be defined by your role
+  - When: Sentinel who is not five manning a rush
+  - Why: Roles do not matter to Nats; he knows what to do and flexible players catch the enemy off guard
+  - VOD check: Check whether the player stays in a role instead of adapting
+  - Look for on screen: Check the sentinel walks up mid with a smoke or molly placed ahead (pink dome) and clears pizza, wide swinging cat and mid rather than holding passive.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=597s)
+- **D0759** [Attack execution] Pause on the first angle while the drone clears, shift walk up top white, hard clear angles like snowman and jiggle the up down angle
+  - When: Duelist entering with a Vandal on Icebox B
+  - Why: Small details on when to jiggle are why he does not die often on entries
+  - VOD check: Check shift walk and jiggle placement
+  - Look for on screen: Check on Icebox B Site whether the player pauses at the white box and rope corner while utility clears before shifting up and clearing the elevated angle and far lane.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F45TP9dwn6M&t=682s)
+- **D0761** [Attack execution] Wait for the drone then shift walk closer so you have a shorter dash, combo dart plus stun, then follow the info (such as jet at graffiti) and hold the CT flood
+  - When: Entering a site with a duelist after the drone info
+  - Why: Close dash distance and util combos make the entry safer
+  - VOD check: Check the timing with drone and dart
+  - Look for on screen: Check after drone or teammate info whether the player moves up close to the doorway edge and follows the info past the smoke instead of peeking dry from far back.
+  - Exception: In ranked you might continue after a drone is broken
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F45TP9dwn6M&t=794s)
+- **D0795** [Attack execution] Match your pacing to your partner's utility and follow their util on rounds, dodging blinds and running through smokes with the technique
+  - When: Duoing with a Fade or other initiator on attack
+  - Why: Following teammate util lets you rush sites fast
+  - VOD check: Check whether the player stays close to partner utility
+  - Exception: Against eco rounds particularly
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=o6R95gblskQ&t=290s)
+- **D0984** [Attack execution] Be patient, play behind cover and wait for utility to do its work, then dash forward with teammates after a tag or bite, but do not force it. Value your life
+  - When: Entering as a duelist with teammates' utility (for example a Sova drone or Skye dog)
+  - Why: Zekken lets the util do the work and does not expect VCT-level utility and trades. Dopai himself stands right behind the dog or drone to get an instant kill
+  - VOD check: Check whether the duelist forces entry before utility has acted
+  - Exception: With Raze Zekken stays right on the Skye dog tail, since the satchel has a delay compared to an already activated dash, and this may be map-specific.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=pmkYrCQLuAo&t=105s)
+- **D1045** [Attack execution] Default generic strong: a 1-3-1 with the controller or Sentinel on one wing, three toward mid (initiator, duelist, flex such as Raze) and one on the other wing, to establish mid control and break Sentinel utility. Another default is the Sentinel holds mid, the rest take space, such as a 2-2 with a Sova dart long and join short
+  - When: Calling a default on attack
+  - Why: The goal is to find out what is happening and what the defense setup is by burning utility, getting some kills and map control
+  - VOD check: Check what the default is trying to learn and whether it is executed
+  - Exception: The 1-3-1 is described for Haven as the example map.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=345s)
+- **D1159** [Attack execution] Do not force the execute pacing without initial util; adjust the timing.
+  - When: Executing a site while the team has no initiator utility available (initiator AFK, no Sova)
+  - Why: The team is not playing double initiator so the execute lacks info.
+  - VOD check: Look for executes without any information utility.
+  - said by dopai (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=3om_Kfx3z9s&t=133s)
+- **D1846** [Attack execution] Use walls and abilities to fight through mid-site together and plant on the safer side, with each player assigned a job such as wall, drone or plant.
+  - When: Attackers are executing a site with limited utility from their duelist and support
+  - Why: Using utility to make a safe fighting lane and giving each player a job keeps the group together.
+  - VOD check: Look for attackers who enter a site without walls or utility cover and split up with no assigned job.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8Maxc5y4mnU&t=390s)
+- **D1861** [Attack execution] Use the recon dart early to take mid control and help teammates, and save the drone for when you are about to execute.
+  - When: Single initiator on attack
+  - Why: Early mid control helps the team, and the drone is most valuable at the execute.
+  - VOD check: Check whether the initiator uses utility into a site early with no teammate able to follow.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=490s)
+- **D1891** [Attack execution] For phase one take control of B Long and of Hookah before executing, for example with a Fade dog long and a Sova drone hookah, so both areas are cleared without a fight.
+  - When: Attacking B site on Bind
+  - Why: Without initiator utility to clear B Long and Hookah you are forced into dry duels there.
+  - VOD check: Look for attackers pushing B Long or Hookah with no utility.
+  - Look for on screen: Use the planner as an orientation aid: in footage check on the Bind minimap that one attacker group is clearing B Long and another is on Hookah, each with utility such as a dog or drone, before the B execute begins.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TCphGrvROT8&t=0s)
+
+## Calling
+
+- **W241** [Calling] Choose between displacing it with recon and drone or selling opposite pressure before returning with recon available.
+  - When: A lone Operator is likely defending the intended site
+  - Why: Both options target the sniper’s position while avoiding an unsupported dry peek.
+  - VOD check: Track the rotation cue, remaining time and actual recon cooldown.
+  - Exception: Do not assume the sniper moved without a reason to believe it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Ng5uNBOVYDk&t=1050s)
+
+## Clutch
+
+- **C1488** [Clutch] Keep your location secret and avoid footstep sounds. Use known info, for example open the wall, go up and engage from the ropes rather than stomping around. Do not use the ultimate at low health if the Sova can shock-dart you.
+  - When: In clutch scenarios
+  - Why: The enemy does not know where you are, and footsteps sell your position.
+  - VOD check: Look for footstep noise in a clutch.
+  - Look for on screen: On Icebox as Viper in a late-round clutch, check whether the player keeps the green wall between herself and enemies and moves quietly toward elevated angles like ropes instead of running into the open.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1579s)
+- **C2046** [Clutch] Expect the enemy to play more aggressive because it is impossible to win passively on the site. Use recon or utility to reveal enemies
+  - When: You are in a 2v1 or similar and the enemy has the spike planted
+  - Why: Enemies cannot play passive on site and win
+  - VOD check: Retaker waits passively and loses a duel
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=168s)
+- **D1874** [Clutch] After the kill, check for remaining utility such as a Fade dog, then take an unexpected position and wait for the enemy to tap the spike, and peek out slowly rather than insta-peeking.
+  - When: After getting a kill in a clutch against a team with utility left
+  - Why: The enemy might fake the tap, so a slow peek avoids dying to a fake.
+  - VOD check: Look for insta-peeks into a possible fake defuse.
+  - Look for on screen: Check after getting a kill in a clutch whether the player ducks into an off-site spot like Lamps and waits for a spike tap instead of insta-peeking.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=eO5S36LWQDY&t=78s)
+
+## Communication
+
+- **B0123** [Communication] Tell your teammate to run with you or wait, and call for help in mid when you know a Cypher is there; communicate which player stays and which rotates.
+  - When: Sova and Reyna or another anchor play the same space and a teammate could be pinged
+  - Why: Calling helps teammates play off each other; there are known enemy positions.
+  - VOD check: Listen for calls asking for help in mid.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=567s)
+- **B0193** [Communication] Tell the Phoenix not to take the fight and play long range yourself; do not just assume it will be fine.
+  - When: Sova has the guns and expects to win but the Phoenix might take a bad fight in mid door
+  - Why: You are correct to play long range and chill, but telling the Phoenix is better than relying on yourself.
+  - VOD check: Listen for the Sova calling teammates to avoid a bad fight.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=169s)
+- **B0243** [Communication] Make calls simple: if a rush on B fails and you saw a bad dart, call rush B again next time and just tell the Sova to move the dart, then let everyone else play; do not over-micro people.
+  - When: Player asks how to balance gunfights and micro calling
+  - Why: Short targeted feedback keeps the team playing and you can focus on your own gunfights.
+  - VOD check: Listen for lengthy calls versus short targeted ones.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=911s)
+- **C3496** [Communication] Open the mini-map and ping from it to mark where abilities should be dropped (for example a spot behind a wall for a Sova ability or a spam through a wall)
+  - When: Using pings and the mini-map in a match
+  - Why: Pinging on the map shows exactly where to throw utility and is useful in many ways
+  - VOD check: Look for whether the player uses pings and map marks during rounds
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IL27y7SCxag&t=474s)
+- **D0244** [Communication] Coordinate the round-two buy with the team and call a plan for the eco round, for example everyone flood together with a smoke and dart.
+  - When: Round two or an eco round in ranked, and you want the team to do something together.
+  - Why: Even on eco, calling a shared plan gives the team a chance; Dopai respects that he does it in ranked.
+  - VOD check: Look at whether the player calls buys and a plan on eco or round two rounds.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=136s)
+- **D1842** [Communication] Call who you are using utility for and what you have left (for example telling a teammate you will drone for them, or that you are saving an ability), and ask teammates for what you need such as a wall or push timing.
+  - When: Team is about to use or has used utility and needs to coordinate
+  - Why: Clear utility calls let teammates time their peeks and pushes to your utility.
+  - VOD check: Look for players who throw utility silently or push before the supporting utility lands.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8Maxc5y4mnU&t=85s)
+- **D1950** [Communication] Call the play: tell teammates before the round that you are doing an instant dart deep for a fast A hit and make sure they are ready, because the strat itself is good.
+  - When: Team rushes a site on Icebox with a deep dart and the team is not ready
+  - Why: The deep dart scans pull the defenders out while teammates close the front, but it fails if the team is not warned.
+  - VOD check: Check whether the call was made before the rush.
+  - Look for on screen: When Sova prepares an instant deep dart in Icebox Attacker Spawn during buy phase, check whether teammates are staged to rush off it and the play is called before the barrier drops.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=485s)
+- **W1103** [Communication] Call it again as you throw it, for example saying you are throwing the Recon and to give three seconds, even if you mentioned it in the pre-round.
+  - When: You have a Recon or other utility that you are waiting to throw at a precise moment
+  - Why: A pre-round plan is not enough; teammates may disagree on exactly when the moment is, so the live call syncs them.
+  - VOD check: Recon thrown with no live warning while teammates are only relying on a pre-round plan.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=5B8dh6SBoPg&t=426s)
+- **W1223** [Communication] State how the team will take it (which agents, what utility, who goes first) instead of just saying we need it; recognize when the team comp lacks Recon and cannot take it
+  - When: You say we need to take or contest an area, like mid, but the team lacks the tools to do so
+  - Why: He agrees that taking mid is correct but you are not calling how, and taking mid with no Recon is not possible until the Operator is under pressure
+  - VOD check: Calls such as we need mid with no plan or utility and teammates then die one by one
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=1630s)
+- **W1473** [Communication] Assign who clears which angle: let the wider player, such as Sova, watch the main and clear only the necessary four angles instead of seven, and let the wider player launch the fight
+  - When: On attack when your team scales out of a site and no one knows who clears which angle
+  - Why: Without a plan everyone clears everything and the player snaps between angles; whoever is wider to the angle can launch it and teammates can wingman
+  - VOD check: Check whether each player has a clear angle to watch when exiting a site
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=2805s)
+- **W1691** [Communication] Only give a specific util call when you are directly involved and need it to play off it; otherwise say the goal, such as whether it is a B hit, and let them choose how
+  - When: You want to tell a teammate how to use their utility, such as telling a Cipher where to place a trip or a Sova where to recon
+  - Why: The teammate knows their agent better than you statistically; backseat util calls annoy people and get ignored
+  - VOD check: IGL calls specific util placements for a teammate who is far from the action, repeating it every round
+  - Exception: You can call it if you will fight off the util, but do not do it too often with one teammate.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x4cZpT1THoY&t=881s)
+- **W1890** [Communication] Use a sub-optimal strat early in a half to condition the enemy (for example a Recon in a site and a Jet updraft that mean nothing), then use the same signal to actually take space in a later round such as an eco
+  - When: You want to control the flow of a half (igling) rather than one round
+  - Why: The enemy learns the signal means nothing and slows their rotation, then you win a round with it; strat calling is a single round while igling is controlling the half
+  - VOD check: Look for repeated utility patterns that were shown on purpose in earlier rounds and then used differently
+  - Exception: Not recommended for Gold lobbies; call basic strats there. It is hard and only some players have the energy for it.
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=EXH0UJbgFlc&t=1133s)
+- **W2106** [Communication] Ask your information agent (for example Fade or another initiator) to collect information first, do not rely on the teammate to do it unasked
+  - When: You are holding an angle with an OP and the enemy is trying to find you
+  - Why: The enemy needs information to hit you, so teammates with info abilities should reveal the enemy for you; you want your OP to make contact on your terms, not make an assumption when we did not have to
+  - VOD check: Look for an OP who pushes without asking for recon from a teammate who has a recon ability
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=QLlu5nN-WDQ&t=1240s)
+- **W2183** [Communication] Call the agent and the location clearly, for example fade yellow, and navigate the dart looking only at the mini map
+  - When: You use a recon dart or dog to scout and spot an enemy
+  - Why: Without a clear call the teammate may not know where the enemy is and wastes five seconds clearing; looking at the mini map gives you what the dart saw
+  - VOD check: Listen to comms after a dart for agent name and location and see if the player looks at the mini map during the dart
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=c26pvXHbUtY&t=1401s)
+- **W2449** [Communication] Use the exact callouts (Art versus A Link) and give a specific instruction to a specific teammate, such as swing A link off me, Omen
+  - When: You call out the position of an enemy (for example Fade) and teammates mix up A Art and A Link
+  - Why: If the enemy is on Art you can come up to the corner and finesse cover; if she is on A Link you cannot push up and must contest the corner; Omen does not know your voice or position so a vague call makes him search
+  - VOD check: Listen to the callouts and see if the specific teammate and location are named
+  - Exception: He says callouts are learned from higher ELO players and may differ in EU.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=1ZU2rv9NZxE&t=859s)
+- **W2608** [Communication] After the team ignores your calls, stop going alone: play with the teammates who did not come and build your own plan around them; do not walk catwalk-style spots solo
+  - When: Initiator asks the team to come with them for a split, the team does not follow, and the initiator throws recon and walks into a contested area alone
+  - Why: The attempt to coordinate was right, but walking alone after the team refused made the play a dry solo fight
+  - VOD check: Look for the player entering a contested lane alone right after a failed call, with no teammate within trade range
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JHN4yjv4hh4&t=227s)
+- **W3088** [Communication] Say exactly who is where when you call, for example specifying that Sova is short when you called the 120.
+  - When: You call damage or a position and there are several teammates nearby
+  - Why: Teammates need the exact position to use the call.
+  - VOD check: Calls like a damage number without positions.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=XU2wm5z4WeQ&t=1111s)
+- **W670** [Communication] Do not worry about macro or recon yourself; if a teammate calls for a plan like waiting for Sova recon in the pre-round, follow their call; your own job is the simple flowchart with no thought process
+  - When: A low-rank player is tempted to think about Sova recon, macro calls and what the enemy might do
+  - Why: Random Silver enemies have the same level of macro as random Silver teammates, so macro is not what decides rounds; the fundamentals are
+  - VOD check: Look at pre-round discussion and whether the player follows a teammate's call without overthinking
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=36175s)
+- **W866** [Communication] Follow the teammate who makes the call, and leave utility and recon timing calls to them
+  - When: Pre-round plans or calls about waiting for a teammate's recon or utility
+  - Why: The player is the follower, so thinking about it only slows them down
+  - VOD check: Player who ignores a teammate's pre-round call or stops to debate the timing of utility
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mIf6sqEH7uE&t=246s)
+
+## Crosshair placement
+
+- **W669** [Crosshair placement] Keep laser focus on head height; do not worry about whether someone lurks, whether Cipher has a cam, or whether Recon has been used; rotate fast off noise and aim at head height
+  - When: Defensive rounds for a low-rank player after rotating to a noise
+  - Why: Knee-height crosshair placement on the rotation loses the fight and points; head height is the main thing for the defense homework
+  - VOD check: Look at crosshair height during rotations when the gun is out versus knife or flash out
+  - Exception: He is lenient on hard vertical angles but says level ground peeks with a low crosshair are inexcusable.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=35584s)
+
+## Decision making
+
+- **C0581** [Decision making] Do not force the fight; move to a position that sets up a refrag setup, wait for the enemy to peek you or fight the teammate, and check crosshair placement before taking shots
+  - When: In a solo situation against a Tejo who does not know about your teammate
+  - Why: Applying pressure and letting teammates kill gives near zero chance of dying
+  - VOD check: Look for forced 1v1s when a safer crossfire was available
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=1562s)
+
+## Defense
+
+- **D1784** [Defense] Do not sit passive on the small site; fight Mound first, make them use utility (flash, dog, drone, turret), and then fall back.
+  - When: Defending a small bomb site without sentinel utility
+  - Why: Passive site sits lose to a rush, and fighting the Mound first removes their utility before the site hit.
+  - VOD check: Check where defenders sit and how much utility they take from the enemy before falling back.
+  - said by charlatan, dopai (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=emZleioO_bk&t=715s)
+- **B0124** [Defense] Start in a spot like A positions or mid and shove darts or cross with Sova and then be the rotator; avoid fighting from the one area with a wall-bangable box because it is a really bad spot.
+  - When: Sova on Sunset defense choosing a start position
+  - Why: There are several fine starts but some spots can be wall banged.
+  - VOD check: Check where the Sova starts and whether they fight from the box.
+  - Look for on screen: Look at where the Sova starts on Sunset: in A positions or mid, with darts shoved or crossed, and check he does not fight from the wall-bangable box area
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=600s)
+- **B0125** [Defense] Try playing Market and darting above the enemy team when they go in, then spam there; it gives a lot of value and is underrated; try starting Market some and darting above them when they hit.
+  - When: Sova on Sunset defense and the enemy is going in
+  - Why: Darting above the enemies gives spam value without exposing yourself.
+  - VOD check: Look at where Sova starts and where the dart is placed.
+  - Look for on screen: Look for the Sova starting at Market then darting to land above or toward B site when the enemy hits, then spamming from there.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=636s)
+- **B0129** [Defense] Strong Sunset defenders flank the splits when the enemy does this, especially with teammates who have stall utility in Garage; use Sova to dart these positions and rotate between them.
+  - When: Enemy attack splits across the map and Sova defending on Sunset
+  - Why: Sova is strong into these splits and it is how big-play players win.
+  - VOD check: Check whether the defenders react to a split by flanking or rotating.
+  - Look for on screen: Look for defenders reacting to a split by flanking or rotating between the circled positions, with Sova darts on those positions, especially with stall utility in Garage
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=854s)
+- **B0194** [Defense] Start in different positions; on Breeze you must be alive and active with Sova; starting at the nest is solid because you can be anywhere on the map, but vary the position.
+  - When: Sova on Breeze defense starting in the same spot every round
+  - Why: Variation keeps you unpredictable and the nest lets you reach the whole map.
+  - VOD check: Check how many different start positions the Sova uses over a half.
+  - Look for on screen: Compare the minimap dot at the start of each round over a half; flag the same spot every round.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=200s)
+- **B0196** [Defense] Spam the wall when they plant and spam the area as they rotate in the double door; shot dart toward the lobby is also fine; you can do a lot of damage with spam on this map.
+  - When: Sova on Breeze defense when the enemy plants or rotates through a door
+  - Why: Spam through walls and doors gives free damage.
+  - VOD check: Check whether the Sova spams objects on the plant.
+  - Look for on screen: Check Sova has the bow out with a charged bolt around the plant and doors; flag bow staying holstered.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=251s)
+- **B0197** [Defense] Fall back to make the range longer and the angle better; throw the dart high for speed and an awkward angle for enemies; throw it somewhere high instead of low; if you are on top of the bridge fall back first.
+  - When: Sova on a bridge-type position throwing a low shot dart toward an angle
+  - Why: Longer range gives a better whip and higher shot darts are faster and harder to fight.
+  - VOD check: Check the dart height and the position of the player relative to the angle.
+  - Look for on screen: Look for the Sova position relative to the bridge and the rings (dart range): check the Sova falls back before throwing the dart high toward the angle.
+  - Exception: Standing closer is fine if a teammate holds you.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=283s)
+- **C0820** [Defense] Buy a Classic, light shield and Headhunters (or light shield, two Headhunters and a Trademark); put the Teleport on the roof and hold an aggressive tight angle wide; if recon hits you, eat it and try to kill one enemy; then take the off angle, drop toward top mid, take another headshot and slowly return to your team for the retake
+  - When: First round Chamber defense on Corrode as the solo sentinel
+  - Why: The Teleport lets you scale to an off angle and hold a tight angle wide for a pick
+  - VOD check: Check the buy and the first round position of the Chamber
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=302s)
+- **C1234** [Defense] B site is your default on defense. Start around mid for information and to destroy enemy recon like Cipher cameras, play fast rotations between B and A but stay closer to B. In the first round start on B site.
+  - When: Defending on Abyss when you have no idea what enemies will do.
+  - Why: Mid info and fast rotation.
+  - VOD check: Check starting positions on Abyss.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=39s)
+- **C1235** [Defense] Use the ghost shorty strategy: start on B, drop the shorty at the back site, buy a Ghost, hide from drone and recon, and surprise one enemy from the ledge. Jiggle peek and love tap without committing, then drop down with a knife out to the back site, and pick up the shorty to kill enemies pushing the back site. A Jet can peek and escape with dash; controllers should smoke to cover escape. Ideally have a teammate destroy enemy recon.
+  - When: First round on Abyss defense with a non-Sentinel agent (duelist, controller or initiator).
+  - Why: You do not need much utility for the A retake, and enemies at the back do not expect a shorty behind cover.
+  - VOD check: Check whether the player uses the ledge peek and shorty drop.
+  - Exception: Do not use it with Sentinels, who rely on tripwires and sensors; danger from Sova dart or being muled.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=80s)
+- **C1239** [Defense] Always control the A main area: smokes, Raze grenade to deny early peeks, Tejo guided salvo, Breach stun and aftershock to push enemies back. Do not play A site fully passively.
+  - When: Defending Fracture.
+  - Why: Giving enemies aim control lets them take sense control, kill a teammate, and you are cooked on the site.
+  - VOD check: Check A main presence.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=716s)
+- **C1241** [Defense] Do not start on tower at the back; always start at the right spot, jiggle peek, love tap, spam through smoke, destroy enemy recon, and bait utility, instead of playing passive.
+  - When: Playing A site alone on Haven defense.
+  - Why: Enemies walk up when you are passive, execute on you, and give A for free.
+  - VOD check: Check starting position.
+  - Look for on screen: In the first seconds of the round, check the minimap dot sits at the right-side A spot (not the tower at the back) and that the player jiggles and spams utility through smoke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=835s)
+- **C1285** [Defense] Drop the shorty on the left, hold the angle with classic to reveal, bait enemies and destroy recon such as Raze boombot, then switch to shorty. When enemies are at the beginning of the choke point split them with guided salvo so they run into your shotgun, then regroup.
+  - When: First round on Bind defense with classic light shield and shorty as Tejo.
+  - Why: Gives a numbers advantage.
+  - VOD check: Check shorty and salvo use.
+  - Look for on screen: Look at Bind defense round one: shorty dropped on the left, the player holding the angle with the classic first, then switching to shorty and using the salvo as enemies reach the start of the choke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=880s)
+- **C1373** [Defense] Setup one: buy Classic, Shorty, light shield and one Head Hunter, put the teleport into elbow, and ask a teammate to bait and destroy recon utility, then take kills with Shorty as enemies enter the choke point, swap to Classic with the drop button and reset by teleport. Setup two: buy Classic, four Head Hunters and a light shield, put the teleport behind the box on tower, play behind the pillar on A site and surprise rushers with a fast peek.
+  - When: First round defense as Chamber on Split
+  - Why: It is a claustrophobic map where those weapons are enough to win the round.
+  - VOD check: Look for the first round buy and positions.
+  - Look for on screen: On the round-one buy screen look for Classic, Shorty, light shield and one Head Hunter, then the teleport placed into elbow; setup two is Classic, four Head Hunters and light shield with the teleport behind the box on tower
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=1061s)
+- **C1417** [Defense] Clear angles methodically, jiggle peek, and destroy the enemy Killjoy turret before dropping back. Do not pre-aim at the turret from the open, and scout and destroy it before it gives enemies information.
+  - When: Defending B main on Ascent with a Sova dart or recon utility
+  - Why: You deny the enemy team information and may delay their executes.
+  - VOD check: Look for angle clearing before destroying the turret.
+  - Look for on screen: Check defender starting at B Main and whether they clear angles by jiggle before shooting the turret, with the callout B Main shown in the minimap corner.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1867s)
+- **C1975** [Defense] Immediately drop a smoke in the middle of the choke point, step back into it to dodge the recon, then close the gap with the shorty for the kill
+  - When: First-round defense on Haven using the close-quarters shorty ambush, and the enemy uses recon utility (for example a Sova drone) to reveal that spot
+  - Why: The smoke lets you dodge the recon reveal and still get close range for an easy shotgun kill
+  - VOD check: Enemy recon dart or drone reveals a defender holding a close-quarters spot, and the defender stands still instead of smoking and repositioning
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=25s)
+- **C2209** [Defense] Do not sit passively on stairs and let a Sova dart reveal you. Position early at a good spot, hold an angle, deny space, kill an enemy, reposition, surprise, throw a one-way and peek from the third angle. At the start of the round put a one-way up there and hold, to control the full B main area. Space for B main should always be contested
+  - When: You are on B site of Ascent and do not want to play passively (number one mistake on Ascent)
+  - Why: Passiveness gives the enemy free space
+  - VOD check: Defender sits on the stairs and is pushed for nothing
+  - Look for on screen: Look for the defender standing on the B stairs or low cover for long stretches versus repositioning; check whether a one-way or smoke is put up early to cover B main.
+  - Exception: Alternative is to play Brimstone.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=565s)
+- **C2211** [Defense] Play short this round, because enemies are most likely to abuse that area. Make a fast rotation between short, top mid and B
+  - When: In the last round you demolished the enemy B push, you have a Cipher setup and a Sova on B and two teammates controlling A main
+  - Why: They took a beating on B so they will go to the weakest area
+  - VOD check: Player repeats the same site setup instead of adapting
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=675s)
+- **C2972** [Defense] Use smokes so Sova cannot see you in the showers, then come out with a Bucky and fight up close
+  - When: Defending against a Sova who may dart through the wall into the showers
+  - Why: The smokes stop his recon dart from revealing you in the showers
+  - VOD check: Check whether the defender smokes so the Sova dart sees nothing then pushes with a shotgun
+  - Look for on screen: Look for a smoke dropped across the corridor so a dart sees nothing, then the defender stepping out of it with a shotgun at close range
+  - Exception: Coach says if you do not hit the head you die, so it is risky.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x0eVg8vwQ6s&t=390s)
+- **D0130** [Defense] Play market to break the Fade utility, use the TP to get info with the jump spot and rotate with the TP based on pressure, and stay aware of the lurker.
+  - When: Playing Yoru on defense on Sunset
+  - Why: The player read the enemy habit of always using Fade utility when going mid, and used it.
+  - VOD check: Check whether the Yoru uses the TP for info and rotation and checks the lurker.
+  - Look for on screen: Check Yoru starts in market (not mid or A), uses the TP or jump spot for info in the first seconds, TPs to the site under pressure, and checks for an A lurker. Look for a mid walkout after enemy Fade utility goes off.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=2069s)
+- **D0177** [Defense] Fake a C fight with a dart and a one way smoke, then triple push A.
+  - When: A defense has been showing C contact and wants an unexpected round.
+  - Why: The attack does not expect all defenders to move toward A.
+  - VOD check: Look for a defense that fakes one site utility pattern and then commits players to the other site.
+  - Look for on screen: Look for a defense that throws utility in one site then gets several players on A (three clustered on the minimap) while the dart and smoke stay on C
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=2405s)
+- **D0222** [Defense] Consistently use a recon on A main each round to get info.
+  - When: On defense on Abyss when an initiator can scan A main.
+  - Why: It gets you the info you need.
+  - VOD check: Check how often the team scans A main.
+  - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=1757s)
+- **D0245** [Defense] Consider holding from heaven and dropping to fight forward instead of standing on site; do it only when you know the enemy is rushing.
+  - When: Defending as Sova on Haven and wanting to counter the flood from heaven.
+  - Why: You do not get the early A info or the early shock from heaven, so it only works if you know they are rushing.
+  - VOD check: Look at where the Sova starts and whether the enemy was rushing.
+  - Exception: Not when you need early info on A.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=458s)
+- **D0246** [Defense] Call a long smoke, dart, and sit in the smoke to get a free kill, or take the first kill before they get into the smoke.
+  - When: Defending A long on Haven against double dive duelists.
+  - Why: Against a double dive duelist you will get run down on site anyway, so try to get a kill before they get in; after the first kill the hit was dead.
+  - VOD check: Look for the defender sitting in the smoke and taking the first shot.
+  - Look for on screen: Check the long smoke is placed, the dart is destroyed or used, and the defender sits in the smoke taking the first shot.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=533s)
+- **D0259** [Defense] Throw an early shock dart at B, fall back to the lane, shock again, then fall back to the site and dart when they come out.
+  - When: Defending B on Ascent as Sova against a B rush.
+  - Why: It is the best cancel-B-rush utility you can have.
+  - VOD check: Look at the Sova's B hold util sequence.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1820s)
+- **D0260** [Defense] Ult down catwalk, because it is a straight line, and teammates mid can kill any hit enemy.
+  - When: Defending as Sova on Ascent with an Odin ult.
+  - Why: It makes sense since it is a straight line.
+  - VOD check: Look at where the ult is placed.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1903s)
+- **D0532** [Defense] Dodge the util: go into the garage smoke, come back, dodge the dart, then pop the cage and go through after to get a kill; you do not always have to be on site. With two cages, cage the choke and run back and cage midsite.
+  - When: Cypher doing an early aggressive cam on C and enemy darts are coming in
+  - Why: You avoid enemy utility and still get impact.
+  - VOD check: Check if the Cypher uses the aggro cam then dodges the dart.
+  - Look for on screen: Look for the Cypher dodging early utility by stepping behind teal or smoke cover near the garage side, then coming back and popping the cage; check the minimap label changes between C Site and garage.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=332s)
+- **D0865** [Defense] Hold the grenade out and throw it when you hear the Skye dog, then push up with a boom bot to fight the space
+  - When: Starting B heaven on Split as a Raze while the enemy has a Skye dog or a drone
+  - Why: Timing the grenade against the dog stops the enemy from scaling with it, so a Raze should use the grenade to counter scouting utility
+  - VOD check: Check whether the Raze throws the grenade on the sound of the dog or drone
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=440s)
+- **D1791** [Defense] Double up with the initiators, for example on Dish, and ask them for utility and help instead of fighting alone; tell teammates what to do.
+  - When: You are a duelist playing Dish solo while your Fade and other initiators play elsewhere
+  - Why: The teammate left alone does not know whom to help and dies; the teammate acts according to what you are doing, so tell him what to do.
+  - VOD check: Check for solo fights where an initiator is near but not used.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5YadCiGL8a0&t=130s)
+- **D1818** [Defense] Instead use a better start: look at the minimap, run through lower, boombot off a wall so it bounces to get aggro lower, break the dart if they use it, then fall back and use the grenade to fight.
+  - When: Raze starts the round on defense going to Nest with the rope and a random grenade
+  - Why: The coach calls the Nest rope plus random grenade a terrible play; the grenade you cannot peek off of wastes it and the position gives you nothing.
+  - VOD check: Check Raze utility and the starting route on defense.
+  - Look for on screen: During buy phase and the first seconds check the Raze route: running through lower and bouncing the boombot off a wall for aggro, not heading to Nest with the rope and a random grenade
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=695s)
+- **W095** [Defense] Use the Mid screen to contest Doors and ask a teammate in Art to break recon.
+  - When: The opponents repeatedly rush Mid against Viper
+  - Why: A hidden close position fails if a dart or Haunt reveals it uncontested.
+  - VOD check: Check recon coverage, the Art player and the timing of the wall.
+  - Exception: Avoid repeating a revealed position.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=j3IXo8ek-0E&t=137s)
+- **W1170** [Defense] Play a fast-rotate position so you can dart for either site, with darts for the A flood and the B flood.
+  - When: Playing Sova on Breeze defense
+  - Why: Sova's job is helping both sites quickly, and a fast-rotate spot enables the most help.
+  - VOD check: Sova locked in one site's area, or darts not thrown for the site that is being hit.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=799s)
+- **W1171** [Defense] Do not use the Recon on mid at the round start; save the dart for the site where it will be needed.
+  - When: Playing Sova on Breeze defense and thinking about using a Recon dart early on mid
+  - Why: The darts are too valuable early on; another agent could use them but Sova's darts matter for the A or B flood.
+  - VOD check: Sova throwing a Recon dart into mid at the start of the round and having none for the site hit.
+  - Exception: If you are a different agent, doing this is fine.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=840s)
+- **W1173** [Defense] Play more of the Nest hold, hold more often, and integrate a Recon dart into the playbook.
+  - When: Defending Breeze against a team that hits B repeatedly
+  - Why: The player was mostly playing A and winning with retakes; against a B-heavy team, a Nest hold with a dart gets more value.
+  - VOD check: Defender who never changes position against a team repeating B hits.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=1302s)
+- **W1457** [Defense] Place the Killjoy turret further up to get earlier and more aggressive info, and use a Sova smoke so you can get info after it
+  - When: On Ascent defense on an eco round of the enemy
+  - Why: Against an eco team the enemy is unlikely to fight for control, so early info is safe and cheap; he also notes the Sova smoke gives info afterwards
+  - VOD check: Check where the turret is placed on eco rounds and whether it gives early info
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=342s)
+- **W1491** [Defense] Smoke the passive position and control backside, so your teammates can rotate out and fight, as you control all of C
+  - When: On Haven C defense against a team with no Recon or that does not Recon backside
+  - Why: The enemy cannot plant when your teammates can flood out and you hold backside; you do not need front site control to win the round with backside control
+  - VOD check: Check whether the Omen controls backside with a passive smoke when the enemy does not scan
+  - Exception: If the enemy has Sova dart or Fade eye, you must be ready to break it before it scans you.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=764s)
+- **W1492** [Defense] Smoke two long deeper, flash when they flash or dash out or show any sign of hitting, and then peek, usually around the right side angle
+  - When: On Haven C defense against a team that uses Recon well
+  - Why: A deeper smoke handles the recon pressure and the flash gives you the fight when they hit
+  - VOD check: Check whether the smoke is thrown deeper against a team with strong Recon
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=801s)
+- **W1510** [Defense] Hide behind the boxes with a shotgun or play on top of the tube with a Vandal or Phantom, hear their flash into hookah and swing out to take the fight
+  - When: On Bind B defense against a team with no drone, no Dash and no Satchel that needs to flash into hookah to take early space
+  - Why: Without a drone they cannot see you, and they spend utility to take early space, so a swing after the flash catches them in hookah
+  - VOD check: Check whether defenders swing right after the enemy flash into hookah from a hidden position
+  - Exception: The prediction can be wrong about who throws the flash; the idea was to be ready for a flash into hookah.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TwVJ5TEGfd0&t=258s)
+- **W1639** [Defense] Play the tight rat angles that you normally ask your Sova to clear, because they cannot be cleared; you might even win a round if they walk into a Bucky on one of those angles.
+  - When: Defending against a team with no Recon or drone
+  - Why: The enemy has no information utility so the tight angles become very strong.
+  - VOD check: Defenders holding open angles against a team that cannot clear tight spots.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=379s)
+  - ⚠ Coaches disagree: D1443 says tight angle never converts; others recommend holding tight angles
+- **W1696** [Defense] Use the turret to spot main for free and have the teammate bounce a shock dart onto the contact for free 75 damage, then fight
+  - When: Defending Ascent with a Killjoy and a Sova or other initiator on the same side
+  - Why: The turret warns you of the contact and the dart weakens the enemy, which also makes him easy to kill by another teammate; this is common in radiant lobbies
+  - VOD check: Defenders use the turret to spot a push and a shock dart lands right after the contact is announced, then they peek the damaged enemy
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=84s)
+- **W1699** [Defense] Use Sova as the B anchor rather than Killjoy, with fast rotation by the rest; use drone on suspicious timings and hold an angle with the Odin to get one kill and then another from a tricky angle
+  - When: Choosing the B anchor on Ascent
+  - Why: Sova can help A site with recon while still on B, and his Odin is immobile so it holds space well but is worse on retake; this is what an anchor should do, get one or two kills
+  - VOD check: Sova is the one holding B with drone and Odin and rotating helps are fast
+  - Exception: Anchoring is mostly fake in solo queue, but he still wants you to fast rotate.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=434s)
+- **W1702** [Defense] Call a Sova dart high up on the wall or sign so attackers coming out cannot easily shoot it without looking at an awkward angle, then play off the dart and isolate the player who shoots it
+  - When: Holding a site with a Sova teammate against a rush
+  - Why: The dart makes the enemy look at an odd angle while exposed to market lever and CT lane, giving you a free fight
+  - VOD check: Sova sends a dart at the call and teammates peek the enemy just as it appears
+  - Exception: He says it works about half the time even if the lineup is not perfect.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=989s)
+- **W1724** [Defense] Prefer darts that land high on walls where players in main cannot shoot them, such as a retake dart from heaven slammed up high
+  - When: Playing Sova on Haven defense and throwing recon darts for retakes or rushes
+  - Why: Darts that cannot be shot from the attackers' position keep revealing them and cannot be broken without exposing themselves
+  - VOD check: Sova dart lands high out of reach for the main attackers and reveals them for a long time
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bU9E6O4nRrw&t=121s)
+- **W2260** [Defense] Throw the smoke deeper, as seen on pro Omen play; use the deep cover so you can come across safely
+  - When: You throw the one way smoke and the enemy has no drone or their drone agent is dead
+  - Why: When the enemy has no recon, a deeper smoke protects you from nothing else and lets you cross; pros do this commonly
+  - VOD check: Look at the smoke placement relative to the enemy's drone status
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=378s)
+- **W2362** [Defense] Start posturing toward the other site, anticipating that they will reset and go to the site you did not stall
+  - When: You throw stalling utility (cage, recon) at one site to slow the enemy
+  - Why: You cannot just keep them back for the whole round; when you stop them on one site you are choosing to play the retake or defend the other
+  - VOD check: Check where the stalling player moves after using their utility
+  - said by woohoojin (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=1216s)
+- **W2557** [Defense] Do not get aggressive on defense; use the many contact angle setups: one player holding an angle, a teammate swinging off them backside, a teammate on the box ready to swing, and a pop flash ready to be right-clicked from tucked angles.
+  - When: Defending Split against a team with no Recon or drone and no dog
+  - Why: Split has many pop flash angles; when the attackers have no info tools you can fight them where they have no good cover and no counter, instead of giving them fights.
+  - VOD check: Look for defenders pushing aggressively on Split into attackers with no Recon, instead of setting up contact angles with pop flashes.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=26z6PL2ZZZk&t=259s)
+  - ⚠ Coaches disagree: Do not get aggressive on defense versus semi-aggressive dead zone peeks.
+- **W2617** [Defense] Wherever the Operator is positioned, put two defenders on that side and support the OP with utility such as a dart; do not stack three defenders next to the Operator
+  - When: Player's team has a teammate with an Operator on defense
+  - Why: The Operator is a very strong gun, so the best use is giving that player an optimal fight
+  - VOD check: Look for defensive setups where Operator support is missing or utility is wasted next to the OP
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JHN4yjv4hh4&t=1758s)
+- **W2721** [Defense] Cancel the push to hold the site and instead take a safer information-gathering position, using utility like a recon or teammate to double clear before swinging
+  - When: Defender wins the first trade but a teammate on site is already dead and you are at low health
+  - Why: You cannot hold the site alone after the trade, and going first at low health while teammates can clear with you gives a worse fight
+  - VOD check: Defender at about 70 HP stays on site alone after a trade instead of backing off to gather info with a teammate
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=73s)
+- **W2867** [Defense] Throw your Kay/O or similar nade so it lands as the rush arrives, or knife earlier or not at all; do not stand holding the knife until they are already out.
+  - When: Pistol round defense on Ascent and the enemy rushes A with a smoke on tree while you hold a knife or recon tool
+  - Why: You need to hit the molly timing; if they make full noise you already know they are there and the nade is too late, which is the rare too-late call versus the usual too-early one.
+  - VOD check: Check the time between the enemy rush noise or smoke and the nade landing on defense.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=5z_4FOrPEO4&t=187s)
+- **W3014** [Defense] Hug a wall and crouch so that wallbangs cannot reach you easily.
+  - When: You are scanned by a Sova dart or similar recon
+  - Why: Bullets do not pass through at this angle, though heavy penetration can still hit you.
+  - VOD check: Check whether scanned players hide against a wall or stay in the open.
+  - Exception: Heavy penetration and certain angles can still hit you.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=771s)
+- **W3078** [Defense] The player in the more exposed, less surprising location shoots the dart; the player in the more hidden spot should not reveal their position by shooting it.
+  - When: You and a teammate hold C and an enemy Sova dart lands on the back wall
+  - Why: The hidden player's location is the surprise, so revealing it by shooting the dart gives it away; the other player has to take the shot or the hidden player gets tagged.
+  - VOD check: Dart landing on a wall and the designated player not shooting it, with a teammate then revealed or dying.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=XU2wm5z4WeQ&t=175s)
+- **W556** [Defense] Be an aggressive, confident duelist early: peek, drop down, flash and take the fight, because low-rank attackers never counter early aggression with proper utility like a fast Sova dart or a Chamber updraft belt
+  - When: Defending on Icebox against a low-rank attacking team, where early aggression on A is the expected meta
+  - Why: A low-rank team has never faced an aggressive duelist and just throws suboptimal utility and lazy clears; higher-rated players are far more careful when peeking this early aggression
+  - VOD check: Look at whether the Icebox defender contests the A entry early or waits passively
+  - Exception: At higher Elo, opponents counter early aggression with Sova or Chamber, so this applies to low rank.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=7433s)
+  - ⚠ Coaches disagree: Icebox defense: Charlatan says be passive and hold from the site; Woohoojin says be aggressive early and do not fall back.
+- **W777** [Defense] Position in the region that their information tools cannot sniff out, such as backsite, during the smoke window, and accept being on an island.
+  - When: Defending Haven C before the attackers hit and the enemy does not have recon, dart, or Fade eye.
+  - Why: The enemy cannot easily clear you without info, and you are committed to holding the site; the downside is that they can only push you from the front.
+  - VOD check: Look at whether the player positions where the enemy cannot easily scan.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1776s)
+- **W877** [Defense] Fast rotate through spawn over to C and throw the eye so it sees all of the site and where they could plant
+  - When: Fade on defense expecting a C retake or a C hit is happening
+  - Why: The eye covers the whole site area including where attackers could be planting, so the retake gets full information
+  - VOD check: Fade player who stays far from C while a C hit is happening and joins the retake with no eye info
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JipByQrA-gU&t=250s)
+- **W878** [Defense] Use a jump-throw eye lineup that lands on the orb spot, and spray the door area without vision while the eye is tagging
+  - When: Fade on defense with a heavy penetration weapon when attackers rush A site and teammates have to fall back
+  - Why: The eye tags the enemy on the orb and also reveals people falling off the door, so if they open the door you can spray immediately and if they do not, they get tagged. The door needs heavy penetration, because medium penetration cannot go through the wall
+  - VOD check: Fade player who throws eyes with no spray follow-up, or has only a medium penetration weapon when the eye should be backed with a spray
+  - Exception: Medium penetration is enough for the wall but heavy penetration is needed for the door.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JipByQrA-gU&t=399s)
+- **W879** [Defense] Carry a heavy penetration weapon such as a Guardian, Odin, Sheriff or Ares most rounds and spam through the wall after throwing the eye
+  - When: Fade on Lotus choosing a weapon for the round
+  - Why: This wall on Lotus only lets heavy penetration through, so the spam denies a safe plant and kills
+  - VOD check: Fade player on Lotus buying a Specter or other weapon that cannot penetrate the wall
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JipByQrA-gU&t=515s)
+- **W880** [Defense] Buy the Odin anyway and practice with it, do not fall back on easier weapons like the Specter
+  - When: Fade player on Lotus who refuses to buy a heavy weapon like the Odin because they are bad with it
+  - Why: Avoiding the weapon because you are bad with it is a self-fulfilling cycle, and a Fade on Lotus does not get a pass
+  - VOD check: VOD where a Fade on Lotus never buys an Odin
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JipByQrA-gU&t=565s)
+- **W881** [Defense] Pick Fade, and use eye jump throws for retakes, since the platform is big and the throw is lenient
+  - When: Picking the agent for Lotus defense
+  - Why: Retakes with Fade are very free: the eye either hits the enemy or you get to use one of the strong lineups
+  - VOD check: Defense lineups on Lotus where the team lacks a Fade and loses retakes
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JipByQrA-gU&t=705s)
+
+## Defense setup
+
+- **C0095** [Defense setup] Stay silent and let the enemies wonder where you are; swing out only on recon timing or the like. Avoid the tight angle plan unless playing the Operator
+  - When: You are holding a tight angle and the enemy may pass on the other side
+  - Why: Quiet play makes enemies guess; every moderately good player must be ready for that one angle
+  - VOD check: Look for noisy stationary holds or the player not clearing the one dangerous angle
+  - Exception: Operator holders can hold such positions.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=748s)
+- **C0107** [Defense setup] Hold a tight angle with the Operator on every map to pressure the main areas of the map and keep enemies from gaining extra space or map control. If the enemy Sova has an ultimate, use a passive teleport setup so you can escape if he finds you
+  - When: You start a defense round with the Operator and a teleport
+  - Why: Do not give the enemy extra space or control
+  - VOD check: Look for the player conceding space when holding the Operator
+  - Exception: Against a Sova ultimate play more passively.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ibdzEGPZGi4&t=260s)
+  - ⚠ Coaches disagree: D1443 says tight angle never converts; others recommend holding tight angles
+- **C0251** [Defense setup] Start around a teleport that you place under the Hell, take fights and teleport into the smoke under the Hell when blinded, retrieve the teleport so enemies do not see it, then keep silent and surprise the enemies; destroy a Sova drone with a shot; this works in some full-buy rounds against flash and recon heavy teams
+  - When: It is an eco round and you play Chamber on the A site
+  - Why: Enemies do not expect the teleport at that position
+  - VOD check: Check use of the setup
+  - Exception: Needs good aim; the coach played on high ping.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=1317s)
+- **C0254** [Defense setup] Use the Speedway off angle at least one to three times per match: hide far left and go for picks on timing with the teleport; even if the enemy flashes or uses a drone you can swing out with the teleport and make the numbers advantage
+  - When: You defend on Ascent with a teleport and the enemy has a lot of utility
+  - Why: It is a really powerful position for free picks
+  - VOD check: Check the use of the off angle
+  - Look for on screen: Look for a Chamber holding the far-left off angle, swinging out on the teleport after the enemy flash or drone, and making the numbers advantage
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=1468s)
+- **C0268** [Defense setup] Use it in different ways in different rounds: a double tower setup to kill an enemy below with a teammate; hide from recon and peek on timing as the enemy scales up; hold the heavily overlooked off angle for a free pick, reset and decide your next step. There are at least 15 positioning setups on C compared with the three or four most players use
+  - When: You defend C site on Haven and want to abuse an elevated position on the sea side
+  - Why: Most players are repetitive and easy to counter; one position works three ways for three kills in three rounds
+  - VOD check: Check whether the player repeats one position every round
+  - Look for on screen: Look at the same site across several rounds and flag if the defender takes the identical elevated position every round, versus changing between double tower, hide-and-peek and off-angle setups
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dLU0Gin7UZc&t=987s)
+- **C0273** [Defense setup] Start with the Classic and do a jiggle peek to gather info, bait out utility and destroy recon, then when enemies run at you abuse the peeker's advantage to run them down; do not instantly hold a close-range angle with a shotgun
+  - When: You play alone on B tower on Split with a Judge
+  - Why: With a pistol enemies grow confident to run you down; this destroys potential recon, makes them waste utility, keeps you aware of mid, and you can never be surprised by a random timing
+  - VOD check: Check weapon and position handling when alone
+  - Exception: Apply the idea on every part of every map.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dLU0Gin7UZc&t=1270s)
+- **C0289** [Defense setup] Do not stand stuck in corners when holding sites or post-plant positions
+  - When: Playing against Tejo, Brimstone or any agent with Molotov style abilities
+  - Why: Utility that deals area damage punishes corner positions
+  - VOD check: Look for players trapped in corners with no movement room
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=585s)
+- **C0592** [Defense setup] Gamble on B in the fourth round and take a semi-aggressive peek in the beam area with a dead zone barrier (Cipher/Gatekeeper style) dropped at the round start; read enemy ultimate status (Tejo ultimate suggests a B push in solo queue)
+  - When: Defending Split B vs an enemy who plays A, B, A pattern
+  - Why: A fast dead zone peek has below ten percent chance of death unless an Operator holds the angle; solo queue players build a tendency to go B with a Tejo ultimate
+  - VOD check: Check whether the player reads ultimate status and enemy pattern
+  - Look for on screen: Look for the player opening the scoreboard during the round to read enemy ultimate status and round history, then check the B defence setup (barrier dropped at round start, semi-aggressive peek in the beam area) in the fourth round
+  - Exception: The reading is a tendency, not a rule; ultimate is good for either site.
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=2281s)
+- **C0799** [Defense setup] Assume the enemy will use the ultimate on the likely site (about 80 percent minimum on B), fight for B main control or outplay on B main or on the site, and use tools like Odin through walls; place a smoke and drop down to spam mid, then check the minimap before spamming
+  - When: Enemy has big ultimates such as Tejo ultimate and your team is in a round with Odin or other tools
+  - Why: Someone else's ultimate can be your solution if you read where it will be used; mid is highly spammable because enemies love to go through mid
+  - VOD check: Check whether the defense adapts to the enemy ultimate and spams mid when enemies take it
+  - Exception: Spamming mid is a read based on enemy habit.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=1368s)
+- **C1021** [Defense setup] Hold the off angle in Bind window with the teleport, replicating the crosshair placement and position shown in the clip; always place a trap for areas that you and teammates are not guarding
+  - When: Defending Bind with Chamber when enemies do not use recon on the window area
+  - Why: Enemies without recon do not clear this angle
+  - VOD check: Check if the window angle is held with a teleport and trap coverage
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1230s)
+- **C1288** [Defense setup] When you hear an execute (such as an enemy Sova drone), activate your drone to suppress for 7 seconds, then stun and use salvo at the choke to split them. If a Jet always dashes into the middle of a site on Pearl, use stun and two rockets on her, or pre-place salvo and activate when you hear her dash. If you do not know the execute, bomb two locations such as Fracture B so enemies are wide open.
+  - When: Tejo playing passive and guarding choke points.
+  - Why: Kill enemies in narrow choke points.
+  - VOD check: Check whether defense utility is used to split.
+  - Exception: Decide passive versus aggressive by economy and ultimate status.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=1199s)
+- **C1416** [Defense setup] Pull yourself off the angle, destroy the enemy Sova drone or dart, peek on timing, and then slowly move into the site together with teammates.
+  - When: You cannot hold an angle statically with a pistol or automatic weapon
+  - Why: Static holding does not work against recon.
+  - VOD check: Look for the player holding an angle against recon utility.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1823s)
+  - ⚠ Coaches disagree: W1369 says leave enemy recon dart intact; others say break the dart or drone
+- **C1744** [Defense setup] Do not stay in elbow for Cipher to peek with an Operator; go slowly toward the site, use the Deadlock wall and engage the Cipher when he goes for the spike. Tell Sova to rotate back and play with you.
+  - When: Enemy Cipher has revealed your position in elbow
+  - Why: Staying lets the Operator kill you.
+  - VOD check: Check repositioning after being revealed.
+  - Look for on screen: After being revealed in Sunset A elbow, check whether the player stays peeking the corner against the enemy instead of backing off toward site behind cover or team utility.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1146s)
+- **C1843** [Defense setup] Fight aggressively for A main control on defense in every round except the first round and enemy eco rounds; with Raze taking it is easy; one player can hold the choke while the rest play B and C; adapt utility to what the enemy does (for example grenade plus Fade seize at the choke and push from the right side without satchel if enemies never satchel or teleport to rubble; otherwise grenade behind rubble and double satchel to the left)
+  - When: Defending Lotus beyond the first round
+  - Why: Giving enemies free A main allows splits onto A or B
+  - VOD check: Check A main control and the utility choice vs. enemy Raze and Omen
+  - Look for on screen: Check the minimap during defense rounds after round one: a defender should be pushing into A main with a teammate holding the choke while others play B and C; flag when nobody contests A main.
+  - Exception: Passive play is fine in round one and on enemy eco rounds
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=712s)
+- **C2349** [Defense setup] Do not play passive, because ultimates will push you back and give free site control; fight in Garden or window before the execute and fall back to the next safe position if pushed (for example the top of the pillar on Jett), or retake with the team from the Elbow
+  - When: Defending B on Bind when the enemy has Brimstone and Fade ultimates
+  - Why: Their ultimates beat a passive hold
+  - VOD check: Check whether the player adapts to enemy ultimates
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=845s)
+- **D0042** [Defense setup] If the camera and blind stop you from running up with your teammate, begin the round with your gun out. Shoot the camera, then throw the dart after the blind, so your teammates are already up at elbow and you fight with them.
+  - When: Playing the right side on defense against Cipher camera and Omen blind
+  - Why: If you fall back while your teammates fight up, you are mismatched. Syncing the timing with teammates is the goal.
+  - VOD check: Check whether the player fights in sync with the team or falls back alone.
+  - Exception: Coach says it is high risk to drop down alone, which is why he does not like the right side.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=986s)
+- **D0043** [Defense setup] Do a quick re-clear with drone or a double walk to make sure no lurker is on the other site, because the enemy may have made fake audio and left someone behind.
+  - When: You rotate to a site and do not see the enemy and your teammate holds a line
+  - Why: You will lose a bit of retake timing but you are going to play a retake anyway, and the check removes the option of a surprise.
+  - VOD check: Check whether the player re-clears the site they rotated from.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=1062s)
+- **D0308** [Defense setup] Go for timing peeks instead of only staying posted, and prefer timing swings to off angles when the enemy drone or Operator makes the off angle weak.
+  - When: Defending a site with a drone and no reason to stay posted
+  - Why: Timing peeks surprise defenders and the coach likes that he does not just stay posted.
+  - VOD check: Check whether the defender peeks late on a timing instead of sitting on a known angle.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=236s)
+- **D0378** [Defense setup] Do not use the one-way instantly: wait a second and listen for noises such as a Sova dart, Neon running or Neon wall. If you do not hear anything, one-way to block the lurker and rotate off to fight something else.
+  - When: Defending Sunset with a one-way smoke on A main
+  - Why: An instant one-way could be wasted if the attackers are already going A and will pass through it anyway.
+  - VOD check: Check whether the player waits and listens before throwing the one-way.
+  - Look for on screen: Check the smoke is placed on A main as a one-way only after a short pause and listening for Sova dart, Neon run or Neon wall sounds; look for the map ring opening late rather than instantly at round start
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=1765s)
+- **D0536** [Defense setup] Use the standard setup: the controller smokes A main immediately and a Tejo missile (or similar early utility) is thrown with it. A canteen player listens for B main, an arcade player fights for info, a tower player (Tejo or Breach) plays tower, one player holds A main, and a Jet or Neon plays drop. Keep A main control as the most important part.
+  - When: Setting up defense on Fracture at the start of the round
+  - Why: The smoke plus early utility gives you A main control, which you need on this map because defenders start in a pinch.
+  - VOD check: Check at round start whether A main is smoked with early utility and who is on canteen, arcade, tower, drop.
+  - Look for on screen: Look at round start for who stands in each circled zone (canteen, arcade, tower, drop) and whether early smoke utility is on A main.
+  - Exception: Patch/meta dependent (2026 guide, comps vary).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=110s)
+- **D0538** [Defense setup] Check drop first, then rotate back to A before the smoke fades and post up; the missile buys time to take a little drop. This works if the attackers wait out the full smoke.
+  - When: The attackers hit A and your A main smoke plus Tejo missile is up
+  - Why: Attackers often wait out the smoke and util, so you have time to check drop and return.
+  - VOD check: Check whether the defender checks drop and returns in time before the smoke fades.
+  - Exception: Only works if the attackers wait out the full smoke.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=221s)
+- **D0700** [Defense setup] Fight for extremities: ask the Sova for a deep recon so you can take the fight; or play anti flash walking up and wide swing on eco
+  - When: Defending an extremity (like B main on Ascent) after the molly was shot
+  - Why: Contesting extremities pays off and the turret gives first contact
+  - VOD check: None observable
+  - Exception: It is a risk, as one tap kills from two players
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=340s)
+- **D0753** [Defense setup] Rotate immediately if there is no dart, and then be patient behind a box instead of pushing, flash out and kill the planter
+  - When: Fast rotating from A when the dart does not see you
+  - Why: Staying patient gives a free kill on the planter
+  - VOD check: None observable
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F45TP9dwn6M&t=435s)
+- **D1239** [Defense setup] Use info utility early (drone mid, dart the sites), get a tag, then decide whether to rotate to the site or push. Raise the pace on defense and rotate quickly once info shows nothing.
+  - When: A defender with an info utility such as a drone sits on site doing nothing.
+  - Why: A defender who just sits is playing like an AFK Sentinel or Controller. You hold the site by using the utility to get info.
+  - VOD check: Check whether the defender uses drone or dart before sitting and whether a decision follows the info.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tUqEKlUeytE&t=705s)
+- **D1314** [Defense setup] Play the center of the map and use utility to get info for mid and A. If you play B, use early info to set up your Duelist for the line, then rotate. Position so you can rotate to either site quickly.
+  - When: Initiator or Fade on defense plays B alone and never gets to use utility.
+  - Why: Playing far from the center makes the rotation too long and your utility gives no info to teammates.
+  - VOD check: Check whether the player's position gives info and has a short rotation.
+  - Look for on screen: At mid-round check the defender Fade's HUD utility bar and position to see whether all abilities remain unused while sitting back on site.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q_rNgBLaF38&t=252s)
+- **D1443** [Defense setup] Do not hold the common angle. Cross over, bait and peek out late. You also dodge the flash this way. Holding the tight angle never converts.
+  - When: Defender holds the common angle against double flash and a Sova dart
+  - Why: Common angles are covered by the flashes and the dart, so crossing and peeking late avoids that.
+  - VOD check: Check whether the player holds an angle where enemies flash and scan it.
+  - Look for on screen: Check whether the defender stays scoped on this common A Site box angle into enemy flashes/recon instead of crossing off to play late.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8A7RXJuZGEM&t=167s)
+  - ⚠ Coaches disagree: D1443 says tight angle never converts; others recommend holding tight angles
+- **D1606** [Defense setup] Play the initiator as a rotator, not a site anchor: use your info and utility to support teammates, since an initiator who is stuck on site supports nobody but themselves
+  - When: Initiator (Fade, Sova, Skye, Breach and so on) playing defense and anchoring a site alone
+  - Why: An initiator's job is to initiate for teammates, and you cannot initiate yourself
+  - VOD check: Check where the initiator stands on defense and whether their utility ever helps another teammate
+  - Exception: Sova on B anchor with the dart wobbing play is a past meta exception, but now the Killjoy is the anchor and the Sova leaves with the spam
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=0s)
+- **D1607** [Defense setup] Start in the mains to get early info; if there is no one there, rotate toward center map and use your info to get more info, then support teammates; if the anchors are alive and enemies smoke the site, use the initiator utility such as darts and the Fade eye to go through and support
+  - When: Initiator on defense at the start of the round
+  - Why: Early info plus mid position lets the rotator support either site
+  - VOD check: Check where the initiator is at 20 seconds and whether the utility was used for info
+  - Look for on screen: Check the minimap at roughly 15-25 seconds into defense rounds to verify whether the initiator rotates off their initial main hold into the highlighted Mid/market/tree area to gather info and support.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=43s)
+- **D1613** [Defense setup] Deduce that the enemy can only be mid or B: if you break or scan and see nothing in mid, you can gamble stack toward B and flank with a teammate so you pinch the enemy
+  - When: Defending after the A anchor's Fade eye or scan comes back with nothing on A
+  - Why: Information on where the enemy is not lets you commit rotations
+  - VOD check: Check whether the team uses the scan to decide rotations
+  - Look for on screen: When an A-side scan finds no enemies, check the minimap for whether defenders rotate off A through Mid/Market toward B to stack or pinch.
+  - Exception: The coach also notes the team's default call of staying put may stop this play.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=645s)
+- **D1614** [Defense setup] Do not play one-and-done positions like top gen with an agent that cannot reposition; with Omen or Jett you can teleport or dash out. Getting one kill and dying is not great
+  - When: Fade (or any agent without repositioning utility) anchoring a spot like top gen after one kill
+  - Why: You only get one kill and then have no ability to move away, and a real execute with a Sova dart, drone, breach flash and a Jett dash would punish you
+  - VOD check: Check whether the anchor can reposition after the first fight
+  - Look for on screen: Check whether a non-repositioning agent like Fade anchors elevated one-and-done spots such as Ascent A Site top generator where she cannot dash or teleport out after first contact.
+  - Exception: If the enemy executes badly you may be rewarded, which creates a negative feedback loop and leads to repeated bad positions.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=728s)
+- **D1859** [Defense setup] Stay on the Lane, shock dart and jiggle the angle looking at B main, take a few shots, then fall back after, instead of surrendering Lane immediately.
+  - When: Defender scans with the dart and then immediately falls back from B Lane
+  - Why: Leaving right after the scan gives up Lane for free and is too passive.
+  - VOD check: Look for defenders who leave the angle right after the scan.
+  - Look for on screen: Look for fire or scan pulses landing on the lane and whether the defender steps back out of the angle in the first second afterward.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=412s)
+- **D1939** [Defense setup] Avoid the corner the coach shows because the Fade dog clears it and you almost always get cleared.
+  - When: Defender playing a corner position against a Fade
+  - Why: Fade dog closes in on the corner and exposes you.
+  - VOD check: Look for the player taking that corner against Fade.
+  - Look for on screen: Against an enemy Fade, check whether a defender takes the tight recessed doorway/corner position overlooking A Site where a Fade Prowler (dog) easily clears the spot.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=FONTmhbR77E&t=356s)
+
+## Early round positioning
+
+- **D0653** [Early round positioning] Do not just util dump the early line; hide in an off angle corner, dodge the dart, and late fight by jumping on a box
+  - When: Early round on Sunset fighting for the A line from the elbow side
+  - Why: Opponents do not expect the player in that position and a util dump wastes resources
+  - VOD check: Check whether the player takes unusual off angles
+  - Exception: If you do not have a fast rotate TP or a good comp to win the A line fight you are out of options
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=747s)
+  - ⚠ Coaches disagree: Sunset early defense: dump utility in front of the one way versus do not util dump the early line.
+
+## Economy
+
+- **W158** [Economy] Overlap the rope sounds, silently tuck one player and let the other appear on Pipes to the scan.
+  - When: Two defenders expect a familiar A recon dart on a weak buy
+  - Why: Attackers may attribute the sound and scan to a single defender and miss the tucked player.
+  - VOD check: Rehearse the dismount audio and confirm only the intended player is scanned.
+  - Exception: Cavern’s setup depends on the opponent’s recon pattern. Do not force it against different clearing utility.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Qw-O8T3cHjI)
+- **W209** [Economy] Consider a fake and send a drone or scouting ability through likely close pockets before rifles walk in.
+  - When: Attacking against likely stacks and shotguns on an enemy save
+  - Why: The defense needs surprise or short range to overcome the weapon gap.
+  - VOD check: Check which close corners were actually scouted before entry.
+  - Exception: Adapt if enemy purchases or positions disprove the read.
+  - said by woohoojin (agreement 1); coached rank: Immortal 3; [source](https://www.youtube.com/watch?v=zPQKIyWIrvQ&t=1273s)
+- **W2759** [Economy] Stack sites and ambush: wait for the alarm bot or recon to tag the attackers and then all swing together; nobody peeks until the tag
+  - When: Defense on an eco or bonus round where the team is expected to lose
+  - Why: A five-stack ambush with coordinated swings on the info flips rounds you are supposed to lose
+  - VOD check: Team spreads thin and peeks one by one on an eco round instead of stacking and swinging together off a tag
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=It-TuDwPniI&t=349s)
+- **W2835** [Economy] Buy your recon tool such as a drone even if you have to give up something like light armor, and drone into close range spots first before your team opens the door.
+  - When: The enemy team is on a weak buy after you won the pistol round and you are deciding what to buy
+  - Why: When the enemy is on a weak buy they may play cheese such as shotguns or force buys, so you need information to weed out close-range holders before your team commits.
+  - VOD check: Check the buy phase after a pistol win and whether the initiator has recon utility available and uses it before the team enters.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x2jWLdEhUd4&t=362s)
+- **W2837** [Economy] Use the drone to gather information instead of peeking with your body when you are carrying a full buy.
+  - When: You have a drone available but choose to peek with your body to gather information to save about 400 credits
+  - Why: Dying costs your full buy of about 3900 credits; if an enemy kills you about 30 percent of the time at this rank, the expected loss is about 1300 credits, far more than the drone cost.
+  - VOD check: Look for an initiator who body-peeks for info while still holding an unused drone.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x2jWLdEhUd4&t=603s)
+
+## Economy and weapons
+
+- **D1943** [Economy and weapons] Buy utility every round; the common buy is a Classic, light armor and the drone, or a double shock if you go down to zero, but do not skip your drone.
+  - When: Sova player buys a weapon with no utility, for example a Ghost with no abilities
+  - Why: Missing utility means missing info and teammate pushes, and light armor matters little because the drone takes first contact and you are third or fourth in.
+  - VOD check: Check each round for whether the Sova has bought the drone or full utility.
+  - Exception: Some agents cannot go all the way down to zero.
+  - said by dopai, woohoojin (agreement 2); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=83s)
+- **B0182** [Economy and weapons] Make sure you can afford full armor (Kev) when the enemy has Spectres, even when using Prowler; keep pressure and good spams.
+  - When: Fade uses expensive Prowler utility and might lack money for armor
+  - Why: Full Kev matters against Spectres and expensive utility can leave you without it.
+  - VOD check: Check the player's purchase for utility versus armor.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=825s)
+- **C0193** [Economy and weapons] Buy the Regen shield (called Region in captions, 650 credits) instead of a light shield, especially with Phoenix and Clove for ultimate interaction and against chip damage and Sova ultimates; never replace a heavy shield with it; the coach says about 30 percent of ranked rounds can benefit
+  - When: You have extra credits beyond the heavy shield
+  - Why: Regen shield helps against chip damage and ultimate abilities
+  - VOD check: Check whether the player buys it when it fits
+  - Exception: Patch/meta dependent (video date, Warden release).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5_shk-Frm0E&t=200s)
+- **C0967** [Economy and weapons] Choose based on map design, the strategy you want to run, overall economy and what gives the easiest chance to win next round; for example, if the enemy has no recon agent and you play Icebox defense, take the Operator; when enemy economy is low and heavy shields are unaffordable and the map is claustrophobic and you cannot win 50/50 gunfights, take a Judge, Stinger or Bucky
+  - When: Choosing a weapon when not buying a Vandal or Sheriff
+  - Why: The weapon should match the next round's win condition
+  - VOD check: Check whether weapon purchases match the map, enemy economy and recon
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lQXeS_mr2EQ&t=725s)
+  - ⚠ Coaches disagree: C2196 chooses by personal comfort; C0967 and C1720 by map and strategy.
+- **C1284** [Economy and weapons] Buy the stun before the drone if you cannot afford both. In the first round buy classic, light shield, special delivery or just guided salvo on claustrophobic maps; classic light shield and shorty strategy is also strong. On medium-range maps buy ghost with a stun; on Breeze a Sheriff with the signature ability.
+  - When: Playing Tejo on defense with limited credits or in the first round.
+  - Why: Stun is more useful on defense, but the drone is still strong for info, suppress and retakes.
+  - VOD check: Check buys.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=839s)
+  - ⚠ Coaches disagree: C1284 says buy stun before drone on defense; C1300 says drone is generally stronger though special delivery is slightly more useful on defense
+  - ⚠ Coaches disagree: Tejo first-round and economy: stun before drone versus drone over stun
+- **C1300** [Economy and weapons] On attack buy the drone over the stun if you cannot afford both and in the first round. On defense special delivery is slightly more useful for stalling and choke points, but the drone is generally stronger and more versatile for early info, suppress and retakes. Phantom may be better than Vandal because salvo does chip damage. Keep shorty as your secondary weapon if you can afford it.
+  - When: Tejo purchasing.
+  - Why: Shotguns are strong on claustrophobic defense where utility pushes enemies close.
+  - VOD check: Check buys.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=1069s)
+  - ⚠ Coaches disagree: C1284 says buy stun before drone on defense; C1300 says drone is generally stronger though special delivery is slightly more useful on defense
+  - ⚠ Coaches disagree: Tejo first-round and economy: stun before drone versus drone over stun
+- **C1509** [Economy and weapons] Master the Operator since it is free elo on any agent. Use it when enemies have bad recon and flash use or none, poor pathing and angle clearing (swinging like monkeys), or are very repetitive.
+  - When: Deciding when to use the Operator
+  - Why: These enemies give easy kills for a long-range weapon.
+  - VOD check: Look at the opponents' habits before an Operator buy.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=rxBHvpX0HRc&t=605s)
+  - ⚠ Coaches disagree: C1509 says master the Operator; C3039 says not worth buying on attack.
+- **C3287** [Economy and weapons] Consider your agent: against Killjoy or Sova-style chip damage the Phantom still one-taps after 7 to 10 damage, and Jett closes distance with her dash
+  - When: When choosing a rifle based on your agent
+  - Why: The agent and utility change how much range and damage you need
+  - VOD check: Check whether the weapon buy matches the agent's role and utility
+  - Exception: Patch/meta dependent (after patch 1.07).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zCgQKoMpVFY&t=598s)
+- **C3720** [Economy and weapons] Choose Vandal if you hold long corridors or mid, play behind the team (for example Sova or Sage) and take mid to long range fights; it suits players good at aim and single taps. Choose Phantom if you are an entry fragger or camp near sites and fight close range in front of the team (for example Jett, Phoenix, Raze); it suits players good at spray control.
+  - When: Player picks the rifle for the role
+  - Why: Vandal gives one-shot headshots at any distance; Phantom gives better close-range time to kill and magazine.
+  - VOD check: Check whether the rifle matches the agent role and typical fight distance on the map in the VOD.
+  - Exception: Patch/meta dependent (closed beta video).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=m9rGUkt0F34&t=443s)
+
+## Entering site
+
+- **W1174** [Entering site] Deal with the crossfire by using a flash or a Recon, or most often by letting a teammate such as Jett go out first in a way that draws crosshairs (her cloudburst smoke makes her hard to kill), then come out second and kill the enemy who is distracted
+  - When: You come out of a choke point onto a site where several angles open at once and you cannot look at all of them
+  - Why: Past a choke point the threats arise all over at the same time and you cannot look at them all; the first player out draws the crosshairs and the second player gets the kill
+  - VOD check: A teammate goes out first and the player follows right behind with the gun out, trading the kill after the first player draws attention (bad sign: the first player out of the choke dies with nobody behind to trade, or the second player peeks together with or ahead of the first)
+  - said by woohoojin (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=zlGR8RnCDag&t=123s)
+
+## Entry
+
+- **D1938** [Entry] Take space with Dash up and updraft to see over the smoke, then dash backwards; do not pop dash and waste it fully; either get into the dart or smoke and look to peek.
+  - When: Jett taking space after a teammate throws a dart and you have Dash up
+  - Why: A dash on a scanned lane lets you take the fight with an escape.
+  - VOD check: Look for dashes used before the fight.
+  - Look for on screen: When taking space on A Site as Jett with Dash available and a smoke placed at the archway, check whether Jett uses updraft to peek over the smoke and dashes back instead of burning Dash before contact.
+  - Exception: Dart placement was not ideal; the coach would rather it be thrown elsewhere.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=FONTmhbR77E&t=316s)
+- **D2052** [Entry] Do not make getting the orb a priority; follow the dog early and scale with it, because the dog clears the left and the Chamber is on the right.
+  - When: Fade dog is clearing the left side and the Jett wants to take orb before scaling
+  - Why: Picking the orb costs tempo; by the time you go out the dog dies and you peek nothing.
+  - VOD check: Look at whether Jett uses the dog's scan or stops for an orb.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=89s)
+- **D2055** [Entry] Let the dog go further before you dash, and undershoot the smoke dash rather than overshoot, because you lose speed during the dash and an enemy can track you.
+  - When: Jett dashes before the Fade dog takes space and the smoke is far
+  - Why: A dash far from the dog or past the smoke gets you killed for free.
+  - VOD check: Look for dashes that go before the dog takes space.
+  - Exception: If no one is close the far dash survives.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=249s)
+
+## Gunfight technique
+
+- **D0829** [Gunfight technique] Dodge the utility, then take the duel and convert it, then fall back; get the early duel kill in simple ways like pushing elbow, dodge drone and peek
+  - When: Duelist opening the round with early duel and conversion
+  - Why: Early duels are high risk high reward for duelist; most first bloods in pro matches come from executes, rotates or repositions
+  - VOD check: Check how often the duelist converts early duels
+  - Exception: In pro play both teams throw util so early opening kills are rare
+  - said by bonkar, charlatan, dopai (agreement 3); coached rank: unknown; [source](https://www.youtube.com/watch?v=XDWupzsOk3w&t=436s)
+- **D0003** [Gunfight technique] Wait until the enemy is looking at something else, such as taking aggro on a teammate or a dart, then swing and shoot from the side, instead of peeking into main early.
+  - When: Holding an off angle on defense while the enemy takes the site
+  - Why: Enemies looking away cannot respond quickly, so the first shot lands. Not having a smoke on main also means you must watch the mini map instead of overpeeking.
+  - VOD check: Check whether the player peeks before the enemy attention is drawn away, or waits for the contact and then swings.
+  - said by dopai, woohoojin (agreement 2); coached rank: Radiant (rank 3 NA leaderboard); [source](https://www.youtube.com/watch?v=09Z1Na2w_GQ&t=207s)
+- **B0081** [Gunfight technique] Kill the isolated enemy: pop your ult and send it instead of rotating, because killing them is the priority; stop looking for the perfect outcome.
+  - When: Enemy Sova is alone and stuck in a corner while the player and a teammate consider rotating
+  - Why: Overusing utility and calls while skipping the kill avoids the fight and loses value; a mistake happens to everyone.
+  - VOD check: Look for moments where a kill is available and the player rotates or supports instead.
+  - Look for on screen: Check whether the player commits with ult/weapon to kill the isolated enemy near the far archway corner instead of rotating away.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=889s)
+- **B0459** [Gunfight technique] Be more alive: be out in mid with the teammate, swing with him, trade him; play more flowy.
+  - When: Your teammate (Sova) plays far away in mid while you look toward another site.
+  - Why: You are looking at your teammates play the game instead of playing it.
+  - VOD check: Check the distance to teammates and who trades whom.
+  - Look for on screen: Check the minimap distance between the player at Mid Pillar and the teammate in mid to verify whether they swing together in trade range.
+  - said by bonkar (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=A7j5PtROtJw&t=1019s)
+- **C0293** [Gunfight technique] Be the one who engages enemies instead of the one who gets peeked, and favour agents with simple point and click utility like Tejo
+  - When: Playing on high ping
+  - Why: Holding angles on high ping is almost impossible because the enemy sees you first
+  - VOD check: Check the player's ping and whether he swings first when ping is high
+  - Exception: Only applies when ping is high.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=745s)
+- **C0836** [Gunfight technique] Never hold the angle looking directly down it; aim down and search the lower screen for the enemy's legs, shoulders or body and flick when you see the first sight of color; if revealed by recon, switch to the Classic and dash and be ready to fight
+  - When: Holding an angle with a shotgun or Classic and Shorty on the left side of an angle on Haven
+  - Why: Holding directly at the angle gives enemies an angle perception advantage because they see your gun tip; enemies are less likely to check this angle and you have time to flick
+  - VOD check: Check where the crosshair aims while holding with a shotgun on Haven
+  - Exception: Do not push sewers with a shotgun without knowing enemies are there.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=uKVmaIN_Bes&t=429s)
+- **C1612** [Gunfight technique] Almost never swing top mid like that. Follow four rules for pushing a main area: cut the pie one angle at a time with proper crosshair placement; use utility (flash, smoke, paranoia, recon, teleport or an unexpected angle); trade-off by getting info for your crosshair and then deleting the enemy; bait a teammate and stay close enough to refrag.
+  - When: Swinging top mid without information
+  - Why: Swinging with no information is a stupid death.
+  - VOD check: Check pushing with no utility.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1614s)
+- **C2162** [Gunfight technique] Stop dry-peeking common angles. At least jump spot enemies before the dry peek. In Jett executes, always flick left or right and use your dash as recon
+  - When: You are about to dry peek a common angle where enemies are likely to hold
+  - Why: The info saves lives and gives an easy kill
+  - VOD check: Player dry-peeks a common angle without utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1HUYJqLFTh8&t=310s)
+- **C3624** [Gunfight technique] Always clear your corners, pre-peek, pre-aim and assume an enemy could be there; use a Molotov on spots he could be in, then check the remaining angles in order; the site only needs a fast peek when a teammate has already cleared it and you are at least 99 percent sure it is empty.
+  - When: Clearing corners when the position of an enemy Sova is unknown
+  - Why: The coach says you want to be nearly sure the enemy is not on the site or at that corner before moving on.
+  - VOD check: Check whether the player pre-peeks every angle and whether they commit to wide peeks only when confident.
+  - Look for on screen: Check whether the player throws utility like a Molotov into possible hiding spots and pre-peeks each remaining corner in order before swinging wide onto site.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=eHt7Uf1dRMg&t=875s)
+- **D0366** [Gunfight technique] Shift walk up after the drone is broken to catch the enemy off guard instead of running in.
+  - When: A recon drone is broken and an enemy Sova may be watching the angle
+  - Why: Walking quietly after the drone break takes the timing and catches the player off guard.
+  - VOD check: Check whether the player shift walks up after the drone breaks and wins the fight.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=94s)
+- **D0826** [Gunfight technique] Hold your ground until the first kill, then dash away; do not just fall back after one kill
+  - When: Defending top side with chaos around (walls, turret, dart)
+  - Why: Staying after the first kill lets you chain the second and third kill with the Operator and a shorty
+  - VOD check: Check whether the defender falls back after the first kill or stays
+  - Look for on screen: On Icebox A defense amid utility chaos, check whether Jett stays scoped to secure the first pick before using her dash to escape.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XDWupzsOk3w&t=313s)
+- **D1191** [Gunfight technique] Do not stay in the corner; take the fight with the weaker side or the Brimstone player on the right, because the longer you stay the more they group up and kill you.
+  - When: Jet stuck in a corner after an info drone shows enemies close left
+  - Why: You cannot be scared when you play Jet; the enemy knows you are stuck.
+  - VOD check: Look for a player waiting in a corner after being spotted.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mnUp90kWAmw&t=456s)
+- **D2061** [Gunfight technique] Do it silent: use knife, go wide and hold the deep line, taking the fight and dashing out or tucking; do not sprint since noise makes them ready; with utility such as a KO knife or a recon dart you can sprint.
+  - When: Jett making a dry aggressive play on defense with no utility
+  - Why: With nothing supporting you, surprise is your only help.
+  - VOD check: Look for sprinting into an angle with no utility.
+  - Exception: With utility you can sprint.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=637s)
+- **W1419** [Gunfight technique] Do not pick for info with a knife or peek dry; take a shot from a safer position, prime Dash, and dash away after the shots
+  - When: When you must contest a lane alone for info and your team has no Recon initiator, for example Jett
+  - Why: Contesting alone for info gets you killed more often than a primed Dash entry and gives the team the info anyway
+  - VOD check: Check whether the solo contest is dry or has an escape ready
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8fjNs0E2rmM&t=1342s)
+- **W1521** [Gunfight technique] After taking a kill, do not instantly swing again or jiggle an off angle against a high-level player; use your utility (for example a clone or recon info) to get the next kill instead.
+  - When: Player gets a kill from an angle and then wants to re-peek or jiggle the same area against a strong opponent
+  - Why: A strong opponent has the off-angle advantage when you expose yourself, and the second peek is the one that gets punished with a one tap.
+  - VOD check: Player kills one enemy, immediately re-peeks or jiggles the same angle, and dies to the next enemy.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=sWZ06LKytac&t=42s)
+- **W1787** [Gunfight technique] Do not run at him; throw a Molly first, break the dart, and keep pressure without swinging, since entering the fight is bad unless you have a giga outplay
+  - When: You have a Classic against an enemy Vandal and a Sova dart is revealing you
+  - Why: Running at him from fear of the dart is rarely right in a one versus one; he feels pressured if you hold your right click ready; good players make decent decisions under pressure
+  - VOD check: Player with Classic runs into the Vandal because of the dart and dies
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=596s)
+  - ⚠ Coaches disagree: W1369 says leave enemy recon dart intact; others say break the dart or drone
+
+## Initiator
+
+- **W014** [Initiator] Choose recon and shocks for what the opponents are actually contesting.
+  - When: Repeating a Sova opening across rounds
+  - Why: A memorized arrow can repeatedly target empty space.
+  - VOD check: Log the intended target and prior enemy routes.
+  - Exception: An empty scan can still rule out a route.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=kzgsx7El6Uw&t=193s)
+- **W065** [Initiator] On attack, throw it for space the team is taking. Vary the defensive timing.
+  - When: A Fade player overcomplicates Haunt while learning basics
+  - Why: A clear purpose makes follow-up easier and timing variation discourages an easy pre-aim.
+  - VOD check: Check whether anyone could act on the scan.
+  - Exception: A simplified student assignment, not a ban on information plays.
+  - said by woohoojin (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=I2ZEDREW-iw&t=565s)
+- **W075** [Initiator] Choose recon that checks Logs and the route out of Market.
+  - When: Taking B against a potential Market smoke push
+  - Why: A defender can exit the smoke early and tuck into Logs.
+  - VOD check: Review the dart’s actual scan coverage and entry timing.
+  - Exception: Verify the exact dart in a current custom game.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=heWbu828AIc&t=3220s)
+- **W138** [Initiator] Place the dart where supporting attackers have to expose themselves to break it.
+  - When: Using Sova recon against a diving entry
+  - Why: A dart hidden from the approach can still reveal the duelist who has already crossed.
+  - VOD check: Test the support player’s first line of sight to the dart and the dive route it scans.
+  - Exception: Verify the exact placement on the current map.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6iImR5JlSBM&t=60s)
+- **W139** [Initiator] Prepare an early defensive Sova shock dart for the confirmed wire.
+  - When: An attacking Cypher consistently trips the B Main flank at the same spot
+  - Why: Removing the trip early takes away unattended flank information.
+  - VOD check: Check whether the wire was actually there and whether it broke.
+  - Exception: This lineup is precise. Never assume a route is clear from the cast alone.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6iImR5JlSBM&t=344s)
+- **W142** [Initiator] Use recon to check behind Pillar and route the drone through remaining back-site threats.
+  - When: Executing B with Sova
+  - Why: The two scans can clear different pieces of cover before the entry.
+  - VOD check: Compare the dart’s actual sightlines with the drone’s path.
+  - Exception: Recheck Pillar if the dart is broken early.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0VLyBGR5sNA)
+- **W163** [Initiator] Prepare recon for a specific teammate’s next duel and tell them when to move.
+  - When: Fade throws utility whenever it is available
+  - Why: An ally ready to swing can exploit the reveal before the opponent retreats.
+  - VOD check: Name the intended beneficiary, their line and the expected reveal time.
+  - Exception: Information for rotations can also justify a scan.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-_T8d_TCvO4&t=868s)
+- **W170** [Initiator] Before launching, name the player who should follow, when to move and what to clear.
+  - When: Calling a Sova drone or recon dart
+  - Why: The initiator knows the landing and travel time better than a teammate hearing a late call.
+  - VOD check: Check the call occurred early enough for the named player to reach the angle.
+  - Exception: Do not demand follow-up from a teammate blocked by utility.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=t9UGClVsh0g&t=1821s)
+- **W204** [Initiator] Get ready to hear where the dart is broken and use that sound to direct the next clear.
+  - When: A teammate sends a recon dart to the back of site
+  - Why: A destroyed dart can still give away the shooter’s direction.
+  - VOD check: Listen on the player’s audio and compare the break direction with their next pre-aim.
+  - Exception: Do not claim an exact position from ambiguous or missing audio.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0XlMN_dsJ6Y&t=1184s)
+- **W296** [Initiator] Check that fly-up has a usable held input, especially if jump is on the scroll wheel, and test the launch position.
+  - When: A Sova drone route requires extra elevation
+  - Why: A tap-only input or different starting height can stop the drone reaching the demonstrated path.
+  - VOD check: Reproduce the opening in a custom and verify both clearance and useful view time.
+  - Exception: Current controls and collision may differ from the demonstration.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tAn0zdxSiYk&t=793s)
+- **W302** [Initiator] Hold recon for contact and prepare a moving dart that supports the A rotation toward Heaven.
+  - When: Sova expects a grouped pistol hit and has little support for an early Tiles dart
+  - Why: An early empty scan can leave no recon available during the decisive first rush.
+  - VOD check: Compare the dart’s arrival with the defenders’ first fight and time spent stationary.
+  - Exception: Use early recon when a teammate can act on it or a known contest requires it.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=qejf4t66muY&t=20s)
+- **W439** [Initiator] Tell the teammate which angle the dart pressures and who will hold Ropes when it breaks or the defender tucks.
+  - When: Sova plans recon toward Ropes while a teammate advances through Sands
+  - Why: A destroyed dart can still support a crossing if a teammate takes over the line.
+  - VOD check: Check which sightline was actually covered after contact with the dart.
+  - Exception: A destroyed dart is not proof that the area is clear.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jDLE5QX0NQ4&t=1348s)
+- **W440** [Initiator] Tell the group where the drone is going and whether to wait for its first information.
+  - When: Droning a site hit or retake with teammates ready to run out
+  - Why: A generic announcement leaves the entry guessing when to move.
+  - VOD check: Compare the first cleared angle and the entry player’s arrival there.
+  - Exception: A close follow directly behind the drone can be preferable to waiting for the whole scan.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jDLE5QX0NQ4&t=1391s)
+- **W453** [Initiator] Consider withholding the obvious recon that advertises the trap.
+  - When: A weak-buy team has a prepared ambush on a lane it wants the opponents to enter
+  - Why: A purchasing team may see the scan, break it and simply take another lane.
+  - VOD check: Compare what the dart would reveal with what it tells the opponents about your setup.
+  - Exception: Scan if the ambush needs the timing cue or if the lane is otherwise unmonitored.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=iB590Rdw_Ko&t=1040s)
+
+## Initiator play
+
+- **D1540** [Initiator play] Close the gap and push up with your own info instead of waiting behind it; take space as the utility lands
+  - When: Initiator has used recon utility and the enemy position is known or likely nearby
+  - Why: Utility gives the best value when you follow it up with a move, and being close to the fight lets you trade and take space
+  - VOD check: Check whether the initiator moves up within a few seconds of their utility hitting or stays at a distance
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0EDL5ljsKqY&t=165s)
+- **D1611** [Initiator play] Use the early Prowler (dog) to take space as your most common pattern rather than running through a smoke without it
+  - When: Fade on attack
+  - Why: Early dog gets space and info
+  - VOD check: Count early Prowler uses in the rounds
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=406s)
+- **D1625** [Initiator play] Use utility early in the round, in the first 5 to 10 seconds, to take map control and show pressure, such as Sova dart for A main on Ascent, flash A long, short, garage or mid on Haven
+  - When: Initiator at the start of an attack round on any map
+  - Why: Early utility pressures and conditions enemies so you do not die to early angles or an Operator, and it is consistent across every map
+  - VOD check: Check whether the initiator uses utility in the first 10 seconds or just shift walks out
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=uBuq57_NiN4&t=0s)
+- **D1655** [Initiator play] Use your utility for the team first, and then you are allowed to lurk: for example Sova darts and drones A main for control and gets teammates on site, then leaves to lurk mid; Skye flashes long and sends the dog short, then lurks. Dopai would still rather you keep fighting if you have another flash
+  - When: Initiator wants to lurk on attack
+  - Why: Lurking is forgivable only after the utility has been used for teammates; lurking with utility unused leaves teammates to die with no initiator
+  - VOD check: Check whether the initiator's utility was thrown for teammates before they went away
+  - Exception: Common on Ascent for Sova.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EOb8U5UykqM&t=0s)
+
+## Jett dash
+
+- **C2876** [Jett dash] Do not spend the dash to escape it. Use a lesser ability for that instead (the caption is garbled; do not guess which). Use dash only to close the gap or surprise, to take meaningful space, or to leave a gunfight going badly.
+  - When: Jett being hit by a Sova ultimate or Raze grenade
+  - Why: Dash is too valuable to spend on avoidable utility damage.
+  - VOD check: Check whether Jett dashes away from utility damage with no gun fight at stake.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=1085s)
+
+## Lurking
+
+- **B0202** [Lurking] Lurking is fine if you are insane at it; you do not have to lurk as Sova or trip flank as Cypher; a Cypher can play second entry; do not follow imaginary rules that someone must do this because of the agent.
+  - When: Player asks whether it is bad to lurk as Sova or as a Cypher in ranked
+  - Why: Teammates expect you to take on a role but it is inaccurate; play different ways on the same agent.
+  - VOD check: Look at what role the player picks and whether it is a conscious decision.
+  - Exception: If you are winning games lurking, go for it.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=643s)
+- **C1003** [Lurking] Lurk only when team play is not working or you have a strong read; for example enemies throw early recon for A main and rotate when contact is made on the other side, so dodge their utility and go solo; be 100 percent sure teammates will listen to your callouts and not die before you backstab; rely on this in only about 5 percent of rounds
+  - When: Deciding whether to lurk and play away from your team on attack
+  - Why: It is a gamble in ranked, especially below Immortal 3
+  - VOD check: Check whether lurks are backed by a read and whether the team plays on while the lurker flanks
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=375s)
+- **W128** [Lurking] Avoid the scan and move into the scanned space immediately after it ends.
+  - When: Enemy recon repeatedly checks the same lane at the same time
+  - Why: Predictable recon can give the defenders false confidence that the lane stays empty.
+  - VOD check: Record the scan timing across rounds and the first safe step after it.
+  - Exception: Account for a second scan, trap or live holder.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=J8wO-mv3kyk&t=1558s)
+- **W406** [Lurking] Test an earlier route under Tube toward B while tracking other sources of detection.
+  - When: The defending Sova repeatedly neglects Mid recon
+  - Why: An expected information check that never happens can leave a free timing before defenders adjust.
+  - VOD check: Verify prior recon paths and whether a trap or player still covers the route.
+  - Exception: An absent dart alone does not guarantee safe passage.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=J8wO-mv3kyk&t=1451s)
+
+## Mindset
+
+- **B0195** [Mindset] Flank and push when you want; it does not matter which agent you play; play with confidence and big balls.
+  - When: Player is a Sova main with utility role considering a flank or push
+  - Why: Any agent is allowed to flank and push.
+  - VOD check: Check whether the player's actions match their agent label or ambitions.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=231s)
+- **B0203** [Mindset] Do not take the spike every round just because you are Sova; do not carry it when you are alone; give it to someone else and frag out.
+  - When: Sova is given the spike every round and is alone on the plant
+  - Why: The imaginary rule is from the beta; carrying the spike costs gunfights and experience.
+  - VOD check: Check who carries the spike and how it affects the player's gunfights.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=684s)
+- **B0367** [Mindset] Your job can be to bait out as much utility as possible (way ult, Neon stun and slide, Fade Prowler and eye).
+  - When: Playing against a comp with powerful abilities or ult in hand.
+  - Why: Drawing out utility opens the next fights.
+  - VOD check: Check which utility the enemy used after the player's bait.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=443s)
+- **C0098** [Mindset] Assume the enemy plays each agent optimally (a normal Sova will drone C long); if you see once or twice that he does not use the piece of utility, adapt and gamble on it
+  - When: Start of a match and you do not yet know how the enemy plays his agents
+  - Why: Starting from optimal play is safest; you adapt when you see evidence otherwise
+  - VOD check: Check whether the player updates assumptions after seeing enemy habits
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=878s)
+- **W1301** [Mindset] Read the composition and plan around the weakness, for example flank or lurk, because the enemy cannot find you and no trap means a flank is safe
+  - When: The enemy comp has no hard recon, one smoke and three duelists
+  - Why: The identified weakness lets you flank, and there is no trip to catch you
+  - VOD check: Player does not think about the comp and plays the same default despite the enemy having no recon
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=5765s)
+- **W2526** [Mindset] Adjust your position to their habits (for example if the enemy Sova does not drone first before darting, you can play the close cubby more).
+  - When: Reading how this opponent habitually plays utility
+  - Why: Players follow patterns; a pattern like not scanning first lets you hold safer positions.
+  - VOD check: Look for the player noting the enemy habit across rounds and moving to exploit it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9T3gaFZoN-Q&t=1070s)
+- **W2611** [Mindset] Expect attack rounds to be a coin flip and try to maximise your impact: adapt to the teammates' predictable habits (for example a Jet that always smokes and dashes at the same time) and time your recon and shocks to support exactly what they will do
+  - When: Player is stuck with a lazy team that rushes each round and will not coordinate with calls
+  - Why: Lazy teammates will not change pace or follow your calls, so you must fit around them
+  - VOD check: Look for utility timed to a plan the team never executed versus utility timed to the teammate's repeated habit
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JHN4yjv4hh4&t=577s)
+- **W2706** [Mindset] Decide your routing and what you will do before leaving the smoke, based on what the drone and information have shown, instead of improvising on the way out
+  - When: Starting an execute out of a smoke or drone with no plan
+  - Why: Without a prior plan you yolo into positions and make the same wrong decisions every round
+  - VOD check: Player leaves smoke or cover without having checked information and immediately gets killed by a predictable angle
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=XQj3LtKpNfs&t=1923s)
+
+## Mini-map
+
+- **D0639** [Mini-map] Read the mini map for the info, pre-aim the position it shows, then move your eyes back to the crosshair at the last second so you get the instant kill
+  - When: Following a Skye dog, Sova drone info, or baiting a teammate to enter a space
+  - Why: The ability info lets you pre-aim perfectly and win the duel before the enemy reacts
+  - VOD check: Check whether the player peeks right after a dog or drone shows an enemy and whether the crosshair is already on the spot
+  - said by dopai, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=116s)
+- **B0126** [Mini-map] Notice when a teammate sees nothing (for example the Clove or a smoked player) and the enemy is likely out of the smoked site; do not insta rotate with knife out, but jiggle toward the site with your agent so you are one and a half to two seconds closer, then dart or trade.
+  - When: A teammate is smoked by the enemy and the vision cone does not show on the minimap
+  - Why: Moving toward the site early makes a big difference in time and lets you trade a teammate.
+  - VOD check: Look at whether the player moves toward a site when teammates are smoked and the enemy has shown no vision.
+  - Look for on screen: Check the minimap for smoked teammates whose vision cones vanish, and observe whether the rotating player moves closer with utility ready instead of running away with knife out.
+  - Exception: It is most likely not a fake, so you do not need to knife out and run.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=636s)
+- **C0795** [Mini-map] Look at the minimap to see where the enemies are and immediately fight with your teammates, for example support a teammate fighting three enemies on the left of the site and use crossfire with a Fade
+  - When: Idle or waiting moment while teammates fight, for example during a retake or backsite entry
+  - Why: Minimap shows where enemies went and where teammates need help; a triple crossfire setup lets you pinch the enemies together
+  - VOD check: Check whether the player uses the minimap while idle and joins the correct fight
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=1104s)
+- **D0478** [Mini-map] Do not look at an angle the drone already cleared; use the info to clear and take a kill.
+  - When: Using drone info to clear angles
+  - Why: The drone info already showed nothing there.
+  - VOD check: Check whether the player's crosshair goes to a cleared area.
+  - Look for on screen: On Breeze A Lobby when a drone or teammate clears the close Shop doorway ahead, check whether the player skips re-checking that cleared corner and pre-aims the next uncleared angle.
+  - said by dopai (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=ze8hjbrOI-U&t=524s)
+- **D0499** [Mini-map] Look at the mini map to see the info your teammate gets, then peek off it to get an instant kill. Let someone else get the info and peek after.
+  - When: A teammate scouts with a drone or gets info, and you are holding an angle or about to fight
+  - Why: Peeking off a teammate's info sets up easy fights and gets instant kills. Even Ascendant and Immortal players struggle with this.
+  - VOD check: Check whether the player's eyes go to the mini map right after a drone or call, and whether they peek after the info.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0tQlVvgfY8&t=0s)
+- **W2519** [Mini-map] Count the enemy positions from the utility you saw: each piece of utility maps to a player, so work out the maximum number that can be on a site.
+  - When: You see enemy utility such as an Operator, a stun and a Recon dart in the same round
+  - Why: Seeing Op, stun and dart means three different agents are placed somewhere, so at most a limited number can be at the other site, letting you commit to the right plan.
+  - VOD check: Check whether the player uses the utility he saw to deduce how many enemies can be on each site before committing.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9T3gaFZoN-Q)
+
+## Peeking
+
+- **D1027** [Peeking] Be thorough: clear the other angles first before the main peek, and have a Sova dart at least, and fall back faster. Push weak side if the strong side gets info first
+  - When: Taking an early peek on the weak side with no pressure on the other side of the map
+  - Why: Without contact on the mini map confirming the other side, a lazy peek into an uncleared angle is risky, and the player's pre-aim was off
+  - VOD check: Check whether the player peeks the main angle while skipping the nearer angles
+  - Look for on screen: Check whether the player clears the nearer shutter-wall corner inside B Main before taking the main peek out of the archway.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kAPXKMw_jq0&t=235s)
+
+## Planning
+
+- **W1508** [Planning] Make a checklist of the enemy utility: trips, smokes, soft Recon like a KAY/O knife, hard Recon like a Sova dart, drone, pop flashes, near-sight blinds, stuns, walls, and agents that wield an Operator well, then adapt your plan to what they lack
+  - When: When you load into a game and look at the enemy team composition
+  - Why: Many players return to their default play style even against sub-optimal or non-standard compositions; knowing what the enemy has and lacks shows what they must do and what will be hard for them
+  - VOD check: Check whether the player or team changes the plan based on the enemy agents or plays the same default
+  - Exception: There are no fixed answers; he says the answer is always that it depends.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TwVJ5TEGfd0&t=42s)
+- **W414** [Planning] Have one track site-level problems like a Platform anchor and anti-rush utility. Have the other track rotation speed, recon and which lanes are contested.
+  - When: Two players share calling duties on an attack
+  - Why: Separating the jobs keeps small clearing details from crowding out the decision to hit or rotate.
+  - VOD check: Check whether the next plan uses both the expected site response and wider defensive movement.
+  - Exception: Combine roles if only one player is willing to call.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YsE3IAJFxRU&t=565s)
+
+## Positioning
+
+- **C2208** [Positioning] If the recon reveals you anyway, stay on the site and wait to trade the enemies. Shorty is not effective at that range on Ascent
+  - When: You are being revealed by recon and have no good position
+  - Why: Moving away does not hide you and wastes the setup
+  - VOD check: Player runs from a Sova dart reveal into a worse spot
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=540s)
+- **C2345** [Positioning] Take high-risk high-reward unprotected angles because the first enemy or recon abilities may not clear you properly and the rest of the team will also ignore the spot; use trigger discipline and do not shoot the first enemy at once but choose the right moment, maybe to kill the whole team from behind
+  - When: Using one and done unprotected off angles (behind a box in main, side of C long on Haven)
+  - Why: The first clearing failure usually means the rest will skip the angle too
+  - VOD check: Check whether the player kills too early at one and done angles
+  - Exception: You will usually be traded if a second enemy checks.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=522s)
+- **D1326** [Positioning] Play wider rather than close to the wall; position Jett on the correct side relative to a teammate, and work on positioning for the mid walk-down. A late smoke on the mid walk-down telegraphs the push.
+  - When: Jett and Fade defend the same area and the player holds close to a wall.
+  - Why: If the push is late or smoke-based the enemy knows you are coming.
+  - VOD check: Check the positioning of Jett relative to teammates and the timing of the mid walk-down.
+  - Look for on screen: Check Jett's starting distance off the wall and side relative to her Fade teammate so she plays wider instead of hugging the wall barrier.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ocClvZm6LWg&t=307s)
+- **W1959** [Positioning] Choose an angle that is the most annoying for the enemy team to deal with, as the Jet who holds it can break a dart and still get a kill from that angle.
+  - When: Taking a position on defense or retake that enemies attack from a short corridor
+  - Why: Position yourself so enemies have an annoying time clearing you; they may still take the fight, but it is hard for them.
+  - VOD check: Look for defenders who hold angles which require the enemy to wide swing or look at several places at once, versus easy angles.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=EZCk6ZNXJ_8&t=543s)
+- **W2017** [Positioning] Hug the back wall and respect the shotgun by not giving them an inch; do not peek until the drone or info comes.
+  - When: You scale a spot when the enemy may have a shotgun (Judge or Shorty) or a pistol round
+  - Why: When your Sova drones, a player with a Judge can jump out and blast you, and you die if you stand forward.
+  - VOD check: Look at distance from the wall when climbing a ledge against a likely shotgun.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=IcjjW5wOMpI&t=1406s)
+
+## Post-plant
+
+- **B0070** [Post-plant] Pop the ult and trade one for one; the space you hold versus the space they hold is unchanged and the spike is ticking, so you win the scenario.
+  - When: Team has Fade, Breach and a Sova ult in a post-plant situation
+  - Why: Valorant maps are square; trading one for one while the spike ticks favors the planting side.
+  - VOD check: Check whether the team trades one for one after the plant or loses duels for free.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=314s)
+- **C0942** [Post-plant] With high-pen weapons or utility (Sova ultimate, Killjoy nanoswarms, shock dart through the window), plant at the best default spot and spam it from long; if unsure how the post-plant will go, make an open plant visible from elbow, CT and the third area, planting in the corner nearest the teammates (site corner if the team plays from site, the elbow position if the team plays from elbow)
+  - When: A site post-plant on Corrode
+  - Why: An open plant lets you see and trade the defuse; the plant spot should match where your teammates are positioned
+  - VOD check: Check whether the plant matches where teammates are playing from
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1330s)
+- **C1283** [Post-plant] Use the drone to deny utility or reveal and spam through smokes, use salvo to deny the defuse, and pay attention to reset time. Learn lineups. Use the ultimate when it guarantees winning the round, if in numbers or economy disadvantage.
+  - When: Post-plant with Tejo.
+  - Why: Saving an ultimate when unsure it will win a round is the worst you can do.
+  - VOD check: Check ult hoarding.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=797s)
+- **C1309** [Post-plant] Use the drone suppress to shut off the enemy line-up utility and ultimate while defusing. Save the missiles for the defuse spot.
+  - When: Defusing against a post-plant with Brimstone or Viper lineup utility
+  - Why: Suppress stops the abilities and two missiles on one spot kill defusers, so saving the kit helps the post-plant.
+  - VOD check: Look for Tejo keeping the drone and missiles for the post-plant or defuse instead of using them earlier.
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=1238s)
+- **C1383** [Post-plant] Learn specific lineups for post-plant instead of relying on pings, because pings on the mini map and smokes are no longer shown in the world. Sova ultimate aiming across verticality is harder without pings.
+  - When: Post-plant spam through smokes and walls after the ping change
+  - Why: The ping change removes easy spam positions, so the skill ceiling is higher and lineup knowledge matters.
+  - VOD check: Look for post-plant utility thrown from memorised lineups rather than ping marks.
+  - Exception: Patch/meta dependent (Patch 9.11, 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=p-4p7qK7GGs&t=518s)
+- **C3709** [Post-plant] Shoot two shock bolts straight up at 90 degrees near the plant while fighting; the arrows come back down after about 4 to 5 seconds onto the plant spot and kill the defuser.
+  - When: Sova in a 1v1 after planting while the enemy is close to defusing
+  - Why: Enemy does not know the arrows are coming back and tries to defuse at the moment they land.
+  - VOD check: Look for post-plant bolts thrown upward before the enemy defuses.
+  - Exception: Patch/meta dependent (closed beta video, Sova shock dart changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=407s)
+- **D0603** [Post-plant] Follow the teammate who is going up (for example up the rope to the heaven area) or take the nearby smoke immediately so you trade and gain control
+  - When: Teammate dies early to a peek and nothing seen on drone, you have utility or a teammate pushing a high ground
+  - Why: Following gives you a trade and control of the area; this can be a round winning play
+  - VOD check: Check whether the player stood still when a teammate went for space and died without a trade
+  - Exception: If you want the spawn smoke it must be taken earlier, before the setup is committed
+  - said by dopai (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=LHAtfSpiENQ&t=0s)
+- **D0710** [Post-plant] Double molly spawn to anti flood and stay in main; after hearing them come out ask for Sova dart and Omen to take kills
+  - When: Teammate cleared the site and enemies can only flood
+  - Why: Mollies stop the flood and the main position punishes players who do not clear you
+  - VOD check: None observable
+  - Look for on screen: After the ALLY PLANTING banner appears, check the player stays in B Main with molly lines on the spawn and calls for a Sova dart and Omen to kill flooding enemies
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=854s)
+- **D1548** [Post-plant] Stay on site and drone the likely enemy spots instead of knifing out to check flanks far away
+  - When: Bomb is planted and the initiator still has a drone
+  - Why: The drone can find the defuser from where you are, and leaving the site loses the post-plant position
+  - VOD check: Look for post-plant positions where the player walks away from the site with drone available
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0EDL5ljsKqY&t=701s)
+- **D2057** [Post-plant] Make a play only with a teammate or utility: swing the wall when a teammate gets contact, or ask the Fade for utility and double swing; do not take a dry fight with no dash, no smoke and no one to trade you.
+  - When: Pistol round post-plant in a 5v5 with enemy contact
+  - Why: A dry fight with nobody to trade is a free kill for the enemy.
+  - VOD check: Look for a solo dry fight after the plant.
+  - Look for on screen: During the pistol post-plant around the smoke and Viper wall, check whether the player swings with a teammate or utility rather than taking an isolated dry fight.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=370s)
+- **D2059** [Post-plant] Do not take an unnecessary peek to use the Fade dog or go for more; check numbers again; the teammate in a forward spot wins it.
+  - When: Team is ahead in numbers in a post-plant after a plant
+  - Why: The extra peek turned 4v3 into 3v3.
+  - VOD check: Look at peeks when the team is ahead.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=550s)
+- **W1205** [Post-plant] Use unbreakable lineups, such as a KAY/O knife that lands off the map and shows whether anyone is on the bomb without peeking; use Viper, Sova shocks and Brimstone lineups, and do not rely on Killjoy mollies because they can be broken
+  - When: You are planting and want to stall a defuse with lineups
+  - Why: Breakable util can be destroyed and gives you false info, while an unbreakable lineup that tags players tells you if a defuse is happening and whether to throw another ability
+  - VOD check: Post-plant util that can be shot or destroyed instead of unbreakable lineups, and players peeking the bomb to check
+  - Exception: The KAY/O knife only tells you if someone is there; if nobody is tagged then you know the bomb is clear.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=1134s)
+- **W1409** [Post-plant] Have the planter stay hidden and alive and make his only job not to be seen or killed; he should only reveal himself if the enemies walk all the way out, so he does not need to break a Recon dart
+  - When: When your teammate holds the planted spike and your team plans to play for the time with utility
+  - Why: If the planter is seen early, the enemy gets a clean retake and the team has to spend utility, while a hidden player keeps the post plant strong
+  - VOD check: Check whether the planter is spotted early in the post plant or uses a position where he is not seen
+  - Exception: If the enemies walk all the way out it is acceptable to be seen.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-WOis9_wBiM&t=1212s)
+- **W1837** [Post-plant] Plant on top of the tube when you will hold from hookah and long, or when you must give up site (enemy ultimate such as Brimstone or Fade, or a flood) so you can smoke the bomb
+  - When: You plant on a site where the higher spot on top of the tube is available (tube plant) and your post plant is going to play hookah and long
+  - Why: The bomb is visible from hookah and long so you can tell if they are defusing, and it is hard to spam from elbow; the tube plant has weaknesses (enemy can defuse far up and avoid elbow spam)
+  - VOD check: Look at where the player plants and where the team holds the post-plant
+  - Exception: The tube plant is worse if the post plant relies on elbow spam.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=1958s)
+- **W2225** [Post-plant] Plant in the open and not in a corner; stall with an Molly, then throw weird smokes to slow them down and hide in the smoke like a rat
+  - When: You are low HP post-plant and a Fade or a retaker is nearby
+  - Why: The enemy does not shoot into a weird smoke and may give you the round; hiding in the smoke is a common strategy when you do not know what to do
+  - VOD check: Look at where the player plants and what they do with the smoke after the plant
+  - Exception: It can fail against a Sova or ult that reveals you.
+  - said by woohoojin (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=0gzcFBvH8o0&t=1837s)
+- **W2616** [Post-plant] Use ability cooldown timers to know how much time is left on the bomb; with 45 seconds of bomb time, wait for the recon to come back and throw it with the team for the retake instead of going early
+  - When: Bomb has been planted and the player has an ability on cooldown
+  - Why: Knowing the remaining time lets you use your recon with the team on the retake
+  - VOD check: Look for retakes started before an important ability is back with a lot of bomb time left
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JHN4yjv4hh4&t=1636s)
+
+## Practice
+
+- **B0079** [Practice] Play some games on agents with no abilities (Chamber, Reyna, Jett) in ranked and only focus on gunfights, then return to Fade or Sova and use abilities only occasionally.
+  - When: Player is stuck because mechanics are the weak point and the player leans on abilities
+  - Why: Leaning on abilities avoids gunfights, so you do not practice them, and mechanics fall further behind in a spiral.
+  - VOD check: Check whether the player avoids fights and how often they bait with abilities.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=747s)
+- **W243** [Practice] Document the setup and test repeatability, including small aiming variations, before adding it to the playbook.
+  - When: Learning a new Sova dart from a pro VOD
+  - Why: Writing it down improves recall and repeated throws reveal fragile alignment.
+  - VOD check: Record successful throws and whether the intended sightline is actually scanned.
+  - Exception: Discard unreliable variants or restrict them to controlled setups.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6iImR5JlSBM&t=96s)
+- **W2824** [Practice] Watch a pro player of the same agent on that map; for example Xander on Viper Breeze is aggressive, goes first with the drone and uses the wall to rotate fast
+  - When: You believe a passive controller approach is correct on a map
+  - Why: Top Viper players are consistently aggressive and do not play passive, which shows that fear is the problem not caution
+  - VOD check: Player holds back as controller but never compared it with how the best players play the same agent on the map
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=9eDqXULRpwI&t=142s)
+- **W3263** [Practice] Prepare against odd combos in a custom game: set up the three agents, play the setup against it, and try until you find a consistent way out
+  - When: A team uses a surprising trick that works only because opponents have not seen it, such as a Sova dart combined with Deadlock grab and Sheriff spam
+  - Why: He says it works because nobody has seen it and once you know it is coming you can play around it, and about an hour of custom practice is enough
+  - VOD check: Check whether the player has an answer for a repeated enemy setup instead of dying to it each time
+  - Exception: He admits that the gimmick is only strong in an unprepared pro match.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jIQpUEgkQWA&t=713s)
+
+## Reads
+
+- **W3120** [Reads] Infer that the enemy on an island is leaving and that the others are elsewhere, for example two on A main and one on cat, instead of assuming a B player.
+  - When: An enemy player is tagged by your drone and goes a certain way instead of Market
+  - Why: Nobody wants to hold B alone with no information, so a player routing away tells you where the others are.
+  - VOD check: Attacker clearing empty space after enemy routing already gave away the position.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=2097s)
+
+## Retake
+
+- **C0288** [Retake] Clear the sand area first, as without it a proper retake on A site is impossible, and gather info with the drone before committing
+  - When: Retaking A site on Fracture
+  - Why: Sand is the area that enemies use to kill retaking players, so it must be controlled
+  - VOD check: Check that the retake starts by clearing sand and gaining info
+  - Look for on screen: Look at an A retake on Fracture: check whether defenders clear the highlighted sand area (between A site and mid) with the drone before committing onto A.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=564s)
+- **C2299** [Retake] Throw a default smoke, teleport into it, help Fade kill Sage, or wait for the Chamber below the window, drop on him, kill him and take the gun, then go to Sage; always keep the play of teleporting around the window area in mind
+  - When: Omen on Bind B side when Fade and teammates are in trouble against Chamber and Sage
+  - Why: Window teleport lets Omen outmaneuver enemies on B site
+  - VOD check: Check if Omen has a plan of using the window teleport when the team is in trouble
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=201s)
+- **D0544** [Retake] Keep A main control, drone your teammates forward to set up a double flank while the enemy commits B, then retake B with the flank, ult, missile, and an arcade smoke. Flanking B main traps enemy players who are in B main.
+  - When: You committed three players and utility to A main and the attackers commit B
+  - Why: The double flank makes the retake much easier and leaves enemies only behind the box, close gen, and close canteen.
+  - VOD check: Check whether the defense flanks B main during the B hit and uses ult plus arcade smoke on the retake.
+  - Look for on screen: At about 1:35 on the clock look for an ally outlined through a wall on the flank route while another defender holds A main with utility; then check whether the retake on B uses an ult plus an arcade smoke
+  - Exception: Patch/meta dependent (2026 guide, Tejo and Breach).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=637s)
+
+## Retakes
+
+- **C1289** [Retakes] If teammates are slow, first use drone to scout then pressure; if aggressive, support them with special delivery and salvo on the most common post-plant positions and keep the drone for later. Use the ultimate first, from main toward backside on Sunset B. When stopping an execute, place the ultimate behind the enemies so they are forced forward into salvo and special delivery. Be careful not to bomb your team.
+  - When: Retaking as Tejo.
+  - Why: Abilities have long delays so positioning and timing matter.
+  - VOD check: Check ultimate direction.
+  - Exception: Tejo is an A tier agent in ranked and not for low elo (Iron 1 to Diamond 3); patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=1322s)
+- **C1308** [Retakes] Use the ultimate and the missiles to clear spots where defenders can stand, then take the site. Keep the stun for passive holders and the drone to scout and to suppress when defusing.
+  - When: Tejo retaking a site against attackers who have planted
+  - Why: Tejo kit is strongest on retakes and post-plant, so use it to clear space rather than walking into angles.
+  - VOD check: Check that missiles and ultimate are thrown to clear positions before the team enters the site.
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=1160s)
+- **C1989** [Retakes] Switch to an automatic weapon, because missing one crucial Operator shot can cost you your life or the round. Keep the Operator only if you are very low on health. Also remember Omen's shrouded step frees you from Fade's Seize
+  - When: You hold an Operator on a retake and have a chance to switch to an automatic weapon
+  - Why: Missing the single Operator shot in a close retake loses the round
+  - VOD check: Operator player misses the one shot in a retake with an easy rifle swap available
+  - Exception: Keep the Operator when extremely low HP.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=860s)
+- **C2059** [Retakes] Be extremely adaptive, think two steps ahead and use your full brain capacity. Be creative with your utility to isolate gunfights and close the gap. For example smoke on top of the site but teleport onto the Sage wall to make enemies think you went into the smoke. Be willing to tank one shot of the Sova ultimate to full defuse and use shrouded step to escape the second shot
+  - When: You are in a 1v2 retake as Omen with only a Judge
+  - Why: Fakes make enemies guess where you are
+  - VOD check: Retaker walks in without using fakes
+  - Exception: The play was risky.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=866s)
+
+## Rotations
+
+- **B0127** [Rotations] Be ready to go into the smoke and spam off the minimap on your teammates instead of just running past; save the dart for this and help your teammates in mid.
+  - When: Player is rotating through mid while the enemy shoots and has a smoke
+  - Why: Using your utility while rotating adds value; running through only passes by.
+  - VOD check: Check if the player uses darts or utility while rotating.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=753s)
+- **C0091** [Rotations] Hold the aim area of the map (long, short and main triple-stacked) and play refrags together
+  - When: You killed the Sova and the Phoenix may flank or lurk
+  - Why: Enemies who flank can be caught by a team setup that trades
+  - VOD check: Look for solo holds instead of a stack
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=520s)
+- **D0238** [Rotations] Peek after the smoke fades to see whether enemies are still there; also know that this tells the enemy you are not there so they can rotate.
+  - When: You make a mid-round recon peek after the enemy smoke fades.
+  - Why: It gives you info on whether they stayed.
+  - VOD check: Look at when the recon peek is taken and what the enemy does afterwards.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 2 in EU, rank 1 earlier that day); [source](https://www.youtube.com/watch?v=kpAtOcli4yk&t=2604s)
+- **D1544** [Rotations] Be the mid player on the rotate: use the drone to clear the lurker space around mid, then sync up with your Sage or teammate; if you have no drone, go with a teammate and double up to clear it
+  - When: Sova or a Drone and Dart agent rotates from A site toward mid
+  - Why: Clearing the lurk space on the rotate keeps the team from being flanked and lets the team trade
+  - VOD check: Look for rotators moving into mid alone, without checking or clearing the lurk space and with no teammate nearby
+  - Look for on screen: Check on the minimap whether a player rotating from A toward mid clears the mid/lurk lane instead of moving straight through unassisted.
+  - Exception: If your duo is aware and rotating with you, a simpler route works.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0EDL5ljsKqY&t=372s)
+- **D1857** [Rotations] Follow what your teammates are doing: either fight mid with them or push in behind with your dart; do not sit in limbo.
+  - When: Player rotates away from the team, then hesitates and tries to switch back to the original plan
+  - Why: Hesitation leaves you out of both fights and your team dies without a trade.
+  - VOD check: Look for a player who drops down, hesitates, and loses the trade because they were out of position.
+  - Look for on screen: Check whether the rotating player moves with teammates toward the fight on the minimap instead of hesitating in B site with knife out.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=330s)
+- **W074** [Rotations] Exploit the newly opened Mid route before defenders reconnect.
+  - When: B Main aggression, a Mid pick and B-side recon locate multiple defenders
+  - Why: The eliminated player may have been the only link covering that lane.
+  - VOD check: Mark last sightings, utility origin and time since the pick.
+  - Exception: Check for a replacement, trip or unconfirmed player.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=hwBL9m8COsA&t=295s)
+- **W1785** [Rotations] Let the enemy fake you the first time: rotate to the called site and ask your team to pick up the other; then start reading their fakes
+  - When: Solo queue and you see enemy info, such as a Chamber mid and a Sova dart on A
+  - Why: Solo queue teammates may not coordinate, and it is better to learn how they play after letting them fake once
+  - VOD check: Player stays on a site against info or rotates late after an obvious A pressure
+  - Exception: If they fake and win the round, then you start reading into it.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=462s)
+- **W1833** [Rotations] Rotate quickly and lightly: leave for the other site as soon as the info shows they are not there, without waiting for the scan or for the utility to finish, and do not move heavier than the pro would
+  - When: You are a controller or Fade playing defense on Bind and the enemy site hit starts to show (a dog or eye gives early info)
+  - Why: The pro (ZT0L) rotates as the dog does not tag and gets to the next site before the enemy hits, so a retake is avoided and the team is already in position
+  - VOD check: Look at the time between first info and the start of the rotation; look at whether the player waits for the full scan or utility before moving
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=506s)
+
+## Smokes
+
+- **C0943** [Smokes] Smoke top mid with the controller, ask Fade or Sova to send a hound or recon dart to scout behind and the A short side, use Omen teleport for safe initial space, and let movement agents take extra space quickly
+  - When: Taking mid in a full buy round when you have not decided A or B
+  - Why: Top mid smoke plus recon scouts the three directions enemies can come from
+  - VOD check: Check whether the mid smoke and recon are used before pushing mid
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1410s)
+- **D0526** [Smokes] Use a cross smoke on the one-way so the defenders have to use a drone and play scared; you can throw it as a one-way and then ult them into it.
+  - When: Attacking when your Neon is lurking
+  - Why: The defenders are scared of the cross smoke and the lurker gets space.
+  - VOD check: Check whether the cross smoke is used while a lurker is active.
+  - Look for on screen: Look for a dome smoke on the one-way spot at A Main with defenders behind it and a Neon lurker on the minimap.
+  - Exception: Dopai says the ult into the one-way was not planned but is good tech.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=vnO2qwPUPqA&t=1120s)
+- **W2523** [Smokes] Pulse or bulb the smoke so that it is biased toward one corner, leaving yourself a small corner inside the smoke that nobody can spam, then walk out when they stop spamming.
+  - When: You use a smoke to hide from a Recon dart or enemy spam
+  - Why: It dodges the dart and lets you step out confidently once they are not shooting.
+  - VOD check: Check smoke bulb shape and whether the player stands in the safe corner.
+  - Exception: He was not fully sure of the exact lineup, only the idea of bias toward one corner.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9T3gaFZoN-Q&t=745s)
+- **W815** [Smokes] Do not throw smokes that increase the range or the number of positions from which enemy Fade or others can peek; keep your crosshair on the actual threat position.
+  - When: Throwing smokes on attack that extend the distance from which an enemy can peek.
+  - Why: Smokes that make the enemy able to peek from ten meters rather than five reduce the odds of winning the round; a short gap is easier to react to.
+  - VOD check: Look at smoke effects on the possible peek distance.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=5118s)
+
+## Sova
+
+- **D1945** [Sova] Use the line-up (one bounce, full charge) so the dart scans the far side safely; otherwise start from where your Omen is and drone, or jump peek; rarely dry peek the dart.
+  - When: Sova on Icebox attack throws a recon dart with no lineup
+  - Why: Chamber or Jett holding the angle punishes a dry-peeked dart.
+  - VOD check: Look for dry-peek darts that give no scan.
+  - Look for on screen: Look for Sova throwing from a fixed standing spot with a full-charge, one-bounce arrow and the scan revealing enemies; flag dry-peek arrows that give no scan
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=205s)
+- **D1946** [Sova] After the scan, drone right away so teammates can push with the wall and the enemy cannot fall back, with the goal of killing him.
+  - When: Sova dart scans an enemy (for example a Viper at Yellow) on Icebox
+  - Why: A scanned enemy without a Chamber teleport is stranded and killable if the team pushes.
+  - VOD check: Look for scans that give no follow-up push.
+  - Look for on screen: After the dart scans an enemy, look for a drone thrown right away and teammates pushing behind the wall; flag scans with no follow-up
+  - Exception: If the enemy has Chamber he may teleport away under pressure.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=245s)
+- **D1948** [Sova] Send the drone into the site earlier to get info for teammates, and consider a blind ult into the site on common angles when nobody is pushing, or after a drone tag.
+  - When: Sova on Icebox attack where the team sits around waiting
+  - Why: The drone info prevents plays such as an Omen dying to a re-smoked angle; the round would not have happened if you had droned earlier.
+  - VOD check: Check whether the Sova drone is used early on attack.
+  - Look for on screen: Check for a revealed enemy outline (drone tag or recon) and a bow ultimate going into the angle behind the yellow container early in the round, not after the team has waited.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=405s)
+
+## Space control
+
+- **W3051** [Space control] Use utility first, such as a dart, and take space only if no one is there; do not just swing.
+  - When: You want to take more space and an enemy Chamber could be holding it
+  - Why: Peeking without information gives a Chamber a free shot at about 70 percent and he teleports away, so you kill him zero percent of the time.
+  - VOD check: Player swinging into a Chamber position with no utility.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JOqLLnNrHiE&t=548s)
+
+## Teamplay
+
+- **C0149** [Teamplay] Kill the separated enemy with teammates before the team can connect, and let a teammate with an ultimate (like Clove) run it down like a drone
+  - When: Rotating and you spot one enemy separated from the rest
+  - Why: Separated enemies are easy kills and an advantage in numbers
+  - VOD check: Look for the player killing the isolated enemy
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=330s)
+- **C0874** [Teamplay] Move up and fight together; if your Iso is in a corner ready to fight a location, you cannot hold a different angle from a spot where you cannot refrag him; get closer, jump spot the angle for him, and fight together; this is refrag potential, not simply being near allies
+  - When: You are a defender next to teammates like Sova or Iso scaling up
+  - Why: Without a refrag position you only take a 50/50 fight after the ally dies, knowing only where the enemy is
+  - VOD check: Check whether the player stands where they can trade teammates on the contact
+  - Look for on screen: Check whether the player moves up past the smoke edge to stay in direct refrag range of the teammate silhouette holding the corner ahead.
+  - Exception: Do not overexpose to a stupid duel.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=112s)
+- **C0891** [Teamplay] Do not hold a spot that cannot trade allies; scale up, jump spot the angle together, and fight with Sova or the group, for example scale to long and fight with Sova
+  - When: Holding a position that cannot refrag an ally
+  - Why: This was a repeat issue in many VOD reviews; being near is not refrag potential
+  - VOD check: Check whether the player is near enough to trade
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=1564s)
+- **C1987** [Teamplay] Support the most aggressive teammate who you know will take a fight or space. Instead of an aggressive gamble, do a default switch smoke to kill a Cipher camera or trap and let your Sova push faster into the site
+  - When: You are a support agent (Omen or Sova) with an aggressive duelist taking site control alone
+  - Why: The duelist was overexposed and died alone because the support was focused on the unscouted flank, and then the Sova died to a flanker
+  - VOD check: Duelist takes space alone while Omen and Sova are watching elsewhere with no support
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=655s)
+- **C1999** [Teamplay] Reposition to play safe and wait for your teammate so you can fight together, because fighting together is better than fighting alone. Do not get baited by the Yoru teleport into disconnecting from your teammate
+  - When: You have killed two enemies on a site and are in a 2v2 with your teammate Fade, and an enemy Yoru teleport baits you
+  - Why: Playing on retake potential keeps both players alive and connected
+  - VOD check: Player leaves his teammate to chase a baited Yoru teleport
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=417s)
+- **C2204** [Teamplay] Cross city into stairs and play with that teammate on B. Do not let that teammate die alone in an unfavorable fight, trade him. It is stupid to sell the Sova for nothing
+  - When: You fight in the city and do not kill, and enemies cross into the site while a teammate is on the site
+  - Why: Teammates die when abandoned
+  - VOD check: Player abandons a teammate in a fight
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=439s)
+- **C3151** [Teamplay] Follow your Sova and protect the bomb and the planting instead of going alone to another position
+  - When: Raze or other player splits away from allies on attack
+  - Why: A player alone cannot be refragged and the team has fewer players on the site
+  - VOD check: Look for lone players on attack
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=1152s)
+- **C3214** [Teamplay] Push together with the Sova and split B tower to sandwich the Omen; use the updraft to check where the bomb is planted
+  - When: Retaking B with a Sova
+  - Why: Playing together makes the enemy sandwiched
+  - VOD check: Check coordination
+  - said by charlatan (agreement 1); coached rank: Immortal 3; [source](https://www.youtube.com/watch?v=hBRre1WR73s&t=3194s)
+- **C3216** [Teamplay] Let your teammate go first, check angles for him, stay on his ass and flick to the side he does not cover
+  - When: 2v1 with a Sova
+  - Why: The coach plays for the refrag
+  - VOD check: Check trade distance
+  - said by charlatan (agreement 1); coached rank: Immortal 3; [source](https://www.youtube.com/watch?v=hBRre1WR73s&t=3311s)
+
+## Teamwork
+
+- **W843** [Teamwork] Stay with the team and do not separate to use or break utility; break util while walking in with them.
+  - When: Using or breaking utility such as a dart while your team walks in.
+  - Why: Using or breaking util alone creates a gap between you and the team and you miss the trade.
+  - VOD check: Look at the distance of the player from the team while using util.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=11967s)
+
+## Trading
+
+- **B0121** [Trading] Do not be slow with the peek; take a step back and drone, and spam utility when the enemy one-ways or smokes top mid, so you are faster than their utility.
+  - When: Player is slow to swing during a stalemate and a teammate is getting wallbanged
+  - Why: A faster response gives your team a better decision and keeps spacing.
+  - VOD check: Look at the delay between teammate action and the player's swing.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=432s)
+- **B0130** [Trading] Trade all the time: put your drone, your spacing and your mentality into scaling and moving with your teammates; it is the number one thing in Valorant.
+  - When: Player has good aim and movement but does not trade teammates on attack
+  - Why: Trading and spacing are the main skills; the player has the firepower but not the spacing.
+  - VOD check: Look at whether the player is close enough to trade when teammates take contact.
+  - Exception: Baiting is a skill, but it is not good here because the player is not trading.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=896s)
+- **B0187** [Trading] Scale behind your duelist like a good initiator: throw just the right amount of utility, then trade them; a really good Fade or Sova knows how to scale and is right behind the duelist all the time.
+  - When: Initiator with utility keeps back and throws too much utility
+  - Why: Trading is a very good skill and initiators with spacing win fights.
+  - VOD check: Check how far the initiator is from the duelist after throwing utility.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=1152s)
+- **C1280** [Trading] Do not use the drone, teammates already are the drones. Move in with them and use stun and rockets to support yourself and your allies, keeping a proper distance to fight together. Highest priority on attack is supporting the most aggressive teammates or those most likely to die.
+  - When: Using drone while teammates are already entering the site.
+  - Why: The drone is useless in that moment.
+  - VOD check: Check support for aggressive teammates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=598s)
+- **C1685** [Trading] Be ready to refrag immediately: hold an angle pre-aiming, for example if you saw Sova on the minimap, and swing when your teammate takes a duel; isolate a lone enemy first before the rest connect.
+  - When: Teammates are picking a fight
+  - Why: Late refrags waste the trade.
+  - VOD check: Check refrag timing.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=985s)
+- **D0604** [Trading] Peek while their scaling player is exposed, and before your own teammate dies, to kill the enemy using the drone
+  - When: Enemy drone spots your teammate and a defender may be scaling with the drone
+  - Why: If they play the drone properly someone is scaling with it, so that player is exposed and killable
+  - VOD check: Check whether the player waited and let a teammate die instead of peeking during the drone exit
+  - said by dopai (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=LHAtfSpiENQ&t=40s)
+- **W1130** [Trading] Cover your teammate's option even if your read says the odds are low, such as holding a spot to cover the Chamber.
+  - When: You think an enemy might not be where you expect, for example Fade solo lurking, and your teammate has an exposed option
+  - Why: Covering costs little because there is no negative for the team if you are wrong, while ignoring a flank option can get a teammate killed.
+  - VOD check: Player gambling that a flank is not coming and leaving a teammate uncovered.
+  - said by woohoojin (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=iD5At8kjTLY&t=1423s)
+- **W2615** [Trading] Do not peek to trade when you cannot actually trade; a dry peek through a Viper wall into possibly two enemies is not a trade; play with the team instead and rest your recon until it can be used
+  - When: A teammate has just died and the player tries to peek in for a trade
+  - Why: The player was not in position to trade, so the peek was only a dry peek
+  - VOD check: Look for peeks after a teammate death that happen from outside trade range into multiple angles
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JHN4yjv4hh4&t=1496s)
+- **W2709** [Trading] Time your flash with the teammate's recon dart or scan so the fight is guaranteed, and take such fights together with the team
+  - When: A duelist fights a defender on site with numbers and utility from the team and teammates are shifted with them
+  - Why: A coordinated flash plus dart makes the enemies unable to fight back, and a duelist fighting with support is not an overheat
+  - VOD check: Duelist peeks alone while teammates are not ready to trade or throw utility
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=XQj3LtKpNfs&t=2254s)
+
+## Ultimate economy
+
+- **W441** [Ultimate economy] Use the ultimate for a meaningful available advantage when delaying offers little upside.
+  - When: Sova has a concrete Hunter’s Fury opportunity but keeps waiting for a perfect multi-kill
+  - Why: Holding for several perfect targets can lose the current play and delay earning another use.
+  - VOD check: Identify the specific objective, displacement or damage available when the cast was declined.
+  - Exception: A more important imminent plant denial or confirmed target can justify holding.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jDLE5QX0NQ4&t=1408s)
+
+## Ultimate usage
+
+- **C1281** [Ultimate usage] Use it before special delivery and guided salvo because of the three second delay. Cover the largest and most common areas or kill stuck enemies, such as B generator on Fracture. Do not flush enemies from the site; put them in disadvantage and kill them. For example on Bind B back site place the ultimate from CT toward elbow, then rockets to deny escape routes and stun for the kill. On Fracture A with an enemy in drop, place ultimate from dish toward the site so they run into your team. Never place it in your team's path.
+  - When: Tejo ultimate on attack.
+  - Why: Deny escape and avoid friendly damage.
+  - VOD check: Check ultimate placement.
+  - Look for on screen: Check the direction and timing of Tejo ultimate casts relative to teammates so the blast covers common site positions without cutting off his team path.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=638s)
+
+## Ultimates
+
+- **C2490** [Ultimates] Use it as a recon tool at the highest positions on the sides to reveal enemies and give intel, or execute with tower smoke, flash and teleport under or onto the site, or teleport into a corner where bad audio makes enemies think you are elsewhere; in the last round commit and use it even in one spot and cancel it for mental pressure
+  - When: Using the Omen ultimate on Haven attack
+  - Why: Teleport audio from elevation misleads enemies
+  - VOD check: Check ultimate use is not wasted or too late
+  - Exception: Do not split away from teammates too much.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=2135s)
+
+## Utility
+
+- **B0072** [Utility] Throw the ability quickly and go: just rip it and go instead of waiting for the perfect setup; you get more value from speed.
+  - When: Player looks for the perfect eye (recon dart) or ability placement every round
+  - Why: Searching for perfect utility wastes time and the round moves on without you.
+  - VOD check: Check how long the player takes setting up utility versus how much value they get.
+  - said by bonkar, woohoojin (agreement 2); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=410s)
+  - ⚠ Coaches disagree: Precision over speed versus throw it quickly imperfectly
+- **B0190** [Utility] Keep the gun out and wait until your teammates are close before using the dart; do not throw a dart for nobody; if no teammate can capitalize on the info, it is charity utility.
+  - When: Sova saves the recon dart while rotating and has no teammate nearby to capitalize
+  - Why: A dart without a teammate to use the information is wasted and you can get shot while you hold it.
+  - VOD check: Check whether a dart is thrown with a teammate able to follow up.
+  - said by bonkar, dopai (agreement 2); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=44s)
+- **W2667** [Utility] Throw the rechargeable ability early in the round for info, since you get it back quickly; hold it only on a pistol round when you expect a rush and can use it on the rush
+  - When: Initiator with a rechargeable ability (Fade eye or Sova recon) is deciding whether to throw it or hold it on defense
+  - Why: Enemies often hide from or shoot the ability, but it recharges, so holding it wastes the free value
+  - VOD check: Look for rounds where the initiator holds a recharging ability all round and never throws it
+  - Exception: On the pistol round when a rush is expected, holding the ability for the rush is fine.
+  - said by dopai, woohoojin (agreement 2); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=ZmNZDxlqA4A&t=53s)
+- **B0051** [Utility] Smoke immediately and take the space behind the smoke at once to set up a crossfire with the duelist; use one timing smoking the outside and another dropping smoke backside.
+  - When: Support player (Fade) is ready to swing while a controller can place a smoke on the outside
+  - Why: The immediate take creates a crossfire and free kills when the enemy pushes out; not overthinking makes it work.
+  - VOD check: Check if smokes are followed by an instant take of the space, or if the player waits and loses the timing.
+  - said by bonkar (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=DtY30EGUBho&t=223s)
+- **B0069** [Utility] Use the Prowler to make the enemy look at it; the enemy shooting the Prowler gives your team free information and kills, and a Prowler is the safer option than peeking.
+  - When: Sova holds a lane with Prowler against Sova and Chamber positions
+  - Why: Enemies who look toward the Prowler get distracted and killed by teammates.
+  - VOD check: Look for enemies who shoot the Prowler and whether the Sova player follows up on it.
+  - Look for on screen: Check whether the player sends the Prowler through the arched A Main doorway and follows up when an enemy shoots or looks at it.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=257s)
+- **B0118** [Utility] Stand in the middle of the open at the base and drone in whichever direction you want; if they swing you, you see them early and can cancel the drone while teammates trade you.
+  - When: Solo drone hit at a ramp that leads into two angles
+  - Why: A solo drone hit in the open is safe because of the early info and your pack of teammates behind you.
+  - VOD check: Look at where the player stands when droning and whether teammates are close enough to trade.
+  - Look for on screen: Check where Sova stands near the base of the ramp/main entrance when droning so teammates can trade if an enemy swings into the open.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=288s)
+- **B0166** [Utility] Do not tether too early: wait for Reyna and Chamber to get into position, then tether, Prowler and scale out with the Phoenix; tether to get them low and then spam; use Prowler to do something if the tether is wasted.
+  - When: Fade throws a tether early with Reyna and Chamber not yet in position
+  - Why: Tethering too early wastes it and does not help your team win the fight.
+  - VOD check: Check the timing of the tether relative to teammates getting in position.
+  - Exception: You cannot control the Phoenix.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=148s)
+- **B0167** [Utility] Throw the tether on the left side to clear it and give information so you only need to look and hard peek one angle; it removes as many angles as possible and requires less mouse movement.
+  - When: Fade clears a side with a tether while holding an angle
+  - Why: Fewer angles to check gives you faster and cleaner peeks.
+  - VOD check: Look at how many angles the player checks and whether the tether is used to remove them.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=190s)
+- **B0170** [Utility] Learn insta high eyes: a high lineup that scans behind the box or area and make sure the box is paper thin so it is easy to kill; do not jiggle a box like this because a good player will kill you.
+  - When: Fade has a high lineup for her eye (Haunt) in a site position
+  - Why: A high eye scans enemies hiding behind and gives easy kills; the box is thin and easy to damage through.
+  - VOD check: Check whether the player uses the high eye lineup and what happens when jiggling a box.
+  - Look for on screen: Check whether Fade lines up and throws a high Haunt over the double-stack crate near the KNG doorway rather than jiggling the box directly.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=325s)
+- **B0172** [Utility] Throw an eye that lands above them when they dash out so it scans everyone and they die; know where the eye goes in a B timing and find cool eye spots such as right on top of a thing so the duelist who peeks is instantly scanned; being good at eye timings lets you farm everyone.
+  - When: Fade is in time with the rotate and the enemy rushes the site
+  - Why: Scanning enemy dashes in an on-time rotate is a huge value from an eye.
+  - VOD check: Check eye placement against the enemy timing.
+  - Look for on screen: Check whether Fade's Haunt lands on top of the elevated rooftop ledge overlooking the site entry lane.
+  - Exception: The player has not played Fade a lot on this map.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=404s)
+- **B0177** [Utility] Learn insane lineups for Haunt and Prowler: land spots where even a miss lands somewhere not horrible.
+  - When: Fade wants to rank up to higher Radiant
+  - Why: These lineups are worth it at higher Radiant.
+  - VOD check: Check whether the player has lineups for different timings.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=605s)
+- **B0179** [Utility] Let the teammate go in first, then send the Prowler and scale with it; good Fade players use lineups or landmarks and then scale to their team; do not just spin your mouse and do nothing.
+  - When: Fade throws Prowler without scaling after it
+  - Why: Prowler gives space only if you follow it up to help your teammates.
+  - VOD check: Check whether the Fade scales with the Prowler or stays back.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=693s)
+- **B0183** [Utility] Spam the right side of the tether since it latches on the enemy's left knee; spamming on the tether line misses almost every bullet.
+  - When: Fade tether latches on an enemy and the player spams the tether line
+  - Why: The tether anchors to the left knee, so the body is offset from the line.
+  - VOD check: Look at where the player's spam lands relative to the tether.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=861s)
+- **B0185** [Utility] Have different small gimmick lineups, several options for flooding B, peeking mid, flooding A, and for scanning swings; do not rely on one lineup because the enemy can break it instantly.
+  - When: Fade has one lineup for each position but the enemy breaks it
+  - Why: The enemy will instantly break a predictable eye.
+  - VOD check: Check whether the player uses the same eye each time.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=966s)
+- **B0186** [Utility] Send the Prowler left and scale instead of waiting, and keep the eye for the site; use landmarks that work, and scale to the eye so it scans everyone; use the eye right outside the enemy smoke to insta ping; do not instantly use all of it.
+  - When: Fade guides Prowler while the enemy might kill the teammate (Reyna)
+  - Why: Sending Prowler and scaling keeps the eye for later, and the enemy breaking things should not slow you down.
+  - VOD check: Check Fade's use of eye and Prowler on timing.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=1004s)
+- **B0192** [Utility] Do not throw a dart and run; hold the dart where a teammate has an angle to spam; imagine a dart behind a Harbor wall giving spam kills.
+  - When: Sova darts the mid area for a few seconds and then runs away
+  - Why: A brief mid dart gives only a half-second timing difference and does not change the round.
+  - VOD check: Check how long the dart is active and whether any damage or kill came from it.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=143s)
+- **B0198** [Utility] Use a reveal instead of a shot dart that lands for nothing; scanning gives spam kills for teammates so your teammates (Jett) get free kills; get the reveal down with the team ready.
+  - When: Sova running mid on a low buy and not using a reveal dart
+  - Why: A shot dart that lands for nothing wastes the round; a scan gives kills.
+  - VOD check: Check whether the dart actually scans an enemy and whether teammates take the kill.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=346s)
+- **B0206** [Utility] Use the ult more: line up the dart, insta click and trade; do not be afraid to use it, because it is meant to be used.
+  - When: Player has the ult and a good chance to use it in a 4v3
+  - Why: Using it makes the round awkward for the enemy and you can trade.
+  - VOD check: Check how often the player has the ult available and does not use it.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=863s)
+- **B0214** [Utility] Use the ult to clear everything and combine it with missiles, the Tejo ult and Phoenix utility before planting; this is basically an unlosable round.
+  - When: Player revives a teammate and has multiple abilities available for a 4v4 attack
+  - Why: The ult clears the site and gives overwhelming utility for the plant.
+  - VOD check: Look at how the player chains utility with an ult before the plant.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=266s)
+- **C0065** [Utility] Focus on destroying the enemy recon yourself
+  - When: Ranked solo queue with enemy recon abilities like Fade eye
+  - Why: You cannot rely on random teammates to do it
+  - VOD check: Check whether enemy recon is shot
+  - Exception: Not specified.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YMryVozNwpA&t=630s)
+- **C0083** [Utility] Choose one of two plans: peek and trade the enemies before the recon reveals your angle (then teleport away), or hide behind cover until the recon passes and then kill the enemies who follow it. Never wait for the recon to tag you or hold an angle the recon is clearing right now
+  - When: An enemy recon ability (drone or dart) is flying toward you and you play Chamber with a teleport
+  - Why: Diamond and Ascendant players misuse recon: enemies swing together with the recon instead of waiting for it to clear angles, so about 80 percent of the time you get a free pick on that timing
+  - VOD check: Look for the player standing in the recon path and getting tagged, instead of swinging early or hiding until it passes
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=0s)
+- **C0121** [Utility] Place the teleport toward the market behind the pillar, wait for the enemy recon abilities to be inside the B main choke point, then peek for a kill when the recon is very close and reset to the market
+  - When: You play Chamber and the enemy uses recon abilities such as a Sova drone in B main
+  - Why: Surprise passive setup that uses the recon timing
+  - VOD check: Check the teleport placement and timing against recon
+  - Look for on screen: Look for the Chamber teleport placed behind the tall pillar in the market area, then a peek on B main choke when a recon tool is close, and a reset to that pillar spot.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ibdzEGPZGi4&t=700s)
+- **C0239** [Utility] Always destroy enemy Sentinel setups, recon abilities and utility that could hurt you and your teammates, because in solo queue you do not know if teammates will; retrieve your own abilities that are useless for the post-plant
+  - When: Enemy Sentinel utility threatens you or your team (trips, recon)
+  - Why: Do not let teammates be tagged by the Cipher trip
+  - VOD check: Look for destroyed enemy utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=770s)
+- **C0422** [Utility] Do not trust initiator utility until high Radiant lobbies and clear the position yourself
+  - When: Your initiator has cleared a spot with a dog or recon
+  - Why: You cannot be sure how well they cleared the corner
+  - VOD check: Check for peeks without clearing
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=756s)
+- **C0510** [Utility] Destroy nanoswarms with lineups (for example Raze grenade or Sova arrows) before entering, and in post-plant clear the spike by listening, looking at the ground, above and in corners to find the nanoswarms
+  - When: Entering a site or clearing the spike against Killjoy nanoswarms
+  - Why: Ranked players do not destroy utility in time, and wasting about 10 seconds searching is costly
+  - VOD check: Look for deaths to uncleared nanoswarms
+  - Exception: Patch/meta dependent (video date): duration change.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pc9AXMW6zso&t=160s)
+- **C0523** [Utility] Use cubby position smokes, stay in the smoke when revealed, and be ready to fight, and shoot the dog with one or two shotgun bullets
+  - When: Playing a close-range strategy with shotguns while the enemy has recon (Sky dog or Sova drone)
+  - Why: Without a smoke the strategy is pointless, and running through your smoke is wrong
+  - VOD check: Check how recon is dodged
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=355s)
+- **C0903** [Utility] Do not waste a long cooldown recon ability on a random info shot; think two or three times before throwing it to scout
+  - When: Using recon abilities such as Sova arrows or Kayo knife and similar when the recon cooldown is long (60 seconds)
+  - Why: With a 60-second cooldown you will not have it again for the round
+  - VOD check: Check whether the player wastes recon randomly at round start
+  - Exception: Patch/meta dependent (late 2025 patch)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tHinNdWvBnA&t=551s)
+- **C0916** [Utility] Put it behind cover at the entrance so enemy Raze grenades, Fade Haunt and other abilities are destroyed, and take the area for free
+  - When: Using Veto Interceptor on attack to take space
+  - Why: It negates enemy projectiles in range
+  - VOD check: Check whether attackers take space under Interceptor
+  - Look for on screen: Check whether the attacker places the Interceptor tucked behind entrance corner cover on the minimap/POV before pushing through to take space.
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=1018s)
+- **C1004** [Utility] Use the trademark to eliminate one rotation path (CT), and take an easy kill if she goes through the other; her other route is slow and leaves her in a poor position for the retake
+  - When: Chamber knows an enemy is on a site and wants to deny her escape (example with Fade on B)
+  - Why: Closing one route makes the rotation predictable
+  - VOD check: Check where the trap is placed relative to the enemy's possible routes
+  - Look for on screen: Check whether Chamber places the Trademark at the stair base to lock off that rotation route while holding the alternate escape angle.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=430s)
+- **C1090** [Utility] Send your recon tool first, such as the Yoru clone. Use a flash to stop enemies from picking you and use the teleport to link up with teammates and avoid solo fights.
+  - When: Pushing through smoke when you do not know what is behind it.
+  - Why: The clone reveals info before you commit.
+  - VOD check: Check whether the player shoulder-pushes into smokes without any recon.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=575s)
+- **C1277** [Utility] Do not rely on suppress; it only lasts 7 seconds. Reveal the setup and destroy the utility first before anything else, using guided salvo if Sova or Raze do not do it. Be precise and careful not to hit your teammates, such as placing rockets on opposite ends of Cipher setups on Haven C garage. If one projectile can destroy multiple setups, do so and use the second to pressure.
+  - When: Enemy Sentinel guards the site with utility.
+  - Why: Suppress is too short.
+  - VOD check: Check whether Sentinel utility is cleared before the execute.
+  - Look for on screen: Check whether Tejo drones down the choke to reveal Sentinel setups and utility before spending salvo or entering.
+  - Exception: Good Ciphers reset trips before you destroy them.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=358s)
+- **C1292** [Utility] Know that the drone cannot be tagged by recon darts or triggered by Sentinel utility, though it reveals Sentinel setups (Killjoy Nanoswarm, Cipher tripwires, Deadlock sensors, Vyse wall). It can be flashed, stunned, displaced, and cannot pass through Sage or Deadlock walls. Jet smokes are a strong counter and the drone is a strong counter for Viper ultimate because you can scout inside the pit.
+  - When: Stealth drone against other utility.
+  - Why: Knowing interactions lets you use or counter it.
+  - VOD check: Check use of drone vs Sentinel setups.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=204s)
+- **C1460** [Utility] Place a trip wire for B main and keep trip wires ready for a potential lurk or flank. Delay placing it if the enemy keeps destroying them with a recon dart, and save one for post-plant.
+  - When: Your team attacks B on Ascent as Cypher
+  - Why: Trip wires give early info about lurks and flanks.
+  - VOD check: Look for trips used or saved.
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1126s)
+- **C1853** [Utility] Use your own nade and Boom Bot to clear and pressure enemies back so teammates live until you reach the choke points
+  - When: Teammate refuses to clear main areas with recon utility
+  - Why: If nobody clears, your team dies as it enters
+  - VOD check: Check whether the player clears main areas for the team
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=1188s)
+- **C3609** [Utility] Use two lineups: from one corner aim so that the top of the boxes lines up with the angle and double charge the shock bolt or recon bolt so it bounces off the wall onto the pusher; for the other side, line the corner with the center piece of the triangle where a small white spot is on the wall, double charge, and delay the arrow about two seconds after their barrier goes down.
+  - When: Sova on Split defending Mid when enemies push from either side
+  - Why: The enemies push predictably from these two spots and the bounce lineups kill them or at least deal damage.
+  - VOD check: Check whether Sova throws bolts toward the common Mid pushes and when the arrow is timed to the push.
+  - Look for on screen: Look for Sova in the B link/mid area throwing a charged bolt toward the common push, and whether the timing follows the push
+  - Exception: The coach says the enemies will not push as fast from the barrier side, so wait.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=1045s)
+- **D0036** [Utility] Commit after throwing the dart and run up to take the A line, instead of backing up out of fear. Getting the line takes a few seconds instead of an extra 18 seconds going around.
+  - When: Throwing a recon dart from elbow at the start of the round on defense
+  - Why: Backing up and going around gives the enemy time to take the line, so your team loses the fight.
+  - VOD check: Time how long it takes the player to take the A line after the dart.
+  - Exception: If you are not sure, play with your teammate.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=360s)
+- **D0039** [Utility] If your team already won elbow with early kills, drone left to take the site faster instead of droning elbow. In a rush, drone is weaker unless the site has multiple sections to clear.
+  - When: Choosing where to drone on attack on Sunset after the early kills
+  - Why: The space is already yours, so the drone is better used elsewhere to take the site.
+  - VOD check: Check where the Sova sends the drone in relation to which side is already controlled.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=564s)
+- **D0041** [Utility] Base your decision on the dart pulses. If the dart breaks before pulsing, back up and hold the line. If the first pulse shows enemies, take an off angle or fight with a teammate. If no enemy shows on the first pulse, run up and peek after the second pulse, then you know the line is clear.
+  - When: Sova on defense using a dart from elbow to fight the A line
+  - Why: Your dart info is only valid once it pulses, so you must not run into the angle before then.
+  - VOD check: Check whether the player runs up before the pulse or peeks when the dart is not yet scanned.
+  - Look for on screen: On Sunset defense from A Elbow, check whether Sova waits for his recon dart pulses before swinging out of the Elbow corner to take the A line.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=877s)
+- **D0046** [Utility] Judge the dart by whether it gives the info you want, not by whether it is broken. A low dart that scans an isolated spot is good even if it is broken, because it tells you someone is there. A high dart that scans many spots gives uncertain info when broken.
+  - When: A recon dart that gets broken in the same place every round
+  - Why: The purpose of the dart decides what to change, not how often it is broken.
+  - VOD check: Check what info each dart gives when broken or scanned.
+  - Exception: If the purpose is only to get a kill, a dart that is always broken gives less value.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=1275s)
+- **D0050** [Utility] Use your utility first, such as the Prowler dog, instead of spamming. A teammate with a flash could have followed up.
+  - When: Fade ult tags an enemy and you have a Prowler
+  - Why: Utility used first gives free kills and combines with teammates.
+  - VOD check: Check whether the player sprays right after the tag or uses the Prowler.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=1659s)
+- **D0163** [Utility] Wait for initiator utility such as a prowler or recon to clear close angles before stepping out; do not rely on a lucky kill to justify it.
+  - When: A sentinel or support walks out to fight before an initiator has cleared the close space and before the tripwire is checked.
+  - Why: Going out without that info is generally considered a bad decision even when the execution works and gets the kill.
+  - VOD check: Look for a support player breaking a tripwire or stepping out with no clearing util landed first, and count how often it works versus how often it kills them.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=283s)
+- **D0306** [Utility] Double hold with your teammate and wait until the dart pings once before swinging.
+  - When: Holding with a teammate when a recon dart is about to ping
+  - Why: The enemy swung as the dart pinged and caught the player off guard; waiting for the ping would have let the team kill him.
+  - VOD check: Check whether the player waits for the dart ping before swinging and whether a teammate backs him.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NcrC6_HyDsI&t=2184s)
+- **D0349** [Utility] Do not jump peek: run forward past the corner and freeze at the next corner so you are not isolated when your team fights.
+  - When: A teammate recon or dog has already cleared the corner
+  - Why: The recon already cleared what the jump would show, so the jump peeks waste time; you can kill and then freeze before the Jett can trade.
+  - VOD check: Check whether the player wastes time on jump peeks after the corner is cleared.
+  - Exception: Requires tracking the enemy rotations well.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=1335s)
+- **D0450** [Utility] Throw the Prowler first to clear close, then Haunt to scan deep or back site. Close first, deep second, in that order.
+  - When: Initiator (Fade) clearing before an execute
+  - Why: First contact is close, and Haunt scans more range. Throwing Haunt first leaves close angles uncleared.
+  - VOD check: Check the order of Fade util in each execute: Prowler for close, then Haunt for deep.
+  - Look for on screen: Check whether Fade casts the Prowler into close B Garage space first before throwing Haunt deep onto site.
+  - said by dopai (agreement 1); coached rank: Silver 3; [source](https://www.youtube.com/watch?v=6mqdNudZV1E&t=86s)
+- **D0452** [Utility] Throw the Prowler and follow it right behind; for a simple line you can walk with it.
+  - When: Using Fade Prowler along a straight lane
+  - Why: A straight line makes the Prowler easy to follow and min-max.
+  - VOD check: Check if the player follows the Prowler on straight lines.
+  - said by dopai (agreement 1); coached rank: Silver 3; [source](https://www.youtube.com/watch?v=6mqdNudZV1E&t=46s)
+- **D0529** [Utility] Look at the sky and track the dart as it travels, then shoot it where it lands, instead of pre-aiming a guessed landing spot.
+  - When: Breaking an enemy dart (recon dart) when falling back
+  - Why: People who pre-aim the landing spot get surprised when the dart lands elsewhere; the dart can also be heard as you run back.
+  - VOD check: Check where the player's crosshair is when the dart is in the air.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=142s)
+- **D0698** [Utility] Toggle the wall so a teammate can fall back, drop it again to save fuel, combo molly and shock dart; when your util is up use it to limit where the enemy can be and pre aim those spots
+  - When: Viper wall and molly combination on a retake
+  - Why: Coordinating util lets you pre aim accurately
+  - VOD check: Check how Viper uses wall and fuel
+  - Look for on screen: Look for the green wall being toggled down or up during the retake and a molly or shock dart landing behind it, with the Viper keeping fuel.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=157s)
+- **D0758** [Utility] Respect your teammate drone: wait for it to clear space and watch the mini map; approach angles cautiously and jiggle unfavorable angles (such as the angle close to a wall)
+  - When: Following a drone or similar into a site
+  - Why: Rank players often disrespect utility; the angle is not favorable when you are close to the wall
+  - VOD check: Check whether the duelist waits for drone info
+  - Look for on screen: Check on Icebox B Site whether the duelist pauses back along the approach lane beside the green wall for drone info before swinging past the corner.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F45TP9dwn6M&t=645s)
+- **D0939** [Utility] Time your utility, pushes and peeks precisely, such as timing a Sova dart with a flash so the dart is likely to get a scan
+  - When: Timing in Immortal or higher
+  - Why: Time to kill is very low at high rank and a team with utility kills you quickly, so timing is where you get edges. The same execute will play differently in a Radiant lobby versus Ascendant
+  - VOD check: Check whether util and peeks are timed together
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pV0w5ldGHvU&t=430s)
+- **D1053** [Utility] Use a shock dart to get chip damage and fall back, reposition for fights (short, retake, CT or heaven or fall site) with a full charge dart out so you can throw the dart when they come up long
+  - When: Using a Sova dart while repositioning on defense
+  - Why: Repositioning to use utility is important so you do not get caught with the utility in your hand
+  - VOD check: Look for whether the Sova repositions to use the dart
+  - Look for on screen: Check whether Sova positions at the back corner of A site with a charged dart ready to fire down A Long on enemy contact.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=900s)
+- **D1235** [Utility] Do not waste the dart on a spot you already know the enemy is at; throw it for information you do not have, and throw it so enemies have to spend a shot or a plant to break it. Full-charge it with a bounce when you want isolated info on the back side.
+  - When: Sova player has a recon dart available and must decide where to throw it.
+  - Why: Throwing the dart at something already seen, or throwing a low-value one, is a wasted resource; isolating the dart makes the enemy commit to breaking it.
+  - VOD check: Check whether the recon dart is thrown at a spot that is already tagged, and whether the player explains or uses its info.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tUqEKlUeytE&t=452s)
+- **D1236** [Utility] Play the round around your dart and use it before you take a fight on site. Do not walk onto the site and die with the dart unused.
+  - When: Player has a Sova recon dart that is ready within about ten seconds or less.
+  - Why: Unused utility is wasted value, and fights are easier with the info it gives.
+  - VOD check: Check whether the player dies with the dart still available.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tUqEKlUeytE&t=452s)
+- **D1539** [Utility] Decide before throwing what the team does after the dart reveals enemies: push up with it, hold a specific angle, or drone for more info. Do not throw the dart and then go idle
+  - When: Sova (or similar initiator) throws a recon dart, lets it scan, and then does nothing with the information
+  - Why: The point of the dart is to set up plays; a scan with no follow-up wastes the utility and the round
+  - VOD check: Look for darts or drones used followed by the player standing still or going away from the fight with no change in position or plan
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0EDL5ljsKqY&t=124s)
+- **D1541** [Utility] Use the drone for extra information during the downtime, or hold a safe position and keep the info up, rather than wandering with no purpose
+  - When: Early round with long downtime and the initiator already has recon info on one side
+  - Why: Downtime is when free info is cheap; early info lets the team make decisions
+  - VOD check: Look for early rounds where the drone is available but sits unused
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0EDL5ljsKqY&t=85s)
+- **D1547** [Utility] Use the drone into the smoke, or throw a deeper dart, before pushing; a dart that only clears one half-step angle is not enough
+  - When: Team is pushing through or into a smoke and the initiator has a dart or drone available
+  - Why: A weak dart lets enemies back up behind a wall, and someone may be standing in the smoke
+  - VOD check: Check whether the team pushes smokes blind or sends info in first
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0EDL5ljsKqY&t=616s)
+- **D1695** [Utility] Put a trip in the heaven area if the enemy starts B early, which is more common when they have Raze; without Raze, Skye or Fade they are less likely to default B and break it.
+  - When: Deciding whether to put a tripwire in a spot the camera already covers
+  - Why: With a Raze the enemy default B main and break the cam and trips, which makes your B heaven setup weaker; without those agents it matters less.
+  - VOD check: Check the enemy comp on the scoreboard and whether the Cypher's trips match the likely enemy default.
+  - Look for on screen: Check whether Cypher's tripwire on B Site covers the upper heaven/walkway or split lane rather than duplicating the area already watched by the camera.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=640s)
+- **D1852** [Utility] If you are not doing the one-bounce line-up, throw the dart from a closer spot such as Lane or from where you are standing, so you can follow it up and push.
+  - When: Sova player throws a dart from a roof or far spot with no bounce setup
+  - Why: A closer dart gives you the option to push all the way up with the info.
+  - VOD check: Look for darts thrown from places where the player cannot follow up before the info expires.
+  - Look for on screen: Check where the Sova stands when aiming a recon dart and whether he can follow up on it quickly after releasing.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=100s)
+- **D1853** [Utility] Use the drone more often, especially when you rotate to retake.
+  - When: Defending as an initiator who has a drone and is retaking a site
+  - Why: It takes many bullets to break the drone so a drone on retake almost guarantees a tag.
+  - VOD check: Check whether the retaking initiator uses the drone before swinging.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=134s)
+- **D1855** [Utility] Peek or swing off your utility and take the duel, instead of throwing it and retreating; the coach suggests Fade for this because you can peek off every ability, for example the haunt, the dog and the nightfall.
+  - When: Player throws shock dart or other utility then runs away instead of fighting
+  - Why: Using utility is good, but the point is to fight off it; running away wastes the information.
+  - VOD check: Look for utility thrown and then no fight for the info it gave.
+  - Exception: Sova drone cannot be used to fight for yourself and shock damage is uncertain.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=206s)
+- **D1860** [Utility] Bounce the dart off a wall so it lands where you want it, or hold it until you are closer, and time utility on attack so you can play off it.
+  - When: Sova on attack throwing a recon dart from too far away
+  - Why: A dart that scans too far away gives info you cannot act on.
+  - VOD check: Look for darts that pulse three times with no follow-up.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=451s)
+- **D1892** [Utility] Use your utility early in the round, through phase one, to get control without dying; one initiator throws the dog or drone on one area while the other covers a second.
+  - When: Initiator wants to take map control
+  - Why: Early utility to get control without losing numbers is the most important thing an initiator does.
+  - VOD check: Check whether the initiator uses utility early for control or holds it for the execute only.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TCphGrvROT8&t=116s)
+- **D1944** [Utility] Throw the dart with the full charge (one more tick) so it lands sooner.
+  - When: Sova throws a recon dart with a short charge
+  - Why: A short-charged dart travels slower, so enemies have an easier time running up and breaking it, while a full charge lands quicker and is harder to break.
+  - VOD check: Look at the dart charge and whether the dart gets shot out.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=165s)
+- **D1947** [Utility] Push the drone out to make teammates comfortable and use dart and drone as your whole identity, and tell your teammates to push if they do not go; if they still do not go, take space yourself with the dart and drone.
+  - When: Lower-ranked team afraid to push after the Sova dart
+  - Why: Lower-rank teammates are still learning and will not push without clear info.
+  - VOD check: Look for rounds where Sova info is never used by teammates and never called.
+  - Exception: You cannot move forward while the drone is moving.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=324s)
+- **D1951** [Utility] Use either the dart or the drone early to clear close angles and the other to clear deep angles, depending on which side you are hitting; for example drone early on B and dart later at Yellow.
+  - When: Sova on offense does not use the drone for the whole half
+  - Why: It prevents the team from getting Operatored and losing duels on those angles.
+  - VOD check: Count how many rounds the drone is used on offense.
+  - Exception: There is no formula that fits all sites.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=567s)
+- **D1999** [Utility] Flash for your drones and dogs so that the dog can get close and bite the enemy; the flash also lets you get close.
+  - When: Teammate Fade or Skye is sending a dog or drone toward a held angle
+  - Why: A flash for the dog doubles up with your own push.
+  - VOD check: Look for dogs sent in without a flash.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=932s)
+- **W1058** [Utility] Only take spam fights through smoke when the enemy is also revealed, for example by a Recon dart; avoid pure smoke spam without a reveal.
+  - When: Fighting through a smoke or spamming a position without any information on the enemy
+  - Why: Spam without a reveal is a 50/50 where they can shoot back, while spam with a reveal is close to 100/0 because they die before they can shoot back. The goal is to take only fights the enemy cannot win.
+  - VOD check: Player spamming smoke with no reveal and no flash, taking a coin-flip fight.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AV0qqr-FFu0&t=1091s)
+- **W1351** [Utility] Place the shock dart or alarm utility so it covers the early rush route, and if you hear nothing from the rush path at round start throw it as anti-rush protection
+  - When: Defending a site against a fast rush with a Killjoy-style setup
+  - Why: Cheap automatic damage on the rush route buys time and gives the team info and a trade without needing to be there
+  - VOD check: Check whether defender utility is placed to cover rush paths and used in the first seconds of the round
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=yubl796pMLQ&t=785s)
+- **W1368** [Utility] Learn only a small number of lineups that give real value and do not collect many lineups, since lineups that can be countered by the enemy simply holding a different angle are worthless
+  - When: When learning lineups for an agent such as Sova or Viper
+  - Why: A lineup that the enemy avoids by one-waying a common angle gives no value; he says you do not need many at all
+  - VOD check: Check whether lineup utility is thrown in rounds where it cannot hit anything relevant
+  - Exception: On Sova on a map like Ascent a few lineups are definitely needed.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SvHETts59K0&t=1394s)
+  - ⚠ Coaches disagree: C0661 says learn 10 to 20 lineups per map; W1368 says learn only a few
+- **W1369** [Utility] Leave the enemy Recon dart intact instead of breaking it right away, so the enemy Sova stays and you can bait him
+  - When: On defense when enemy Sova scans with a Recon dart and you want to pull the Sova into a fight
+  - Why: Breaking the Recon makes the Sova play differently; leaving it lets you pull a reaction and punish him
+  - VOD check: Check whether the team breaks Recon darts immediately or uses them as bait
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SvHETts59K0&t=1760s)
+  - ⚠ Coaches disagree: W1369 says leave enemy recon dart intact; others say break the dart or drone
+- **W1401** [Utility] Throw the info utility and act on the result: if it sees nothing, flash teammates out the other main, and if it sees someone, push the other main and rotate
+  - When: At the start of a round when you can use a knife or Recon dart on one main with your team ready to react
+  - Why: On pistol rounds in solo queue almost every enemy pushes one of the two mains, so the result of the info tells you which one is empty
+  - VOD check: Check whether the player throws the info and then reacts with a flash or rotation or just forgets the result
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=1304s)
+- **W1635** [Utility] Do not pop the Fast Lane when it is not needed; the enemy has no pop flash or recon so they cannot push through the wall, and popping it gives them a chance to safely walk through.
+  - When: Playing Neon with a Viper wall up and a drone that has already cleared the area
+  - Why: The Fast Lane makes it easier for the enemy to sneak through the wall while you run through it.
+  - VOD check: Neon pops a wall that is not necessary and the enemy uses the gap.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=176s)
+- **W1726** [Utility] Put positioning with the team first and good utility second; learn lineups only so that when you happen to be well positioned you have a good dart ready, and wing darts when positioning matters more
+  - When: Learning many Sova lineups
+  - Why: Being positioned well is always more important than a perfect lineup, and a pro rarely throws a perfect lineup but is always well placed
+  - VOD check: Sova is out of position while trying to throw a perfect lineup
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bU9E6O4nRrw&t=771s)
+- **W1728** [Utility] Land the dart on the back wall close to the box so the enemy cannot break it from most positions, or use landing spots that can only be broken from certain angles
+  - When: Throwing a recon dart where you want to control which angles can break it
+  - Why: A dart that only certain angles can break forces the enemy to deal with the situation alone and lets you rule out their position from whether it breaks
+  - VOD check: Recon dart placed so that nobody can shoot it without exposing themselves, then used for deduction like hearing the plant but seeing no one
+  - Exception: If it lands wide it can be shot and loses value.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bU9E6O4nRrw&t=1668s)
+- **W1800** [Utility] Do not stand still throwing lineups while teammates are fighting: throw utility during your rotation or entry quickly and then fight. Only use lineups you can throw while rotating
+  - When: Using lineups (for example on Fade) while teammates are fighting a retake or defending site
+  - Why: Lineups are useful, but only if they are thrown quickly while you are moving into the fight, otherwise you are not contributing to the fight
+  - VOD check: Look for long standing lineup attempts during the round while a teammate dies or fights for a site
+  - Exception: Retake lineups are fine when you are the one retaking and the team is not currently fighting.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=n-lwoJCzA-U&t=292s)
+- **W1834** [Utility] Use the dog for quick, easy info on showers and short, and keep the eye (Haunt) for the retake, which is the opposite of how Skye uses her dog
+  - When: You play Fade on Bind defense and need early info from a long or short side
+  - Why: Fade uses her dog like a drone for information while the eye is more valuable for fighting on retake; a Skye pattern (flash the position, keep dog for the retake) is different
+  - VOD check: Check which utility a Fade player uses for first info versus retake and whether the eye is still available on retake
+  - Exception: Not always, use your brain, this is only a pattern.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=818s)
+- **W1836** [Utility] Sometimes throw it to cover less area, such as a backside eye that does not clear front areas, so that when it is broken you know exactly where the enemy is
+  - When: You throw Recon-type utility (Fade eye, KAY/O knife) and the enemy team is breaking your utility quickly
+  - Why: The less your utility covers, the more precise the information you receive when it is broken; if a wide eye is broken instantly you get less info
+  - VOD check: Check whether the player throws high wide-coverage Recon that is broken immediately without any information gained
+  - Exception: Best case is when you know a Sage or another enemy is in a spot; early in the half you can still throw it wide.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=1631s)
+- **W1940** [Utility] Practice the normal good utility that radiants throw every round (for example Sova recon darts with a known lineup) and learn to pre-aim and pre-correct against it; do not hunt for complex tricky agents or plays because nobody will know the counter.
+  - When: Lower rated players (Platinum and below) deciding what plays or utility to use
+  - Why: Standard high level utility is never seen in Platinum, so players cannot pre-correct and the utility reveals them every time; people overthink this.
+  - VOD check: Look at whether the player relies on a gimmick play or agent while simple well-executed utility lineups would give information or kills.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5to375fjxu8&t=1066s)
+- **W2000** [Utility] Wait for the enemy utility sound (such as Fade's or Killjoy's Molly) and then throw your Molly; nobody dry walks out of a smoke, about nine times out of ten they pop utility, and that is your go sign.
+  - When: Enemies are about to come out of a smoke on a site hit
+  - Why: The enemy utility is the signal that they are coming out; throwing before it wastes the Molly while hoping to be right.
+  - VOD check: Look at what the enemy did right before the defender's Molly was thrown: was there a utility sound to react to?
+  - Exception: Occasionally a player walks out quietly, about once a week; he says it is not the rule.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=D4LpkYENlL8&t=1597s)
+- **W2105** [Utility] Ask an initiator (Resonate, Fade eye, Omen flash and so on) to throw a utility first; without it, hold the angle and take one shot instead of peeking; Marshall holds angles well but peeks poorly
+  - When: You want to peek out of an angle with a Marshall or an OP and you have no support from teammates
+  - Why: Initiator utility is the missing piece that makes your play work; with a flash or recon that supports your peek you top frag, and without it you must play differently
+  - VOD check: Look for a Marshall or OP player who peeks alone without a flash or recon and dies; check whether the player asked for utility
+  - Exception: If no utility is available, hold the angle and take your one shot.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=QLlu5nN-WDQ&t=1082s)
+- **W2284** [Utility] Gather info first (drone, bot) and let a teammate with a slow ability push something before committing the whole team
+  - When: Attacking into a site where the enemy is likely stacked and the team only has partial information
+  - Why: Committing without information into a stack loses the round; info utility must reach the site first, and losing it early often costs the round
+  - VOD check: Look at whether info utility (drone, boom bot) is used and kept alive before the team enters the site
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7k1UhXiQCfQ&t=1016s)
+- **W2309** [Utility] Learn the few places the dart can land on the angle you play often and aim at them; when you hear the dart coming, aim up at that area and ask your Skye to flash the area for a pinch
+  - When: A player holds an angle where the enemy often uses a recon dart (for example Sova), and keeps getting tagged by it
+  - Why: There are only a few dart spots (a couple common ones, one high-level one, and a back wall one), so a player with many hours should not be surprised by a dart
+  - VOD check: Look at whether the player is surprised by recon darts on angles they have played many times
+  - Exception: He says the enemy can also hawk (bounce) a dart off the back wall, which is less frequent.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=aNRmYdRI-_I&t=263s)
+- **W2610** [Utility] Match recon timing to what the team actually does: on a rush, throw it so it lands as the team (for example Jet) comes out; on a slower B main, throw a dart that clears the close dangerous angles first; time your utility to support the duelist
+  - When: Initiator is deciding when to throw the recon dart at the start of an attack round
+  - Why: Utility that arrives before or long after the duelist enters gives the enemy time to react and fails to help the duelist get kills
+  - VOD check: Look for recon darts thrown too early or too late relative to the duelist's dash or the team's entry
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JHN4yjv4hh4&t=353s)
+- **W2626** [Utility] Anticipate their abilities: for example dodge the flash when you know the Breach plays short, and throw your own recon only when they are actually coming out so it hits them
+  - When: Player knows which enemy agent has flash or recon and which route they use
+  - Why: Knowing their intent lets you dodge and use ability at the right time
+  - VOD check: Look for deaths to flashes or recon the player could have predicted from where the enemy plays
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YYs5_-ijcoU&t=1110s)
+- **W2664** [Utility] Line up with the dot on the wall, aim between the two lines, one bar and no bounce, so the dart lands out on the belt and tags anyone there; use it as an occasional mix-up and not every round
+  - When: Sova player on defense wants a mix-up recon dart
+  - Why: The timing means an enemy who hops up does not get tagged, thinks you missed, then comes out and gets tagged
+  - VOD check: Look for the lineup being used as a one-time mix-up with a gun out ready to fight
+  - Exception: Not a throw every round dart.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c_3FWi_dYj0&t=266s)
+- **W2708** [Utility] Wait until the drone expires or finishes and the team is up, back the drone to clear angles that are dangerous for your entry, and only then clone or flash out
+  - When: Info agent like Yoru or a recon duelist about to go out solo with a drone still in the air and teammates not up yet
+  - Why: Going out before information is complete means you cannot isolate a duel safely, and you may die with no trade
+  - VOD check: Duelist goes out while the teammate's drone is still active and gets no trade because the team is not yet up
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=XQj3LtKpNfs&t=2042s)
+- **W2725** [Utility] Do not expect an early dart to give information on a standard 1-3-1 setup; it will be broken or reveal nothing, so it is valuable only if it scans more than one enemy
+  - When: Early round recon dart or scan into a main on a standard defender setup
+  - Why: Defenders hide or break the dart, and a single player showing up could just be a smoke player defaulting
+  - VOD check: Player spends a recon on A main at round start and treats a no-info result as proof that nobody is there
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=654s)
+- **W2831** [Utility] Know which zones each landing spot reveals and which it misses, and tell the team the downside of the spot you chose.
+  - When: Choosing where to land a recon dart when two nearby spots are both worth scanning
+  - Why: A dart spot that reveals the area behind a box will not reveal enemies who walked into the open area, and the reverse, so every spot leaves a blind zone.
+  - VOD check: Look at where the dart lands and whether the team is told what it cannot see.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x2jWLdEhUd4&t=197s)
+- **W2838** [Utility] Route the drone through the close-range area first rather than straight through the open site.
+  - When: You send a drone into a site that has close-range cover or a tuck spot
+  - Why: A drone that goes through the open site is easy for the enemy to tuck away from and fight your teammate head on, so it misses information.
+  - VOD check: Check the drone path against where enemies could tuck and whether it covers close hiding spots.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x2jWLdEhUd4&t=648s)
+- **W2839** [Utility] Stop throwing a dart that gives no information and switch to a different dart lineup that scans real spots; use a lineup tool for another lineup.
+  - When: You keep throwing the same recon dart every round into the same spot
+  - Why: The enemy pre-aims or ignores the dart, and with no one playing there the dart returns no info.
+  - VOD check: Look for the same dart spot thrown several rounds with zero value or enemy reaction.
+  - Exception: Use it against an enemy Operator buy when that is the context.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x2jWLdEhUd4&t=688s)
+- **W2869** [Utility] Pair the tiles flash with a Sova recon into cat that reveals the enemies tucked after the flash, then spam them with an Odin.
+  - When: You throw a tiles flash with a Sova available to recon cat
+  - Why: The flash makes them tuck into cover, and the Sova scan plus Odin spam punish that side effect.
+  - VOD check: Check whether a tiles flash is paired with a scan and spam or thrown within two seconds of round start for nothing.
+  - Exception: A tiles flash only has value if they run out into tiles, which almost nobody does within the first second.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=5z_4FOrPEO4&t=306s)
+- **W3039** [Utility] Assign a defender to break the scouting utility quickly, for example a defender on maze breaking the dart.
+  - When: Enemy Sova or Fade scouting utility (recon dart or eye) is revealing your site
+  - Why: Scouting utility reveals the whole defense and lets the attackers hit with free information; it is easy to break if someone is watching for it.
+  - VOD check: Recon dart or similar scout sitting on defenders for a long time and nobody shooting it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DsBfg9uojCE&t=493s)
+- **W3081** [Utility] Stop worrying about that space until the teammate dies and act now instead of wasting time on it.
+  - When: Your recon has already shown nothing in a space and a teammate is pushing it
+  - Why: Indecision costs time; you already know the space is clear because of your recon and the teammate push.
+  - VOD check: Player hesitating at a cleared area and moving late.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=XU2wm5z4WeQ&t=524s)
+- **W3175** [Utility] Quickly hop around a corner to cover instead of staying in the open.
+  - When: You get tagged by an enemy Sova dart
+  - Why: The Viper player who calls for that dart positions to swing and punish the tagged players, so staying visible is a free kill.
+  - VOD check: Player staying out in the open after being tagged by a dart.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ussRBM9lNh8&t=852s)
+- **W3400** [Utility] Use real threats like a drone, boombot or Recon when you contest space, or defenders do not rotate
+  - When: Faking pressure on one site without real threats
+  - Why: With only a Molly and bullets the defenders are relaxed and do not rotate
+  - VOD check: Check the utility in the fake
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=OcV-kZnClrc&t=319s)
+- **W728** [Utility] Coordinate the flash with the Sova recon; pre-fire the area as they run out, keep the crosshair on the spot, shoot when the recon reveals them and tuck back behind your cover, and do not peek before the flash and recon land.
+  - When: Flashing as Omen together with a Sova recon at a choke where enemies run out of the flash.
+  - Why: The reveal makes the fight easy, but peeking early with the crosshair in no man's land gives the enemy a fair 50/50 for no reason.
+  - VOD check: Look for flashes where the player is already peeking with the crosshair off the enemy instead of ready to shoot.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=247s)
+
+## Viper
+
+- **D1912** [Viper] Prefer the wall placement the coach shows, which keeps enemies in the checkpoint, lets you play the cubby with Sova or Fade and dodge the eyeball; saving the wall for a B retake is also a good option.
+  - When: Viper on Breeze deciding where to throw the wall on defense
+  - Why: The wall that keeps the enemy inside the checkpoint area gives you more control, and the retake wall closes distance later.
+  - VOD check: Look at where the Viper wall is thrown and whether it helps the defenders.
+  - Exception: The enemy might walk out of the checkpoint, which is a very small chance.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=0s)
+
+## attack execution
+
+- **C0319** [attack execution] Start fighting for mid control, such as bottom mid, to unlock more positions
+  - When: Five-man executes are not working on Summit, especially without an initiator or recon agent
+  - Why: Executes are tedious without initiators and mid control opens up more angles
+  - VOD check: Look for repeated failed executes without any attempt at mid control
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=277s)
+- **C0470** [attack execution] Smoke bottom mid and the other choke, fight up front through those two choke points, use flashes and recon, close the doors
+  - When: Executing with a solo controller on Summit
+  - Why: Enemies cannot hold both sites with more than two players on one side
+  - VOD check: Check smoke use
+  - Look for on screen: Look for two smoke spots: bottom mid and the other choke, with attackers fighting forward through those two chokes before the doors close
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=899s)
+
+## post-plant
+
+- **C0477** [post-plant] Plan to fight more aggressively because there is no passive spot, and use lineups from A main with Brimstone, Viper, Sova or any grenade or Molotov except Raze
+  - When: Post-plant on A site on Summit
+  - Why: The skybox is open from spawn to the site
+  - VOD check: Check post-plant lineups
+  - Look for on screen: Look for post-plant utility thrown from A main toward the site (grenade or molly lineups) while players fight forward and do not sit passive after planting
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1249s)
+
+## smokes
+
+- **C0475** [smokes] Smoke A short for the cross, use a flash or stun or recon on the left, and against eco or half-buy use only the short and a deep smoke for the city
+  - When: A site execute on Summit
+  - Why: You just fight for space and cut rotations
+  - VOD check: Check smoke setup
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1125s)
+
+## utility
+
+- **C0458** [utility] Learn lineups to destroy the switches on B site, mid and A short, for example two Sova shock darts or a Breach aftershock, mostly from your spawn
+  - When: Attacking on Summit with the destructible switches
+  - Why: Closing the doors removes enemy choke points and these lineups let you do it through smokes
+  - VOD check: Check whether the team has door lineups
+  - Look for on screen: Look for the team standing in front of or behind a closed double door at the spawn exit; check whether defenders start behind the doors (door closed between player and the lane) versus forward of them
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=162s)

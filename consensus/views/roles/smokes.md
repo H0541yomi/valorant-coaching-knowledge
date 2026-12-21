@@ -1,0 +1,6580 @@
+# Role: smokes
+
+1139 rules. Rules said by more coaches come first in each topic.
+
+## Adaptation
+
+- **C0741** [Adaptation] Develop all pillars rather than abusing one playstyle or strength; improve situational awareness, for example when a Sova is on tower, Clove at back site and enemy Astra pushes A main, nobody should take the fight; reconnect with the Sova, hide on tower and wait for Astra to tap the spike for a kill
+  - When: Late Immortal players relying on one playstyle
+  - Why: Their situational awareness is poor
+  - VOD check: None.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=1252s)
+
+## Agent usage
+
+- **C0651** [Agent usage] Avoid Harbor as a solo controller; he has one smoke with a long cooldown and weak support
+  - When: Considering Harbor for solo queue
+  - Why: He is everything and nothing and is lacking solo carry potential
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): coach calls him the worst agent in the game.
+  - said by charlatan, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=1697s)
+- **C1592** [Agent usage] Play Omen as a full agent: fake steps, one-way smokes, midair and elevated smokes, fake and real teleport; passive support-only or duelist-only play is bad. Omen improves your skills the fastest.
+  - When: Learning from Omen
+  - Why: His kit teaches many skill sets; reaching a high rank with him is more meaningful.
+  - VOD check: Check whether the Omen player uses the whole kit.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by bonkar, charlatan (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=2188s)
+- **C2523** [Agent usage] Teleport into the Jett smoke so you both come out of the smoke for a double peek; as the only controller give default smokes (one for A and one for CT area), flash the right side and ask your Jett to smoke dash onto the site and use her smoke
+  - When: Playing Omen with a Jett teammate
+  - Why: Nobody expects both of you to come out of one smoke
+  - VOD check: Look for coordinated Omen and Jett peeks with correct timing
+  - Exception: Timing, smoke positioning and teleport must be good; the pro attempt missed it slightly.
+  - said by charlatan, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=s5VN_PJc6d4&t=700s)
+- **D1583** [Agent usage] Dopai considers Omen better than Viper on Icebox, saying Omen gets double smokes and more TP options; Viper has a better lurk and solo play
+  - When: Choosing between Omen and Viper on Icebox
+  - Why: Omen teleports and smokes give more options on the map
+  - VOD check: Check the controller pick and what it is used for
+  - Exception: Dopai says Omen playing solo clutch is harder than Viper, and this is his opinion that a player disagreed with.
+  - said by charlatan, dopai (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=yv9wfYyxLuM&t=422s)
+- **B0035** [Agent usage] For a faster execution, throw one smoke, teleport out into a corner, then decide: paranoia then smoke, paranoia then swing, or save the paranoia and just smoke.
+  - When: Omen going to a site on attack using smoke, smoke and paranoia, which takes a long time to set up
+  - Why: One smoke then teleport is quicker and gives you more choices for the next play.
+  - VOD check: Check how long it takes Omen to get all utility out before the team takes space.
+  - Exception: Patch/meta dependent (video date unknown; lines depend on paranoia range).
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xPU0EgL5pMo&t=175s)
+- **B0040** [Agent usage] Use the paranoia first so any enemy at the first angle is blinded, then smoke the second angle, so Neon can keep running wherever she wants.
+  - When: Omen with a Neon running in: whether to smoke or paranoia first
+  - Why: You clear the first angle and then the second angle for the Neon in the right order.
+  - VOD check: Check the order of Omen's utility when helping Neon enter a site.
+  - Look for on screen: When Omen supports an entry teammate stepping out of the Sunset choke corridor, check that Omen throws Paranoia toward the first angle before dropping the second smoke so the entry can clear into site safely.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xPU0EgL5pMo&t=439s)
+- **B0048** [Agent usage] Sometimes start on a site with the intent to fight or flank instead of always being a pure rotator; throw utility, get spam kills, then rotate in time to smoke.
+  - When: Controller (Clove) starts every round in the middle of the map ready to smoke everywhere and instantly rotate
+  - Why: Always starting in the middle with a rotate-only mindset makes you predictable and means you never think about walking with teammates who are about to fight.
+  - VOD check: Check the player's start position over several rounds; flag if it is the same mid spot with no fight intent every round.
+  - Exception: Starting mid and rotating is good in ranked against teams that rush; the issue is doing it every round.
+  - said by bonkar (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=DtY30EGUBho&t=78s)
+- **B0076** [Agent usage] Use the tether (Fade) or damaging ability to trap the Jett when she dashes; a tether denies the one-versus-three situation.
+  - When: Fade or Sova anchoring or holding and an enemy Jett dashes in while a teammate Clove smokes
+  - Why: Tether stops the Jett from scaling and is an extremely strong ability on a dashing enemy.
+  - VOD check: Check if the player uses the tether on a dashing enemy instead of only scanning with eyes.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=614s)
+- **B0120** [Agent usage] Give the duelist a reveal instead of just a shot dart on the cage so they get maximum value; come out with a dart for them even if the enemy does not one-way.
+  - When: Cypher cage is placed as a one-way smoke and the team has a Raze or Reyna-type duelist playing around it
+  - Why: A duelist is a win condition and the info gets them value.
+  - VOD check: Check whether Sova's darts match what the duelist needs.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=396s)
+- **B0180** [Agent usage] Throw the one-way so it glides down and lands at the correct spot; a one-way that does not land properly is not good.
+  - When: Cypher one-way cage placement
+  - Why: The one-way only works if the landing is correct.
+  - VOD check: Check where the cage lands relative to the intended spot.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=722s)
+- **B0231** [Agent usage] Smoke the bomb and keep annoying the enemy with stars and the Chamber moving in; so as soon as the enemy shoots the player on the bomb, they are annoyed and you can play off each other.
+  - When: Astra smokes the spike while a teammate has to shoot the player defusing and a Chamber is close
+  - Why: The smoke and the Chamber together give a safe way to contest the spike.
+  - VOD check: Check how the player uses stars around the spike and whether teammates are close.
+  - Look for on screen: In a post-plant situation around B Site/Arcade as Astra, check whether she keeps stars placed on the spike/angles and activates smokes/utility while a teammate stays close to fight anyone tapping the bomb.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=214s)
+- **B0248** [Agent usage] Be snappier: activate the dash, go through or spam as they run across; throw a one-way smoke after the kill and keep going; you can get many more multi-kills.
+  - When: Jett has a good position and a kill available after dashing
+  - Why: Being fast with Jett turns one kill into a multi-kill.
+  - VOD check: Count how many follow-up actions Jett takes after the first kill.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FZESsnkwUyw&t=147s)
+- **B0270** [Agent usage] Do not stay in a fixed spot to smoke the whole map; priority is to play the game, push and be aggressive with your teammates; there are no set roles; if teammates blame you for not having smokes on the other site tell them not to be in a position that needs smokes.
+  - When: Controller feels they must stay where they can smoke every site
+  - Why: Only playing the role in a fixed spot makes you an ability bot and too predictable; even pro teams stopped doing this.
+  - VOD check: Check where the controller positions relative to teammates and fights.
+  - Exception: Lean a little toward your job macro-wise with utility.
+  - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=448s)
+- **B0297** [Agent usage] Stand your ground and take the first peeks without walling early. If you take damage, fall back and regen, then peek again and only pop the wall if they run closer.
+  - When: Playing Viper on defense with a regen shield and a weak early weapon (Classic, Ghost) against first peeks.
+  - Why: Walling too early hands the enemy free space; the regen shield means a lost peek is cheap.
+  - VOD check: Check if the Viper puts the wall up the moment contact starts instead of peeking first.
+  - Exception: When the enemy has pushed up close to you, popping the wall as an escape tool is fine.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=173s)
+  - ⚠ Coaches disagree: B0297 says do not wall early; D1917 and W1860 say throw the wall early or pre-round
+- **B0417** [Agent usage] Pop flashes through the Viper wall.
+  - When: Playing Skye with a Viper wall in front of enemies.
+  - Why: Many Skye players do not do these pop flashes but pop flashing is very good with Skye.
+  - VOD check: Check whether the Skye pop flashes through the wall.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro; [source](https://www.youtube.com/watch?v=UvY6LeJYz18&t=90s)
+- **C0185** [Agent usage] Buy a classic light shield, two shroud steps (teleport) and two smokes; play semi-aggressive: use the smoke first and the second smoke after, teleport in the gap and take the stairs immediately, check above you for anyone in the smoke, hold the smoke control and teleport again into the corner or close the switch and go into the site with teammates
+  - When: You are Omen on Ascent attack in the first round (B execute)
+  - Why: Support your teammates because you do not know how much you can trust them; the enemy has stun and flashes
+  - VOD check: Check the buy and line-up
+  - Exception: Bandit with two smokes is only for Abyss, Icebox and maybe Breeze, not for Ascent.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=1221s)
+- **C0221** [Agent usage] Pick the perfect moment: while the enemy ultimate and utility are busy elsewhere, dash out with the knives; the enemy Clove is forced to run you down
+  - When: You play Jet with knives and the enemy smoked you off, with the enemy fighting an ultimate
+  - Why: Dash is the key tool for peeking from a smoke
+  - VOD check: Check timing of the dash
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VZUogw_4XB8&t=1638s)
+- **C0227** [Agent usage] Your only job as Jet: smoke, dash and take the space, apply pressure, or just stay alive and wait until teammates move in; do not take fights from the main area; there are at most two enemies at B
+  - When: Your teammate Clove died but gave you the smokes for the site
+  - Why: Pressure from smokes
+  - VOD check: Check whether the player executes after the smokes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VZUogw_4XB8&t=1937s)
+- **C0442** [Agent usage] Start with Brimstone, a flexible mid-everything controller with three smokes, a Molotov, a strong ultimate and the stim beacon
+  - When: Learning the controller role
+  - Why: You do not need to master all controllers, and he is good for supporting yourself and teammates; being mid in many categories is not bad
+  - VOD check: Check the first controller picked by a beginner
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=157s)
+- **C0444** [Agent usage] Treat Clove as an easy flex controller, use the heal, and expect little value from smokes placed after death (about one in ten times)
+  - When: Playing Clove as a flex pick
+  - Why: Her high win rate comes from being easy to play, but it is not an agent to main
+  - VOD check: Check Clove smoke value after death
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=320s)
+- **C0476** [Agent usage] Use the wall to cover the site, split mid vision into segments and drop the poison cloud for the drop on B
+  - When: Playing Viper on Summit attack
+  - Why: Walls cover sectors one at a time
+  - VOD check: Check wall use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1168s)
+- **C0492** [Agent usage] Aim for double controller or double initiator and avoid double sentinel
+  - When: Composition on Summit
+  - Why: It is a brawl map; in solo queue you may not get it and Viper cannot be a solo controller on defense
+  - VOD check: Check comp
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2297s)
+- **C0515** [Agent usage] Do not teleport behind enemies as a main usage; use it to outplay on timings, audio clutter and teammates' gunfights, and consider how close enemies are and whether they can hear the teleport
+  - When: Using the Omen teleport
+  - Why: Enemies can hear where you teleport
+  - VOD check: Look for dumb teleports right behind enemies
+  - Exception: Patch/meta dependent (video date): the arrival sound is louder.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pc9AXMW6zso&t=790s)
+- **C0539** [Agent usage] Use it to scout most off angles and common positions to narrow down info on where enemies are
+  - When: Using the Omen ultimate
+  - Why: You limit enemy options before you attack
+  - VOD check: Check ultimate use
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=1317s)
+- **C0563** [Agent usage] Make sure good smokes cover key choke points before you enter the site; do not dash or smoke-dash into a site overexposed to many angles; know the basic sentinel setups on every map (for example ask a Cipher for trips on B execute, default and A push)
+  - When: Playing Jet on attack and the controller has a bad or no smoke setup
+  - Why: A Jet needs cover before entering and you cannot blame teammates after entering overexposed
+  - VOD check: Look at whether the Jet enters before smokes or sentinel utility are placed
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=0s)
+- **C0567** [Agent usage] Have the Omen give you the 90 degree smoke (A main), drop it, then flick left and right with the dash to reveal enemies in the mid-dash positions and two other locations, then either scale into the position to take space with teammates or go directly to the elbow and clear A clockwise
+  - When: Jett on Split A attack with an Omen: scaling through A main into A site
+  - Why: Smoke provides cover for you and teammates to scale out without taking unneeded fights
+  - VOD check: Check smoke placement, whether the Jett checks angles before entering
+  - Look for on screen: Look for Jett with an Omen smoke dropped at A main, flicking dash left and right to reveal angles before moving to the elbow.
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=390s)
+- **C0591** [Agent usage] Paranoia must be thrown from the right spot (the Jett's dash needs it) and it is weak now; for an aggressive round start, use the updraft and dash and the ultimate, using the dash as an escape; do not peek grounded into a spray when enemies are blinded
+  - When: Jett and Omen wanting to push the aim area at round start with Omen paranoia
+  - Why: The current paranoia is not deep enough and peeking grounded gets you killed; the dash gives an out
+  - VOD check: Check how the Jett peeks after the blind
+  - Look for on screen: Check where Omen stands to launch Paranoia down the corridor relative to the marked corner pocket and how Jett dashes or peeks afterward.
+  - Exception: Patch/meta dependent (2026): Omen paranoia effectiveness.
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=2200s)
+- **C0628** [Agent usage] Place standard smokes well, including close range placement for retakes and site executes; treat the difference between a good and bad smoke as huge, and value controllers because they run the executes and retakes
+  - When: Controller in ranked solo queue (Miks smokes)
+  - Why: The controller role has a high solo impact in ranked because you control the executes and retakes
+  - VOD check: Check smoke quality on executes and retakes
+  - Exception: Patch/meta dependent (2026, new agent Miks kit).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TOFSAVqvQf4&t=40s)
+- **C0632** [Agent usage] Prefer agents with high solo carry potential (such as Tejo, Omen, Jet, Raze, Veil, Chamber) in low elo (Iron 1 to Diamond 3) and consider team play controllers like Miks only in medium elo (Ascendant 1 to Immortal 2) where coordination can be expected
+  - When: Picking a main agent in ranked solo queue
+  - Why: In low elo teammates cannot use your support utility value, and Miks is team oriented rather than solo carry
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026); semi-aggressive support players or Clove and Brimstone mains may like Miks.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TOFSAVqvQf4&t=591s)
+- **C0633** [Agent usage] Hierarchy given: Harbor is among the worst; Viper is mainly team play; Astra is too complicated and only worth mainning in high elo; Clove is decent and good if you do not want to learn another controller or rely on mechanics; Brimstone and Miks are similar and good on claustrophobic maps; Omen is the most versatile and self sustainable
+  - When: Choosing a controller for ranked solo queue
+  - Why: Based on solo carry potential and versatility in ranked
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TOFSAVqvQf4&t=797s)
+- **C0634** [Agent usage] Be very efficient with Yoru's utility after the nerf (gate crash duration 15 seconds and a single flash); Clove remains a flex pick because of overheal, speed boost and ultimate even though post-death smoke is only 6 seconds and Meddle area is 4 meters
+  - When: Playing Yoru or Clove after the patch nerfs
+  - Why: The nerfs reduce solo carry options but Clove's value comes from the overheal, speed and ultimate rather than smokes after death
+  - VOD check: Check whether the Clove or Yoru uses the reduced utility efficiently
+  - Exception: Patch/meta dependent (2026).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TOFSAVqvQf4&t=877s)
+- **C0637** [Agent usage] Controller suits players who like to think, play passive and aggressive and have strong macro and map awareness; duelist is the hardest carry role for first blood and numbers advantage and suits mechanically strong players who like split-second decisions; initiator is the most supportive, strategic role for team players; sentinel suits passive, slow, methodical players who like creative utility and have good timing sense
+  - When: Choosing a role to fit your playstyle
+  - Why: Each role fits a playstyle and teams need a good controller on every map
+  - VOD check: Check whether the player's habits match the role they play
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=210s)
+  - ⚠ Coaches disagree: duelist called easiest carry versus hardest carry role
+- **C0642** [Agent usage] Wait to main Astra until high elo (about higher Immortal); her timings are complex, she is team oriented and gives little solo carry; she is good for faking sites and flanks with fake smokes
+  - When: Considering Astra in ranked solo queue
+  - Why: Teammates in low elo do not use her utility well
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): D tier for solo queue improvement.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=607s)
+  - ⚠ Coaches disagree: Prefer Astra in solo queue versus avoid Astra in solo queue until high elo
+- **C0644** [Agent usage] Use Brimstone as a simple fill controller, strong on specific maps like Bind; recognize his smokes do not recharge so plan them for the post plant and retake rather than only the initial choke points
+  - When: Playing Brimstone in ranked solo queue
+  - Why: Smokes spent on early chokes are missing for one-ways and retakes; the ability range is limited on some defense positions
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): bottom of A tier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=843s)
+- **C0646** [Agent usage] Use Clove as a simple flex or fill controller, with overheal, Meddle, rechargeable smokes and revival ultimate to hunt for kills; accept limited outplays because the smoke range matches Brimstone's and you can die on the wrong side with no smokes
+  - When: Playing Clove in ranked
+  - Why: It is simple with decent solo potential but low depth
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): bottom of A tier after repeated nerfs.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=1087s)
+- **C0664** [Agent usage] Only play Viper solo on Breeze and Icebox; on other maps pair her with a second controller; Viper is team play oriented
+  - When: Playing Viper in ranked
+  - Why: Her nerfs cost her solo potential and attacking on maps like Bind without a second controller is nearly impossible
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): D tier for ranked solo queue.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=3468s)
+  - ⚠ Coaches disagree: C3227 says avoid Viper in solo queue everywhere; C0664 allows solo Viper on Breeze and Icebox
+- **C0667** [Agent usage] Be ready for high game knowledge, situational awareness, trial and error and a steep learning curve; he is second only to Omen in versatility
+  - When: Playing Yoru in ranked
+  - Why: Yoru requires a lot of experimentation
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): S tier after the nerfs.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=3748s)
+- **C0690** [Agent usage] Start in the B link with Ghost, two smokes and Shrouded Step; if enemies go A, walk down mid and smoke A main, clear bottom mid and support; if enemies go mid, drop the one-way unless they are smoking and stop the push; if enemies go B, drop a regular smoke, maybe teleport on top and play an off angle to kill over the smokes, then do a second smoke to reposition into the site
+  - When: First round Omen on Breeze defense
+  - Why: Semi-aggressive play stops pushes and backstabs enemies
+  - VOD check: Check the Omen's starting position and utility
+  - Look for on screen: Look at the buy: check the sidearm slot and that two smoke charges and one Shrouded Step are chosen with no extra items before the round starts on Breeze defense
+  - Exception: Do not start A site; B is easier to retake, as A site is too much of a gamble to hold.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1406s)
+- **C0757** [Agent usage] A Viper is no longer mandatory; a controller like Omen (or Clove as a solo controller) can work, and Omen gains many teleport plays here
+  - When: Picking a controller on reworked Breeze
+  - Why: The reworked map no longer depends on Viper walls to be playable
+  - VOD check: Look at the team composition and whether the controller choice suits the reworked map
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=736s)
+- **C0787** [Agent usage] Lead with a semi-aggressive setup and apply pressure; use the first Shrouded Step as a fake to scout, and only then teleport into the site after the duelist and utility have given info, never a blind teleport into the open
+  - When: Playing Omen in the first round on attack
+  - Why: Without Paranoia you are overexposed from elbow; applying pressure early is what wins the first round with Omen
+  - VOD check: Check whether the Omen teleports blind into an exposed corner with no info
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=372s)
+- **C0794** [Agent usage] Use the Omen teleport to connect safely with your teammates immediately and play with them, even on autopilot
+  - When: Playing Omen when teammates are fighting and you are cut off or you get mollied
+  - Why: That is the reason to play Omen over a more static agent like Cipher
+  - VOD check: Check whether Omen idles alone or teleports to the group when teammates are fighting
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=1076s)
+- **C0831** [Agent usage] Use a brief one-way smoke while putting in the bullets before engaging again
+  - When: Reloading a low-ammo weapon such as the Outlaw during a retake
+  - Why: The smoke covers the slow reload so enemies cannot punish you
+  - VOD check: Check whether the player reloads in the open with an enemy nearby
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=uKVmaIN_Bes&t=83s)
+- **C0854** [Agent usage] Prefer agents that are consistent, versatile and self-sustainable, such as Phoenix, Omen, Clove, Chamber, Jet, Reyna and Raze, which have consistent setups, can handle many scenarios and create outplays on their own
+  - When: Picking an agent to play in ranked solo queue
+  - Why: In solo queue you cannot rely on teammates, so a kit that works on its own makes you more reliable
+  - VOD check: Check whether the agent chosen has a solo-viable kit for the player's situation
+  - Exception: Team-play agents can be strong when the team coordinates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2l2xO0OVVDE&t=45s)
+- **C0855** [Agent usage] Be aware that abilities that can only be placed in certain angles prevent you from scaling up with the team or playing refrag, and that abilities that slow your own team or reveal your position can hurt you in a solo environment
+  - When: Using abilities that need very specific positions or slow your own team, such as Harbor's High Tide
+  - Why: Such abilities rely on teammates doing something and leave gaps
+  - VOD check: Check whether the player's agent choice depends on teammate cooperation
+  - Exception: Patch/meta dependent (Harbor rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2l2xO0OVVDE&t=124s)
+- **C0858** [Agent usage] A controller needs more than one smoke and some gimmick or power to be viable; one smoke is rarely enough for teammates, especially on defense; examples are Viper wall and ultimate, Brimstone three smokes and ultimate, Omen and Clove as the best solo controllers, and Astra fake smokes and Vault
+  - When: Evaluating whether a controller is viable in solo queue
+  - Why: Most players are in solo queue and cannot rely on teamplay
+  - VOD check: Check whether the controller's kit gives enough smokes per round for the team
+  - Exception: Patch/meta dependent (Harbor rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2l2xO0OVVDE&t=571s)
+- **C0861** [Agent usage] Treat Brimstone and Clove as fill picks: Brimstone is static with three instant smokes and is good on maps like Bind; Clove is intuitive and easy for players new to controllers or when filling, but has very little versatility
+  - When: Picking Brimstone or Clove as the controller
+  - Why: Other controllers, such as Omen, offer more versatility and carry potential
+  - VOD check: Check whether a controller is picked because they can main it or just as a fill
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=420s)
+- **C0863** [Agent usage] Cipher is the best true sentinel to main from Iron 1 to Radiant: two trips cover flanks and the post-plant, two smokes, one-way smokes, ultimate reveal and a camera for info and aggression; be creative with trip placement because even high elo players often fail to destroy them in time
+  - When: Choosing a true sentinel for ranked
+  - Why: Cipher gives a solo player flank cover and a lot of flexible info
+  - VOD check: Check whether the Cipher uses trips creatively and covers flank and post-plant
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=630s)
+- **C0868** [Agent usage] Do not play Omen as a halfhearted fill; if you main him, learn every execute, outplay and utility usage over 200 to 400 hours, which makes you far more useful than a Clove main
+  - When: Deciding whether to play Omen
+  - Why: Omen has a poor win rate mainly because people pick him as a fill
+  - VOD check: Check whether the Omen player knows the setups and outplays
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=1302s)
+- **C0889** [Agent usage] Do not engage a Sage with a 1v1 at 100 HP; use a smoke and fake Shrouded Steps, Paranoia or fake ultimate and pressure her; do not let her get to garage to revive an ally; this should be your autopilot reaction
+  - When: Omen 1v1 clutch vs a Sage who can revive
+  - Why: Omen is picked to apply pressure, and a plain duel gives away your advantage
+  - VOD check: Check whether the Omen uses fakes and smokes in clutches
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=1392s)
+- **C0890** [Agent usage] Paranoia the enemies and run them down with a Shorty; this counters the enemy kill ultimate; use a smoke to fully block them off when teammates already fight for a short and take a line of sight
+  - When: Omen with teammates fighting on a site with enemies stuck
+  - Why: Blocking vision denies utility and delays enemies
+  - VOD check: Check Paranoia and Shorty usage
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=1495s)
+- **C0906** [Agent usage] Speed is what matters for Paranoia, not size; the enemy is disoriented and cannot see the minimap while it disrupts vision
+  - When: Using Omen Paranoia aggressively in ranked
+  - Why: A fast Paranoia is better for solo impact and executes and it lets you take fights
+  - VOD check: Check whether the Omen uses Paranoia as an aggressive tool
+  - Exception: Patch/meta dependent (late 2025 patch)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tHinNdWvBnA&t=1306s)
+- **C0912** [Agent usage] Pair Veto with agents that have aggressive utility such as Omen, Yoru, Jet or Breach, and combine his Teleport with teammates' utility to execute together rather than walking through chokes; he can work with any composition, even as solo sentinel
+  - When: Choosing team composition around Veto
+  - Why: Aggressive utility plus his Teleports allow combined executes
+  - VOD check: Check the composition around Veto
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=196s)
+- **C0918** [Agent usage] Use it to tank enemy ultimates or utility, such as standing in Brimstone ultimate and killing with a Vandal or Phantom, or running through Breach ultimate with a teammate to reach a site; take many small duels in tight corridors and off angles and regen between fights; it does not counter Jett knives or Chamber Operator
+  - When: Using Veto ultimate
+  - Why: The ultimate gives immunity to abilities and regen between fights for the whole round
+  - VOD check: Check whether the ultimate is used to tank utility and take many duels
+  - Look for on screen: When the Veto ultimate ("EVOLUTION") bar is active above the health HUD, check whether the player uses it to push through enemy utility and take consecutive duels rather than playing passively.
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=1191s)
+- **C0925** [Agent usage] Pick Cipher or Chamber as sentinel, Gekko (then Breach or Fade) as initiator, Omen as controller, and Jett or Yoru as duelist; avoid Vyse and Sova below Immortal 1 and avoid double controller (Viper) below Immortal 3
+  - When: Solo queue pick on Corrode, rank below Immortal 1
+  - Why: Cipher tripwires and camera suit the paper-thin walls and setups; Chamber's teleport covers a choke; Gekko is versatile and self-sustaining; Omen has the highest win rate; Yoru teleports solve the slow rotations; Vyse and Sova are hard to carry with and double controller costs win rate in lower lobbies
+  - VOD check: Check the agent picks against the map and the player's rank and whether the pick fits the team
+  - Exception: Patch/meta dependent (Corrode guide). Almost any agent can work on this map; Sova is strong at Immortal 1 and above, Vyse is strong at Immortal 1 and above, and Clove or Astra are alternatives at high rank.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=30s)
+- **C0959** [Agent usage] Main Omen to learn the game, because he is the most versatile agent and puts you in the widest variety of situations; after mastering him other agents are easy to learn (except maybe Yoru)
+  - When: Player choosing a main agent for solo improvement
+  - Why: He exposes you to many scenarios you can learn from, so you grow as a player, even if he is not always the best agent for pure rank gain
+  - VOD check: Check whether the player's agent choice exposes them to varied situations and whether they play it consistently
+  - Exception: Omen may not suit every player or be the best agent for ranking up.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lQXeS_mr2EQ&t=45s)
+- **C0969** [Agent usage] Consider Raze, Omen and Phoenix: Omen for outplays, and Phoenix or Raze for more mechanically gifted players
+  - When: Low elo player choosing two or three agents to climb
+  - Why: They give many outplay options and suit mechanical players
+  - VOD check: Check the agent and the player's strengths
+  - Exception: Patch/meta dependent (video 2025). The coach says choose what works for your play style.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lQXeS_mr2EQ&t=950s)
+- **C0979** [Agent usage] Choose the agents that suit your play style and not just the tier list: a mechanically strong player can pick Iso, Chamber or Clove; a passive player with strong lurking and clutch timings can pick Cypher
+  - When: Player choosing an agent pool
+  - Why: No perfect agent pool exists, and the best pick is the one that fits the player's strengths
+  - VOD check: Check whether the agent fits the player's strengths
+  - Exception: Patch/meta dependent (video 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lQXeS_mr2EQ&t=2735s)
+- **C0991** [Agent usage] Choose agents by play style rather than role category: for a Yoru main (misdirection, repositioning, mind games) the best secondary is something like Omen rather than Cipher; Chamber and Killjoy are both sentinels but support very different play styles
+  - When: Player picking a secondary agent or choosing agents by role
+  - Why: Agents sharing patterns and instincts let you carry experience across and learn win conditions faster
+  - VOD check: Check whether the agent pool shares a common play style
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kfwmxAVeMbA&t=300s)
+- **C0994** [Agent usage] Pick agents that fit your personal strengths: if you win most 50/50 duels, Reyna and Iso are good one-tricks even though they are not the best for overall growth; also do not play aggressive-style agents if you are passive, or passive agents if you are aggressive (for example Cipher or Killjoy for an aggressive player, or Omen and Jett if you do not thrive in chaos)
+  - When: Player picks agents based on their strengths
+  - Why: Playing to your strengths and abusing them is the fastest way to rank up
+  - VOD check: Compare the player's play style and agent
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kfwmxAVeMbA&t=560s)
+- **C1016** [Agent usage] Protect your teammates but stay close so you can refrag them at any moment
+  - When: Enemy Omen uses ultimate and you do not know where he is
+  - Why: Omen can appear anywhere
+  - VOD check: Check positioning relative to teammates after enemy Omen ultimate
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=985s)
+- **C1025** [Agent usage] Do not main Chamber above Immortal 3; the teleport takes a bit long and you die in the middle of teleport even after a one second fight; Omen is a better choice there; Chamber is still strong in low and medium elo if mechanics are above average
+  - When: Chamber main in high rank
+  - Why: Players above Immortal 3 have reaction time and mechanics that punish the teleport delay
+  - VOD check: Check deaths mid-teleport
+  - Exception: Patch/meta dependent (video date unknown).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1425s)
+- **C1061** [Agent usage] Brimstone is a very beginner-friendly controller (similar to Counter-Strike; molly lineups and an ultimate that helps take space, retake and post-plant) and a meta pick on Fracture and strong on Bind, but he is not a hyper carry
+  - When: Controller choice on Fracture or Bind
+  - Why: He has simple utility and strong map presence but fewer scenarios than other agents
+  - VOD check: Check agent choice on these maps
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=970s)
+- **C1063** [Agent usage] Do not choose by stats or win rate alone; choose what suits your play style; Clove is the highest win rate agent but the coach says only your play style matters
+  - When: Player picks the agent with the highest win rate
+  - Why: Stats do not reflect your own fit
+  - VOD check: Check whether the player picks an agent for fit or just for stats
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1060s)
+- **C1073** [Agent usage] Do not play Omen only as a support; play him as both carry and support depending on the situation; he is the best agent for improvement because he has the highest self-sustainability and versatility (like a balance between a controller and Jett)
+  - When: Playing Omen in solo queue
+  - Why: His low win rate is because players use him only as a support
+  - VOD check: Check whether the Omen player supports only or takes initiative
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1650s)
+- **C1077** [Agent usage] Do not play Viper as a primary controller in solo queue (only on Breeze would the coach use her alone); prefer Omen up to Immortal 3, even on Icebox; Viper is good as a second controller
+  - When: Controller choice in solo queue
+  - Why: Playing a solo Viper makes it hard to win
+  - VOD check: Check how many controllers and agent choices are used
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=2105s)
+- **C1083** [Agent usage] Pick two or three mains from the same categories (for example an Omen main also picks another movement type agent) and two or three fill agents based on the map pool; test an agent for at least 50 hours before deciding if it suits you
+  - When: Choosing a main pool
+  - Why: Similar categories carry experience across
+  - VOD check: Check the agent pool
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=2490s)
+- **C1122** [Agent usage] Learn strengths and weaknesses of every agent and when a smoke or utility is good or bad, even if you do not play controllers. Learn common utility combos, so you can correct bad teammate smokes or abuse bad enemy setups.
+  - When: Learning agents and utility.
+  - Why: So you can micro correct teammates or exploit enemy mistakes.
+  - VOD check: Check whether the player notices bad utility from teammates or enemies.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CwiZZRZ3CNc&t=883s)
+- **C1293** [Agent usage] Suppress cannot cancel abilities already deployed (Cipher, Killjoy, Viper, Skye, Phoenix, Vyse ultimate) but can cancel or prevent abilities being deployed (Jet, Neon, Raze, Sova, Gecko, Chamber ultimate) and disables their utility for 7 seconds. Yoru is invincible inside his ultimate and is the best counter.
+  - When: Using suppression from Tejo drone.
+  - Why: Know what suppress can stop.
+  - VOD check: Check suppress targets.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=281s)
+- **C1299** [Agent usage] It works like Breach ultimate but you control the start position and direction. It lands after 3 seconds, deals 60 damage per bomb, and is almost impossible to dodge vertically. The only consistent counter is to leave the ultimate completely. It combines with Breach and Fade ultimates and with or against Viper ultimate: it can cover the whole pit.
+  - When: Using Tejo ultimate.
+  - Why: Strong combination.
+  - VOD check: Check ultimate coverage.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=873s)
+- **C1301** [Agent usage] Tejo is a strong counter on open maps such as Abyss and Breeze against meta agents such as Cipher, Deadlock and Viper but not the best pick on those maps. The best maps are the claustrophobic ones: Bind, Sunset, Ascent, Split. On Fracture, Lotus, Haven, Pearl and Icebox he has decent solo carry potential.
+  - When: Choosing Tejo by map.
+  - Why: Map layout suits his delayed abilities.
+  - VOD check: Check agent-map fit.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=1147s)
+- **C1303** [Agent usage] Fire the stealth drone so its large radius tags every enemy in line of sight, which reveals and suppresses them, then enter behind it.
+  - When: Tejo attacker about to enter a site that has defender sentinel or controller utility
+  - Why: Suppressed defenders cannot use their abilities to hold the push, and the drone is not seen so defenders do not know where you are coming from.
+  - VOD check: Look for the drone landing in the middle of the site and defenders being revealed and suppressed, with teammates entering right after.
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo). The drone only tags enemies in line of sight, not behind walls.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=878s)
+- **C1342** [Agent usage] Take more risk, such as setting a Yoru teleport for an outplay, instead of playing the default way.
+  - When: Numbers disadvantage in a post-plant, for example 3 versus 5 against a Viper ultimate
+  - Why: A default post-plant when behind will not give higher chances to win the round.
+  - VOD check: Check whether a team that is behind plays default or tries something.
+  - Look for on screen: When at a numbers disadvantage on Breeze A post-plant against Viper utility, check whether Yoru uses his teleport/outplay utility from angles like A Switch instead of holding passively.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=W-gIeZZuOu8&t=390s)
+- **C1370** [Agent usage] Remember both teams have no audio through the wall. Jump spot the enemies at the wall and then peek fast with a teleport, or time the peek, then reset for another fight.
+  - When: Fighting around Astra ultimate walls
+  - Why: Neither side can hear or see the other, so you can surprise them, though the ultimate can also hurt you so be careful.
+  - VOD check: Look for jump spot and teleport peek combos around the wall.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=948s)
+- **C1422** [Agent usage] Pick a controller that is good for the specific map. In ranked, team composition does not matter beyond having a good controller for that map. On Icebox Omen is good up to Immortal 3, and from Immortal 3 learn Viper.
+  - When: Choosing a controller agent in ranked
+  - Why: A good map-appropriate controller matters more than a perfect composition.
+  - VOD check: Check whether the team has a controller suited to the map.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=82s)
+- **C1429** [Agent usage] Be a bit selfish with utility: use about half for teammates and half for yourself to make space and pressure the enemies.
+  - When: Playing Omen below Immortal 3 (about 300 to 400 rank rating) in the first rounds
+  - Why: In the first four rounds you do not know how good your duelists and teammates are.
+  - VOD check: Look at how the utility is split between self and team.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=556s)
+- **C1473** [Agent usage] Leave the comfort zone for two to three months, drop the static agents and play Omen. Invest about 400 to 500 hours on Omen.
+  - When: Player is stuck and plays passive agents like Killjoy, Cypher and Viper
+  - Why: Passive agents give too few high-action fights so the player never learns what a good engagement is, while Omen forces you to think and improves other agents too.
+  - VOD check: Look at whether the player avoids contested fights.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=165s)
+- **C1485** [Agent usage] Do not keep the wall active for too long. If you are not retaking, close it while your team rotates.
+  - When: Playing Viper after the nerf
+  - Why: Toxin and the wall cannot stay up for long.
+  - VOD check: Check when the wall is shut down.
+  - Exception: Patch/meta dependent (Viper nerf, video date not stated).
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1409s)
+- **C1505** [Agent usage] Hide the flash trail as much as possible, and use a one-way or fast flash from the ground instead of bouncing it off the wall, which is easier to dodge. Combine the flash with a quick peek.
+  - When: Using the Yoru flash
+  - Why: Enemies have a lower chance to dodge a hidden or fast flash.
+  - VOD check: Look for flash trail visibility and bounce use.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=rxBHvpX0HRc&t=409s)
+- **C1523** [Agent usage] For a Platinum player: use an agent pool tied to the map. On Bind use Omen with Chamber secondary, Ascent Omen main with Chamber secondary, Split and Lotus Omen with Chamber secondary, Breeze Chamber with Viper secondary, Icebox Chamber main, and Sunset Omen or Chamber. Omen works up to Immortal 3 with good play; above that Viper is better.
+  - When: Player picks agents on different maps and wants a pool
+  - Why: Pick agents that fit the map so utility and the teleport suit the layout.
+  - VOD check: Check agent choice against the map being played.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=394s)
+- **C1526** [Agent usage] Buy classic, light shield, shorty and one shrouded step with smoke; drop the shorty, pick it up and listen. If teammates make contact on A, give them a smoke and rotate with the classic. If B main is quiet or you hear contact around 7 to 8 seconds, place a smoke from a safe cubby on the push through hookah, and teleport into the site if all five enemies are B long. Stay adaptive.
+  - When: Omen defending Bind B round one with a classic and shorty
+  - Why: Someone always pushes hookah in the first round; a smoke from a hidden position avoids enemy recon and spam.
+  - VOD check: Check Omen smoke placement and timing around 7 to 10 seconds into the round.
+  - Look for on screen: Look at the round-one defense: Omen smoke on B around 7 to 10 seconds, then whether the team follows the 1 then 2 sequence drawn on the board.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=626s)
+- **C1544** [Agent usage] If a teammate does not listen to the call, use your Omen ultimate or teleport to rotate yourself and pick up the spike; compensate mistakes in low and medium Elo.
+  - When: Teammate Killjoy does not rotate when asked
+  - Why: Low-elo teammates do not always listen to calls.
+  - VOD check: Check if the player adapts to teammates who ignore calls.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=1966s)
+- **C1547** [Agent usage] Use the teleport to take a different angle on the choke point instead of running through like a pleb while teammates fight from the choke.
+  - When: Omen on attack with a safe teleport location
+  - Why: A teleport gives a second angle to the fight.
+  - VOD check: Check Omen use of the teleport to cross choke points.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=2129s)
+- **C1548** [Agent usage] Up to Immortal 3 master two agents and have two fill agents, and diversify yourself so you are a useful asset in every round and scenario; do not one-trick a single agent. Simple agents like Omen, Jett, Raze, Neon or Gecko-style picks are easier to climb with than Yoru.
+  - When: Player is a one-trick wanting to rank up toward Immortal
+  - Why: You need value to your team in every scenario; simple agents have more sustainability in low Elo.
+  - VOD check: Check whether the player only plays one agent and whether the pick fits the team need.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=20s)
+- **C1589** [Agent usage] Do not touch Cipher in low Elo as you develop bad habits; use him as a fill-in from Ascendant 1 to Immortal 2 and a good main in high Elo; Clove is self-sustainable; Brimstone is map reliant (best on Pearl, Fracture, Bind) and works best in a double controller setup; Viper as solo controller only on Breeze and Icebox; Astra not before Immortal 3; Sage only a fill-in; Harbor is the worst.
+  - When: Choosing an immobile agent
+  - Why: Low-value kits teach bad habits or leave you without retakes.
+  - VOD check: Check agent choice for map and Elo.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1265s)
+- **C1591** [Agent usage] Newcomers and players below Ascendant 1 should main movement and flash agents rated B plus or above; for duelists focus on Jett, Raze, Yoru, Neon; initiators Gecko, Breach, Fade or Sova; sentinels Cipher, Chamber, Killjoy; controllers Omen or Clove.
+  - When: Newcomers choosing a main
+  - Why: Matches the best learning agents for the Elo.
+  - VOD check: Check the agent fit.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1508s)
+- **C1618** [Agent usage] Main Chamber on Icebox and Breeze for now and consider duelists like Jett or Raze, Gecko, Breach, Clove, Omen on Ascent where those agents work better.
+  - When: Player has about 200 hours and plays Chamber on Ascent
+  - Why: Match the agent to the map.
+  - VOD check: Check agent choice.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=2027s)
+- **C1754** [Agent usage] Only fill controllers; if you do not main a controller, learn Omen and Viper as secondary picks (Omen on every map, Viper on Breeze)
+  - When: Player queues agents and fills games, with a controller missing from the team
+  - Why: A team without a controller has about 20 percent lower win chance
+  - VOD check: Check agent select: is the team missing a controller and did the player pick a non-controller anyway
+  - Exception: Pick your mains normally when a teammate already has the controller
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=130s)
+- **C1755** [Agent usage] Use map-based picks: Omen first on Bind and Split, Omen and Phoenix on Lotus, Phoenix first on Ascent with Omen second, Yoru first on Haven, Yoru only on Breeze with Viper as the fill; on Sunset treat Omen and Phoenix equally and avoid Yoru
+  - When: Choosing between Omen, Yoru and Phoenix per map in solo queue
+  - Why: Omen has many executes and strategies on Bind and Split; Phoenix is a better duelist than Yoru on Lotus and Ascent; Yoru is underwhelming on Sunset; Breeze needs Viper
+  - VOD check: Check agent choice against the map being played
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=290s)
+- **C1803** [Agent usage] Make that smoke the second smoke and keep the gap between your execute and the placement to at most three seconds; teleport inside the smoke only within that window
+  - When: Omen aggressive play with teleport into your own smoke
+  - Why: After three seconds it becomes a 50/50 gamble because the enemy can sit in it and kill you
+  - VOD check: Check the time between smoke and teleport
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1360s)
+- **C1809** [Agent usage] Autopilot reaction: teleport somewhere, using your smoke location or mini-map info; never stand still and spray
+  - When: Omen player is flashed, stunned or molotov hit
+  - Why: Even if you die mid-teleport you are a harder target than standing still, and you may survive
+  - VOD check: Check how the player reacts after being flashed
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1697s)
+- **C1825** [Agent usage] Use the ultimate for three reasons: get info, rotate fast or flank; use it 97 percent of the time for repositioning and information, only 3 percent to flank; do not save it excessively
+  - When: Omen has the ultimate and enemies commit to a push on defense
+  - Why: Ultimates held without use are wasted and cost rounds
+  - VOD check: Check ultimate timing
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2872s)
+- **C1883** [Agent usage] Position the teleport behind a box with a lineup and use it as a fake teleport to distract enemies when a teammate (for example Viper) goes alone; use a flash on the opposite side to fake your location when an Operator Raze is in the back site; use an improvised teleport to isolate and kill an Operator before the Jett connects
+  - When: Using Yoru teleport as a fake at round start
+  - Why: Fakes take attention off teammates and flashes from the opposite side fake your position
+  - VOD check: Check whether fakes are used to cover teammates
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1771s)
+- **C1884** [Agent usage] Teleport at the moment the flash is just about to bounce off the wall, and place your crosshair in the direction of the enemy before teleporting so you do not need a 90 or 180 degree flick; you teleport looking in the direction you were looking before the teleport, same as Omen
+  - When: Aggressive teleport plays with a flash
+  - Why: Wrong timing or crosshair direction costs the duel
+  - VOD check: Check crosshair direction before teleporting and teleport timing
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1855s)
+- **C1927** [Agent usage] Viper is needed on Breeze and Pearl and recommended from Ascendant 1; Brimstone is a necessity on Bind and Fracture and is easy to learn; Sage is needed on Bind and Split but avoid filling her until Immortal 3; Astra has low solo carry potential up to Immortal 3 but is powerful after
+  - When: Controller picks by map
+  - Why: Some maps have strong requirements for specific controllers
+  - VOD check: Check controller picks per map
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=603s)
+- **C1928** [Agent usage] Omen can be played as duelist, initiator, controller and Sentinel; Jett received heavy nerfs and is not recommended for Iron to Platinum 3 where Raze and Omen are better; Raze can clear angles and corners for teammates and create varied gunfights
+  - When: Choosing between Omen, Jett and Raze
+  - Why: Versatility suits the learning journey
+  - VOD check: Check agent choice
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=769s)
+  - ⚠ Coaches disagree: avoid Jett at low elo versus Jett among best agents to learn
+- **C1933** [Agent usage] Astra needs a team built around her and is a monster in Immortal 3 and Radiant; KAY/O flashes are weaker than Skye, Breach or Yoru and his ultimate is easy to waste in solo queue
+  - When: Astra and KAY/O in solo queue
+  - Why: Astra has low solo carry potential and KAY/O relies on team
+  - VOD check: Check agent value versus teamplay
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=1041s)
+- **C1934** [Agent usage] Avoid them as mains when your goal is improvement because they engrave bad mentality and playstyle and teach little; Harbor needs high game knowledge, Iso lacks versatility and forces 50/50 duels, Deadlock was underpowered
+  - When: Agents with poor solo carry or poor lessons (Reyna, Sage, Sova, Harbor, Iso, Deadlock)
+  - Why: They do not build adaptiveness
+  - VOD check: Check whether the agent teaches adaptiveness
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=1160s)
+  - ⚠ Coaches disagree: Iso recommended for ranked improvement versus Iso to be avoided as a main
+- **C1953** [Agent usage] Omen, Jett and Raze are the top three agents for grinding rank because they put you in many scenarios and improve all skill sets
+  - When: Choosing an agent to climb ranks
+  - Why: Variety of scenarios gives growth
+  - VOD check: Check agent choice
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=1193s)
+- **C1954** [Agent usage] Jett is still in the top three for ranking, but players below Platinum 3 improve and carry more easily with Omen and Raze; from Diamond 1 and above Jett is recommended; her skill ceiling is higher and you must think two steps ahead
+  - When: Choosing Jett after her nerfs
+  - Why: Jett requires more advanced decision making after the nerfs
+  - VOD check: Check agent choice versus rank
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=0s)
+- **C2004** [Agent usage] Omen is not the best solo controller on maps such as Pearl and Breeze. You can still use him up to Immortal 1, but usually on these maps play him as a secondary controller
+  - When: You play Omen on Pearl or Breeze with weak teammates
+  - Why: Other controllers suit those maps better
+  - VOD check: Omen is the only controller on Pearl or Breeze
+  - Exception: Works up to Immortal 1 if needed.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=704s)
+- **C2034** [Agent usage] Use Jett movement abilities to outmaneuver Reyna's ultimate and escape any scenario with smokes. Do not fall all the way back if your Brimstone will destroy the Killjoy ultimate, and wait to kill Reyna when she uses her ultimate before she kills teammates
+  - When: You play Jett against an enemy Reyna or any ultimate
+  - Why: Jett's movement beats ultimate-based plays
+  - VOD check: Jett overly retreats or dies to Reyna in her ultimate
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rvRABXGw3AU&t=165s)
+- **C2040** [Agent usage] Pre-activate your dash, anticipating the first fight. After killing, dash away not to escape but to change the angle for your next gunfight, and after engaging a Gekko dash and hide for a second to let your teammate distract him, then re-peek for an easy kill
+  - When: You are Jett in a first fight with enemies in hookah with Brimstone teleporter
+  - Why: Changing angles with the dash makes enemies lose track of you
+  - VOD check: Jett dashes without a purpose or after the fight
+  - Look for on screen: When contesting Hookah on Bind as Jett, check whether dash is pre-activated before first contact and whether the player dashes sideways to change angle after the first shot or kill
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rvRABXGw3AU&t=422s)
+- **C2047** [Agent usage] Use the elevator smokes to isolate gunfights on retakes and reshape the map in your favor. Use the shorty when you drop down instead of the Vandal
+  - When: You are in a numbers disadvantage or hold a close-range weapon and retake as Omen
+  - Why: These smokes isolate fights and the shorty wins at close range
+  - VOD check: Omen drops into a retake with a Vandal at point blank
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=190s)
+- **C2056** [Agent usage] Use your utility to play with enemy minds and isolate angles for smarter gunfights. Omen is the king of equal rounds if you abuse your utility and close-range weapons smartly
+  - When: You play Omen
+  - Why: Deception utility and shorties win equal-money rounds
+  - VOD check: Omen plays raw gunfights
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=652s)
+- **C2081** [Agent usage] The perfect moment to outplay enemies with an aggressive Omen play is during chaos and loud gunfights, since it is hard to tell where you teleport. Enemies mainly hear the location you teleport from, and the audio of the second part is very low
+  - When: You play Omen and want an aggressive teleport play
+  - Why: Noise covers your position
+  - VOD check: Omen teleports during silence with all enemies listening
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=150s)
+- **C2088** [Agent usage] Avoid playing inside your smoke every round. Make enemies think it is your default smoke and sometimes play inside it when chances are higher that enemies do not expect you, for example because the previous round you played on the outer edge. Out-maneuver the Raze boombot through the smoke
+  - When: You are Omen and want to play in your own smoke
+  - Why: Enemies who think you are not in the smoke will not check it
+  - VOD check: Omen always stands in his smoke in the same way every round
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=500s)
+- **C2092** [Agent usage] Use one-way smokes, close the gap and push enemies back. Keep the shorty as your secondary weapon every round and use it with a dash to close the gap
+  - When: You are Jett and want to stop enemies peeking you or take space for your team
+  - Why: Smokes and shorty let you take space safely
+  - VOD check: Jett has no secondary shotgun when dashing into close range
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=M-dZx7ogq9w&t=45s)
+- **C2181** [Agent usage] Use your ultimate when you have some kind of cover
+  - When: You play Viper
+  - Why: Cover makes the ultimate effective
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yfq58dRyET4&t=380s)
+- **C2189** [Agent usage] A poor composition for the map is a tell for a lower-rank lobby
+  - When: Rank tell, gold clip on Breeze: the team composition is Jett, Reyna, Harbor and Sage with no suitable agents for the map
+  - Why: Team composition and fit for the map
+  - VOD check: Team picks agents without regard for what the map needs
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=BAVrfOjXJf8&t=88s)
+- **C2224** [Agent usage] Do not teleport far away from your teammates, for example into CT or behind enemies, in a 4v2. Teleport to take space on the site, reveal enemies and take spike. Teleports for sandwiching enemies are fine, but one that disconnects from the team is stupid
+  - When: You use the Omen teleport in ranked solo queue
+  - Why: Disconnecting from your team lets enemies pick you
+  - VOD check: Omen teleports far from teammates in a numbers advantage
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=1384s)
+- **C2228** [Agent usage] Omen on Fracture is rarely seen in Ascendant, Immortal or Radiant, and a low-quality opponent signals low ranks
+  - When: Rank tell, Omen on Fracture with no skins
+  - Why: Agent choice and map fit are rank tells
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=VvAhr2R1uLo&t=169s)
+- **C2278** [Agent usage] Pull out shrouded step and teleport; with good timing you can dodge Breach's ultimate completely
+  - When: Omen sees Breach ultimate or flash coming
+  - Why: Teleporting during the ultimate dodges it entirely
+  - VOD check: Check reaction to Breach ultimate or flash in the footage
+  - Exception: Timing must be right.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=495s)
+- **C2324** [Agent usage] Use the Omen flash to clear specific areas; coach calls it the most useful flash on attack because it cannot miss corners and the back of the site, while other flashes are inconsistent or dodged behind walls; use your flash to push meaningful areas and ask teammates to flash main areas too
+  - When: Omen on attack with his flash
+  - Why: It cannot be dodged behind walls and is reliable
+  - VOD check: Check if the Omen flash clears corners reliably
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=244s)
+- **C2337** [Agent usage] Use it as early information or pressure, even at the start of the round as an extra shrouded step; keep another shrouded step for retakes, and in the first seconds enemies do not know where you are so they play aggressive or waste time
+  - When: Omen ultimate with no better use
+  - Why: It saves a shrouded step and pressures the enemies
+  - VOD check: Check if the ultimate is saved without use
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=684s)
+- **C2383** [Agent usage] Do not teleport standing still; use the jump, click and strafe movement while teleporting
+  - When: Omen using shrouded step
+  - Why: A stationary teleporting Omen is an easy target if peeked mid-teleport; moving makes you a harder target and enemies cannot tell which direction you are going
+  - VOD check: Look for Omen teleports done standing still
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KfykW05Hv-g&t=74s)
+- **C2386** [Agent usage] Use shrouded step to teleport over small objects such as boxes, backstab enemies or escape a bad situation to a safe spot; on Haven mid garden use it to go in the face of an enemy who picks from the window or garage, with a Shorty on an eco or half buy
+  - When: Omen in a pinch or wanting to close the gap
+  - Why: Over a box you are not overexposed and teleport beats walking
+  - VOD check: Check for escape routes with teleport
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KfykW05Hv-g&t=347s)
+- **C2387** [Agent usage] Keep the crosshair slightly above the target position (for example at the top of B on Icebox); if the crosshair hits the top wall the teleport lands below the site; teleporting while jumping extends the distance, which you can use to escape behind a site on Ascent through the rafters
+  - When: Omen teleporting to positions above him or an elevated spot
+  - Why: The crosshair height determines where you land and a jump extends the distance
+  - VOD check: Check the crosshair height at teleport
+  - Look for on screen: When teleporting up onto elevated Icebox B containers, check whether the crosshair is placed slightly above the top ledge rather than into the vertical wall below.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KfykW05Hv-g&t=430s)
+- **C2391** [Agent usage] Pick up the spike or a weapon with the Omen ultimate: place the crosshair on top of it and cancel the ultimate; enemies cannot easily stop it, and you can grab a gun from a dead enemy by pinging their position and teleporting; for example with the spike lost in B Garden, take A control, clear, prepare post plant with one-way smokes, pick up the orb in showers and pick up the spike
+  - When: Omen ultimate in a clutch or spike on the ground
+  - Why: The ultimate allows the pickup even if the Shadow is destroyed
+  - VOD check: Check whether the Omen thinks about the ultimate for picking up items
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KfykW05Hv-g&t=830s)
+- **C2508** [Agent usage] Group agents by similar gameplay: recon (Sova, Fade), immobile map control (Brimstone, Sage, Viper, Killjoy, Cipher, Astra), pop flash (Reyna, Yoru, KAY/O, Phoenix) and high mobility (Omen, Chamber, Jett, Raze, Neon)
+  - When: Grouping agents by playstyle (not by role) when picking a main
+  - Why: For example Chamber plays more like Jett than Sage
+  - VOD check: Not visible
+  - Exception: Tier placements are Patch/meta dependent (video date, Act 3 era).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=350s)
+- **C2512** [Agent usage] Prefer movement based agents with map control and self sufficient utility for fast solo queue improvement; they can be passive or aggressive, abuse off angles and weapons, adapt to any situation and control rounds regardless of teammates
+  - When: High mobility agents (Omen, Chamber, Jett, Raze, Neon)
+  - Why: They put you in the widest range of learnable situations; Omen is best because of teleport, flash, two smokes and ultimate
+  - VOD check: Check whether the player uses vertical and off angle options
+  - Exception: Specific tier rankings are Patch/meta dependent (video date, Chamber and Jett lowered after nerfs).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=515s)
+- **C2546** [Agent usage] Fracture is the second worst map for Omen and Breeze is the worst; on Breeze play him only as a secondary or main duelist and have Viper as the controller
+  - When: Omen on Fracture and Breeze
+  - Why: Viper is must have on Breeze
+  - VOD check: Check team composition
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=745s)
+- **C2630** [Agent usage] Play only Jett, Omen and Chamber; Jett is the best overall agent to carry games alone.
+  - When: Climbing to Gold quickly as a low-rank player
+  - Why: The coach says these agents let you carry games by yourself all the way up.
+  - VOD check: Check whether the player picks agents the team needs but does not know.
+  - Exception: Patch/meta dependent (video date unknown, circa 2022); Raze also named as acceptable.
+  - said by charlatan (agreement 1); coached rank: Iron to Gold; [source](https://www.youtube.com/watch?v=CFBZKrNRJ_8&t=655s)
+- **C2694** [Agent usage] Pick one or two agents, ideally Jett and Omen, and master them before trying others; do not switch agents every game
+  - When: Choosing agents in ranked
+  - Why: Jett and Omen unlock decision making, positioning and balance faster; constantly switching means you never master any group of agents or their options
+  - VOD check: Check how many different agents the player plays in their match history
+  - Exception: Only try other agents after reaching a certain level of mechanics, game sense and map awareness.
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=1563s)
+- **C2697** [Agent usage] Smoke the tower and city areas and throw a fast Paranoia, then push in together with your allies as support
+  - When: Omen executing a site while teammates are pushing in quickly (for example a Jett dashing in, Raze satchelling, Cypher on tripwires)
+  - Why: Allies are already entering so enemies must be flashed as soon as possible; a slow Paranoia is useless here
+  - VOD check: Check that Paranoia lands while teammates are entering and not seconds after
+  - Exception: If the allies are not pushing, use the aggressive solo execute.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DBgZodaOp18&t=121s)
+- **C2698** [Agent usage] Smoke the city area and one smoke on top of a box (hiding allies from the tower), flash the back of the site and teleport on top of the site to put pressure on the enemy, and use a slow Paranoia
+  - When: Omen doing an aggressive solo execute while teammates are weak
+  - Why: A slow Paranoia follows your Shrouded Step so the enemies are flashed when you push in yourself; the smoke also hides allies in A main and A short from the tower
+  - VOD check: Check that Omen smokes both areas and teleports in with the flash following him
+  - Look for on screen: Check from Haven A Long whether Omen aligns the smoke sphere directly on top of the box or elevated platform rather than placing it flat on the ground.
+  - Exception: Use the fast Paranoia if allies are the ones entering.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DBgZodaOp18&t=202s)
+- **C2700** [Agent usage] Use a slow Paranoia by throwing it while moving backward
+  - When: Omen defending when enemies rush into the site through choke points (smoke, Jett dash, Raze satchel, Sova lineups)
+  - Why: It gives your allies one or two more seconds to rotate and delays the enemy push, and the enemies at the back stay flashed longer after you finish the first fight
+  - VOD check: Check whether Omen throws a slow Paranoia when defending fast pushes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DBgZodaOp18&t=321s)
+- **C2702** [Agent usage] Expect that some spots can no longer be teleported to, and place your crosshair carefully because some positions are harder to teleport into
+  - When: Using Omen's Shrouded Step after the hitbox change
+  - Why: The hitbox of Shrouded Step was changed
+  - VOD check: Check for failed teleports caused by the hitbox
+  - Exception: Patch or meta dependent (video date unknown).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DBgZodaOp18&t=483s)
+- **C2710** [Agent usage] Smoke the B hole to protect allies and throw an elbow smoke from an elevated spot, then teleport to a corner where the enemies on the bomb site cannot see you and take them from the site while teammates attack
+  - When: Omen attacking a site together with teammates
+  - Why: Enemies on the site do not see where you land so you can pressure them while allies enter
+  - VOD check: Check Omen smoke placement and the teleport corner during an execute
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q6p1aky0bac&t=218s)
+- **C2728** [Agent usage] Use smokes and teleports to cover both yourself and teammates for the execute, and think about how the utility supports the whole team, not only your own entry.
+  - When: Player on Omen is executing a site or taking an area of the map
+  - Why: Omen is a slightly slower and more methodical entry than Jett and gives better protection for teammates; Jett smokes mostly protect only herself.
+  - VOD check: Check whether Omen smokes are placed to cover teammates and the planned path or only the player's own movement.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=J-pvVjs80MY&t=284s)
+- **C2744** [Agent usage] About 80 percent of the time place or use Omen utility from behind a wall or hidden spot, not out in an open space.
+  - When: Omen player placing smokes and teleports
+  - Why: Using it in the open exposes you to enemy fire while you use it.
+  - VOD check: Check whether the Omen smokes or teleports while standing in the open.
+  - Exception: Coach says not always, only about 80 percent of the time.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=123s)
+- **C2759** [Agent usage] Use it as a fast rotation tool to plant at the opposite site; or for a sandwich, smoke first, cover allies into stairs and boathouse, and teleport only after your allies are in speedway.
+  - When: Omen ultimate on attack for rotation or a sandwich
+  - Why: If you teleport before allies are in position the enemies kill the shadow with no pressure, or wait where you land and take your head.
+  - VOD check: Check whether the ult teleport happens before allies arrive.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=564s)
+- **C2857** [Agent usage] Use it in a safe spot, such as inside smokes, or where there is about a 50 50 chance enemies are, not into an uncleared area where all four enemies could be.
+  - When: Omen using Shrouded Step aggressively
+  - Why: A teleport into an uncleared area gets you killed.
+  - VOD check: Check teleport spot safety.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=941s)
+  - ⚠ Coaches disagree: do not teleport into any smoke versus use safe spots such as inside smokes
+- **C2899** [Agent usage] Jett is good for grinding ranked solo queue, but readjust playstyle and positioning when Bucky and Stinger are nerfed or Sentinels and Viper are buffed. Reyna lets you focus on leading the team without thinking much about abilities or positioning.
+  - When: Choosing an agent to climb in solo queue
+  - Why: Agent power changes with balance patches, so playstyle must adapt. Reyna's simple kit frees attention for leading.
+  - VOD check: Check whether the player's Jett positioning still fits the current patch.
+  - Exception: Patch/meta dependent (2021-04-24).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=D0_AsJaJp78&t=1228s)
+- **C2902** [Agent usage] Avoid the highly immobile agents (Viper, Astra, Brimstone, Cipher, Killjoy, Sage) until about Immortal or Radiant level; pick a more mobile agent to learn on.
+  - When: Choosing a main agent in solo queue while below Immortal
+  - Why: The coach says these agents do not train reflexes, mechanics or map awareness, and the player depends heavily on allies since there is little they can do alone on attack.
+  - VOD check: Check which agent the player picks and whether they spend attack rounds waiting behind teammates instead of taking fights.
+  - Exception: Patch/meta dependent (video date). Coach states this is for solo queue climbing, not team play.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=120s)
+- **C2904** [Agent usage] Choose only two agents total, and make the second one come from the same playstyle group as the first (for example Jett and Omen, not Cipher and Jett). Learn them deeply instead of rotating many agents.
+  - When: Picking main and secondary agents to improve
+  - Why: Mastering two agents builds understanding of how to play against any comp and how to build strategies from their abilities; more than two is pointless.
+  - VOD check: Check whether the player swaps among many unrelated agents across matches.
+  - Exception: Coach is speaking for players aiming for Radiant or a team.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=280s)
+- **C2905** [Agent usage] Play highly mobile agents (Jett, Omen, Raze) because they push you to take the first fights, stay in the action, and not sit behind teammates.
+  - When: Choosing an agent to improve fastest in solo queue
+  - Why: Mobility forces aggression and builds reflexes, mechanics, map awareness and game sense faster than any other group, per the coach.
+  - VOD check: Check whether the player is the one entering sites first or waiting for allies to go in.
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=359s)
+- **C2994** [Agent usage] Use both Omen smokes to engage the site yourself, instead of saving them for clever uses
+  - When: Playing Omen in solo queue on attack and thinking about saving smokes for a trick or lineup
+  - Why: Solo queue teammates often do not want to engage the site, so the Omen has to take the initiative with his own utility
+  - VOD check: Check whether the Omen holds smokes while teammates fail to enter, versus using them to take space
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rZhm-3uJTYU&t=434s)
+  - ⚠ Coaches disagree: save smokes for one-way setups or deficits versus use both smokes to engage
+- **C3084** [Agent usage] Avoid Cipher, Viper, Sage and Killjoy in solo queue if you want to climb quickly
+  - When: Choosing agents for solo queue
+  - Why: Coach claims these are the worst solo queue picks and not even top players reach Radiant with Cypher solo
+  - VOD check: Look at agent pick versus impact on the round
+  - Exception: Cypher can work for duo or premade play according to the coach.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1516s)
+  - ⚠ Coaches disagree: C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+- **C3221** [Agent usage] Pick Omen on Split because the map has many teleport spots and the smokes help enter sites; the coach rates him top tier
+  - When: Playing Omen on Split
+  - Why: The positions and small areas on Split reward smokes and teleports
+  - VOD check: Look for Omen smokes and teleport use on Split
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=42s)
+- **C3222** [Agent usage] Pick Omen on Ascent; you need smokes to enter every bomb site and to take mid, and you can peek mid from the boxes and other odd angles
+  - When: Playing Omen on Ascent
+  - Why: Omen's smokes are needed for each site entry on this map
+  - VOD check: Look for smoke use on site entries on Ascent
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=60s)
+- **C3223** [Agent usage] Omen is less useful on Haven because there are too many spots to smoke and other agents are better
+  - When: Playing Omen on Haven
+  - Why: Haven has three sites and many corners that one smoker cannot cover
+  - VOD check: Look at whether Omen smokes cover enough on Haven
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=120s)
+- **C3234** [Agent usage] The coach's best composition is Omen, Jett, Raze, Sova and Breach
+  - When: Building a team composition for solo queue
+  - Why: It gives three flashes, recon, smokes, a blind and firepower
+  - VOD check: Compare the team composition with this
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=1065s)
+- **C3300** [Agent usage] Prefer Killjoy, Raze, Jett, Brimstone or Omen in solo queue, and use Killjoy on defense where you control rotations and help both sites
+  - When: When picking agents for solo queue
+  - Why: On defense you control your own outcome, while attack in solo queue is random with four strangers; Killjoy gives control in your own hands
+  - VOD check: Check whether the player chooses agents that let them win defense rounds on their own
+  - Exception: Patch/meta dependent (Patch 1.04 era, mid 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=OJQflviB_Cg&t=720s)
+  - ⚠ Coaches disagree: C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+- **C3332** [Agent usage] Main one duelist or control or sentinel agent and have a backup; he recommends Raze or Jett as first picks and Brimstone or Omen as the backup if your pick is taken
+  - When: When choosing agents for ranked solo queue
+  - Why: These agents are forgiving, let you carry alone without relying on teammates, and each agent has a different playstyle, positioning and weapon usage; for example Jett can play more aggressively with close-range weapons because her dash closes the gap, while Cypher plays more passively on defense
+  - VOD check: Check whether the player's weapon choice and aggression match the agent's kit
+  - Exception: Patch/meta dependent (Act 1, 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KSNDoKUxJZA&t=254s)
+- **C3350** [Agent usage] Place the stim beacon where enemies will come around a corner and spray them with its fire-rate buff, use his incendiary to clear corners and hold sites, and save his ultimate for post-plant
+  - When: When playing Brimstone
+  - Why: The beacon buffs the whole team's fire rate, his molotov clears angles and his ultimate is among the best post-plant tools
+  - VOD check: Check whether the Brimstone places the stim beacon at an actual fight position and uses the ultimate after the plant
+  - Exception: Patch/meta dependent (Patch 1.04, 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Gwk4iWt2Lz8&t=90s)
+- **C3352** [Agent usage] Use the paranoia blind and shrouded step for fakes and reaching high ground to hold an angle with the Operator, place smokes precisely where you want (including one-way smokes), and use the ultimate to scout a site or lobby area
+  - When: When playing Omen
+  - Why: Omen's smokes are larger and more precise than Brimstone's, and the blind is one of the strongest in the game
+  - VOD check: Check whether the Omen uses teleports for unexpected positions and the ultimate to scout the likely site
+  - Exception: Patch/meta dependent (Patch 1.04, 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Gwk4iWt2Lz8&t=287s)
+- **C3359** [Agent usage] Use the Viper pit ultimate on one site to bait enemies there, then rotate and push the other site fast while enemies are blinded on their minimap.
+  - When: Playing Viper and wanting to trick the enemy about which site you are on
+  - Why: Enemies inside the pit lose minimap information and teammates cannot see where Viper is, so the fake is believable and the rotation is hidden.
+  - VOD check: Check whether Viper uses her ultimate as a fake or fast-rotate tool and calls her position to teammates.
+  - Exception: Patch/meta dependent (2020-07-24, patch 1.04 Viper buffs).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=K0b-ZMuewoE&t=10s)
+- **C3379** [Agent usage] Prefer mobile aggressive agents such as Jett, Reyna, Raze or Brimstone, because mobility lets you take initiative and carry on your own.
+  - When: Choosing an agent in solo queue where the team does not coordinate
+  - Why: Stationary agents like Cypher, Sage, Sova and Viper have little mobility and rely on teammates working together.
+  - VOD check: Check whether the agent chosen suits the team setting (solo queue versus coordinated) and whether the player uses its mobility.
+  - Exception: Opinion of the coach in 2020 about the meta of the time.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cJa2ttFF-0k&t=92s)
+- **C3380** [Agent usage] Prefer Cypher, Sage, Brimstone, Omen, Breach, Sova or Viper over Jett, Raze or Reyna, since duelists add little to team compositions beyond personal firepower.
+  - When: Choosing an agent in a coordinated team environment
+  - Why: Utility agents help the team more in organized play; the coach says Reyna in particular gives little in team play.
+  - VOD check: Check whether the team composition has enough utility and control in a coordinated game.
+  - Exception: Raze gives some extra firepower; coach's opinion in 2020 meta.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cJa2ttFF-0k&t=131s)
+- **C3419** [Agent usage] Judge an agent separately for solo queue and team play: for example Breach, Brimstone and Sage are strong in both, Cypher is strong only with a team that knows how to attack, and Jett or Reyna are weaker in team compositions.
+  - When: Choosing an agent depending on solo queue versus a coordinated five-stack
+  - Why: An agent's value depends on whether teammates coordinate to use it.
+  - VOD check: Check whether the agent fits whether the team is coordinated or solo queue.
+  - Exception: Patch/meta dependent (2020-06-03, patch 1.0 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=n7P6n0pUz6k&t=3s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **C3422** [Agent usage] Use the phase view to place smokes through walls but do this only when you have good awareness of enemy positions.
+  - When: Placing Omen smokes through the phase view
+  - Why: While in the phased placement view you are more exposed and likely to get killed.
+  - VOD check: Check whether Omen places smokes in the open while enemies could see him.
+  - Exception: Patch/meta dependent (2020-06-03, patch 1.0 Omen rework).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=n7P6n0pUz6k&t=275s)
+- **C3440** [Agent usage] Fill the gap: pick Sage if nobody has healing and walls, pick Brimstone if the team has no smokes to take a site, even when you prefer to main an entry agent
+  - When: Solo queue pick phase when the team lacks a support agent or lacks enough smokes to enter a site
+  - Why: Coach says Sage is close to mandatory in a team (heal, wall, slows, revive) and smokes let the team deny angles when entering a site
+  - VOD check: Check whether the team lacked a healer or smokes and whether the player filled that role or insta-locked a duelist anyway
+  - Exception: Coach also says to be a little selfish in solo queue and play the agent you know best when the composition is already covered (closed beta 2020 view)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3s)
+- **C3441** [Agent usage] Smoke the entrances or angles that cover the site, then enter and clear only the few remaining corners
+  - When: Brimstone attacking a site in lower ranks
+  - Why: Lower-rank enemies are often scared to push into smoked angles, so the site entry is easier and cleaner
+  - VOD check: Look for Brimstone smokes landing on the key entrances before the team enters and whether the team then enters together
+  - Exception: Closed beta era view from the coach; he says it works especially in lower ranks
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=125s)
+- **C3447** [Agent usage] Use the ultimate to deny the plant or to stop a defuse on the spot
+  - When: Brimstone ultimate used while the enemies plant or defuse
+  - Why: Coach uses it as a tool to deny the bomb objective rather than as a free kill ability
+  - VOD check: Check whether the ultimate lands on the plant or defuse spot during those moments
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=565s)
+- **C3545** [Agent usage] Pick agents with strong self-reliant abilities (Phoenix, Raze, Brimstone, Sage in the coach's list) for solo queue and agents that depend on coordination (Cypher, Sova, Viper, Breach) for a five stack or tournament play
+  - When: Choosing agents for solo queue versus a coordinated five stack
+  - Why: Team compositions and team play outweigh individual skill in coordinated play, while solo queue needs agents that carry without teammate follow-up
+  - VOD check: Check the agent picked vs the team's coordination level
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=82s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **C3546** [Agent usage] Use smokes to take or deny areas, the stim beacon for attack speed in fights and the ultimate to deny an area of the site
+  - When: Brimstone on attack or defense
+  - Why: Three smokes can take or deny large parts of a site, and the stim wins fights
+  - VOD check: Check smoke use and beacon timing
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=281s)
+- **C3551** [Agent usage] Use the smokes and the wall to retake or take sites, and plant with the ultimate; remember enemy reveal abilities (Cypher, Sova) expose you
+  - When: Playing Viper in a team
+  - Why: Viper has strong site control but is not invisible against reveal agents
+  - VOD check: Check whether the Viper plays around enemy reveal utility
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=724s)
+- **C3611** [Agent usage] Use Paranoia and jump at the same time to jump slightly higher and farther, onto boxes and ledges you cannot normally reach.
+  - When: Omen wanting to reach a higher ledge or box
+  - Why: It gives a small jump boost that the coach says is useful with his jumping technique.
+  - VOD check: Check whether the player uses jump boost with abilities on maps with ledge access.
+  - Exception: Patch/meta dependent (2020 closed beta).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=1275s)
+- **C3711** [Agent usage] Start channeling Shrouded Step to a point on the bomb site just before you enter the teleporter; the door sound signals you went through but you appear at the marked site spot and surprise them.
+  - When: Omen in a 1v2 with both enemies on A site on Bind and a teleporter nearby
+  - Why: Enemies react to the teleporter sound and look away from where you appear.
+  - VOD check: Look for baits using audio from the teleporter before a teleport.
+  - Look for on screen: Look for the Shrouded Step cast bar and green destination marker before the player enters the teleporter, then check whether the Omen appears on site and kills or surprises the enemies.
+  - Exception: Patch/meta dependent (closed beta video, Bind teleporter and Omen changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=486s)
+- **D0358** [Agent usage] Coordinate with your team: an entry needs specific utility like a smoke or a dog; if you will not coordinate, lurk or play another agent such as Clove.
+  - When: Playing entry duelist without coordination
+  - Why: Following people around without coordination leaves everyone on different pages and dry fights.
+  - VOD check: Check whether the duelist coordinates the utility needed for his entry.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=2183s)
+- **D0368** [Agent usage] Play third in: let the duelist and the Reyna go first, play late for kills and play anti flood instead of scaling to make space for the site player; do not force your way through a cage.
+  - When: Playing Clove as the third player in on attack
+  - Why: Being late and locked in on each fight means you rarely get caught and are ready for your duels.
+  - VOD check: Check whether the player goes in third and waits instead of forcing his way through.
+  - Exception: The highest impact rounds came when he fearlessly walked up mid to take space.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=232s)
+- **D0376** [Agent usage] Play the ult far away to maximize its timer, jiggle and pre-fire and crouch top, slowly inch out to gain space, and fully commit on the last strafe when you run out of space.
+  - When: Using Clove ult in a fight
+  - Why: Even without the kill the ult timer is used; the slow inching gains space and the final commit kills.
+  - VOD check: Check whether the player inches out with pre-fires and commits only when space runs out.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=1615s)
+- **D0383** [Agent usage] You can take a faster timing because you can make space with your ult even if you die.
+  - When: Clove attacking with the ult available
+  - Why: Dying after using the ult still makes space for the team.
+  - VOD check: Check whether the player takes faster timing with ult up.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=2269s)
+- **D0695** [Agent usage] Fast rotate: mollying early to show pressure then knifing out and running toward spawn, rotating immediately on first contact, as Nats does
+  - When: Playing Sentinel or Viper on defense
+  - Why: Fast rotating on Sentinel and Viper lets you catch fights on the real site
+  - VOD check: Check whether the sentinel player rotates early and has a second molly to rotate back
+  - Look for on screen: Look for the nAts sentinel playing the fast rotate in this Masters Tokyo 2023 Liquid round: molly thrown early, knife out, running back toward spawn, then a second molly to rotate back
+  - Exception: If the enemy waits out the molly and hits the other site, the turret shows it and you can use the second molly to rotate back
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=0s)
+- **D0697** [Agent usage] Spam a bit when the orb comes up, then rotate to A when contact is made; get into a ratty position on top of nest next to your smoke
+  - When: Viper on Icebox playing fast rotate
+  - Why: Knowing your smoke timing allows an unusual position and four kills
+  - VOD check: Check whether the Viper uses smoke timing to get an off angle
+  - Look for on screen: Check the Viper has the knife out and is moving through A Site around 1:24 after the first contact; then see whether she sets up on top of nest beside her smoke
+  - Exception: It is a fast rotate position and usually an anchor does this
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=120s)
+- **D0750** [Agent usage] Strafe into the door as it opens to get a speed boost, which lets you spot front B while air strafing around the box
+  - When: Neon rotating from C mound after a one way
+  - Why: The door speed boost lets you spot and slide out for an instant kill
+  - VOD check: Check whether the player exits the door with extra speed
+  - Look for on screen: Check whether Neon enters the doorway area with her sprint speed boost active to clear past the box quickly instead of walking through.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F45TP9dwn6M&t=279s)
+- **D0933** [Agent usage] Pick a simple agent until you are above Gold, such as Raze, Gekko or Jett, and Brimstone or Killjoy as decent but passive choices, and do not play overly passive on them
+  - When: Playing in Iron to Gold
+  - Why: A simple agent lets you focus on shooting mechanics
+  - VOD check: Check the agent choice for complexity
+  - Exception: Passive agents such as Killjoy and Brimstone require not playing overly passive.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pV0w5ldGHvU&t=170s)
+- **D1012** [Agent usage] Use creativity, not just lineups: follow one-way smokes as Omen and TP in unexpected situations, Astra pull back stars to isolate angles like a Jett smoke, and Viper orb drops that give a peek timing
+  - When: Using controller utility creatively
+  - Why: You do not have a flash or grenade, so you must be creative to get the advantage in duels, and cheese kills
+  - VOD check: Look for creative plays such as one-way follow, star pullbacks and orb drop peeks
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=360s)
+- **D1036** [Agent usage] Revisit the Jett basics first: popping dash, smoking, entry pathing and timing the util and dash with teammates, and only then move to advanced things like one-way smokes in post-plant
+  - When: Learning Jett fundamentals before advanced plays
+  - Why: Jett is relatively simple to learn but difficult to master, and the player had not yet got the basics
+  - VOD check: Check basic Jett skills in the VOD
+  - Exception: The band-aid fix is to play Raze instead, but Dopai advises against it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kAPXKMw_jq0&t=775s)
+- **D1038** [Agent usage] Use one of three lineups from the same corner: (1) aim at the middle of the leaf and jump throw, (2) aim at the tip of the leaf and jump throw, (3) no jump, aim up from the leaf to about the middle of the object above and throw, biasing right not left, and it is lenient
+  - When: Throwing a Viper Molly from one corner at a fixed spot
+  - Why: The landings differ: one lands back in the area behind, another on top of the wall to deny the line of sight toward tunnel and hit the player there, and which to use depends on the situation
+  - VOD check: Look for the Viper Molly throw from this corner and where it lands
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=WFTYlL0pdLQ&t=150s)
+- **D1080** [Agent usage] Prefer Astra or Viper as the controller in solo queue over Omen and Brimstone.
+  - When: Solo queue player choosing a controller agent
+  - Why: Omen and Brimstone have to be close to the action to use their smokes, and their utility has delays, especially on defense; this is the coach's experience climbing on controller.
+  - VOD check: Check which controller the player picks and whether Omen or Brimstone smokes are placed late or from awkward positions compared with Astra stars or Viper wall and screen.
+  - Exception: Stated as the coach's own theory and experience, not a universal rule.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=u5FqZwCHf2Y&t=2s)
+  - ⚠ Coaches disagree: C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+  - ⚠ Coaches disagree: Prefer Astra in solo queue versus avoid Astra in solo queue until high elo
+- **D1194** [Agent usage] Hold the ultimate for the retake: with wall on mid and orb on B, to retake and defuse you need the ultimate on the bomb.
+  - When: Viper has wall on mid and orb on B and has not used the ultimate
+  - Why: Without the ult, retaking A and defusing becomes impossible to cover.
+  - VOD check: Check whether Viper saves the ult for a retake.
+  - Exception: This is the coach's guess at the pro's reasoning.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=249s)
+- **D1196** [Agent usage] Stay toward the brick area so that you can put the wall back up later in the round.
+  - When: Viper on attack not wanting to be too aggressive on the execute
+  - Why: Staying close to the wall lineup position lets you redeploy the wall.
+  - VOD check: Check Viper position and wall uptime.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=455s)
+- **D1222** [Agent usage] Dash through the orb for the most aggressive play; the coach says do this far more often.
+  - When: Jett facing an enemy Viper orb and a kill is available
+  - Why: It was the most aggressive play of the game and worked.
+  - VOD check: Look for passivity around orbs where dash was available.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qBwy3Mjm51A&t=684s)
+- **D1284** [Agent usage] Default the mid door star and the A main star every round, plus the A art smoke position if needed. Keep one star in reserve to pull back or refresh a smoke.
+  - When: Astra on Pearl defense places stars at the start of a round.
+  - Why: Having stars at the key entrances lets him suck or smoke depending on where the enemies come from.
+  - VOD check: Check which stars are placed and whether one is kept in reserve.
+  - Look for on screen: At round start on Pearl defense look for the Astra opening the star placement menu and placing stars at mid door and A main, with the star count in the ability bar dropping by two and one star kept unplaced
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=9AUCZxJajXM&t=126s)
+- **D1285** [Agent usage] Use controller utility (stars, smokes, suck) to get info and take space, since the controller otherwise has no way to get info on his own. Keep control permanently, like this Astra.
+  - When: Controller or support player has no ability to get info or win fights.
+  - Why: Without info abilities, you have to build info with utility.
+  - VOD check: Check whether the controller uses utility to get info.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=9AUCZxJajXM&t=172s)
+- **D1286** [Agent usage] Use the second star to refresh the smoke instead of running at the enemy with a judge; stay disciplined and play for the win.
+  - When: Controller has a gun and an enemy is next to the smoke he wants to refresh.
+  - Why: Running out risks the kill; refreshing the smoke keeps the advantage.
+  - VOD check: Check whether the controller stays near his smokes and uses the refresh instead of an aggressive run.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=9AUCZxJajXM&t=251s)
+- **D1288** [Agent usage] Jiggle the enemy to spot him, smoke, place a second smoke if they commit, and suck them in if they commit.
+  - When: Controller defends a site and an attacker pushes in.
+  - Why: Stacking smoke and suck against a commit is the easiest way to win the fight.
+  - VOD check: Check whether the controller layers smoke and suck.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=9AUCZxJajXM&t=344s)
+- **D1289** [Agent usage] Astra is better than Omen on Pearl because of global smokes; the map is large, and if you play Omen on A you cannot smoke B quickly.
+  - When: Choosing between Astra and Omen on Pearl.
+  - Why: Astra can place smokes from far away across the map.
+  - VOD check: Check whether the controller can smoke the opposite site in time.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=9AUCZxJajXM&t=432s)
+- **D1290** [Agent usage] Smoke the flower side and suck the dugout instead of smoking it. When splitting A, smoke the flower and then suck the dugout; he never smokes dugout.
+  - When: Astra attacking on Pearl.
+  - Why: The suck on dugout stops defenders who would otherwise hold it.
+  - VOD check: Check how the Astra uses smoke and suck on dugout.
+  - Look for on screen: Look for grey smoke covering the flower side and a dugout area being sucked (smoke pulled away) rather than smoked; check the dugout is not covered by a static smoke when the A split starts
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=9AUCZxJajXM&t=515s)
+- **D1291** [Agent usage] Jiggle the entry at round start, smoke and keep the suck ready, float the other two stars, then push into A to keep control if the enemy is not on A; if playing passive, smoke in, fall back and suck.
+  - When: Astra defends Pearl at round start and wants to play for info.
+  - Why: Playing for info on defense lets him react to where the attackers go.
+  - VOD check: Check whether the Astra gets info from the entry and decides afterward.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=9AUCZxJajXM&t=548s)
+- **D1345** [Agent usage] Consider playing another role, because controller is a role where mechanical skill shows less; the coach says that with any other role this player would be higher.
+  - When: Diamond 3 player has good mechanics but plays Omen or another controller.
+  - Why: The controller role limits fragging; the coach's opinion is that it is the worst role to climb with.
+  - VOD check: Check whether the player's mechanical level suits a more fragging role.
+  - Exception: The coach says it is the player's choice and that he can still learn to play controller better.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=Dg_NJhZkFgQ&t=403s)
+- **D1346** [Agent usage] Play at the pace of a controller: lurk instead of entering, especially when you have no movement ability, and do not overheat.
+  - When: Omen controller enters with the team like a duelist and gets stuck.
+  - Why: The player is entering instead of controlling.
+  - VOD check: Check whether the controller enters or lurks and the pacing.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=Dg_NJhZkFgQ&t=485s)
+- **D1389** [Agent usage] Take control by in-game leading: tell teammates the plan, map control, utility coordination, site hits and areas to control on defense. Duelists and initiators gain impact by being where the action is.
+  - When: Controller or Sentinel player wants more impact in the game.
+  - Why: Controllers and Sentinels have a harder time being active, so calling the game is how they have impact.
+  - VOD check: Check whether the player makes calls and plans with the team.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CnKVedWBhmg&t=322s)
+- **D1458** [Agent usage] Either play more aggressive spots on offense so you are in the fights where the action is, or play initiator or controller and use your own utility to take the map control, then ask a teammate to come with you. Asking teammates to come with you is easier than asking them to throw utility for you.
+  - When: Player has good calls and map awareness but plays duelist with little utility and is not in the action
+  - Why: A duelist has little utility to take the map, so the player relies on teammates' utility while hanging back in the front of B instead of fighting.
+  - VOD check: Check the player's distance from the action when the round starts and how often he calls defaults while not in the fight.
+  - Exception: He can also stay on duelist if he commits to running it down more.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ZNdk6zOocTI&t=211s)
+- **D1480** [Agent usage] Use post plant mollies to win rounds, since in solo queue you can choose to climb with them.
+  - When: Playing Brimstone or Viper in solo queue
+  - Why: Post plant mollies give consistent value.
+  - VOD check: Check whether the player uses Molly to deny defuse.
+  - Exception: Patch/meta dependent (video date unknown).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LQ9BBahlJf0&t=75s)
+- **D1483** [Agent usage] Use Astra's utility to fight off of: pull people off the bomb so you can lurk, throw the star down and swing, or set up stars as an anchor on defense and pop them like a sentinel then swing.
+  - When: Playing Astra in solo queue
+  - Why: Astra's stars give solo queue players utility to fight with.
+  - VOD check: Check if the Astra pops stars to fight or just stands.
+  - Exception: Patch/meta dependent (video date unknown).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LQ9BBahlJf0&t=320s)
+- **D1984** [Agent usage] Focus more on getting utility from your Brimstone and play with your Raze more; offense on Reyna is tough but defense is strong.
+  - When: Reyna offense is struggling
+  - Why: Reyna without teammate utility struggles on offense.
+  - VOD check: Check how often Reyna uses teammate utility to enter.
+  - said by dopai (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=Z0sMZ6KTAJc&t=506s)
+- **W1087** [Agent usage] Give your teammate a call and ask when to wall; do not wall off the teammate's Operator angle, and wall after they take a shot if they prefer.
+  - When: Playing Viper while a teammate such as Chamber is holding an angle
+  - Why: Walling your own Operator or letting enemies cross through a gap loses fights; Woohoojin says he works with the teammate first before blaming them.
+  - VOD check: Viper wall that blocks a teammate's sightline or that goes up with no call during a rush.
+  - Exception: If the teammate does not respond after you have communicated, it is fine to blame them.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=557s)
+- **W1098** [Agent usage] Lurk with your Viper and use global utility, controlling the late B area, so the enemy cannot open the door and take Mound for free.
+  - When: Playing Viper attack in a double controller comp
+  - Why: With double controller, Viper has the tools for lurking and it is very strong, and watching your teammates die with no pressure applied is the result of not lurking.
+  - VOD check: Viper that never lurked in an attack half (zero of twelve rounds in this VOD).
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=1376s)
+- **W1147** [Agent usage] Usually push through the Viper hole rather than avoiding it, using the buddy system.
+  - When: Pushing into an enemy Viper wall (hole) on attack
+  - Why: A Viper wall asks attackers to either push into a wall or into four people; both are bad but pushing the Viper hole is generally the better of the two.
+  - VOD check: Attackers hesitating at the wall and wasting time instead of pushing together.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Y_7LG5uCK3Y&t=1424s)
+- **W1166** [Agent usage] Learn how other agents play, for example the Viper wall on Breeze, because it is designed for a purpose such as threatening a jump-up fight.
+  - When: Playing duelist or another role and not knowing how other agents' abilities are used
+  - Why: Even a duelist will meet Viper players who know how to throw the wall at higher ranks, so you need to know what the wall is built to do.
+  - VOD check: Player confused by or unprepared for a standard Viper wall.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=382s)
+- **W1249** [Agent usage] Do not throw it too early; throw it as the attackers come in, aiming to split them up and frag out; mostly avoid using the molly just to stall
+  - When: You play Viper (or another molly agent) and are about to throw a molly while the enemy is coming at you
+  - Why: A well-timed molly separates the enemies and forces them out; too many people use it to stall at the wrong time and it is rare that stalling is right
+  - VOD check: Molly is thrown before the enemy commits or while the enemy is still outside the area
+  - Exception: Sometimes you do want to stall with a molly, but it is rare.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=1007s)
+- **W1271** [Agent usage] Smoke the site, TP into the smoke after others take the first fights, and be the entry frag yourself like in the pistol round; it inspires confidence in silver teammates
+  - When: You play Omen and your teammates are timid on entry
+  - Why: Most silver players treat Valorant like a horror game and panic when they see an enemy; Omen taking the entry frag helps them
+  - VOD check: Omen holds back while teammates are scared and no one enters
+  - Exception: He says to hold one smoke for the hit and smoke somewhere on site and TP into it, not to go first.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=2594s)
+- **W1290** [Agent usage] Do not walk onto an unknown star; assume it is theirs
+  - When: You see an Astra star on the map and do not know whose it is
+  - Why: The student walked onto the enemy star and died, and there were two Astras in the game
+  - VOD check: Player walks onto an Astra star without looking at whose it is
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=4724s)
+- **W1330** [Agent usage] Pick an agent that does not require that kind of mental overhead, such as Killjoy, because it is faster to play
+  - When: You pick an agent for the Omen-meta maps and the player struggles with abilities that require leaving the game view (Omen smokes, Astra astral form)
+  - Why: It is a common problem and easier to avoid than to fix
+  - VOD check: Player is slow to place smokes or astral form and dies while using them
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=7470s)
+- **W1346** [Agent usage] Crouch at the front corner and use your ult to get plenty of room back, not as far forward as possible, and play out in the open rather than in the corner; do not tuck directly in a corner
+  - When: You are playing Viper and need space to plant while the enemy is nearby
+  - Why: The ult gives a decent amount of space to plant the bomb and still space to work with at the back
+  - VOD check: Viper stands in the corner where a clear or a wallbang hits her instead of in an open position with her ult
+  - Exception: It makes the plant a bit more stressful if you send it close.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=9928s)
+- **W1350** [Agent usage] Pick Viper and pair her with a second smoke agent such as Clove for double smokes on maps where that comp is strong
+  - When: Picking agents in a ranked or comp game when a teammate can lock a Sentinel and you want a team composition that is hard to read
+  - Why: Enemy teams in solo queue rarely know how to play against double smokes and are starved of information
+  - VOD check: Check the agent select and whether the team runs two smoke agents that cut off sightlines at the start of rounds
+  - Exception: Even without initiators the comp works best on maps where double smokes are good, so he does not use it on every map.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=yubl796pMLQ&t=41s)
+- **W1376** [Agent usage] Throw the wall and the orb, then fight instead of playing passively, and rotate and flank fast
+  - When: Playing Viper on defense on Breeze
+  - Why: Viper players are often too scared to take the fight after using utility; fast and aggressive play is what he praises
+  - VOD check: Check whether Viper uses wall and orb and then takes fights or stands back
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=234s)
+- **W1378** [Agent usage] Pick Omen and use his flash and one-way smokes to cover the whole lane at A main, and stall with him
+  - When: Picking Omen on Breeze after the agent changes
+  - Why: After the changes Omen can flash the full lane and one-way the full lane, which was awkward before the changes
+  - VOD check: Check whether Omen smokes and flashes are used to cover the A main lane and slow the enemy
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=691s)
+- **W1381** [Agent usage] Throw the orb as you lurk instead of using only a pistol, and consider the Ghost instead of the Sheriff for the lurk
+  - When: Lurking mid as Viper
+  - Why: The orb makes the lurk easier by giving cover; the orb is hard and needs practice
+  - VOD check: Check whether a lurking Viper uses the orb before the lurk fight
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=1041s)
+- **W1383** [Agent usage] Aim for quick body shots instead of careful head aim
+  - When: When your Viper ultimate has made the enemy defusers or holders drop to one health
+  - Why: Everything inside the ultimate is at 1 HP so a body shot kills them and controlled aiming wastes time
+  - VOD check: Check whether the player takes slow headshots while enemies are on one HP in the ultimate
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=1580s)
+- **W1439** [Agent usage] Place the turret so the Killjoy can hug the left side and walk up behind its protection; the turret acts as insurance against a flash
+  - When: On Lotus attack when your team has two lurkers such as Killjoy and Omen and Killjoy walks up mid
+  - Why: If the turret sees them first the Killjoy gets a safe approach, and if they break it she has time for alarm bot and Molly; walking up with no info is uncomfortable since a flash can come at any time
+  - VOD check: Check whether the Killjoy uses the turret as cover when walking up or walks up without info
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=1058s)
+- **W1453** [Agent usage] Use teleport plays only when they are worth it and do not make them a habit; some of the teleports were good and some bad
+  - When: When you play Omen and you use the teleport a lot
+  - Why: He says the player is addicted to teleport plays, and often the teleport was the wrong choice
+  - VOD check: Check how often the teleport is used and whether the result of it was good
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=NY4WBM1Ujwc&t=1055s)
+  - ⚠ Coaches disagree: use teleport only when worth it versus teleport much more often
+- **W1461** [Agent usage] Have the Omen flash out instead of the gun and ready to flash for teammates, in case they rush A main
+  - When: When your Omen has smoked and teammates push or the enemy might rush main
+  - Why: If the enemy rushes fast, an Omen without a ready flash cannot support the fight
+  - VOD check: Check what the Omen holds after throwing the smoke
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=796s)
+- **W1608** [Agent usage] Use the ultimate so that enemy players falling back hear you in one direction, making them think you are in the box when you are somewhere else.
+  - When: Omen on defense using a smoke on a box and the ultimate to confuse where he is
+  - Why: The sound makes the enemy aim at the wrong spot.
+  - VOD check: Omen uses ultimate and smoke together so the enemy swings the wrong place.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mbBKSagB254&t=974s)
+- **W1613** [Agent usage] Understand when you simply need to put a smoke somewhere to solve a problem, rather than following a fixed Playbook.
+  - When: Playing Omen and thinking about Playbook smokes
+  - Why: Nothing sticks to a Playbook; the best Omens throw a smoke where it solves the problem of the round.
+  - VOD check: Omen throwing smokes at the same spots regardless of the situation.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mbBKSagB254&t=2170s)
+- **W1619** [Agent usage] If the enemy commits to stopping your mid orb play, throw the orb up and go with your team, because that enemy has no impact on the rest of the round.
+  - When: Playing Viper and enemies are guarding against your mid orb play
+  - Why: A defender who is spending effort on stopping the orb play is not in the game elsewhere.
+  - VOD check: Viper throws the orb up and then joins the team while an enemy is held by it.
+  - said by woohoojin (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=6qxDapvpZMc&t=449s)
+- **W1859** [Agent usage] Play Viper on the weak side (the site with fewer defenders and harder for attackers to hit) and do not defend the strong side; use her stall utility to lock down chokes and help the other side with your wall or orb, as controllers play weak side and help strong side remotely
+  - When: You are playing Viper on defense
+  - Why: Viper has lots of stall utility and can control space alone, so it is wasted when she is positioned strong side with the rest of the team
+  - VOD check: Check which site Viper defends versus where the team has the most defenders
+  - Exception: On Haven the weak side is generally the C site, since it is hard to push out of the C long choke and one smoke can control it; on Breeze the weak side is generally B. Some maps like Fracture vary round to round.
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=DD9DUBq5wu8&t=641s)
+- **W1860** [Agent usage] Default your wall: throw the same wall every round before the round begins so it does not indicate where you will play, and use it to control space for the team
+  - When: You are playing Viper and especially when your team has a double controller
+  - Why: The default wall makes it hard for the enemy to read where you are, lets you start the round anywhere, and frees you to lurk or listen for timings
+  - VOD check: Check whether the Viper wall changes each round or is thrown late in a way that reveals the position
+  - Exception: On some maps such as Icebox default walls can be good even as a solo Viper.
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=DD9DUBq5wu8&t=1915s)
+  - ⚠ Coaches disagree: B0297 says do not wall early; D1917 and W1860 say throw the wall early or pre-round
+- **W1861** [Agent usage] Rat and lurk: play sneaky on offense, use utility that can be placed pre-round and put up for the team at any time from anywhere on the map, and anchor and lurk as a strong sentinel type
+  - When: You are playing Viper on offense
+  - Why: A Viper one trick should be one of the sneakiest players; playing like Brimstone with green utility is wasted
+  - VOD check: Check whether the Viper plays with the team on offense or lurks in a flank position
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=DD9DUBq5wu8&t=2344s)
+- **W1916** [Agent usage] Make sure the Q has direct line of sight to the enemy when it lands, and do not expect it to work through or around cover; do not rely on lineups since it explodes in midair after a couple of seconds.
+  - When: Clove throwing the Q (Pick-me-up grenade-like decay ability) at enemies
+  - Why: Decay is only applied on direct line-of-sight contact with the player, and the grenade auto-explodes after a short flight, so lineups are very limited.
+  - VOD check: Look for Clove Q grenades landing near but not in line of sight of enemies (behind a wall or orb edge) and applying no decay.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-tZZLdfLOeY&t=40s)
+- **W1917** [Agent usage] Keep using the recharged Clove smokes after death, placing them within the small radius around your own corpse, and do not bother switching ally spectate hoping to move the smoke range.
+  - When: Clove dies while the team still needs smoke cover (attack execute or defense hold)
+  - Why: Clove smokes still recharge and can be used after death, but only within a limited range of the body; spectating an ally does not move that range.
+  - VOD check: Check whether a dead Clove player still places smokes near their body at useful moments instead of sitting idle after dying.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-tZZLdfLOeY&t=77s)
+- **W1918** [Agent usage] Use the on-kill self heal for overheal and speed, and take another fight right away, because the overheal decays fast; it needs no line of sight, so it can be triggered while hiding behind cover. Do not plan to use it with an Operator or Judge since the heal and fire keys cannot be double bound.
+  - When: Clove has just killed an enemy and is hurt or about to re-fight
+  - Why: The overheal decays quickly and the speed buff rewards immediate aggression; it needs no line of sight so it can be used safely behind cover.
+  - VOD check: Look at what Clove does after a kill: does the heal get used and is a second fight taken quickly, or does the overheal decay while the player waits?
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-tZZLdfLOeY&t=118s)
+- **W1919** [Agent usage] Play first contact so that the entry duelist can reach the choke point, because Clove can still smoke for the team after dying; take duels, heal on kills, and be the first one into the choke.
+  - When: A player fills Clove on attack in a team that has no other smokes
+  - Why: Clove is a selfish duel-taking agent that can keep smoking after death, so it is the best agent to send in first.
+  - VOD check: On attack, check whether Clove is going first into the choke with teammates behind them, rather than hanging back.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-tZZLdfLOeY&t=158s)
+- **W1920** [Agent usage] Do not dry push into space with Clove, since the agent has no strong utility for clearing space alone; consider cheap power weapons like the Operator, Judge or Odin and use them to snowball agent power.
+  - When: Clove on defense
+  - Why: Clove has weak utility for taking space alone, so the advantage must come from weapon choice and duels.
+  - VOD check: Look for Clove pushing space on defense without utility or a numbers advantage and dying.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-tZZLdfLOeY&t=158s)
+- **W1921** [Agent usage] Do not pick Clove on maps with long thin choke points such as Sunset, Breeze and Ascent; Icebox is the strongest map for Clove because of its vertical defensive strategies that give an advantage in dry engagements.
+  - When: A controller main is picking Clove instead of Omen or Viper
+  - Why: Clove has weak defensive holding power compared to other controllers, and abandoning Omen or Viper on long thin choke maps gives up a lot of holding power.
+  - VOD check: Check which controller was picked on Sunset, Breeze and Ascent and whether the team struggles to hold choke points without Omen or Viper smokes.
+  - Exception: Icebox is fine for Clove because the map verticality helps dry engagements.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-tZZLdfLOeY&t=197s)
+- **W1994** [Agent usage] Do not carry the spike on Brimstone; give it to the Sage (or the planter who can plant optimally), throw smokes, stim and go first; if the teammate will not communicate you can carry it, but then delay the smokes.
+  - When: Pre-round on attack, a Brimstone player grabs the spike while a Sage or other planter is on the team
+  - Why: If the Brimstone carries the spike he cannot stim and take space, and a shy teammate may not ask for the bomb for fear of verbal abuse; there is no thought in the pre-round about who plants.
+  - VOD check: Check who picks up the spike at the start of the round and whether the planter is the player best placed to plant.
+  - Exception: It is fine if the Sage is bad and refuses to communicate and you accept the trade-off to plant correctly.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=D4LpkYENlL8&t=804s)
+- **W2086** [Agent usage] Play the position and role the pros give that agent on that map and do not freestyle your plan; make your pre-round plan consistent and reproducible, and only adapt mid-round to what the enemy does; for example on Haven an Omen jump spots C long, flashes, and anchors flank and short smoke
+  - When: It is the pre-round on a map and you have chosen an agent such as Omen or Sova style roles
+  - Why: If your initial plan strays from high level play it limits your potential like making up chess openings; consistent plans allow the team to follow them
+  - VOD check: Check whether pre-round setups and agent positions match pro defaults, or if the player uses a position no pro uses (for example Omen on A at ramps)
+  - Exception: Adapt freely in the middle of the half when the enemy does something unexpected.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=10mUnrhmp7s&t=825s)
+- **W2108** [Agent usage] Include a flash initiator in the composition; double duelist is workable and wins attack side more often than not in the current pro meta, but a team with no pop flash against a double-controller defense is at a disadvantage
+  - When: Choosing the team composition for Split attack
+  - Why: Without a flash the team has a hard time taking space on this map; double duelist is attacker sided on Split in the current meta
+  - VOD check: Check the team comp: attackers on Split with no flash initiator, or defenders going double controller with no pop flash
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mbHwrUWnB3U&t=125s)
+- **W2135** [Agent usage] Omen is generally the lurker, and Cypher watches the flank; Omen can flash for the side taking a rush
+  - When: Attacking Haven with Omen and Cypher on the team
+  - Why: Omen can control garage and smoke while listening for C rotators, which takes flank control away
+  - VOD check: Check Omen's route: does he lurk when the team hits A or is he passive?
+  - Exception: Sometimes Cypher lurks instead.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=752s)
+- **W2241** [Agent usage] Use your teleports aggressively after the execute, for example to get on top of or behind the enemy, and consider lurking more; never go a full half without a single teleport
+  - When: You play Omen on attack after your team has executed on a site with flashes or smokes
+  - Why: Being passive with the teleport leaves a gap between you and the team and wastes the agent; it is easier to dial aggression down than to dial it up
+  - VOD check: Count the teleports per half and whether they are used after the execute
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=WDU3uidnF88&t=57s)
+  - ⚠ Coaches disagree: use teleport only when worth it versus teleport much more often
+- **W2723** [Agent usage] Use the frag grenade to split enemies up and get kills, not to stall; stalling is worthless once all of them are already there
+  - When: KAY/O on defense with an enemy Omen smoke blocking vision and the enemy getting out of a lane
+  - Why: The grenade is meant for getting a kill or a timing window when one of them is already out
+  - VOD check: KAY/O throws the grenade early with no enemy actually out and gets no value from it
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=439s)
+- **W2739** [Agent usage] Do not fill as a controller unless you know the agent properly because it has nuances
+  - When: Filling as a controller that you do not know well
+  - Why: Even a top player filling on a smoke agent can mis-throw a smoke because they do not know the agent's details
+  - VOD check: Player fills Omen or another controller and throws smokes incorrectly
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=2272s)
+- **W2755** [Agent usage] Give orb priority to ultimates that are easiest to get value from, for example Phoenix and Raze first, then Sage and Omen, because an ultimate's value depends on how easy it is to use
+  - When: Choosing whose ultimate orb to prioritize on the team
+  - Why: Phoenix ultimate is one of the easiest ultimates to use, Sage ultimate needs a dead teammate in a safe spot, and Omen ultimate has few situations where it is useful
+  - VOD check: Team gives the ultimate orb to an agent whose ultimate is hard to use while the easier one waits
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=p83w9CVhCUU&t=578s)
+- **W2780** [Agent usage] Teleport into a spot protected by your smoke, onto the side so stairs and CT cannot see you; do not teleport outside the smoke where enemies might be
+  - When: Omen teleporting forward on attack with a smoke up
+  - Why: The smoke shields you from stairs and CT, while a teleport outside it exposes you
+  - VOD check: Omen teleports out of his own smoke into the open and dies to CT or stairs
+  - said by woohoojin (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=LmZ_uuhWd-A&t=686s)
+- **W2823** [Agent usage] Get aggressive after you have used your smokes: open doors, fight with the team and do not back away from corners; being crazy is the correct play when teammates are already fighting
+  - When: Controller player (Viper) on defense after using their smokes
+  - Why: Controllers below Radiant are too passive and hold back through fear; the lack of aggression costs fights, since the team is already committed
+  - VOD check: Viper backs up from a corner or does nothing while the whole team fights, even after her smokes are down
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=9eDqXULRpwI&t=36s)
+- **W2840** [Agent usage] Use the drone to take space for the team onto the site rather than sitting back covering the flank, and ask the controller to give you the spike so you can plant after you drone.
+  - When: Your team has smokes set and you have a drone available in a duelist-heavy composition
+  - Why: With three duelists, the job fits you as a bodyguard who clears space so the main entry player can dash out and survive, and covering flank does not suit this round.
+  - VOD check: Check whether the drone user uses recon before the team execute or only watches teammates fight for space.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x2jWLdEhUd4&t=727s)
+- **W2954** [Agent usage] Use the Harbor ultimate for its five-person stun and triple abilities as an info tool rather than for kills.
+  - When: You play Harbor and the enemy is likely to stack a site against you
+  - Why: The ultimate gives useful info when you know they are going to stack.
+  - VOD check: Check when the Harbor uses the ultimate and whether it is on a stacked site.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3INkHP9R4wk&t=1257s)
+- **W3038** [Agent usage] Hold the Viper wall until the defuse so the defuser is walled off, instead of dropping it early.
+  - When: Pistol round on defense with a Viper and a planted spike being contested
+  - Why: Walling the bomb while defusing is very hard for the enemy to deal with on a pistol round.
+  - VOD check: Viper wall placed on the planted spike at defuse time on pistol round versus wall thrown away early.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DsBfg9uojCE&t=89s)
+- **W3145** [Agent usage] Use the ability more carefully and get at least four kills on targets you have nearsighted in your next VOD.
+  - When: You play Omen with the Nearsight ability
+  - Why: The requirement forces you to hold the ability more, because you were using it too liberally.
+  - VOD check: Count of kills on nearsighted enemies and ability used with no follow up.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=McEAathO6kY&t=871s)
+- **W3184** [Agent usage] Stand off the most common spam axes, such as against a wall that is not on those lines.
+  - When: You are Viper after planting and have no good place to stand
+  - Why: The enemy spams straight along common axes; being off axis keeps you from being hit.
+  - VOD check: Viper standing on a spam line after the plant.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ussRBM9lNh8&t=1444s)
+- **W3227** [Agent usage] Unswing, take out the molly and jiggle toss it in that area instead of just swinging; use lineups only when they are good.
+  - When: You are Viper and an enemy ends up somewhere with no easy escape
+  - Why: The enemy either has to swing you or get mollied, so a close-range molly gets damage or a kill.
+  - VOD check: Viper swinging into an enemy instead of using the molly in the vicinity.
+  - Exception: If the molly lineup is bad, because of a weird wall angle, you might miss.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Lw4js1vMkF4&t=1324s)
+- **W687** [Agent usage] Play more aggressively on retakes so you die first more often rather than being the last survivor; being last alive with no abilities left is a sign you played too passively.
+  - When: Playing Brimstone on a retake where the player ends up as the last alive in a clutch with all abilities used.
+  - Why: Brimstone's abilities do not recharge, so a one versus one with no utility means the utility was not used to help trades earlier.
+  - VOD check: Look at Brimstone retake rounds: check whether the player is alive last with all abilities spent while teammates died earlier.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=1124s)
+- **W701** [Agent usage] Consider playing Sova on this map because the agent has a lot of impact here, and Viper often struggles against the trips.
+  - When: Playing solo queue on Breeze when trying to climb.
+  - Why: Sova's recon and lineups break traps and have a large impact on the map.
+  - VOD check: Check the agent choice of the player on Breeze.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1307s)
+- **W707** [Agent usage] Throw the grenade, come up into logs, dodge the Omen flash, then use the satchel to come up logs behind Jet instead of fighting from a normal peek.
+  - When: Raze attacking against Jet and Omen smokes, with the grenade thrown early at the Jet dash.
+  - Why: Jet dashes out and usually clears the other side first, so the Raze already behind her gets a strong flank where she is not looking; he found this more reliable after dying to the other route.
+  - VOD check: Look for Raze routes that dodge the flash and use the satchel to flank, compared to routes that peek in and die.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=49s)
+- **W717** [Agent usage] Time executes with your teammates' utility, such as Omen flash timing and entry on C or A up short with Jet, and not only on your own satchel plays.
+  - When: Raze attacking on Haven rounds that need to go onto a site.
+  - Why: The player never fulfilled the biggest part of their role; satchels are used pre-round for cheese plays while site executes have bad timing.
+  - VOD check: Look at how often Raze enters the site with teammate flashes and utility on attack.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=801s)
+- **W732** [Agent usage] Take the first fight from the angle, then teleport out or throw the flash instantly (teleporting is usually more appropriate), then drop the smoke and play on site; do not have the flash out when enemies come.
+  - When: Playing Omen on defense at an angle where the enemy can quickly find you.
+  - Why: The moment you throw the flash they know your exact location and your gun is not out.
+  - VOD check: Look for Omen deaths with the flash out instead of the gun.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=832s)
+- **W741** [Agent usage] Play creatively with Omen and use tricky utility; do not just throw default smokes, and do not throw a default smoke too deep.
+  - When: Playing Omen like a filled controller by throwing default smokes and flashes every round.
+  - Why: Omen has a lower win rate than Brimstone because players fill and play it the same way; Omen is stronger only if you are tricky.
+  - VOD check: Look at whether smokes and flashes are creative or all default each round.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=1461s)
+- **W742** [Agent usage] Use tricks such as a Pokeball smoke that traps an enemy who cannot leave the smoke, smoking yourself off to fake a retake from CT, or a one way plus teleport into it to drop on the enemy.
+  - When: Playing Omen and wanting to get a free kill or create a trick with smokes and teleport.
+  - Why: Such plays are only available to a comfortable and creative Omen and give free kills when the enemy is not looking at you.
+  - VOD check: Look for plays beyond default smokes by the Omen player.
+  - Exception: These are rare scenarios.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=1544s)
+- **W779** [Agent usage] Buy the Molly only if you will use the strong A site plant lineup and play for it; otherwise buy a stim or an extra smoke instead.
+  - When: Playing Brimstone on a pistol round and considering buying the incendiary Molly.
+  - Why: A Molly thrown without a plan wastes 250 credits and gets no value; the A lineup is one of the only lineups he considers good because it is close to the action and covers the flank.
+  - VOD check: Look at what the Brimstone Molly did on pistol and whether it was part of a lineup plan.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=52s)
+- **W901** [Agent usage] Throw a less obvious smoke closer to the exit and teleport into it, and play aggressively from there
+  - When: Omen player who is too passive in attack rounds
+  - Why: Aggression is not natural for this player, so pre-defined rounds take away the need to decide when to get aggressive
+  - VOD check: Omen player not teleporting aggressively into his own smoke on assigned rounds
+  - Exception: Defense takes more thinking.
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=SgL0LwzxYH4&t=1007s)
+- **W916** [Agent usage] Teleport much more often and take ridiculously aggressive, surprising space on eco rounds
+  - When: Omen player who teleports far less than they should, such as once every three rounds
+  - Why: The player lacks aggressive creativity and a willingness to die, and he promises they will learn from taking risks
+  - VOD check: Omen player who uses the teleport rarely, especially on eco rounds
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tHKB3OMQJWE&t=110s)
+  - ⚠ Coaches disagree: use teleport only when worth it versus teleport much more often
+- **W979** [Agent usage] Be tight on the smoke and Molly, do not swing wide after the Molly, and if pushed get behind a box and give yourself a second smoke instead of trying to run out
+  - When: Defending as Brimstone against an enemy rush that you try to shut down with a smoke and Molly
+  - Why: If they util dump through your Molly, being too wide and overexposed makes it impossible to live, while staying tight gives you time to do one jump and play around the smoke
+  - VOD check: Brimstone who throws the Molly, swings wide and dies to the push, or runs out with no time
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=iluPU_NVrv8&t=3092s)
+
+## Agents
+
+- **W2472** [Agents] Aim to have a smoke agent (Omen, Astra, Clove or Brimstone), Skye and Raze on the team.
+  - When: Agent select in solo queue on Split
+  - Why: Without Skye or Raze the map gets much harder: Skye gives info and flashes, Raze breaks utility and flushes the many tucked angles.
+  - VOD check: Check team comp: is there a smoke agent plus Skye plus Raze, and are the missing roles felt in rounds lost to tucked angles or unbroken utility.
+  - Exception: He says a Clove or Brimstone is still viable as the smoke agent; the map is playable in ranked if you have these three roles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=155s)
+
+## Aim training
+
+- **B0298** [Aim training] Learn the three jump-throw levels: space then instant left click goes farthest; a slight delay (still rising) goes shorter; throwing while falling goes shortest. Use the farthest throw to land orbs cross-map.
+  - When: Trying to throw Viper orb lineups with jump throws.
+  - Why: Knowing the three distances makes jump-throw lineups much easier to learn and repeat; far throws can be done on every map.
+  - VOD check: Check whether the player uses jump throws and whether orbs land where intended.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=207s)
+
+## Attack
+
+- **W1673** [Attack] Take mid control first with utility, such as clone and smoke or shocker, and then decide which site to hit based on the information you get
+  - When: Attacking on Split with a duelist or controller at round start
+  - Why: From mid you threaten both sites quickly, and the defenders do not know which site to rotate to
+  - VOD check: Attackers get mid space and then split to a site after seeing info, instead of choosing one site blind
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=V7fmI8SBaRY&t=163s)
+- **W3243** [Attack] Teleport forward at round start, like most professionals, to close the gap with your team, especially with Specter.
+  - When: You are Omen on Haven at the start of the round
+  - Why: Closing the gap means enemies cannot swing you when you are alone.
+  - VOD check: Omen starting far from the team and arriving late to the fight.
+  - said by charlatan, woohoojin (agreement 2); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=110s)
+- **B0033** [Attack] Be out in the middle with a paranoia or take lobby space yourself with paranoia instead of waiting in spawn to find a line for a teammate.
+  - When: Omen at the start of an attack round on Sunset looking for a paranoia line for a teammate from spawn
+  - Why: The paranoia line for the teammate is good, but taking space yourself is the more impactful play.
+  - VOD check: Check where Omen is at the start of attack rounds and whether he takes space himself or sits behind.
+  - Look for on screen: Look for the Omen already out in the lobby area with the Paranoia aimed down the lane at round start rather than waiting back in spawn
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xPU0EgL5pMo&t=101s)
+- **B0229** [Attack] Keep high tempo on the flank and keep going; you do not have time to put down the stars if you are moving quickly, but make plans and put down stars when it fits; stars are a way of making plans.
+  - When: Astra is flanking or pushing quickly with a Waylay in front
+  - Why: Tempo matters when a teammate is already in front of you.
+  - VOD check: Check how the player balances moving and placing stars during a fast push.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=140s)
+- **B0232** [Attack] Combine stars: smoke Dish, put one star top side and one bottom side, then stun bottom and suck top; the star travels up, so they are sucked into the open and cannot do anything; pressure a Jett with a star while Waylay ults; with a suck they pull into the center.
+  - When: Astra is on attack against Dish site with a Waylay ult and a star in several positions
+  - Why: There is no counter to a suck and stun combo; a star every round as pressure helps set it up.
+  - VOD check: Check whether Astra combines stun, suck and smoke with the team's push.
+  - Look for on screen: Check utility zone on the A site floor (red-orange ring) combined with Astra stars: look for stun, suck and smoke landing on the site as the team pushes with the Waylay ultimate.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=285s)
+- **B0240** [Attack] Make the smoke more shallow so that when enemies run out they are open to many angles and must gamble rather than isolate a little; practice the stars and have a mental image of where to put them.
+  - When: Astra smokes Tower and it is a bad smoke
+  - Why: A deep smoke gives them comfortable exits; a shallow smoke leaves them open to angles.
+  - VOD check: Look at where the smoke lands relative to the exit.
+  - Look for on screen: Check where the Astra smoke lands relative to the Tower exit: look for the smoke placed shallow so enemies run out into open angles.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=752s)
+- **C1107** [Attack] Look for kills in the mid area using close-range weapons such as shorty, bucky or stinger, especially with movement agents like Yoru. Make sure the controller gives at least one smoke for vents or mail.
+  - When: Eco or half-buy rounds on attacker side of Split.
+  - Why: Close-range weapons are easy to abuse in mid.
+  - VOD check: Check whether the player takes mid on eco with close-range weapons and a smoke.
+  - Look for on screen: On Split attack eco rounds look for a controller smoke dome in the Mid Bottom area and the player peeking close range with a Stinger or shotgun.
+  - Exception: Assuming there is a controller on the team.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=1374s)
+- **C1158** [Attack] Prioritize the pathing that gets you into the safe two positions and fight from there. Never path from the right side unless you have cover such as Jet smoke or Cipher cages, because you are overexposed. Leave closing the switch to teammates since it is dangerous, and expect a peek out of the smoke. Develop lineups with Viper or Phoenix to flush enemies out of smoke.
+  - When: Pathing onto A site on Ascent.
+  - Why: Pathing from the right exposes you to many angles.
+  - VOD check: Check pathing into A.
+  - Look for on screen: Check that the attacker enters A along the arrowed lane into the two safe positions rather than from the right side, with cover (Jett smoke or Cipher cage) if they do use the right.
+  - Exception: Cover from utility changes this.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=690s)
+- **C1171** [Attack] Put a smoke on mid or tube (Viper poison cloud lineup or Omen smoke) with no gap left and right. This gives information, creates pressure, and later lets you flank or backstab from the smoke.
+  - When: Defaulting on Icebox attack with no plan or callouts.
+  - Why: Enemies do not know if you go mid or tube, especially without a Sentinel.
+  - VOD check: Check use of the mid smoke.
+  - Look for on screen: Check the smoke lands on mid or tube with no gap on the left or right, and that attackers later use it to flank or backstab.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1739s)
+- **C1172** [Attack] For A site the main smoke is the A smoke; for B site the main smoke is the back site CT smoke. With Viper use the wall to block CT vision or the B push wall across the tower blocking the right side and back site.
+  - When: Executing A or B site on Icebox.
+  - Why: One key smoke is enough.
+  - VOD check: Check execute smokes.
+  - Look for on screen: Check the A execute uses the main A smoke (and for B the back-site CT smoke); look for the A-marked box area as the smoke landing zone and confirm no gaps.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1822s)
+- **C1246** [Attack] Give them a temporary smoke at the crossing position, even as Brimstone, Omen or Clove. If you only have one smoke for B execute, place it exactly at the key position.
+  - When: Attacking Pearl and teammates (such as Astra or Jet) are dying while crossing the open B long area.
+  - Why: Pushing B long without the smoke is stupid.
+  - VOD check: Check smoke support.
+  - Look for on screen: Look for the smoke at the circled crossing spot so teammates (Astra, Jet) cross the open B long area covered.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=1115s)
+- **C2875** [Attack] Never dry-peek. Either bait allies to peek and refrag them, ping the spot and ask Omen, Brimstone or Astra for a smoke, or navigate your own smoke around the corner. Walk slowly behind it, and watch for an Operator.
+  - When: Pushing C long on Haven
+  - Why: The enemy does not know whether you are pushing, and you avoid dying to an Operator before you clear the site.
+  - VOD check: Check whether the player peeks C long without smoke or ally.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=960s)
+- **C3148** [Attack] Ask the Omen to smoke mid vents before taking mid
+  - When: Engaging mid with an Omen on the team
+  - Why: The vents hold enemies that would punish an open push
+  - VOD check: Check smoke usage
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=992s)
+- **C3174** [Attack] Buy shorty, light shield, updraft and cloudburst; smoke A ramp or have the Omen smoke rafters, then updraft through the smoke with a dash into the rafters, check whether the enemy is under or on top of the rafters, and go back to help allies
+  - When: First round as Jett on attack on Split
+  - Why: Cloudburst removes one part of the map from the enemy and updraft reaches spots only a Jett can reach; the coach decided against going rafters when the mini map showed two enemies waiting there
+  - VOD check: Check Jett's first-round buy and whether the updraft is used with a smoke to scout a spot
+  - Look for on screen: Check the loading screen for the Jett and Omen on the attacking team, then in round one look for the Jett buy (shorty, shield, updraft, cloudburst) and a smoke on A ramp or rafters before the updraft
+  - Exception: If two enemies are waiting at the spot, take control of the site for your team instead.
+  - said by charlatan (agreement 1); coached rank: Immortal 3; [source](https://www.youtube.com/watch?v=hBRre1WR73s&t=125s)
+- **D1015** [Attack] Call out the plan before the round to cancel if the enemy uses certain utility: Dopai watches the enemy comp and if they use Omen or Skye flash A or the Raze A, they knife out and go C, and if they do not use that utility then fight A and take A
+  - When: Attacking Lotus when you expect the enemy to contest A main (with Raze, Jett and Skye on the enemy team)
+  - Why: Utility use is the indicator for which site they are contesting, and fighting into their utility plays into the enemy's hands. Calling the cancel gives an actionable step
+  - VOD check: Check whether the team has a pre-round plan to cancel or switch if the enemy uses utility on A
+  - Exception: Dopai notes it may not be up to you to call, but such a normal Lotus play should be called.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YnePM6xAmuo&t=25s)
+- **D1563** [Attack] Throw satchel into the smoke, close the door, run and gun past the satchel; the satchel disrupts them so they cannot spam you as you close the door
+  - When: A execute on Ascent with an Omen smoke and an open or closed door
+  - Why: The satchel stops them from spamming you while you close the door
+  - VOD check: Check how the player enters and uses satchel to disrupt
+  - Look for on screen: At the A execute, look for Raze throwing a satchel into the smoke, then the door closing, then running past the satchel; the door is the cyan-striped metal door shown on screen; flag closing the door without a satchel thrown first.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=790s)
+- **W1168** [Attack] Throw the Recon dart and drone out together: as you drone out the dart lands back and scans the Operator, so the Operator must break your drone and fall back, letting the team scale up.
+  - When: Attacking Breeze against an Operator holding A while the enemy plays Viper orb and trips on B
+  - Why: The Operator cannot fire two bullets at once, so the dart plus drone forces them to react and fall back and your team can push the site.
+  - VOD check: Sova on attack throwing only a drone and not using a dart combo against a known Operator.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=678s)
+- **W1201** [Attack] Start Brimstone on the A side so he can set up the cat and pillar smokes and have them land the moment Lockdown expires, with Yoru in position at the main as it ends, and send the Yoru teleport earlier so the room is not spotted
+  - When: You execute onto A with Killjoy Lockdown, Brimstone smokes and Yoru's teleport in an eco or coordinated hit
+  - Why: The smokes need to come out right as the Lockdown ends so defenders cannot push you, and Brimstone in mid loses the timing; late or exposed teleport gives away info
+  - VOD check: The Brimstone starts in mid instead of near the A site setup, the smoke lands after Lockdown has ended, and the Yoru teleport is spotted early
+  - Exception: He says the plan itself was good; the problem was execution.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=403s)
+- **W1274** [Attack] Use the TP to Heaven right at the start from the guide, play aggressive TPs, and if nothing is seen and Reyna is short then jump out of Heaven and get your smokes down instead of tping back up
+  - When: You play Omen on an A hit on Haven
+  - Why: Aggressive TPs give more value; he explicitly wants more of them
+  - VOD check: Omen TPs to Heaven off the start and plays aggressive
+  - Exception: He says it depends on what he sees and he may TP back up later.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=2745s)
+- **W1321** [Attack] Use front-site smokes when you are taking front-site control and expect resistance (for example your team is contesting the front); use back-site smokes only when you are confident there is almost no resistance and you will take the whole site, such as after two picks and seeing no one else
+  - When: You attack a Bind site with Viper or controller smokes
+  - Why: The team is contesting front site and nobody pushes back site, so front-site smokes fit that round
+  - VOD check: Smokes are thrown to back site while the team is fighting in the front or the other way round
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=6933s)
+- **W1377** [Attack] Use the Viper wall to hop up, drop the orb on Nest or smoke Nest, take mid control and then choose a site to hit
+  - When: On attack with a double controller comp such as Viper plus Omen or Harbor and you want mid control
+  - Why: At higher ranks mid control opens both sites, and it works like taking mid control on Split
+  - VOD check: Check whether the team contests mid first with controller utility before choosing a site
+  - Exception: Mostly with double controller comps, which he says are the Breeze meta.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=648s)
+- **W1384** [Attack] Throw the wall so it cuts the yellow area in half and blocks off Nest, aiming from corner to corner on the mini map
+  - When: Throwing the Viper wall on attack towards the A site on Breeze
+  - Why: Nest control is not contestable for attackers any more and belongs to the defenders, so blocking it matters more than before
+  - VOD check: Check whether the wall covers the Nest angle at the beginning of the execute
+  - Exception: He says the old option to wall differently was when a lurker came up Nest, which no longer happens.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=1658s)
+- **W1396** [Attack] Send only one or two players mid, not three; keep one duelist and one initiator in the lanes and let the Brimstone go with one of the groups, for example two mid and three together
+  - When: On Ascent attack when your read is that the enemy does not fight for mid
+  - Why: If the enemy does not fight for mid you do not need three players there, and sending three leaves too few for the site
+  - VOD check: Check how many players go to mid when the team's own read says the enemy does not contest it
+  - Exception: One lurker is acceptable if the agents fit, but Brimstone is not really a lurker.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=768s)
+- **W1434** [Attack] Establish lurk presence: one-way mound, use the TP pre-round and sit there for about five seconds so the defenders cannot tell if you are faking, then play a slow contact; later throw the same smoke and walk up with the whole squad to contact explode
+  - When: On Lotus attack with Omen when the enemy likes to push out on mound
+  - Why: The defender hears a TP and starts to doubt where you are, holds two angles and panics; the slow play conditions the enemy so the same sequence with the whole team cannot be read
+  - VOD check: Check whether the team conditions the defenders with a slow play before the real execute
+  - Exception: If the enemy is not collecting info the info starve is even stronger, and this works when they push out mound.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=432s)
+- **W1449** [Attack] Reset the round after the fight: fall back, let the wall recharge and then hit either site; throw the wall closer so the defenders cannot rotate to help
+  - When: On Bind attack when you take hookah control and kill the defenders there with a Harbor wall or similar cover
+  - Why: After killing both hookah defenders it is five versus three and the info on the board is gone; a reset is a fresh round and defenders cannot rotate without opening the other site
+  - VOD check: Check whether the team resets after a won fight or tries to rush on low utility
+  - Exception: He says there is no rush because the reset gives the enemy time but also removes their info.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=NY4WBM1Ujwc&t=564s)
+- **W1478** [Attack] Contest space away from the team: TP to grass or window or control garage, and combine it with a smoke such as the tower smoke so the C player cannot easily push
+  - When: On Haven attack on equal buy rounds when your team hits A and you play Omen
+  - Why: The Omen can then call the team off safely to rotate if the A hit meets three defenders, because there are no weird flankers behind them
+  - VOD check: Check whether the Omen controls space away from the team while the team hits A
+  - Exception: He says you cannot give up map control on Haven on equal buy rounds.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=69s)
+- **W1480** [Attack] Mix up the pacing and join the team too; do not lurk every round, because the goal is to make the enemy worry about the lurk, not to kill every time
+  - When: When you lurk mid or C as Omen while your team hits A
+  - Why: If you get two big rounds from the lurk, the enemy team clears angles slowly and every second they spend clearing is time for your team to hit A successfully
+  - VOD check: Check whether the lurk is used as a pressure tool with changed pace or just a habit
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=192s)
+- **W1483** [Attack] Take space with one smoke on link and a secondary smoke on top of the site to TP into, and play patiently in the smoke to find the right time to peek and kill
+  - When: On Haven B hit as Omen
+  - Why: The effective smoke area is large and hard for the enemy to spam, so the chance of dying in the smoke is low; you can also call the team off while the enemy believes you are not up there
+  - VOD check: Check whether the Omen uses a smoke and TP as a patient position or rushes in
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=372s)
+- **W1485** [Attack] Smoke garage hall first and work up in the cubby with teammates, then throw the flash backwards and slowly along the long so that the defenders cannot dodge it, with the Jett dashing out and the Omen coming up in his smoke
+  - When: On Haven attack when you hit C long as a full C long style
+  - Why: Defenders in the long cannot get out of the flash in time, and if they move to dodge they are exposed; the slow flash gives about 3.8 seconds of crowd control instead of 2.8 for a fast flash
+  - VOD check: Check whether the flash is thrown slowly and the team swings in time with it
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=452s)
+- **W1609** [Attack] Smoke with a normal CT smoke or Rafters smoke, then teleport to up top and jump to get on Rafters; if you land there a lot of the time the defenders are not looking at you.
+  - When: Hitting B on Split as Omen with two teleports
+  - Why: It looks like a Heaven smoke and the defenders do not expect a player to arrive on Rafters.
+  - VOD check: Omen jumping up onto Rafters after a CT smoke with a teleport on a B hit.
+  - Exception: Nerve-wracking to hit the jump; it is easier on eco rounds.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mbBKSagB254&t=1192s)
+- **W1611** [Attack] Stand just outside the smoke and bow the smoke out a bit, turn so your gun model does not poke through the smoke as you walk in, give time for a split to come out, and then take the angle if only one B main player is present.
+  - When: Omen opening B on Split by walking into his own smoke
+  - Why: This minimizes the chance of being shot from the side while walking into the smoke.
+  - VOD check: Omen walking into the smoke with the gun poking through and being shot in the side.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mbBKSagB254&t=1825s)
+- **W1633** [Attack] Put up the Viper wall, then shift walk out of it; the enemy has to fight you and cannot pop flash through the wall to punish you.
+  - When: Attacking Breeze against a team with no initiator, no pop flash and no drone or recon
+  - Why: Without initiators the defenders cannot clear or flash through the wall, so the wall gives a safe walk-out.
+  - VOD check: Attackers using a wall and shift walking out against defenders with no initiator.
+  - Exception: Does not apply if the defenders do have initiator utility.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=47s)
+- **W1670** [Attack] Adapt: walk up short instead of long, use the smoke to break line, and go short to kill the defender in the box, who is on top of either box
+  - When: One defender keeps holding the same spot every round, for example a Omen holding the box on A
+  - Why: Reading a repeated habit lets you pick the route where you kill the defender who sits there every round
+  - VOD check: Attackers keep hitting the same way and losing the first duel to the same defender across rounds
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=h818VLmDrhE&t=736s)
+- **W1695** [Attack] Have one player, such as Omen, lurk slowly through tiles and control B main, and arrive late through catwalk while the team sends smokes that sell that he is not in tiles
+  - When: Attacking Ascent while your team rushes A main
+  - Why: It gets a lot of value because defenders think the whole team is on A and do not expect the lurker; he noted it from a pro VOD
+  - VOD check: Omen or another player takes a slow, quiet tiles lurk and arrives late via catwalk while teammates rush A main
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=4s)
+- **W1955** [Attack] Throw the first smoke, step into the corner, look at the mini map, flash the first enemy you see and immediately smoke after; teleport out afterwards if you have it to avoid spam.
+  - When: A C site hit as a controller with smokes and flashes
+  - Why: A structured one, two, three order makes the hit consistent and keeps you safe; he calls it a textbook C hit.
+  - VOD check: Look for the sequence smoke, flash on first contact, second smoke, exit in a controller entering C.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1MdhkRGiA_w&t=1154s)
+- **W2329** [Attack] Throw the smoke so it lands off the ground slightly lower or early and time it with your teammate's peek off the flash; practice the timing until the enemy sees only feet as the smoke falls
+  - When: The attack team takes an A hit where a teammate peeks off a flash and an Omen smoke is supposed to cover the follow up
+  - Why: When timed right the smoke gives a free kill and info because the enemy sees only the boots while the smoke is falling
+  - VOD check: Check whether the smoke lands before the enemy can aim at the peeking teammate, and whether the timing is rehearsed
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=VB1FvgNfj3A&t=948s)
+- **W2409** [Attack] Teleport to a spot where you can throw the smokes faster (for example over here), then flash across to hit backsite and short so the util is out when the team enters; being on site and fighting after using the utility is the radiant Omen difference
+  - When: An Omen on attack needs to throw the smokes and the flash in time to hit the site with the team
+  - Why: A good Omen teleport saved about two and a half seconds on throwing the smokes and flash and let the Omen hit with the team; the player's utility was used but they were not on site to shoot
+  - VOD check: Check the time between the team entering and Omen's smokes and flash, and whether the Omen is at the site when the team hits
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=322s)
+- **W2412** [Attack] Hit the site with the smokes and flash flying at the same time as the team enters; for the C hit use two smokes and then a flash as teammates hit C, for the A hit use the flash and a similar flash from short across the site
+  - When: Omen on attack and the team hits C or A
+  - Why: Having the utility in the air when the team enters makes a free kill (his example: a Raze who would have been blinded and free)
+  - VOD check: Check whether the flash lands as the teammates enter and the smokes have already landed
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=629s)
+- **W2425** [Attack] Do not throw the smoke that locks back site control when your team already has site control; save it for when you need to buy time or fight for back site
+  - When: Omen smokes the back site where teammates already have control and Sova is already on site
+  - Why: That smoke gives you back site control at the cost of giving the enemy some front site control, so it helps teammates exit CT; when the team already has the site, it is a needless reduction of your own control
+  - VOD check: Check the context of the smoke: who controls the site, and where teammates are
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=1921s)
+- **W2463** [Attack] Go to B because they will have a hard time denying your plant
+  - When: The enemy team has no controller (no smokes) and a Sage, and your team has no Viper
+  - Why: With no controller and no smokes, the defenders cannot easily stop a plant on B
+  - VOD check: Check the enemy team comp at the start and which site the attackers choose
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=36s)
+- **W2473** [Attack] Contact: walk up with no utility and let the gunfight be the first point of contact instead of throwing util first.
+  - When: Taking mid on attack against a Viper mid anchor
+  - Why: Vipers usually do not pop the orb until they are spotted or hit by util; throwing util or a dog makes them instantly drop the orb, while a silent walk-up gets you much closer.
+  - VOD check: Look for attackers throwing util or a drone early and having Viper orb go up, versus a quiet group walk up mid.
+  - Exception: Against a team of equal skill he calls this the smarter slow play; against clearly weaker teams he says to disrespect them and test their A or B rather than play slow and disciplined.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=394s)
+  - ⚠ Coaches disagree: Walk up without utility versus throw utility in mid to pressure.
+- **W2480** [Attack] Throw the wall from deeper back instead of from the barriers so it covers a wider angle and gives defenders less space.
+  - When: Throwing the Viper wall on attack
+  - Why: A small position change that does not change the wall but leaves less room for defenders.
+  - VOD check: Compare wall position: from deep back versus right at the barriers.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=881s)
+- **W2481** [Attack] Throw the B-side wall and the mid-corner orb that blocks ropes and mail cross; let Cipher lurk A and contest top ramp with a cam and cages.
+  - When: Viper orb on attack with a Cipher in the team
+  - Why: Since the orb can no longer be picked up, this orb gets the most value: it blocks ropes fights, blocks mail cross, and lets you contact and wedge into the corner. The B wall also counters Omen one-way aggression because you can walk through it.
+  - VOD check: Check Viper wall and orb choices on attack: is orb corner mid thrown and is Cipher the A lurker.
+  - Exception: Without a Cipher, the Viper should wall A because you need A pressure; with Viper Omen Skye double duelist he says wall A and choose between the mid orb or B main orb. The B main orb outside garage he calls not as good anymore.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=962s)
+- **W2482** [Attack] Use target utility: dog or drone first to see where the enemy is, then target your smoke or stun where the info appeared.
+  - When: Executing with a Viper, Omen and recon agent comp
+  - Why: A smoke off the spot where the enemy was spotted isolates that player, whether there are one or two mid defenders, and forces help calls.
+  - VOD check: Look for smokes thrown blindly versus smokes placed where drone or dog just saw an enemy.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1044s)
+- **W2492** [Attack] Teleport across after the smoke, then flash all of site from there, including back site, and flash top ramp or heaven when taking ramp control.
+  - When: Omen on A execute
+  - Why: Flashing everyone in site while Raze or others clear the one angle makes defenders weak and unable to fight.
+  - VOD check: Look at Omen flash and TP use on executes.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=2244s)
+- **W2493** [Attack] Use Omen one-ways for post plant and to hold run-out; as Omen with Viper, contest mains and take control.
+  - When: Omen one-ways on Split
+  - Why: One-ways are great in post plant and for holding space, but attackers can see you so do not rely on fights from that angle.
+  - VOD check: Check one-way usage in post plant.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=2324s)
+- **W2496** [Attack] Contact mid with three players at once, send the best fragger first, and bait out the Viper orb then walk up and dog while the orb is down.
+  - When: Attacking mid with several players
+  - Why: Three players walking up together catch the Viper off guard; defenders who put up the orb for free gave up the contact play.
+  - VOD check: Look at group size on mid contact.
+  - Exception: He says do not contact death ball as a team of five, but take those 50/50 fights anyway since there are limited defender angles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=3114s)
+- **W2499** [Attack] Do not try to pressure mid alone; use fake teleports and the Omen flash for site takes, and rewrap mid occasionally to catch rotators.
+  - When: Omen alone trying to pressure mid in solo queue
+  - Why: Solo pressure on mid is weak without a Viper orb.
+  - VOD check: Look at lone Omen play mid.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=3877s)
+- **W2849** [Attack] Send Jet and a teammate such as Omen to take mid, with Jet taking Market with her dash.
+  - When: Your team attacks Ascent and wants to split B instead of five-stacking B
+  - Why: It is much easier to split B than to hit a five-stack B, and Market is the harder part of mid to take, which suits Jet's dash; taking it makes the B hit easier.
+  - VOD check: Look for Ascent attack rounds where nobody takes mid control and all five go to the same site.
+  - Exception: If you do not have flushes you can just play mid.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=W5d1sfPCUcY&t=183s)
+- **W2853** [Attack] Play slowly and take Market and CT first; do not hit the site until Omen and the team are ready, and there is no need to go faster.
+  - When: Your team is on attack and some teammates such as Omen are not yet in position and you have little info
+  - Why: It is not time to hit the site without the team in place and without collected info.
+  - VOD check: Look for rushed site hits before teammates are in place and before info is gathered.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=W5d1sfPCUcY&t=662s)
+- **W2934** [Attack] Use Arcade or split A with your team, or come under and then Arcade if you are all B, and avoid Dish unless you have a flash or movement to come out of it.
+  - When: You play Brimstone on attack on Fracture
+  - Why: Dish is uncomfortable for Brimstone because he lacks good tools to come out, while Arcade and a split are comfort zones.
+  - VOD check: Look at which route the Brimstone takes and whether he has an exit tool.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PiMEHt4AWQE&t=1387s)
+- **W3006** [Attack] Have Jet dash toward Market with your smoke while Reyna comes out B main, and use an entry flash such as an Omen flash toward Market; the Jet should come mid with you.
+  - When: You split B on Ascent attack
+  - Why: B main is quite easy to enter and Jet is good at taking Market.
+  - VOD check: Check which agents take Market and B main on a B split.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=168s)
+- **W3032** [Attack] Lurk mid, using the orb so the enemy cannot collect information on the other side and is forced down the tube.
+  - When: You play Viper on Icebox attack and the enemy has no initiator
+  - Why: Without an initiator the enemy has no means to scout past the orb, so tube is their only good option.
+  - VOD check: Check whether Viper lurks mid when the enemy has no initiator.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=vssSgc7c-us&t=153s)
+- **W3113** [Attack] Have Brimstone smoke deep mid, Sova dart Market, and Jett dash off the dart to appear in a surprising spot.
+  - When: You are on attack on Ascent with Brimstone, Sova, Killjoy, Reyna and Jett and want mid control on an economic disadvantage round
+  - Why: The enemy aims at the dart to shoot it and Jett arrives elsewhere with surprise.
+  - VOD check: Jett taking Market or mid without a smoke and dart setup.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=784s)
+- **W3169** [Attack] Run forward, throw the lineup, orb up and then walk the hall aggressively, even knife out, instead of playing carefully.
+  - When: You play Viper on attack on Breeze and your team is coming out
+  - Why: Playing hall too passively puts the round on your team's shoulders; the aggression gets kills as the team fights.
+  - VOD check: Viper arriving late to hall or waiting while teammates take fights.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ussRBM9lNh8&t=346s)
+- **W3215** [Attack] Default the wall so enemies cannot read where you are going; do not keep it up only when you actually use it.
+  - When: You play Viper on Icebox attack and throw the B wall
+  - Why: The enemy reads your wall as an indicator of where you are going, and a Viper wall in a place that you do not need gives away your plan.
+  - VOD check: Viper wall placement making the same predictable read each round.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Lw4js1vMkF4&t=201s)
+- **W3218** [Attack] Put the wall up and down occasionally, including fake pushes, to play mind games; cut the line of sight of the enemy holder so he feels pressured.
+  - When: The Viper wall is always used the same way on B
+  - Why: If the wall never goes up he is relaxed; when it goes up and noise happens with no contact, he leaves or uses recon, which opens the site.
+  - VOD check: Viper wall only going up when the team pushes behind it, so there is no variety.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Lw4js1vMkF4&t=395s)
+- **W3242** [Attack] Throw the first garage smoke a bit deeper, then flash the right lane from the cubby for your duelist, then smoke CT and come out with the team.
+  - When: You are Omen on a C hit on Haven
+  - Why: The order of operations matters: the flash blinds the close angle and the team takes space together; being late leaves the team to take space alone.
+  - VOD check: Omen smoking garage then CT with no flash and staying far back in the formation.
+  - Exception: It is not what you should do every time.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=46s)
+- **W3246** [Attack] Smoke Heaven first; if you go main flash short and backside, if short flash graffiti and backside, ping the ground to know how high to aim, then throw the CT smoke, and a one-way CT if you already have picks.
+  - When: You hit A on Haven as Omen
+  - Why: The order and flash coverage allow the team to enter safely while the enemy sees nothing.
+  - VOD check: Omen throwing smokes and flashes in the wrong order.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=252s)
+- **W3248** [Attack] Stay closer to your teammates during the hit so your smokes and flashes are out in time; do not dial back your aggression.
+  - When: You are Omen hitting a site
+  - Why: The flash gets out when the team enters and Omen takes the site with them.
+  - VOD check: Omen far back in the formation with utility coming late.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=415s)
+- **W3392** [Attack] Route through garage instead of long, close to Omen and the team
+  - When: Neon with a Frenzy on pistol offense when only one enemy holds a spot
+  - Why: Garage is closer to the teammates who are already scaling, the enemy there is alone, and it is better for the Frenzy
+  - VOD check: Check the route chosen on pistol offense
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=6bb18IiWuBg&t=1763s)
+- **W3398** [Attack] Go toward kitchen instead of dashing to snowman and midsite
+  - When: After killing the site Viper, choosing a route to mid or B
+  - Why: Kitchen is a hot spot in mid to B, and teammates do not need to worry about snowman after the site player is dead
+  - VOD check: Check the Jett route after killing the site defender
+  - Exception: He does not hate the snowman route because it worked.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=OcV-kZnClrc&t=168s)
+- **W3406** [Attack] Start toward B with updraft and main control each round so they rotate, and make the A take easier
+  - When: Icebox attack against double smokes on A
+  - Why: Starting A did not give value because of the smokes
+  - VOD check: Check starts per round
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=OcV-kZnClrc&t=999s)
+- **W736** [Attack] Do not push B main at the same time; stay controlling the most annoying threat for the A push, such as the cat angle, so the team is not spread thin.
+  - When: Your team is pushing A main or doing an A split while you play Omen.
+  - Why: Spreading thin breaks the basic rule of the mains: if your team is pushing one main, you should not walk into the other; you can only break rules once you can follow them every round.
+  - VOD check: Look at players splitting into two mains while the team attacks one.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=1118s)
+- **W785** [Attack] At round start toss the ultimate at tiny corners where enemies take damage as they run out, swing, then as the team rushes up throw the smokes and the stim.
+  - When: Brimstone on A hits on Bind with a teammate close by.
+  - Why: The ult forces defenders to run out in front and take damage, and the smokes and the stim arrive with the right timing.
+  - VOD check: Look at ultimate timing at the start of the A hit and whether the smokes land as the team rushes.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=367s)
+- **W800** [Attack] Pick the fight with the Brimstone rather than the Reyna.
+  - When: You can fight either the enemy Reyna or the enemy Brimstone.
+  - Why: Reyna has tools to convert a 2v1 and escape trades more often; a teammate can trade you for a Brimstone fight, but not necessarily for a Reyna off angle.
+  - VOD check: Look at which enemy the player decides to fight.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=3473s)
+- **W872** [Attack] Have Viper throw her wall at the very start of the round so it covers mid to A, then gather the team at elbow, shift walk with no noise, and pop B together
+  - When: B execute on Breeze where the team wants to pop B and flood out of B site
+  - Why: The wall at round start pulls enemies out of their tunnel setup, and a quiet gathered team can then flood B site together
+  - VOD check: Attack on Breeze where Viper wall is thrown late or the team arrives at B in pieces with footsteps
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ctrl3PhP0bU&t=100s)
+- **W903** [Attack] Smoke Market outside and smoke CT, then teleport onto the edge outside your own smoke and peek into it. If Main is smoked off by the enemy, smoke top Gen and teleport up, then drop down to fight them from safety
+  - When: Attacking Ascent B side with Omen
+  - Why: These overly aggressive teleports are fair play and let you fight safely from a surprising angle
+  - VOD check: Omen who teleports into a smoke and fights, or a passive Omen who never uses the teleport on attack
+  - Exception: Needs practice to do this consistently.
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=SgL0LwzxYH4&t=1087s)
+- **W904** [Attack] Early in the round put the Harbor wall up, take mid space quickly and fight Ropes, and when the Mail smoke drops flood B Heaven from both sides
+  - When: Attacking Split B as Harbor with a Mail smoke from the team
+  - Why: Ropes is already cleared, so nobody can come behind and shoot the whole team from there, and the defenders are far back and slow to arrive
+  - VOD check: Attack where Ropes is left uncleared while the team enters B Heaven, or where the team never takes mid space first
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=gUZi2J9HlyI&t=196s)
+
+## Attack execution
+
+- **B0238** [Attack execution] Fill in utility very fast and run with your team: put the star or smoke down as the flash goes and keep moving with the pack; do not be slow like a Killjoy; fill in utility while the molotov is active.
+  - When: Astra attacking with a Phoenix entry running up and flashing
+  - Why: Speed with utility gives the next scenario for the enemy to react to and keeps you together with the team.
+  - VOD check: Check the delay between teammate actions and Astra's utility.
+  - Look for on screen: When teammates push out of Fracture A Hall, check the delay before Astra deploys stars/smokes from her full stack of five and whether she moves forward alongside the entry pack.
+  - said by bonkar, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=622s)
+- **B0241** [Attack execution] Pull back at the start of rounds toward multiple lanes so the OP cannot predict; use four lanes with a 25 percent chance the OP peeks wherever you go; if you go with 4-1 everyone uses utility into the site and double smoke, which forces the OP to play retake instead of the Jett; keep filling in utility so the operator player feels suppressed.
+  - When: Astra on attack against an Operator or an enemy who likes to OP
+  - Why: A good duelist will pro you out and sit and hold; retake with an Operator is annoying for them.
+  - VOD check: Check whether the team uses utility to force the Operator into a retake.
+  - Exception: The enemy can pop dash in the open.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=794s)
+- **C0347** [Attack execution] Expect enemies to fight for A main (captions garble the name) and do not die to Omen paranoia and two peeks from left and right
+  - When: Enemy has Breach or Gecko on Sunset
+  - Why: Enemies use utility to win that control
+  - VOD check: Check awareness of enemy utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1571s)
+- **C0675** [Attack execution] Buy Ghost, two smokes and Shrouded Step; clear A main by jump spotting or info, spam the box position if you expect enemies to peek, ask a recon or flash agent to scout A main if enemies might be aggressive
+  - When: First round Omen on Breeze A attack
+  - Why: The box is spammable with medium and high penetration weapons
+  - VOD check: Check pre-round utility requests
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=333s)
+- **C0678** [Attack execution] Buy Ghost, two smokes, one Shrouded Step; smoke the CT as teammates move in and teleport around the Neon wall; avoid smokes that leave a side open
+  - When: First round B site execute as Omen
+  - Why: An open angle lets enemies scale out from city and make a crossfire
+  - VOD check: Check that the smoke setup closes the right angles
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=531s)
+- **C0785** [Attack execution] Place the first smoke on the first cover, then place the second smoke as a one-way covering the back site and B tower; place it high as a true one-way in the first round, or low if you want to teleport both up and down; then use Shrouded Step to fake and scout, check the minimap, and fight together with your teammates
+  - When: First round five-man execute on Corrode B with Omen smokes
+  - Why: A one-way plus a fake teleport scouts enemies and pressures them while you take a fight with your allies, instead of blindly walking in
+  - VOD check: Check the Omen smoke setup in round one and whether the first Shrouded Step is used as a fake or scouting tool
+  - Look for on screen: Look for the Omen placing the first smoke on the first cover, a high one-way smoke over back site and B tower, then Shrouded Step used to fake or scout while the minimap is checked.
+  - Exception: Low one-way placement depends on being willing to teleport into the site.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=236s)
+- **C0800** [Attack execution] Stay close enough to the site that your Omen Paranoia can flash for the Yoru, drop the Paranoia, clear left and right angles, and pinch with Yoru's ultimate; play with the group rather than far behind
+  - When: Playing a 4v3 post-plant style fight with Omen Paranoia and Yoru ultimate
+  - Why: Paranoia timing sets up the Yoru ultimate for a pinch and it decides the round
+  - VOD check: Check whether the Omen position is close enough to flash for the Yoru
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=1472s)
+- **C0894** [Attack execution] Bunny hop into the angle to bait shots and reveal, engage together with teammates, scale up together and jump spot again; smoke CT and the box, then teleport on top to scout beneath, peek on timing together, or go under the window; use fake Steps to pressure
+  - When: First round five-man A push as Omen with Classic, light shield, two smokes and two Steps
+  - Why: Many options keep the enemy guessing
+  - VOD check: Check the A site pathing
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=1830s)
+- **C0895** [Attack execution] Be aggressive and fast; start in front of teammates and scale up accordingly; if teammates run the short entry, speed up through your area so you can pinch enemies and support them
+  - When: Playing Omen in the first round on attack
+  - Why: Being slower than allies means they die alone and you cannot support
+  - VOD check: Check whether the Omen is behind teammates
+  - Exception: Precision is still more important than speed.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=1869s)
+- **C0932** [Attack execution] Use rechargeable or low-value utility such as Omen paranoia or a recon or flash to take the first space; jump spot the area and still expect a Chamber teleport and clear angles one at a time
+  - When: Clearing the initial space for B site
+  - Why: Using cheap utility keeps the valuable utility for the execute, and an empty jump spot does not prove the angle is empty
+  - VOD check: Check what utility is used for the first clear and whether angles are cleared one at a time
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=555s)
+- **C1305** [Attack execution] Scout first with the drone to find and suppress the Viper or other controller, then bombard the common defender angles with missiles and add a stun inside the lamps or on the site.
+  - When: Attacking A site on Bind with Tejo
+  - Why: Combining reveal, suppress, missile denial and stun takes extra space in a safe way and removes the defender's smoke or wall utility from the fight.
+  - VOD check: Look for the order drone, then missiles on common angles, then stun, before the team enters A.
+  - Look for on screen: Look for the Tejo opening the circular map overlay and placing missile strikes on common defender angles in A site after the drone scout; check stun placement near the lamps follows the missiles before the team enters A
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=961s)
+- **C1425** [Attack execution] Buy a Sheriff and use only the important smoke for the screens when pushing A, and try one-taps. Avoid pushing through the exposed A link position at all. Push through the belt, then decide whether to drop down and clear angle by angle.
+  - When: Playing Omen on Icebox attack in round one with a Sheriff
+  - Why: The A link position exposes you to many angles, so dropping down and clearing one angle at a time is cleaner.
+  - VOD check: Look for a player entering the exposed A link position.
+  - Exception: Mechanically confident players can contest more.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=355s)
+- **C1427** [Attack execution] Buy a Ghost with shrouded steps and two smokes, place one smoke at the main cover position and the other on top of the A nest, then clear inside your own smoke and contest from there. Aim to cover as many angles as possible.
+  - When: Omen first round on Icebox attack, option with a Ghost
+  - Why: The goal in the first round is to cover as many angles from the enemies as you can.
+  - VOD check: Look for the first round smoke positions and the buy.
+  - Look for on screen: Check buy: gold sidearm bought with shrouded steps and two smokes in the ability bar; then look for one smoke on the main cover position and one on top of the A nest before the player moves up inside the smoke
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=437s)
+- **C1428** [Attack execution] Buy a Classic, light shield, two smokes and two shrouded steps. Teleport into the corner and use the teleport as a recon tool, reveal yourself and see where the enemies are. Smoke the screens and the top of the generator, move up inside the smoke and isolate enemies into 1 versus 1 gunfights, before they hurt your teammates.
+  - When: Omen first round on Icebox attack, safe option with Classic
+  - Why: You make space for your allies and can also flank from behind.
+  - VOD check: Look for teleport use as recon and smokes used to isolate fights.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=515s)
+- **C1430** [Attack execution] Use the most important smoke to cover the back site and the screens so you can isolate the site into sectors. Fight for sector one, then two, then three, and move with your teammates above them (to the nest) to support them at the back site and clear the CT angles. Pick the secondary smoke by weapon, round and enemy positions.
+  - When: Taking A site on Icebox with Omen smokes
+  - Why: Isolating the site in sectors makes the fights manageable.
+  - VOD check: Look for the main smoke and the player moving with teammates.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=595s)
+- **C1431** [Attack execution] Use your utility mostly for yourself and for hurting the enemies. Do not stack smokes if Viper already does the wall. Buy paranoia and two smokes instead of steps, drop down and clear angles, take the ropes, use a one-way for the rafters and surprise.
+  - When: Double controller (Omen and Viper) on Icebox
+  - Why: Avoid duplicate smoke coverage with a second controller.
+  - VOD check: Check for stacked smokes when two controllers are present.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=718s)
+- **C1451** [Attack execution] Expect an early Kayo knife and an early Fade reveal for information and dodge them while pushing A. When you meet a one-way smoke on A, use a cage so teammates can cross it, and use a second cage to cover.
+  - When: Attacking A on Ascent against Kayo and Fade
+  - Why: These are very common early plays on Ascent.
+  - VOD check: Look for the team dodging these abilities.
+  - Look for on screen: Look for the team walking into a one-way smoke on Ascent A and a cage thrown to let teammates cross it, with a second cage covering; check that early knife and reveal abilities are dodged
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=354s)
+- **C1500** [Attack execution] Open the wall for teammates so they cross the area without fighting, then fight the enemies together.
+  - When: Pushing B on Icebox as Viper
+  - Why: Your teammates may die in a 50 versus 50 fight.
+  - VOD check: Check wall use.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=2524s)
+- **C1539** [Attack execution] Clear long properly, put a one-way smoke on top of the doorway, and then teleport into a smoke on the B site; or drop and take elbow control. On A, smoke the site and the truck plus lamps and teleport in from behind.
+  - When: Omen attacking B on Bind in round one
+  - Why: Gives the team a safe push and kills the enemy in lamps.
+  - VOD check: Check the Omen smoke and teleport positions.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=1548s)
+- **C1540** [Attack execution] Lead the push: do a fast aggressive push to one objective and give your allies the confidence to push in. Position your smokes for yourself as well as allies.
+  - When: First attack round as a controller or leader
+  - Why: Fast pushes in round one beat slow setups.
+  - VOD check: Check if the player runs forward from smokes or hangs behind.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=1720s)
+- **C1545** [Attack execution] Tell teammates to push fast B, throw a one-way smoke at the start, a second smoke into elbow, and teleport into the corner in elbow because the sound is identical to an elbow walk; commit into the teleport and put your crosshair at the likely angle; clear site, under hookah and long.
+  - When: Omen ultimate on Bind attack
+  - Why: About half of enemies rotate into elbow, about 30 percent anchor hookah and garden and give you the site, about 20 percent wait and may kill you.
+  - VOD check: Check if the player commits on ultimate teleport.
+  - Look for on screen: Look for the blue map sphere in the Omen's hands, then check whether he actually teleports and fights or backs out after placing it.
+  - Exception: Statistics are the coach's estimates.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=2008s)
+- **C1640** [Attack execution] C site is the default, A second, B last resort. In the first four to five rounds push C and A; try C three times in a row because C is the least guarded (max one Sentinel or two enemies) and the cleanest to play with refrag. Omen buys classic, light shield, two smokes and two shrouded steps; run in front of teammates, jump spot, smoke, jump spot again, then teleport in to support allies.
+  - When: Attacking on Lotus
+  - Why: C pushes are clean and easy to control with few teammate mistakes.
+  - VOD check: Check first rounds on Lotus.
+  - Look for on screen: Look at the first four or five attack rounds on Lotus: count how many go to C and A; check the Omen buy and the jump-spot, smoke, jump-spot, teleport sequence on entry.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=1629s)
+- **C1647** [Attack execution] Do not use that play. The smoke-in-the-city teleport pick is only good in eco or half-buy rounds when you are 90 percent sure enemies rotated; with a numbers and economy advantage, give your teammates smokes when pushing C.
+  - When: Playing a tricky Omen smoke and teleport when team has numbers and an economy advantage
+  - Why: It does not work on Lotus because the map is not close quarters and enemies need not use that route.
+  - VOD check: Check whether the play fits the economy.
+  - Exception: Eco or half-buy rounds.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=1993s)
+- **C1679** [Attack execution] Always pre-aim the top position because an Omen teleport or a Jett or Neon using the ropes can kill you; never peek from the belt without recon and initiator utility; do not swing 50/50 without the teleport. Keep the crosshair higher on top-to-bottom clearing.
+  - When: Pushing onto the belt
+  - Why: Enemies can come from above by ropes or teleport.
+  - VOD check: Check pre-aims at the belt.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=560s)
+- **C1787** [Attack execution] Abuse mid and B: send one teammate through B main to lurk while four push through mid with the spike; with Omen buy classic, light shield, two smokes and two flash/step utility; smoke the usual spots and push with allies onto the site
+  - When: First round on Split attack when enemies have no Sage
+  - Why: Without a Sage wall, mid and B are weak points for the enemy
+  - VOD check: Check round one choice vs. the enemy composition
+  - Exception: Enemy Sage or two Sentinels changes this
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=436s)
+- **C1790** [Attack execution] Avoid pushing B in round one when the enemy has Sage and Breach; if you do, use an aggressive Omen execute (smoke to cover going out, smoke tower, teleport to a position with six different follow-ups) and do not overuse it: two or three times a match, fake it other times
+  - When: Pushing B site on Split in round one
+  - Why: Sage wall and a Breach flashless Aftershock can stomp the push; enemy executes are easier to read the more often you repeat them
+  - VOD check: Check frequency of repeated executes
+  - Exception: Not for use every round
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=630s)
+- **C1800** [Attack execution] Throw a smoke, the one-way or the regular default, for W so both angles are not open and the enemy is isolated; the controller needs to cover one angle
+  - When: Two or more teammates contest mid on Split
+  - Why: Two open angles at once are too many to contest
+  - VOD check: Check whether the smoke is placed on mid contests
+  - Look for on screen: Look for a smoke or one-way placed when two or more teammates contest mid, covering one angle so the enemy is isolated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1200s)
+- **C1881** [Attack execution] Buy Ghost, flash and fake out, or fake out and two teleports; push B for three rounds in a row to create an unpredictable pattern, then fake in the fourth round
+  - When: Attacking Breeze round one with Yoru and when the enemy has no Sentinel or Viper
+  - Why: Repeating one site three times builds mental pressure on one site and the fake works in the fourth round
+  - VOD check: Check pattern of site pushes
+  - Exception: Only when map design and compositions allow
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1652s)
+- **C1915** [Attack execution] Make sure nobody dies in B main before your execute: clear every corner, use a double bait, pop flashes, Cypher camera, Skye flash, jump spots, and your own Boom Bot or nade; on A use Cypher camera, Omen flash on contact, Sova recon dart at elbow; take the elbow first about 90 percent of the time and then execute
+  - When: Pushing B main or A on Sunset
+  - Why: Dying early in the main area ruins executes
+  - VOD check: Check utility used before execute
+  - Look for on screen: Look for recon or camera utility (Cypher camera, Skye flash or hawk, Sova dart) placed before anyone walks into B main or A elbow; check no teammate dies in B main before the execute and elbow is taken first
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=2004s)
+- **C1916** [Attack execution] Keep five-man executes while they work, then pressure mid and fight for top mid and market control; split enemies apart or lurk if they never fight for mid; ask the controller for the top mid smoke
+  - When: Five-man executes stop working
+  - Why: Without top mid and market control you lose info and defense gets easier for the enemy
+  - VOD check: Check mid control and smoke requests
+  - Look for on screen: Look for the attack team contesting mid and market control (top mid area near the tower and wall) with a smoke on top mid requested from the controller when five-man executes stop working
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=2081s)
+- **C1945** [Attack execution] Either do an aggressive Omen play to kill him before he kills teammates behind you, or push slowly and destroy his utility before entering the site; wait for an undisciplined mistake; sometimes take a risky play to catch enemies off guard if your teammates can play refrag
+  - When: Attacking against Cypher after the Cypher buffs
+  - Why: Cypher utility can cost your team the round
+  - VOD check: Check how the player deals with Cypher utility
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=700s)
+- **C1968** [Attack execution] Throw an instant smoke to prevent enemies from peeking teammates and use no one-way because enemies who peek through a smoke can be killed with the Judge; time executes with initiators and communicate rather than giving them silent treatment
+  - When: Playing Jett with a close range weapon on Haven
+  - Why: A dive duelist's timing depends on initiator flashes
+  - VOD check: Check communication with initiators on executes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=977s)
+- **C1986** [Attack execution] Slow down. Wait, spam the smoke and use recon like a Sova drone to reveal enemies instead of pushing through a choke guarded by close-range weapons such as Judges
+  - When: A fast push into a site where the enemy Omen instant-smoked main and your own suppression showed enemies inside it, and a teammate already called that enemies play close to the smoke
+  - Why: A delay of a few seconds is better than walking into a choke held by shotguns, a mistake that cannot be fixed after you commit
+  - VOD check: Team pushes through a smoke choke after an info call that enemies are holding it close-range
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=580s)
+- **C2002** [Attack execution] Be unpredictable. Change your play or execute slightly if a play fails twice in a row, and apply small micro-changes even when something works
+  - When: The enemy team has run the same execute that already failed two times (same Jett updraft, Viper wall, plant spot and Chamber lurk)
+  - Why: You cannot execute a site five times the same way, enemies counter predictable plays
+  - VOD check: Team repeats the identical execute after it failed twice
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=577s)
+- **C2003** [Attack execution] Search for solo kills to equalize the numbers, for example catching enemies rotating from B to A. With Omen ultimate you can pick up the spike or reconnect with teammates at any time, so you do not need to stay glued to them
+  - When: You are at a numbers disadvantage on attack, or you have your ultimate, with a teammate holding the spike
+  - Why: A 2v4 post-plant is hard in a game with so many abilities, and solo kills create an advantage
+  - VOD check: Omen at a disadvantage stays passive instead of picking off rotating enemies
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=617s)
+- **C2020** [Attack execution] Place the first one-way smoke on top of the box to block vision of enemies on the rafters, then place the second lethal smoke for B tower, flash the back side or site for your team, then teleport inside the one-way and use your second teleport to make around six different outplays. Use the smoke to isolate an enemy Reyna into a 1v1 and get a surprise shorty kill, then spam smoke into CT to distract Killjoy so your Jett can kill her
+  - When: You play Omen on B site on attack on Split with a signature aggressive execute
+  - Why: The setup gives many unpredictable positions and isolates enemies
+  - VOD check: Omen on Split B attack uses no one-way or teleport trick and relies on mechanics
+  - Look for on screen: Look for two smoke circles around Split B (one over the box, one for B tower) and an Omen position beside them before the teleport and entry.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=347s)
+- **C2067** [Attack execution] Your primary focus is finding a chance to close the gap with enemies and outplay them using utility. Use smoke to surprise enemies with running guns, flash an enemy Omen who hit teammates and teleport to a safe location so he cannot hear you, and after the kill do not immediately take the Vandal if you heard another enemy
+  - When: You are in a bonus round on attack with close-range weapons
+  - Why: Hidden location and flash keep you unnoticed
+  - VOD check: Bonus-round team plays slow and passive
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=262s)
+- **C2069** [Attack execution] Smoke two choke points for your team, use paranoia for the third angle, then teleport to the middle of the bomb site where you can surprise enemies and support teammates regardless of the fight they pick
+  - When: You are Omen attacking B site on Lotus with a standard execute
+  - Why: It covers all angles from which your team can die
+  - VOD check: Omen on Lotus B has no smoke plan for the chokes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=340s)
+- **C2073** [Attack execution] Buy Classic, light shield, two teleports and two smokes. Place one smoke in the middle of the bomb site and one on top of the truck to cover all angles where your team can die when pushing from short. Use shrouded step on top of the truck while jumping into the teleporter at the same time to mask the sound. Enemies think you are rotating to B, so their B to A rotation is slower. Then make outplays, for example jump into lamps and kill enemies between your team
+  - When: You are Omen on attack on Bind in the first round
+  - Why: The sound mask hides where you are and splits enemy attention
+  - VOD check: Omen on Bind attack does not use the truck setup or the hidden teleport on the first round
+  - Look for on screen: Look at the first attack round buy: classic, light shield, two teleports and two smokes bought; then check for smokes on the truck and site middle on the push.
+  - Exception: The coach says it works in any round, especially the first.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=501s)
+- **C2078** [Attack execution] Use one smoke for the CT and back-side cross and the second smoke to cover Heaven. Drop the Heaven smoke right here and not at the very back so that players under Heaven are smoked off into a one-way and players running out of Heaven cannot hit you from the left. This depends on team economy and whether you want an aggressive outplay, but this is the first round and default setup
+  - When: You are Omen pushing B site on Pearl
+  - Why: Covers all angles from which teammates could be killed
+  - VOD check: Heaven smoke placed too deep on Pearl B
+  - Look for on screen: Look for the Omen aiming view and where the blue dome sits: it should cover the front of the Heaven (upper) area, not land far past the site entrance.
+  - Exception: Changes with team economy and aggressive outplay plans.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=45s)
+- **C2113** [Attack execution] Buy a Classic, two smokes, two teleports and light shield. At the start, jump spot enemies in C long to reveal them and see if someone is behind the mound. Then give your teammates the proper default smokes for C, and primarily teleport into the safe corner shown while teammates pressure the back of the site, to make a sandwich
+  - When: Omen attack on C site of Lotus in the first round
+  - Why: Safe teleport corner avoids exposure
+  - VOD check: Omen on Lotus C throws aggressive smokes and dies
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=205s)
+- **C2119** [Attack execution] Use the smoke on long to block enemy vision when teammates are dying to enemies with an Operator, safely and slowly take every inch of the map one by one with Omen smokes to control what the enemy does and protect teammates. Even a single Tower smoke is fine for an A execute
+  - When: You do a slow A site execute on Haven with Omen and your teammates lose gunfights on long
+  - Why: Slowly navigating teammates prevents losing the long area
+  - VOD check: Omen has only one smoke and stands passively
+  - Look for on screen: Look for Omen aiming his smoke sphere (blue ring with distance bar) toward long and also a single tower smoke on A before the execute; check how many smokes are thrown and whether Omen moves up rather than standing still
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=500s)
+- **C2124** [Attack execution] Bind is the best map for Omen in ranked solo queue; if you have below 60 percent win rate there you are unlucky or do not know the agent. To clear B long: stand by the barrier, equip your teleport, aim underneath the line on the billboard, teleport as soon as the barrier drops and pre-aim at the head level
+  - When: You play Omen on Bind
+  - Why: Enemies never expect this play and you shoot faster
+  - VOD check: Omen enters B long without pre-aim
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=740s)
+- **C2125** [Attack execution] Think about prioritization and order of smokes. The most important single smoke is city on B, throw it as a one-way. The first smoke goes at the first angle where your most aggressive teammate will engage. If kale in the window is more aggressive than the Cipher in B long, throw city first and then the elbow smoke. These are the perfect default smokes for a B push
+  - When: You are Omen pushing B site on Bind and setting default smokes
+  - Why: Smoke order should follow who will fight first
+  - VOD check: Omen throws the elbow smoke first with no consideration
+  - Look for on screen: Check smoke order on a B push: city one-way smoke thrown first when the window teammate is the most aggressive, then the elbow smoke; look at which angle the first teammate engages and which smoke goes down first
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=815s)
+- **C2261** [Attack execution] Slow down and be methodical: smoke the area on top of the Gen, smoke the short area, flash enemies in the Gen, smart ping the spot you want to teleport, then teleport on top of the Gen
+  - When: Omen player rushes an execute without a plan
+  - Why: Taking time to combine smokes, flash and teleport gives a clean execute instead of a rushed one that gets the player killed
+  - VOD check: Look for execution rounds where the Omen uses abilities in the wrong order or skips pings and smokes before teleporting
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=PtkPZ8k2bSE&t=329s)
+- **C2268** [Attack execution] Buy Frenzy, two smokes and two shrouded steps, smoke the chosen spots instantly when the round starts, and push aggressively with teammates clearing everything one by one
+  - When: Omen in the first attack round on Fracture doing a 4-1 split
+  - Why: A fast smoke start covers the push and lets the team clear together
+  - VOD check: Check Omen buy and whether smokes go down at round start
+  - Look for on screen: At round start check the Omen buy screen shows Shrouded Step at full (two charges) plus the smokes and Frenzy, then check smokes are thrown as soon as the round timer begins.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=124s)
+- **C2272** [Attack execution] Smoke the top of the site and teleport inside the smoke from a position that gives cover, or use a one-way smoke and drop on the enemy; always find cover before teleporting, never teleport into open ground, and do not waste your flash
+  - When: Omen wants to make an aggressive play on Fracture against a weak buy or at a site
+  - Why: Landing in open space without smokes or cover gets Omen killed, a smoke gives cover and surprise
+  - VOD check: Check whether the Omen has smokes or cover at the teleport destination and whether flash was wasted
+  - Look for on screen: Look for the Omen standing in or arriving at purple smoke, and check that a wall or box is next to the arrival spot and that no flash was thrown beforehand.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=289s)
+- **C2292** [Attack execution] Place the side smoke deeper towards the enemies, use the teleport at the same time as shrouded step to mask the sound, and nail down the jump from the truck into the Lamps so the enemies do not hear you; after smoking, extend the push, even toward A Short
+  - When: Omen on Bind attack using the truck smoke and teleport
+  - Why: The sound of your teleport and jump gives away the position
+  - VOD check: Check noise while moving to teleport positions
+  - Look for on screen: Look for the Omen aiming a smoke near the truck right at round start, and for footstep noise while he walks to the teleport spot.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=613s)
+- **C2293** [Attack execution] Teleport on top of the wall and clear the long area first with the crosshair high and slightly left, wait for the barrier to go down, then peek and kill the enemy; after clearing long, throw the flash for the window push
+  - When: Omen clears the Bind B long area before the execute
+  - Why: Teammates will not push into the window until the long area is cleared
+  - VOD check: Check clearing order and flash timing
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=659s)
+- **C2306** [Attack execution] Use Paranoia and push from the right side, not from the left over the boxes, to eliminate one angle and close the gap, aiming for a closer range where a Judge can get a three-tap kill
+  - When: Omen pushing from the smoke on Bind attack and the enemy is in the window area
+  - Why: Closing the distance to a closer range suits the shotgun and removes an angle
+  - VOD check: Check whether the player uses Paranoia and chooses the side of the smoke to push
+  - Look for on screen: Check the push toward B Window from the smoke: the player should use Paranoia and take the right side of the smoke, not climb the box on the left; see the box on the left and the open orange hall on the right as the two options.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=437s)
+- **C2308** [Attack execution] Use the teleporter while using shrouded step to mask footsteps; it also delays enemy pushes toward B as they must worry that someone is in the teleporter; about 95 percent of the time enemies do not counter it
+  - When: Omen on Bind attack doing the truck play
+  - Why: The teleport covers footsteps and creates doubt for the enemy
+  - VOD check: Check footsteps and teleport sounds
+  - Look for on screen: Look for Omen using the teleporter while Shrouded Step is active (footstep sound masked) and check whether enemies delay toward B after hearing it; the ally silhouette marks a teammate near the truck play
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=513s)
+- **C2310** [Attack execution] Smoke two spots, flash the enemies, teleport inside the cubby location and engage the enemies at close range, using audio and the minimap and the enemy positions from previous rounds
+  - When: Omen aggressive play through the window on Bind
+  - Why: The cubby gives close-range advantage and it works many times
+  - VOD check: Check the use of audio and minimap before the play
+  - Look for on screen: Look for Omen using two smokes then a flash then a teleport into the cubby to fight at close range; check on the minimap that the enemy position matches earlier rounds
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=554s)
+- **C2318** [Attack execution] Throw two smokes, close the gap with a teleport while teammates flash, take as much space as possible and consider extending the push to backstab enemies, accepting some riskier aggression
+  - When: Omen pushing A on Pearl with the team pushing A main in the first round
+  - Why: Taking space with teammates flashing gives numbers advantage
+  - VOD check: Check whether the Omen uses smokes and teleport at the right time with teammates
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=40s)
+- **C2328** [Attack execution] Do not contest B main directly; teleport to a position and clear the angles for teammates, surprising the Chamber with Operator; if the Chamber played aggressive A in the previous round and you won the previous round on B, expect him to play B
+  - When: Attacking Pearl B main with Omen against a Chamber who could hold with the Operator
+  - Why: Contesting B directly is too dangerous with Omen against an Operator
+  - VOD check: Check how the player enters B main
+  - Look for on screen: Compare the orange icon position (likely the enemy Chamber hold) with where the attackers teleport and clear angles; look for no direct B main contest
+  - Exception: Based on a read of previous rounds.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=364s)
+- **C2416** [Attack execution] The default smoke on the market area is fine, but when supporting teammates a one-way smoke up there prevents peeking the market, and in an execute you can smoke two spots and teleport below the one-way; the one-way also works in post plant when enemies push from market or CT
+  - When: Omen on attack on Ascent B pushing with smokes
+  - Why: One-way setups cannot be peeked and enemies are dead if they try
+  - VOD check: Check the market smoke
+  - Look for on screen: Check that an Omen smoke sphere sits in the market-side passage (dark purple dome filling the archway); one-way variant: smoke sits high so the player can stand below it and see out, and no enemy peeks the market through it
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=916s)
+- **C2465** [Attack execution] Smoke the top of the site, throw a one-way smoke on top of the C area, push long with teammates, clear angles, teleport on top of your smoke and use the second teleport to outmaneuver enemies
+  - When: First round as Omen on Haven attack
+  - Why: You take control of the round yourself while the smoke also blocks the long tower and the short angle for teammates; you do not know teammates in round one so rely on your own capability while supporting them
+  - VOD check: Look at Omen smoke placement and aggressive teleport in the first round
+  - Exception: After three or four rounds you can rely on more default setups once you know teammates.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=355s)
+- **C2516** [Attack execution] Keep pressure on several areas of the map with smokes, a fake teleport audible from main and short, and aggressive contests so the defense keeps a player anchored on the site and rotates slowly
+  - When: Attacking with a double controller setup or default pressure
+  - Why: Enemies do not know where the real push will go
+  - VOD check: Look for fake or pressure utility early in the round
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=s5VN_PJc6d4&t=270s)
+- **C2540** [Attack execution] Smoke to protect teammates picking market, smoke CT, flash the stairs, then teleport onto the small cubby area you created instead of directly into the smoke, because enemies may be inside the smoke or on its edge; from there clear the nearby angles for teammates and use the second teleport behind enemies or push through the smoke
+  - When: Pushing B site on Ascent with passive teammates as Omen
+  - Why: Your job is to make pressure so teammates can enter the front area of the site; you do not need to be the entry fragger
+  - VOD check: Look for the three smokes plus flash plus teleport sequence and where the teleport lands
+  - Exception: One enemy may stand in the teleport spot, which is a gamble based on previous rounds.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=150s)
+- **C2543** [Attack execution] Set a 90 degree smoke so teammates are covered from screens and elbow, a tower smoke up top, flash the enemies on the left, then teleport into your smoke; from there clear the CT area and backstab enemies, or push from the smoke along the right side with your crosshair ready; do the smokes as teammates pick angles so they are never exposed
+  - When: Executing A site on Split with passive teammates as Omen
+  - Why: The smokes cover teammates from the screens and elbow area and let them push through the choke point while you play aggressively
+  - VOD check: Look for smoke timing relative to teammates and whether the flash goes left where teammates usually die
+  - Exception: Gives enemies more room but protects teammates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=420s)
+- **C2544** [Attack execution] Vary the play: teleport into the cubby location instead of into the smoke, and teleport slightly further forward
+  - When: Enemies have read your repeated Omen play on Split A site
+  - Why: Enemies who read the repeated play kill you in the smoke
+  - VOD check: Check for repeated identical plays
+  - Look for on screen: Check the two Dark Cover orbs land in A main, then look at whether the Omen teleports to the cubby spot instead of the smoke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=630s)
+- **C2551** [Attack execution] Go through the cave, not the shop; jump spot enemies or pick them from the elevated position; place a smoke on top of the bridge for post plant and to cover angles, a mid air smoke, flash the left or right (right if enemies may hold the corner waiting for your teleport), and teleport as the smoke goes down; then place your crosshair where you saw enemies in previous rounds
+  - When: Pushing A site on Breeze as secondary duelist with a Viper smoke
+  - Why: The shop has Operator and shotgun danger, and dying in cave to an Operator is avoidable
+  - VOD check: Look for pushing A through cave versus shop
+  - Look for on screen: Check the Omen plays as a duelist when another controller is present, not as a smoker.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=1265s)
+- **C2552** [Attack execution] Come to the angle, jump and teleport behind the box, pick enemies above or below, drop down and clear B main with allies, and wait until you and your allies reach the same position before executing; always jump while teleporting
+  - When: Taking B control on Icebox as Omen
+  - Why: From elevation you and your allies below make it hard for enemies to kill both
+  - VOD check: Look for the box teleport before the execute
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=1430s)
+- **C2553** [Attack execution] Smoke CT area, smoke the right side of the tower, flash the enemies on and below the tower, teleport into the cubby position you created and pick enemies behind the CT smoke, push through the smoke to kitchen, or shoot through a gap in the smoke at enemies behind the site
+  - When: Executing B site on Icebox as Omen
+  - Why: The cubby has several options and unpredictable play
+  - VOD check: Look for the same smoke and teleport pattern
+  - Look for on screen: Look for the teleport ring being placed on a cubby-style spot next to the smoke (not inside the smoke) on Icebox B; check the CT smoke and tower-side smoke are already down and the flash has gone before the teleport
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=1550s)
+- **C2708** [Attack execution] Do not push A main or B main; take mid or the short area instead
+  - When: First round on attack on Ascent against a team with Viper, Killjoy and Sage
+  - Why: The coach says pushing the main entrances into Viper, Killjoy and Sage utility in round one is a bad idea (his sentence is cut off, the reason is implied)
+  - VOD check: Check whether the team runs into A main or B main on round one against that composition
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AnHDMOUjZ4c&t=70s)
+  - ⚠ Coaches disagree: C0165 and C1182 push or clear through main first, C2708 says do not push A or B main
+- **C2755** [Attack execution] Place the smoke so enemies can only pick you from one area and are at a disadvantage when peeking through it; avoid the smoke that lets enemies play inside it and drop on you.
+  - When: Omen smoking the B market area
+  - Why: In a good smoke the peekers cannot see you but you can see them in the middle of the smoke; the bad smoke gave enemies several angles.
+  - VOD check: Check B market smokes and where enemies can peek from.
+  - Look for on screen: Look for the smoke at the market awnings and check from which single side enemies can peek the player, and whether enemies can stand inside the smoke.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=525s)
+- **C2789** [Attack execution] Do not wide swing; let allies go first but stay close enough to refrag them, and use utility or a jump spot and the minimap to see whether enemies hold with an Operator or double setup.
+  - When: Clearing the B main or A main areas as Omen on attack
+  - Why: Wide swinging gets you killed alone; clearing angles safely is how you enter.
+  - VOD check: Check whether the Omen swings wide ahead of allies.
+  - Look for on screen: Check Omen stays behind teammates at B main near the shutter and not wide-swinging; use the minimap to see allies ahead.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=324s)
+- **C2790** [Attack execution] Smoke the stairs, teleport into your own smoke, then use it to push enemies into market, kill them in speedway, or teleport back into the smoke and close the doors for allies; do not teleport on top of the wrong spot.
+  - When: Omen aggressive B execute in the first round
+  - Why: The smoke covers the teleport and gives pressure; it is high risk and high reward, so read enemy movement, the minimap and sound.
+  - VOD check: Check smoke and teleport positions and whether the Omen reads the minimap.
+  - Look for on screen: Check the Omen Shrouded Step lands in or near the stairs smoke (not on a wrong spot) and that the minimap is read before teleporting.
+  - Exception: Coach calls his own teleport onto the wrong position a monkey move.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=364s)
+- **C2794** [Attack execution] Throw the first smoke to cover the top and bottom of the rafters, the second smoke on the edge of the doorway at the short area toward enemy lines, then flash allies at the generator and push in together closing the doors.
+  - When: Default A site execute as Omen
+  - Why: A smoke that does not cover the rafters is bad because enemies can pick you from the wall up there.
+  - VOD check: Check where the rafters smoke lands.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=565s)
+- **C2796** [Attack execution] Throw the smoke in the generator or short area, a second smoke inside the generator or on the box, flash enemies, then teleport on or under the generator to give space for allies pushing A main.
+  - When: Aggressive A site execute as Omen
+  - Why: It puts pressure on the enemies; you do not need to entry frag, but watch the minimap and listen to where allies are being killed to help them.
+  - VOD check: Check smoke, flash and teleport timing.
+  - Look for on screen: Check order: smoke on the generator or short, second smoke inside the generator or on the box, flash, then teleport onto or under the generator.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=685s)
+- **C2819** [Attack execution] Buy heavy shield, a good weapon such as the Judge if short on money, two smokes and a Shrouded Step; clear long with allies, smoke the site and boxes, flash the site and short, and teleport to sandwich enemies in short.
+  - When: Omen executing A site on Haven
+  - Why: The two smokes cover allies from long and tower and from the tower position toward short; Omen needs two smokes and Paranoia is optional.
+  - VOD check: Check Omen utility used on the A execute.
+  - Look for on screen: At the A execute buy, check the shield (heavy) and weapon (for example Judge if low on money) on the buy screen, then that two smokes and a Shrouded Step are bought and used
+  - Exception: Economy is agent specific; Jett needs only one smoke, Tailwind and a good gun.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tWxLQ_oTSjs&t=1822s)
+- **C2910** [Attack execution] Place one smoke more aggressively but smartly, so you, Jett and Raze can enter the site with dash or satchel without repercussions. Flash the area for allies, then either check behind or push enemies from the smoke while watching the dangerous angles and keeping good crosshair placement as you enter.
+  - When: Playing Omen on an A Site execute on Split
+  - Why: That aggressive smoke lets you take fights once you have the gun, and is better than the deeper smokes the coach compared it to.
+  - VOD check: Check where the Omen smokes land and whether the team enters through them.
+  - Exception: Patch/meta dependent (video date). Omen executes are a bit slower than Jett's.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=707s)
+- **C2914** [Attack execution] Start placing smokes from the earlier position the coach points at, and put the first smoke at the spot he shows, since without it you cannot enter the site.
+  - When: Playing Omen when pushing and smoking A site on attack (the match is on Bind)
+  - Why: The first smoke is what makes entering A site possible.
+  - VOD check: Look at the Omen smoke order before the A site entry and whether the first smoke lands in the key entry spot.
+  - Look for on screen: Look for Omen holding the smoke orb at the archway and the first smoke landing on the entry spot of A site before the team walks in.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pb8juULzc94&t=251s)
+- **C3048** [Attack execution] Do not smoke heaven because that smoke is pointless; smoke truck and the bomb site instead if you are the only or main smoker of your team, and teleport behind the enemies
+  - When: Playing Omen on Bind and engaging onto A site
+  - Why: It is the best way to engage a site as Omen; Heaven smoke does not block the useful angles
+  - VOD check: Check where the Omen smokes on A site and whether the smokes block the real defender angles
+  - Look for on screen: Look at where the Omen places the teleport ring and smokes on Bind A: check that smokes cover truck and the bomb site and not heaven, and that the teleport lands behind the defenders
+  - Exception: If another smoker covers it.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gPuV7yso3_Q&t=166s)
+- **C3050** [Attack execution] Smoke the same part of the map for many rounds in a row and then push that part in one round to surprise the enemies
+  - When: Playing Omen or Brimstone as the main smoker
+  - Why: Enemies get used to it and relax, so the push surprises them (the free Omen or Brimstone round)
+  - VOD check: Check smoke habits across rounds and whether a push follows the repeated smokes
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gPuV7yso3_Q&t=568s)
+- **C3100** [Attack execution] Smoke the cross with a push and use available smokes (Omen, Cypher cages and Jett smokes); counter an enemy Operator with utility and ultimate rather than peeking it
+  - When: Pushing a site on attack
+  - Why: Without a smoke the enemy in the cross or screens kills you; seven smokes are available between Omen, Cypher and Jett
+  - VOD check: Look at whether pushes go without smoking a cross
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=3162s)
+- **C3149** [Attack execution] Do not teleport with the bomb alone into the enemy side and do not let the bomb carrier go alone
+  - When: Omen on attack carrying the bomb
+  - Why: If the Omen dies the whole round falls apart and no one can refrag
+  - VOD check: Look for lone bomb carriers
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=1070s)
+- **C3506** [Attack execution] Attack with two players from the sewers and one from the B link side who breaks the wall; use the penetrable box as cover, then all three spam the wall and drop Raze or Brimstone utility to clear it
+  - When: Contesting Split mid from the sewers and B link
+  - Why: Two from the sewers can trade each other against Raze or Brimstone setups and the third breaks the wall and covers them
+  - VOD check: Check the entry positions into mid and the trade distance between players
+  - Look for on screen: Look for attackers entering Mid Bottom next to the wooden crate stack and using it as cover while shooting at the wall ahead; check spacing between the three players.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=faGL3vgG1OU&t=473s)
+- **C3508** [Attack execution] Put Brimstone in B main to smoke the stairs, B alley and the other needed spots; put Sage in mid and have her wall the ropes to block the fast rotation from A
+  - When: Attacking B on Split with Brimstone and Sage
+  - Why: Three smokes cover the entry for the two in B main while heaven players clear their side; the wall stops the A rotation
+  - VOD check: Look for smoke placement in B main and wall placement near the ropes
+  - Look for on screen: Look for Brimstone smokes landing on B main stairs and B alley and a Sage wall near the ropes in mid, matched against the callouts B Main and Mid on the minimap.
+  - Exception: Brimstone and Sage specifics are from 2020 closed beta; Patch/meta dependent
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=faGL3vgG1OU&t=670s)
+- **C3610** [Attack execution] Use the toxin screen from the leaf spot with the lineup: aim at the corner of the leaf and put the line ending against the corner of the building wall so the wall covers the heaven side of A site and blocks vision from the ramp and above A rafters; then clear corners and enter with the team and use other smokes.
+  - When: Attacking Split A site as Viper
+  - Why: The one ability covers the heaven side, so you only need to clear the site corners.
+  - VOD check: Check Viper's wall placement and whether the team enters while it is active.
+  - Look for on screen: Look for Viper standing by the leaf spot at the fence and putting the wall line on the leaf corner, with the team entering A while the wall is up
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=1202s)
+- **C3704** [Attack execution] Combine a smoke on the mid area, the ultimate at lamps/truck and connector, and a molotov into the sniper's nest, then attack from short and bathrooms so the only threat is the site hiding spots.
+  - When: Attack on Bind A site with Brimstone and teammates entering from A short and bathrooms
+  - Why: Three abilities from one agent cover the entrances and the sniper so teammates can enter.
+  - VOD check: Check whether the A execute covers mid, sniper nest and entrances before entering.
+  - Look for on screen: Look for the orange ultimate circle placed on the lamps/truck and connector area before the A execute, with a molotov and smoke also thrown before the team enters from short and bathrooms.
+  - Exception: Patch/meta dependent (closed beta video; ultimate and layout changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=169s)
+- **D0184** [Attack execution] Run the same one-way smoke again, but put a chamber outlaw or similar punish to kill anyone peeking for info.
+  - When: The attacking team has walked up to C with a one-way smoke and contacted for three rounds in a row.
+  - Why: The defense has to respect the repeated walk-up, so you can punish the peek.
+  - VOD check: Compare round-to-round setups and see whether the team exploits what defenders have learned.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=3142s)
+- **D0185** [Attack execution] Throw early smokes to deny info, such as a top C one-way or brick smoke, then flash and scale in with only one smoke instead of both.
+  - When: A team attacks and wants contact pops to work.
+  - Why: Denying info makes contact pops possible, and keeping utility lets you play the follow-up.
+  - VOD check: Look at whether early smokes deny info before the team makes contact.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=3646s)
+- **D0224** [Attack execution] Slide through the mail smoke to kill the Clove, and pivot to A ramp if you cannot get onto site.
+  - When: Attacking A on Split as Neon against a Clove.
+  - Why: It was his most successful play, three out of three on sliding through the mail smoke.
+  - VOD check: Look for slides through mail smoke and the pivot to ramp.
+  - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=2421s)
+- **D0271** [Attack execution] Take the drop fight when the defenders have no player who can hold top B site, such as Jett, Omen or Chamber.
+  - When: Dropping into Haven B site on attack and deciding whether to take the fight
+  - Why: The drop fight is normally 50/50 or worse because of the top site off angle. With nobody there, you do not need to worry about that angle.
+  - VOD check: Look at the enemy agents and whether anyone can cover top B site before the team drops in.
+  - Look for on screen: At the moment of the drop check the enemy agent portraits in the top bar for Jett, Omen or Chamber before taking the fight.
+  - Exception: Against Jett, Omen or Chamber on defense, the top site angle makes the fight worse than 50/50.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=545s)
+- **D0326** [Attack execution] Dash and insta one-way smoke so the Clove cannot trade after you get the kill.
+  - When: Jett entering Ascent when you know the enemy is scaling lane
+  - Why: The one-way smoke after the dash stops the trade and counters their positioning.
+  - VOD check: Check whether the Jett throws the smoke immediately after the dash and the enemy cannot trade.
+  - Look for on screen: Look for Jett dash and an immediate smoke thrown in the same moment next to the crates; check whether a Clove can trade after the kill or the smoke blocks the line
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=2071s)
+- **D0331** [Attack execution] Do not waste the dash: double smoke and scale with the Neon, and dash forward to get better spacing with the Neon while the dash is active. A solo Jett might smoke dash to pull the crosshair of the market player instead.
+  - When: Jett on Ascent attack with a Neon teammate
+  - Why: With a Neon teammate you do not need to use the dash on your own.
+  - VOD check: Check whether the Jett scales with the Neon and keeps the dash.
+  - Look for on screen: Look for Jett throwing smokes and then moving forward with visible speed streaks while a Neon is alongside; check whether the dash is still available afterwards
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=2574s)
+- **D0442** [Attack execution] Send the Fade prowler early to clear B main, then wall, back up, jump out, throw molly, smoke, throw a high flash, jump out, and clear close right.
+  - When: Executing B on Summit attack with Phoenix, Fade, and Clove or Omen-style smokes
+  - Why: Dopai calls the Phoenix B execute really strong; the wall and flash clear anyone close so you can scale out.
+  - VOD check: Check the order of utility in the B execute: prowler, wall, molly, smoke, flash, jump out.
+  - Exception: Patch/meta dependent (video date, Phoenix recently returning to the meta; Summit is new).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=496s)
+- **D0467** [Attack execution] Plan in steps. Step one is to peek off the drone and take space. Step two is to scale to back site and drop smokes. Then pick one route (for example the right side), plan where to go for the post plant, and set up a crossfire there, such as holding the walk up and then peeking out.
+  - When: Planning a Breeze execute with Clove and a drone
+  - Why: Having steps means you know what to do after you make it through the choke.
+  - VOD check: Check if each step of the plan happens in order: drone peek, scale, smokes, post-plant crossfire.
+  - Look for on screen: On footage look for the steps in order: drone peek, scale to back site, smokes, then a post-plant crossfire; compare the route with the lines on the strategy board.
+  - Exception: Example only; Dopai chose the right-side route just for the example. Callouts in captions are garbled.
+  - said by dopai (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=ze8hjbrOI-U&t=658s)
+- **D0480** [Attack execution] If the drone cleared close left, scout right side with Clove, or go left and scale with the drone since it cleared the close space. If you know you won the round, play safe.
+  - When: Using the drone to decide where to scale
+  - Why: Using drone info avoids random decisions; when ahead, you do not need risky plays.
+  - VOD check: Check whether the player's route matches where the drone cleared.
+  - said by dopai (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=ze8hjbrOI-U&t=587s)
+- **D0622** [Attack execution] Cross the barrier instantly after smoking, which the ramp player and lower player cannot punish; go fast, as Clove can instant smoke and run across
+  - When: Executing onto A site with smokes on Split
+  - Why: Speed beats the defenders who rely on the smoke fading
+  - VOD check: Check how fast the team crosses after the smoke
+  - Look for on screen: Look for the team running across the barrier area as soon as the smoke lands (within about a second), and note any player waiting after the smoke is up
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lSxYHTNABuo&t=744s)
+- **D0672** [Attack execution] Jump into the smoke and use a jump spot to clear close left and bait bullets, then swing out for the kill
+  - When: Controller entering a site first after seeing a camera and no enemy
+  - Why: It makes it harder to be instantly killed
+  - VOD check: Check use of smoke and jump spot
+  - Exception: Fighting is good with light shields and a classic against a Cypher
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hcXBI5jq7nQ&t=37s)
+- **D0704** [Attack execution] Throw the util for teammates and try to go with them, then play close to your smoke; if the wall delays you, wait a fuel cycle before pushing
+  - When: Viper on Icebox attack
+  - Why: You throw utility for teammates and not lurking
+  - VOD check: None observable
+  - Look for on screen: At round time around 1:04 with the Viper at A Site, check for liquid or fuel pools on screen and the Viper next to her smoke waiting to move with teammates rather than ahead of them
+  - Exception: If you are slowed and not close to the team, everything is delayed
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=560s)
+- **D0705** [Attack execution] Take space aggressively: wide swing cat and mid, molly to clear pizza, use an Omen smoke and dart, and walk up mid to catch the Killjoy; do not be defined by your role
+  - When: Sentinel who is not five manning a rush
+  - Why: Roles do not matter to Nats; he knows what to do and flexible players catch the enemy off guard
+  - VOD check: Check whether the player stays in a role instead of adapting
+  - Look for on screen: Check the sentinel walks up mid with a smoke or molly placed ahead (pink dome) and clears pizza, wide swinging cat and mid rather than holding passive.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=597s)
+- **D1044** [Attack execution] Read that their market setup is weak and force market with an Omen blind plus split, and avoid running into B main trips
+  - When: Pre-round when the enemy Cypher plays double trips in B main
+  - Why: The Cypher cannot cover market well if both trips are in B main
+  - VOD check: Check whether attacks exploit enemy utility placement
+  - Exception: Specific to that round, the call came from a teammate (Fade) and not Dopai.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=295s)
+- **D1045** [Attack execution] Default generic strong: a 1-3-1 with the controller or Sentinel on one wing, three toward mid (initiator, duelist, flex such as Raze) and one on the other wing, to establish mid control and break Sentinel utility. Another default is the Sentinel holds mid, the rest take space, such as a 2-2 with a Sova dart long and join short
+  - When: Calling a default on attack
+  - Why: The goal is to find out what is happening and what the defense setup is by burning utility, getting some kills and map control
+  - VOD check: Check what the default is trying to learn and whether it is executed
+  - Exception: The 1-3-1 is described for Haven as the example map.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=345s)
+- **D1179** [Attack execution] Expect offense to be hard; take space and work the map, keep playing aggressive post-plant positioning even if it has not worked yet.
+  - When: Attacking with a team comp that has no walls against Viper and Harbor
+  - Why: The comp and enemy walls make offense hard; the aggressive positioning is a good play that needs only the shot.
+  - VOD check: Look at post-plant positioning aggression.
+  - said by dopai (agreement 1); coached rank: Bronze 3; [source](https://www.youtube.com/watch?v=kJLWW6tMQTE&t=805s)
+- **D1197** [Attack execution] Use a lineup from the barrier aiming high so the wall blocks the mid cross and jump up while leaving elbow open to walk down; do not line the wall up with the right side of the wooden box because the enemy can still jump up; use the poison orb for the other angle.
+  - When: Viper wall lineup to block the hit on B on Breeze (jump up and elbow)
+  - Why: The better lineup blocks jump up and elbow and lets you walk down elbow; the box lineup does not block jump up.
+  - VOD check: Check whether the wall lands to block jump up and open elbow.
+  - Look for on screen: Look for a Viper wall lined up from the barrier with the crosshair aimed high; check that the right side of the wooden box does not leave a jump-up line open.
+  - Exception: Not super specific; coach says a rough aim point is enough.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=584s)
+- **D1216** [Attack execution] Use the aggressive wall to take space: push up into the yellow area, walk up the pillar and go wide left; do not sit AFK holding on the site.
+  - When: Duelist attacking on Breeze with a Viper wall that is meant as an aggressive wall
+  - Why: The point of an aggressive wall is to take space, and the duelist who only holds gives up the benefit; the coach says he lacks the concept of taking space.
+  - VOD check: Look for the duelist standing still behind the wall instead of pushing the space it covers.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qBwy3Mjm51A&t=0s)
+- **D1374** [Attack execution] Do not swing the left side without utility; go from the right side so you can isolate your fights, and use the updraft dash to switch the angle. With a Skye flash, Breach flash, an Omen blind or a nade, swinging left to capitalize is fine.
+  - When: Jett wants to fight from rubble on Lotus without util.
+  - Why: From the left you expose yourself to too many angles almost instantly, while from the right you isolate duels.
+  - VOD check: Check which side the Jett swings from and whether he has utility.
+  - Look for on screen: Look for Jett at A Rubble and whether he peeks the left or right side of the rubble; check for a flash or nade just before a left swing and whether he dashes or updrafts to change angle.
+  - Exception: Left side works if you have utility.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=guOfPRpbnxI&t=902s)
+- **D1439** [Attack execution] Smoke off Cat, stim, then smoke Mid, so enemies think you are going B and rotate; then go A and use a late timing when the smoke fades. Only two smokes are needed to hit the site, so one can be saved for the fake. Early in the match, holding smoke for the post plant is fine if teammates do not understand the smoke signals.
+  - When: Brimstone on Ascent offense wants to hit A through the Main while appearing to go B
+  - Why: The Cat smoke signals a B execute, so it can bait a rotation to B.
+  - VOD check: Check whether smoke placement matches the real execute or fakes.
+  - Look for on screen: Look for the Brimstone map open at round start and the smokes placed on Cat, then mid, matching the callouts the cursor selects.
+  - Exception: Teammates may not understand the plan, so skip it early in the game.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rk_CeQ-3TJU&t=669s)
+- **D1523** [Attack execution] Time your entry with the Omen blind, or ask for it. Say when you are ready to go in.
+  - When: Jett or Reyna entering a site with an Omen blind
+  - Why: A coordinated entry is consistent; the blind alone worked once by luck.
+  - VOD check: Check timing between blind and entry.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kZPU6preE0Y&t=475s)
+- **D1679** [Attack execution] Do not push into the other side alone; wait for the Viper wall and go together with the team.
+  - When: Your team's Viper wall and teammates are going toward one site while you are on the other side
+  - Why: A lone push has no support from Neon, Cypher or Viper, who are all going to the other side, so you get isolated and traded for nothing.
+  - VOD check: Check where teammates are on the minimap when the player pushes; flag pushes made away from every teammate.
+  - Look for on screen: Check the minimap when the player steps through A Door to confirm whether teammates are nearby or grouped on the far side of the map.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SKQjNTkBhLk&t=110s)
+- **D2032** [Attack execution] Play close to dodge flashes and Omen blind, instead of defaulting to graffiti or logs, which are commonly hit by Breach flash, Breach stun and Omen blind.
+  - When: Jett with a smoke up on Haven with Sky flash and Omen blind possible
+  - Why: The default spots are the ones that get utility.
+  - VOD check: Look for the player getting hit by two flashes in the default spot.
+  - Look for on screen: Check whether the player stands at the marked default spot (graffiti or logs) and is hit by two flashes, or plays close.
+  - Exception: If the smoke is not up and they do not have Omen, it is OK to play there.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=361s)
+- **W1637** [Attack execution] Send one lurker, for example the Viper, to elbow or B and blast the wall; the defenders rotate and make noise and the lurker or the team gets a free kill or plant.
+  - When: Attacking a team that rotates very quickly
+  - Why: Quick rotators are drawn to the contact and the lurker punishes the rotation.
+  - VOD check: Attackers with no lurker against a team that rotates fast.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=309s)
+
+## Attacking
+
+- **W1612** [Attacking] Do not take a dry fight; throw a flash or a one-way first and then take the space.
+  - When: Taking a dry fight with a gun advantage
+  - Why: With a gun advantage you do not need to take a bad fight; the fight does not always lose but it is sub-optimal versus the other options.
+  - VOD check: Player takes a dry swing against defenders while ahead on guns and dies.
+  - Exception: The fight can go well but other options are better.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mbBKSagB254&t=1964s)
+
+## Clutch
+
+- **C0145** [Clutch] Use smokes to fake the rotation toward one site, then commit to the other through the teleport (do not reset the teleport) since the enemy expects you to flee; avoid fighting the Clove in her ultimate
+  - When: You are the last player alive with an Omen ultimate or similar and enemies expect you to rotate
+  - Why: Look at the game from the perspective of that elo or rank and predict what the enemy thinks you will do
+  - VOD check: Look for the player faking an intent before committing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=198s)
+- **C2118** [Clutch] Do not focus on picking up the spike, try to isolate a single enemy into a 1v1 gunfight to get the ultimate. Use smokes to make enemies think you go one way and surprise from behind. With the ultimate, teleport exactly on top of the spike to pick it up. First focus on lowering the numbers and taking bomb site control before picking up the spike and playing post-plant
+  - When: You are alone in a 1v5 as Omen and need only one orb or a kill to get your ultimate
+  - Why: Enemies with the spike may leave the site open and it is easier to isolate 1v1 gunfights
+  - VOD check: Omen immediately rushes the spike pickup instead of reducing the numbers
+  - Look for on screen: Check from Haven Mid Window in outnumbered rounds whether the player seeks an isolated fight first instead of immediately pushing straight toward the dropped spike.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=394s)
+- **C2120** [Clutch] Be a bit more aggressive in clutches, because if you are not aggressive enemies connect with each other and play on refrag potential, which is hard to beat
+  - When: You clutch with the Omen ultimate in a post-plant where the enemies have spike control
+  - Why: Passive clutchers lose to grouped enemies
+  - VOD check: Clutcher waits passively in a 1vX with the ultimate
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=570s)
+- **C2363** [Clutch] Plant the spike in an open area visible from several angles where you can use one-way smokes to deny defuse, then play the least exposed area where the enemy will not expect you or where you do not worry about backstabs
+  - When: One versus one with Omen and the enemy location unknown
+  - Why: Planning with the spike and keeping your location secret gives an upper hand
+  - VOD check: Check where the spike is planted and where the clutcher sits
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=1841s)
+  - ⚠ Coaches disagree: plant in a corner versus plant in an open area with one-way smokes
+- **C2718** [Clutch] Split the enemies and fight them one by one, reach the site fast to bait with a fake plant, smoke the screens area and use a fake teleport to the screens to make the enemy overthink
+  - When: One versus two on Split A site with 59 health and an Omen
+  - Why: You are low on health so use utility and mind games to raise your odds of killing the Astra who surprised you from rafters
+  - VOD check: Check whether the player uses utility and fakes in clutches
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XLber5VoScE&t=391s)
+
+## Clutches
+
+- **D0888** [Clutches] Push your timing, jiggle to find the other players, and spray transfer to a player behind your one-way smoke, then grab the bomb and ult away once you know where the enemy is
+  - When: In a low-HP clutch with time running low on a site
+  - Why: Time pressure means you must take fights, and a spray transfer deals with a second player behind the smoke
+  - VOD check: Check whether the clutcher uses time pressure to change plans and spray transfers
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KYKA8gKX4IE&t=345s)
+- **D1054** [Clutches] Reposition somewhat aggressively and push the tempo with TP, hunt kills, use one-ways and jiggle each angle one by one, and spray transfer if you know where a player is
+  - When: In a 1v5 or 1v4 with a half buy
+  - Why: If you stand still and take duels you are most likely to get double traded
+  - VOD check: Check whether the clutcher repositions and isolates angles in a clutch
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=940s)
+  - ⚠ Coaches disagree: Burn time and do not rush versus push tempo and speed up in a clutch.
+
+## Communication
+
+- **B0109** [Communication] Keep relaying information, remind the teammate with ultimate at the start of round after pressing tab (for example, your Clove has her ult this round), and mute players who are mean by putting their volume at zero.
+  - When: Player does not call because teammates do not listen or are negative
+  - Why: Relaying information makes teammates better and wins more ranked games, and you have done your part.
+  - VOD check: Listen for whether the player gives info and calls and not stays silent.
+  - Exception: If teammates do not want to act, that is not your fault.
+  - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=657s)
+- **B0112** [Communication] Say what you are doing, such as I am leaving or I am flashing through, and go in with the Clove, so you communicate more and stay tight to trade.
+  - When: Player runs away from teammates and does not call what they are doing
+  - Why: Communication makes your team understand your actions and the trade; the player's tendency is to separate.
+  - VOD check: Listen for comms about the player's plans.
+  - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=835s)
+- **B0255** [Communication] Call where the Viper wall is (for example Viper wall A or Viper wall B) and read whether the enemy keeps hitting with the wall or the Viper is lurking with it.
+  - When: Playing against a Viper on Breeze
+  - Why: Breeze teams normally hit with their Viper wall, so the call gives the team a read on the enemy.
+  - VOD check: Check whether the team calls the Viper wall position each round.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FZESsnkwUyw&t=422s)
+- **C0562** [Communication] Only micro-correct teammates when you really need specific utility from them or their bad utility is ruining your chances; prioritize correcting sentinels and controllers
+  - When: Teammate is making a mistake in solo queue
+  - Why: Over-correcting wastes focus; sentinels and controllers' utility matters most for your executes
+  - VOD check: Look for requests for specific utility (trips, smokes) rather than constant criticism
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=0s)
+- **C2353** [Communication] Use the microphone, tell teammates what you see, what you hold and what you want to do; if they do not listen, adapt to what they do (for example if teammates push Haven mid on defense and you are Omen, smoke the window and flash from garage)
+  - When: Solo queue with teammates who do not communicate
+  - Why: Communication gives higher chances of winning in solo queue
+  - VOD check: Check how many callouts the player makes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=1043s)
+- **C2479** [Communication] Tell your teammates your plan and ask them to take control of the site, such as C side; coach says this makes the post plant easy because you can use three one-way smokes up high to demolish enemies
+  - When: Taking the spike with the Omen ultimate
+  - Why: Silent teammates cannot support you
+  - VOD check: Look for callouts about the plan
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=1360s)
+- **C3470** [Communication] Tell the smoker where to place the smokes (for example the two areas around the window) before you push, and use the team's other utility in the plan
+  - When: Attacking with a team containing Brimstone or Omen
+  - Why: Coach says it is a team game and good communication makes your own entry easier
+  - VOD check: Check whether the player asks for smokes and where teammates place them
+  - Look for on screen: When attacking through a tight window choke like B Window with a controller on the team, check whether the player calls for smokes around the window exits before pushing out.
+  - Exception: Coach admits teammates may not listen in solo queue
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2906s)
+- **W1399** [Communication] State the ultimates your team has and ask teammates what utility they have, then plan a combo for the hit instead of faking or running the default
+  - When: In the pre-round when your team has a strong ultimate and utility combo, for example Brimstone with a Molly or ultimate on Ascent
+  - Why: Using a powerful ultimate in a coordinated hit wins the round for free; he says Brimstone is rare on Ascent, so check what is available
+  - VOD check: Check whether the team discusses ultimates and utility in the pre-round and whether a strong ultimate is wasted
+  - Exception: He notes that the combo depends on the teammate having the Molly; the plan changes if he needs it for post plant.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=1007s)
+- **W1414** [Communication] Say which agent the enemy likely is and where he plays, for example that Omen is the A player, so the team can use the pattern
+  - When: When you hear or see an enemy and the call is vague, such as I heard one on B
+  - Why: Agent habits make a read concrete: an Omen who has been A all game is unlikely to be on C
+  - VOD check: Check whether callouts name the agent and play pattern or just general sounds
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8fjNs0E2rmM&t=764s)
+- **W1416** [Communication] Call it immediately, for example say that Omen is altering, so your team knows he is there and can clear it
+  - When: When an enemy Omen alt-ts or uses another ultimate in front of your team and you saw or heard it
+  - Why: Teammates cannot hear the ultimate cast, so without the call nobody clears the spot and he gets free kills; the player who dodged it could have won the round with the call
+  - VOD check: Check whether the player who sees an enemy ultimate calls it before teammates walk into it
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8fjNs0E2rmM&t=1142s)
+- **W2271** [Communication] Mark or ping your setup so your teammates know about the one-way and can fall back to it or fight with it
+  - When: A Sage has a one-way wall or healing setup ready that teammates do not know about
+  - Why: Teammates cannot use a setup they do not know exists; being laser focused on your own setup without telling others wastes it
+  - VOD check: Check whether the player calls or pings the one-way and whether the team fights next to it
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=958s)
+- **W2449** [Communication] Use the exact callouts (Art versus A Link) and give a specific instruction to a specific teammate, such as swing A link off me, Omen
+  - When: You call out the position of an enemy (for example Fade) and teammates mix up A Art and A Link
+  - Why: If the enemy is on Art you can come up to the corner and finesse cover; if she is on A Link you cannot push up and must contest the corner; Omen does not know your voice or position so a vague call makes him search
+  - VOD check: Listen to the callouts and see if the specific teammate and location are named
+  - Exception: He says callouts are learned from higher ELO players and may differ in EU.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=1ZU2rv9NZxE&t=859s)
+- **W2856** [Communication] Agree in the pre-round on what the team does if they rush each side, for example Omen flashes left while someone else uses double satchel, and play the plan when it happens.
+  - When: The defensive pre-round starts with no plan for a rush on one side
+  - Why: When nobody knows what to do the team falls to the rush much worse.
+  - VOD check: Listen to the pre-round for a spoken plan for a rush and check whether the team executes it when attacked.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=W5d1sfPCUcY&t=1323s)
+- **W2998** [Communication] Do not just command entry; give a plan, for example say you will flash a spot, Brimstone will smoke the ropes and the duelist dashes out right after your flash.
+  - When: You want a duelist to entry for your team
+  - Why: It makes a plan where the duelist has to entry without being a jerk about it.
+  - VOD check: Check if the entry call comes with a utility plan.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mJrTY6AwLfM&t=487s)
+
+## Controller
+
+- **W324** [Controller] Track which defenders move, when they leave and how quickly they can arrive.
+  - When: Planning mid-round controller utility
+  - Why: Rotation timing shows which sightline needs blocking when the team crosses.
+  - VOD check: Compare the smoke’s active interval to the earliest plausible reinforcement.
+  - Exception: Do not ignore a confirmed close anchor who still needs clearing.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=xkYpqw0VNe4&t=950s)
+- **W403** [Controller] Compare smoke and Paranoia timing relative to the entry, then compare the first post-plant position and reposition.
+  - When: An Omen player copies a pro site hit but arrives with different utility timing
+  - Why: Matching only the initial smoke destinations misses how the player supports each fight.
+  - VOD check: Synchronize both VODs on first choke contact and check the next two decisions.
+  - Exception: Adjust for the actual team’s speed, agent composition and map version.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=5mS64uEjY_I&t=2491s)
+- **W449** [Controller] Close the safe gap with the gun ready and switch to utility only for a needed cast.
+  - When: A controller repeatedly watches the team die during optional smoke placement on hits or retakes
+  - Why: A correct smoke can still cost the round if it occupies the only nearby trading player.
+  - VOD check: Compare immediate trade opportunities with the actual sightline removed by each smoke.
+  - Exception: Necessary cover before an exposed crossing remains a priority.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7hWS-26YL_Q&t=2255s)
+- **W513** [Controller] Place the orb on A and the wall on B, and tell Phoenix to play with you in the open space.
+  - When: A Viper team has a Phoenix with a pop flash on Pearl
+  - Why: The pop flash and the wall together make a large open space easier to fight for.
+  - VOD check: Check whether flashes and walls were coordinated.
+  - Exception: Check the current agent kit.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=G0lLTBhEqiQ&t=1560s)
+
+## Crosshair placement
+
+- **C3163** [Crosshair placement] Destroy the marker and then move your crosshair to watch the side the push is coming from, such as B long
+  - When: Enemy Omen teleports and you watch the teleport marker
+  - Why: Waiting on the marker gives no value and you may be hit from the main push side
+  - VOD check: Look at where the crosshair is held after an Omen teleport
+  - Look for on screen: When an enemy Omen teleports below Split B Rafters, check that the defender destroys the teleport marker first and then shifts the crosshair off it toward the incoming push lane.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=2158s)
+- **W1701** [Crosshair placement] Hold the close wall when the information says the enemy is lurking nearby, such as an Omen lurking B main in a 1-3-1, instead of the far wall by default
+  - When: Normally you hold the far wall, but you know a lurker is close
+  - Why: He adapts crosshair placement to the lobby and enemy pattern; the mid-game adaptation is lacking in most players
+  - VOD check: Crosshair on the far wall when an enemy lurker has repeatedly appeared close in previous rounds
+  - Exception: On a fresh pistol round with no info, default placement applies.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=848s)
+- **W841** [Crosshair placement] Keep your crosshair outside the smoke where enemies will peek out, not inside it.
+  - When: You are holding an angle behind a smoke as a controller.
+  - Why: Enemies peek out of the smoke and you want to be ready; the crosshair in the smoke is wasted.
+  - VOD check: Look at where the crosshair points relative to the smoke.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=11442s)
+
+## Defense
+
+- **W1651** [Defense] Put a smoke on the deep one way, then dump initiator utility such as a Gecko flash or an Omen blind, or a Breach stun, in front of the one way, then grab the orb
+  - When: Defending A on Sunset, you want the orb and A control
+  - Why: Utility dumped in front of the one way controls the space so you get the orb without trading
+  - VOD check: Smoke on the one way followed by a flash or stun before anyone steps out to take the orb
+  - said by dopai, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=t-icyzOLVkc&t=48s)
+  - ⚠ Coaches disagree: Sunset early defense: dump utility in front of the one way versus do not util dump the early line.
+- **B0043** [Defense] Lead the way into mid with your teammate rather than rotating to CT spawn and pushing through the awkward choke by yourself; one more play for you and Neon, and you can cancel the enemy with the smoke.
+  - When: Omen on defense after getting space with paranoia, with Neon behind and the enemy looking to split B
+  - Why: If you go back to CT spawn you lock yourself into a choke point. Going mid with a teammate gives you an extra play against a B split or hit.
+  - VOD check: Check whether Omen goes mid with a teammate or retreats to CT spawn by himself.
+  - Look for on screen: On the minimap look for two friendly icons moving together up mid toward the market door and not one icon retreating alone to CT spawn; check that Omen and Neon stay within a few meters of each other.
+  - Exception: Closing the market door is good sometimes but not needed on every defense round; starting on top of the market lets the enemy hear the teleport and be aware.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xPU0EgL5pMo&t=743s)
+- **B0218** [Defense] Use the smoke the coach calls the try smoke on A, the consistently best A smoke; it lets a player play front side or inside the smoke and is awkward for the enemy; it also smokes short for teammates flooding in and lets teammates coming from Heaven look long; do not smoke long.
+  - When: Defending Haven A site with a Controller and the enemy floods in
+  - Why: Long smoke lets the enemy flood in easily; the try smoke makes the enemy push through it.
+  - VOD check: Look at which A smoke the Controller uses and whether the defender positions use it.
+  - Look for on screen: Look for the Controller smoke landing at that upper-left A site edge on the minimap (not long), then check that front-side defenders play next to or inside it and the teammates coming from Heaven have a clear look long.
+  - Exception: There are different scenarios.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=481s)
+- **B0227** [Defense] Pre-place one or two stars (sometimes three, no more than that), for example one for a stun and one for a suck, to tell the enemy you can pull them out if they come that way.
+  - When: Astra defending Fracture does not pre-place any star at the start of the round
+  - Why: Pre-placed stars set up scenarios and pressure while you keep the rest of your stars available because your abilities are global and you want to be reactive.
+  - VOD check: Count the stars placed before contact in each defense round.
+  - Look for on screen: At round start on defense, check Astra's astral view and count the stars placed before the first contact: one or two should be set at the entrances, for example one for a stun and one for a pull
+  - Exception: Do not place all five; two to three is the sweet spot.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=40s)
+- **B0228** [Defense] Pick up your star and scale down to link up with your teammate when you hear them rotate, instead of staying with a stationary position.
+  - When: Astra hears enemies running a side and her teammate Waylay is flanking
+  - Why: Linking up with the flanking teammate makes the flank stronger and uses the star information.
+  - VOD check: Look at whether Astra picks up the star and moves with the teammate who is flanking.
+  - Look for on screen: Look for the map or astral view open during a defense, and whether Astra picks up the star and moves toward the flank route with the Waylay teammate.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=79s)
+- **B0236** [Defense] Remember the enemy Brimstone ult hits Tower, so it is good to shoot from there and then leave; a Bucky up in Tower is good; put stars before you leave so you can drop out; do not put yourself in a situation where the ult hits you.
+  - When: Playing in Tower on Fracture when the enemy has a Brimstone with utility
+  - Why: The enemy can use the ult on Tower so staying is dangerous.
+  - VOD check: Check whether the player leaves Tower after the first contact.
+  - Look for on screen: Check the player takes the first shot from Tower with a shotgun in hand, then leaves Tower right after first contact; look for stars already placed so she can drop out, and for her not standing in Tower when the enemy ultimate lands
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=507s)
+- **C0751** [Defense] Use a one-way smoke from the upper position to help control the narrowed mid choke area instead of fighting it without cover
+  - When: Defending the mid "aim" choke area on reworked Breeze, especially with a one-way smoke available
+  - Why: The reworked choke is narrower and simpler to contest, so one-way smokes make it easier for defenders to fight for it
+  - VOD check: Check whether defenders on Breeze contest the main mid choke with a one-way smoke or walk in exposed
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=112s)
+- **C0752** [Defense] Do not use the orange crate as a primary hold; treat it as the last cover you take, or only as an off angle for movement agents like Jett, Neon or Omen teleport
+  - When: Defending A site on reworked Breeze and tempted to hold the orange crate
+  - Why: The crate can no longer be played as a main position; it is only worth it as a secondary or third position
+  - VOD check: Look for a non-movement agent sitting on the orange crate as their main A site hold
+  - Look for on screen: Look for a non-movement agent holding from on top of or directly behind the orange crate as their main hold on A site; only Jett, Neon or Omen teleport should use it as an off angle
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=188s)
+- **C0754** [Defense] Contest top mid from the bottom position only if you accept exposure; without Jett, Neon, Omen or similar there is no jump up to take the high ground
+  - When: Contesting top mid on reworked Breeze without a movement agent
+  - Why: The jump-ups were removed, and from below you are exposed to both the doors and top mid
+  - VOD check: Look for non-movement agents peeking top mid from the bottom while exposed to the doors
+  - Look for on screen: Look for a non-movement agent peeking top mid from the bottom with no jump to the high ground; on the minimap check whether he is exposed to the doors while doing so
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=575s)
+- **C0821** [Defense] Play top mid and contest mid aggressively: buy an Outlaw with the best shield available and a Trademark, place the Teleport at start, put the Trademark for the beam, Teleport top mid, reset the Teleport, then use a one-way smoke from the controller; check the left side deep as enemies have better timing to push into the corner
+  - When: Second round on Corrode defense after winning pistol round with Chamber
+  - Why: Contesting mid early gives map control and early info; use the one-way smoke when enemies are on an eco or low buy and a standard smoke when they are full buying
+  - VOD check: Check the buy and whether the Chamber contests mid with the Teleport and smoke call
+  - Look for on screen: Check the round-start buy (Outlaw, best shield, Trademark) and then watch for the Teleport placed at start, the Trademark set for the beam, and the Chamber moving to top mid rather than staying at B site.
+  - Exception: The one-way smoke is for low-buy rounds; full-buy rounds use a standard smoke.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=381s)
+- **C0824** [Defense] If you cannot read the enemies, take mid control with a Teleport and a standard smoke from the controller and rotate fast toward B; the first four rounds are learning rounds and a pattern is not a fact yet
+  - When: Unclear pattern in rounds three and four on Corrode defense
+  - Why: You will rarely make a mistake taking mid control and you can pick up a kill for your team
+  - VOD check: Check whether the player takes mid when unsure of the enemy plan
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=577s)
+- **C0878** [Defense] Buy either Classic, light shield, one Shrouded Step, one smoke and Shorty, or no shield and just utility such as two smokes, Paranoia and one Step; if the enemy pushes C early, use the smoke for allies in the choke point and, if you have one smoke, use it for the point where teammates are stuck
+  - When: Round one Haven defense as Omen below Immortal
+  - Why: Using the smoke on the right target supports teammates; one smoke should help where allies are in trouble
+  - VOD check: Check smoke use in round one
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=461s)
+- **C0885** [Defense] Use it in some eco or half-buy rounds as a situational play when enemies push garage and you can get above them with a Paranoia and a Teleport; need a lineup
+  - When: Using the Omen Teleport on top of the Haven garage door
+  - Why: The Teleport is loud and enemies will hear it; the play is better in low elo (Iron 1 to Diamond 3) and rarely works at Ascendant and above
+  - VOD check: Check how often the Teleport is used and whether enemies react
+  - Exception: Does not work well in higher elo.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=975s)
+- **C1100** [Defense] Defend A site in the first round. Use the classic pistol with a shorty, ask Omen for a fast smoke, and play the angle around the smoke. Tell your teammates your plan at the start.
+  - When: First round on defense on Haven.
+  - Why: Per rank data, about 60 percent of attackers push A in the first round.
+  - VOD check: Check where the player defends in the first round and whether pistol round setups are used.
+  - Exception: Shorty works when the smoke arrives in time; the coach notes it was too slow but shorty is still strong.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=995s)
+- **C1136** [Defense] Do not anchor C every round on autopilot because VCT Omens do it. Adapt to teammates and what enemies do.
+  - When: Playing Omen on Haven defense, adapting to enemies.
+  - Why: Anchoring C for 12 rounds in numbers-disadvantage retakes lost the half 2 to 10.
+  - VOD check: Check whether the player repeats the same position after it keeps failing.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CwiZZRZ3CNc&t=1844s)
+- **C1152** [Defense] Camp behind a box that is no longer cleared, smoke enemies pushing A, wait for the switch hitter, peek him and kill him, teleport away, and play a retake. With Cipher use trips and a cage and play from short smoke. Works with Omen, Yoru, Jet or Viper dash.
+  - When: A passive setup with teleport or movement agents, when you cannot fight for market control.
+  - Why: Players do not expect anyone to play there and it gives a free kill, then you retake with teammates.
+  - VOD check: Check whether the player uses passive setups when team will not fight for control.
+  - Look for on screen: On a passive setup, check whether the player sits near A Rafters behind a box in a safe off-angle with a teleport or smoke for escape, instead of fighting for market control
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=393s)
+- **C1165** [Defense] Start at the position that is closest to the ropes. Starting further away costs 0.5 to 0.6 seconds because of the barrier. With Jet stand by the barrier and use updraft at round start. With Omen aim on the wall line and teleport at round start.
+  - When: Aggressing by ropes onto the belt or pipes on Icebox.
+  - Why: You reach the position before enemies peek.
+  - VOD check: Check timing of aggressive rope plays.
+  - Look for on screen: Check the player starts at the spot closest to the ropes and is already at the barrier at round start (Jett updraft or Omen aim-line teleport) rather than a step back.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1304s)
+- **C1166** [Defense] Use the setup with a one-way smoke where enemies can push only through one position, play an off angle and lock the site. Use it for aggression, take ropes, wait for the moment and strike with shotguns such as Bucky, Shorty or Judge.
+  - When: Delaying an enemy push on A site with controllers.
+  - Why: It is impossible to pass.
+  - VOD check: Check whether the controller sets a one-way smoke.
+  - Look for on screen: Look for a one-way smoke where enemies can only push through one gap, with a defender at the off angle holding a shotgun (Bucky, Shorty or Judge) for the moment they step through.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1386s)
+- **C1168** [Defense] Clear the off angle on snowman that few players below Immortal 3 clear. Place the smoke at the edge so a circle forms on the ground; while your feet are inside it, enemies cannot see you. Play eco or half-buy rounds inside, and pop out when enemies are close, or teleport behind and onto the box for off-angle kills, asking for a smoke from teammates.
+  - When: Being smoked off on Icebox or playing in a one-way smoke.
+  - Why: Enemies do not clear the smoke.
+  - VOD check: Check one-way smoke usage.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1464s)
+- **C1190** [Defense] In low and medium elo, Omen often teleports on top of tower, which is a bad play. Start on tower yourself to counter it, since the enemy Omen will not expect you to be so close.
+  - When: Enemies will push a site and have Omen ultimate.
+  - Why: Players use the same teleport spots.
+  - VOD check: Check whether the player reads enemy ultimates.
+  - Look for on screen: Look for the defender starting round inside A Tower (by the window and doorway) when the enemy has the Omen ultimate, instead of waiting elsewhere.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=782s)
+- **C1235** [Defense] Use the ghost shorty strategy: start on B, drop the shorty at the back site, buy a Ghost, hide from drone and recon, and surprise one enemy from the ledge. Jiggle peek and love tap without committing, then drop down with a knife out to the back site, and pick up the shorty to kill enemies pushing the back site. A Jet can peek and escape with dash; controllers should smoke to cover escape. Ideally have a teammate destroy enemy recon.
+  - When: First round on Abyss defense with a non-Sentinel agent (duelist, controller or initiator).
+  - Why: You do not need much utility for the A retake, and enemies at the back do not expect a shorty behind cover.
+  - VOD check: Check whether the player uses the ledge peek and shorty drop.
+  - Exception: Do not use it with Sentinels, who rely on tripwires and sensors; danger from Sova dart or being muled.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=80s)
+- **C1414** [Defense] Apply pressure in main areas, never sell A main, B main and mid control for nothing. Reveal enemies, jump spot, hold an off angle or tight pixel angle, and ask your smoker for one-ways.
+  - When: Full buy rounds on Ascent defense
+  - Why: The worst thing is passive play, because enemies reach the choke points without spending a single ability and then execute and surprise you while your team cannot rotate.
+  - VOD check: Look for ability use in the main areas and info at the choke points.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1622s)
+- **C1420** [Defense] Fight aggressively for B main. Ask Omen for a one-way, or Astra for a smoke or pull, then use smoke and Nanoswarm and push with a Shorty. Do not just play passively on B site.
+  - When: Enemy Killjoy has her ultimate or is close to it, and you are on an eco half round
+  - Why: About 80 percent of the time this tells you enemies are one point away from the ultimate or have it.
+  - VOD check: Look for utility in B main when the enemy Killjoy has the ultimate.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=2044s)
+- **C1442** [Defense] Buy Classic, light shield, two smokes and two shrouded steps, or Shorty with two smokes, paranoia and a step, or Frenzy. Place the smokes as one-ways, wait for enemies using the ropes, or pick a timing to kill them. After a kill teleport somewhere to surprise them or use a fake step to confuse them.
+  - When: Playing Omen on Icebox defense in round one
+  - Why: The more confused enemies are the easier to outplay them.
+  - VOD check: Look for one-way smokes in the first round and post-kill teleports.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=1413s)
+- **C1443** [Defense] Give them a one-way smoke in B main so they take B control more easily. Note some one-ways no longer work.
+  - When: Teammates push B while you hold A with Omen
+  - Why: You support the push while the enemy attack site is still unknown.
+  - VOD check: Look for smokes in support of B pushes.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=1578s)
+- **C1478** [Defense] Make the wall thin and believable so enemies think no one can hide there, save enough toxin, hide looking into the wall, let enemies pass, then use timing for easy kills. Use a Molotov on the belt to support teammates if they are pushed.
+  - When: Viper first round on Icebox defense, first strategy
+  - Why: Enemies believe the position is empty.
+  - VOD check: Look for the hide position and timing.
+  - Look for on screen: Look for a thin green wall up while Viper hides looking at it and lets enemies pass before firing; check toxin remaining and the Molotov placed on the belt for teammates.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=639s)
+- **C1479** [Defense] Place the wall a bit curved over the generator and play on the nest. Wait until enemies execute, then open the wall, get behind it and surprise them as they move through the pipes, then reposition and isolate 1 versus 1 fights. Use a Molotov to deny space on the right after you open the wall.
+  - When: Viper first round on Icebox defense, second strategy
+  - Why: Enemies cannot see you through the wall until you open it.
+  - VOD check: Look for the wall shape and surprise timing.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=800s)
+- **C1480** [Defense] Hide on top of the A nest with a Ghost and a Molotov, and as enemies cross the key positions open the wall and kill them, then go up for more kills. The coach uses this type of play with almost every agent in a different way.
+  - When: Viper first round on Icebox defense, third strategy
+  - Why: If you do not show yourself for 20 or 30 seconds enemies do not clear that spot, since they cannot hold their crosshair at the rafters while also being exposed.
+  - VOD check: Look for the hide position and timing.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=883s)
+- **C1518** [Defense] Use utility to hold hookah: destroy the enemy dog or utility, flash, throw a one-way smoke, then reposition into the site. Make the enemy spend flashes and gadgets just to take hookah.
+  - When: Defending Bind B site and the player gives hookah or the site control without trade-offs
+  - Why: Enemies waste utility to take control, so defending the site becomes easier for you.
+  - VOD check: Look for the player letting enemies take hookah and long control for free, without trading utility or damage.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=1175s)
+- **C1527** [Defense] Buy classic, paranoia, one shrouded step and two smokes; when enemies push, smoke, flash dashing agents like Raze and Jett, take the kill, then pick up the pistol and continue. If enemies hit B just rotate; you have utility for the retake.
+  - When: Omen playing A site on Bind in round one
+  - Why: Paranoia and smokes let you win early fights and retake.
+  - VOD check: Check whether Omen uses paranoia and smoke on the contact.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=706s)
+- **C1604** [Defense] Expect a B push about 80 percent of the time; contest B main heavily and position on B. Counter with an Odin spam, an Omen one-way smoke, or a double base setup with a teleport and a teammate bait. Always check the scoreboard (tab) for ultimates.
+  - When: Enemy Killjoy has her ultimate or is one point away
+  - Why: The Killjoy ultimate on B is ten times more dangerous than on A because teammates on A can escape but on B they cannot.
+  - VOD check: Check whether the player checks the scoreboard and adapts to enemy ultimate status.
+  - Look for on screen: Look for the defender positioning on or near B main (pizzeria sign) in rounds where the enemy Killjoy ultimate is up, plus utility thrown toward B main; check whether the scoreboard is opened at round start.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=847s)
+- **C1619** [Defense] Stay alive and abuse off angles on the actual site instead of contesting enemies alone in the main area; teleport up and use a fake one-way smoke (enemies see everything through it except one angle, and you see their feet), or go back to site, throw a one-way smoke and play around it more aggressively, using the smoke as cover when the Jett dashes in.
+  - When: Defending a Lotus bomb site alone after you lost the timing on enemies
+  - Why: Dying alone in the main area leaves the team a four versus five.
+  - VOD check: Check whether the player dies alone in main area instead of using site off angles.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=2s)
+- **C1620** [Defense] Start passive with one-way smokes and paranoia to split the enemies, use shotguns in setups, hold an elevated position, buy a high penetration weapon and spam walls for cheesy kills in equal half-buy rounds. It is almost always better to play a five versus five retake than die alone. When passive play is not working, go aggressive: ask teammates for flashes or aids, teleport behind the rubble and take rubble control, use paranoia.
+  - When: Defending A or C on Lotus without a Sentinel
+  - Why: Retakes keep numbers; aggression is the answer when passive play fails.
+  - VOD check: Check whether the player adapts after passive play fails.
+  - Look for on screen: Look at Lotus A or C defense without a Sentinel: check for one-way smokes and paranoia thrown at the marked areas of the site, and whether the player adapts to aggression.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=160s)
+- **C1621** [Defense] Use one of the three one-way smokes, teleport on top of or behind the box, use paranoia to delay and split enemies, and take a kill back; set up fake one-way smokes up high to kill enemies passing, and small setups with close-range weapons or deny the Killjoy ultimate.
+  - When: Contesting C site on Lotus as Omen with no teammates
+  - Why: You can control the map somewhat even alone.
+  - VOD check: Check the Omen setup.
+  - Look for on screen: Look for the Omen on Lotus C site holding one of the three one-way smoke spots, teleporting on or behind the box, and using paranoia to split enemies.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=278s)
+- **C2001** [Defense] Use the primary default smoke for the short choke to stop the enemy push, making a small one-way that stops enemies from walking through or peeking from the top of the box. Use the close smoke when you want to play inside it with a close-range weapon for an outplay. Keep the third smoke only for retakes on the site and never as your main smoke to stop aggression. Use optional one-ways or deep setups only when you want to be aggressive and take more space
+  - When: Defending the short choke on Bind and choosing which smoke to use
+  - Why: Each smoke has its own purpose and using the wrong one wastes utility and gives up control
+  - VOD check: Omen throws the retake smoke in the first round or uses a deep smoke when playing passively
+  - Look for on screen: Look for the primary default smoke ring aimed at the short choke to make a small one-way, and check the smoke is not the third retake smoke; on the minimap see which of the three short smoke spots is used
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=494s)
+- **C2006** [Defense] Do your default setup on C site. If you or teammates forget the spike in spawn, you can pick it up with your ultimate if you do not have time to go back
+  - When: You play Omen on C site of Lotus defense, spike is left in spawn
+  - Why: The ultimate saves the time of walking back
+  - VOD check: Team forgets the spike and wastes round time
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=750s)
+- **C2044** [Defense] Use the cross smoke (default smoke or a one-way at the choke point) to stop or delay the push, and also at the stairs if enemies took the switch. If enemies smoke CT, connect the two smokes to make a safe passage for your team to escape the site, survive and retake
+  - When: You defend B site on Ascent as Omen and are hard pushed, or enemies already took the switch while teammates are stuck on site
+  - Why: Lets you outmaneuver the enemy and isolate them into 1v1 gunfights
+  - VOD check: Omen has no smoke plan when pushed on B Ascent and the team dies on site
+  - Look for on screen: Look at Ascent B defence when pushed: check for a smoke at the choke point or stairs and, if the enemy has smoked CT, whether the two smokes are connected for an escape lane
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=84s)
+- **C2065** [Defense] Use the one-way smoke on C long to stop enemy pushes, and also hide inside it to pick enemies on the right side when they execute the site, then teleport behind them after a kill, wait for the push, or peek from this spot once the smoke disappears. Enemies think it is a regular one-way smoke and will not expect you
+  - When: You play Omen on Haven defense on C long
+  - Why: Enemies do not expect you to play inside their smoke
+  - VOD check: Omen smoke at C long is thrown only for stalling, never used for outplays
+  - Look for on screen: Look for a purple smoke ball placed at the C long lane with the player standing next to or inside it; check whether the player later peeks or teleports out from it after a kill, rather than throwing it only to stall.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=100s)
+- **C2066** [Defense] Throw one smoke and also stand on one more smoke between the platform and default, to stop or delay the execute. It supports teammates at the back of the site, dodges utility such as Jett ultimate and lets them stay alive longer while you rotate. At the start of the round use a smoke on top of A main choke to support teammates who are being aggressive and want to take aim control
+  - When: You are Omen on Haven C site and enemies push your teammates
+  - Why: The platform-to-default smoke lets teammates outmaneuver enemies
+  - VOD check: Omen throws smoke only at the front of C site
+  - Look for on screen: Look for Omen on C site throwing one smoke at the front and standing on a second smoke between platform and default, plus an early smoke over A main choke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=161s)
+- **C2082** [Defense] Abuse as many off angles as possible to surprise enemies, like the elevated position on B site. Be unpredictable: use one position three different ways, such as holding the narrow off angle to kill pushers from B long, then in the next round hide from that angle while only holding the right-side push (enemies will rarely have a crossfire for you), and in a later round hide from enemies pushing B long and peek them aggressively. After a kill, drop down or teleport and reposition
+  - When: You play Omen on defense on Pearl B site, like Jett
+  - Why: Using one spot differently each round makes you unpredictable
+  - VOD check: Defender holds the same off angle every round
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=195s)
+- **C2200** [Defense] Buy Classic, shorty, light shield, one smoke and two shrouded steps. Drop the shorty on the ground, pick it up, ask a teammate to bait for you (and tell him not to die), position at the cubby in the smoke, wait for the push, peek and kill, take the Classic, then reposition (toward generator or short) or outmaneuver enemies
+  - When: First round on Ascent defense as Omen
+  - Why: The cubby smoke setup guarantees value for the shorty
+  - VOD check: Omen first round does not use the shorty setup
+  - Look for on screen: Look for the Omen dropping a shotgun on the ground and picking it back up in the opening seconds on defence, then standing in the cubby inside his smoke with a teammate baiting in front
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=273s)
+- **C2203** [Defense] Instantly throw a one-way smoke, then use shrouded step to kill them and go back on the site and play with your team
+  - When: You know enemies are in B main and have not picked up the area yet
+  - Why: Delays the enemy push completely
+  - VOD check: Omen waits and lets enemies take B main for free
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=400s)
+- **C2207** [Defense] Learn to throw the smoke on the lamp (there is a green triangle there) or a nearby spot to delay enemies, especially in equal and half-buy rounds or when teammates are heavily pushed in mid and short. This makes your teammates not take stupid peeks and gives them an easier fight
+  - When: You are Omen not on A site, and see on the mini-map that enemies are on mid and pushing teammates on short
+  - Why: The smoke slows the push and helps teammates
+  - VOD check: Omen does not support short from afar
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=522s)
+- **C2209** [Defense] Do not sit passively on stairs and let a Sova dart reveal you. Position early at a good spot, hold an angle, deny space, kill an enemy, reposition, surprise, throw a one-way and peek from the third angle. At the start of the round put a one-way up there and hold, to control the full B main area. Space for B main should always be contested
+  - When: You are on B site of Ascent and do not want to play passively (number one mistake on Ascent)
+  - Why: Passiveness gives the enemy free space
+  - VOD check: Defender sits on the stairs and is pushed for nothing
+  - Look for on screen: Look for the defender standing on the B stairs or low cover for long stretches versus repositioning; check whether a one-way or smoke is put up early to cover B main.
+  - Exception: Alternative is to play Brimstone.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=565s)
+- **C2264** [Defense] Play Classic and Shorty with light shield, two smokes and shrouded step; when you hear enemies push, smoke yourself to create a cubby location that hides you from enemy utility and random spam, then kill them as they push, pick up the Classic and reposition with shrouded step to a better angle
+  - When: First round defense on Bind with Omen, Classic and Shorty, hearing enemies push
+  - Why: The cubby smoke protects from reveal abilities and spam, and enemies pushing are easy kills at close range
+  - VOD check: Look for whether the Omen smokes himself in the window and gets kills or reacts late and dies to spam
+  - Look for on screen: Look for Omen on Bind defense throwing a dark smoke on his own position near the window and standing inside it when enemies push, then repositioning with Shrouded Step after kills.
+  - Exception: Reposition rather than stay if the position is exposed.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=PtkPZ8k2bSE&t=494s)
+- **C2291** [Defense] When positioning the cubby smoke, hug the wall so the smoke does not block your own vision
+  - When: Omen defending on Bind holding a cubby smoke position
+  - Why: The cubby smoke blocking your vision defeats the purpose
+  - VOD check: Check whether Omen sits in a spot where the smoke blocks his sight
+  - Look for on screen: Look for the purple Omen aiming view and where the circle lands relative to the cubby, and whether the Omen's own sight line is blocked by that smoke.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=574s)
+- **C2430** [Defense] Put two players on A site and be one of them; Omen buys classic, light shield, shorty and two smokes, keeps classic in hand while holding and fights from the short area with shorty without peeking the contested angle
+  - When: First round on Haven defense, since attackers send most rounds to A site (coach's data says over 60 percent)
+  - Why: Taking control of the round in your hands and abusing the common A push gives an easy early numbers advantage
+  - VOD check: Check that the defender holds A in round 1 with a pistol and shotgun setup and does not wide peek the enemy entry
+  - Exception: If the enemy has a Sova or Skye type information tool, have a teammate bait for you first; if enemies do not come through short, go through long and wait for teammates then backstab from short or rotate to B/C if enemies go there
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=37s)
+- **C2436** [Defense] Smoke the B entrance and stand in the middle of your own smoke, tap enemies who come into it, then reposition and kill them
+  - When: Holding B site on Haven as Omen with a Judge or close range weapon when enemies start pushing
+  - Why: People never spray through the middle of a smoke because they focus on the edges, so you are rarely hit there
+  - VOD check: Look for the Omen standing inside the smoke with a shotgun or Specter
+  - Look for on screen: Check Omen buying a Judge or Spectre and then standing inside his own smoke on B to tap enemies.
+  - Exception: If enemies push into the smoke you can tap them and move; no rotation is needed yet if everyone is safe
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=470s)
+- **C2438** [Defense] Play A site on top of the tower area and counter his teleport, since in low ranks players use Omen ultimate on top of or under the tower on A; or hold back in a spot, smoke twice, and wait for the enemy Omen to appear after he activates the ultimate then kill him; if he is not using ultimate, flash and engage together with teammates
+  - When: Enemy Omen has his ultimate available on Haven
+  - Why: Low elo enemy Omens use ultimate in predictable spots on A site
+  - VOD check: Check whether the defender uses the enemy Omen ultimate status to choose position
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=565s)
+- **C2442** [Defense] Choose between a regular smoke, a one-way smoke up high, or an elevated position with a one-way smoke; combine an elevated spot with a one-way smoke to surprise enemies and demolish their push
+  - When: Defending C site on Haven as Omen
+  - Why: Elevation plus a one-way smoke is very powerful and enemies cannot see you
+  - VOD check: Check for depth and use of elevated spots on defense
+  - Look for on screen: Look for Omen aiming a smoke at C site early and whether it is a one-way smoke from an elevated spot.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=855s)
+- **C2542** [Defense] Hold the corner angle on A main for the first three to five seconds regardless of how many teammates are in front of you, then push with teammates when they reach the angle
+  - When: First seconds of a defender round on Split as Omen
+  - Why: A Chamber or Jett with an Operator can pick you or your teammates at round start
+  - VOD check: Look for early A main hold at the round start
+  - Look for on screen: Check that the Omen holds the corner angle toward A main for 3 to 5 seconds before moving.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=385s)
+- **C2891** [Defense] Have an ally on A main and play a fast rotation between A, B and C. Be ready for the Omen teleport on tower or under tower, or in city, and clear those angles to surprise him. Rails let you go up for off-angles.
+  - When: Enemy Omen has his ultimate on Haven attack
+  - Why: Omen players usually teleport to tower, under tower or in city, so you can counter them.
+  - VOD check: Check whether the defense expects the Omen teleport.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=2226s)
+- **C3059** [Defense] Expect a Jett to peek the ramp spot early with a Sage boost, play more passive toward screens and CT against Omen teleports and kill the Omen before his team pushes, and never play vents when Brimstone has his ultimate
+  - When: Defending Split against a Jett with her ultimate, an Omen with a teleport, or a Brimstone with his ultimate
+  - Why: These ultimates punish a standard setup: Omen teleports deep behind CT, Brimstone ultimate kills anyone in vents, and Jett can peek the ramp at round start
+  - VOD check: Check which enemy ultimates are up at round start and whether the player still sits in vents or open mid positions anyway
+  - Exception: Other ultimates like Sage and Phoenix are situational and matter less.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=60s)
+- **C3202** [Defense] Do not risk playing the site angle with a Scout or Marshall when Jett dash or Omen teleport can hit you; use the shorty close angle to hurt the push
+  - When: Enemy Omen smokes and enemy pushes mid on Split
+  - Why: Enemy dash and teleport punish a long angle on the site
+  - VOD check: Check position and weapon choice
+  - Look for on screen: Look for the defender holding the site angle with a scoped rifle next to an enemy Omen smoke on Split; flag it, and check instead whether a close shorty angle is used against the mid push
+  - said by charlatan (agreement 1); coached rank: Immortal 3; [source](https://www.youtube.com/watch?v=hBRre1WR73s&t=1952s)
+- **D0072** [Defense] Take the mid fight from top mid or from the A link side using a one way flash and a molly, and play off reads about what the enemy does with their smokes.
+  - When: Defending Corrode and wanting to contest mid without losing control
+  - Why: Contesting mid from these spots lets you punish pushes with utility if the enemy does not smoke you off.
+  - VOD check: Check whether the defender sits passively or uses flash and molly to contest mid when the enemy mid smokes are not thrown.
+  - Exception: If the enemy smokes the mid, do not push through it; wait for the smoke to fade before clearing.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=265s)
+- **D0079** [Defense] Throw a molly for anti flood, for example to deny the area the enemy floods into, and communicate with the Viper so the orb or ult comes down at the right time.
+  - When: Defending against a flood on Corrode with a Phoenix or any molly agent
+  - Why: The enemy floods in when your site utility is away, and a molly denies the flood space.
+  - VOD check: Check whether the defender has a molly or utility ready when the enemy flood happens.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=857s)
+- **D0095** [Defense] Use the trap and a one way flash around the corner in choke points such as the short, hookah, and the other small areas, because good timing with the pull nearly guarantees kills there.
+  - When: Playing Hush on Bind defense with trap and flash
+  - Why: The choke points on Bind are small, so pull timing is guaranteed to give value.
+  - VOD check: Check whether the Hush player uses the pull and trap at choke points with good timing.
+  - Look for on screen: Look for an ability sphere or burst placed down a short Bind corridor on A side (short, hookah area) and whether it triggers or detonates right as an enemy comes through; check timing of the pull against the enemy arrival.
+  - said by dopai (agreement 1); coached rank: Radiant (ladder rank 4); [source](https://www.youtube.com/watch?v=B--827re5gw&t=954s)
+- **D0177** [Defense] Fake a C fight with a dart and a one way smoke, then triple push A.
+  - When: A defense has been showing C contact and wants an unexpected round.
+  - Why: The attack does not expect all defenders to move toward A.
+  - VOD check: Look for a defense that fakes one site utility pattern and then commits players to the other site.
+  - Look for on screen: Look for a defense that throws utility in one site then gets several players on A (three clustered on the minimap) while the dart and smoke stay on C
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=2405s)
+- **D0178** [Defense] Place the poison orb on C long rather than mid site.
+  - When: Viper holds C on defense on Haven.
+  - Why: With the orb on C long you can decay enemies as they come out, so everyone arrives weakened.
+  - VOD check: Check where the viper orb lands on C site and what enemies are hit by it.
+  - Look for on screen: Look for where the green orb lands on C and whether enemies standing in it are hit while the purple smoke blocks the attacker lane.
+  - Exception: Mid site placement can be refreshed more easily, which is why many players use it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=2512s)
+- **D0197** [Defense] Double up C with a second player so the chamber has time to come back on site; do not one-way and fight alone.
+  - When: Defending Lotus with a chamber who normally takes the first fight on C and then teleports away.
+  - Why: Chambers on C usually get run down and you end up retaking; a second player catches attackers off guard because they do not expect it.
+  - VOD check: Look at whether C has two defenders and whether the chamber returns to site after the teleport.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ajpBlCMbUSk&t=1122s)
+- **D0427** [Defense] Place crosshair only for the close wall swing and do not over-peek, because the one-way smoke covers the back wall angle.
+  - When: Holding with a one-way smoke as Neon defender and expecting a swing
+  - Why: Because the one-way covers the back wall angle, any swinging enemy must swing close wall, so you only need that angle.
+  - VOD check: Check whether the defender places the crosshair at the close wall and does not over-peek the one-way.
+  - Look for on screen: Look at a Neon defender behind a one-way smoke: check whether the crosshair is on the near wall edge only and whether the player jiggles out far enough to be seen through the smoke.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=T2F8VHnU6K8&t=362s)
+- **D0871** [Defense] Bounce the grenade off the wall so it lands behind mound, ask for the Omen one-way, and time the grenade with the Skye flash, then swing off the flash
+  - When: Fighting towards C on Lotus defense
+  - Why: With supporting utility you can wipe the team with a very high impact play
+  - VOD check: Check that the C fight is supported by a one-way and a flash with timed grenade
+  - Look for on screen: Check a one-way smoke and a flash go up before the grenade; flag a swing with no utility.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=685s)
+- **D0947** [Defense] Throw the barrier wall while Brimstone smokes short, and ask for the Brimstone smoke on short at the round start
+  - When: Defending Bind as Deadlock with a Brimstone, at the start of the round
+  - Why: The wall inside the smoke stops fast rushes because it is hard to shoot the wall in the smoke, unlike a Sage wall, since you must aim at the orbs
+  - VOD check: Check whether wall and smoke are combined on short
+  - Look for on screen: Look for a wall and a smoke both landing on short at round start on Bind, and whether the Deadlock throws her barrier while the Brimstone smoke goes down
+  - Exception: On attack, the same trick works by throwing the wall into the smoke during an execute to stop people from running out or flooding the site. Patch/meta dependent (2024 Deadlock buffs).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=235s)
+- **D1002** [Defense] Smoke A main a little deeper than the entrance so they must walk out of it and use your flash to keep them in the choke. Time the flash when they come out, such as when a Jett dashes, because she then has to refresh her smoke and it lasts only 2.5 seconds
+  - When: Holding Ascent A site as Omen
+  - Why: It buys time for your teammates to rotate and lets you isolate the Jett after the engagement
+  - VOD check: Check whether the Omen smoke is deeper than the entrance and the flash timed on exit
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=50s)
+- **D1003** [Defense] Try to get a kill but mostly stall as long as possible and stay alive, and do not over peek
+  - When: Anchoring A site on Ascent as a controller
+  - Why: If you die, teammates cannot run through the smokes to help you
+  - VOD check: Check whether the anchor dies by over peeking
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=75s)
+- **D1004** [Defense] Spot C long by jump peeking or holding a pixel angle, smoke C long, flash when they come out and take the duel, then smoke mid site and stay alive back plat
+  - When: Holding Haven C site as Omen
+  - Why: If you stall long enough your B rotators come in and you can hold the site
+  - VOD check: Check smoke and flash usage and survival
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=90s)
+- **D1007** [Defense] Smoke between default and triple, the showers area, so teammates can sit in it or fight on site
+  - When: Defending Bind A as a controller with a mid site smoke
+  - Why: Mid site smokes are popular in VCT and with high-level streamers
+  - VOD check: Check where the controller places smokes on Bind A
+  - Exception: Haven A site: smoke front short on the choke, blooming toward default, so teammates sit behind graffiti.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=185s)
+- **D1008** [Defense] Smoke front short so it blooms towards default and people can sit in it or behind graffiti
+  - When: Defending Haven A as a controller
+  - Why: Mid site smokes are popular in VCT
+  - VOD check: Check smoke placement in Haven A
+  - Look for on screen: Look for a dark purple smoke that blooms from the front-short side toward the crate and default area; check teammates standing inside or behind the smoke and the wall art at the left of the crate
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=190s)
+- **D1042** [Defense] Change lane assignments, such as when the Sentinel or smoke player usually plays C on Haven, switch your Killjoy to play A, or swap who plays retake, move the Operator, and shift which side is strong
+  - When: On defense wanting to be unpredictable
+  - Why: It keeps the opposing team from reading you
+  - VOD check: Check whether positions are always the same in every round
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=240s)
+- **D1552** [Defense] Go through the smoke side and play the off angle or box angle: hold for a while, then peek out; if there is no smoke, peek and jiggle for the player holding the first angle first, then clear the next angle, and do not worry about the player holding you from the wider side
+  - When: Attackers have an Omen smoke on cat on Ascent and you hold A as Raze
+  - Why: Killing the nearest threat first and moving in a set order stops you from being timed
+  - VOD check: Check peek order on cat and whether the player peeks the closest angle first
+  - Exception: If someone stands in the middle of the space you will likely die, and the coach says he accepts that gamble.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=107s)
+- **D1558** [Defense] Fight cat more aggressively inside the smoke: take the first kill, then satchel out; if they go fast mid B, satchel up for a quick flank
+  - When: Jett (or Raze following Jing's example) on A site defense on Ascent with an Omen smoke on cat
+  - Why: Attackers shift focus onto the smoke so you can sit in it and get a first kill and leave
+  - VOD check: Look for the first-kill timing from smoke and escape
+  - Exception: Dopai notes this is Jing's approach, adopted into his own play.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Lw0YrgHR130&t=388s)
+- **D1580** [Defense] Play closer to the site on defense so you have many teleport options such as belt, pipes, nest and jail; vary the position by round
+  - When: Omen on defense on Icebox who always plays far back (rafters) apart from the shorty round
+  - Why: Playing close gives you teleports to many spots, but playing far back leaves you with few options
+  - VOD check: Check Omen's defense position over several rounds: is it always the same back position
+  - Exception: Dopai does not mind a back position on the shorty round.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yv9wfYyxLuM&t=0s)
+- **D1639** [Defense] Triple up and flood that way with them instead of going Heaven solo, because it is more consistent to trade than to go solo; taking this fight also stops them from going to drop
+  - When: Several defenders on Lotus see two enemies go one way at the start
+  - Why: Grouped fights give trades and a more consistent round
+  - VOD check: Check whether defenders go solo into a fight instead of grouping up
+  - Exception: Taking the solo fight is also okay as a play, Dopai says there is no better or worse here.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1IgegXmdFM8&t=201s)
+- **D1648** [Defense] Use the wall to test the space together with the molly, contesting the site entrance; if you are not contesting the space with molly and just jump peeking, the wall loses value, so hold it instead of using it early
+  - When: Viper holding B site on Pearl and deciding when to place the wall
+  - Why: The wall's value comes from testing the entrance space and when you are not walling early it is stronger held
+  - VOD check: Check whether the Viper uses the wall at round start or holds it for the rotation
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fWa_xoA7CpQ&t=0s)
+- **D1649** [Defense] React with the molly immediately on the sound, peek out for a jiggle molly on the left side or right side; do not wait for the wall to come up before countering; your first instinct to counter should be molly
+  - When: Viper hears an enemy execute on Pearl B (grenade and smokes drop)
+  - Why: A late molly reaction lets the planter stick the plant
+  - VOD check: Check the delay between the execute sound and the molly use
+  - Look for on screen: On the execute sound (grenade and smokes landing at B), look for the molly thrown or a peek toward the far orange-lit crate area across the site within about a second, before any wall comes up.
+  - Exception: Dopai accepts waiting for the wall if you are playing safe.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fWa_xoA7CpQ&t=116s)
+- **D1650** [Defense] Play toward elbow and double up elbow with your teammate, molly it and hold elbow down for the round; Pros delay and hold elbow the entire round and stay alive instead of playing beside the site
+  - When: Viper or defender on Pearl is spotted and falls back, with Killjoy or another anchor
+  - Why: Doubling up on elbow is more consistent and keeps you alive
+  - VOD check: Check where the defenders reposition when spotted
+  - Exception: It did not matter in this round because they converted anyway.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fWa_xoA7CpQ&t=155s)
+- **D1656** [Defense] Knife out and sprint to rotate fast so you are on short when they come, and fight short together with the Brimstone; play with your teammate and push the Brimstone smoke instead of watching it
+  - When: B player on Haven defense (the fast rotator) after flashing early and seeing nothing in mid
+  - Why: The B player is the fast rotator; letting a teammate die alone to a smoke push is wasted
+  - VOD check: Check how fast the B player rotates and whether they play with the nearest teammate
+  - Exception: You can flank mid instead if you want.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EOb8U5UykqM&t=29s)
+- **D1689** [Defense] Play at ramp with your team (double up on ramp) and retake A from two directions if they take the site, instead of playing for site.
+  - When: Defending with a team that has strong retake utility (Raze, Breach, Brimstone) and no strong site setup
+  - Why: The comp has enough utility to retake, and ramp holds are simpler and work better in ranked; a heavy duelist comp with weak retake would instead play for site and get as many kills as possible.
+  - VOD check: Check whether the team's retake utility is saved for retakes or spent early, and whether the defender plays site when the comp is retake-oriented.
+  - Exception: If the comp is heavy duelists with weak retake utility, play for site and trade kills. A flash agent or a Raze who floods on ramp can also play for site.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=110s)
+- **D1816** [Defense] Play Omen: smoke bottom mid every round, teleport to top tube or toward mid for a better timing, flash yellow, smoke Rafters, and TP into your smoke; take an early fight and fall back, TPing between spots.
+  - When: Playing defense on Icebox in solo queue and choosing between Omen and Viper
+  - Why: Omen gives easy flashes and fast repositioning without the risk of dying to a peek; coach believes Omen is better than Viper on this map in solo queue.
+  - VOD check: Check the agent choice, smoke spots and teleport usage on Icebox defense.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=485s)
+- **W076** [Defense] Plan an early Long or Showers smoke and contest the orb with support.
+  - When: Brimstone repeatedly starts Elbow and gets smoked out of B
+  - Why: Starting deep can surrender the approach and leave only a retake.
+  - VOD check: Track early space contested and whether the defender was cut off.
+  - Exception: Choose the lane that matches teammate intent.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=Onaq2HBsJ5c&t=465s)
+- **W094** [Defense] Set B orb promptly before rotating to the A wall and prepare to stall the stairs.
+  - When: Viper intends to anchor A while helping B
+  - Why: The early setup lets one controller support both entrances.
+  - VOD check: Check arrival at A before the barrier drops.
+  - Exception: Verify setup timing and current ability restrictions.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=j3IXo8ek-0E&t=78s)
+- **W095** [Defense] Use the Mid screen to contest Doors and ask a teammate in Art to break recon.
+  - When: The opponents repeatedly rush Mid against Viper
+  - Why: A hidden close position fails if a dart or Haunt reveals it uncontested.
+  - VOD check: Check recon coverage, the Art player and the timing of the wall.
+  - Exception: Avoid repeating a revealed position.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=j3IXo8ek-0E&t=137s)
+- **W1028** [Defense] Do not expose yourself to flowers and Dugout without clearing, and instead route hugging the outer edge, via connector and rat hole towards Dugout, then take a fair duel, and do not hold A Link, where they know where you are and can swing from two sides
+  - When: A 1v1 retake where you do not know where the other enemy is, such as the Omen
+  - Why: Hugging the outer map edge is very safe and finds a fair duel, while A Link gives them the advantage by knowing your position
+  - VOD check: Player who walks forward exposing themselves to several angles in a 1v1
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=iluPU_NVrv8&t=10730s)
+- **W1082** [Defense] Do not leave the box unless you kill one enemy; instead put your orb up, move to the Bend position early (even using a Molly early to buy time), and fight from there. Do not give up the site to play for retake.
+  - When: Playing Viper on C site on Lotus when the enemy rushes your site
+  - Why: Leaving the site alone gives up the position to the whole team, and fixing an orb or wall detail while being rushed wastes time.
+  - VOD check: Viper leaving the C box and giving the site to a rush while a teammate such as Chamber is holding with them.
+  - Exception: Leave the box only if you or a teammate already killed one enemy or you have 1v1 control of the next fight.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=221s)
+- **W1202** [Defense] Start the round on the left side of Heaven so you can jiggle out and launch the molly short and flood out with the team's flashes, instead of starting on the right side and having to cross
+  - When: You play Brimstone on defense and plan to throw a molly to A short from Heaven
+  - Why: Starting on the right requires crossing Heaven, which is slower and costly if Heaven is not smoked; starting left means no free crossing needed
+  - VOD check: Brimstone begins the round on the wrong side of Heaven and spends time crossing before the molly
+  - Exception: Not needed if the enemy smokes Heaven or you have another way to get the molly short.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=610s)
+- **W1215** [Defense] Hold with a player who takes an off angle controlling the drop onto site, such as Brimstone crouched, and make sure someone covers stairs; at Immortal level assume you can dodge a KAY/O flash and fear Phoenix flashes
+  - When: The attackers rush B and you have committed to a hold rather than a retake because they used both Phoenix flashes
+  - Why: Players who drop onto site run into the off angle, which is hard to peek into; the angle has one weakness, stairs, where a player who gets stairs control wins the fight
+  - VOD check: The player on the off angle dies from stairs because nobody holds stairs, or defenders play for a retake when they are strong side
+  - Exception: He notes this is difficult without a Sova and that stairs is hard to hold from CT because you get smoked off.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=633s)
+- **W1411** [Defense] Do not fall back or hold passively; take the fight to the Omen together with your teammate, and if the Omen is slow just smoke and fall back
+  - When: On Haven defense when an enemy Omen pushes A main and other enemies push A short at the same time and you are on A site with one teammate
+  - Why: If you stay committed to the main hold you end up in a two versus one against the Omen with his team joining; pushing out at the Omen means the short players cannot join the fight without cancelling their hit
+  - VOD check: Check whether the player is stuck in a passive hold while two groups arrive and ends in a two versus one
+  - Exception: If they do push through the site with the short players, the teammates are coming; if the Omen plays slowly smoke and fall back.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8fjNs0E2rmM&t=79s)
+- **W1490** [Defense] Anchor C and use the slow flash down the long corridor when the enemy prepares to come out
+  - When: On Haven defense as Omen, where the best position is C
+  - Why: The long corridor is a good flash lane, and the slow flash gives more effective crowd control on them
+  - VOD check: Check where the Omen plays on defense and how the flash is thrown
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=735s)
+- **W1498** [Defense] Throw the retake flash slowly and not too early, and wait until your teammates are coming out; going Heaven requires courage, and hitting the jump spot makes the Hell guy unable to see you
+  - When: On Haven retakes as Omen
+  - Why: If the flash is thrown too early the team is not ready and nothing happens; a slow flash blinds longer
+  - VOD check: Check whether the retake flash is timed with teammates and not thrown early
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=1073s)
+- **W1654** [Defense] Change the default with an alternate strat: have Omen flash the tiles on your ping while Raze double satchels into tiles at round start
+  - When: Defending against a team that always expects the standard one way default
+  - Why: Surprise at tiles catches attackers off guard when they have seen your default; he calls the default boring but reliable
+  - VOD check: Defenders run an identical default every round and attackers have a counter set up
+  - Exception: Return to the default after the variation; he says it works and is the baseline.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=t-icyzOLVkc&t=250s)
+- **W1779** [Defense] Line the wall so a piece lands on the edge and blocks rafters, and throw it pretty round so the retake team can come down more safely
+  - When: Retaking A on Icebox with Viper's wall up
+  - Why: The piece on the edge blocks the exposed rafters sightline, making the retake safer
+  - VOD check: Viper wall on A leaves rafters exposed and retakers die from there
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=102s)
+- **W1900** [Defense] Split the roles: one initiator plays A, and another agent such as Raze or Omen plays with flank or anchor duty
+  - When: Both initiators are playing the same site on Bind defense and the enemy rushes A
+  - Why: Both initiators know to Recon B long, but you need an anchor on A; the result was that nobody held A against an A rush
+  - VOD check: Check the agent positions at the start of the round and whether both initiators are on the same site
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=xSvLpoUs1ds&t=348s)
+- **W2042** [Defense] Use the Viper mid wall; it is strong against teams that test mid very often.
+  - When: You play Viper on Pearl defense against a team that tests mid frequently
+  - Why: The mid wall slows and punishes mid pressure; this is in his Viper Pearl guide.
+  - VOD check: Check whether the Viper uses the mid wall when the enemy team repeatedly tests mid.
+  - said by woohoojin (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=7DHqo71v3H0&t=1240s)
+- **W2253** [Defense] Line up the one way before the round starts, because it is hard to throw it fast; tell a teammate to hold the site when you throw it early
+  - When: You want to throw a one way smoke early in the round on defense as Omen
+  - Why: Throwing it late or without a plan leaves the site uncovered; pre-round alignment makes the throw fast
+  - VOD check: Check whether the one way is thrown in the first seconds and whether the teammate was told
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=37s)
+- **W2255** [Defense] Always have a flash; do not skip it and go for light armor if needed; when you hear the rush, such as a satchel or dash, throw the flash to split their team
+  - When: You play Omen on defense on Ascent on a round where the enemy is rushing
+  - Why: The flash lets you take the fight with the entry without being traded; without a flash it is very hard not to be traded when they rush on their bonus round
+  - VOD check: Check the flash purchase and its timing against a rush
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=118s)
+- **W2260** [Defense] Throw the smoke deeper, as seen on pro Omen play; use the deep cover so you can come across safely
+  - When: You throw the one way smoke and the enemy has no drone or their drone agent is dead
+  - Why: When the enemy has no recon, a deeper smoke protects you from nothing else and lets you cross; pros do this commonly
+  - VOD check: Look at the smoke placement relative to the enemy's drone status
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=378s)
+- **W2262** [Defense] Choose between four modes instead of always stalling: play to hold (stay on site with a buddy and fight any push), play to delay or stall (one way smokes and early nades), play to retake (safe shot and fall back to wait for friends) and a fast flood (let them out and retake as they tap the bomb); do not use only the stall
+  - When: You choose how to play a defense round
+  - Why: Players only thinking about stalling on defense miss the options and cannot win a round; a stall is only good if it gains something
+  - VOD check: Check the plan: does the Omen only stall every round or alter between modes
+  - Exception: The fast flood is rare in lower rated solo queue because it needs coordination.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=536s)
+- **W2476** [Defense] Orb mid to deny it outright every round; a one-way orb on mail gives up mid space and is only acceptable in ranked.
+  - When: Viper playing mid on defense
+  - Why: Denying mid outright is objectively the best option. A one-way orb on mail gives the enemy mid, ropes and lots of free space, and any decent team will bait the orb or just smoke it and take ropes.
+  - VOD check: Look at Viper throwing a mail one-way orb and the enemy walking through ropes and mid freely with no fight.
+  - Exception: In ranked, where teammates often default fast and do not play slow lurk-heavy, the mail one-way orb can be fine; he still prefers the mid denial orb.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=638s)
+- **W2477** [Defense] Omen can one-way B main to threaten and contest it; Astra cannot, so as Astra place default stars on mid and B side instead.
+  - When: Omen or Astra on defense when playing B
+  - Why: Omen one-ways deny the main space; Astra is better for cycling stars and holding mid with a Viper.
+  - VOD check: Check smoke placement: does the Omen one-way B main, and are Astra stars placed where he described.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=721s)
+- **W2479** [Defense] Let other players take the aggressive play; Viper should stay as the mid anchor and bait by jump spotting and orbing rather than taking fights herself.
+  - When: Viper deciding to be aggressive on defense
+  - Why: Viper sells the idea that mid is solo-held with quick rotates; she cannot be easily pushed off the orb, so she should stay the baiting anchor.
+  - VOD check: Look for Viper leaving mid to take fights and the defense losing control of mid.
+  - Exception: She can call for an aggressive play and a duelist can walk down while she baits.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=841s)
+- **W2487** [Defense] Dog only when Cipher cages are popped and he threatens to cross, or when the wall has been up several seconds; do not dog as soon as it goes up.
+  - When: Using Skye dog to counter a Viper wall or Cipher lurk
+  - Why: People bait the dog with tapping the wall; letting them feel comfortable means a solo Cipher walks up and you can fight him.
+  - VOD check: Watch dog timing versus wall taps and cage pops.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1517s)
+- **W2489** [Defense] Sit on the cam and do not tag anyone with it; wait until the attackers overextend then trap them with Omen blind and Raze nade. Stay in the cam all round.
+  - When: Cypher cam trap plays on A
+  - Why: Trap cams give info without them knowing, and leaving the cam or tapping over and over reveals it.
+  - VOD check: Check Cypher is in the cam and not leaving it and tapping.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1751s)
+- **W2491** [Defense] Aim the mid orb at the bottom of the tile so it lands fast; throw the wall from ropes with a step to the side so it blocks more of top ramp but leaves a corner to play.
+  - When: Viper orbs and walls on defense
+  - Why: Faster orb and blocking top ramp more.
+  - VOD check: Check wall and orb positions on defense.
+  - Exception: Do not throw the wall from the corner because top ramp will be gapped.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=2033s)
+- **W2732** [Defense] Throw the frag grenade earlier than normal because the sound cues show a five-stack rush; this is the plus-one timing
+  - When: KAY/O hears a fast rush signs like Jet updraft and dash after Omen has used flash
+  - Why: Using the updraft plus dash sound as evidence that the enemy is rushing A main means you can punish before they come out
+  - VOD check: KAY/O waits for the rusher to appear and loses the timing, or throws nade with no sound confirmation
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=1357s)
+- **W2783** [Defense] Stand in the usual spots such as dice and throw the flash from further back so it covers the whole lane; the flash should be parallel to the attackers' exit path, not perpendicular
+  - When: Omen throwing his flash on A site defense
+  - Why: Parallel flash catches the attackers as they come out, while a perpendicular flash from the side hits them poorly
+  - VOD check: Omen stands to the side and throws a flash across the exit path instead of along it
+  - said by woohoojin (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=LmZ_uuhWd-A&t=1057s)
+- **W2784** [Defense] Play Omen on A rather than B: his flash is strong along the exit path and he is a good A anchor with a one-way for A main and a one-way for tree
+  - When: Omen on Ascent defense choosing which site to play
+  - Why: The flash and one-ways suit A, and Omen players generally do not play B for that reason
+  - VOD check: Omen anchors B site on Ascent instead of A where his utility fits
+  - said by woohoojin (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=LmZ_uuhWd-A&t=1199s)
+- **W2808** [Defense] Use the teleport and a molly to fight from the teleport side rather than retaking B through CT and a Brimstone smoke
+  - When: Defending Bind when the spike is planted on B and you have a teleport
+  - Why: Retaking B through a CT smoke is uncomfortable, and being comfortable in the game is the key to consistency
+  - VOD check: Defender rotates CT and retakes through a Brimstone smoke and dies
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=1061s)
+- **W2811** [Defense] Commit to the CT rotation very early in the round with the knife out so you can come out as the attackers jump out of hookah, or flank into showers instead; do not rotate late
+  - When: Avoiding retaking B from CT as Brimstone defender
+  - Why: A late CT rotation means the retake happens with no lane control, while an early commit lets you fight as they come out
+  - VOD check: Defender rotates through CT late in the round and is stuck retaking with no lane control
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=1276s)
+- **W2916** [Defense] Do not play close to B main on top; play backside and jump spot with your flash out.
+  - When: You play Omen on B defense at close left on top of the double box near B main against Sky, Sage, Neon, Jet and Astra
+  - Why: The Sage wall on the right of B main blocks crossfire from Heaven and lets them Sky flash out of B main; Jet smoking toward the pillar and dashing will clear her left and see you, so teammates swing out and prefire you.
+  - VOD check: Check where the Omen holds B main against this enemy composition and whether the position gets pre-fired.
+  - Exception: It works for him on some rounds but not as well on Omen.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=bF_u_ZFAdtE&t=667s)
+- **W2972** [Defense] Do not stand on site; play in the smoke or drop in safer.
+  - When: The enemy has Brimstone and Breach ultimates up and expects you on site
+  - Why: Brimstone often ults the site and then expects the defender to be there.
+  - VOD check: Look for defenders caught on site by Brimstone or Breach ults.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=1837s)
+- **W2987** [Defense] Swing first and unswing to jiggle, ping where you think they are, play cover and try to stay alive as long as possible so a teammate can help.
+  - When: You defend against a likely rush with Omen or another solo player
+  - Why: The longer you stay alive the better, and you get a kill or two if a teammate follows up.
+  - VOD check: Look for defenders who die instantly to a rush with no jiggle or cover.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=Qzl94YHuN0k&t=1322s)
+- **W3005** [Defense] Go to the boxes by the stairs and crouch there; hold the stairs from this off angle and swing to fight when your teammates start fighting.
+  - When: You play Omen on B site on Ascent against a rush and Killjoy plays backsite
+  - Why: It is a great off angle that shields you from the lane enemy; pros cannot easily bang you there and the angle lets you swing out if the fight starts.
+  - VOD check: Check where the Omen holds B site against a rush and whether he crouches behind the box.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=4s)
+- **W3017** [Defense] Spot enemies as they come in over the small Brimstone smoke by hopping up on the box.
+  - When: The enemy throws a Brimstone smoke and you are on a box
+  - Why: The smoke is small, so you can see over it and fight them as they enter.
+  - VOD check: Check if the player uses height over a small smoke.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=1326s)
+- **W3134** [Defense] Take some bullets first, then smoke and teleport, instead of committing abilities and money before any information.
+  - When: Pistol round defense where you hold boxes as Omen and hear shots from B main
+  - Why: Playing the angle loses its value if you spend abilities after hearing only a few shots; first you must learn who is there.
+  - VOD check: Omen using smoke and teleport on pistol round after only hearing a ghost shot.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=McEAathO6kY&t=148s)
+- **W3189** [Defense] Buy an Operator for that angle, even as Brimstone.
+  - When: You play defense on Haven as Brimstone or another agent for an up angle
+  - Why: That gun is free value for the position.
+  - VOD check: Defender on that angle with no Operator.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=vvtOA8FeAJo&t=579s)
+- **W3190** [Defense] Do not play garage as Brimstone without a pop flash; put the Kayo in that location instead.
+  - When: You are Brimstone and think about playing garage
+  - Why: Brimstone has no good way to contest garage if smoked off, while the Kayo knife works well there.
+  - VOD check: Brimstone holding garage and being smoked off with no flash answer.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=vvtOA8FeAJo&t=628s)
+- **W3247** [Defense] Stand in the middle instead of the corner, because the teleport sound is heard.
+  - When: You stand in the corner of Heaven as Omen
+  - Why: The enemy hears the open TP before it happens and they clear the corner.
+  - VOD check: Omen predictably standing in the Heaven corner.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=362s)
+- **W3250** [Defense] Place it on the ledge so it is awkward for the enemy to jump through, not back where they can jump out onto the close ledge.
+  - When: You throw the window smoke as Omen on Haven
+  - Why: On the ledge it is hard for the other team to jump through; further back they get more space to work with.
+  - VOD check: Window smoke placed deep so that the enemy can jump onto the ledge.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=504s)
+- **W786** [Defense] Throw the smoke further back, not deep and instant, and if they rush in, throw the Molly only once the Reyna flash comes through the smoke and fight the Reyna.
+  - When: Playing Brimstone on Bind defense with limited smokes on a pistol round, facing an A rush.
+  - Why: Brimstone smokes do not recharge, so popping smoke off rip is risky; the Reyna will not have a refractor when she comes through.
+  - VOD check: Look at early deep smokes and instant Molly use on defense.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=468s)
+- **W787** [Defense] Only throw instant smokes at showers (for a teammate to get the orb) or at B long when on B; do not throw an instant smoke at short.
+  - When: Playing Brimstone on Bind defense and deciding to throw an instant smoke.
+  - Why: Those smokes let you control showers and B long and take the orb, but the short smoke does not control enough space and you end up giving it up.
+  - VOD check: Look at instant smokes thrown on defense and whether they take control.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=523s)
+- **W885** [Defense] Do not passively hold the door with an Odin. Expect an Omen flash and be ready to be out in the doorway
+  - When: Door at the attackers' entry starts opening when the enemy team has an Omen
+  - Why: If you wait behind the door you get flashed. Expecting the flash lets you be out early and win the fight
+  - VOD check: Player holding the door with an Odin and dying to an Omen flash as the door opens
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JipByQrA-gU&t=1109s)
+
+## Defense setup
+
+- **B0269** [Defense setup] Go to the enemy side, jiggle and shoot them a little to force abilities and look for a kill, then fall back; walk through your molotov to kill someone who does not expect it; do something instead of always using abilities and running away.
+  - When: Controller on a post-plant is in a 3v2 disadvantage and could run away or jiggle
+  - Why: Pressure forces the enemy to use utility and makes the post-plant easier; passive ability play does not work in Valorant in 2026.
+  - VOD check: Check whether the player takes an aggressive action before falling back.
+  - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=383s)
+- **B0421** [Defense setup] Do not start in the same position each time; plan with your Waylay, for example when they do a ramp use the Yoru TPs, if he does this go through the Viper wall.
+  - When: Starting in the same position every round, including on pistol round.
+  - Why: It is a bad habit and makes you predictable.
+  - VOD check: Check the player's start position across rounds.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro; [source](https://www.youtube.com/watch?v=UvY6LeJYz18&t=297s)
+- **C0209** [Defense setup] Do not go far back as a secondary position without reason; get a kill, then use dash to get a third kill, then reset to the site; the far back position usually gets smoked off, so dash out of the smoke and take the kill; the other spot is not smoked unless the enemy has Brimstone or Astra
+  - When: You hold an angle with a sniper or tight angle as Jet
+  - Why: Smoke control changes what is available
+  - VOD check: Check position choice
+  - Look for on screen: When holding an angle with an Operator as Jett, check whether she takes a position where she can dash out of smoke for a follow-up shot instead of standing passively far back.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VZUogw_4XB8&t=888s)
+- **C0289** [Defense setup] Do not stand stuck in corners when holding sites or post-plant positions
+  - When: Playing against Tejo, Brimstone or any agent with Molotov style abilities
+  - Why: Utility that deals area damage punishes corner positions
+  - VOD check: Look for players trapped in corners with no movement room
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=585s)
+- **C0343** [Defense setup] Take the A-side main control (captions garble the name) with a one-way, paranoia and stun, push enemies back, and do not leave it for free if you have a controller
+  - When: Having no read on enemies on Breeze defense
+  - Why: Doing nothing leaves that space to the enemy
+  - VOD check: Check main control use
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1419s)
+- **C0431** [Defense setup] Ask a teammate for a one-way smoke on the C long and use dash to bait a pick, hide the teleport so the Chamber survives
+  - When: Defending Lotus against a C push
+  - Why: Without the one-way smoke the Chamber dies every round
+  - VOD check: Check smoke use
+  - Look for on screen: Check the Lotus defence round where the attackers hit C: look for a one-way smoke on C long being thrown by a teammate and a Chamber who dashes to bait then teleports away and survives
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=1075s)
+- **C0583** [Defense setup] Ask the controller before the round to give a smoke at the cubby if enemies push A; play around the cubby with a shorty ghost or classic light shield to isolate enemies and get picks, then back away and reset, using the dash into the smoke to retake with teammates; Ghost, Bandit or Sheriff also work holding the angle then reset to another angle
+  - When: Jett first round on Split defense with a controller teammate, shorty strategy
+  - Why: The smoke dodges enemy spam and the drone and isolates fights
+  - VOD check: Check whether the Jett coordinates with the controller and plays the cubby
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=1686s)
+- **C0693** [Defense setup] Buy two smokes, one paranoia and one Shrouded Step only; use the cubby smoke to dodge enemies' spam and utility, then punish as they move in; do not start left; drop the Classic immediately at round start (shuffle weapons once) and keep it out of the enemies' view
+  - When: Classic and shorty strategy as Omen on Breeze defense
+  - Why: Paranoia is better than a second Shrouded Step; visible classic tells enemies your plan
+  - VOD check: Check buy and where the Classic is dropped
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1564s)
+- **C0701** [Defense setup] Always start on A; options: classic shorty strategy, asking the controller for an instant smoke and baiting enemies then backing off with a Classic into the site; or Ghost and relay bolt; or Sheriff abusing off angles then slowly repositioning to the back site
+  - When: First round on Split defense as Neon on A site
+  - Why: Starting in the common elbow position tells enemies you are there
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=43s)
+- **C0710** [Defense setup] Start going for dead zone peeks in A main and B main areas to apply pressure; passive play gives up the site for free
+  - When: Full buy fourth round with enemy ultimates (Astra and Yoru)
+  - Why: Passivity against big ultimates cedes site and main control
+  - VOD check: Check whether the player applies pressure
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=680s)
+  - ⚠ Coaches disagree: Do not get aggressive on defense versus semi-aggressive dead zone peeks.
+- **C0840** [Defense setup] Ask for a one-way smoke over the box so enemies pass and you drop down behind them for an easy kill
+  - When: Mid-round on Haven A site when enemies are already pushing
+  - Why: This is a mid-round trick used the same way with Omen and is not for the starting position
+  - VOD check: Check whether the player uses the one-way for a drop-behind kill
+  - Exception: Only a mid-round play, not a starting position.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=uKVmaIN_Bes&t=657s)
+- **C0952** [Defense setup] With movement agents (Chamber teleport, Omen, Jett) take an off angle on the edge of the top of the little house, as far to the edge as possible; with non-movement agents play a safer spot around the box with pop flash, stun or smoke; use tight off angles as third positions because lurking enemies are never aware of them
+  - When: Choosing secondary positions on B defense on Corrode
+  - Why: Enemies who clear B main place crosshair on the usual spot but may not be ready for the edge, and off angles give 1 fight then you can reset
+  - VOD check: Check the secondary and third positions in the VOD and whether they are off angles or predictable
+  - Exception: Non-movement agents should use the safer secondary spots.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1840s)
+- **C0956** [Defense setup] If starting top mid, drop down immediately behind the wall and look for timing to kill or build a crossfire; when taking mid control, controller smokes in the position pressure the attackers; avoid playing window and the other spot because enemies smoke them off
+  - When: Mid control on defense on Corrode
+  - Why: Window and that spot become useless with attacker smokes; the controller smoke applies pressure because many teams do not know how to exit from it
+  - VOD check: Check whether defenders sit at window or drop behind the wall
+  - Look for on screen: Look for defenders standing at Mid Window (arched opening); the rule wants them to drop behind the wall instead and look for crossfire
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=2140s)
+- **C0998** [Defense setup] Hold an off angle that counters Omen and Jett players who climb the boxes every round; if nobody gets on the high angles for five or six seconds, reposition and use the teleport to fight elsewhere
+  - When: Defending Ascent mid with Chamber while enemies keep climbing the high double boxes
+  - Why: The angle punishes the habit of climbing these boxes every round
+  - VOD check: Check whether the player stays on an angle for a long time with no enemies
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=185s)
+- **C1517** [Defense setup] Use several angles in sequence: tight pixel angle for one burst, off angle or drop position for another burst, reposition and use one-way smokes, then contest. Never start the round on your most passive position, even against an eco or half-buy.
+  - When: Defender round start where the player holds one passive position and gives the enemy free map control
+  - Why: The more angles you use to fight, the higher the chance of getting a kill; starting passive gives away map control for free.
+  - VOD check: Check whether the player ends the round in the same passive spot without taking any early fight or using utility to take space.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=0s)
+- **C1624** [Defense setup] Start passive for the first four rounds: hold many off angles and setups to make a numbers advantage and play post with allies. If passive is not working, turn on aggressive mode: fight for aim and control, punish enemies before they take space, and tell teammates what to do; Omen can use paranoia, one-way smokes and smokes toward yourself to kill enemies through the smoke.
+  - When: Enemies abuse the same site and the player needs to adapt
+  - Why: Passive off angles and one-way smokes make enemies waste utility.
+  - VOD check: Check adaptation across rounds.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=438s)
+- **C1794** [Defense setup] Easiest kills are on mid with Omen smokes, paranoia and teleport; trade yourself for at least one kill even with a Shorty; otherwise call a five-man push onto A
+  - When: Eco or half-buy rounds with Omen on Split
+  - Why: Mid is easy to abuse with utility on low-economy rounds
+  - VOD check: Check whether the Omen takes mid fights on eco
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=909s)
+- **C1814** [Defense setup] Learn the one-way smoke from every angle fast; use the one-way smoke when teammates are not fighting mid, because it beats a Sage wall use 90 percent of the time versus an Omen smoke at the usual spot
+  - When: Omen on Split defense in every round
+  - Why: It denies the enemy an easy mid push and stops them without exposing you
+  - VOD check: Check whether the player uses the one-way smoke
+  - Look for on screen: On a Split defense VOD, look for Omen standing on the side the coach marked with checks and using the one-way smoke from mid-side spots instead of the usual spot, while the ovals show where mid, nose and tower control are contested.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2142s)
+- **C1815** [Defense setup] Play A site first: enemies push A about 60 percent of the time in round one; use classic, shorty and the smoke on ramp or in A main to create a cubby you can hide in to dodge utility and take one or two kills, then pick up the classic and teleport away; aim the A-main smoke pre-placed at the second spot so you can delay B pushes
+  - When: First round of Split defense with Omen
+  - Why: The cubby smoke blocks enemy utility, and a pre-aimed second smoke lets you reset
+  - VOD check: Check first-round setup for Omen
+  - Look for on screen: On a Split defense round 1 VOD, look for the Omen holding or placing a smoke dome from the tower or ramp area in the first seconds, and for the Omen ending up on A side rather than B.
+  - Exception: Enemies push mid and B 40 percent of the time
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2179s)
+  - ⚠ Coaches disagree: Play A site first on defense versus start mid or B tower and leave A to retake.
+- **C1821** [Defense setup] Never destroy the enemy Sage wall if the enemy controller is alive; use smoke, paranoia on the back site and kill the stuck enemy in a one versus five fight first
+  - When: Retake or defense when the enemy has not planted or you have a number advantage
+  - Why: Destroying the wall gives enemies chances to isolate you in one-versus-one fights
+  - VOD check: Check wall destruction timing
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2618s)
+  - ⚠ Coaches disagree: C1821 says never destroy enemy Sage wall while controller alive; others say destroy it immediately
+- **C1955** [Defense setup] Play more aggressively and contest enemies instead of waiting on site; on Fracture when attackers have an AOE ultimate about 90 percent of the time they call a B push; reposition off the tower if enemies have Breach and Brimstone ultimates
+  - When: Defending Fracture when the enemy has Brimstone, Breach or Killjoy ultimates
+  - Why: Sitting on the site waiting to be stomped by ultimates loses the round
+  - VOD check: Check whether the player tracks enemy ultimates and repositions
+  - Look for on screen: Use the slide as source for the stat: the slide says 70 percent while the rule text says 90 percent, so treat the figure as roughly 70 percent; check the defense repositions off tower when enemies have AOE ultimates and expects a B push.
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=119s)
+- **C2062** [Defense setup] Use the first smoke to close the distance on short and play inside it with the shorty, then use the second smoke to cut off the left side so you can clear the right portion of that area
+  - When: First round on defense with Omen and a shorty
+  - Why: Omen's regenerating, adaptive smokes cut angles and reshape the map in your favor
+  - VOD check: Omen on pistol round defense does not use smokes to cut angles
+  - Look for on screen: On pistol round defense at Haven A Short, check whether Omen deploys a smoke inside Short to close distance and another smoke to cut off the left sightline before clearing the right side.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=20s)
+- **C2064** [Defense setup] Wait for the smoke to regenerate, smoke with the spike tap, and kill the Gekko with an unpredictable peek from the smoke
+  - When: You are Omen with your smoke regenerating and an enemy Gekko nearby
+  - Why: Patience with utility gives an unpredictable angle
+  - VOD check: Omen takes a gunfight without waiting for smoke and gets killed
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=85s)
+- **C2249** [Defense setup] Do not copy teammates' random positions; assign two players to A site and two to delay or stop enemies in the Garden area of B, and take a window position with Omen on a Classic and Shorty pistol strategy, with smokes, light shield and shrouded step bought
+  - When: First round of defense on Bind, no information on enemy plan
+  - Why: Taking the lead on a repeatable setup keeps your round plan consistent instead of adapting to random teammate positions
+  - VOD check: On Bind defense round one, check whether the player picked a planned position and buy or adapted randomly to teammates
+  - Exception: Adapt if you have a read that enemies go A; if they push A, pick up a Classic and retake with allies.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rzs6l0oXkbU&t=318s)
+- **C2265** [Defense setup] Throw a one-way smoke in the short area and close the doors, keep your location secret and surprise enemies in short, then wait with a Judge for easy kills when you hear them push
+  - When: Defending A site while enemies are splitting through mid
+  - Why: Closing the doors and smoking short hides your position and gives a chance at numbers advantage against enemies who push short
+  - VOD check: Check that the player closes doors and waits for sound, not peeking early
+  - Exception: Only works if enemies actually push the area, so it is a read-based play.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=PtkPZ8k2bSE&t=590s)
+- **C2282** [Defense setup] Do not default to B side on Icebox just because it is Viper; coach prefers playing A in the first round with a pistol strategy, because the default bomb site is harder to retake than the other site
+  - When: Viper on Icebox defense in the first round
+  - Why: Because of map design, retaking is harder on the default site, so defending it with the Viper wall is stronger
+  - VOD check: Check where Viper plays in round one on Icebox
+  - Exception: The coach says it is a first round plan only.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=40s)
+- **C2283** [Defense setup] Buy Frenzy or Classic and Shorty with Snake Bite, drop the wall, jiggle weapons into a corner created by the Viper wall, and wait there; when you hear enemies around corners or the pipes, activate the wall, let them pass, and peek or trade, then reposition at the back of the site
+  - When: Viper first round on Icebox with a Classic and Shorty strategy
+  - Why: Players rarely check the corner that Viper's wall creates, so you trade yourself or take two or more kills about 90 percent of the time, and it beats a default
+  - VOD check: Check whether the Viper activates the wall late and waits for enemies to pass instead of holding the corner passively
+  - Exception: Do not stay in place if enemies spam the corner.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=81s)
+- **C2290** [Defense setup] Keep the toxin (Toxic Screen) in the middle, keep it activated at the start of the round to apply pressure, and in some eco rounds use it to lurk or flank behind the enemies
+  - When: Viper on Icebox
+  - Why: Constant pressure on the middle disrupts enemy pushes
+  - VOD check: Check whether the Viper activates toxin at the start of rounds on Icebox
+  - Look for on screen: Look for the green poison cloud already on the ground at the defense spot within the first seconds of the round, and whether it is then activated.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=487s)
+- **C2312** [Defense setup] Throw one-way smokes on the pipes and use the ropes to jump to a position and wait for the right moment to surprise enemies, or pick them from the gap, and use shrouded step to surprise and delay the push
+  - When: Omen on Icebox defense in the first round hearing the push through the pipes
+  - Why: Omen finds opportunities to delay or stop the push
+  - VOD check: Check positions and timing of the surprise
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=720s)
+- **C2313** [Defense setup] Abuse off angles and position on top of the rafters and not below the site, using the verticality of A if teammates are below; when teleporting, a metal sound tells that the enemy is on the box
+  - When: Omen repositioning on A site on Icebox
+  - Why: Verticality gives angles and sound gives information
+  - VOD check: Check positions on the site
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=761s)
+- **C2330** [Defense setup] Buy Frenzy with two smokes and two shrouded steps and play with a one-way smoke up there to delay the push, or play Classic, Shorty, light shield with two smokes and one shrouded step, pick up the Shorty, position the smoke and drop the Classic; but do not be too aggressive with the smoke because players on Pearl spam the doors
+  - When: First round defense on Pearl with Omen
+  - Why: Delays the push; door spam is risky
+  - VOD check: Check whether the player uses the recommended first round setups
+  - Look for on screen: Look for whether the Omen repeats the same first-round setup (Frenzy with one-way smoke, or Classic/Shorty/light shield) over several rounds until the enemy adapts
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=407s)
+- **C2331** [Defense setup] Use the one-way smoke to stop pushes into A main, and on an eco or half buy put the smoke slightly lower to fake the one-way smoke, then walk into the smoke to a cubby position, let enemies pass, kill one to three and trade yourself
+  - When: Enemies push A main on Pearl
+  - Why: The one-way smoke completely stops the push, the faked version gives high-value kills for teammates
+  - VOD check: Check whether the smoke is at the right height and the player walks in
+  - Look for on screen: Look at the smoke height in the gap: on a full buy it sits as a one-way up high; on an eco or half buy look for it dropped slightly lower, with the Omen walking into it to a cubby
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=447s)
+- **C2333** [Defense setup] Be more creative and secretive with positioning, play Pearl like Split on Ascent with semi-aggression: take information, jump spot to see B main control, hold an angle; do not let enemies take map control without contesting
+  - When: Defense on Pearl with Omen playing too passively
+  - Why: Passive play lets enemies take control for free
+  - VOD check: Check whether the player takes information or plays passively
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=564s)
+- **C2349** [Defense setup] Do not play passive, because ultimates will push you back and give free site control; fight in Garden or window before the execute and fall back to the next safe position if pushed (for example the top of the pillar on Jett), or retake with the team from the Elbow
+  - When: Defending B on Bind when the enemy has Brimstone and Fade ultimates
+  - Why: Their ultimates beat a passive hold
+  - VOD check: Check whether the player adapts to enemy ultimates
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=845s)
+- **C2448** [Defense setup] Instead of standing in an exposed off angle, play the window with two one-way smokes, let enemies into the garage, then flash and kill them blinded; remove unnecessary danger like a Cypher camera revealing you
+  - When: You hold an off angle where two enemies can pick you at once and the enemy has a Reyna with a flash and a Cypher camera
+  - Why: Needless risk when better positions exist
+  - VOD check: Check for exposed positions where two enemies can trade on you
+  - Look for on screen: Check whether the defender stands in this exposed off angle facing the double doors where multiple enemies can push and trade together instead of playing safer cover or using utility
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=1160s)
+- **C2580** [Defense setup] Never constantly switch the crosshair between window and garden or garage without information and never park it between them; use teammate positioning and abilities such as an enemy Omen flash in window to move the crosshair to the most dangerous angle at that moment
+  - When: Holding an angle with two possible enemy pushes on defense
+  - Why: Reposition based on information so you are ready where you or teammates can die
+  - VOD check: Look for crosshair moves tied to utility or info
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TeoC2MGbtqQ&t=590s)
+- **C2774** [Defense setup] Smoke the entrance and the middle of the site, play between the two smokes, flash from the second smoke or teleport behind the enemies.
+  - When: Omen defending when enemies push the site
+  - Why: The smokes protect you from flashes and recon, disorient the enemies and give surprise options.
+  - VOD check: Check use of two-smoke setups on retake.
+  - Look for on screen: Look for an Omen with one smoke on the entrance and one in the middle of the site, and the Omen standing between the two
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=1434s)
+- **C2836** [Defense setup] Play a double tower setup: you in the rafters, an ally below, on the same horizontal line but different vertical lines, double pick in short and A main; an extreme off angle for Raze, Omen and Jett.
+  - When: Defending Ascent A with allies in solo queue
+  - Why: Enemies in solo queue usually split A main and short at different times, with no teamplay; only enemy flashes can break the setup.
+  - VOD check: Check whether two defenders cover from different heights and trade.
+  - Exception: Do not use it if the enemies are using a lot of flash abilities.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zBNbIDTYnks&t=958s)
+- **C2851** [Defense setup] Do not use one-way smokes in mid; the only useful mid smoke on defense is the middling; other smokes are for retakes or to distort the map.
+  - When: Defending mid on Ascent
+  - Why: The other mid smokes do not help you defend and can be used against you.
+  - VOD check: Check mid smoke placement.
+  - Look for on screen: Look at the round-start smoke placement for Omen on defence: check it is the middling mid smoke and not a one-way in mid
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=573s)
+  - ⚠ Coaches disagree: C2851 says do not use one-way smokes in mid, C2412 gives one-ways in mid link and top mid
+- **C3079** [Defense setup] Expect the Omen to teleport into that smoke or the Jett to dash into it, and hold or pre-aim inside the smoke
+  - When: Enemy Omen smokes a spot or Jett smokes before pushing
+  - Why: A smoke often signals the enemy will enter with a dash or teleport
+  - VOD check: Look at what the player does when a smoke goes up near an enemy Jett or Omen
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1192s)
+- **C3212** [Defense setup] Place the crosshair on the one spot he can land and pre-aim it a bit off the wall
+  - When: Hearing an enemy Omen teleport
+  - Why: The teleport has few possible destinations
+  - VOD check: Check pre-aim on teleport
+  - said by charlatan (agreement 1); coached rank: Immortal 3; [source](https://www.youtube.com/watch?v=hBRre1WR73s&t=2914s)
+- **C3479** [Defense setup] Play near Heaven, use the Sage wall and slow orbs to slow pushes and place smokes from there
+  - When: Playing Sage or Brimstone defense on Split
+  - Why: Heaven allows easy smokes and helps control the push
+  - VOD check: Check position and use of wall and slows
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3500s)
+- **D0019** [Defense setup] Switch the setup to counter what the enemy is doing, for example move to the site they keep attacking, and add flanks and one-way timings.
+  - When: After playing the same defensive setup for a whole half
+  - Why: Playing one site for the whole half and rarely flanking makes it easy for the enemy to find the answer.
+  - VOD check: Check whether the defensive setup changes between rounds based on the enemy pattern.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 3 NA leaderboard); [source](https://www.youtube.com/watch?v=09Z1Na2w_GQ&t=1534s)
+  - ⚠ Coaches disagree: D0070 avoids the spot enemy attacked last round; D0019 moves to the site they keep attacking.
+- **D0034** [Defense setup] Give up ground faster and play to dodge the enemy blind (Omen) if you want to fight the site, for example by starting from elbow.
+  - When: You recognize you are weak at the A site start of the round
+  - Why: The enemy used the Omen blind in a way that cannot be fought from your usual position.
+  - VOD check: Check whether the defender plays out of the blind or is blinded.
+  - Look for on screen: On defense near Sunset A Elbow, check whether the player backs off or tucks behind cover to dodge incoming Omen Paranoia instead of standing in its path.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=267s)
+- **D0042** [Defense setup] If the camera and blind stop you from running up with your teammate, begin the round with your gun out. Shoot the camera, then throw the dart after the blind, so your teammates are already up at elbow and you fight with them.
+  - When: Playing the right side on defense against Cipher camera and Omen blind
+  - Why: If you fall back while your teammates fight up, you are mismatched. Syncing the timing with teammates is the goal.
+  - VOD check: Check whether the player fights in sync with the team or falls back alone.
+  - Exception: Coach says it is high risk to drop down alone, which is why he does not like the right side.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=986s)
+- **D0214** [Defense setup] Fall back, call the Omen for a one way smoke to buy time and avoid committing to a fight that, if lost, ends the round.
+  - When: You are stranded on one side of the map and spot an enemy while teammates are far away.
+  - Why: If you take the fight and die, the round is over because your teammates are far away.
+  - VOD check: Look at whether an isolated player trades safely or commits when teammates are far.
+  - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=723s)
+- **D0261** [Defense setup] Counter the one way by dropping forward and chasing instead of waiting.
+  - When: Attackers use a one-way smoke and defenders have a dash agent.
+  - Why: Jet dash forward gets the kill that people do not see.
+  - VOD check: Look for defenders who counter a one-way smoke by chasing.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=2052s)
+- **D0370** [Defense setup] Play window first, spot for info, break the door, rotate back and one-way cat, so the enemy cannot go cat and has to go B link into your crosshair.
+  - When: Defending Summit from window with a one-way smoke available
+  - Why: The smokes influence the enemy to hit B where you wait. The coach says the same happens on Pearl with a mid smoke.
+  - VOD check: Check the sequence of window info, door break and one-way and whether the attackers are pushed to B.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=1154s)
+- **D0378** [Defense setup] Do not use the one-way instantly: wait a second and listen for noises such as a Sova dart, Neon running or Neon wall. If you do not hear anything, one-way to block the lurker and rotate off to fight something else.
+  - When: Defending Sunset with a one-way smoke on A main
+  - Why: An instant one-way could be wasted if the attackers are already going A and will pass through it anyway.
+  - VOD check: Check whether the player waits and listens before throwing the one-way.
+  - Look for on screen: Check the smoke is placed on A main as a one-way only after a short pause and listening for Sova dart, Neon run or Neon wall sounds; look for the map ring opening late rather than instantly at round start
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=1765s)
+- **D0536** [Defense setup] Use the standard setup: the controller smokes A main immediately and a Tejo missile (or similar early utility) is thrown with it. A canteen player listens for B main, an arcade player fights for info, a tower player (Tejo or Breach) plays tower, one player holds A main, and a Jet or Neon plays drop. Keep A main control as the most important part.
+  - When: Setting up defense on Fracture at the start of the round
+  - Why: The smoke plus early utility gives you A main control, which you need on this map because defenders start in a pinch.
+  - VOD check: Check at round start whether A main is smoked with early utility and who is on canteen, arcade, tower, drop.
+  - Look for on screen: Look at round start for who stands in each circled zone (canteen, arcade, tower, drop) and whether early smoke utility is on A main.
+  - Exception: Patch/meta dependent (2026 guide, comps vary).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=110s)
+- **D0642** [Defense setup] Know that a Clove mid smoke almost always has a gap on the left side; be ready to shoot through that gap, or read it on the mini map
+  - When: Defending Split mid against a Clove mid smoke
+  - Why: Perfect flush smokes are hard to get, so the left gap lets you kill without dying to mid
+  - VOD check: Check if defenders hit the gap in the smoke
+  - Look for on screen: Look at mid on Split when a smoke goes up: check whether the defender aims at or fires through the left edge of the smoke where the gap shows on the minimap.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=200s)
+- **D0701** [Defense setup] Fight early space if no early utility is heard: sneak into a deep corner and hold
+  - When: Early gun round on Icebox as Viper
+  - Why: If they did not use utility at round start they may contact late; back off immediately if you hear a drone or many footsteps
+  - VOD check: Check whether the player backs off when hearing an early drone
+  - Look for on screen: At round start, check whether the Viper heads into the container yard toward a deep corner and holds it, and whether she backs off if a drone or other early utility is heard
+  - Exception: Risk is large; he assumed he would fight one or two not the team
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=412s)
+- **D0746** [Defense setup] Call the fight in pre-round comms, ask for the utility you need (for example the one way), and fight neutral space early off the barrier; counter a Neon wall by stunning or walling yourself and take the early 1v1
+  - When: Duelist defending on Lotus who wants to contest an early extremity (A rubble or C mound)
+  - Why: If you delay the fight the wall drops and you can be pinched from both sides; tuck into cover after the first fight to avoid an instant trade
+  - VOD check: Check whether the duelist told teammates what he wants before round start and whether he took the early 1v1
+  - Look for on screen: Check the buy phase: the duelist states the early fight and asks for the one-way in comms before the barrier drops, then fights neutral space at the extremity (A rubble or C mound) right after barrier
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F45TP9dwn6M&t=37s)
+- **D1001** [Defense setup] Play aggressively and do not give up the site: try to get one or two kills, stay alive and be annoying, with the mindset that if they come to your site you will win the round
+  - When: Playing controller on defense and holding your bomb site
+  - Why: Controllers have few chances to have impact, so a site hold is a chance to make the most of it and many controllers play scared and give up the site
+  - VOD check: Check whether the controller runs from the site when attacked
+  - Exception: Off site is fine against ultimates.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=20s)
+  - ⚠ Coaches disagree: D1001 and D0810 say play aggressively; D1935 and C3370 say stall or play passive.
+- **D1005** [Defense setup] Watch VODs, standard VODs, bang VODs or any good controller player and figure out how they hold sites
+  - When: When you do not know how to hold a site as a controller
+  - Why: Site holding is step one for the defense half
+  - VOD check: Not visible in footage.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=120s)
+- **D1614** [Defense setup] Do not play one-and-done positions like top gen with an agent that cannot reposition; with Omen or Jett you can teleport or dash out. Getting one kill and dying is not great
+  - When: Fade (or any agent without repositioning utility) anchoring a spot like top gen after one kill
+  - Why: You only get one kill and then have no ability to move away, and a real execute with a Sova dart, drone, breach flash and a Jett dash would punish you
+  - VOD check: Check whether the anchor can reposition after the first fight
+  - Look for on screen: Check whether a non-repositioning agent like Fade anchors elevated one-and-done spots such as Ascent A Site top generator where she cannot dash or teleport out after first contact.
+  - Exception: If the enemy executes badly you may be rewarded, which creates a negative feedback loop and leads to repeated bad positions.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=728s)
+- **D1615** [Defense setup] Choose a repositioning spot that makes sense, such as the box to hold the line with your Brimstone smoke, and do not go all the way into the corner; the corner is the worst spot on an A split
+  - When: Defender needs to reposition when the enemy splits A on Ascent
+  - Why: The corner position is bad against a split because you cannot fight any line properly
+  - VOD check: Check the post-reposition positions on a split
+  - Look for on screen: During an A split on Ascent, check on screen or the minimap whether the defender repositions to cover near the boxes to play off the smoke instead of retreating all the way into the back corner.
+  - Exception: Late aggression may be the only reason for the corner.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=926s)
+- **D1659** [Defense setup] Take your timing after the kill; do not sit behind the smoke because the attackers will get set up; make a play instead of passively waiting
+  - When: Defenders win a 3v4 after killing the Jet and sit behind the Brimstone smoke
+  - Why: Passive play gives the enemy time to set up and you lose
+  - VOD check: Check what the defenders do after a successful kill
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EOb8U5UykqM&t=442s)
+- **D1849** [Defense setup] Stop the early take by establishing strong control of the main entrance with slowing utility, for example Viper and Sage together using slow and molly, rather than conceding the area.
+  - When: Defenders keep losing the same site early in the half
+  - Why: Defense is harder than attack, so early utility that slows the enemy take buys time and info.
+  - VOD check: Check whether defenders concede the main entrance without using slow or molly utility.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8Maxc5y4mnU&t=653s)
+- **D1952** [Defense setup] Leave early, reposition toward double doors and get mid control earlier, then flank with the Operator.
+  - When: Chamber defender when double Brimstone smokes go up on the enemy side
+  - Why: The enemy will not push through the smoke and delays, and their post-plant is strong so flanking matters.
+  - VOD check: Look for a defender who sits still while the enemy is smoked.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PZbOyNNmE6c&t=96s)
+- **D1998** [Defense setup] Open the door or pinch at the same time as your teammates execute, pressuring so the enemy Chamber turns around; time your pinch faster and ask for utility.
+  - When: Enemy Viper wall goes up and the Skye dog is clearing back site
+  - Why: Pressure while teammates execute can make an enemy look at you and die.
+  - VOD check: Check the pinch timing compared to the execute.
+  - Look for on screen: Check whether the A Hall player times their door push/pinch with the teammates executing on site on the minimap.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=847s)
+- **D2045** [Defense setup] Almost always play Sage on a side toward A to delay with double slow and wall off the main; do not stay in mid as a body patrolling; make your Viper or KO cover mid and play toward anchor.
+  - When: Sage plays mid for info on defense
+  - Why: Playing mid for info gives no value apart from the fast-forward aggressive wall.
+  - VOD check: Look at where Sage is positioned each round.
+  - Exception: If you play mid you should slow and wall right away (the aggressive wall).
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=324s)
+
+## Duelist play
+
+- **D0669** [Duelist play] Do not panic use dash or smoke; use the right tool such as pulling out the knives when the enemy cannot run you down immediately
+  - When: Duelist blinded or Omen blind
+  - Why: The enemy who double dashes must pull out the gun, giving you time
+  - VOD check: Check whether the duelist uses the right utility when blinded
+  - Look for on screen: Check whether the blinded duelist equips knives or holds steady utility rather than panic-using dash or smoke while nearsighted.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=79lUKMUr5iM&t=674s)
+
+## Economy
+
+- **W1526** [Economy] Do not spend an expensive ultimate such as Viper's pit on an eco round.
+  - When: Enemy team is on an eco round and you have a high value ultimate like Viper's
+  - Why: The ultimate is wasted against low-value guns and the team will not have it for a real round.
+  - VOD check: Viper or other ultimate used on a round where the enemy has no rifles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=sWZ06LKytac&t=4824s)
+- **W1610** [Economy] Buy the Judge on Split on equal rounds and be willing to be called cringe; practice it so you improve.
+  - When: Playing Split as a controller, sentinel or duelist on an equal buy
+  - Why: It is strong on this map and if you are bad with it that is because you do not practice it.
+  - VOD check: Player on Split not buying the Judge on a rifle-equal round even though the map suits it.
+  - Exception: If the round warrants a different weapon or the player cannot afford it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mbBKSagB254&t=1582s)
+- **W1810** [Economy] Throw dumb or creative utility on eco rounds, for example unusual smokes and a TP into a smoke on a box, and treat the round as already lost so you play with nothing to lose
+  - When: The team is on an eco round and you play a controller such as Omen
+  - Why: Weird utility creates opportunities for mistakes from the enemy, and the enemy does not notice the pattern that you are only silly on ecos
+  - VOD check: Look for eco rounds in which the controller plays safe, standard setups instead of unusual utility
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=691s)
+- **W2095** [Economy] Avoid buying Sheriff on round two, especially on attack; buy Spectre or another stronger option instead, and let only a lone lurker like Cipher or Omen use a pistol
+  - When: Second round of a half (after the pistol round) when the team can buy a mix of guns
+  - Why: Statistically a Sheriff gives a worse win chance than a Spectre and creates a recipe for disaster on this buy
+  - VOD check: Look at round two buys: Sheriff or an eco pistol across the team instead of a full buy of weak guns
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=QLlu5nN-WDQ&t=207s)
+- **W2154** [Economy] Buy a Shorty on every map except Breeze; on Breeze buy it only if Viper's ultimate is online
+  - When: You have extra money after buying a rifle
+  - Why: When you get the pick it lets you go ropes, wall up and bunny hop in with the Shorty for infinite conversion, and is also useful for other entries
+  - VOD check: Look for players with extra money who do not buy a Shorty when they have the money to buy one
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=N42Tc8ipz-E&t=1112s)
+- **W3112** [Economy] Take risks and spread the map: send a slow player wide for a long-range fight, work mid, and split the team two one way and three the other.
+  - When: You are on economic disadvantage on attack and the enemy may stack a site
+  - Why: You need to take risks to win these rounds, and splitting avoids hitting a stack.
+  - VOD check: Whole team running one site on an economic disadvantage round.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=733s)
+- **W415** [Economy] Consider quick Mid cover and an early lurk to split B while the group pressures B Long.
+  - When: Viper is on a weak attacking buy against a stronger defense
+  - Why: A high-impact timing gives the weak buy another route to win besides an equal front-on fight.
+  - VOD check: Compare the orb timing, Mid route and first B Long contact.
+  - Exception: This was one proposed gamble. Do not repeat into demonstrated Mid traps.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Ql19A44au7s&t=1921s)
+- **W723** [Economy] Fake one site, send Omen and Jet to take space on the other site, and expect the enemy to rotate fast.
+  - When: The enemy team is on a weak buy on attack, and your team has Omen and Jet.
+  - Why: On a weak buy the enemy will rotate quickly to catch the fake, so use that to open the real site.
+  - VOD check: Look at the enemy buy and whether the attack makes a fake and splits to exploit the rotation.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Egfh-YCEsQc&t=411s)
+- **W735** [Economy] Buy both smokes every round; this is not optional.
+  - When: Playing Omen and choosing what to buy.
+  - Why: The second smoke is needed for the round plans to work and the controller job.
+  - VOD check: Look at the buy phase for missing smoke charges.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=1033s)
+
+## Economy and weapons
+
+- **C0193** [Economy and weapons] Buy the Regen shield (called Region in captions, 650 credits) instead of a light shield, especially with Phoenix and Clove for ultimate interaction and against chip damage and Sova ultimates; never replace a heavy shield with it; the coach says about 30 percent of ranked rounds can benefit
+  - When: You have extra credits beyond the heavy shield
+  - Why: Regen shield helps against chip damage and ultimate abilities
+  - VOD check: Check whether the player buys it when it fits
+  - Exception: Patch/meta dependent (video date, Warden release).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5_shk-Frm0E&t=200s)
+- **C0762** [Economy and weapons] Choose the pistol based on the agent: Jett and Velocity-style kits that only need one smoke can buy Bandit plus smoke; Sage should keep money for her wall; Chamber should not buy it because of his Headhunter and combos; Omen cannot afford it with his smoke
+  - When: Deciding on the first round buy on attack or defense
+  - Why: Buy decisions depend on how much utility the agent needs in the first round, and the wall or smoke often matters more than the pistol
+  - VOD check: Check whether the first round buy fits the agent kit and utility needs
+  - Exception: Patch/meta dependent (Bandit weapon release, early 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AgR9y4iW7pM&t=391s)
+- **C0826** [Economy and weapons] Choose between a glass cannon Operator, asking an Omen to buy the Operator while you buy a Vandal and heavy shield, or a Vandal or Phantom with heavy shield, utility and a Shorty; when you know enemies go A, adapt the Teleport accordingly
+  - When: Round four on defense with around 4750 credits as Chamber
+  - Why: Different buy options depend on teammates and the enemy plan
+  - VOD check: Check the buy against the economy and plan
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=779s)
+- **C1230** [Economy and weapons] Use every weapon depending on your and enemy economy and map. Shorty, operator and Outlaw when you can punish, Judge, Bucky and Stinger on close-range maps or eco rounds. Avoid Frenzy and Spectre when Stinger exists.
+  - When: Buying weapons with mobile agents such as Jet, Raze, Omen, Chamber and Waylay.
+  - Why: Free kills.
+  - VOD check: Check weapon choices.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JqbHh3ymnjk&t=652s)
+- **C1477** [Economy and weapons] Buy either Classic with a light shield and Snake Bite, Ghost with Snake Bite, or a Sheriff alone. Never play a Classic with a Molotov and poison cloud without the light shield. Prioritise the Snake Bite over poison cloud to stop the plant or defuse.
+  - When: Playing Viper in round one on Icebox defense
+  - Why: First rounds are explosive, the wall is already there for plans, and the molly is powerful to stop a plant or a defuse.
+  - VOD check: Look at the pistol round buy for Viper.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=561s)
+  - ⚠ Coaches disagree: Classic with light shield for Viper versus do not buy Classic with light shield.
+- **C1492** [Economy and weapons] Do not buy the Classic with light shield. Buy Snake Bite with a Ghost, or a Sheriff, with the wall.
+  - When: Viper first round on Icebox attack
+  - Why: Icebox is a medium to long range map and the Classic is not enough to fight on the rafters.
+  - VOD check: Look at the buy.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1977s)
+  - ⚠ Coaches disagree: Classic with light shield for Viper versus do not buy Classic with light shield.
+- **C1876** [Economy and weapons] Prefer Shorty over other weapons with movement agents such as Omen, Raze, Jet and Yoru; use a safe teleport first so you can reposition after a kill; if outnumbered, use a smoke and pop flash to close the gap and get at least one more kill and a teleport to CT for repositioning
+  - When: Defender second round as an eco round with Yoru or movement agents
+  - Why: Movement agents can outplay and get free kills in eco
+  - VOD check: Check weapon choice and post-kill repositioning
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1328s)
+- **C1896** [Economy and weapons] Judge is an extremely good weapon on some maps even on attack; Jett, Omen and Raze share economy management and loadouts; on Lotus attack in bonus or eco rounds push C or B
+  - When: Raze in half-buy, bonus and anti-eco rounds
+  - Why: Judge in tight corners suits the Raze kit
+  - VOD check: Check bonus-round weapon choice
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=679s)
+  - ⚠ Coaches disagree: do not buy Judge on attack versus Judge is great even on attack
+- **C2048** [Economy and weapons] Omen is the king of eco and half-buy rounds because little credit gives big value. Buy only a shorty with light shield and your utility instead of a weak Sheriff, use an aggressive Omen setup to execute a site and apply pressure, wait for teammates to get contact, then surprise enemies and close the distance to maximize shorty efficiency
+  - When: Eco and half-buy rounds as Omen (for example after losing the first round)
+  - Why: Utility and close-range weapon give high value for little credit
+  - VOD check: Omen buys a Sheriff in an eco round and plays passively
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=208s)
+- **C2271** [Economy and weapons] Never split the map on any map; stay together and avoid giving kills to cheap weapons, and with Omen avoid aggressive executes on an eco round
+  - When: Enemies are on an equal buy or bonus round (such as an eco with a Sheriff)
+  - Why: Splitting gives free kills to enemy Sheriff or similar and leaves a teammate alone in B main to die
+  - VOD check: Look for teammates left alone in a separate lane against eco rounds
+  - Exception: Coach offers a one-way smoke drop plan if an aggressive play is wanted anyway.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=249s)
+- **C2434** [Economy and weapons] Do not play hyper aggressive or fancy off angles against eco enemies with pistols and shorties, because the risk is not needed; hold a safer position and let the numbers advantage come
+  - When: Opponents are on eco and you are playing aggressive Omen plays
+  - Why: Eco enemies cannot punish a passive position much and aggressive plays are risky and unnecessary
+  - VOD check: Check that the player takes risky aggressive plays vs a known eco round
+  - Exception: Aggressive plays are worth it only when you understand the situation; coach says unlocking them is part of full Omen potential
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=385s)
+- **C2480** [Economy and weapons] Take control of the round yourself with aggressive plays: light shield and Specter, one-way smoke up high on the A or C area slightly delayed so teammates see no one is there, second smoke into garage, push with teammates, flash the right side and teleport inside the smoke
+  - When: Playing an eco or half buy round where teammates are not good at pushing chokes
+  - Why: Teammates do not observe and teleports are almost inaudible with chaos; jump strafe before teleporting
+  - VOD check: Check for an aggressive Omen play in low economy rounds
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=1440s)
+- **C2667** [Economy and weapons] Buy Classic and a light shield instead of Sheriff or Ghost, and use the Classic triple-shot burst up close
+  - When: Pistol round (round one) as Jett, Omen, Reyna or similar self-entry agents
+  - Why: The burst fire to the head is very strong, and agents like Jett can close the gap fast with a dash; Sheriff and Ghost are not worth the credits here
+  - VOD check: Check pistol-round buys and whether the player fights at close range with the burst
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=81s)
+- **C2741** [Economy and weapons] Buy the shield and the rest of your utility, including Paranoia, when you can afford it, not only the smokes.
+  - When: Omen player has enough credits for a full buy but skips part of the kit
+  - Why: Your utility helps you enter bomb sites and win the round; Paranoia is something you should always have in your pocket.
+  - VOD check: Check the buy screen: does an Omen with enough credits leave Paranoia or shield unbought?
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=44s)
+- **C2793** [Economy and weapons] Prioritize one Shrouded Step first, then the second smoke, then Paranoia, then a second Shrouded Step.
+  - When: Omen buying utility after weapon and shield
+  - Why: This is the coach's priority order for Omen's kit.
+  - VOD check: Check Omen buys against this order.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=565s)
+- **C2808** [Economy and weapons] Treat the Judge as a main weapon on defense or with Omen, Raze and Jett to close the gap using smokes in chokes and sites; Phantom and Vandal are equally good main guns.
+  - When: Choosing a main weapon for close range or mobile agents
+  - Why: Judge is very powerful at close range.
+  - VOD check: Check weapon choice versus agent.
+  - Exception: Patch and meta dependent (video date unknown).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tWxLQ_oTSjs&t=793s)
+
+## Entry
+
+- **D2056** [Entry] Peek the gap on the right of the smoke backside instead of swinging through the smoke, or wait your smoke out; throwing the second smoke early to force the fight gains no tempo and encourages their Chamber to swing through the Viper wall.
+  - When: Jett has a smoke that is not flush and wants to take a fight
+  - Why: Swinging through smoke gives you the disadvantage.
+  - VOD check: Look for peeks through your own smoke.
+  - Look for on screen: Check whether Jett peeks the open right-hand gap along the outside edge of a non-flush smoke instead of walking straight through the smoke.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=333s)
+- **W143** [Entry] Use a wide Upper smoke to conceal a teleport onto the outside ledge, then jump into the smoke.
+  - When: Omen has a shotgun on a B eco hit and teammates can smoke Waterfall
+  - Why: The protected edge avoids an exposed teleport inside a contested smoke while closing shotgun distance.
+  - VOD check: Check sightlines from A Link and Waterfall before attempting the landing.
+  - Exception: Only use if the setup, current geometry and buy make the gamble sensible.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=cRgQfHMxVUQ&t=1040s)
+- **W187** [Entry] Hand the spike to a suitable teammate before planning a forward teleport onto a nearsighted defender.
+  - When: Omen must plant every round and rarely follows up his own blind
+  - Why: Spike duty can force a safe route while the blind creates a short attack window.
+  - VOD check: Check who carries the spike and whether the landing is protected from other defenders.
+  - Exception: Do not teleport the spike into an isolated position or assume every opponent is blind.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=JrrM057MX1g&t=1425s)
+- **W285** [Entry] Give the spike to a suitable teammate and move near the front to follow the mobility entry.
+  - When: Brimstone is trailing the group after spending the opening smokes and stim
+  - Why: Once his opening resources are spent, his rifle can be more useful in the first trade than far behind.
+  - VOD check: Check who was second through the choke and which resources Brimstone still needed to deliver.
+  - Exception: A particular plant or denial plan may make Brimstone the right carrier.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=y7svPs1ZvQ4&t=1030s)
+- **W443** [Entry] Look for a Stim Beacon and a first-contact route the team can immediately trade.
+  - When: Brimstone has placed the execute smokes and teammates still have follow-up tools
+  - Why: The team can keep more utility available behind the initial fight while exploiting active smoke time.
+  - VOD check: Compare the timing of the beacon, entry and support with smoke duration.
+  - Exception: Do not displace a coordinated mobility entry or discard a needed post-plant role.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZmXcGPaGc34&t=2044s)
+
+## Flashes
+
+- **W073** [Flashes] Prepare for a flash out of the smokes as the team enters.
+  - When: Double smokes obscure Heaven and Phoenix is defending
+  - Why: The smoke edge can hide a pop flash until it bursts.
+  - VOD check: Check Phoenix’s last location and who can play anti-flash.
+  - Exception: Do not assign a flash threat to an eliminated agent.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=1IjI3CLw2wE&t=169s)
+
+## Gunfight technique
+
+- **B0050** [Gunfight technique] Do not hesitate in the rotation: flood in quickly to a corner or angle that is awkward for the enemy to clear.
+  - When: Rotating to a site with a controller while a duelist teammate has backed off and the player holds back or off-angles slowly
+  - Why: Hesitation gives the enemy time to settle and wastes the timing your teammates created.
+  - VOD check: Look for rounds where the player walks slowly or holds a smoke while teammates retreat, and a faster rotation would have found a fight.
+  - said by bonkar (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=DtY30EGUBho&t=185s)
+- **B0237** [Gunfight technique] Get really snappy with your stars: be fast; after your job is done do not play around in your smoke doing weird things.
+  - When: Astra has killed two enemies with a smoke and is moving around in the smoke
+  - Why: Speed with utility makes you effective and keeps you part of the round.
+  - VOD check: Check how quickly Astra places stars after killing.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=578s)
+- **B0249** [Gunfight technique] Spam everything on the known spot with the Phantom when you hear them run out; you know they will come here; also, when the Viper wall is up you can dash in and dash out; never stand still as Jett.
+  - When: Player hesitates after peeking and the enemy comes to the same spot
+  - Why: A standing player gets killed and a moving one gives the enemy trouble.
+  - VOD check: Check how much the player stands still while holding.
+  - Look for on screen: When Jett holds an angle on a known enemy path with Dash active during post-plant, check whether she actively spams the expected peek spot and keeps moving instead of standing still waiting.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FZESsnkwUyw&t=177s)
+- **C1645** [Gunfight technique] With Omen you almost never need to take 50/50 fights: gather information by jump spotting, use utility, then swing together with teammates. Always jump spot the angle and use paranoia and then peek, or wait for teammates and swing together.
+  - When: Taking a peek in Platinum to low Immortal
+  - Why: Information plus utility beats duels.
+  - VOD check: Check forced duels.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=1873s)
+- **C1964** [Gunfight technique] Do not shoot through smoke with daggers because it wastes them and reveals your position; spam the body of a player not looking at you rather than going for a risky headshot; use the dash mid-fight to throw off the enemy crosshair so a teammate can finish
+  - When: Fighting enemy Jett through smoke or enemy Brimstone not looking at you
+  - Why: Trigger discipline: play smart, not hard
+  - VOD check: Check shots into smokes and dash use
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=654s)
+- **C2061** [Gunfight technique] Listen to the footsteps from both sides, realize that Omen is a bit faster than Jett and use the one-way smoke to kill Omen before Jett peeks
+  - When: You listen to footsteps in a retake and you know the enemy composition
+  - Why: Using sound to get timing advantage
+  - VOD check: Player peeks without listening
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=958s)
+- **C2107** [Gunfight technique] Jump when entering the smoke to mess up their aim, and jump when facing Jett shorty too, especially with a Judge that is precise in the air
+  - When: You expect an enemy Omen to play inside the smoke with a shorty on an eco round, or an enemy Jett with a shorty
+  - Why: Jumping disrupts the crosshair and stops shotgun players from easily killing you
+  - VOD check: Player walks in a straight line into a known shorty position
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=M-dZx7ogq9w&t=630s)
+- **D0955** [Gunfight technique] Do not take solo low-conversion plays like walling and peeking mid into two players. If you swing, do it together with a teammate's flash such as a Skye flash
+  - When: Mid-round, thinking about walling and peeking mid alone against two players off a single Omen smoke
+  - Why: Dopai says these solo stupid plays are why people stay stuck in Immortal because they have a low conversion
+  - VOD check: Look for solo swings into multiple players with no support
+  - Look for on screen: Check on the minimap and screen whether a player takes a solo peek into mid off a single Omen smoke without teammate flash support.
+  - Exception: Swinging with a Skye flash is acceptable.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=2s)
+- **D1037** [Gunfight technique] Swinging is fine, but do not commit with a wide peek: jiggle a shot first to make sure they are not close enough to trade, while you still hold your wall and snake bite, and use those to milk more value (another half or full kill)
+  - When: After getting a first pick and a second pick as a duelist or Viper player, while the enemy might be close enough to trade you
+  - Why: You cannot know how close the enemies are, and committing out into a strafe can get you traded. Wall up delays them and makes them spam bullets
+  - VOD check: Check whether the player commits to the peek after the second shot without checking trade distance
+  - Look for on screen: Immediately after getting a pick on Breeze B Site, check whether the player jiggle-peeks back into cover beside the box rather than wide-swinging into potential trade fire.
+  - Exception: Pulling a Molly out can get you insta traded, so Dopai agrees with swinging but disagrees with the commit.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=WFTYlL0pdLQ&t=75s)
+- **D1180** [Gunfight technique] Swing wide with a pause first, then peek the angle; do not peek diagonally while holding S and D.
+  - When: Peeking around a close wall into a Harbor tunnel
+  - Why: The close wall means you must swing wide, and a diagonal peek is why you die.
+  - VOD check: Look for diagonal peeks with S and D held.
+  - Look for on screen: Check the player's movement input or diagonal drift when peeking around a close wall into a Harbor tunnel to verify they are not holding S and D together.
+  - said by dopai (agreement 1); coached rank: Bronze 3; [source](https://www.youtube.com/watch?v=kJLWW6tMQTE&t=906s)
+- **D1191** [Gunfight technique] Do not stay in the corner; take the fight with the weaker side or the Brimstone player on the right, because the longer you stay the more they group up and kill you.
+  - When: Jet stuck in a corner after an info drone shows enemies close left
+  - Why: You cannot be scared when you play Jet; the enemy knows you are stuck.
+  - VOD check: Look for a player waiting in a corner after being spotted.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mnUp90kWAmw&t=456s)
+- **D1356** [Gunfight technique] Hold W and run into the enemies with the Judge; pretend you have the worst controller movement ever.
+  - When: Player uses the Judge (shotgun) at short range.
+  - Why: The Judge kills at close range, so you need to close the distance.
+  - VOD check: Check whether the player moves forward with the Judge.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zbHcLnGBN9I&t=181s)
+- **W1443** [Gunfight technique] Take the info peek like other Radiant Omen players; do not smoke off your own info, and do not hide
+  - When: When you play Omen and fear taking an info peek
+  - Why: The peek is about a 51 to 49 fight and gives the info, while smoking your own sight leaves you info starved and unable to see them hit B
+  - VOD check: Check whether the player peeks for info or smokes their own angle
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=1399s)
+- **W1765** [Gunfight technique] Jiggle to get info first, jiggle again to let the Omen get free shots, then swing; you are already winning so secure the round
+  - When: You are ahead in the round and open a door where the enemy might be looking at you
+  - Why: You want to minimize the odds that they are looking at you; peeking blind into possible crosshairs can throw the round
+  - VOD check: Player swings out a door without an info jiggle and dies when they could have jiggled
+  - Exception: Only if you see on the minimap that the enemy is looking at your teammate may you swing right away.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c1a2BMAOx5U&t=1105s)
+- **W1976** [Gunfight technique] Do not peek out; fall back and use Satchels or Omen to minimize the risk, or shift peek with angle advantage, for example with an Omen teammate peeking with you.
+  - When: You are very close to a corner and an enemy is close on the other side, and you want to peek
+  - Why: When you are close to the angle you expose a million angles with no way to slice the pie, so there is no safe peek; being close is fine only when the peek exposes a tight area with little variance.
+  - VOD check: Look for a player peeking a corner from point blank distance with multiple possible enemy positions and dying.
+  - Exception: Being close to the corner is fine when the peek is tight and only a few spots can hold an enemy.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=860s)
+- **W3276** [Gunfight technique] Strafe and over flick and adjust instead of standing still and firing at the wrong spot; aim the middle of where his head will land
+  - When: An enemy Omen jumps out of his smoke or shadow step and you rush a shot standing still while panicking
+  - Why: Strafing is the difference between killing him about eighty percent of the time and twenty percent, and the player did not move and was not ready to shoot
+  - VOD check: Look for stationary shooting at an enemy whose position is known
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=961s)
+- **W914** [Gunfight technique] Do not peek the angle at 27 HP when the enemy is known there. Use utility such as Harbor instead
+  - When: You are at low health and know where an enemy is holding
+  - Why: Taking a fight you cannot win at low health throws away the round
+  - VOD check: Player peeking known enemy position at low HP when utility is available
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=gUZi2J9HlyI&t=1780s)
+
+## Info
+
+- **W2118** [Info] Learn which agents have different footsteps: Brimstone and Jet sound different; Breach and Brimstone sound identical, Jet and Raze are very hard to tell apart, Killjoy and Jet may be indiscernible, and KAY/O is different
+  - When: You hear footsteps of an enemy and want to identify the agent
+  - Why: Knowing the sound lets you predict who is coming and what they have, such as hearing that a team has Brimstone
+  - VOD check: Check whether the player reacts to the sound of a specific agent and positions accordingly
+  - Exception: Only some agents are distinguishable by footsteps.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=1232s)
+
+## Lurking
+
+- **D1009** [Lurking] Do not lurk too much. Be with your teammates, trade, and strengthen executes, and mix lurks in. Your sentinel can lurk, or you can smoke for your teammates and pick up the flank after
+  - When: As a controller who lurks every round
+  - Why: Controllers who lurk every round never get to play the game, and when the enemy expects you on the execute your lurk is stronger
+  - VOD check: Check whether the controller lurks every round
+  - Exception: Lurking has its place, and the important skill is knowing when to lurk and when to be with teammates.
+  - said by bonkar, charlatan, dopai (agreement 3); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=203s)
+- **D1342** [Lurking] Do not follow late; go late-lurk instead: rotate late through garage, lurk front B, or flank through the enemy spawn. Late lurking is not only for controllers; it is for anyone who is going to be late for the execute.
+  - When: Omen (or another controller or Jett) is late to the execute after using utility such as smokes, so he would arrive after the team has taken space.
+  - Why: Coming in after teammates are already up the ramp is too slow, and a lurk creates pressure.
+  - VOD check: Check whether the player arrives after the team has taken space and what he could have done instead.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=Dg_NJhZkFgQ&t=0s)
+- **D1437** [Lurking] Mix it up between executing with teammates and going to lurk: stim and smoke for the team and then go look for free kills. Do not do it every round. Ascent lurking is strong.
+  - When: Playing Brimstone on offense on Ascent
+  - Why: Brimstone offense is just stim, smoke and getting on site, which does not allow creativity, so supplementing with a lurk or with creative Molly use adds value.
+  - VOD check: Check whether the Brimstone has a lurk option and whether he does it every round.
+  - Exception: He says that if you are on Fade you should be with the team about 99 percent of the time; do not lurk with a Fade.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rk_CeQ-3TJU&t=549s)
+- **D1586** [Lurking] Look at mid and lurk in some rounds; do not only take aggressive Omen routes
+  - When: Omen player on offense who only does aggressive entries and TPs
+  - Why: Different looks stop the opponents from predicting the same play
+  - VOD check: Check whether the offensive role varies across rounds
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yv9wfYyxLuM&t=600s)
+- **W078** [Lurking] Use the orb to advance, preserve fuel and open the door as teammates flood out.
+  - When: Viper is attacking A via Halls with teammates preparing Main
+  - Why: Simultaneous pressure divides attention between the door and Main.
+  - VOD check: Compare door timing to the entry and remaining fuel.
+  - Exception: Verify Halls access, detection utility and current map geometry.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vwXdzfthAVQ&t=446s)
+- **W091** [Lurking] Activate it on some rounds without advancing, then use the familiar cue for a real move.
+  - When: Viper uses the same B screen on defaults
+  - Why: The screen alone becomes a less reliable indicator of presence.
+  - VOD check: Compare screen activation with actual B pressure across rounds.
+  - Exception: Reserve enough fuel for the main hit.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W-LTLtWAKA0&t=478s)
+- **W429** [Lurking] Consider sending one controller on a planned lurk and tell the team how the pressure will connect.
+  - When: A double-controller attack reaches its bonus round with a second controller able to support the pack
+  - Why: A second source of smokes allows side pressure without removing the main group’s cover.
+  - VOD check: Confirm who can smoke the hit and whether the lurk can matter before the weaker buy loses its fights.
+  - Exception: This was an explicit assignment for one composition. Do not leave the group without required utility.
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=nqF0yZ25vjQ&t=696s)
+- **W488** [Lurking] Use the bonus round with double smokes to lurk because the team can take space without them.
+  - When: A player has a first and only attack note to lurk with a double smoke composition
+  - Why: The team that smokes well can execute without that player, who can then threaten a flank.
+  - VOD check: Check whether the player lurked on the planned round.
+  - Exception: Do not lurk if the team needs the player on the hit.
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=nqF0yZ25vjQ&t=696s)
+
+## Mid control
+
+- **D1858** [Mid control] Do not take the 1v1 right away; regroup and take your time, or pick a corner for the duel if your teammate is far away.
+  - When: Spike down in mid and your Omen has mid control, with one enemy left
+  - Why: The teammate with mid control makes the situation safer for you, and you are only forced to take the duel when they are far.
+  - VOD check: Check whether the player takes an unnecessary 1v1 when a teammate is near and the area is clear.
+  - Exception: If the teammate is far away, pick a corner and take the 1v1.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=372s)
+
+## Mind games and reads
+
+- **C0777** [Mind games and reads] Use enemy patterns and ultimates: for example, if an enemy jump spots a position each round, place the crosshair there next round with the Operator; avoid fighting from lamps or back site on Bind if the enemy has Brimstone ultimate; be ready for aggressive Chamber or Jet Operator peeks on Split A main and B area when they have the money
+  - When: Tracking enemy habits, utility and economy to anticipate fights
+  - Why: Anticipating common habits lets you be mentally and physically ready for fights
+  - VOD check: Check whether the player adapts crosshair and positioning to what the enemy did earlier in the match
+  - Exception: Depends on that habit repeating.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=o-Hf7_6wmLs&t=796s)
+
+## Mindset
+
+- **W1237** [Mindset] Direct your anger at yourself and ask what you could have done differently (for example, why did you stand on the orb with no smoke), instead of blaming your teammate
+  - When: A teammate makes a mistake, such as an Astra taking her star back too early, and you are about to blame them
+  - Why: You cannot control teammates and they will always make mistakes; the best players review their own decisions, and blaming leads you to play badly in the next fight
+  - VOD check: Player types blame at a teammate and plays the next close angle without thinking, dying right after
+  - Exception: He says it is fine to lose games because of teammates; just have class about it.
+  - said by charlatan, dopai, woohoojin (agreement 3); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=1416s)
+- **B0108** [Mindset] Baiting is a skill, but get out there and fight when your team is fighting: use flash and wall and be aggressive when your Clove and ISO run in; talk pre-round so Clove knows you can be aggressive.
+  - When: A player is baiting in rounds while the team fights
+  - Why: Aggressive players on the team win rounds; a bait position here is too passive.
+  - VOD check: Check if teammates are fighting while the player is behind them.
+  - Exception: Baiting is not always negative and is a quality when you get good at it.
+  - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=617s)
+- **B0134** [Mindset] Play the game: insta smoke and fight; even as a smoker you cannot just sit and be ready to use abilities, the priority is to shoot and kill people.
+  - When: Clove stands in mid with smoke out all the time while waiting to use abilities
+  - Why: Sitting with the smoke ready ices you out of the round and the priority in Valorant is killing people.
+  - VOD check: Count how long the Clove stands still with the smoke out versus fights taken.
+  - Exception: Sitting like this is okay sometimes.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=RNbf9yZGPyQ&t=74s)
+- **B0199** [Mindset] Remember that if the enemy goes one site all the time and it works, they will keep doing it; counter with something simple like starting toward that site and using the Harbor wall and spam; Valorant is a simple game and ranked enemies are easy to anti-stratt.
+  - When: Enemy team keeps winning with the same site rush and the player is overthinking
+  - Why: People in ranked want to have fun and send it, so they repeat what works.
+  - VOD check: Check whether the player adapts the defense after the enemy rushes the same site more than once.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=404s)
+- **B0285** [Mindset] Laugh and move forward; communicate that there is a gap in the smoke and use it to your advantage, because the enemy may not understand either (Brock once smoked wrong and the enemy ulted into the confusion).
+  - When: Team makes a mistake such as a bad Brimstone smoke
+  - Why: Communication turns a mistake into an advantage.
+  - VOD check: Check whether the team calls out utility mistakes or just continues.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qj0FHPDN_-c&t=456s)
+- **C0148** [Mindset] Remember every round and match is winnable; find a way to outplay, misdirect and find a solution, and with an agent like Omen outplay with misdirection
+  - When: You are behind in a round or match
+  - Why: There is always a way to solve the problem
+  - VOD check: Check whether the player gives up in clutches
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=318s)
+- **C0745** [Mindset] Get out of your comfort zone: use weapons you avoid (Operator, Judge, or Vandal and Phantom if you avoid them) and switch playstyle or role (for example from passive Cypher or Killjoy to Jett, Omen or Veil for two to three months)
+  - When: Stuck at the same rank for three acts
+  - Why: Stop hitting the same wall; develop different playstyles
+  - VOD check: None.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=1523s)
+- **C1889** [Mindset] Adapt to teammates and enemies; for example when the call was a five-man push to A tower and Omen went through A main and took the spike, switch focus to A site to protect the Breach from a one-versus-one against Raze; improve adaptiveness by playing and by doing regular self VOD reviews
+  - When: Teammates do not follow your plan or callouts
+  - Why: Third-person review helps memorization and speeds up decisions
+  - VOD check: Check whether the player adapts when teammates deviate from the call
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=236s)
+- **C1901** [Mindset] Adapt: for example change how you use the Boom Bot when a Sage wall looks suspicious; try new things; use the ultimate to protect the spike planter and prevent peeks behind an Astra wall; pay attention when your signature ability recharges because that piece can win the round
+  - When: Reusing an execute that you used last round
+  - Why: Being predictable gets punished
+  - VOD check: Check whether the player varies executes
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=1003s)
+- **C1922** [Mindset] Develop game knowledge, game decisions and mechanical skill; never fill except a controller if needed; play your main
+  - When: Player is Iron 1 to Diamond 3 (low ELO)
+  - Why: These are the areas that limit a low-ELO player
+  - VOD check: Check whether the player fills and what he focuses on
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=325s)
+- **C2070** [Mindset] Pay close attention to the enemy's mentality and usual patterns. The enemy Omen was hyper focused on C site the whole match on defense, so expect him there and win with good crosshair placement. Make him think you will play inside a smoke
+  - When: You are in a 1v1 versus an enemy Omen
+  - Why: Reading enemy habits lets you predict where they will be
+  - VOD check: Player ignores enemy habits seen in earlier rounds
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=365s)
+- **C2152** [Mindset] A lack of confidence in plays is a tell for lower ranks, while confident well-timed plays show higher ranks
+  - When: Rank tell, silver or bronze clip: the player baits a Brimstone but lacks confidence
+  - Why: Confidence and timing are rank markers
+  - VOD check: Player hesitates before peeks or takes plays without confidence
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=BPYXC6ukhJQ&t=325s)
+- **C2213** [Mindset] Instantly reposition to surprise the enemies again, because they will think you were denied in that area of the map. For example go up and get an easy kill
+  - When: You were revealed and denied a position by an enemy Omen
+  - Why: Enemies think they denied you
+  - VOD check: Player stays in a revealed position
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=766s)
+- **C2517** [Mindset] Repeat a play to build a mentality in the enemy and abuse it later; think two steps ahead and create an opportunity for yourself and the team
+  - When: Repeating a play with Omen several rounds
+  - Why: Enemies adapt to what they saw and become predictable
+  - VOD check: Check whether the team varies after repeating
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=s5VN_PJc6d4&t=300s)
+- **C2541** [Mindset] Gamble based on previous rounds about where enemies are, play both as support and as duelist, adapt and improvise
+  - When: Executing aggressive plays as Omen
+  - Why: FPS requires accepting risk; enemies rarely expect you above the smoke instead of inside it
+  - VOD check: Check if the player decides based on previous round information
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=270s)
+- **C2705** [Mindset] Play one agent, preferably Omen or Jet, work mainly on positioning, play with your allies, and use them as bait or to refrag each other
+  - When: Player stuck in Gold wanting to climb
+  - Why: Positioning and teamplay matter more than agent variety at that rank
+  - VOD check: Check agent pool, positioning and teammate usage
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xgddw9VaGjs&t=545s)
+- **C3339** [Mindset] Switch from a team-reliant style to a solo-queue carry playstyle and learn agents suited to it; he moved to Raze, Brimstone, Jett and Omen for solo queue
+  - When: When solo queue teammates do not communicate, are toxic or leave
+  - Why: Relying on allies' communication and teamplay fails in solo queue where teammates are chat-banned, silent, toxic or leaving
+  - VOD check: Check whether the player's play depends on teammates acting in a coordinated way
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=uQfTxh69Ypg&t=645s)
+- **D1139** [Mindset] Aim to get first blood and impact kills yourself as the duelist instead of relying on teammates, and notice the mindset of using yourself to get more impact.
+  - When: Review of a round in which an Omen carried and the duelist killed little
+  - Why: The first blood is the typical impact kill; the duelist should create it.
+  - VOD check: Look at who gets first bloods and whether the duelist is creating them.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=JkY2CGD158s&t=887s)
+- **D1914** [Mindset] Abandon the thought that you are a sentinel or anchor and should not fight; play more actively and fight when the info supports it.
+  - When: Sentinel or Viper anchor who thinks they should not take fights
+  - Why: Staying passive for 10 seconds after clearing the site meant the enemy went through B and they lost the trade.
+  - VOD check: Look for a player who sits after clearing with teammates dead.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=39s)
+- **W1819** [Mindset] Stand in a custom game as the enemy and see what they see (for example what the one-way gives you), so you understand the benefit and weakness of your util from their point of view
+  - When: You want to know how good a util placement is
+  - Why: Understanding the perspective of the enemy makes the util annoying for them to deal with
+  - VOD check: Compare the player's util placements to what the enemy can actually see from their spot
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=2168s)
+- **W2263** [Mindset] Read into the smoke the enemy threw (a one way versus a normal smoke), figure out what they want you to do and do the opposite, such as rotating when a normal smoke suggests they do not want you to
+  - When: You see how the enemy uses a smoke and want to read what they want
+  - Why: Doing what the enemy does not want is annoying for them; for example a normal smoke on A implied they wanted you to stay out
+  - VOD check: Look at rotation decisions that follow enemy smoke types
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=638s)
+- **W2272** [Mindset] Keep doing one-way walls and Brim angles, but do not commit so hard to them working; also have the willingness to take the fight with the team instead of waiting
+  - When: A player stays so laser focused on their own setup that they lose track of the round
+  - Why: Locking onto a favorite setup causes a loss of awareness of the whole round and no willingness to fight
+  - VOD check: Look at whether the player is looking at a setup while the round changes (rotations, teammate deaths)
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=1001s)
+- **W587** [Mindset] For those 3 seconds make no decisions: trust your subconscious and play on feel, do not change direction midway
+  - When: After a kill the player thinks too much, goes one way then the other, and loses timing
+  - Why: Timing is the most important thing in the game and the fast subconscious brain makes the correct play, like his own autopilot flash after a kill; intuition is a muscle you only grow by forcing yourself into fast scenarios
+  - VOD check: Look for direction changes and hesitation in the first 3 seconds after a kill
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=14107s)
+- **W963** [Mindset] Take fights like any other player, use agent abilities to your advantage and frag, and ego peek more
+  - When: Controller or Sentinel player in solo queue who believes they cannot take fights because the team needs their utility
+  - Why: Pros in solo queue also take fights, and the 100 plus players he coached who ego peeked more all ranked up. Role duty does not matter in solo queue
+  - VOD check: Controller or Sentinel who always backs away from fights to save utility or smokes
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=iluPU_NVrv8&t=994s)
+
+## Mini-map
+
+- **B0126** [Mini-map] Notice when a teammate sees nothing (for example the Clove or a smoked player) and the enemy is likely out of the smoked site; do not insta rotate with knife out, but jiggle toward the site with your agent so you are one and a half to two seconds closer, then dart or trade.
+  - When: A teammate is smoked by the enemy and the vision cone does not show on the minimap
+  - Why: Moving toward the site early makes a big difference in time and lets you trade a teammate.
+  - VOD check: Look at whether the player moves toward a site when teammates are smoked and the enemy has shown no vision.
+  - Look for on screen: Check the minimap for smoked teammates whose vision cones vanish, and observe whether the rotating player moves closer with utility ready instead of running away with knife out.
+  - Exception: It is most likely not a fake, so you do not need to knife out and run.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=636s)
+- **B0233** [Mini-map] Stay calm and look at the mini map instead of going down; put down stars so the enemy knows that as soon as you push, you will smoke and suck them and they cannot do anything.
+  - When: Astra attacking with a 5v4 and the OP up and teammates already holding the space
+  - Why: You have the angle already and your teammates push space.
+  - VOD check: Check whether the player stays patient and uses stars in a 5v4.
+  - Look for on screen: When Astra holds space ahead of a choke with a star already placed on the ground near the corner box, check whether she waits patiently and monitors the minimap instead of dry-peeking into an Operator.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=348s)
+- **B0286** [Mini-map] Treat it as a big call and highlight it: paint the picture; the first time they put the orb down B long they push; if it repeats say so; Viper's job is to paint as much as possible so decisions are calculated; without it you do not know what happens toward B long.
+  - When: Enemy Viper puts the orb down B long and the enemy pushes for the second time
+  - Why: Repeated patterns reveal enemy plans and calling them lets the team plan.
+  - VOD check: Check whether the team calls the repeated Viper orb pattern.
+  - Look for on screen: Look for a Viper orb sitting in B long on the minimap and the enemy pushing behind it; the second time it appears, check whether a teammate calls the repeated pattern aloud
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qj0FHPDN_-c&t=547s)
+- **C1535** [Mini-map] Take a quick look at the minimap after every kill and fight; about half of the time your eyes should be on the minimap. With Omen paranoia never engage clean fights.
+  - When: After every kill or fight
+  - Why: Map awareness gives the info to react to what the enemy does.
+  - VOD check: Check how often the player checks the minimap after fights.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=1363s)
+- **D1013** [Mini-map] Read the mini map more than other roles: time executes and retakes with cross-map utility, time lurks to how quickly teammates execute, and decide whether to rotate or stay when anchoring
+  - When: Playing controller and deciding on timings
+  - Why: Controllers have crossmap utility so timing matters, and Dopai says it is not talked about enough
+  - VOD check: Check how often the player looks at the mini map and acts on it
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=400s)
+- **W1319** [Mini-map] Look at the minimap the moment there is no danger to you, and kill or at least damage or wallbang the enemy you can see, for example the Sage
+  - When: You play a refrag role such as Brimstone behind the first entry
+  - Why: Refrag has to check the minimap; on a Reyna you are almost always first in line so this skill is not needed, but on a role like Brimstone it matters a lot
+  - VOD check: Player stands still without checking the minimap and without damaging visible enemies when there is no danger
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=6767s)
+- **W1348** [Mini-map] Use it as your trigger to look at the minimap, find the enemy (for example an Omen) and swing; if you do not, your crosshair is too floaty
+  - When: You hear gunfire from a teammate
+  - Why: You should see where the fight is and who is coming
+  - VOD check: Player does not check the minimap during the teammate's fight and the crosshair is too low
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=10132s)
+- **W1465** [Mini-map] Infer the formation from the first agents seen, for example Astra seen in tiles means the other four are probably on the A side, and Killjoy on top mid means the other four are probably on the B side
+  - When: At the start of a round on Ascent attack when you see the first enemy positions
+  - Why: Teams assign roles by agent, so the first agent you see tells you where the others are
+  - VOD check: Check whether the player uses the agent seen first to decide which site to hit
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=1466s)
+- **W1820** [Mini-map] Do not dry peek a site against operator money or without checking for utility, and avoid peeking out with 3v5 even if the position seems safe; an Omen anchor should not take wide peeks
+  - When: You are deciding to dry peek or push out a site with a numbers disadvantage
+  - Why: Discipline is hard but dying to a known threat such as an operator is a preventable throw
+  - VOD check: Check for pushes into sites where an enemy Operator was known or where a lone defender took a wide peek
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=2387s)
+- **W2629** [Mini-map] Look at the mini-map vision cones of teammates; a teammate in an ability like Astra astral form has no vision cone and cannot trade
+  - When: Player dies and wonders why a teammate did not trade
+  - Why: The vision cone disappears when the teammate is in astral form, explaining the missing trade
+  - VOD check: Check teammate vision cones on the mini-map before blaming a missing trade
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YYs5_-ijcoU&t=1465s)
+- **W2650** [Mini-map] Check the mini-map when a teammate dies or when an enemy is tagged, find where the remaining enemies are, and route out looking at the side the enemy can flank from
+  - When: A teammate such as Omen dies and enemies have been tagged or detained
+  - Why: The player did not know where the Killjoy was and could have been shot in the back by an enemy that crossed the side the teammate could not see
+  - VOD check: Look for the player walking out without checking the mini-map after a teammate died or an enemy was tagged
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=Mf8TZe-rPDA&t=1651s)
+- **W982** [Mini-map] Stop what you are doing and look at your mini map to understand where the fight is
+  - When: You hear an enemy ability announcement, such as Brimstone ultimate or fire in the hole
+  - Why: The announcement tells you what is happening on the map, and ignoring it shows a lack of awareness
+  - VOD check: Player who keeps going without looking at the mini map when an ability is announced
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=iluPU_NVrv8&t=3455s)
+
+## Movement
+
+- **C0357** [Movement] Practice dead zoning: when moving one way and ready to shoot, tap the opposite key and shoot inside the roughly 150 to 200 millisecond window when velocity is zero, instead of stopping
+  - When: Shooting while moving sideways
+  - Why: Shooting in that window is fully accurate while you never stop moving
+  - VOD check: Check whether the player shoots while moving in a way that is inaccurate versus tapping the opposite key at shot time
+  - Exception: Counter strafing still helps learn the timing to stop and shoot.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-xDly_9FAzs&t=284s)
+
+## Positioning
+
+- **B0060** [Positioning] Stay close enough to be a midfielder, not a goalkeeper; do passive play only occasionally, about three rounds a game or even zero, not twelve.
+  - When: Controller stays far behind a Jett who is fighting at the front
+  - Why: Playing too far back means you cannot contribute to the fights your duelist starts.
+  - VOD check: Measure the distance between the player and aggressive teammates across rounds.
+  - Exception: Passive play is a valid style now and then.
+  - said by bonkar (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=DtY30EGUBho&t=756s)
+- **C1432** [Positioning] Take more space from the enemies and clear a spot for allies, at least on top of the box, so your teammates have confidence to push with you.
+  - When: Your teammates are pushing in and you are Omen behind them
+  - Why: If you stay behind, Viper and Jet fight solo fights and you cannot refrag, and you are holding nothing.
+  - VOD check: Look for a player staying too far behind the pushers.
+  - Look for on screen: Check whether Omen moves up onto the elevated box/space on A site along the indicated sightline so teammates can scale forward behind him.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=801s)
+- **C1606** [Positioning] Choose a teammate to play with (refrag Raze or stay with Clove); never give the enemy one-versus-one or one-versus-two fights. Safety over anything else: remove luck and timing, reposition in CT together and cover angles, such as playing under the bomb site instead of in the open with exposure from rafters, CT, mid and short.
+  - When: Three versus two but still fighting for map control
+  - Why: Playing together makes refrag possible.
+  - VOD check: Check isolated fights in numbers advantage.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1099s)
+- **C2346** [Positioning] Play off angles as often as possible, especially below Immortal where enemies have poor crosshair placement and when fewer enemies are alive (lower chance of being traded), and especially on Jett, Reyna, Chamber or movement agents (Omen, Raze, Yoru, Neon); other controllers and Sentinels can create off angles with abilities (Viper wall, Sage wall)
+  - When: Deciding how often to play off angles
+  - Why: Lower ranks have poor crosshair placement and fewer enemies means fewer trades
+  - VOD check: Check for agent-appropriate off angles
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=600s)
+- **W1344** [Positioning] Back up your low HP and listen from tube, or push forward if you think he backed up; if you tuck into a corner, do not reload there because it gives away your position
+  - When: You killed an enemy and are on low HP with an Omen close in the area
+  - Why: After a kill you are low and the reload makes noise, so your location becomes known
+  - VOD check: Player reloads in an exposed spot and then walks out and dies
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=9748s)
+- **W2003** [Positioning] Assume that the enemy who ignores you knows a teammate is covering you; daddy peek (jiggle) the angle and kill the player at the window if you see her, and be willing to shoot through the wall if you do not.
+  - When: You break a turret and an enemy Omen walks away without fighting you, and you expect a Killjoy or another enemy near the window
+  - Why: Someone playing window is likely holding angle advantage on you and will let you peek out, so you should use a safe peek to bait the shot first.
+  - VOD check: Look at whether the player makes a full commit peek into an angle that a teammate is controlling instead of a jiggle peek.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=IcjjW5wOMpI&t=253s)
+- **W2332** [Positioning] Choose an angle that is higher or less expected (for example an Omen teleport onto the box next to you) so the enemy peeks into you late, and hold the area (for example Heaven) from a position they do not look at
+  - When: Playing an off angle with a Sage wall that gives the angle height but is a normal and expected Sage wall position
+  - Why: A normal Sage wall position can be found on a whim in ranked and the enemy peeks directly next to you; a high unexpected angle gives a much bigger advantage
+  - VOD check: Look at where the off angle is and whether the enemy has to check it when they enter
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=VB1FvgNfj3A&t=2663s)
+- **W2359** [Positioning] Route to the side where the enemy is least likely to clear while they rush to help (for example sneak behind the smoke edge), not the side they will be looking at
+  - When: Your teammates have isolated an enemy and another enemy (for example an Astra) is coming out to help
+  - Why: The helper is in a rush to help the teammate and does not clear the unlikely side, so you get the first shot
+  - VOD check: Check which side the player takes when entering behind an enemy who is rushing
+  - said by woohoojin (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=869s)
+- **W806** [Positioning] Push into one of the two threats or hold from an angle where your back is covered (for example behind rocks), and do not hold in the middle where either can shoot you in the back.
+  - When: The enemy Brimstone plays arcade and the Reyna plays dish and you have no teammate with you.
+  - Why: You cannot hold for both from the middle without being shot from one side.
+  - VOD check: Look at players holding in the open between two known enemy pushes.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=4073s)
+
+## Post-plant
+
+- **C2361** [Post-plant] If your agent can delay or stop the defuse, use utility to close the round rather than hunt kills; if the agent can reach vertical off angles do that; use flash, stun or nearsight to peek enemies; if you have smokes create one-ways or weird setups to stop pushes and safe defuses; plant the spike in the open so it is exposed to many angles for your team or where utility denies the defuse
+  - When: Playing post-plant or retake and deciding positions
+  - Why: The main goal in post-plant is delaying the retake until the spike explodes, not fighting
+  - VOD check: Check where the spike is planted and what utility is held
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=1639s)
+- **W1808** [Post-plant] Do not plant and pray; plant only when the position is safe from the enemy's peeks, and clear site first
+  - When: You are carrying the bomb and there is lots of time on the clock (for example as a controller player)
+  - Why: If you plant exposed, an enemy who peeks will kill you for free, and a plant with a long timer does not need to be rushed
+  - VOD check: Look for plants in the open with lots of time left, where the planter is shot or nearly shot
+  - Exception: Plant and pray is acceptable only when you are already at a disadvantage in the round.
+  - said by charlatan, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=359s)
+- **W2414** [Post-plant] Stall using utility such as one way smokes to buy time instead of taking exposed fights
+  - When: The bomb is planted and time is on your side
+  - Why: You want to buy time because the bomb is ticking; extra exposure does not help
+  - VOD check: Check whether the post plant player stalls with utility or exposes themselves too long
+  - said by dopai, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=835s)
+- **W578** [Post-plant] Smoke the bomb itself instead of the choke so you can peek and fight back without walking through smoke
+  - When: As a controller in a clutch retake with the spike planted, deciding where to place smoke
+  - Why: If you smoke the choke, the enemy can spam the spike through it while you cannot kill them back, and walking through smoke to fight is bad; smoke on the bomb lets you contest freely
+  - VOD check: Look at where the controller smokes in a retake clutch
+  - Exception: Smoking the choke is still better than no smoke at all.
+  - said by dopai, woohoojin (agreement 2); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=12504s)
+- **B0036** [Post-plant] Tuck a bit deeper and look for an off angle on the Chamber; use teleport to reposition, and do not peek out of the angle since he has to come to you.
+  - When: Omen post-plant after planting the spike, with a Chamber breaking the market door and pushing in
+  - Why: The Chamber will look at the first angle and then run to the spike, so a slightly tucked spot becomes an off angle, and you do not need to peek.
+  - VOD check: Check whether the player peeks when he has a good post-plant position with time on his side.
+  - Look for on screen: Look for the Omen tucked deeper in an off angle after the plant while an enemy comes through the market door, using teleport to reposition instead of peeking
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xPU0EgL5pMo&t=215s)
+- **B0263** [Post-plant] Save the molotov and play lineups for the bomb at the end of the round: you can have lineups from the smoke spot, from inside lobby, from sand and from outside, and toward B from anywhere outside; finding bomb lineups converts rounds on Fracture.
+  - When: Controller (Brimstone-style or Viper-type molotov user) with a molotov on Fracture after the plant
+  - Why: The molotov is super win-condition on Fracture and lineups on the spike deny the defuse.
+  - VOD check: Check whether the player saves the molotov for the spike and uses lineups.
+  - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=41s)
+- **C0545** [Post-plant] Do not force the fight, wait for your smoke to recharge, play slower and use the enemy smoke as cover to reset then one-way when she taps
+  - When: 1v1 post-plant while the enemy has no smokes
+  - Why: The enemy is under pressure and must find you
+  - VOD check: Check 1v1 post-plant timing
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=1660s)
+- **C0686** [Post-plant] Use Omen's ultimate teleport to the aiming area to clear it and keep your location secret and let the enemy come off the spike; you do not need to fight
+  - When: One versus one with the spike planted and enemy knows your location
+  - Why: You only need to force the enemy off the spike
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1175s)
+- **C0796** [Post-plant] Fight together with the teammate, peek the enemy together, and finish the round; do not hold a lone angle while a wall is not holding him
+  - When: Post-plant against a Clove who lacks the spike and a single remaining enemy
+  - Why: This kind of scenario decides how fast you climb from Ascendant 1 to Immortal 3
+  - VOD check: Check whether post-plant clutches are played as a team
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=1181s)
+- **C0937** [Post-plant] If you will play post-plant from B main, plant at the default spot so a controller smoke or Viper cloud supports it, or plant closer to the wall if you do not want to overextend; another good plant uses the spammable wall, and the spike should be planted facing the direction that makes the plant circle small so you know where to spam
+  - When: Choosing the B site spike plant spot on Corrode
+  - Why: A planted position you can spam through walls gives you angle perception over defusers and makes it easy to find and kill them even when smoked
+  - VOD check: Check the plant location against the post-plant position and whether the player spams the plant after being smoked
+  - Look for on screen: Look for the plant in front of the crate row at B site and the planting direction; check whether the player holds from B main and spams the plant after it is smoked
+  - Exception: Be aware enemies can use recon to kill you in this spot and Chamber, Jett, Omen or Raze can reach high spots; use the cover angle to dodge the recon or reset.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=900s)
+- **C1183** [Post-plant] Take the off angle against the tower peek; they cannot get proper crosshair placement, and it is easier to control spray and spam enemies above you. Notice that closed doors were not destroyed, which allows you to focus on only one angle.
+  - When: Post-plant clutch on Ascent where the enemy Sage rotated from A main to short and enemy Astra is on tower.
+  - Why: Players on tower cannot place crosshair for this off angle.
+  - VOD check: Check use of off angles against tower.
+  - Look for on screen: Look for a post-plant defender taking the off angle against the tower peek instead of the standard angle, with the doors still intact so only one angle needs watching
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=435s)
+- **C1309** [Post-plant] Use the drone suppress to shut off the enemy line-up utility and ultimate while defusing. Save the missiles for the defuse spot.
+  - When: Defusing against a post-plant with Brimstone or Viper lineup utility
+  - Why: Suppress stops the abilities and two missiles on one spot kill defusers, so saving the kit helps the post-plant.
+  - VOD check: Look for Tejo keeping the drone and missiles for the post-plant or defuse instead of using them earlier.
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=1238s)
+- **C1798** [Post-plant] Best four plant positions are around the pillar, or towards the enemy, around the screens, or in the corner inside; pair with the one-way smoke to mess up enemies
+  - When: Planting on A site on Split
+  - Why: Each position works with a one-way smoke you can use after the plant
+  - VOD check: Check plant position and whether a smoke or one-way follows
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1075s)
+- **C1947** [Post-plant] Play from an elevated position to support teammates on the site and throw off enemy crosshair placement during the retake
+  - When: Post-plant on Haven C site as Omen
+  - Why: Elevated positions are the best Omen spots
+  - VOD check: Check post-plant position
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=875s)
+- **C1949** [Post-plant] Track enemy ultimates; reposition (for example to B main) instead of staying on site or tower where the ultimates would stomp you; sometimes survive alone and clutch instead of dying with the team
+  - When: Four versus four post-plant when enemy Breach and Brimstone ultimates are up
+  - Why: Staying in the stomp area is a sudoku
+  - VOD check: Check whether the player tracks enemy ultimates
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=954s)
+- **C2007** [Post-plant] Use Breach's Aftershock noise to keep your location secret while repositioning silently into CT. Use a smoke at the tower to make enemies think you are still on the site while you slowly rotate to prepare for the post-plant
+  - When: You are left in a 1v2 on Lotus with Brimstone and Breach in the waterfall
+  - Why: Their utility covers your sound and the smoke wastes their time
+  - VOD check: Clutch player stays in one place instead of using their noise and smoke to reposition
+  - Look for on screen: Look for the clutch player repositioning from the waterfall toward CT using Aftershock noise to mask footsteps, with a smoke thrown toward the tower; check that the player moves rather than staying in one spot next to the spike.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=777s)
+- **C2079** [Post-plant] Use the two one-ways to completely block the enemy's vision and easily secure the round
+  - When: You are Omen defending post-plant on B site of Pearl, and the spike is planted for long
+  - Why: Omen one-ways are very useful in the post-plant on both sites
+  - VOD check: Defender in post-plant stands in the open instead of using the one-ways
+  - Look for on screen: Look for two Omen smokes on the upper-right part of Pearl B (the dark circles shown) and check that the player stays out of the open and near the one-way smokes after the plant.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=100s)
+- **C2087** [Post-plant] Use your alt (teleport) for a safe plant only if you are 100 percent sure where the enemies are, otherwise you can lose the spike and the round. Good map awareness is important with Omen
+  - When: You have just killed two on B long and one more on mid and think the last enemy is close to B
+  - Why: A wrong teleport can lose the spike
+  - VOD check: Omen teleports to plant without confirming where the last enemy is
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=423s)
+- **C2098** [Post-plant] Reposition on the bomb site to play on refrag potential with teammates, block off the enemy vision with smokes and create short one-ways. Use the shorty to win duels against a Judge after Breach ultimate
+  - When: After a teammate dies you reposition on the bomb site
+  - Why: Using the right weapon wins the duel more than a Vandal in this case
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=M-dZx7ogq9w&t=266s)
+- **C2180** [Post-plant] Clear or at least gain information on the B site before you commit planting the spike. Otherwise you can get spammed or walled and die
+  - When: You plant without a Harbor bubble or Sage wall
+  - Why: Without protection a planter is exposed
+  - VOD check: Plant on an uncleared site without a wall or bubble
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yfq58dRyET4&t=345s)
+- **C2338** [Post-plant] Tell your Breach to flash, play the B long angle and place a one-way smoke on the spike; the enemies cannot defuse and the round is yours; do not split away from teammates
+  - When: Spike planted at the position on Pearl with a smoke agent (Omen, Brimstone, Astra) and a Breach
+  - Why: A one-way smoke on the plant stops the defuse
+  - VOD check: Check whether the player plays around the plant instead of splitting
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=726s)
+- **C2688** [Post-plant] Stay a bit more passive, play with your allies and support them so they are not in 1v1s; do not go solo hunting a Viper
+  - When: Post-plant or defending with teammates as Jett
+  - Why: You can use their lives to your advantage and refrag; fps games are about playing together with the team
+  - VOD check: Check whether the player leaves the group to hunt alone after the plant
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=1289s)
+- **D0620** [Post-plant] Fake the plant so the timer does not run down, immediately wrap to A ramp and hold it, planning to enter heaven later; use smokes to one-way
+  - When: Just after planting from heaven on A on Split
+  - Why: From heaven the bomb is visible from main and the plant is very hard to lose after a late post plant in heaven
+  - VOD check: Check whether the planter holds ramp then heaven post plant
+  - Look for on screen: Look for the planter faking the plant, then wrapping to A ramp and holding it before going into heaven.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lSxYHTNABuo&t=554s)
+- **D0710** [Post-plant] Double molly spawn to anti flood and stay in main; after hearing them come out ask for Sova dart and Omen to take kills
+  - When: Teammate cleared the site and enemies can only flood
+  - Why: Mollies stop the flood and the main position punishes players who do not clear you
+  - VOD check: None observable
+  - Look for on screen: After the ALLY PLANTING banner appears, check the player stays in B Main with molly lines on the spawn and calls for a Sova dart and Omen to kill flooding enemies
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=854s)
+- **D1195** [Post-plant] Preset the orb after the fight because you know where the bomb is, throw the Molly on the bomb off the wall, spam the defuser, then drop into the orb you set earlier to pick it up and orb peek the defuser.
+  - When: Viper retake after taking a fight on Chamber, knowing where the bomb is planted
+  - Why: It uses knowledge of the plant location with geometry for a safe retake; the coach calls it a very smart play.
+  - VOD check: Check orb placement before the retake and whether Molly lands on the bomb.
+  - Exception: Exact lineup depends on the geometry.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=378s)
+- **D1436** [Post-plant] You must cover Heaven, Tree and Main, so cover two and use the Molly on one choke point so you only worry about the other. Pick up Molly Heaven then watch Tree.
+  - When: Post planting on Ascent A site with Brimstone and several choke points to watch
+  - Why: You cannot look at three places at once; the Brimstone Molly lasts a long time, so a good Molly removes a choke point.
+  - VOD check: Check how many angles the post plant player looks at and whether Molly is used on a choke point.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rk_CeQ-3TJU&t=423s)
+- **D1489** [Post-plant] Play close in a corner angle where you are not exposed to garage. Contest the smoke if there is one, play next to it, or Satchel the smoke and take it. If they have Omen and Breach, you can get utility from the line, so play close.
+  - When: Post plant on C site on Haven
+  - Why: The corner angle is safe from garage but Omen or Breach util can stun you.
+  - VOD check: Check the post-plant player position and whether he is hit by util.
+  - Look for on screen: Check where Raze stands post-plant on C: a close corner not visible from the garage, shown with the C Site callout.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=602s)
+- **D1918** [Post-plant] Play the round slower and wrap around the edge of the ult toward Yellow instead of rushing through it; the enemy becomes paranoid and has to make a play to push through one side.
+  - When: After the plant, a Viper ult (auto-captions say alt or old) is up near the spike with a route around its edge
+  - Why: The ult cannot fully cover the exit, and a slow play forces them into a 50-50.
+  - VOD check: Look for players rushing through ult coverage that has an edge route.
+  - Exception: If the ult fully connects to a wall you are in big trouble.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=314s)
+- **W1093** [Post-plant] Push water or Mound with your Skye to win those fights rather than holding Bend, and consider carrying the bomb for the correct plant.
+  - When: You planted on Lotus and are choosing where to hold after your Harbor dies
+  - Why: Bend can be peeked from too many angles, and pushing water isolates duels and gets you control.
+  - VOD check: Planting and holding an angle that two threats can peek, with teammates holding deeper.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=944s)
+- **W1094** [Post-plant] Plant against the wall, in the Viper wall line, so half of the bomb is behind the wall and you have less to spray if they defuse.
+  - When: You planted with a Viper wall available
+  - Why: Spraying less of the bomb makes it easier to defend while the wall protects it.
+  - VOD check: Bomb planted in the open instead of tucked against the wall.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=1027s)
+- **W1205** [Post-plant] Use unbreakable lineups, such as a KAY/O knife that lands off the map and shows whether anyone is on the bomb without peeking; use Viper, Sova shocks and Brimstone lineups, and do not rely on Killjoy mollies because they can be broken
+  - When: You are planting and want to stall a defuse with lineups
+  - Why: Breakable util can be destroyed and gives you false info, while an unbreakable lineup that tags players tells you if a defuse is happening and whether to throw another ability
+  - VOD check: Post-plant util that can be shot or destroyed instead of unbreakable lineups, and players peeking the bomb to check
+  - Exception: The KAY/O knife only tells you if someone is there; if nobody is tagged then you know the bomb is clear.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=1134s)
+- **W1837** [Post-plant] Plant on top of the tube when you will hold from hookah and long, or when you must give up site (enemy ultimate such as Brimstone or Fade, or a flood) so you can smoke the bomb
+  - When: You plant on a site where the higher spot on top of the tube is available (tube plant) and your post plant is going to play hookah and long
+  - Why: The bomb is visible from hookah and long so you can tell if they are defusing, and it is hard to spam from elbow; the tube plant has weaknesses (enemy can defuse far up and avoid elbow spam)
+  - VOD check: Look at where the player plants and where the team holds the post-plant
+  - Exception: The tube plant is worse if the post plant relies on elbow spam.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=1958s)
+- **W2859** [Post-plant] Check that no single utility, such as the first Killjoy molly, or the death of one user like Viper or Phoenix, opens a window to defuse; add a backup or place it so it cannot be broken.
+  - When: You design a planted-bomb stall plan with several utility pieces that can each be shot or whose users can be killed
+  - Why: A perfect or pro enemy team who knows the setup can shoot the first molly and kill the users, leaving a gap that lets them get on the bomb.
+  - VOD check: In a post-plant, look for a gap where nothing covers the bomb because a utility was shot, broken, or its user died.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=702s)
+- **W2863** [Post-plant] Throw the Brimstone molly before the plant so it lands within about five seconds of the plant, then land the Viper molly into the orb first and the Killjoy mollies into the smoke afterward rather than first.
+  - When: You time a Brimstone molly and Viper or Killjoy mollies for a planted bomb
+  - Why: The enemies cannot easily break a molly landing in a smoke, and the order leaves no early window they can break and use.
+  - VOD check: Check the order and landing times of the molly pieces relative to the plant time.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=1865s)
+- **W2963** [Post-plant] Assume they are playing a retake, think how they will retake, such as a Killjoy alt, and counter it, for example with Aftershock or a Brimstone molly to deny a defuse, even sacrificing yourself.
+  - When: You plant with four or five enemies still alive
+  - Why: Radiant players recognize they are playing for retake and solve the problem right away; with a Killjoy and a Breach ult alive the retake is dangerous.
+  - VOD check: Check what the planter does immediately after the plant against a full-health enemy team.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=1090s)
+- **W2994** [Post-plant] Plant in a corner or against a wall rather than in the open, so the defusable area is about half as wide and a smoked bomb is easy to spam.
+  - When: You plant the bomb and the enemy has an Omen with a smoke alive
+  - Why: The effective defuse radius is smaller in the corner, so an enemy smoke on the bomb makes it easier for you to spam, while in the open they can defuse from either side.
+  - VOD check: Look at where the planter puts the bomb relative to walls and corners.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mJrTY6AwLfM&t=234s)
+  - ⚠ Coaches disagree: plant in a corner versus plant in an open area with one-way smokes
+- **W3015** [Post-plant] Play a one-way smoke setup and play from the main side if you get there untagged, with Heaven not bad; do not fall into an awkward angle.
+  - When: You play post-plant on Ascent as Omen and the enemy falls toward A main
+  - Why: Omen is usually cozy falling into A main and the one-way smoke is hard for defenders to deal with.
+  - VOD check: Check which angle the post-plant player picks.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=870s)
+- **W3245** [Post-plant] Use one-way smokes to stall: smoke on top of the box over the bomb so defusers show their legs, or one-way CT or garage depending on where they will come from.
+  - When: The bomb is planted in a corner and you are Omen
+  - Why: One-way smokes are very strong for stalling because the enemy cannot push through them and they cannot defuse in time.
+  - VOD check: Post-plant smokes not placed as one-ways on the bomb.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=198s)
+- **W679** [Post-plant] Follow the most aggressive teammate out and swing with them instead of hiding while they fight
+  - When: Post-plant on attack where the team has planted and an aggressive teammate such as Jet or Viper swings the enemy while the player hides
+  - Why: The player said follow the most aggressive player out loud and then did not; the aggressive teammate gets the kill with confidence, and hiding gives up the fight
+  - VOD check: Look at post-plant positioning: whether the player joins the swing or stays back
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=39419s)
+- **W745** [Post-plant] Prefer the platform plant over the plant next to default.
+  - When: Choosing between the plant next to default and the platform plant on Haven C site when attackers have no controller.
+  - Why: The platform plant has significantly more flexibility and is slightly easier to spam, so it is stronger.
+  - VOD check: Look at which of these two spots the plant was placed at in this situation.
+  - Exception: When the attackers have a controller alive the answer is less clear.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=la4N14frtfk&t=226s)
+- **W746** [Post-plant] Consider the boxes plant: a smoke on the double boxes creates a one way against the defuser, giving a higher surprise factor than the platform plant.
+  - When: Choosing the plant on Haven C site when a controller is alive and can smoke the double boxes.
+  - Why: The smoke turns the plant into a trap for the defuser, though the enemy Jet could smoke it off and the platform plant is more flexible.
+  - VOD check: Look at whether a controller smoke supports the chosen plant.
+  - Exception: There is no objective answer; he lists questions such as whether the enemy Jet can negate the one way.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=la4N14frtfk&t=263s)
+- **W747** [Post-plant] Do not plant default for your own safety; plant at a spot that you can spam from A main and use the Omen ultimate or teleport to get to safety.
+  - When: On Fracture after taking A site, the enemy Breach has his ultimate, so the retake team cannot play on site.
+  - Why: Default plant has low spammability, so attackers had to walk out through a molly and lost the round without being able to fight back; a Breach ultimate shows the attackers will be unable to hold on site.
+  - VOD check: Look at plants on default when the enemy has a Breach ultimate and the plant leaves no spam angles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=la4N14frtfk&t=341s)
+
+## Practice
+
+- **C0732** [Practice] Have a warm-up and an aim training routine; practice utility usage outside ranked (for example Omen smokes and teleports in team deathmatch and custom games); in ranked focus on precision before speed
+  - When: Training and preparation
+  - Why: About 50 percent of growth happens outside ranked games
+  - VOD check: Check warm-up and practice habits
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=627s)
+- **C0744** [Practice] Focus on gradual consistent improvement (1 percent daily), learn at least one new rule, strategy, tactic or position per day, and use the 3-1-1 learning rule: for three weeks focus on one gameplay problem (for example crosshair placement), one agent problem (for example Omen smoke use with precision before speed) and one map problem (for example Haven attack)
+  - When: Improving over the long run
+  - Why: Rank does not always reflect skill; results follow consistent practice
+  - VOD check: Check whether the player has a stated focus per category
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=1445s)
+- **C0978** [Practice] Develop game knowledge and decision making, review a lot of clips, analyze your win conditions, and do daily VOD reviews of specific scenarios, noting what you could do better, ideally with a coach
+  - When: Player wants to improve creativity and situational awareness in clutches (example with Omen utility)
+  - Why: It takes work outside ranked games to develop situational awareness
+  - VOD check: Check whether the player reviews clutch situations and notes alternatives
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lQXeS_mr2EQ&t=2390s)
+- **C2491** [Practice] Practice clearing angles in a custom game or deathmatch as in a real game with proper crosshair placement and jiggle picking, moving forward and keeping the crosshair where enemies can be; work on tapping and spraying
+  - When: Gold Omen needs better crosshair placement and tap and spray control
+  - Why: Crosshair placement is hit and miss for this player
+  - VOD check: Check crosshair placement during angle clearing
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=2230s)
+- **C2733** [Practice] Either open a new account and place again to reach Silver or Gold, or on a single account do much more aim training, improve crosshair placement, and improve positioning relative to enemies and allies; use simple agents such as Reyna, Jett, Omen, Raze, Phoenix, KAY/O and avoid sentinels.
+  - When: Player is placed in Iron and wants to rank up
+  - Why: Low ranks have many smurfs and trolls; mechanics, crosshair placement and positioning are the way out; sentinels are not needed in those lobbies.
+  - VOD check: Check crosshair height, positioning versus enemies and allies, and the agent pick.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3ioJCY4zvHE&t=792s)
+- **D0481** [Practice] Watch a high-ranked Clove or smoke player who scales almost every round on attack, with very little lurking and good timing and fighting.
+  - When: Improving at scaling and timing on attack
+  - Why: Dopai calls that player one of the best at scaling right now. Auto-caption garbles the name.
+  - VOD check: Compare the player's scale and timing against the pro's.
+  - Exception: The player's name is unclear in the caption.
+  - said by dopai (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=ze8hjbrOI-U&t=733s)
+- **D0676** [Practice] Practice the timing style on Clove, Phoenix or ISO, which allow a risk-free run down, and treat it as an experiment instead of copying it on every agent
+  - When: Player wants to copy Kane Zera run down style
+  - Why: Kane Zera has thousands of hours of reps; the kits of Clove with ult and ISO with a shield stack the cards in your favor
+  - VOD check: Check which agent the player tries risky timings on
+  - Exception: Do not burn your Elo; do not do it every round
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hcXBI5jq7nQ&t=271s)
+- **W174** [Practice] On affordable buy rounds, practice creating deliberate Shorty opportunities around your smokes.
+  - When: A controller never uses smoke pockets for close fights
+  - Why: A close-range option encourages exploration of positions the player usually ignores.
+  - VOD check: Review whether the smoke created a survivable close duel and whether the buy was affordable.
+  - Exception: The original kill quota was a student exercise. Protect the team buy and avoid forced gimmicks.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=Eb6IN0JQOWg&t=1426s)
+- **W2136** [Practice] Force yourself to do the play multiple rounds in a game to understand the trade-off, when it works and when it does not
+  - When: You are not doing a play you were told to try, for example lurking on Omen
+  - Why: You cannot judge a tactic you never practice; it is not always good, but it is very often good
+  - VOD check: Check if the player did the assigned play and for how many rounds
+  - Exception: This is for an individual player who never does it, not a general rule for everyone.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=795s)
+- **W2824** [Practice] Watch a pro player of the same agent on that map; for example Xander on Viper Breeze is aggressive, goes first with the drone and uses the wall to rotate fast
+  - When: You believe a passive controller approach is correct on a map
+  - Why: Top Viper players are consistently aggressive and do not play passive, which shows that fear is the problem not caution
+  - VOD check: Player holds back as controller but never compared it with how the best players play the same agent on the map
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=9eDqXULRpwI&t=142s)
+- **W3018** [Practice] Alt-tab to a notepad and write down the question, such as how to hold B more comfortably on Ascent; then watch pro VODs such as Xander on Omen to find the answer.
+  - When: You feel weird or have no good answer in a round situation such as holding B on Ascent
+  - Why: You know the right goal but your way to fight for it is inefficient; writing questions tells you what to look for when you watch pros.
+  - VOD check: Ask whether the player keeps a notes file of unanswered situations and studies pro footage.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=1413s)
+- **W3251** [Practice] Watch pro Omens and copy some of their defensive setups.
+  - When: You play Omen defense
+  - Why: Your team has not taken enough inspiration from professional Omen defense.
+  - VOD check: Defensive positions unlike pro Omen setups.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=529s)
+- **W703** [Practice] Pick one lineup that you can throw consistently, and practice that timing instead of switching between many.
+  - When: Learning a hard Viper orb or wall lineup.
+  - Why: There are many ways to throw it, but the player must execute it reliably under pressure; different lineups require different delays and jump timings.
+  - VOD check: Check the lineup is hit consistently in rounds and not missed.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1540s)
+
+## Reading enemies
+
+- **C1542** [Reading enemies] Tell your team that an enemy, likely Astra or another controller, is probably in the smoke with a close-range weapon; wait for the smoke to disappear or flash in to kill them.
+  - When: You see an unusual fast smoke in front of your team
+  - Why: About 80 percent of the time an enemy is waiting in an unusual smoke.
+  - VOD check: Check if the team clears the smoke carefully.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=1846s)
+
+## Reads
+
+- **W2935** [Reads] Prefer to fight the Brimstone and avoid the Reyna; if you fight Reyna do it with a teammate.
+  - When: You choose between fighting an enemy Reyna and an enemy Brimstone
+  - Why: Reyna has tools that let her convert 2v1 fights much more often than a Brimstone and is harder to trade.
+  - VOD check: Check which target the player picks when both are available.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PiMEHt4AWQE&t=1428s)
+- **W2941** [Reads] Keep applying pressure on the weak link until they change something.
+  - When: The enemy has a weak link such as a Brimstone who always pushes Arcade
+  - Why: When they change, a player has to take a different spot and their plans go into disarray.
+  - VOD check: Check whether the team targets a repeated weak spot.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PiMEHt4AWQE&t=2114s)
+- **W426** [Reads] Combine the kill-feed assist and new smoke locations with the controller’s cast range to narrow possible positions.
+  - When: A Brimstone supporting Hookah or B Long is unaccounted for
+  - Why: A distant cast can exclude parts of the map even when nobody saw the caster.
+  - VOD check: At the moment of placement, test which positions can reach that smoke and how far the player could have moved since.
+  - Exception: Verify the current cast range and distinguish smoke evidence from other possible assist sources.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=PG2WCwzjSTg&t=1472s)
+
+## Repositioning
+
+- **W237** [Repositioning] Use the blind to teleport back toward support and remove the tag if safe.
+  - When: Omen has killed two, is tagged by a camera and blinds the remaining threat
+  - Why: The blinded player may still have a partner who can trade using the tag information.
+  - VOD check: Check for vision indicators, unlocated traders and a protected landing.
+  - Exception: A confirmed isolated enemy and urgent clock can justify following the blind.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=VFQ5H8Uptdw&t=241s)
+
+## Retake
+
+- **C1632** [Retake] Prioritize long-range gunfights; do not close the gap with the enemies, wait for the smoke to recharge before retaking, and path from Tower to hold angles with the Outlaw and sniper rather than pushing close. Pay attention to when your smoke recharges.
+  - When: Playing a retake with the Outlaw as Omen
+  - Why: Close fights waste the weapon advantage.
+  - VOD check: Check smoke recharge awareness.
+  - Look for on screen: Look for the retaker holding long-range angles through the scope from the Tower side rather than closing distance, and not pushing before the Omen smoke has recharged.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=1033s)
+- **C1841** [Retake] Take your time on angle clearing and pathing; clear as many positions as possible before tapping the spike; use the last place where enemies saw you (and rotating doors to hide your location) to infer where they are; if time is short, use your nade into the ceiling and gamble crosshair placement for B main
+  - When: Retaking a site on Lotus with a one-way to Retake
+  - Why: Knowing where enemies were last seen and which doors you opened narrows their possible positions
+  - VOD check: Check whether the player clears angles before the tap
+  - Look for on screen: Look at a Lotus retake: check that the retaker clears angles and rotating-door positions one at a time before tapping the spike, instead of running straight at the spike.
+  - Exception: Time pressure
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=641s)
+- **C1946** [Retake] Place a default smoke on top of C long and a one-way smoke on top of the site; use paranoia in the middle of the site then teleport into the smoke and use a second teleport anywhere to outplay; add fake teleports and wait for teammates' fights to play their contact; the smoke splits the site into two sectors and takes space inch by inch
+  - When: Retaking Haven C site (aggressive) as Omen
+  - Why: The one-way prevents enemies from peeking from several places and isolates enemies into easier fights
+  - VOD check: Check retake smoke and teleport placement
+  - Look for on screen: Look at an Omen Haven C retake: default smoke on top of C long, one-way smoke over the site, paranoia mid-site, then teleport into the smoke and teleport again to outplay.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=791s)
+- **C2297** [Retake] Fake the teleport: use the smoke so enemies think you are inside it; place the smoke slightly toward the enemy to create a one-way; teleport only to kill the plant or extend the push, but if the spike is already planted just fake it, take Lamps control, and in the first round focus on clearing Lamps quickly
+  - When: Omen retaking A site on Bind and smoking, especially in higher rank lobbies
+  - Why: Faking it puts mental pressure on enemies, the real teleport is too expected at higher elo
+  - VOD check: Check whether the Omen's smoke and teleport pattern is predictable
+  - Look for on screen: Check the retake after the plant: the Omen should hold the smoke as a fake near the retake entrance and only walk or teleport to kill the plant when needed; look for the planted-spike banner with the Omen standing in or beside the smoke rather than teleporting out of it.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=82s)
+- **C2299** [Retake] Throw a default smoke, teleport into it, help Fade kill Sage, or wait for the Chamber below the window, drop on him, kill him and take the gun, then go to Sage; always keep the play of teleporting around the window area in mind
+  - When: Omen on Bind B side when Fade and teammates are in trouble against Chamber and Sage
+  - Why: Window teleport lets Omen outmaneuver enemies on B site
+  - VOD check: Check if Omen has a plan of using the window teleport when the team is in trouble
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=201s)
+- **D1373** [Retake] Throw the one-way smoke on top of the existing smoke (a bit lower) before you swing, so you can be confident when you take the swing.
+  - When: Rotating into B on Lotus and swinging at an enemy who dashed on site.
+  - Why: The smoke stack hides you so the enemy cannot see you at the swing.
+  - VOD check: Check whether the one-way smoke is placed before the swing.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=guOfPRpbnxI&t=856s)
+- **D1532** [Retake] Look B main first, then swivel to backside, since the first player to peek B main is exposed to the full B main while backside cannot yet shoot the teammate. Wait until your Astra is deeper, or jiggle the angle, before you hold the left.
+  - When: Entering B main on a retake on Split, where the Sage is first to peek an angle
+  - Why: The split crossfire exposes the first peeker to one angle at a time, and the box player cannot see B main through the wall.
+  - VOD check: Check which angle the Sage clears first and whether teammates fall back and she is baited.
+  - Look for on screen: Check where the crosshair goes first when entering B main from the retake side (full B main lane before backside) and whether the Sage waits for Astra or jiggles before committing.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=485s)
+- **W089** [Retake] Approach 410 silently behind the screen before it falls.
+  - When: The team owns the front of A and Viper’s screen is about to drop
+  - Why: The screen can conceal an unexpected close retake position.
+  - VOD check: Compare the move to the screen drop and enemy audio cues.
+  - Exception: Check that the approach has been secured.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W_T8IdrL-MY&t=334s)
+- **W2254** [Retake] Skip the B main smoke and place smokes so you can walk into your own smoke and go on site safely, fight from lane or sight, or swing out with teammates from the side of the smoke
+  - When: You have two smokes on a B retake as Omen and one is a smoke on B main that does little
+  - Why: A smoke on B main only stops a player hiding there; the retake smoke creates more pressure and is hard for the enemy to deal with
+  - VOD check: Look at smoke placement on a retake and whether the Omen can enter site in it
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=75s)
+- **W382** [Retake] Consider leading the retake contact so teammates with future utility can trade.
+  - When: Brimstone has spent his utility and teammates still have rechargeable abilities
+  - Why: Preserving the empty kit for the last duel may leave the team with fewer late options.
+  - VOD check: Compare remaining utility and who could trade the first death.
+  - Exception: Do not sacrifice an isolated player or ignore weapon and health differences.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=zyLU6mDpxcM&t=1178s)
+
+## Retakes
+
+- **C0093** [Retakes] Have Brimstone or Raina clear garage and you hold inside. Do not walk into the garage with the Operator
+  - When: A 3v5 retake where you hold the Operator on Chamber
+  - Why: One dead-zone shot reveals you and you lose the Operator; you have no info on whether someone is there
+  - VOD check: Look for the Operator holder clearing a dark corner alone
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=632s)
+- **C0253** [Retakes] Play with Clove (or the teammate) for Guardian control and A site control because they matter more than rafters (one player from the rafters is enough); refrag together
+  - When: You retake A site
+  - Why: Site control for the retake
+  - VOD check: Check retake positions
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=1428s)
+- **C1989** [Retakes] Switch to an automatic weapon, because missing one crucial Operator shot can cost you your life or the round. Keep the Operator only if you are very low on health. Also remember Omen's shrouded step frees you from Fade's Seize
+  - When: You hold an Operator on a retake and have a chance to switch to an automatic weapon
+  - Why: Missing the single Operator shot in a close retake loses the round
+  - VOD check: Operator player misses the one shot in a retake with an easy rifle swap available
+  - Exception: Keep the Operator when extremely low HP.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=860s)
+- **C2000** [Retakes] Counter one-ways with your own smokes. For example throw a one-way smoke for back side and play a clean retake with allies once you are 3v2. Do not complicate rounds
+  - When: Your retake is stopped by one-way smokes from the enemy
+  - Why: The more you simplify your gameplay the more success you find
+  - VOD check: Retaker makes complicated plays in a won 3v2
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=440s)
+- **C2022** [Retakes] Use your smoke on a choke point to isolate an enemy Sage alone on the site, placing the smoke deeper toward A main than the coach did. If you are left in a 2v1 do not wait for the teammate to tap the spike
+  - When: You retake a site on Fracture as Omen (Brimstone is a better controller there but Omen works below Immortal 1)
+  - Why: A misplaced smoke gave up the advantage
+  - VOD check: Smoke placed too shallow on the site choke
+  - Look for on screen: Check where the Omen smoke lands relative to the site choke near A Drop and whether it is too shallow; look for the Sage left alone on site and the smoke sitting deeper toward A main
+  - Exception: Omen is weaker than Brimstone on Fracture; works up to Immortal 1.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=410s)
+- **C2059** [Retakes] Be extremely adaptive, think two steps ahead and use your full brain capacity. Be creative with your utility to isolate gunfights and close the gap. For example smoke on top of the site but teleport onto the Sage wall to make enemies think you went into the smoke. Be willing to tank one shot of the Sova ultimate to full defuse and use shrouded step to escape the second shot
+  - When: You are in a 1v2 retake as Omen with only a Judge
+  - Why: Fakes make enemies guess where you are
+  - VOD check: Retaker walks in without using fakes
+  - Exception: The play was risky.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=866s)
+- **C3601** [Retakes] Stand between the two boxes and aim the Molotov slightly above the center of the first open window, near the wood piece, so it flies through the window onto A site and stops an A long push; use the windows to drop Molotovs on parts of the site, then smoke below the site, kill enemies who already passed, clear under heaven, and then clear A short and remaining enemies.
+  - When: Retaking A site from B site on Haven with Brimstone
+  - Why: The Molotov passes through the open windows and cancels the push and removes a threat so you only worry about the remaining corners.
+  - VOD check: Check where Brimstone drops the Molotov and smoke during an A site retake and whether the retake clears corners in a safe order.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=357s)
+- **D0266** [Retakes] Use a one-way smoke early enough that it fades by the time you are on site.
+  - When: Retaking a site after the enemy planted.
+  - Why: It stops the default swing and lets you swing long from back site once it fades.
+  - VOD check: Look at the timing of the one-way smoke during a retake.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=2913s)
+- **D1780** [Retakes] Do not flash through a Harbor wall or a deep cage; fight somewhere else instead of the flash through.
+  - When: You retake against a team with Harbor wall and a Cypher cage
+  - Why: Harbor slows you down and a cage makes sound and lets them spam you, so flashing through them is bad on retakes.
+  - VOD check: Check whether retakes are flashed through those utilities.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=emZleioO_bk&t=520s)
+- **W1828** [Retakes] Smoke up for the retake, throw flash and come out spamming a lot of bullets at the spot where the Omen could be
+  - When: On a retake and you heard an Omen TP or know he is likely on a box
+  - Why: Because you heard the TP, you know the option exists, and spam clears the threat if he is there; any enemy playing there dies to the flash
+  - VOD check: Check whether the player ignores audio info about an Omen TP on a retake
+  - Exception: Do not expect to come up with such plays in the moment unless you play controller regularly.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=4059s)
+- **W2395** [Retakes] With three players, each stand on one point of the triangle of the spike and walk toward it so that the spike ends up between you in the center, while spamming bullets, so it cannot be picked up
+  - When: The spike is on the ground and an enemy (for example Omen) tries to pick it up to move it
+  - Why: With two players it is very hard to do this consistently; with three it works
+  - VOD check: Look at whether the team blocks the spike from being picked up when it is dropped
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X0IIk2HcyLI&t=742s)
+
+## Role and composition
+
+- **W475** [Role and composition] Play the smoke role and use the controller to deny vision and cover the team before taking space alone.
+  - When: A player on a controller or smoke role plays like a second duelist and rarely flanks or lurks
+  - Why: The role loses its value when played as a duelist and the team lacks vision denial.
+  - VOD check: Count smokes thrown and whether the player stays with the team.
+  - Exception: A solo flank by a different agent is fine when information supports it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=M283QAnXZv8&t=1437s)
+
+## Rotations
+
+- **W1652** [Rotations] Do not hold the one way too long; rotate to mid or B (if they rush B) and come back for retake later
+  - When: You have just grabbed the A orb on Sunset defense and no one is contesting you at the one way
+  - Why: The orb is the main value; staying longer gains little and leaves other areas weak
+  - VOD check: Defender stays on A one way for the whole round after the orb is collected and misses a rotation
+  - Exception: If you are playing a deliberately slow defense you can hold the one way longer.
+  - said by dopai, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=t-icyzOLVkc&t=88s)
+- **C2035** [Rotations] Never lurk as Brimstone in this situation. Fake a C push with a long-range smoke and go back to the empty site. In a two-way scenario, do not split apart and play alone, play together in a refrag setup so you can trade kills and win gunfights
+  - When: You are in a 2v2 on defense on Lotus, both enemies are on A, and you play Brimstone
+  - Why: Playing together improves trades and gunfights, and you do not need to make rounds harder because of ego
+  - VOD check: Teammate splits off alone in a 2v2 and dies
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rvRABXGw3AU&t=201s)
+- **C2075** [Rotations] Do not rotate with the team if you need one orb or a kill to get ultimate so you can pick up the spike, and also because solo queue players are bad at tracking numbers. Flank from the lamps into the city to take A site control or backstab the enemies. If all enemies rotated to B give Raze a smoke to pick up the spike and rotate back to A
+  - When: You are Omen on Bind, take lamps control and teammates rotate to B site
+  - Why: Players have low game awareness of the numbers
+  - VOD check: Omen rotates with the whole team and loses the surprise flank
+  - Look for on screen: Check the minimap for the Omen sitting at A Lamps while teammate dots rotate to B; flag if the Omen follows the group instead of flanking from lamps toward city.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=610s)
+- **C2302** [Rotations] Do not rotate unless enemies are overpowering teammates with utility and numbers, are planting, or you see on the minimap they are really aggressing; if enemies did not take control of the area and are not committing, give your teammates one-way smokes and commit to B
+  - When: Defending B on Bind with no enemy control or commitment of the push
+  - Why: B site is crucial and cannot be held with a pointless rotation
+  - VOD check: Look for rotations made without enemy contact or minimap evidence
+  - Exception: Rotate if teammates are being overrun or the spike is planted.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=281s)
+- **C2846** [Rotations] Teleport immediately to the stairs, delay the push through speedway, kill some enemies and never let enemies take B for nothing.
+  - When: Omen gets smoked in the market or CT and enemies push B
+  - Why: B is a bit easier to retake than A because defenders usually stack in boathouse and site, and its outer areas are cleared one by one; A is wide open from many angles.
+  - VOD check: Check whether the Omen reacts to the smoke or pushes fast.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=329s)
+- **D0681** [Rotations] Preemptively rotate based on predictions (no A fights means likely C) and pivot if the smoke appears on B
+  - When: Defender playing B on Omen sees nothing on A on the minimap
+  - Why: Predictions from the mini map give you speed
+  - VOD check: None noted.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hcXBI5jq7nQ&t=440s)
+- **W1833** [Rotations] Rotate quickly and lightly: leave for the other site as soon as the info shows they are not there, without waiting for the scan or for the utility to finish, and do not move heavier than the pro would
+  - When: You are a controller or Fade playing defense on Bind and the enemy site hit starts to show (a dog or eye gives early info)
+  - Why: The pro (ZT0L) rotates as the dog does not tag and gets to the next site before the enemy hits, so a retake is avoided and the team is already in position
+  - VOD check: Look at the time between first info and the start of the rotation; look at whether the player waits for the full scan or utility before moving
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Xvpd-kAos2c&t=506s)
+- **W2521** [Rotations] Take the route that lets your teammate leave their site immediately and tell them you have it (for example, say you have B), even if the route is longer on paper.
+  - When: Rotating from one site to another as a controller or sentinel while the other site has a teammate (Haven example, Icebox boiler similar)
+  - Why: Both rotations run in parallel, so help arrives at A in about 5 seconds instead of about 8 seconds when the other player has to stay to guard the mid lurk; lower-rated games lack this call.
+  - VOD check: Look at rotations where one player has to wait at their site because no one told them the site is covered, or where the rotator goes through spawn.
+  - Exception: Applies only if the enemy has no real lurk threat; the controller and sentinel must know who the enemy lurker is and how often they lurk.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9T3gaFZoN-Q&t=363s)
+
+## Settings
+
+- **C3729** [Settings] Keep show corpses on (otherwise sci-fi holograms of dead players block vision) and keep blood on (without blood you see faint sparks and cannot easily tell when you hit an enemy or that he is low). Keep bullet tracers on to find shooters behind smokes and Viper ultimates.
+  - When: Player has corpse and blood options changed
+  - Why: Holograms obstruct sight on angles such as A short, blood tells hits, and tracers reveal shooters through obstructions.
+  - VOD check: Check whether holograms or missing hit feedback cause misses.
+  - Exception: Patch/meta dependent (2020 video).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jfes-JTJlGE&t=521s)
+
+## Smokes
+
+- **W848** [Smokes] Normally smoke flush against the wall so they cannot peek on either side; you can bulb it out only when a prop such as the fridge blocks one side; put your crosshair on the side they will peek from.
+  - When: Smoking an entry point where enemies can peek both ways.
+  - Why: The usual flush smoke stops peeks on both sides, and the prop allows an exception.
+  - VOD check: Look at smoke placement with respect to props.
+  - said by charlatan, dopai, woohoojin (agreement 3); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=12488s)
+- **C1157** [Smokes] Make sure the smoke sticks out a little with no gap, or enemies can jiggle peek through and take free kills. Abuse bad enemy smokes the same way.
+  - When: Placing smokes on a choke point on Ascent.
+  - Why: Gaps in a smoke create peek spots.
+  - VOD check: Check for gaps in smokes.
+  - Look for on screen: Check smokes placed inside Ascent archways to verify they extend slightly flush past the frame with no side gap that allows enemies to jiggle peek through.
+  - said by charlatan, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=672s)
+- **C1453** [Smokes] Do not cross immediately. Wait two or three seconds, let enemies waste bullets, then cross.
+  - When: Crossing a smoke on attack
+  - Why: Most players wait and spam, so waiting for them to waste ammunition makes the cross safer.
+  - VOD check: Look for crossing at the first second of a smoke.
+  - said by charlatan, woohoojin (agreement 2); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=518s)
+  - ⚠ Coaches disagree: W004 says run through the smoke crossing quickly; C1453 says wait two or three seconds before crossing so enemies waste bullets
+- **C2319** [Smokes] Throw the smokes while moving with your allies so that you arrive at the angle at the same time and fight with them
+  - When: Omen deploying smokes while teammates move toward a position
+  - Why: Smoking late or standing far behind teammates makes you useless for the fight
+  - VOD check: Look at whether the Omen stays far behind teammates who push ahead
+  - said by charlatan, woohoojin (agreement 2); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=79s)
+- **D0887** [Smokes] Use the one-way tech by dragging the smoke so the bottom touches the floor and watch the small gray triangle while it travels, and peek the moment it disappears (the smoke pops)
+  - When: When you have no flash and need to peek out of a smoke you placed
+  - Why: You peek when the smoke pops so the enemy cannot see you, and it makes up for the missing flash
+  - VOD check: Check that the player peeks on the exact pop moment of the smoke and not before
+  - Look for on screen: When peeking out of a self-placed smoke using the edge/one-way timing, check that the player times their peek for the exact moment the smoke fully blooms/pops rather than peeking early while the travel indicator is still visible.
+  - Exception: Dopai mentions in the 1v1 that using the one-way near the bomb was a mistake because the enemy could just stick the bomb regardless.
+  - said by charlatan, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KYKA8gKX4IE&t=325s)
+- **D1519** [Smokes] Do not throw a smoke with no reason. It tells the enemy team you are leaving that spot and it is free to take.
+  - When: Player smokes off a tunnel without a reason
+  - Why: A smoke telegraphs your position and the enemy remembers that.
+  - VOD check: Check smoke placement relative to your own movement.
+  - said by dopai, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kZPU6preE0Y&t=244s)
+- **W1823** [Smokes] Place your smoke close enough so you can play in or around it, not far away
+  - When: You are a controller placing your own smoke to play out of
+  - Why: If the smoke is far away you cannot round the corner with confidence because the enemy could already be in front of you
+  - VOD check: Check how far the smoke is from the position where the player expects to fight
+  - said by dopai, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=3316s)
+- **W2114** [Smokes] Hold the edge of the smoke where the enemy will likely peek out, not the center of the smoke
+  - When: An enemy smokes your angle and you are holding the area of the smoke
+  - Why: The enemy has to step out of the smoke somewhere on its edge, so the edge is where you win the first shot
+  - VOD check: Look at where the defender's crosshair sits when an enemy smoke goes up and whether it matches the exit point
+  - Exception: If your read is wrong, admit it and adjust.
+  - said by charlatan, woohoojin (agreement 2); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=660s)
+  - ⚠ Coaches disagree: Hold the smoke edge versus avoid center and edges because they are sprayed.
+- **W2520** [Smokes] Smoke a bit deeper into the enemy side rather than right at the choke, so they take longer to run back into the smoke and have a harder time coming out of it.
+  - When: You are throwing a defensive smoke on a rush at the start of the round
+  - Why: A deeper smoke gives you more time to react to a flash coming out of it and makes it more awkward for a Jett to escape.
+  - VOD check: Look at how close to the choke the smoke lands, and whether you can respond to the flash and dash coming out of it.
+  - Exception: If the smoke is too deep you give up cubby control for free and they can play slower.
+  - said by bonkar, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9T3gaFZoN-Q&t=159s)
+- **W727** [Smokes] Aim so the bottom of the smoke cuts the trim on the ground about in half, and lower your aim until it does; a one way thrown too high lets enemies simply peek it.
+  - When: Throwing an Omen one way smoke on a spot with a trim or ledge line on the ground.
+  - Why: The bottom edge of the smoke decides whether enemies can see through at the base; too high lets them peek straight through.
+  - VOD check: Look at where the smoke bottom sits relative to the floor trim and whether enemies can peek it freely.
+  - Exception: Throwing it too high on purpose can be good when you stand on a higher position yourself, since enemies are baited into peeking without seeing you; only do it as a deliberate choice.
+  - said by charlatan, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs)
+- **B0016** [Smokes] Throw the smoke without asking, for example off a link position, and let teammates decide how to play with it. Use it to add pressure on a site area.
+  - When: Controller or smoker has a smoke ready on attack and thinks about asking teammates whether they want it
+  - Why: In ranked, people communicate poorly, so asking gets no answer. Once the smoke is down it has value either way: either the team pressures with it or leaves, and a smoke on the right spot also stops a rotating defender from holding the angle.
+  - VOD check: Check whether the player waits or asks in chat for permission before using a smoke and whether the smoke is late because of it.
+  - Exception: If nobody answers and the situation is slow, saving it for the defuse is also fine.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=TiP2a32czYM&t=66s)
+- **B0021** [Smokes] Use the smoke to help the fighting teammate: place a smoke on her side or on top of her so she can play with it, not a lobby smoke that does nothing for her.
+  - When: A teammate is being pushed from two directions and the smoker has a smoke ready
+  - Why: A smoke on the main entrance does not help the person actually in the fight; a weird smoke near her gives her timings within it.
+  - VOD check: Check whether the smoke is thrown where the fight actually is or at a standard spot.
+  - Look for on screen: Check on Clove's smoke map whether the smoke is placed directly next to the fighting teammate icon in B Main instead of a distant default spot.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=TiP2a32czYM&t=573s)
+- **B0023** [Smokes] If nobody answers, either place the smoke yourself or save it for the defuse.
+  - When: 3v2 post-plant or late round where teammates do not answer where they want the smoke
+  - Why: Saving the smoke gives a better chance to defuse the spike.
+  - VOD check: Check whether the player holds a smoke for the defuse when the situation is slowed down.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=TiP2a32czYM&t=754s)
+- **B0059** [Smokes] With only one smoke, do not use it in a spot that forces teammates to clear a 90 degree angle; place it so the enemy has to go through it while you can trade and make plays from the outside.
+  - When: Controller has only one smoke and considers smoking a wide angle where teammates would need to clear 90 degrees
+  - Why: A smoke that is awkward for teammates to clear gives the enemy easy angles; a smoke the enemy must go through leads to trades.
+  - VOD check: Check whether the smoke placement creates a hard-to-clear angle for allies.
+  - Exception: It is fine if you have two smokes available.
+  - said by bonkar (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=DtY30EGUBho&t=662s)
+- **B0062** [Smokes] Do not smoke an angle that enemies are already past; use a gap smoke or a smoke that holds space so you can sit in a corner and kill enemies as they pass through, while the teammate takes first and you swing second.
+  - When: Enemies have already walked past the angle you smoke
+  - Why: A smoke the enemy has already passed does nothing; a space-holding smoke lets you play with space.
+  - VOD check: Look at whether smoke is placed after the enemy has already moved through.
+  - Look for on screen: Check on the minimap around the circled B site area whether the smoke lands ahead of advancing enemies rather than behind them after they have already passed the choke.
+  - said by bonkar (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=DtY30EGUBho&t=819s)
+  - ⚠ Coaches disagree: Use a gap smoke versus do not rely on a gap smoke.
+- **B0102** [Smokes] Do not use the wall in a way that gives the enemy close-range angles; scale against pistols from far away and challenge them at long range, and use a flash instead of the wall to remove them from the angle.
+  - When: Phoenix runs into a smoke or places a wall against enemies holding pistols or a Shorty
+  - Why: Pistols are strong up close; the wall creates close-range angles and gives them space to move up and play.
+  - VOD check: Look for Phoenix throwing the wall and running through it in close quarters on a round against pistols.
+  - Look for on screen: Check on the minimap or tactical view whether the smoke sits directly in the site doorway choke rather than leaving close-range space.
+  - Exception: The wall is fine on a gun round with rifles.
+  - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=219s)
+- **B0132** [Smokes] Choose based on where your teammate is and how far away you are; the more consistent smoke is better most of the time, but not always.
+  - When: Clove has two possible smoke spots toward the same area and has to choose
+  - Why: One of the two smokes is consistently better, but position of the teammate matters.
+  - VOD check: Check whether the smoke placement matches the teammate's position.
+  - Look for on screen: Check on Clove's smoke map whether the target circle lands directly on the A Main choke in line with where teammates are positioned.
+  - Exception: Not always better.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=RNbf9yZGPyQ&t=34s)
+- **B0136** [Smokes] Hug the smoke as closely as possible so you are close to it; if you walk into the smoke it becomes awkward for the enemy; you can max it out by moving even closer.
+  - When: Clove smokes a corner while a teammate walks in
+  - Why: A close position forces awkward fights for enemies entering the smoke.
+  - VOD check: Look at how close the player stands to their own smoke.
+  - Look for on screen: Check how closely the player hugs the edge of their own purple smoke when positioned behind a teammate holding the lane.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=RNbf9yZGPyQ&t=188s)
+- **B0158** [Smokes] Smoke the cross and then you can go back, jump up or push through the smoke; it opens up many more plays than a smoke deeper in a tunnel or in a fixed spot.
+  - When: Defense round where the player can smoke a cross to open options for the next move
+  - Why: The enemy does not know where you are going and you keep multiple options.
+  - VOD check: Check whether the smoke placement keeps options open for the player.
+  - said by bonkar (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=0K-ZJEXSvIg&t=1059s)
+- **B0223** [Smokes] Smoke garage door and put the others (molotov, missile) in the right place so that only one smoke goes in, which makes it weird for the enemy.
+  - When: Defense when scared of a push, the Controller has a smoke, a molotov and a missile
+  - Why: Fewer smokes and smart utility use handle a push efficiently.
+  - VOD check: Check how the defending utility is used and the number of smokes.
+  - Look for on screen: On Haven defense, check whether the controller places a single smoke directly on the Garage door choke shown in the diagram rather than using multiple smokes there.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=699s)
+- **C0101** [Smokes] Do not sit inside your smokes before you are ready to peek, or in a line of sight where enemies can spam you. If you sit in a smoke, stand to the side and be ready to swing out on the Brimstone contact
+  - When: You are in solo queue near your own smokes
+  - Why: Enemies can spam you through the smoke
+  - VOD check: Look for players waiting in the smoke and being spammed
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=1057s)
+- **C0169** [Smokes] Look for the gap in the smoke and take a pick on timing, since about 90 percent of the time the enemy smoke leaves a gap. A shallower smoke would block the vision
+  - When: The enemy controller places a smoke for a push on mid (too deep)
+  - Why: Players place smokes too deep in solo queue
+  - VOD check: Check whether the player uses the gap in enemy smokes
+  - Exception: Only when the smoke leaves a gap.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=371s)
+- **C0173** [Smokes] Watch the timer: Omen smokes last about 16 seconds, so replenish when you have about 25 to 26 seconds left on the timer. When throwing a smoke for yourself, hug the wall and place it a bit close to you so the travel and appearance time is minimal; pre-place it on a wall with the end shape in mind because a smoke thrown from a far wall takes ages to form
+  - When: You use the Omen first smoke
+  - Why: The smoke must be ready in time
+  - VOD check: Check whether smokes are replaced before expiring
+  - Look for on screen: Check smoke placement against archway walls for gaps along the opposite edge where enemies can peek or slip through.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=537s)
+- **C0249** [Smokes] Use the aim in smoke (and not the stair smoke) when enemies fight aggressively for aim in control, finish the fights and take control first, then pivot after trades
+  - When: You choose between smokes on Lotus attack
+  - Why: Control first
+  - VOD check: Check the smoke choice
+  - Look for on screen: When the minimap shows two or more enemy icons in that circled A main corridor look for the aim-in smoke thrown and the team finishing the fight there; the stair smoke should only appear when they are not contesting.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=1274s)
+- **C0341** [Smokes] Use the default shown and never drop the smoke at the exposed spot
+  - When: Default A site smoke setup on Breeze
+  - Why: There the enemy squad from bridge and orange box can see you, and enemies can kill you through the smoke or from the backside
+  - VOD check: Check smoke position
+  - Look for on screen: Check the player at A Shop/near the pyramids: the default smoke should land on the covering spot and not on the exposed spot; frame itself does not show the smoke landing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1307s)
+- **C0349** [Smokes] Use the pistol or eco setup when enemies are eco, and cover the extra angle when enemies are full buy with Vandals, Phantoms and Operators
+  - When: B site smokes on Sunset
+  - Why: Matches the enemy economy
+  - VOD check: Check smoke setup
+  - Look for on screen: On B site, check whether a purple smoke dome is thrown at the entry and whether more than one is used; a single pistol/eco-style smoke versus extra smoke on the extra angle is what to compare against enemy economy (exact position not readable here)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1640s)
+- **C0355** [Smokes] Use the one-way when two or more teammates fight mid and enemies are on eco half-buy, and otherwise use the other smoke, even as a default every round
+  - When: Dropping the bottom mid smoke on Corrode defense
+  - Why: It conditions enemies to doubt whether to push mid
+  - VOD check: Check smoke type
+  - Exception: Patch/meta dependent (video date); map out of active pool
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1835s)
+- **C0531** [Smokes] Drop both smokes shown for them and then rotate
+  - When: Teammates are pressured on C site on Haven and enemies are full buy
+  - Why: One or two teammates at the back site get cover
+  - VOD check: Check smoke use in full buy rounds
+  - Exception: Not needed if teammates have their own setup.
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=878s)
+- **C0569** [Smokes] Use the smoke to give teammates elbow cover for about three and a half seconds as they scale out, to let you scale into the position with brief cover from the tower and rafters, and to allow you to run into the elbow and clear the site clockwise if needed
+  - When: Using a 90 degree smoke on Split A attack
+  - Why: One smoke gives multiple options; wasting it elsewhere removes cover from teammates
+  - VOD check: Check whether the smoke blocked the elbow and whether the team scaled behind it
+  - Look for on screen: Check the smoke placement angle and timing across the choke on Split A attack to verify it covers the elbow angle while teammates scale forward.
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=552s)
+- **C0575** [Smokes] Jump spot through the smoke if possible, and when you spot enemies, curve the smoke, use the dash and run them down, or dash behind them to sandwich them rather than spamming randomly through the smoke or using Shadow Travel with a Judge from far away
+  - When: Enemies are in a choke point behind a smoke and you are running in front of teammates
+  - Why: Spamming through smoke gives unclear results and wastes time you could use to refrag teammates and apply pressure
+  - VOD check: Look for aimless spray through smoke
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=995s)
+- **C0640** [Smokes] Learn every default smoke setup on every map so you can micromanage controllers that place bad smokes
+  - When: Playing in ranked solo queue with random controllers
+  - Why: Controllers have a huge impact and bad smokes make executes fail
+  - VOD check: Look for the player calling smoke placements to the controller
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=448s)
+- **C0668** [Smokes] Place it so it extends a bit more to the right and is set higher so you can see the enemies' feet; or place it lower so you can walk into the smoke circle and pop onto enemies as they run in ('sneaky' smoke)
+  - When: Dropping the one-way smoke in the A main (aiming) area as Omen
+  - Why: A one-way that extends right and is high enough gives sight lines; the low variant lets you wrap enemies running you down
+  - VOD check: Check one-way placement height and position in A main
+  - Look for on screen: Check the one-way aim point in A main: the ring should be set higher to see the enemy feet or lower for the walk-in sneaky smoke; look at ring height above the ground before the throw
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=0s)
+- **C0676** [Smokes] First smoke for the middle of the site, second for the left side aimed toward the enemies so no one can stand on top of the box and surprise the team; then teleport behind the smokes and scale out with teammates (such as the Jett)
+  - When: Default A execute smokes as Omen
+  - Why: Giving enemies an option leaves an unexpected angle for teammates; the cubby enemy cannot see you with this smoke
+  - VOD check: Check the left smoke position against the box
+  - Exception: The coach says the midair option below is for more aggression.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=374s)
+- **C0677** [Smokes] Drop the second smoke in the air so it still covers teammates as it falls, teleport up into it, clear two angles and fire from above; this off angle sees the back site
+  - When: Omen needs to play more aggressively and take charge of the A execute
+  - Why: It gives cover and an aerial off angle for picks
+  - VOD check: Check the mini-map to confirm the smoke covers correctly
+  - Look for on screen: Check the second smoke is thrown into the air so it covers teammates as it falls, then Omen teleports up into it; on the minimap the smoke should land over the A site and Omen should hold an off angle looking at back site
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=492s)
+- **C0694** [Smokes] Run the enemies down after the smoke when you hear them move into it, close the gap and kill; expect an enemy on the right side of a slow peek; the barrier time is nearly the same for both teams
+  - When: Dropping a one-way smoke in A main and then going out as a slow peek
+  - Why: Enemies can be very fast on this peek
+  - VOD check: Look at what the player does once the smoke is up
+  - Look for on screen: After the one-way is up, look for the Omen closing distance on enemies as they move into the smoke and trading quickly, and check for a second enemy on the right side of the slow peek
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1686s)
+- **C0696** [Smokes] Default A main smoke pushes enemies back; retake smoke; cubby position smoke for shotgun play; do not smoke where it gives cover to enemies passing through the link; instead smoke so teammates only deal with a few angles one at a time
+  - When: Smoke options on Breeze defense
+  - Why: A smoke in the wrong place helps the enemy team
+  - VOD check: Check whether the smoke helps enemies
+  - Look for on screen: Look for the smoke ring placed to push enemies back from A main and not over the link area; check smoke is not a cover for enemies passing through the link
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1944s)
+- **C0722** [Smokes] Use smokes for what the team needs; avoid terrible smokes that lose the round; play with the Omen and fight the main side
+  - When: Omen's smoke for the aim area that did not cover the team
+  - Why: The smoke was misplaced and caused a loss
+  - VOD check: Check smoke placement
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=1633s)
+- **C0879** [Smokes] Put it as a one-way for the enemies playing there so teammates have cover, and do not use it for a choke point where it is not needed; time your play to when your team is ready to retake
+  - When: Placing a smoke to support a retake or a post-plant choke point
+  - Why: The smoke denies the enemy's ability to play both angles; mistimed smokes are wasted
+  - VOD check: Check the smoke position and whether teammates are ready
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=580s)
+- **C0933** [Smokes] Always put a smoke on the tower, sticking out a bit but pushed toward the enemy side so enemies cannot peek from certain spots, then put the second smoke on the B long angle (B main side) as the default setup; use Omen paranoia on back site or front site enemies
+  - When: Default B site execute on Corrode
+  - Why: A tower smoke that is too sticky gives enemies time to stay invisible while dropping down and your teammates may not react
+  - VOD check: Check smoke placement on the tower and whether the smoke covers or gives away positions
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=600s)
+- **C0943** [Smokes] Smoke top mid with the controller, ask Fade or Sova to send a hound or recon dart to scout behind and the A short side, use Omen teleport for safe initial space, and let movement agents take extra space quickly
+  - When: Taking mid in a full buy round when you have not decided A or B
+  - Why: Top mid smoke plus recon scouts the three directions enemies can come from
+  - VOD check: Check whether the mid smoke and recon are used before pushing mid
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1410s)
+- **C0944** [Smokes] Smoke far to the left to cut off that sector, take A short area first, then decide what to do next
+  - When: Taking mid in eco and half-buy rounds with short-range weapons
+  - Why: It cuts off the sector where enemies could shoot with long range and suits close-range weapons
+  - VOD check: Check the smoke position and the weapon types in these rounds
+  - Look for on screen: Look for the Omen aiming view in mid and where the circle lands, and what weapons the team holds in that eco or half-buy round.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1470s)
+- **C1153** [Smokes] Give them a smoke so they can outmaneuver enemies, possibly get a kill, and survive longer before rotating.
+  - When: On defense, teammates are stuck on A site behind the box behind the generator or under the site.
+  - Why: It lets them out of a swarm.
+  - VOD check: Check controller smoke use for stuck teammates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=472s)
+- **C1154** [Smokes] Besides the default smoke, give a smoke on the back side, and a smoke that connects with the enemy B push smoke so teammates can go in and out of the site freely.
+  - When: On defense, one or two teammates are stuck on B site (especially at stairs) and enemies swarm them.
+  - Why: They can play around the smoke and outplay enemies, because the enemy smoke usually goes to push B.
+  - VOD check: Check whether the controller helps the stuck teammate.
+  - Look for on screen: Look for Astra in astral/star-placement view during a B-site defense and whether stars or smokes land behind the stuck teammate and connect to the enemy push smoke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=513s)
+- **C1236** [Smokes] Executing B: the tower smoke is the most important, then a smoke either on the box if enemies are full buy or on the other position if they are eco, half-buy or bonus. For mid control place the first smoke to block vision from B main, B link and top mid, so that nobody can peek from the ledge. When splitting A, cover the doors, destroy them and go through. For A execute, tower smoke is the highest priority and the second smoke is a one-way smoke so enemies cannot peek from the right side.
+  - When: Controller smokes on Abyss attack.
+  - Why: Smokes that leave ledges let an Iso with shield or Chamber teleport peek and surprise teammates.
+  - VOD check: Check whether smokes leave gaps or ledges.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=276s)
+- **C1389** [Smokes] Use the one-way smokes that block the main areas of the map, for example to block an enemy entrance into a site, block vision on a retake, or the one-way for market and aim in, instead of relying on creative spots.
+  - When: Playing Omen after the one-way smoke nerf
+  - Why: Omen's strength in ranked is adaptiveness, and the important one-ways that block main areas still exist.
+  - VOD check: Look for one-ways placed on main areas on defense and retake.
+  - Exception: Patch/meta dependent (Patch 9.10, 2025). Some one-ways on objects and post-plant spots are gone.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QG67ouQ9Siw&t=433s)
+- **C1546** [Smokes] Never smoke Tower in a normal attack; use it only in post-plant or when one enemy is on A, as a one-way smoke combined with another smoke, to cut off the rotation.
+  - When: Placing smoke on Tower on Bind attack
+  - Why: It is the most useless smoke on Bind.
+  - VOD check: Check Tower smoke use.
+  - Exception: Post-plant or one enemy on A.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=2089s)
+- **C1683** [Smokes] Ask controllers to smoke the needed places; if teammates troll, carry the spike yourself.
+  - When: Controllers throw smokes in odd places and a teammate Omen contests alone with spike
+  - Why: Communicate smokes to controllers; do not rely on bad teammates.
+  - VOD check: Check calls to controllers.
+  - Look for on screen: Check the minimap smoke layout and whether teammate Omen is pushing solo near the left-side smoke instead of coordinating with the team.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=936s)
+- **C2145** [Smokes] Use curved smokes with smart pings to block the enemy vision and protect your team's push, even though an enemy can get a lucky shot through the smoke. A flash or stun is better, but if teammates are not helping, support them with smokes. Avoid the Operator by looking for an engagement in sand area
+  - When: You suspect an enemy Operator on defense and your team has no flash
+  - Why: Smokes block the Operator line
+  - VOD check: Team pushes into a known Operator without smoke or flash
+  - Exception: Flashes and stuns are better than smokes when available.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LxHsVBKTNlM&t=430s)
+- **C2159** [Smokes] Avoid spraying through smokes, especially with weapons that have bullet tracers. Play slower, clear as many positions as possible and keep your location secret, be patient and let enemies overthink you
+  - When: You do not know the exact location of enemies behind a smoke
+  - Why: Tracers show your position and you become an easy target through the same smoke
+  - VOD check: Player sprays through a smoke and dies
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1HUYJqLFTh8&t=192s)
+- **C2164** [Smokes] Throw one of your smokes below the one-way to completely counter it and let teammates enter the bomb site safely
+  - When: You push through a choke where enemies have one-way smokes and your teammates commit
+  - Why: You may not revive allies but you can save lives
+  - VOD check: Jett pushes into a one-way without a counter smoke
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1HUYJqLFTh8&t=385s)
+- **C2260** [Smokes] Place default smokes so they offer the enemy as few gaps as possible, use smart pings to mark the smoke location, and pay attention to proper smoke control
+  - When: Omen player throws smokes sloppily to cover a choke or site area
+  - Why: Gaps in a smoke let enemies shoot or see through, and sloppy smoke control is what gets the player killed
+  - VOD check: Check where smokes land relative to the choke and whether enemies have gaps to peek or shoot through
+  - Exception: Intentional gap smokes can be used for a trick, see the lower smoke note.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=PtkPZ8k2bSE&t=250s)
+- **C2274** [Smokes] Do not teleport into any smoke because an enemy can sit in the smoke; create a cubby by leaving one angle open in the smoke so you can teleport there and then move into the smoke
+  - When: Omen teleporting into a smoke on an aggressive play, for example on top of the B tower
+  - Why: Enemies can sit inside the smoke, and a cubby with an open angle is safer
+  - VOD check: Look for whether the Omen's teleport destination in a smoke is covered by a cubby or an open smoke
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=370s)
+  - ⚠ Coaches disagree: do not teleport into any smoke versus use safe spots such as inside smokes
+- **C2284** [Smokes] Do not place the wall in ways that block your own teammates' information; give the smoke to the enemies, not to your own side
+  - When: Viper placing wall on Icebox defense
+  - Why: A wall that blocks your teammates ruins their information
+  - VOD check: Check wall placement relative to teammates' vision
+  - Look for on screen: Check where the Viper wall line is relative to teammates' lines of sight on Icebox, and whether it blocks the defenders' own view
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=206s)
+- **C2309** [Smokes] Do not deploy those smokes; only use them when you cannot counter the enemy Operator or in an eco, bonus or half buy round
+  - When: Omen deploys smokes in a round where teammates have long range weapons and the enemy has no Operator
+  - Why: Defensive smokes do not make sense when you do not need to deny an Operator
+  - VOD check: Check smokes used when there is no need
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=554s)
+- **C2332** [Smokes] Avoid default choke smokes against many pop flash agents and rely on one-way setups
+  - When: Choosing between default smokes and one-way smokes against a composition with Yoru, KAY/O, Skye or other pop flash agents
+  - Why: Pop flashes punish regular default smokes
+  - VOD check: Check enemy composition and smoke choice
+  - Exception: Default smokes are fine versus other compositions.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=488s)
+- **C2336** [Smokes] Do not waste smokes in mid if no teammates are aggressing there; save them for one-way setups and delay the pushes into bomb sites; remember your smokes control teammates as well as enemies
+  - When: Omen smoking the mid area when teammates are not fighting there
+  - Why: Wasted smokes are not available for site defense
+  - VOD check: Check if smokes in mid have a teammate who fights
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=642s)
+  - ⚠ Coaches disagree: save smokes for one-way setups or deficits versus use both smokes to engage
+- **C2389** [Smokes] Do not put the smoke straight on the angle or play inside it; create a cubby smoke position where your body is hidden behind the wall from enemy penetration and utility, and move in and out of the smoke when abilities like Raze boombot or Sky dog travel past
+  - When: Omen wanting to fight at close range with Judge, Shorty or Bucky around the smoke
+  - Why: Enemies penetrate the smoke or reveal you with boombot; the cubby protects from spam and utility
+  - VOD check: Check whether the Omen plays inside a plain smoke instead of a cubby
+  - Look for on screen: Check whether the Omen holds a close-range shotgun like the Judge behind the solid wall edge of a doorway (such as Bind B Window) instead of standing inside an exposed smoke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KfykW05Hv-g&t=630s)
+- **C2390** [Smokes] Do not move with the tip of your gun forward; move sideways so your shoulder exits first, especially when shifting and slow; both you and enemy then see each other at the same time
+  - When: Moving through a smoke
+  - Why: The enemy sees the gun tip before you see him and has the advantage
+  - VOD check: Check how the player exits smokes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KfykW05Hv-g&t=752s)
+- **C2404** [Smokes] Learn when and for which strategy each one-way smoke is used, not just lineups; one-way smokes come in two groups, regular one-ways and fake failed one-ways (placed so they look failed), based on what teammates are doing and where you stand
+  - When: Omen player knows one-way smoke lineups but not when to use them
+  - Why: Knowing thousands of setups is pointless without knowing when and how to use them
+  - VOD check: Check whether one-way smokes are thrown with a purpose tied to teammate positions
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=77s)
+- **C2405** [Smokes] Use the regular A main one-way smoke to apply pressure when teammates take A main, forcing enemies to waste abilities, and use a second one-way to stop the push into A main when the enemy has many pop flash agents
+  - When: Omen on Ascent while teammates take A main control or enemies push A main
+  - Why: Stops or delays enemy pushes
+  - VOD check: Check smoke timing against teammate pushes on A main
+  - Look for on screen: Look for the Omen smoke circle landing on the A main lane just before or as teammates enter or enemies push, not several seconds earlier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=117s)
+- **C2406** [Smokes] Use one-way smokes that cover the bomb site, short and generator area to delay pushes through short and give teammates picks; these also work if the Omen is pushed into the Garden
+  - When: Omen on Ascent supporting teammates on A site, generator or short
+  - Why: Delays the enemy and gives free kills
+  - VOD check: Check smoke targets relative to teammate positions
+  - Look for on screen: Look for the smoke placed close to where teammates are playing on A site, generator or short, and not in empty space away from them.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=156s)
+- **C2407** [Smokes] Use fake failed one-way smokes: place the smoke slightly higher than the regular one-way so it looks like a failed smoke (enemy can still seem to see you) while it is a complete one-way for your elevated angle; for example in A main a higher smoke looks bad to enemies
+  - When: Omen on Ascent against smart enemies in higher ranks
+  - Why: Smart players think the one-way failed and walk into it
+  - VOD check: Look for smoke height relative to the player's elevated position
+  - Look for on screen: Look at whether the smoke top sits above the player's elevated head height so enemies cannot see over it.
+  - Exception: Do not put it too high so it still looks like a failure.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=237s)
+- **C2408** [Smokes] Place one-way smokes based on what teammates are doing and where you are; from elevated positions place the one-way a bit higher
+  - When: Choosing where to place the one-way smoke
+  - Why: The smoke must be one-way from your own angle
+  - VOD check: Check the smoke height from the player's position
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=396s)
+- **C2409** [Smokes] Use the smoke as cover from the flashes, then surprise the enemies; also use a high one-way smoke when enemies push from both short and A main to block that push, on defense or in post plant
+  - When: Enemy has pop flash agents such as Sky, KAY/O or Phoenix and pushes toward A main on Ascent
+  - Why: Pop flashes are thrown close to A main and the smoke blocks them
+  - VOD check: Check the smoke at the time of the enemy flash
+  - Look for on screen: Look for the smoke landing between the enemy and the teammates at the time the enemy flash goes off, cutting A main from A short.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=435s)
+- **C2410** [Smokes] Place a one-way smoke on the pole (red triangle) to get a one-way for the rafters position; use it in post plant or instead of the regular smoke when pushing A
+  - When: Omen pushing A or planting on A on Ascent
+  - Why: One-way on the rafters allows kills while enemies cannot push easily
+  - VOD check: Check the smoke at the pole and position
+  - Look for on screen: Look for the smoke placed at the arch or pole area on A before the plant or push, and where the player stands relative to it.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=477s)
+- **C2412** [Smokes] Give teammates a one-way smoke in the mid link and top mid so enemies cannot pick them from top mid or the box
+  - When: Omen on Ascent defending mid when teammates peek bottom mid or short
+  - Why: Gives a full one-way experience for allies
+  - VOD check: Check smokes in mid vs teammate peeks
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=632s)
+  - ⚠ Coaches disagree: C2851 says do not use one-way smokes in mid, C2412 gives one-ways in mid link and top mid
+- **C2413** [Smokes] Use a high one-way smoke in B main to take control and pressure enemies, one-way from the stairs and CT elevated positions that also fits pushing through the smoke; use one-ways more than regular smokes when enemies have many pop flash agents like Sky and KAY/O
+  - When: Taking B main control on Ascent
+  - Why: Pop flashes beat regular smokes
+  - VOD check: Check B main smoke choice vs enemy composition
+  - Look for on screen: Look at the B main smoke placement and height against the enemy agents' abilities such as flash or recon.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=672s)
+- **C2415** [Smokes] Use one-way smokes up and the smoke there to defend B in post plant and defense against pushes from the stairs; for a retake with taken control and two smokes, block the vision at the back of the boathouse and focus on fighting on the site, or play behind a smoke where enemies cannot see your legs because of the stairs
+  - When: Defending B on Ascent from the boathouse area or retaking B
+  - Why: Hidden positions and delayed vision give kills
+  - VOD check: Check retake smokes
+  - Look for on screen: Look for the retake smokes blocking sight to the boathouse side and whether teammates move while the smoke is still up.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7sUXn9QxuAI&t=795s)
+- **C2431** [Smokes] Throw two smokes on A site, one onto the A long area and one on top of the box, to delay the push
+  - When: Enemies start pushing A site on Haven as Omen
+  - Why: These are the best smokes to delay and stop the enemy push onto A
+  - VOD check: Check that smokes land on the A long approach and the box before the enemy arrives
+  - Look for on screen: Check where Omen stands at round start and whether two smokes land on A long and on the box before the enemy arrives.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=110s)
+- **C2437** [Smokes] Throw a one-way smoke to give you garage control and delay or stop the enemy push; if the nearby areas are open, hold both C long and garage from one position and reposition to safety if shot
+  - When: You lose control of the garage on Haven because a teammate dies there
+  - Why: It delays enemies and lets you hold two areas at once
+  - VOD check: Check for a smoke thrown after a garage teammate death and whether the player holds both C long and garage
+  - Look for on screen: Check Omen near C site after a garage teammate dies: smoke thrown and a position covering both C long and garage.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=520s)
+- **C2467** [Smokes] Buy a classic, light shield, two smokes and two shroud steps, and throw smokes immediately when the round starts so you can follow teammates and play aggressively
+  - When: Round one Omen buy and smoke timing on Haven attack
+  - Why: Late smokes mean you cannot support teammates and positioning is too slow; passive holding in the first round is wrong
+  - VOD check: Check smokes are thrown in the first seconds of the round
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=515s)
+- **C2468** [Smokes] Do not use the smoke that lets enemies pick you from three directions; place it so only one angle can see you, or use the one-way smoke up high, which is strongest because enemies peeking it die and it also helps the post plant
+  - When: Placing the C site smoke from Haven attack at the default execute
+  - Why: The bad smoke gives enemies three angles on you; a smoke should serve the push and what happens after the push
+  - VOD check: Check which angles enemies had on the player passing through the smoke
+  - Look for on screen: In that replay check Omen smoke landing on the C area and that enemies can see the player from only one angle; flag a smoke where the passing player can be shot from three directions.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=595s)
+- **C2469** [Smokes] Throw the smoke that covers the first angle you or teammates will peek first, then the second smoke second priority; on A site first the tower or aggressive smoke then the CT smoke
+  - When: Executing a site as Omen with two smokes
+  - Why: The first smoke covers the first contested angle
+  - VOD check: Check the order of smokes against the angle teammates peek first
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=700s)
+- **C2484** [Smokes] Give your teammates a top smoke for the window before they peek
+  - When: Teammates peek the window area on Haven attack and you are Omen
+  - Why: Peeking the window without a flash or utility is worse than 50/50 because of operator or double bait setups
+  - VOD check: Check whether teammates peek the window without smokes
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=1740s)
+- **C2515** [Smokes] Use one-way smokes to take full map control and delay the enemy push for a long time (coach says about 45 seconds)
+  - When: Defending with Omen on a map like Split
+  - Why: Omen one-way smokes delay pushes on attack and defense
+  - VOD check: Check one-way smoke placement and timing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=s5VN_PJc6d4&t=110s)
+- **C2518** [Smokes] Smoke the tower with a default smoke from the other controller and smoke CT with a one-way smoke that blocks enemy vision and retake; flash the short area and backside, then teleport on top of the tower to pressure and block the mini map with ultimate
+  - When: Executing a site as Omen with a double controller
+  - Why: Smokes and flash are timed with teammates entering, so the support role turns into duelist mode
+  - VOD check: Check smoke and flash timing against teammate entry
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=s5VN_PJc6d4&t=380s)
+- **C2522** [Smokes] Take control of the round yourself with an aggressive Omen strategy: a controller gives default smokes (tower and CT on A), you place a smoke on top of the site box, flash the backside, and teleport into your smoke to pick enemies and pressure two enemies so teammates can follow
+  - When: Your teammates are bad or scared to push
+  - Why: Bad teammates will not make plays for you
+  - VOD check: Check whether the player takes initiative with a weak team
+  - Look for on screen: Check whether the Omen places an aggressive forward smoke covering the gap or box angle rather than a passive default smoke, creating space to teleport into or swing out of
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=s5VN_PJc6d4&t=620s)
+- **C2754** [Smokes] Make smokes block a specific enemy vision, avoid giving the enemies extra angles and corners to peek from, and do not split your own allies apart.
+  - When: Player throws smokes during a site execute
+  - Why: Smokes that open angles or split allies help the enemies; a smoke set-up with two smokes on B gave enemies many angles to play inside smokes.
+  - VOD check: Check smoke placements for new angles enemies can use or allies cut off from each other.
+  - Look for on screen: Check whether a smoke protrudes too far to one side of an archway or doorway and leaves an exposed sightline on the opposite side.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=445s)
+- **C2842** [Smokes] Do not throw the top mid smoke; it has no purpose.
+  - When: Omen uses a smoke on top mid at the start of the round on attack
+  - Why: It does nothing and can be countered by teleporting to mid at round start; it wastes a smoke.
+  - VOD check: Check whether an early top-mid smoke is used.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=47s)
+- **C2843** [Smokes] Use a middling (mid link) smoke to delay the enemy push; or smoke the corridor, teleport to its outer edge as cover, and surprise enemies from top mid or elsewhere.
+  - When: Omen smoke use in mid
+  - Why: Players going in and out of a smoke edge can be seen before they see you, so smokes disorient and delay; Omen is about creativity.
+  - VOD check: Check mid smoke and teleport follow-up.
+  - Look for on screen: Look at where the Omen smokes in the mid area on Ascent: whether a smoke at the middling (mid link) delays the push, and whether he then teleports to the outer edge of the smoke rather than inside it
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=91s)
+- **C2866** [Smokes] Do not smoke it unless it is a fake.
+  - When: Smoking a spot that enemies already know you are pushing
+  - Why: Enemies can spray and penetrate you through the smoke. A smoke is only good to bamboozle: showing pressure where you are not actually pushing.
+  - VOD check: Check smokes thrown on the exact line the team is pushing and whether the player gets shot through them.
+  - Look for on screen: Check whether a smoke is placed right on the lobby exit line the team is actively pushing through (which alerts enemies or forces blind pushes) rather than being saved or used elsewhere as a fake.
+  - Exception: A smoke is fine as a fake to make enemies unsure where you are going.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=320s)
+- **C2869** [Smokes] Use the smart ping of the first smoke (or the ping trail) to find exactly where the next smoke should land.
+  - When: Placing a second smoke or other utility on a position you cannot see
+  - Why: The ping shows the aim point so the smoke covers the right spot.
+  - VOD check: Check whether utility lands on the intended spot after smoke use.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=520s)
+- **C2896** [Smokes] Smoke a spot you can stand inside and wait there, so attackers who creep through the smoke to flank B walk into you. As Omen this is easier than taking a clean fight in the mid area.
+  - When: Playing Omen on defense when attackers are one player up and pushing slowly
+  - Why: Attackers with a numbers advantage are not rushing, so they are likely to use the smoke to creep to the B side.
+  - VOD check: Check whether the Omen waits inside or behind his own smoke on the B side and punishes the flank, rather than contesting mid.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PCEk4vvxsRM&t=35s)
+- **D0273** [Smokes] Use the smoke both as cover for a teammate behind you and to isolate fights: fight one player inside the smoke window, then bounce back and fight the second player when the smoke fades.
+  - When: Retaking or clearing with a smoke when two defenders hold different angles
+  - Why: This separates the duels so you never fight two angles at once. The smoke also covers the teammate behind.
+  - VOD check: Check whether the player fights one angle at a time and uses the fade timing instead of swinging into both.
+  - Exception: If you swing instantly instead of waiting for your teammate, it can cost the round; waiting for a teammate to get next to you is better.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=929s)
+- **D0311** [Smokes] Throw a smoke to change the angle instead of rage fighting instantly.
+  - When: You are uncomfortable with an angle you are about to fight
+  - Why: Changing the angle to a comfortable one is better than forcing an uncomfortable fight.
+  - VOD check: Check whether the player smokes to change an uncomfortable angle rather than swinging into it.
+  - Look for on screen: Check whether the player throws a smoke to break line-of-sight on an uncomfortable angle before stepping forward instead of dry-swinging into it.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=435s)
+- **D0338** [Smokes] Throw a deep short smoke so the Killjoy can hold short, and have the long player fall back and double hold short. Without the smoke you cannot hold it.
+  - When: Defending when you spot an attacker early and know two are crossing
+  - Why: The attackers cannot be on the line yet, and the smoke lets the defenders double hold short.
+  - VOD check: Check the position of the deep short smoke and whether a second defender falls back to short.
+  - Look for on screen: Check whether the controller places a deep A Short smoke on Haven when two attackers are spotted crossing so Killjoy and a second defender can hold short.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=466s)
+- **D0380** [Smokes] Use the smoke position that lets you get in front of the attackers' market smoke and play for that push, with the option to jump up back site.
+  - When: Defending Sunset B floods as Clove from market
+  - Why: From their point of view it is scary and they cannot really push him.
+  - VOD check: Check where the Clove smoke lands and whether it gets in front of the market smoke.
+  - Look for on screen: Look for the Clove smoke landing in front of the attackers market smoke on B (smoke ring aimed at the B market area) and the player moving to that push with the option to jump up to back site
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=2112s)
+- **D0381** [Smokes] Sit in the smoke for a bit before going out and wait to see something off the mini map.
+  - When: You are in your own smoke after entering
+  - Why: It is better sometimes to wait for info instead of walking out blind.
+  - VOD check: Check whether the player waits in his smoke for mini map info before exiting.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=2150s)
+- **D0414** [Smokes] Use the normal short smoke instead of the mid-site smoke when the mid-site smoke is not needed.
+  - When: Playing Clove on Haven attack
+  - Why: Dopai says the number one mistake he sees in Clove Haven reviews is smoking mid-site when it is not good to do so.
+  - VOD check: Check whether the mid-site smoke was thrown before it is needed or while the enemies are not yet up.
+  - Look for on screen: Look for the Clove smoke dome landing over A site early in the round (timer around 1:28) and whether an enemy is already contesting there; check that the player did not use the mid-site smoke when short smoke was enough
+  - Exception: Mid-site smoke can be right when it fits the situation; Dopai later wonders if it would have been good in one round.
+  - said by dopai (agreement 1); coached rank: Radiant (leaderboard rank 2); [source](https://www.youtube.com/watch?v=Ifo6BlKsvfI&t=1194s)
+- **D0415** [Smokes] Use the turtle (site) smoke when you do not have control of short.
+  - When: Clove deciding on a site smoke when you have no short control
+  - Why: Without short control, the site smoke is the sensible choice.
+  - VOD check: Check whether short is controlled before choosing the smoke.
+  - said by dopai (agreement 1); coached rank: Radiant (leaderboard rank 2); [source](https://www.youtube.com/watch?v=Ifo6BlKsvfI&t=1316s)
+- **D0416** [Smokes] Hold your smoke at first and do not drop it too fast.
+  - When: Rushing C on Haven and holding smoke
+  - Why: If you drop it too early you do not have it for the re-entry or the next step.
+  - VOD check: Check when the smoke is used versus kept for the second push.
+  - said by dopai (agreement 1); coached rank: Radiant (leaderboard rank 2); [source](https://www.youtube.com/watch?v=Ifo6BlKsvfI&t=1434s)
+- **D0445** [Smokes] Use the Phoenix wall to close off an angle and use the other agent's smokes aggressively or elsewhere; Phoenix lets you use your two dome smokes at other spots.
+  - When: Attacking with Phoenix wall on Summit with a smoke-heavy partner such as Clove
+  - Why: The wall replaces a smoke, which frees other smokes for different places.
+  - VOD check: Check whether the wall is replacing a smoke and where the freed smokes are used.
+  - Look for on screen: Look for the Phoenix wall placed to seal an angle at the entry, and check where the other agent's smokes go instead (not on that same angle)
+  - Exception: Patch/meta dependent (video date).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=116s)
+- **D0485** [Smokes] Make every smoke have a purpose and do not waste smokes; if a smoke is already out, save yours.
+  - When: Playing a smoke agent such as Clove
+  - Why: Smokes are a limited resource; each should serve a purpose.
+  - VOD check: Count smokes thrown and check whether each was for a clear need.
+  - said by dopai (agreement 1); coached rank: Radiant (leaderboard rank 3); [source](https://www.youtube.com/watch?v=2uCNgTcwflY&t=335s)
+- **D0526** [Smokes] Use a cross smoke on the one-way so the defenders have to use a drone and play scared; you can throw it as a one-way and then ult them into it.
+  - When: Attacking when your Neon is lurking
+  - Why: The defenders are scared of the cross smoke and the lurker gets space.
+  - VOD check: Check whether the cross smoke is used while a lurker is active.
+  - Look for on screen: Look for a dome smoke on the one-way spot at A Main with defenders behind it and a Neon lurker on the minimap.
+  - Exception: Dopai says the ult into the one-way was not planned but is good tech.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=vnO2qwPUPqA&t=1120s)
+- **D0550** [Smokes] Without good control (no drop or sands control), use close smokes on A (blocking drop, spawn, and power) so you can cross the site and plant. With better guns or drop control, use deeper smokes (spawn and sands) and let the drop player hold rafters and scale site.
+  - When: Attacking A on Fracture and choosing smokes
+  - Why: The deeper sands smoke lets rafters hold an angle, so it is only good with better guns or drop control.
+  - VOD check: Check where the smokes are thrown against the control the team has.
+  - Look for on screen: Look for two smokes landing side by side in the lane and compare their depth with how much space the team already controls before the smokes.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1269s)
+- **D0551** [Smokes] Put the sands smoke at tower and a spawn smoke; do not place it shallow; place it out so an AD peek through it opens the defender to the other angle (door or site).
+  - When: Attacking A with a sands split on Fracture
+  - Why: A shallow smoke can be AD peeked at the door fight; a deeper placement makes it riskier for them.
+  - VOD check: Check how deep the sands smoke is.
+  - Look for on screen: Look at how far into the passage the smoke lands: a deeper smoke that hides the far side of the sands area versus one right at the entrance.
+  - Exception: You can min-max the smoke into the wall, but Dopai prefers the standard placement.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1341s)
+- **D0552** [Smokes] Do not throw the canteen smoke deep: make sure it covers the corner so your arcade players do not have to fight that angle. Gen smoke placement does not matter much.
+  - When: Attacking B on Fracture with the canteen smoke
+  - Why: A deep smoke leaves a gap that arcade players must fight and the defender can AD peek.
+  - VOD check: Check whether the canteen smoke covers the corner.
+  - Look for on screen: At round start look for the map-targeting overlay being used for the canteen smoke; check that the smoke lands on the corner near arcade rather than deep inside canteen
+  - Exception: Top gen angle stays open unless you smoke it with Brimstone.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1424s)
+- **D0794** [Smokes] Get close to the smoke without extending the gun barrel, look at the edge, crouch as you enter, then pivot the gun into the smoke to face check it
+  - When: Entering a smoke on attack while following a teammate's utility
+  - Why: Good face check technique makes it less scary to push through smokes
+  - VOD check: Check how the player enters smokes
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=o6R95gblskQ&t=327s)
+- **D1006** [Smokes] Throw supporting smokes with intent beyond standard smokes: for example on Ascent A with a B rush smoke back site B so your A anchor can stay alive, or flood smokes in front of spawn by stairs so a CT player can run out and help
+  - When: On defense when a site is attacked and your teammates are fighting
+  - Why: A midsite smoke implies teammates fight on site and a flood smoke implies they run out of spawn to help, which simplifies the game and helps teammates directly
+  - VOD check: Check whether smokes are placed to support specific teammates
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=140s)
+- **D1190** [Smokes] Do not smoke the bomb when the box already counts as cover; throw the smoke as a one-way instead.
+  - When: Jet throws a smoke onto a bomb already behind box cover
+  - Why: The smoke would be redundant with the cover.
+  - VOD check: Look for smokes thrown on spots that are already covered.
+  - Look for on screen: Check whether a Jett smoke is placed directly on top of the spike spot instead of higher as a one-way smoke.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mnUp90kWAmw&t=241s)
+- **D1213** [Smokes] Throw the one-way smoke and peek with it, or smoke close site and then teleport; if the enemy has no flash you can just hold the smoke and win.
+  - When: Omen holding after a kill with a smoke and teleport available, enemy without flash
+  - Why: Use the smokes you have; smoke covering the head and the one-way makes the fight better.
+  - VOD check: Check smoke use in the clutch and one-way setups.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=wj2HLmNW080&t=214s)
+- **D1406** [Smokes] Smoke Heaven with Omen rather than the link area, the coach dislikes smoking the wrong spot.
+  - When: Omen smokes on a Lotus site take
+  - Why: Heaven is the important spot to block; smoking elsewhere leaves it open.
+  - VOD check: Check where Omen throws his smokes on the A site take and whether Heaven is covered.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_KkClw25al0&t=258s)
+- **D1413** [Smokes] After the kill, dash back and smoke again so the entrance is bigger and you can walk out safely, and so you do not get dinked from an angle.
+  - When: Player gets a kill from a smoked spot and may need to leave it
+  - Why: A second smoke gives a larger opening and cover when you move out.
+  - VOD check: Check whether the player resmokes after a kill or just walks out into an open angle.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_KkClw25al0&t=857s)
+- **D1444** [Smokes] After being blinded, smoke and then go around your smoke and play slowly on the edge of it. With a rifle you can swing through the smoke and take a wide swing and readjust. With an Operator it is harder to quick scope, but swinging through your smoke can be fine when you can pre-aim, not at close range.
+  - When: Player smokes after being blinded, then swings through the smoke with an Operator
+  - Why: A second smoke closes the distance on the Operator angle and gives the enemy access to a smoke to push.
+  - VOD check: Check what weapon the player has when he goes into his own smoke and the distance of the fight.
+  - Exception: It is okay with the Operator sometimes when the range lets you pre-aim.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8A7RXJuZGEM&t=416s)
+- **D1471** [Smokes] Do not use both smokes at once; keep one so you can extend the smoke to backside to push an enemy. Use smokes to isolate angles on your entry, for example smoke off and swing Link, isolate one angle with the smoke and fight the guys on the right.
+  - When: Jett uses both smokes on one entry and cannot follow up
+  - Why: If you use the second smoke to dash into, you cannot extend your smoke after you enter.
+  - VOD check: Check how many smokes the Jett has left after his entry.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6QmdXcRYGbg&t=685s)
+- **D1516** [Smokes] Smoke first, then Dash or swing around the smoke to the side; do not hold forward through the smoke. Do not do a Dash that forces your timing and dies to a player.
+  - When: Jett smokes and then holds W through the smoke instead of swinging
+  - Why: Walking through the smoke makes you easy to hit; the smoke Dash was useless.
+  - VOD check: Check the route taken through or around the smoke.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kZPU6preE0Y&t=45s)
+- **D1581** [Smokes] Place smokes on top of things such as the top belt, top pipes or on top of the boxes, to cover the one-way and give a smoke that works with the Viper wall: the wall covers the close spots so smoke the higher spots. Dopai also mentions a one-way smoke on top nest that helps you pick enemies
+  - When: Omen smoking A or B site on Icebox on defense, especially with a Viper wall up
+  - Why: Smokes placed on top give you one-way fights and cover with the wall
+  - VOD check: Check where the Omen smokes land relative to belt, pipes, nest and boxes
+  - Exception: He says he is not sure about the exact placement for A and it may vary.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yv9wfYyxLuM&t=213s)
+- **D1622** [Smokes] Use the deeper smoke at round start if you can test it, so you can walk down into the box; it helps lets you walk down toward Heaven
+  - When: Round start on Split defense with the deeper smoke available
+  - Why: The deeper smoke gives more control and lets you play deeper
+  - VOD check: Check the smoke position at round start
+  - Look for on screen: Look at the round start for the smoke preview or placed smoke on the deeper position near B Tower and Heaven, and check the player walks down into the box after it lands.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YHYTJjWUKOo&t=424s)
+  - ⚠ Coaches disagree: Do not place heaven smoke deep versus smoke deeper.
+- **D1640** [Smokes] Spam the smoke first, then go in; most people crouch pick at it, but entering raw is a confidence play that loses rounds
+  - When: Contesting an enemy smoke on defense by jumping or entering the smoke
+  - Why: Spamming the smoke before entering gives you information or kills before committing
+  - VOD check: Check whether the player enters the smoke with no spam first
+  - Look for on screen: Check whether the defender fires into the smoke before approaching or entering it with utility/body exposed.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1IgegXmdFM8&t=320s)
+- **D1827** [Smokes] Immediately make a play: either smoke aggressively to one-way block the main, or smoke off the floor so you can cross into the site; try to get a kill before they get the bomb down.
+  - When: You are down 4v5 and see an enemy smoke at the site
+  - Why: Without good utility you must make the play before the plant, and the coach would run out anyway.
+  - VOD check: Check how quickly the team reacts to the smoke and the bomb plant.
+  - Look for on screen: Check when an enemy smoke lands at the B Link entrance while down a player whether the player immediately uses utility around the highlighted edge or smoke instead of holding passively.
+  - Exception: If you are Raze with the grenade you do not have to do this.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=190s)
+- **D1864** [Smokes] Use your smokes instead of holding them all game, for example to cover enemy utility or to fight on the site, because the team that played ten rounds without smokes lost easily.
+  - When: Round is going on where the team never uses its smokes
+  - Why: Unused smokes are wasted value; the coach calls using them the main thing to change.
+  - VOD check: Count how many smokes are left unused at the end of rounds.
+  - Exception: Low time or full commit rounds may not need a smoke.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LFBhg5bewds&t=132s)
+- **D1876** [Smokes] Use the smoke to make the enemy shift in a predictable direction, then spam where he will tuck.
+  - When: Enemy defender is standing in a smoke and you can predict his reaction
+  - Why: A player in a smoke close to a wall often tucks to one side, so you can spray through the smoke.
+  - VOD check: Look for the enemy's likely movement after a smoke.
+  - Exception: Needs the enemy to be hugging a wall.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=eO5S36LWQDY&t=505s)
+- **D2034** [Smokes] Smoke and dash wider, away from the box, so an enemy cannot sneak into your smoke and shoot you while you pull the gun out; this also gives a cleaner gunfight.
+  - When: Jett smoke and dash when an enemy rotator may already be backside
+  - Why: The rotator is likely there because the enemy had info that you were pushing.
+  - VOD check: Look for smokes close to a box with an enemy backside.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=489s)
+- **D2037** [Smokes] Throw one-ways more, to buy time and hold space, and you can give it up later.
+  - When: Jett has one-way smokes available and is not using them
+  - Why: The player did not throw a one-way smoke in the whole game.
+  - VOD check: Count how many one-way smokes are used.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=783s)
+- **W001** [Smokes] Set the near edge flush with the choke.
+  - When: Blocking a doorway without a planned play inside the smoke
+  - Why: An opponent has to leave cover along a predictable line instead of emerging from either shoulder of a bulge.
+  - VOD check: Count usable exit edges from the defender’s POV.
+  - Exception: Allow a deliberate pocket for a teleport or other coordinated play.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=4U23cxJLfNU&t=122s)
+- **W002** [Smokes] Extend the smoke just enough to conceal the landing from stairs and spawn.
+  - When: Omen wants to teleport beside a smoked entrance
+  - Why: The extra volume creates a protected route onto site.
+  - VOD check: Check TP availability and replay the landing sightlines.
+  - Exception: Without the TP, default to denying exits.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=4U23cxJLfNU&t=102s)
+- **W003** [Smokes] Align the edge with the box and test the far diagonal from the enemy side.
+  - When: A box abuts the lane being smoked
+  - Why: Solid cover can seal one exit while a deeper smoke leaks vision down the diagonal.
+  - VOD check: Trace both rays around the smoke and box.
+  - Exception: Do not grade depth from the minimap circle alone.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=fmCdhO_Av_0&t=1149s)
+- **W004** [Smokes] Run through the exposed crossing.
+  - When: Crossing a smoke the defense is likely to spam
+  - Why: Walking leaves the player in the spam lane longer.
+  - VOD check: Time spent crossing the line of fire.
+  - Exception: Keep silent if concealing the rotation is more valuable.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=4U23cxJLfNU&t=137s)
+  - ⚠ Coaches disagree: W004 says run through the smoke crossing quickly; C1453 says wait two or three seconds before crossing so enemies waste bullets
+- **W005** [Smokes] Reassess the smoke before casting it late.
+  - When: Teammates have already crossed and you have an unexpected timing
+  - Why: The cast can signal the play after its protective value has expired.
+  - VOD check: Compare cast time with the last teammate crossing.
+  - Exception: Smoke if it still isolates the next fight.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=4U23cxJLfNU&t=157s)
+- **W056** [Smokes] Use a smoke to isolate the contest before the site hit.
+  - When: Fighting for neutral space or a valuable orb
+  - Why: Securing early ground can earn an orb or create a safer route.
+  - VOD check: Check whether the smoke removed an active sightline during the contest.
+  - Exception: Retain the utility required for the eventual execute.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=6GGar-Vbwe4&t=936s)
+- **W090** [Smokes] Consider leaving Nest visible so teammates can challenge plant spam.
+  - When: Planning Viper’s B screen with teammates able to hold Nest
+  - Why: A covered Nest player may fire on the planter without being traded.
+  - VOD check: Test whether teammates can actually punish the spam angle.
+  - Exception: Cover it if the team cannot contest it safely.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W-LTLtWAKA0&t=489s)
+- **W097** [Smokes] Cut off only the space needed for the intended front-site plant.
+  - When: Planning a Viper wall for a B execute
+  - Why: Trying to claim all of B can leave Link exposed and too much space to fight for.
+  - VOD check: Trace the planter’s path and Link sightline.
+  - Exception: A coordinated deeper take can support another wall.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=j3IXo8ek-0E&t=737s)
+- **W120** [Smokes] Set the Garage smoke deeper inside the corridor to expose the flash’s approach.
+  - When: Hitting C from Long against a possible Skye flash out of Garage
+  - Why: A flash at the doorway can blind site immediately. A deeper smoke forces the bird to travel visibly and the defender to cover more ground.
+  - VOD check: Check the distance from the smoke edge to the doorway and the flash’s path.
+  - Exception: Check for a closer defender in the new pocket. Do not apply this automatically to every smoke.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JIpPbhUzBmI&t=1006s)
+- **W1244** [Smokes] Do not walk through your own wall or smoke; wait for the enemy to walk through it toward you so you have the advantage
+  - When: You are standing safe behind a Viper wall or a smoke, such as when holding a retake or on Haven with a smoke on short
+  - Why: Walking through puts you at a huge disadvantage, and waiting puts the enemy at one
+  - VOD check: Player pushes through a Viper wall and gets killed by an enemy waiting on the other side, repeating the same mistake as earlier
+  - Exception: If you are smoked off and your team is holding for a retake you may have to push out, but that is suboptimal.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=USCayFgcmlU&t=372s)
+- **W1246** [Smokes] Expect enemies in lower ranks to push through a smoke or wall, so wait outside it and take the free kills as they come out, like a portal
+  - When: You are on a team in low ranks and you throw a smoke, or the enemy team throws one
+  - Why: In lower ranks players see a smoke and decide to push it
+  - VOD check: Players walk out of the smoke one by one into a waiting gun
+  - Exception: Higher ranked players will not do this as often.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=USCayFgcmlU&t=587s)
+- **W129** [Smokes] For practice, require very recent confirmation before spending the second smoke.
+  - When: A defender habitually spends both smokes on weak reads
+  - Why: A speculative second cast can leave the real hit uncontested.
+  - VOD check: Log the latest objective location cue and remaining charges.
+  - Exception: The very short evidence window in this assignment was student-specific.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=lm-Eng5lBgE&t=1293s)
+- **W1668** [Smokes] Practice a one-way smoke lineup that lands on the ledge behind the default box, aiming it by a fixed reference and checking which arrow you are using; do not aim for the higher ledge
+  - When: Controller (Omen) on defense wants a one-way smoke through a wall onto the site's CT-side ledge behind the default box
+  - Why: A one-way smoke that works through the wall blocks the attackers while you can still fight out of it, and he called it broken because it consistently won rounds
+  - VOD check: Defender throws a smoke through the wall onto the CT ledge at the start of the round or retake and teammates fight from it successfully
+  - Exception: The higher ledge position is bad, so do not use it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=h818VLmDrhE)
+- **W1678** [Smokes] Position next to a fresh smoke, because enemies must step out of the smoke looking away from you to see you, so you are safe next to it
+  - When: You need to hold an angle near a smoke and worry about being seen from further away
+  - Why: Before the smoke they could see you without peeking; with the smoke up they must come out facing a different direction
+  - VOD check: Player holds a spot beside an allied smoke and enemies step out of the smoke facing the wrong way
+  - Exception: It works only while the smoke lasts; once it fades the old angle returns.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=V7fmI8SBaRY&t=536s)
+- **W169** [Smokes] Use a Cloudburst at your feet to break vision and change angles if the instant trade does not arrive.
+  - When: Jett has just killed someone at close range or has no immediate second target after a rifle kill
+  - Why: The smoke hides the move away from the known kill location.
+  - VOD check: Check the interval between the kill, possible trade and reposition.
+  - Exception: Keep the gun up for an immediate second opponent.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=m-wUNTXF6EU&t=1940s)
+- **W1759** [Smokes] Throw a smoke right after the kill as a habit, without thinking about the value; you learn which ones are good by repeating
+  - When: Jett gets a kill, especially if she gets two
+  - Why: Throwing smokes after kills creates a threat and hides you; he wants it to become an uncontrollable instinct
+  - VOD check: VOD shows kills without a smoke afterwards, followed by an immediate re-peek that gets punished
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c1a2BMAOx5U&t=636s)
+- **W179** [Smokes] Choose a remote smoke that lets an ally move from spawn toward Stairs or isolate Lane from Stairs.
+  - When: Omen is away from B when teammates are being rushed
+  - Why: A smoke supporting the defender’s route can get another gun into the hold before you arrive.
+  - VOD check: Trace the ally’s actual intended path and the blocked sightline.
+  - Exception: Avoid sealing the very angle that teammate is actively using.
+  - said by woohoojin (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=rOknfvfSA4A&t=1544s)
+- **W1825** [Smokes] Take one step off the center and the edges of the smoke, as these are the most likely spots to be sprayed
+  - When: You are standing behind a smoke and enemies could spam through it
+  - Why: A small step is a marginal improvement that avoids pre-fire damage
+  - VOD check: Check whether the player stands in the middle or edge of the smoke while waiting
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=3664s)
+  - ⚠ Coaches disagree: Hold the smoke edge versus avoid center and edges because they are sprayed.
+- **W1826** [Smokes] Use the Pokeball technique: smoke the enemy off (smoke where he stands) and walk up while spamming him
+  - When: An enemy peeking you has threats on both sides, you want to close the gap, and you are a controller with a smoke
+  - Why: The enemy feels claustrophobic because they are exposed to threats on both sides and cannot peek out without taking damage; this makes them easy to play against
+  - VOD check: Look for a controller that could smoke on top of an enemy to make him uncomfortable, but does not
+  - Exception: The Pokeball is not always good; it works in scenarios like this where you must close the gap and the enemy cannot peek back.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=3794s)
+- **W1880** [Smokes] Prefer the deeper smokes, not the close ones
+  - When: You are attacking Bind with a big gun advantage and no Sage on the enemy team, and you are deciding where to place smokes
+  - Why: Close smokes give the enemy counterplay, because they can use a pop flash to close the gap and find cheap kills
+  - VOD check: Check where the smokes land relative to the enemy positions and the economy situation
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=EXH0UJbgFlc&t=391s)
+- **W1893** [Smokes] Do not keep tossing a smoke that tells the enemy where you play, for example one that signals crossfire in hookah; vary the smoke placement
+  - When: You throw the same smoke in the same spot every round
+  - Why: It advertises your setup to the enemy team
+  - VOD check: Compare smokes across rounds for predictable repeated placements
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=EXH0UJbgFlc&t=1644s)
+- **W193** [Smokes] Assign each sightline once and reserve spare utility for another angle or a refresh.
+  - When: Multiple controllers are placing identical default smokes on the same hit
+  - Why: Simultaneous overlapping smokes spend charges without extending the denial window.
+  - VOD check: Compare locations and expiry times of the first casts.
+  - Exception: Intentional layered abilities may have separate effects.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuuH7CD8nPI&t=944s)
+- **W1995** [Smokes] Throw the smokes later, as your team enters the site, so the smokes are up while you get trades and plant; do not burn smokes early.
+  - When: A Brimstone controller on attack throws smokes at the start of the push while carrying the bomb or while the team is waiting
+  - Why: Early smokes fade before the plant and block no information for the first ten seconds, leaving no good decision afterwards.
+  - VOD check: Compare the time the smokes were thrown with the time the team enters the site and the plant time; check whether the smokes expire before the plant.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=D4LpkYENlL8&t=1002s)
+- **W2081** [Smokes] Before throwing, ask what position the smoke gives the enemy, such as a safe spot to pop a flash from behind it, and what it does to your own team (it can leave a teammate stuck in the open against the pop flash); place the smoke where your team stays connected
+  - When: You are about to throw a smoke and an enemy Skye or Phoenix could use it
+  - Why: Smokes are neutral abilities; the person who throws the smoke is responsible for knowing how the enemy can use it; known Skye flash zones are an easy way to exploit it
+  - VOD check: Look for a defender or attacker smoke followed by an enemy flash coming from behind that smoke and killing a teammate left alone in the open
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=10mUnrhmp7s&t=336s)
+- **W2137** [Smokes] Do not throw the smoke; the extra smoke adds variance to the round
+  - When: You lead 4v2 and have site control and are thinking of throwing an extra smoke in the middle of the site
+  - Why: The smoke slightly helps the two remaining players and can turn a clean round into a 1v1 where your teammate cannot get trades
+  - VOD check: Look for arbitrary smokes thrown mid-site when the team is ahead that then block a trade
+  - Exception: Smoke is still good to hold backside control when you need teammates to flood out.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=915s)
+- **W2142** [Smokes] Use the smoke to post up teammates on great angles or to take space with them (for example smoke top of C long and send one into cubby), and push flank more often
+  - When: You have the team on attack and a smoke available for map control
+  - Why: A smoke is a tool to take space with teammates, not only to hold it
+  - VOD check: Look for attack rounds where smokes are thrown and the team takes no space or uses them only for passive holds
+  - Exception: Test it once or twice; it may not always work.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=1234s)
+- **W2214** [Smokes] Throw the smoke before you are in the close cover position, not after they come over to you
+  - When: You are about to take close cover and the enemy is coming
+  - Why: The smoke should already be out when you are in cover to be useful
+  - VOD check: Look at when the smoke is thrown relative to the enemy arriving
+  - said by woohoojin (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=0gzcFBvH8o0&t=1104s)
+- **W234** [Smokes] Use the least utility that preserves the required space and compare it with the enemy investment.
+  - When: Deciding how much utility to spend to hold a defensive lane
+  - Why: Trading multiple limited charges for a single probe can leave no answer to the actual hit.
+  - VOD check: Track the space retained, charges spent and enemy commitment forced.
+  - Exception: Spend more when the alternative is an immediate site loss.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=thOzxF4XsPU&t=2046s)
+- **W2345** [Smokes] Time the smoke with the team so it is not thrown too early
+  - When: The attacking Omen throws the execute smoke too early so the defenders see it
+  - Why: In the round he reviewed, the smoke was thrown too early and the enemy could have just run to the site; the team only won by luck because the enemy ran into the shorties
+  - VOD check: Check whether the smoke lands long before the team is ready to enter
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=h65j2UglIJ0&t=513s)
+- **W2523** [Smokes] Pulse or bulb the smoke so that it is biased toward one corner, leaving yourself a small corner inside the smoke that nobody can spam, then walk out when they stop spamming.
+  - When: You use a smoke to hide from a Recon dart or enemy spam
+  - Why: It dodges the dart and lets you step out confidently once they are not shooting.
+  - VOD check: Check smoke bulb shape and whether the player stands in the safe corner.
+  - Exception: He was not fully sure of the exact lineup, only the idea of bias toward one corner.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9T3gaFZoN-Q&t=745s)
+- **W2651** [Smokes] Use smokes to change the shape of the battlefield so that engagements become 2v1 in your favour, for example smoke so that your teammate can peek and you can join the fight, or smoke your own teammate's angle so they come out of the smoke when you can join them
+  - When: A teammate must peek or you must peek into a position where nobody can easily support you
+  - Why: Smokes limit where the enemy can be and make the fight easier for the teammate who helps; pros try to set up 2v1 engagements
+  - VOD check: Look for peeks where no teammate can help and a smoke was available but not used
+  - Exception: If an enemy uses an Operator, do not smoke early.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=Mf8TZe-rPDA&t=1770s)
+- **W2682** [Smokes] Know smoke durations: Omen smoke lasts about 15 seconds and Brimstone smoke about 19 seconds
+  - When: Player needs to time smoke duration for a retake or push
+  - Why: The player guessed 20 for Omen, and the real numbers affect when the cover ends
+  - VOD check: Check whether pushes or plants are timed with the smoke's actual remaining time
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=kbdl0zcFl_w&t=1556s)
+- **W2683** [Smokes] Ask your smoke player to eliminate that angle with a smoke so you do not die to it
+  - When: Player keeps dying to the same angle held by an enemy (for example a stair angle) when entering
+  - Why: A well-timed smoke removes a recurring angle that kills you
+  - VOD check: Look for repeated deaths to one held angle where a teammate smoke could have covered it
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=kbdl0zcFl_w&t=1627s)
+- **W2803** [Smokes] Spray right after throwing the ultimate through the hole in the smoke, in case enemies walk through it or push as you cast it
+  - When: Casting an ultimate or smoke wall with enemies behind it
+  - Why: Enemies may be pushing while you cast, so the smoke window is not safe
+  - VOD check: Player casts an ultimate and then just sits behind it while enemies walk through and kill them
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=560s)
+- **W287** [Smokes] Learn a B Main orb from the Mid route that lands at the same useful choke depth as the anchor setup.
+  - When: Viper wants to contest Mid while still covering B Main
+  - Why: The convenient pre-round barrier placement can leave attackers too much freedom at the smoke edge.
+  - VOD check: Inspect the landing and whether it preserves the intended B hold while Viper moves Mid.
+  - Exception: Recheck current barrier placement and agent mechanics in a custom.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0VLyBGR5sNA&t=1360s)
+- **W295** [Smokes] Keep moving along the safe route while preparing the smoke and wait for real commitment before casting.
+  - When: Opening the smoke interface during a safe rotation toward a numerically strong site
+  - Why: Standing still in the interface delays support and an early cast can divert attackers from the stronger site.
+  - VOD check: Compare movement and the first reliable commitment cue with the cast.
+  - Exception: Close the interface before exposing yourself to a live angle.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=F4MJ1syJZY8&t=1415s)
+- **W3096** [Smokes] Plan fakes per round and throw fake smokes to look like you are hitting one site.
+  - When: You are on attack and want the defenders to commit to the wrong site
+  - Why: Fake smokes pull the defenders to the wrong place so the real hit lands on fewer players.
+  - VOD check: Rounds with no fake smokes or explicit fake plans.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3oh-2q7DZhE&t=108s)
+- **W3138** [Smokes] Do not smoke off the main right at round start and flash early; wait for them to push you on strong side.
+  - When: You are the smoker on defense and you smoke or flash before the enemy even pushes
+  - Why: You tell the enemy to back up and rotate, while you want them to push into your numbers.
+  - VOD check: Smoke and flash thrown before any enemy action, followed by enemies leaving the lane.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=McEAathO6kY&t=342s)
+- **W3156** [Smokes] Smoke and move with the team, for example smoking Canteen and Jen while pushing instead of staying in place.
+  - When: You smoke on attack and then stand still to smoke several spots
+  - Why: Standing back to smoke leaves you away from the bomb and the fights.
+  - VOD check: Smoker staying far from the plant while the team takes space.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=McEAathO6kY&t=1752s)
+- **W3324** [Smokes] Do not walk into the smoke, shoot a few bullets and walk back; stay quiet and still
+  - When: A teammate throws a smoke so an Operator can sneak out of it
+  - Why: Spraying out of a smoke tells the enemy exactly where you are and makes the smoke useless
+  - VOD check: Look for sound or movement in a teammate's smoke
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8FgzmwJhUAo&t=949s)
+- **W3343** [Smokes] Use a smoke when it makes them walk into kills, because the enemy cannot easily leave once committed
+  - When: Defense where the enemy is committed to the hit with their own utility such as a Killjoy ultimate
+  - Why: The smoke increased the odds of kills; Astra could trade one smoke for two of the enemy's
+  - VOD check: Look at defensive smokes against committed hits
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=H10xa0GmjPc&t=1901s)
+- **W3376** [Smokes] Walk through the smoke and peek him when he is not looking, and ask a teammate to make noise to bait
+  - When: An enemy is distracted by teammates and you stand near a smoke
+  - Why: The enemy is clueless meat shield and may look at the noise
+  - VOD check: Look at whether the player uses a smoke and a noise bait
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=zU8iVFo-Xzs&t=2333s)
+- **W342** [Smokes] Spread pressure, slow the round and use spare vision denial to sell a second threat.
+  - When: A double-controller attack has spare smokes and the destination is becoming obvious
+  - Why: If smokes only appear where the team commits, defenders can rotate on placement alone.
+  - VOD check: Compare smoke patterns on true hits and fakes and check defender movement.
+  - Exception: Keep enough cover for the actual crossing.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Ae6a3359y8k&t=1320s)
+- **W352** [Smokes] Expect another close push and cover the edge or change the setup before repeating it.
+  - When: The opponent previously walked into a particular smoke
+  - Why: A smoke that previously invited aggression is poor evidence that a lane is secure.
+  - VOD check: Compare the defender’s first response across repeated placements.
+  - Exception: They can adapt too. Keep alternative routes covered.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Om2tiT9n0Gc&t=660s)
+- **W387** [Smokes] Choose a likely shoulder for the crosshair and arrange coverage for the other exit.
+  - When: Holding an enemy exit from a round smoke
+  - Why: Walking straight out of the middle exposes the opponent to several threats. An edge lets them prepare for one side first.
+  - VOD check: Compare the held line with the safest path from the enemy’s perspective.
+  - Exception: A flash, dash or intentional wide surprise can produce a center exit.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDB_ksa3zFs&t=507s)
+- **W442** [Smokes] Choose a more central starting position when remote B coverage is part of the plan.
+  - When: Brimstone starts at A Screens and may need to support B quickly
+  - Why: The limited cast radius can make the required B smoke unreachable from Screens.
+  - VOD check: Open the tactical map at first B contact and check which smoke centers are available.
+  - Exception: A dedicated A setup can justify starting deeper. Verify current range.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZmXcGPaGc34&t=1848s)
+- **W630** [Smokes] Do not hold the one-way smoke; go fight the other angles, because there is roughly a 90 percent chance the enemy waits for the smoke to fade
+  - When: Holding a position behind a one-way smoke, expecting that the enemy might peek through it and you can surprise them
+  - Why: A one-way smoke hold is slow and accomplishes nothing; the enemy has to cover the full diameter of an Omen smoke to get out, and they will not peek through it; low-rank players overvalue the surprise while good players understand the risk needs to be taken elsewhere
+  - VOD check: Look at whether the player sits holding a one-way for long without fights
+  - Exception: He admits they could walk through and kill you, but the chance is low.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=24322s)
+- **W704** [Smokes] Place the wall slightly behind the top left corner of the pyramid, from behind the barrier nugget, and not in front of the corner.
+  - When: Viper placing the A wall on Breeze.
+  - Why: If the wall is in front of the corner the defender can play close cover and ADS spam; when it is behind the corner they must stand back and overexposed, and no one can stand up on the pyramid piece.
+  - VOD check: Look at the wall placement relative to the pyramid corner and whether enemies get a close cover spot.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1586s)
+- **W715** [Smokes] Identify one-way versus two-way smokes: a smoke is a one-way only if enemies must peek close to it because of a turn or choke; if they can peek from far back it is a two-way and the smoke is a detriment that only stops you from pushing.
+  - When: Choosing where to throw a smoke at a choke, link or post plant fight.
+  - Why: In a two-way both teams get the same fight, and the smoke just blocks your own push to take control.
+  - VOD check: Look at whether a smoke gives only the player's team an advantage or both teams the same fight.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=641s)
+- **W738** [Smokes] Throw the second smoke bowed outward so you can teleport onto the edge of it, outside the smoke but covered.
+  - When: Planning to teleport out with the team after a smoke.
+  - Why: You are covered by the smoke from the stairs player while still teleporting in for a free kill.
+  - VOD check: Look at smoke placement when the team teleports out and where Omen lands.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=1244s)
+- **W739** [Smokes] Do not smoke Heaven; smoke at a place that locks down the area where defenders can isolate fights, since both of the fights taken were where he would have smoked.
+  - When: The team is contesting A main and Garden at the same time and a smoke on Heaven is considered.
+  - Why: The Heaven smoke gives defenders cover to isolate duels against your teammates from two fronts that cannot help each other.
+  - VOD check: Look at whether the smoke gives cover for the defenders to isolate duels.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=1284s)
+- **W781** [Smokes] Pull out smokes right after the kill, throw them, tell the team to go before anyone swings; the smokes must be down before a teammate swings.
+  - When: You got a kill with your team and you are about to execute as a smoker on attack.
+  - Why: The smoke needs to be in place before the teammate swings or the swing is exposed.
+  - VOD check: Look at the time between the smoke landing and the teammates swinging.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=142s)
+- **W805** [Smokes] Peek the angles first and then smoke; place the smoke so enemies coming out are exposed to your teammates and cannot stay inside to pre-fire the other angle; do not bow it the wrong way.
+  - When: Throwing smokes on attack when taking the angles near site.
+  - Why: A smoke that lets enemies come out unexposed makes it easy for them, and you should not be too worried about dying as a smoker.
+  - VOD check: Look at smoke placement relative to teammate angles.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=4033s)
+- **W815** [Smokes] Do not throw smokes that increase the range or the number of positions from which enemy Fade or others can peek; keep your crosshair on the actual threat position.
+  - When: Throwing smokes on attack that extend the distance from which an enemy can peek.
+  - Why: Smokes that make the enemy able to peek from ten meters rather than five reduce the odds of winning the round; a short gap is easier to react to.
+  - VOD check: Look at smoke effects on the possible peek distance.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=5118s)
+- **W826** [Smokes] Smoke off their angle early so that when they peek you can join the fight from the side, like coming through screens when a wall is up.
+  - When: Your teammate is about to peek and take a duel that you cannot easily join.
+  - Why: If a teammate peeks alone, you cannot help; smoking off their angle makes the fight a team fight.
+  - VOD check: Look at whether a smoke is thrown to support a teammate peek.
+  - Exception: Do not smoke early when the teammate has an Operator.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=8015s)
+- **W845** [Smokes] Smoke yourself off on site, your panic button, plant in the smoke, get the heal, and swing out from covered positions when they come.
+  - When: You must hurry to plant on site and are in danger from several angles.
+  - Why: You are covered from the dangerous angles and comfortable, so you do not walk into fights in a hurry.
+  - VOD check: Look at whether the player uses a smoke to cover the plant.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=12170s)
+- **W934** [Smokes] Push into the smoke with confidence instead of waiting, and use the teleport or flash to get through it
+  - When: Low-ELO game where a single enemy smoke stalls the team from pushing
+  - Why: The enemy smoke has no special properties, it is often placed poorly, and your team is stalled by one smoke because of low confidence
+  - VOD check: Whole team standing and waiting in front of a single poorly placed smoke
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=eqzK87rsZNk&t=86s)
+- **W983** [Smokes] Pull the smoke towards you so it lands at the edge, as close to the edge as you can
+  - When: Throwing a site smoke on defense against a player who peeks around it
+  - Why: A smoke on the edge pulls out more and leaves less space for the enemy to be comfortable peeking, and he does not feel comfortable peeking through it
+  - VOD check: Smoke that leaves a large gap beside it for the enemy to play around
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=iluPU_NVrv8&t=3534s)
+
+## Sova
+
+- **D1945** [Sova] Use the line-up (one bounce, full charge) so the dart scans the far side safely; otherwise start from where your Omen is and drone, or jump peek; rarely dry peek the dart.
+  - When: Sova on Icebox attack throws a recon dart with no lineup
+  - Why: Chamber or Jett holding the angle punishes a dry-peeked dart.
+  - VOD check: Look for dry-peek darts that give no scan.
+  - Look for on screen: Look for Sova throwing from a fixed standing spot with a full-charge, one-bounce arrow and the scan revealing enemies; flag dry-peek arrows that give no scan
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=205s)
+- **D1946** [Sova] After the scan, drone right away so teammates can push with the wall and the enemy cannot fall back, with the goal of killing him.
+  - When: Sova dart scans an enemy (for example a Viper at Yellow) on Icebox
+  - Why: A scanned enemy without a Chamber teleport is stranded and killable if the team pushes.
+  - VOD check: Look for scans that give no follow-up push.
+  - Look for on screen: After the dart scans an enemy, look for a drone thrown right away and teammates pushing behind the wall; flag scans with no follow-up
+  - Exception: If the enemy has Chamber he may teleport away under pressure.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=245s)
+
+## Team composition
+
+- **W1937** [Team composition] Make C site as weak as you can while still holding it and make A as strong as possible, so a Viper on A is slightly better than an Omen all else equal.
+  - When: Choosing controllers for a Lotus defense, for example Omen versus Viper on A
+  - Why: Viper's wall and molly strengthen A, and the opponents were not respecting the defense on C because the team had already beaten the C attacks.
+  - VOD check: Check which controller the defense picks on Lotus and whether the strongest utility is stacked on the site being attacked most.
+  - Exception: Stated as his own opinion and guess from pro play with an analyst-designed Lotus comp, not a hard rule.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5to375fjxu8&t=704s)
+
+## Teamplay
+
+- **C0090** [Teamplay] Play with the team: do not take unnecessary 50/50 fights or overextend. Let a teammate make first contact (bait with the Brimstone) and play refrags together. Save your weapon for the next bonus round
+  - When: You hold Chamber with a damaged weapon investment and your Brimstone and Gecko teammates are nearby
+  - Why: Enemies with a Sheriff can kill you with one body shot at 47 HP; being first contact is a bad trade. Losing the weapon forces a bonus round with weak guns and your clutch chance drops to about 10 to 20 percent
+  - VOD check: Look for solo fights taken while teammates are not in position, and weapon loss from over-extending
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=437s)
+- **C0149** [Teamplay] Kill the separated enemy with teammates before the team can connect, and let a teammate with an ultimate (like Clove) run it down like a drone
+  - When: Rotating and you spot one enemy separated from the rest
+  - Why: Separated enemies are easy kills and an advantage in numbers
+  - VOD check: Look for the player killing the isolated enemy
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=330s)
+- **C0225** [Teamplay] Do not lose the spacing with teammates; adapt your speed to how fast or slow your teammates take space in earlier rounds (if Clove runs down with a knife from the start, start on the left, clear and dash)
+  - When: You jump spot an angle before teammates peek it
+  - Why: Spacing and timing
+  - VOD check: Check the distance between the Jett and teammates
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VZUogw_4XB8&t=1854s)
+- **C0237** [Teamplay] Do not make moves yet: wait for teammates to move or for enemies to overstep, then take fights; bait the enemy Clove with the teleport to get her exact location (works in a 2v1)
+  - When: You are 3v2 up with a teleport ready, enemies planted
+  - Why: The numbers advantage can be converted; the teleport is also an info tool
+  - VOD check: Check the patience and teleport use
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=673s)
+- **C0731** [Teamplay] Put as much focus on teammates' patterns as on enemies; when you think enemies may go mid next round, hold the window for her and be ready to scale out and take fights together
+  - When: Teammate such as Clove pushes mid alone repeatedly on Haven without being punished
+  - Why: Good team play means reading teammates and supporting them
+  - VOD check: Check whether the player follows up on a teammate's repeated pattern
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=593s)
+- **C1987** [Teamplay] Support the most aggressive teammate who you know will take a fight or space. Instead of an aggressive gamble, do a default switch smoke to kill a Cipher camera or trap and let your Sova push faster into the site
+  - When: You are a support agent (Omen or Sova) with an aggressive duelist taking site control alone
+  - Why: The duelist was overexposed and died alone because the support was focused on the unscouted flank, and then the Sova died to a flanker
+  - VOD check: Duelist takes space alone while Omen and Sova are watching elsewhere with no support
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=655s)
+- **C2074** [Teamplay] Use her smokes and aggressive executes to surprise enemies, fight together from the same smoke, and use your default smokes to support the rest of the team
+  - When: You play Omen with a Jett on your team
+  - Why: Combines the utility of Omen and Jett
+  - VOD check: Omen and Jett play separately
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=584s)
+- **C2217** [Teamplay] Start a one-way smoke on mid to short. If your teammate is alone, use the ultimate to reposition towards the Killjoy and help her. Your primary focus on Ascent is defending short and garden, which were fully open in the match
+  - When: You are an Omen on defense and enemies move from mid to short
+  - Why: Passive play gives enemies space and control
+  - VOD check: Omen ignores a lone teammate
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=976s)
+- **C2225** [Teamplay] Passive gameplay will kill you especially on Ascent. Gain map knowledge, keep better distance and support between you and teammates, find the teammate who is doing something good at that moment and play with them, support teammates with utility in a proper order
+  - When: End-of-review takeaways for this player (Omen on Ascent)
+  - Why: Passive play lets enemies take space
+  - VOD check: Player stands away from teammates and does not use utility to support
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=1424s)
+- **C2352** [Teamplay] Play with the team with trade potential (someone to trade you or bait); solo plays are fine when you think they benefit the team, for example Omen on Bind smoking an enemy Chamber's position after the spike is planted on A and flanking; do not be a passive potato because you learn by failing
+  - When: Playing solo versus with the team
+  - Why: Playing together gives trades and you learn by trying
+  - VOD check: Check for solo plays with no trade support
+  - Exception: Solo plays with controllers and Sentinels such as Cypher are poor.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=1000s)
+- **C3157** [Teamplay] Wait for the Omen and Sage and push together instead of pushing one by one
+  - When: Pushing a site after a numbers advantage
+  - Why: Everyone pushing alone loses an easy 3v2
+  - VOD check: Look at spacing in the push
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=1664s)
+- **C3214** [Teamplay] Push together with the Sova and split B tower to sandwich the Omen; use the updraft to check where the bomb is planted
+  - When: Retaking B with a Sova
+  - Why: Playing together makes the enemy sandwiched
+  - VOD check: Check coordination
+  - said by charlatan (agreement 1); coached rank: Immortal 3; [source](https://www.youtube.com/watch?v=hBRre1WR73s&t=3194s)
+
+## Teamwork
+
+- **W1798** [Teamwork] Match your teammates' intentions: do not hide in your own smoke or stand back, get out of the smoke and fight alongside them so they are not alone
+  - When: Teammate (for example an Omen) is fighting on site and you are rotating to help or support
+  - Why: Hiding from fights while you were supposedly coming to help leaves the teammate to die alone, and the round is lost because of the baiting
+  - VOD check: VOD check: a teammate is dying in a fight within a few meters while the player sits in smoke, with Recon or utility out, or does not peek for the trade
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=n-lwoJCzA-U&t=1s)
+
+## Trading
+
+- **B0121** [Trading] Do not be slow with the peek; take a step back and drone, and spam utility when the enemy one-ways or smokes top mid, so you are faster than their utility.
+  - When: Player is slow to swing during a stalemate and a teammate is getting wallbanged
+  - Why: A faster response gives your team a better decision and keeps spacing.
+  - VOD check: Look at the delay between teammate action and the player's swing.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=432s)
+- **C0721** [Trading] Isolate the Phoenix fight before Astra connects with him, using the wall to aggress and cover your back, and move fast
+  - When: Three versus two where Phoenix is in ramp and Astra in city
+  - Why: Splitting them breaks their teamplay
+  - VOD check: Check use of the wall to separate enemies
+  - Look for on screen: Check whether the player uses the smoke/wall to block off one opponent while pushing to isolate the other enemy on A site.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=1548s)
+- **C1412** [Trading] Follow the teammate who moves, such as the Astra, take fights with them, keep a proper gap to support and refrag, and use a Molotov to deny peeks while you move with her. If you hear an enemy nearby push forward rather than hold the angle.
+  - When: Your team has a player pushing into the site and no one gives callouts
+  - Why: Without callouts you should play on refrag potential with the player taking space.
+  - VOD check: Look for the player staying alone behind the pushing teammate.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1495s)
+- **D0013** [Trading] Bait harder and let your Clove go in first, then swing the healer. Taking the fight on the enemy who will rotate is the correct macro play.
+  - When: Fighting a Phoenix or a player that just healed, after you have killed one of the site players
+  - Why: The enemy just spent a heal and is rotating, so letting your teammate take the first fight and swinging after is better.
+  - VOD check: Look at who enters first and whether the player swings after their teammate.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 3 NA leaderboard); [source](https://www.youtube.com/watch?v=09Z1Na2w_GQ&t=969s)
+- **W1090** [Trading] Go help your teammate immediately, for example a Skye with a dog should assist an Astra under pressure.
+  - When: A teammate is being pushed by two enemies and you can hear it from nearby
+  - Why: Letting the teammate die alone throws away a trade and a round.
+  - VOD check: Player standing by while a teammate dies within easy reach.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=811s)
+- **W2398** [Trading] Play around your teammate: when they take a close fight, go for a high low (short and main); if your Omen goes short, high low with them; plan before the round and double up
+  - When: The enemy is rushing a site on defense and you pick your own position without planning with teammates
+  - Why: A defender who plans only for themselves is alone; the high low is how you deal with a rush
+  - VOD check: Check whether the defense positions in the VOD form pairs and what the pre-round call said
+  - Exception: He says if the teammate stays in main, then fight main with them.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X0IIk2HcyLI&t=1170s)
+- **W2615** [Trading] Do not peek to trade when you cannot actually trade; a dry peek through a Viper wall into possibly two enemies is not a trade; play with the team instead and rest your recon until it can be used
+  - When: A teammate has just died and the player tries to peek in for a trade
+  - Why: The player was not in position to trade, so the peek was only a dry peek
+  - VOD check: Look for peeks after a teammate death that happen from outside trade range into multiple angles
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JHN4yjv4hh4&t=1496s)
+- **W289** [Trading] Consider staying near Tree to swing with him or smoke the flood instead of automatically going Heaven.
+  - When: Brimstone has moved to hold Tree during an A defense
+  - Why: A nearby player can respond to a Tree rush before Brimstone gets isolated.
+  - VOD check: Compare response time from the two positions and who covers the remaining lanes.
+  - Exception: Heaven may still be needed if nobody else can address a live threat there.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=mQ_oHbHpPwU&t=840s)
+- **W3354** [Trading] Stop controlling the map alone, swing off a teammate's fight such as A Main off Omen or off Reyna
+  - When: Attacking with a top fragger who controls the map by himself
+  - Why: The teammates are weak and a top fragger has to bait with them; playing safe headshot angles wastes your strength
+  - VOD check: Look at who takes the first fight and whether the player follows the teammate
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=MLx_1dVc0vI&t=982s)
+
+## Ultimate usage
+
+- **C0056** [Ultimate usage] Use the Hush ultimate on the group on site to kill them before they connect with the others and before the spike is planted; use a teammate (Clove) to hold the elbow
+  - When: Enemies execute your site and are split into two groups (for example two on the site, two in the elbow on Corrode A)
+  - Why: Planting puts you under pressure because you then must defuse, find and kill enemies
+  - VOD check: Check whether the player ends the round before the plant
+  - Look for on screen: When enemies execute Corrode A and split between site and elbow, check whether the defender commits their ultimate to clear the site group before the spike is planted.
+  - Exception: Not specified.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YMryVozNwpA&t=260s)
+
+## Ultimates
+
+- **C2478** [Ultimates] Pick up the orb and spike, go to the bomb site, hold the spike with the ultimate, prepare one-way smokes for the post plant and retake; do not fight when there is no need
+  - When: You hold Omen ultimate orbs and the spike is dropped on Haven
+  - Why: Enemies cannot take both orbs and you control the post plant
+  - VOD check: Check dropped spike handling
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=1285s)
+- **C2490** [Ultimates] Use it as a recon tool at the highest positions on the sides to reveal enemies and give intel, or execute with tower smoke, flash and teleport under or onto the site, or teleport into a corner where bad audio makes enemies think you are elsewhere; in the last round commit and use it even in one spot and cancel it for mental pressure
+  - When: Using the Omen ultimate on Haven attack
+  - Why: Teleport audio from elevation misleads enemies
+  - VOD check: Check ultimate use is not wasted or too late
+  - Exception: Do not split away from teammates too much.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=2135s)
+- **C2521** [Ultimates] Use fake teleports, fake ultimate behind enemy lines and smokes to bait enemies; with the ultimate take a site or teleport on top of the spike and prepare the post plant with one-way smokes
+  - When: You have the Omen ultimate in solo queue and the team is faking or the spike carrier died
+  - Why: The ultimate is global so you can play a lone flank; one-way smokes stop a retake for a long time (15 to 30 seconds on A)
+  - VOD check: Check post plant smoke setup
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=s5VN_PJc6d4&t=540s)
+
+## Utility
+
+- **B0049** [Utility] Keep the one-way smoke ready in hand and throw it the moment the entry player dashes out, so the enemies are isolated into a 2v1 for your team.
+  - When: Controller holding a one-way smoke while a teammate dashes out to entry
+  - Why: A prepared one-way at the right moment turns a trade into an isolated fight and gives teammates an advantage.
+  - VOD check: Check whether the controller has the smoke ready in hand when the Jett or entry dashes and whether it is thrown instantly.
+  - Look for on screen: Check on the minimap whether the controller places and times the choke smoke as the entry player commits toward the site to isolate fights.
+  - said by bonkar (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=DtY30EGUBho&t=143s)
+  - ⚠ Coaches disagree: B0049 uses one-way smoke to isolate entry; W2261 and W2258 say use normal smoke not one-way
+- **B0051** [Utility] Smoke immediately and take the space behind the smoke at once to set up a crossfire with the duelist; use one timing smoking the outside and another dropping smoke backside.
+  - When: Support player (Fade) is ready to swing while a controller can place a smoke on the outside
+  - Why: The immediate take creates a crossfire and free kills when the enemy pushes out; not overthinking makes it work.
+  - VOD check: Check if smokes are followed by an instant take of the space, or if the player waits and loses the timing.
+  - said by bonkar (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=DtY30EGUBho&t=223s)
+- **B0192** [Utility] Do not throw a dart and run; hold the dart where a teammate has an angle to spam; imagine a dart behind a Harbor wall giving spam kills.
+  - When: Sova darts the mid area for a few seconds and then runs away
+  - Why: A brief mid dart gives only a half-second timing difference and does not change the round.
+  - VOD check: Check how long the dart is active and whether any damage or kill came from it.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=143s)
+- **B0230** [Utility] Build up scenarios: put one specific star down every round and smoke the same area, and then on the seventh time use a pull-back star so the smoke drops and you get kills out of it.
+  - When: Astra uses stars each round at the same place
+  - Why: Repeating the star makes the enemy used to it and the change becomes a surprise.
+  - VOD check: Look at the stars used across rounds and whether a pattern leads to a trick.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=175s)
+- **B0234** [Utility] Paint the picture: call that this enemy has lurked the same way three times and might be here again; keep a star there often so you always threaten the enemy and smoke it.
+  - When: Astra has a lurker who keeps coming from the same side and the enemy lurks three times
+  - Why: A repeated pattern is predictable and calling it helps the team.
+  - VOD check: Check whether the player calls patterns they see.
+  - Look for on screen: When an enemy repeatedly lurks through a lane like Fracture B Arcade, check whether Astra keeps a star placed on that choke to threaten a smoke/pull on repeated rounds.
+  - Exception: If people think you are over-communicating, as long as your calls have value and you do not spam, keep going.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=391s)
+- **B0295** [Utility] Tap the wall button so the wall starts up and down, not as a single fixed line.
+  - When: Playing Viper on Breeze and placing the wall in mid on defense.
+  - Why: It makes the enemy team fear an instant peek or a double-door push, which adds an extra question mark to the map.
+  - VOD check: Check where the Viper wall is placed in mid and whether the wall is pulsed or left as one fixed line.
+  - Look for on screen: Look for a Viper wall drawn as a long diagonal line across the middle toward B; check in footage whether the wall is tapped on and off in pulses or left standing as one fixed line
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=94s)
+- **B0301** [Utility] Place the utility deeper into the enemy lobby (run up a bit if needed) instead of near your own side.
+  - When: Viper placing orb/molly lines on defense.
+  - Why: A deeper placement forms a tighter choke for the enemy to run through and gives easier kills.
+  - VOD check: Check where the Viper utility lands relative to the enemy lobby.
+  - Look for on screen: Compare the minimap Viper orb circle and Toxic Screen wall line positions to verify the orb lands deeper toward the enemy lobby entrance instead of close to the defender side.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=421s)
+- **B0302** [Utility] Throw the molly so it makes enemies swing out of the pillar area.
+  - When: Retaking with Viper molly.
+  - Why: It pushes defenders out of cover into your fire; a high-arc lineup lands with good timing.
+  - VOD check: Check retake molly placement and whether defenders are flushed out.
+  - Look for on screen: Check whether the Viper sets up and arcs a retake Snake Bite over cover toward the pillar side to flush defenders out rather than holding it unused.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=498s)
+- **B0309** [Utility] Move the wall slightly left so the angle is removed completely.
+  - When: Viper wall placement on defense versus an enemy Viper.
+  - Why: The enemy loses that play and has to move into the open.
+  - VOD check: Check wall placement relative to the angle being removed.
+  - Look for on screen: Check the green wall line on the minimap during buy phase to confirm it shifts far enough left to seal off the angled opening instead of leaving a gap.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=772s)
+- **B0311** [Utility] Throw the molly to remove a peek angle while scaling, so enemies who peek are vulnerable and hiders may be tagged.
+  - When: Scaling B as Viper with molly.
+  - Why: It forces the enemy to the other side and lets you scale freely.
+  - VOD check: Check molly use while scaling a site.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=877s)
+- **B0398** [Utility] Throw the trap toward the back wall instead of the near corner, and consider TPing into the Clove smoke to a forward angle.
+  - When: Playing Veto on defense and throwing the trap while standing in a Clove smoke.
+  - Why: The back-wall placement gets more value because enemies cannot flood out as deep; the TP into the smoke is a good play.
+  - VOD check: Check where the trap lands and whether the TP is used.
+  - Look for on screen: Check whether the defender throws the trap past the near corner inside the Clove smoke and considers teleporting into the smoke for a forward angle.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=i4OskUOAS7w&t=46s)
+- **C0177** [Utility] Do not use Paranoia blindly: first hold a tight angle to apply damage and get info, wait until enemies are at least at certain spots, and then use Paranoia and run them down. Without contact you may waste it
+  - When: You are Omen using Paranoia during a fight with enemies in short
+  - Why: Using utility without contact wastes it
+  - VOD check: Check whether Paranoia lands on enemies
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=742s)
+- **C0181** [Utility] Teammates should get up there and drop on timing; do not drop Paranoia toward a one-way smoke because the smoke already blocks the vision, and the enemy will dodge to the right; use it so both enemies are blinded and then kill them
+  - When: Teammate Killjoy goes up and drops utility when teammates go from lower ground
+  - Why: Using the utility on the real path of enemies gives more than one kill
+  - VOD check: Check whether utility goes where enemies will actually move
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=908s)
+- **C0235** [Utility] Use that as bait: use the silent drop mechanic into the vents and wait for the enemy Clove to drop for a free kill
+  - When: You used your teleport earlier and the enemy may think you left
+  - Why: Using the teleport earlier suggests you left the area; unpredictable positioning tilts the enemy
+  - VOD check: Check whether the player uses the information they gave
+  - Look for on screen: After using a teleport away from A Tower, check whether the player stays near the Tower or vents drop spot to punish an enemy dropping in rather than leaving the area immediately.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=593s)
+- **C0246** [Utility] Place the smoke in front of you for chaos, use fake shrouded steps (cancel the teleport) so enemies think you teleported inside the tree, and keep mobile; go for the upper peek and catch the enemy off guard; make the enemy guess to isolate 1v1 fights
+  - When: You play Omen in a disadvantage and need to outplay
+  - Why: Keep your location secret and use mobility
+  - VOD check: Check whether the player uses fake teleports
+  - Look for on screen: When Omen plays a disadvantaged fight on C site, check whether the player uses shrouded-step fakes or repositions between the left cover pocket and the site edge shown by the arrow to force isolated 1v1s.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=1125s)
+- **C0536** [Utility] Watch the smoke timer, wait for the five seconds recharge, then use smokes and paranoia to take better fights
+  - When: Playing Omen with spike time left
+  - Why: Rushing with no smokes wastes the advantage
+  - VOD check: Check use of cooldowns
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=1174s)
+- **C1292** [Utility] Know that the drone cannot be tagged by recon darts or triggered by Sentinel utility, though it reveals Sentinel setups (Killjoy Nanoswarm, Cipher tripwires, Deadlock sensors, Vyse wall). It can be flashed, stunned, displaced, and cannot pass through Sage or Deadlock walls. Jet smokes are a strong counter and the drone is a strong counter for Viper ultimate because you can scout inside the pit.
+  - When: Stealth drone against other utility.
+  - Why: Knowing interactions lets you use or counter it.
+  - VOD check: Check use of drone vs Sentinel setups.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=204s)
+- **C1481** [Utility] Place the cloud as a one-way smoke for your teammates on B site, which is better for retakes, rather than the other position, which is mostly for playing around it yourself.
+  - When: Placing the Viper poison cloud on defense
+  - Why: It is a one-way smoke for everything.
+  - VOD check: Look where the cloud is placed.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1087s)
+- **C1496** [Utility] Give your teammates the wall on the site they push, and use poison cloud to play with the enemy's mind. The most important A smoke is the one for the screens.
+  - When: Playing Viper on Icebox attack
+  - Why: Other A smokes are less relevant.
+  - VOD check: Check wall and cloud placement.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=2263s)
+- **C1623** [Utility] Do not force shotguns on Lotus. Use deep smoke against Killjoy lockdown, peek out when she goes for it, kill the ultimate and trade yourself for it; also make cheesy B setups with a trip, cubby smoke and one-way smokes and doorway shotgun plays.
+  - When: Using shotguns on Lotus
+  - Why: Killing the lockdown with a trade is worth it when no other counter exists.
+  - VOD check: Check how the player counters enemy ultimates.
+  - Look for on screen: Look for B setups with a trip, cubby smoke and one-way smokes, and for the player smoking deep against Killjoy lockdown and trading into the ultimate.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=357s)
+- **C1637** [Utility] Use paranoia and flash the Jett to take an easy kill instead of forcing 50/50 gunfights without crosshair ready.
+  - When: Facing a Jett with an Omen holding paranoia and a Vandal
+  - Why: Utility gives free kills instead of risky fights.
+  - VOD check: Check forced 50/50 fights.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=1428s)
+- **C1672** [Utility] Pull out your ultimate immediately so enemies who rush the detained Omen perish instead of spamming nade and satchels.
+  - When: Teammate Omen is detained by enemy Gecko
+  - Why: Enemies will rush the easy kill.
+  - VOD check: Check utility choice when a teammate is detained.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=1045s)
+- **C1699** [Utility] Run away or hold a good off angle to kill her; hide behind cover and wait for her to peek you since she is under pressure and must push to stay alive.
+  - When: Enemy Clove uses the ultimate
+  - Why: Do not fight what you do not need to fight.
+  - VOD check: Check ultimate response.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=1980s)
+- **C1723** [Utility] Use a pop flash or one-way flash instead of randomly throwing flashes at her face.
+  - When: One versus one against Astra with Yoru flashes
+  - Why: Flash technique kills.
+  - VOD check: Check flash method.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0NHjEM_7Nw&t=1220s)
+- **C1746** [Utility] Do not smoke both spots; the smoke lets an enemy with a Stinger, Spectre, shorty or Judge play inside the smoke and kill you. Use paranoia and fight for the space; use smokes only when you are at a disadvantage (eco, half-buy, bonus) so you can close the gap, teleport and dash through.
+  - When: Omen smoking against eco or half-buy enemies
+  - Why: Smoke helps close-range weapons.
+  - VOD check: Check smoke vs enemy economy.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1367s)
+  - ⚠ Coaches disagree: save smokes for one-way setups or deficits versus use both smokes to engage
+- **C1779** [Utility] Use the fake out to push enemies and tp the ultimate to clear lamps; leave fake out for pushing not for kills with shorty
+  - When: Retaking with shorty, fake out and Omen ultimate
+  - Why: The fake out is better used to push than to kill and the tp for the tower or lamps clears angles
+  - VOD check: Check how the fake out is used in retakes
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=2020s)
+- **C1810** [Utility] Abandon smoke placement and use paranoia on the contested area instead; play an anti-flash system to help teammates
+  - When: Enemies use instant utility such as Breach stun or Omen paranoia and fight for an area
+  - Why: Instant enemy utility tells you where they are fighting and teammates can die
+  - VOD check: Check whether the Omen adapts utility to enemy utility
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1738s)
+- **C1812** [Utility] Place the one-way smoke so enemies cannot peek or push through, use flash, teleport next to the most aggressive teammate to support entry, use the ultimate early on the B route to clear instead of getting overexposed
+  - When: Omen smoke placement on a push when teammates are pushing in
+  - Why: Smokes and teleports let you support while staying safe
+  - VOD check: Check whether Omen supports team entry
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1937s)
+- **C1820** [Utility] Use the two default smokes, the second of which also creates a small one-way gap you can tell teammates about; use it in eco, half-buy and bonus rounds to get in smoke and peek enemies; keep a separate retake smoke and a close-range smoke at the choke point and place them deep
+  - When: Omen defensive smokes on Split
+  - Why: Smokes build gaps you can cheese and enable retakes
+  - VOD check: Check smoke placement
+  - Look for on screen: Look at where the first Omen smoke lands: one of the two default smokes with a small gap, and check that the retake smoke and close choke smoke are placed deep
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2536s)
+- **C1822** [Utility] Start the round by pre-aiming the one-way smoke; if you hear the Jett dash, flash and kill her; if she dashes instantly onto the ramp use the one-way smoke, dodge the stun and flash the Jett back; keep tower and ramp control
+  - When: Defending against a Jett who dashes into ramp
+  - Why: The rest of the enemy cannot help her if she is cut off
+  - VOD check: Check anti-Jett utility
+  - Look for on screen: Look for the Omen smoke pre-placed at the start of the round to cover a ramp area and the one-way gap; check he pre-aims the one-way and flashes if a Jett dash is heard
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2707s)
+- **C2091** [Utility] Use the one-ways such as the one shown, because the map has many useful one-ways
+  - When: You are on Bind against enemies stuck inside teleporters
+  - Why: One-ways on Bind deal with enemies using the teleporters
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=700s)
+- **C2111** [Utility] Precision of your utility is far more important than speed, because misplaced utility can cost the whole round
+  - When: You are using Omen utility
+  - Why: Misplaced smoke gives no benefit
+  - VOD check: Smokes are thrown quickly but in the wrong place
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=115s)
+- **C2205** [Utility] Throw them a bit higher so they work. Properly used flashes would have killed two or three players
+  - When: You use Omen flashes
+  - Why: The flash was thrown too low
+  - VOD check: Flash blinds nobody because of its height
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=479s)
+- **C2214** [Utility] Support teammates with smokes. If enemies push short, throw a one-way (it can land on the lamp) so teammates can hold angles the enemy cannot cross, and keep checking the mini-map for where smokes are needed
+  - When: You play Omen as a support
+  - Why: Smoke utility is Omen's main contribution
+  - VOD check: Omen shows no one-way smokes for the team
+  - Look for on screen: Check whether Omen checks the smoke map/minimap to drop timely support smokes (including one-ways for short) where teammates need them.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=800s)
+- **C2239** [Utility] Learn the jump spot mechanic and do not spray and pray at distance
+  - When: Rank tell, silver clip with a Brimstone: jump spotting is very bad and too much spray at a distance
+  - Why: Spraying at range signals low rank
+  - VOD check: Player sprays at long range and does not use jump spots
+  - said by charlatan (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=xLT4gFU6YY4&t=178s)
+- **C2263** [Utility] Throw a lower smoke that leaves a small gap, so the enemy sees a regular smoke but you can see enemies in the market and they never expect you there
+  - When: Omen smoking while the enemy walks the market area
+  - Why: A smoke with a deliberate small gap lets you see through while looking like a normal smoke
+  - VOD check: Look for whether the smoke has a gap that gives the Omen vision and whether he fights from there
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=PtkPZ8k2bSE&t=418s)
+- **C2275** [Utility] Flash the area first before moving, because Operator holders punish exposed Omen
+  - When: Omen faces a Jet with an Operator or Chamber with an Operator
+  - Why: Blinding the angle takes away the Operator's shot
+  - VOD check: Check whether flashes are used before the player exposes to Operator angles
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=409s)
+- **C2279** [Utility] Use the smoke as a one-way to cover yourself and pick the right moment to step out behind the enemies and surprise them; also use a different position to surprise enemies who do not expect you there
+  - When: Omen defending a position where enemies get into the site
+  - Why: One-way smokes and unexpected angles surprise enemies
+  - VOD check: Look for one-way smoke use and timing of the step out
+  - Look for on screen: Check on the minimap and in-game view whether the Omen places the smoke orb at an elevated ledge/height to form a one-way gap and waits behind it before stepping out.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=535s)
+- **C2295** [Utility] With Omen utility you also navigate teammates; give a one-way smoke up high instead of a regular smoke so they do not take a stupid peek, and replace the smoke at the further corner so it leaves no gap that enemies can push through
+  - When: Omen protecting a teammate pushing from a position, numbers advantage
+  - Why: Gaps let the enemies push from there, and a one-way smoke is always better than a regular smoke for a post-plant or defensive position
+  - VOD check: Check whether the smoke leaves a gap and protects teammates
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=912s)
+- **C2321** [Utility] Use smokes in one-way setups to delay or stop the enemy's defusal of the spike, and make faster, more decisive decisions
+  - When: Omen with a numbers advantage
+  - Why: The player was too indecisive; one-way smokes prevent defuse
+  - VOD check: Look for slow decisions and wasted time after getting numbers
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=161s)
+- **C2384** [Utility] Use smart pings as a general lineup and crosshair placement for your utility so you neither over nor under use the ability; shrouded step distance is about 15 meters, so pinging the destination avoids missing the teleport or overpeeking, and you can plan where to teleport next
+  - When: Using Omen paranoia, shrouded step or any utility with line-ups
+  - Why: Smart pings give crosshair reference and distance
+  - VOD check: Check if the Omen pings positions before executes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KfykW05Hv-g&t=154s)
+- **C2388** [Utility] Use the fast paranoia (moving forward when throwing) when executing the site quickly or when teammates go fast like double satchel; use slow paranoia (moving backward) when delaying the enemies or when teammates are late for the retake so it hits when they peek; standing still gives a medium speed
+  - When: Choosing the speed of Omen paranoia
+  - Why: The flash timing needs to match the teammates' peek
+  - VOD check: Check the paranoia timing relative to the teammate peek
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KfykW05Hv-g&t=510s)
+- **C2440** [Utility] Be creative and use teammate or enemy utility against them, for example teleport into a corner when you hear the enemy Reyna reloading by the neon wall; also destroy enemy Killjoy nanoswarms when you know she has them
+  - When: You are playing Omen and teammates or enemies have utility on the map
+  - Why: Enemies cannot predict creative plays; ignoring destructible nanoswarms is a tier one mistake below Platinum
+  - VOD check: Check for unshot nanoswarms and for predictable Omen teleports
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=700s)
+- **C2488** [Utility] Use your utility faster and in time to support her: smokes earlier, flash the enemies as Neon pushes and use the Neon wall by teleporting to the other side of it to surprise enemies; do not play Omen like a slow Astra, Viper or Brimstone
+  - When: Your teammate (Neon) is entering fast
+  - Why: Speed of utility usage matters and Neon does not wait
+  - VOD check: Check smoke and flash speed against an entering teammate
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=2010s)
+- **C2760** [Utility] Place smokes to cover the whole lower area and use Paranoia on the generator or other likely enemy positions while entering with your allies.
+  - When: Omen pushing into a site with allies
+  - Why: Clearing as many angles and covering as many positions as possible stops allies being picked as they enter.
+  - VOD check: Check whether the Omen uses Paranoia before the execute.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=722s)
+- **C3066** [Utility] Use a free lineup and setup app (named in the captions as bliss.gg) on a second monitor to learn one-way smokes, cages and trip wire spots per site
+  - When: Learning lineups and setups for an agent you do not know well
+  - Why: Memorizing every agent setup yourself is slow, and good one-way setups give an advantage
+  - VOD check: Check if the player uses obvious or pointless cage and smoke spots instead of one-way setups
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=545s)
+- **C3176** [Utility] Fight from inside the smoke because you see the enemies entering it about 0.5 to 1 second before they see you
+  - When: Fighting inside an Omen smoke
+  - Why: The advantage lets you shoot first
+  - VOD check: Check if the player stands inside the smoke when fighting
+  - said by charlatan (agreement 1); coached rank: Immortal 3; [source](https://www.youtube.com/watch?v=hBRre1WR73s&t=260s)
+- **C3442** [Utility] Place the beacon before you enter the area you want to clear, not while you are in the open in front of enemy angles, and check all corners first
+  - When: Brimstone using the stim (team beacon) before entering a site
+  - Why: Coach says the attack-speed buff also benefits enemies inside the radius and the sound of the ability tells them you are coming, so using it in the open gets you killed
+  - VOD check: Look for the beacon being thrown at the moment the player is exposed to several angles versus before committing to the entry
+  - Exception: Coach's claim about the buff reaching enemies is from the closed beta; Patch/meta dependent (2020 closed beta)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=165s)
+- **C3703** [Utility] Use Brimstone's molotov lineup from the corner of A link: hug the wall side, aim in the sky just above the buildings, line the right part of the gun's iron sight between the 5th and 6th visible brick, jump and throw to land it on the sniper's nest. This forces the sniper to fall back or commit.
+  - When: Attack on Bind A site and an enemy sniper sits in the A short window
+  - Why: Removes the sniper threat looking at the site entrance so the team can take A.
+  - VOD check: Look for attackers pushing A site with no utility on the window sniper position.
+  - Look for on screen: Look in footage for attackers lining up on the Bind short window sniper nest with a molotov or other utility from the link corner; the frame shows the window shape but not the brick-count lineup.
+  - Exception: Patch/meta dependent (closed beta video, Bind and Brimstone kit changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=100s)
+- **C3710** [Utility] Jump on the box, aim at the top corner between the 5th and 6th brick, and throw to make a one-way smoke over A site entrance; enemies from bathrooms will not see you as they enter.
+  - When: Attacking Bind A site before a push from short and bathrooms with a smoke agent
+  - Why: The one-way smoke hides the player while giving a view, so he can get kills.
+  - VOD check: Check whether a smoke at this location allows free kills on the A entrance.
+  - Look for on screen: Look for a smoke placed over the A site entrance from the crate position and attackers or enemies walking through it; the frame shows the box area but not the brick aim point.
+  - Exception: Patch/meta dependent (closed beta video; agent name garbled in captions and one-ways were later patched).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=446s)
+- **D0698** [Utility] Toggle the wall so a teammate can fall back, drop it again to save fuel, combo molly and shock dart; when your util is up use it to limit where the enemy can be and pre aim those spots
+  - When: Viper wall and molly combination on a retake
+  - Why: Coordinating util lets you pre aim accurately
+  - VOD check: Check how Viper uses wall and fuel
+  - Look for on screen: Look for the green wall being toggled down or up during the retake and a molly or shock dart landing behind it, with the Viper keeping fuel.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=157s)
+- **D1209** [Utility] Make utility usage the main focus: place flashes with correct timing and location so they convert into kills, use smokes with purpose, and use the teleport.
+  - When: Omen player with good aim but poor utility usage (basic smokes, mistimed flashes, unused teleport)
+  - Why: The player can shoot but his flashes got no value, none converted into a kill, and he was not using the teleport; the coach says simple play with the agent would climb.
+  - VOD check: Count how many flashes lead to a kill and whether the teleport is used in a round.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=wj2HLmNW080&t=0s)
+- **D1210** [Utility] Use the flash for a direct fight, flash then peek; do not throw it for fun without a follow-up peek.
+  - When: Omen flash used while a duel is happening
+  - Why: A flash and peek gives the kill that a flash thrown for fun does not.
+  - VOD check: Check whether each flash is followed by a peek.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=wj2HLmNW080&t=396s)
+- **D1214** [Utility] Use the teleport for repositioning after a kill; it should be used more, but in context.
+  - When: Omen gets a kill and then teleports back to main
+  - Why: The player was not using his teleport, which gives a lot of safety after a kill.
+  - VOD check: Look for teleport use after kills.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=wj2HLmNW080&t=303s)
+- **D1440** [Utility] Throw the stim deeper, closer to the entrance, so teammates keep the buff as long as possible during the hit.
+  - When: Brimstone throws a stim for teammates who are about to hit a site
+  - Why: The stim wears out, so it should last through the fight on site.
+  - VOD check: Check stim placement relative to where teammates fight.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rk_CeQ-3TJU&t=798s)
+- **D1584** [Utility] Use the last smoke to create confusion with a fake or bomb line; do not hold it
+  - When: Omen in a clutch with a remaining smoke
+  - Why: Saving the smoke unused is why the clutch was lost; extra smoke causes confusion
+  - VOD check: Check clutch moments where a smoke is still available at the end of the round
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yv9wfYyxLuM&t=422s)
+- **D1917** [Utility] Only save the wall when you intend to use it for a retake; otherwise throw it early in the round to help hold the site.
+  - When: Defender has Viper wall available on defense
+  - Why: Early wall helps the site hold; saved wall must earn its place on the retake.
+  - VOD check: Check the round for a saved wall that never gets used.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=277s)
+  - ⚠ Coaches disagree: B0297 says do not wall early; D1917 and W1860 say throw the wall early or pre-round
+- **W015** [Utility] Identify a fight it enables or a committed hit it stops.
+  - When: About to spend Omen’s blind
+  - Why: A single timed blind can waste several enemy abilities.
+  - VOD check: Name the beneficiary and the follow-up before the cast.
+  - Exception: Stalling a committed push is a valid payoff.
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=PyuI2zku0yQ&t=589s)
+- **W080** [Utility] Save Snake Bite for a confirmed rush or a known retake target such as a scanned player at Bricks.
+  - When: Viper has support and the enemy has yet to commit
+  - Why: Early speculative delay can waste a later forced displacement.
+  - VOD check: Check target evidence and teammate proximity at cast time.
+  - Exception: Use earlier to survive an isolated rush.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=0jvBvTBHU80&t=536s)
+- **W082** [Utility] Place Orbital Strike to cover the back of Tower and remove the rope-side refuge.
+  - When: Brimstone supporting an Arcade rush
+  - Why: An uncovered sliver allows a defender to stay in Tower and hold the entry.
+  - VOD check: Check the far border of the ult against Tower and the exit your team holds.
+  - Exception: Verify current radius and geometry before using the setup.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=OB8fa_gKdL0&t=410s)
+- **W1148** [Utility] Use the Killjoy ultimate first, then smoke so the ult still has about two seconds left when you take control and the enemy must push through the smokes.
+  - When: Coordinating a Killjoy ultimate and Brimstone smokes to take a site
+  - Why: If the smokes are down first they are almost expiring by the time the ult is about to end, which leaves you hitting without smokes.
+  - VOD check: Smokes thrown before the ultimate with little overlap, so smokes expire while the attack is still going on.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Y_7LG5uCK3Y&t=1485s)
+- **W1203** [Utility] Use the Gekko flash with the Sky flash so both land together and Brimstone can jiggle and throw the molly immediately; also throw the Brimstone molly default and add a Raze grenade lineup to Hell instead of wasting util
+  - When: You flood out with Sky and Gekko flashes together with Brimstone on defense
+  - Why: Combining the flashes with the molly start gives a faster and cleaner flood out, and dropping Hell with no util is suboptimal
+  - VOD check: Util is thrown in separate moments instead of together, and Hell is left without a grenade
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=771s)
+- **W1368** [Utility] Learn only a small number of lineups that give real value and do not collect many lineups, since lineups that can be countered by the enemy simply holding a different angle are worthless
+  - When: When learning lineups for an agent such as Sova or Viper
+  - Why: A lineup that the enemy avoids by one-waying a common angle gives no value; he says you do not need many at all
+  - VOD check: Check whether lineup utility is thrown in rounds where it cannot hit anything relevant
+  - Exception: On Sova on a map like Ascent a few lineups are definitely needed.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SvHETts59K0&t=1394s)
+  - ⚠ Coaches disagree: C0661 says learn 10 to 20 lineups per map; W1368 says learn only a few
+- **W1382** [Utility] Aim between the two lines coming from the umbrella above the middle section, crouch walk and throw, aiming slightly above the middle bit
+  - When: Throwing the Viper orb up onto the bridge on Breeze
+  - Why: The window is lenient and the crouch walk keeps the throw accurate, so you can reliably land the orb on the bridge
+  - VOD check: Check whether the player lands the bridge orb or throws it without a reference
+  - Exception: He says high or low does not matter much but high is better.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=1369s)
+- **W1441** [Utility] Place the smoke further up so that your teammate can swing together with you and hold the same line; do not throw it too deep behind the fight
+  - When: When you are a controller on attack and your Killjoy or another teammate needs to swing off your contact
+  - Why: A smoke too far back leaves your teammate swinging into enemies that are holding at a distance, and you lose the cross
+  - VOD check: Check whether smoke placement lets teammates play together or sits too deep
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=1230s)
+- **W1482** [Utility] Ping the backside to get the right height, aim at head height on the ping, step backward and throw the flash so it travels slowly
+  - When: When throwing an Omen flash at a defender who cannot get out of the line of the flash
+  - Why: If the player cannot dodge the flash, a slower flash blinds him for longer in total because crowd control time equals travel time plus blind time, and the enemy is nervous while it is flying at him
+  - VOD check: Check whether the flash is thrown slowly at an undodgeable angle and not too fast
+  - Exception: It only works if the enemy cannot dodge it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=329s)
+- **W1528** [Utility] Fake one site to pull out the rotating ultimate or teleport, then switch and use the other site.
+  - When: Attacking into a team that has a rotating ultimate such as Omen's teleport or ultimate
+  - Why: The fake baits the enemy's ultimate and utility and leaves the real hit undefended.
+  - VOD check: Attackers faking a site until the enemy rotates or burns an ultimate, then hitting the other site.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=sWZ06LKytac&t=5025s)
+- **W1553** [Utility] Assume the enemy will not run into a star; use it to take an off angle or scale deep off it, not as an info tool.
+  - When: Using Astra's star in a fight and expecting the enemy to peek into it
+  - Why: Smart opponents do not peek into utility, so the star is for positioning and not for info.
+  - VOD check: Astra star used and then the player peeks with no plan and gets no info or kill.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DnQF2q4NRIQ&t=666s)
+- **W1614** [Utility] Read the enemy's smokes as information: a one-way means they do not want you to push, so at high ranks consider that they may actually want you to take that space; a normal smoke may mean they are playing shotguns.
+  - When: Reading enemy smokes and one-way smokes at a high rank
+  - Why: Smokes tell you what the opponent wants and good players use them to bait you.
+  - VOD check: Attacker pushes into a one-way that was thrown to entice a push and gets killed.
+  - Exception: Below Immortal a one-way is usually a wall nobody pushes.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mbBKSagB254&t=2250s)
+- **W1635** [Utility] Do not pop the Fast Lane when it is not needed; the enemy has no pop flash or recon so they cannot push through the wall, and popping it gives them a chance to safely walk through.
+  - When: Playing Neon with a Viper wall up and a drone that has already cleared the area
+  - Why: The Fast Lane makes it easier for the enemy to sneak through the wall while you run through it.
+  - VOD check: Neon pops a wall that is not necessary and the enemy uses the gap.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=176s)
+- **W1713** [Utility] Place the orb or utility where it adds a new effect, such as orbing off the area so anyone hiding in it dies to the Viper Molly and anyone who leaves must jump out vulnerable
+  - When: You use abilities such as a Viper orb that overlap with a wall already blocking the same spot
+  - Why: A well placed orb turns a 90 to 10 fight into a 100 to 0 fight because enemies fighting from the orb are in the air and vulnerable
+  - VOD check: Overlapping utility such as an orb right behind a wall that already cuts the same area
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=C0cNoA-tpnI&t=1137s)
+- **W1778** [Utility] A forward placed orb is valid, especially when you play on site to hold; it still blocks the effective plant range
+  - When: Playing Viper on Icebox and placing the orb
+  - Why: He earlier thought the orb should be pulled back and admitted he was wrong after talking to coaches and analysts
+  - VOD check: Viper's orb is placed forward and still covers the plant spot
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=34s)
+- **W1781** [Utility] Use her ability to control both sides: put the wall up when teammates call it, aim to have the orb on B at minimum, and prefer playing A main choke where she can deal with it
+  - When: Choosing where to play Viper and where to put her wall and orb
+  - Why: Viper's strength is to control both sides; the A main choke is more reasonable for her than the huge B area
+  - VOD check: Viper takes both sides and the orb is thrown on B while she plays A
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=269s)
+- **W1783** [Utility] Normally the wall belongs on A because the retake is the real problem; only if you struggle with B and the enemy is not taking A move the wall to B long, but do not start there
+  - When: Playing Viper solo and deciding where the retake wall goes
+  - Why: A retake is usually the real problem on this map
+  - VOD check: Viper puts the wall on B long at the start of the round without a reason
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=369s)
+- **W1817** [Utility] TP to the edge or just outside of your smoke and then walk into the smoke so you can fight from inside, in case the enemy is holding inside the smoke
+  - When: Omen is entering your own smoke on an eco or in a hit
+  - Why: If you TP directly into the smoke an enemy holding inside it can kill you; this also keeps you hidden from the wide angle
+  - VOD check: Check whether the TP lands inside an unscouted smoke
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=1790s)
+- **W1818** [Utility] Throw a one-way smoke that makes the operator feel uncomfortable, and use the TP to move across to an angle the operator does not expect, then peek from that side to get a free kill
+  - When: You expect the enemy to have an operator and be playing it (opting), as an Omen with a one-way smoke
+  - Why: The operator player is pushed to play far from cover or in a spot that is bad, so the enemy cannot be where you think and the TP landing is safe
+  - VOD check: Check if an operator player holds a position without being taken out by smoke plus TP combinations
+  - Exception: Works better against immortal-level lobbies than against radiant-level lobbies.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=2127s)
+- **W1951** [Utility] Throw the one-way smoke at the enemy player so they cannot peek, then flash them so they have to swing back into your fight; use that smoke combination against eco, and try other smokes on equal buys.
+  - When: On defense against an enemy on an eco round, as Omen
+  - Why: An eco opponent might try to get wide, so the one-way plus flash forces them to swing into the place where you are ready to fight.
+  - VOD check: Look for Omen one-way and flash combinations on defense after the opponent economy has been read from the scoreboard.
+  - Exception: He says he would not use that smoke style on eco and calls it experimental on equal buys.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1MdhkRGiA_w&t=376s)
+- **W1998** [Utility] Place it so there are no gaps and the back edge clips the last player in line (usually Killjoy), so anyone coming out is stuck and cannot hide in smoke or run away.
+  - When: Brimstone placing the orbital strike (ultimate) on a group coming out of a smoke or a choke
+  - Why: If the strike lands too far forward, the space inside it is worthless and players can hide in the smoke or escape.
+  - VOD check: Look at the position of the ultimate relative to the choke and exits: is there a gap behind it where the enemies can run away?
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=D4LpkYENlL8&t=1482s)
+- **W2105** [Utility] Ask an initiator (Resonate, Fade eye, Omen flash and so on) to throw a utility first; without it, hold the angle and take one shot instead of peeking; Marshall holds angles well but peeks poorly
+  - When: You want to peek out of an angle with a Marshall or an OP and you have no support from teammates
+  - Why: Initiator utility is the missing piece that makes your play work; with a flash or recon that supports your peek you top frag, and without it you must play differently
+  - VOD check: Look for a Marshall or OP player who peeks alone without a flash or recon and dies; check whether the player asked for utility
+  - Exception: If no utility is available, hold the angle and take your one shot.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=QLlu5nN-WDQ&t=1082s)
+- **W2138** [Utility] Use a one way smoke at short instead of a regular smoke
+  - When: Your teammates are doubled on main and you do not want the enemy to push short
+  - Why: The one way makes the enemy uncomfortable coming out and keeps them off short, so main players get the action they want; a normal smoke gives them extra confidence to come out
+  - VOD check: Look for regular smoke thrown at an entrance where a one way would have kept them back
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=956s)
+- **W2258** [Utility] Do not overuse one way smokes; entice the enemy to walk into you, for example throw a bad smoke and play in it so they get excited to peek
+  - When: You throw one way smokes on a defense where the enemy plays default and the lurker will not push the one way
+  - Why: A one way makes the enemy wait back, which is the opposite of what you want when you have a shorty and prefer them to walk into you; letting them leave gives you a retake
+  - VOD check: Look at how many one ways are thrown versus bait smokes and what the enemy does after each
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=233s)
+  - ⚠ Coaches disagree: B0049 uses one-way smoke to isolate entry; W2261 and W2258 say use normal smoke not one-way
+- **W2261** [Utility] Throw a normal smoke and let them come out so that you isolate a duelist like a Jet in a 2v1; do not slow them with a one way
+  - When: You have a strong A hold setup on defense and want the enemy to commit
+  - Why: When the setup is strong and well formed, slowing the enemy gains nothing; you want to win the round, and the isolated enemy is picked off
+  - VOD check: Check whether the player's utility choice fits the setup or only slows the enemy
+  - Exception: When your setup is weak, slowing can be useful.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=9IVKUcluhso&t=482s)
+  - ⚠ Coaches disagree: B0049 uses one-way smoke to isolate entry; W2261 and W2258 say use normal smoke not one-way
+- **W2328** [Utility] Account for the travel time: a smoke thrown from a farther spot pops later than one thrown from a nearer spot, so time them separately
+  - When: Syncing an Omen smoke with a flash on an attack hit, with the smoke thrown from different distances
+  - Why: The smoke has to travel more distance from farther away, so it lands later and the timing against a flash or a peek changes
+  - VOD check: Check whether a smoke lands before or after the flash and the peek it is meant to cover
+  - Exception: He says this level of detail is only noticed in post-VOD analysis by pro teams and is fine for solo queue.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=VB1FvgNfj3A&t=826s)
+- **W2420** [Utility] Throw it in the air, deeper, and wait until the arrow disappears or turns green, then swing to see their legs; pre-aim for it
+  - When: A player uses a one-way smoke throw (the arrow indicator that turns green or disappears) with no clear plan
+  - Why: It is free value because you see the legs of the enemy before they can aim at you
+  - VOD check: Look at whether the one way is thrown into the air and whether the swing is timed to the arrow
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=1613s)
+- **W305** [Utility] Coordinate an Omen teleport toward Generator as the zone clears and blind the remaining refuge for the team.
+  - When: An attacking Killjoy Lockdown leaves a playable pocket on A
+  - Why: Lockdown narrows the possible defender positions and the blind can cover the area it misses.
+  - VOD check: Verify the actual ult boundary, teleport safety and blind path before attempting it.
+  - Exception: Abort if Lockdown is broken or the landing is still held.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VRlWjYmDQ_Y&t=5s)
+- **W3168** [Utility] Line up and aim at the bottom part, and throw when you intersect the slide; the throw timing depends on the orb, and early throws hit the roof while late throws bounce off the railing.
+  - When: You throw a Viper hall orb lineup with a jump throw on Breeze
+  - Why: Jump throws are finicky because the timing of the throw changes where the orb lands.
+  - VOD check: Viper orb landing short, on the roof or bouncing off the railing.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ussRBM9lNh8&t=252s)
+- **W3284** [Utility] Wait for the teammate knife or flash before you enter, and do not use your own boombot or clear space already cleared by the knife
+  - When: Entering a space as Raze when a KAY/O knife or an Omen flash is about to give info
+  - Why: The player cleared back platform that the knife already covered, panicked and got shot in the back
+  - VOD check: Look for entries that happen before the teammate utility lands
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=1663s)
+- **W3285** [Utility] Ask KAY/O to knife one threat and Omen to flash another so you only have to deal with one, instead of clearing everything with your own eyes
+  - When: Entering a site with four threats that must be cleared
+  - Why: Four threats cannot be cleared by looking at them, so use teammate utility to reduce them first
+  - VOD check: Count threats when the Raze enters and whether team utility covers them
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=1788s)
+- **W3418** [Utility] Use one smoke right away if you buy the third
+  - When: Brimstone on Bind buys three smokes
+  - Why: Two smokes are enough to smoke a side off so the third smoke only matters if used early
+  - VOD check: Check the smoke purchases and uses
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=-qCQplbcgoE&t=306s)
+- **W358** [Utility] Time the delaying utility to enemy commitment such as execute smokes and entry abilities.
+  - When: A Viper player has limited stall utility and hears attackers nearby
+  - Why: Their short-lived utility loses value while the hit is stalled. Early denial can simply be waited out.
+  - VOD check: Compare the delay duration with the other side’s active utility.
+  - Exception: Use earlier if the goal is to protect an exposed teammate or deny information.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r8rT3CCC8D8&t=233s)
+- **W366** [Utility] Stop the wave while it still blocks the eye’s line of sight.
+  - When: Harbor is about to fight through Cascade against a Reyna Leer
+  - Why: Letting it travel beyond the eye can expose the player to the blind during the duel.
+  - VOD check: Inspect the wall position at first exposure and whether Leer becomes visible.
+  - Exception: Check current ability interactions and the location of the eye.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=_4XRAe7sLmU&t=1790s)
+- **W410** [Utility] Prepare a post-plant off-angle and an aggressive low-buy route that require a forward teleport.
+  - When: Omen uses almost every Shrouded Step to retreat
+  - Why: The ability can create an unexpected fight instead of only repairing a poor position.
+  - VOD check: Check what enemy sightline or expectation the teleport bypasses and who can trade it.
+  - Exception: Avoid predictable, audible destinations covered by multiple enemies.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=cRgQfHMxVUQ&t=997s)
+- **W695** [Utility] Use the Viper ultimate to deny a choke point instead of popping it on the bomb site.
+  - When: Playing Viper on Breeze and deciding where to use the ultimate.
+  - Why: Ulting a site lets the enemies flood out and spam you, which loses the round more often than not; ulting a choke point is very effective.
+  - VOD check: Look at where Viper ult lands: on the site versus on a choke point, and what happens to the round.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck)
+- **W702** [Utility] Cut the box in half with your wall rather than wall behind it, so it covers the box properly.
+  - When: Viper throwing the wall from mid toward A from by the door.
+  - Why: The cut line decides where enemies can stand and stops free positions behind the box.
+  - VOD check: Look at where the wall lands relative to the box.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1418s)
+- **W706** [Utility] Aim the grenade lower so it damages Jet where she dashes out, and not where it bounces into the smoke, so Jet is isolated and fighting alone.
+  - When: Attacking with Raze when the enemy Jet is about to dash out of a smoke after an Omen blind, with other enemies close behind her in the smoke.
+  - Why: The teammates behind Jet will not walk out into the grenade, so Jet has to fight for her life alone.
+  - VOD check: Look at where the Raze grenade lands relative to the dashed out Jet and how much damage it deals.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=10s)
+- **W728** [Utility] Coordinate the flash with the Sova recon; pre-fire the area as they run out, keep the crosshair on the spot, shoot when the recon reveals them and tuck back behind your cover, and do not peek before the flash and recon land.
+  - When: Flashing as Omen together with a Sova recon at a choke where enemies run out of the flash.
+  - Why: The reveal makes the fight easy, but peeking early with the crosshair in no man's land gives the enemy a fair 50/50 for no reason.
+  - VOD check: Look for flashes where the player is already peeking with the crosshair off the enemy instead of ready to shoot.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=247s)
+- **W731** [Utility] Do not throw a smoke for no value; instead join your teammate, such as a Cypher, and tell them you cover their approach, for example the stairs.
+  - When: Playing Omen where a smoke would add no value because the enemy cage or smoke is already there.
+  - Why: A smoke that adds nothing wastes a resource, and covering the teammate gives real value.
+  - VOD check: Look for smokes thrown for no purpose when a teammate needs help.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=792s)
+- **W896** [Utility] After throwing the one-way, expect the enemy to cross and clear the side where they would cross, like Loud's player does by looking the right side after the smoke, and do not peek late
+  - When: Against a team that is likely to cross as you throw or peek a one-way smoke
+  - Why: People often get caught crossing after a one-way, even at your rank, and a quick check of the crossing side kills them
+  - VOD check: Player who peeks late after a one-way smoke and dies to the enemy crossing
+  - Exception: He suggests a flash plus walking along the close wall as another option.
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=SgL0LwzxYH4&t=316s)
+
+## Viper
+
+- **D1912** [Viper] Prefer the wall placement the coach shows, which keeps enemies in the checkpoint, lets you play the cubby with Sova or Fade and dodge the eyeball; saving the wall for a B retake is also a good option.
+  - When: Viper on Breeze deciding where to throw the wall on defense
+  - Why: The wall that keeps the enemy inside the checkpoint area gives you more control, and the retake wall closes distance later.
+  - VOD check: Look at where the Viper wall is thrown and whether it helps the defenders.
+  - Exception: The enemy might walk out of the checkpoint, which is a very small chance.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=0s)
+
+## attack execution
+
+- **C0469** [attack execution] Prefer an A split with one or two through A main, three or four through mid, a controller smoke for bottom mid and clearing angles up front, rather than a B split
+  - When: Splitting a site on Summit
+  - Why: A split is twice as beneficial and 10 times easier since B has many off angles, crossfires and drop
+  - VOD check: Check split choice
+  - Look for on screen: On the minimap look for one or two players taking A main while three or four move through mid toward A, with a controller smoke on bottom mid
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=819s)
+  - ⚠ Coaches disagree: Summit attack site priority: B first and repeated B pushes versus A as default site and A split.
+- **C0470** [attack execution] Smoke bottom mid and the other choke, fight up front through those two choke points, use flashes and recon, close the doors
+  - When: Executing with a solo controller on Summit
+  - Why: Enemies cannot hold both sites with more than two players on one side
+  - VOD check: Check smoke use
+  - Look for on screen: Look for two smoke spots: bottom mid and the other choke, with attackers fighting forward through those two chokes before the doors close
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=899s)
+- **C0480** [attack execution] Expect Breach stun and Omen paranoia, start slower or counter it, and jump spot the main angle
+  - When: Going into B main on Summit
+  - Why: They lock you down
+  - VOD check: Check B main entry
+  - Look for on screen: Look for the player entering the corridor under the B Main label with the B mural ahead; check for Breach stun or Omen paranoia and whether the player jump spots or walks in on the entry.
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1500s)
+
+## defense setup
+
+- **C0330** [defense setup] Spend most of your resources taking mid space back, and prefer dropping a smoke or one-way onto the enemies at top mid, then fight them there and sneak a teammate into the other position for a lurk or flank
+  - When: Enemies fight for mid control on Summit defense
+  - Why: Option one (smoking top mid and fighting through short) leaves the enemy upper position to peek you from, while option two lets you use sound to make fast rotations or flanks
+  - VOD check: Check how mid is contested
+  - Exception: Early rounds can focus on B main and A main control with one-ways.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=886s)
+
+## post-plant
+
+- **C0325** [post-plant] Plant where the spike is visible from many angles and you can engage enemies in many ways, for example a spot you can cover from B main with a one-way smoke, and avoid the safe corner spot unless you have no other option
+  - When: Choosing a plant position on B site on Summit
+  - Why: It gives you more ways to hit defusers, while the safe spot is predictable
+  - VOD check: Check plant position choices
+  - Look for on screen: Look at where the spike lands on B site relative to B Main: a plant that B Main can cover with a one-way or smoke, versus a hidden corner plant; the double door at B Main is a landmark for orienting
+  - Exception: Plant in the safe spot if it is too risky elsewhere or you do not know the post-plant.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=624s)
+- **C0477** [post-plant] Plan to fight more aggressively because there is no passive spot, and use lineups from A main with Brimstone, Viper, Sova or any grenade or Molotov except Raze
+  - When: Post-plant on A site on Summit
+  - Why: The skybox is open from spawn to the site
+  - VOD check: Check post-plant lineups
+  - Look for on screen: Look for post-plant utility thrown from A main toward the site (grenade or molly lineups) while players fight forward and do not sit passive after planting
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1249s)
+
+## smokes
+
+- **C0321** [smokes] Place the smoke according to what you want to fight for; to take bottom mid smoke the short area and leave bottom mid open
+  - When: Taking mid control on Summit
+  - Why: The smoke position decides which space you fight for
+  - VOD check: Check smoke placement versus the intended mid goal
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=362s)
+  - ⚠ Coaches disagree: C0320 and C0321 leave bottom mid open on attack, C0466 and C0485 destroy the switch or break doors with lineups; depends on split call
+- **C0322** [smokes] Use the far default smoke and a second smoke to cut off rotations, and do not drop close smokes
+  - When: Five-man push through A against enemies on eco or half-buy
+  - Why: Close smokes give enemies space to flood the site and kill you with shotguns or pistols
+  - VOD check: Look for close smoke setups against low-economy defenders
+  - Look for on screen: Look for the five-man push through A Link toward the A gate, with the first smoke landing far (at the far default) and a second smoke cutting rotations, not close smokes near the gate; check whether the defenders have low economy.
+  - Exception: Close smokes are fine when you have no recon agent, a bad team composition, or you are on a low economy yourself and want only mid and close-range fights.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=400s)
+- **C0475** [smokes] Smoke A short for the cross, use a flash or stun or recon on the left, and against eco or half-buy use only the short and a deep smoke for the city
+  - When: A site execute on Summit
+  - Why: You just fight for space and cut rotations
+  - VOD check: Check smoke setup
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1125s)
+
+## utility
+
+- **C0460** [utility] Boost on top of a Sage wall and teleport through gaps behind the enemies, or on A retake teleport to one of three positions after doors close
+  - When: Playing Omen on Summit with a Sage wall or after enemies close doors
+  - Why: Enemies do not know where you teleported, good for 1v1s and chaotic rounds
+  - VOD check: Check Omen teleports in such rounds
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=311s)

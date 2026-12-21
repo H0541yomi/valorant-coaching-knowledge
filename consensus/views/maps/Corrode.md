@@ -1,0 +1,348 @@
+# Map: Corrode
+
+56 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **C0925** [Agent usage] Pick Cipher or Chamber as sentinel, Gekko (then Breach or Fade) as initiator, Omen as controller, and Jett or Yoru as duelist; avoid Vyse and Sova below Immortal 1 and avoid double controller (Viper) below Immortal 3
+  - When: Solo queue pick on Corrode, rank below Immortal 1
+  - Why: Cipher tripwires and camera suit the paper-thin walls and setups; Chamber's teleport covers a choke; Gekko is versatile and self-sustaining; Omen has the highest win rate; Yoru teleports solve the slow rotations; Vyse and Sova are hard to carry with and double controller costs win rate in lower lobbies
+  - VOD check: Check the agent picks against the map and the player's rank and whether the pick fits the team
+  - Exception: Patch/meta dependent (Corrode guide). Almost any agent can work on this map; Sova is strong at Immortal 1 and above, Vyse is strong at Immortal 1 and above, and Clove or Astra are alternatives at high rank.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=30s)
+
+## Attack execution
+
+- **C0079** [Attack execution] Do a four-man push onto B site while one player (Cipher) lurks
+  - When: First round on attack on Corrode when the enemy has no hardcore sentinels
+  - Why: This is probably the best strategy against a team without hard sentinels
+  - VOD check: Check the round-one strategy
+  - Look for on screen: Check the minimap for four attackers together at B Main while one player is far away on the lurk path; flag pushes where the group is split or the lurker joins.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YMryVozNwpA&t=1020s)
+- **C0782** [Attack execution] Fight for extra space by taking city and elbow control, and have sentinel utility such as a Vyse wall for info at the back; once you hold elbow the enemies must come through one small choke that one smoke or utility can hold, and you can fight from a refrag setup or from tower
+  - When: Executing onto B site on Corrode attack and you reach the site
+  - Why: Teams that control city and elbow plus have sentinel utility on the back win about 80 percent more post-plants, because B site is a very up site for the retake and the post-plant becomes much easier
+  - VOD check: Check whether attackers stop at the site entry or also take elbow and city, and whether post-plants are held from those positions
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=0s)
+- **C0783** [Attack execution] Play together as five: B site is the default, A site is priority two and mid priority three; test enemies on B and A with five-man executes and fakes before touching mid; if executes fail, fight for mid and do splits like on Split
+  - When: First four to six rounds on Corrode attack
+  - Why: Five-man executes show how the enemy retake and setups respond, and if they have no answer you can keep abusing the default execute
+  - VOD check: Check whether the team spreads out early instead of testing with five-man pushes
+  - Exception: If executes are not working, switch to taking mid control and splits.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=77s)
+- **C0784** [Attack execution] Do two or three five-man pushes on A, then use a fake once the enemy rotates faster, and take B where usually only one defender, often a Cipher, holds
+  - When: Planning a fake after several early rounds of five-man pushes on Corrode
+  - Why: Repeated pressure on one site makes enemies rotate faster and weakens the other site
+  - VOD check: Check whether the team varies its site choice after repeated five-man pushes
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=158s)
+- **C0785** [Attack execution] Place the first smoke on the first cover, then place the second smoke as a one-way covering the back site and B tower; place it high as a true one-way in the first round, or low if you want to teleport both up and down; then use Shrouded Step to fake and scout, check the minimap, and fight together with your teammates
+  - When: First round five-man execute on Corrode B with Omen smokes
+  - Why: A one-way plus a fake teleport scouts enemies and pressures them while you take a fight with your allies, instead of blindly walking in
+  - VOD check: Check the Omen smoke setup in round one and whether the first Shrouded Step is used as a fake or scouting tool
+  - Look for on screen: Look for the Omen placing the first smoke on the first cover, a high one-way smoke over back site and B tower, then Shrouded Step used to fake or scout while the minimap is checked.
+  - Exception: Low one-way placement depends on being willing to teleport into the site.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=236s)
+- **C0789** [Attack execution] Go A: smoke elbow and short, paranoia the enemies behind the box, fight for the short space, plant on the left side, and tell one teammate to hold the push through the smoke while four of you work the A short area; do not do a mid push, A split, B split or go B
+  - When: Enemies are on an eco, half-buy or bonus round on Corrode defense
+  - Why: Eco or half-buy enemies have shotguns, Stingers and Spectres and take close-range fights from many spots; you must not allow them to rotate from short to site and kill you with close-range weapons
+  - VOD check: Check whether the attackers walk through the elbow into close-range fights against shotgun or Stinger players
+  - Look for on screen: Look at an eco-round attack on Corrode: A is chosen, smokes on elbow and short, and four players work A short rather than walking elbow into close-range fights.
+  - Exception: The elbow-first execute is meant for rounds where both teams are full-buy; you can still take elbow control for teammates.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=565s)
+- **C0927** [Attack execution] Check every angle and corner yourself with precise crosshair placement, even when you have initiator utility in front of you
+  - When: Clearing angles on Corrode attack
+  - Why: The map has many angles and corners to clear and no angle should be left unchecked
+  - VOD check: Look for crosshair on every corner as the player pushes and for the player trusting utility without checking angles
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=355s)
+- **C0929** [Attack execution] If the enemy has no hardcore sentinel (Cipher, Killjoy or Vyse), execute B as five three rounds in a row and then fake B and hit A or fake A and hit B; if they have one of those sentinels, do five-man executes onto one site three times in a row
+  - When: Deciding attack pattern across rounds on Corrode
+  - Why: The enemy composition decides how easy a repeated execute is
+  - VOD check: Check whether the team adapts the site choice and fakes to the enemy sentinel
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=440s)
+- **C0931** [Attack execution] Be ready for enemy aggression (Kayo, Breach and other flash or stun agents) when you push B main, hide and wait a few seconds if needed, and delay the execute a bit because the wall is paper and can be spammed through
+  - When: Executing B main on Corrode
+  - Why: The map walls can be shot through with lineups and spam, and enemies can push out with flashes and stuns
+  - VOD check: Check for players walking into B main without waiting for enemy aggression or spam through the wall
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=515s)
+- **C0932** [Attack execution] Use rechargeable or low-value utility such as Omen paranoia or a recon or flash to take the first space; jump spot the area and still expect a Chamber teleport and clear angles one at a time
+  - When: Clearing the initial space for B site
+  - Why: Using cheap utility keeps the valuable utility for the execute, and an empty jump spot does not prove the angle is empty
+  - VOD check: Check what utility is used for the first clear and whether angles are cleared one at a time
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=555s)
+- **C0934** [Attack execution] Quickly path to a central spot near the middle of the site where you can trade with allies; do not get stuck in the corner and do not path along the exposed route that leaves your back open
+  - When: Pathing into B site on Corrode in default rounds
+  - Why: Pathing along the exposed route exposes you from the back site and from enemy flashes and stuns; central position allows trading and refragging with allies
+  - VOD check: Check where players stand after entering B site and whether they get stuck or exposed
+  - Exception: Not always possible with Omen, Viper or Raze. If the enemy has many recon abilities and stuns, delay the push.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=675s)
+- **C0938** [Attack execution] Expect enemy utility and aggression (Breach stun or flash, Kayo, Chamber), clear one angle at a time, check behind boxes and short, then execute with teammates; if pushed back, use pop flash, paranoia and recon to retake
+  - When: Taking A main (the aiming area) on Corrode attack
+  - Why: Attackers peek defenders first in this area and there are no one-way smokes at the start of the round, so regaining control is easier than on Ascent A main
+  - VOD check: Check whether players clear angles one at a time and whether they push into A main while ignoring enemy utility
+  - Look for on screen: At round start check the HUD label 'A Lobby' then watch the push into A main: one angle cleared at a time, with the player waiting for enemy utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1070s)
+- **C0939** [Attack execution] Smoke the front, focus on taking elbow control rather than pushing through A short, and let one teammate lurk and surprise late; keep in mind high-pen spam through the wall from recon agents
+  - When: Attacking A site in the first round or in eco, half-buy, force and bonus rounds
+  - Why: Pushing through A short with a smoke is risky because enemies can peek out; taking elbow makes pressure on the site easier
+  - VOD check: Check whether the team prioritizes elbow control rather than short in these rounds
+  - Look for on screen: Look for the dark purple smoke at the elbow lane in the opening seconds and check that the team takes elbow control before moving to short.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1180s)
+- **C0940** [Attack execution] If you are not 100 percent certain all enemies are in the visible area, smoke the spawn and the box, then clear one angle at a time, clear the box and plant
+  - When: Entering A site after elbow and city are taken on Corrode
+  - Why: An unseen enemy behind the box can punish a push without the smoke
+  - VOD check: Check whether players enter without smoking when unsure where the enemies are
+  - Look for on screen: Look for players stepping into the A site entry past this smoke without any recon or another smoke while unsure where enemies are.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1260s)
+- **C0941** [Attack execution] Use a default execute: smoke short, use recon or flash for the left side and for elbow, and play with teammates; do not try to clear box and elbow alone
+  - When: Taking A site sectors in full buy rounds without recon
+  - Why: Without recon you are sandwiched between the box and the elbow and cannot clear one first without being hit from the other
+  - VOD check: Check whether a lone player tries to clear box or elbow without utility or teammates
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1290s)
+- **C0945** [Attack execution] Scale from the right side unless you have a teleport or ability in the corner, swing out with the smoke and clear short with teammates; always check behind the wall in mid, even if it costs a second
+  - When: Scaling up mid on Corrode
+  - Why: You are faster than enemies from that side and an enemy may be hiding behind the wall to backstab you
+  - VOD check: Look for players who do not check behind the mid wall before moving through
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1500s)
+- **C0946** [Attack execution] Send three or four players through mid and one or two through the main for the split (a 4-1 or 2-3 depending on enemy composition) and play with teammates in mid
+  - When: Splitting a site through mid and the mains on Corrode
+  - Why: Splitting through mid is dangerous because of many angles and corners, and smokes are weak since enemies can peek through them and flash you
+  - VOD check: Check how many players are in mid during a split and whether a lone mid player is isolated
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1540s)
+- **D0106** [Attack execution] Use a mid eye lineup to scan the mid area and steal the mid fight, and know which spots it misses, since it does not scan a player hugging bottom mid or going wide left.
+  - When: Attacking Corrode with a Fade or Sova style info lineup into mid
+  - Why: A mid scan gives your team a fight in mid, but it has blind spots.
+  - VOD check: Check whether the mid scan lands and which defenders it misses.
+  - Look for on screen: Check that the lineup is aimed from the spawn toward the small hut-like block on the wall ledge and that the scan lands over mid; note which players at bottom mid are missed.
+  - said by dopai (agreement 1); coached rank: Radiant (NA ladder rank 18); [source](https://www.youtube.com/watch?v=yVV89rVas3E&t=170s)
+- **D0107** [Attack execution] Go mid every round with a smoke on the stairs and the top mid, scan with the eye, and take the kills from there, then go top mid to B or A link to A depending on where the kills happen.
+  - When: Attacking Corrode against a defense that contests mid
+  - Why: Mid control wins the fight and lets you hit either site.
+  - VOD check: Check whether the attackers take mid early with utility and then choose the site by the result.
+  - Look for on screen: Check that the attackers are in mid early under purple scan or smoke effects and then choose the site based on where kills happen.
+  - said by dopai (agreement 1); coached rank: Radiant (NA ladder rank 18); [source](https://www.youtube.com/watch?v=yVV89rVas3E&t=346s)
+- **D0151** [Attack execution] Hold back late in mid when you expect the defenders to rotate to spawn, trusting the teammates to take space, so you can catch the rotators; call teammates back if you are inserting.
+  - When: Attacking Corrode after an A split with top mid kill and rotators
+  - Why: If nobody rotates through A link or top mid the defenders are almost certainly in spawn, and your back is exposed only a little.
+  - VOD check: Check whether the late player catches a rotator or leaves the team without info.
+  - Exception: Puts a lot of faith in the teammates.
+  - said by dopai (agreement 1); coached rank: Radiant (ladder rank 7); [source](https://www.youtube.com/watch?v=XNQpuOoDRwc&t=475s)
+
+## Defense
+
+- **C0792** [Defense] Default B site first and A site second; do not defend either site alone one versus five or commit to 50/50 fights in the first round or in every full-buy round; instead use off angles, utility and tight angles for a pick, and value mid control above all, with A short and general mid control over B and A
+  - When: Defending on Corrode
+  - Why: Corrode is a fast rotation map; mid control makes rotations possible, and without it you rotate through spawn
+  - VOD check: Check whether lone defenders hold a site to the death instead of trading info and rotating
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=950s)
+- **C0793** [Defense] Start by jump spotting enemies for info and rotate immediately toward B if they are not there; use a safe smoke to support teammates on B
+  - When: Playing a Shorty on Corrode defense at the start of the round
+  - Why: Getting info first tells you whether to commit or rotate
+  - VOD check: Check whether the player gains info before rotating and has the crosshair aimed at the most probable angle on the rotation
+  - Look for on screen: Look at the first seconds of a Corrode defense round: the player jump-spots or peeks the main lane for info, then rotates toward B at once if the lane is empty.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=1033s)
+- **C0816** [Defense] Put the Teleport on an off angle or elevated spot, most often on top of the roof, rather than a common angle; in the first round use the roof as a secondary position, take a short fight, drop behind the roof, and isolate fights left and right
+  - When: Defending B site on Corrode as Chamber and placing the Teleport
+  - Why: The Teleport is a tool to reach off angles and elevated positions so you can take one fight and then fall back; sitting at a one-and-done angle wastes it
+  - VOD check: Check whether the Chamber Teleport is placed on an off angle or roof versus a common angle, and whether the player uses it for a second safe angle
+  - Look for on screen: At round start on defense check where the Teleport lands: on the roof or an off angle on B site rather than on the open common line; later in the round see whether the Chamber uses that roof spot for a short fight and then drops back behind it.
+  - Exception: Teleport placements that are very risky should be avoided.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=0s)
+- **C0819** [Defense] Prioritize refrag potential with teammates and mid control over bomb site control; start most rounds in mid and commit to A or B only when 99 percent sure of the enemy pattern; play semi-aggressively and fight for mid for early information
+  - When: Defending on Corrode in a full buy round
+  - Why: Corrode is a fast rotation map and passive play behind the line gives no info or map control; bomb sites are not the highest priority
+  - VOD check: Check whether defenders passively sit on sites or fight for mid
+  - Exception: Commit to a site only when sure of the enemy pattern.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=224s)
+- **C0820** [Defense] Buy a Classic, light shield and Headhunters (or light shield, two Headhunters and a Trademark); put the Teleport on the roof and hold an aggressive tight angle wide; if recon hits you, eat it and try to kill one enemy; then take the off angle, drop toward top mid, take another headshot and slowly return to your team for the retake
+  - When: First round Chamber defense on Corrode as the solo sentinel
+  - Why: The Teleport lets you scale to an off angle and hold a tight angle wide for a pick
+  - VOD check: Check the buy and the first round position of the Chamber
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=302s)
+- **C0821** [Defense] Play top mid and contest mid aggressively: buy an Outlaw with the best shield available and a Trademark, place the Teleport at start, put the Trademark for the beam, Teleport top mid, reset the Teleport, then use a one-way smoke from the controller; check the left side deep as enemies have better timing to push into the corner
+  - When: Second round on Corrode defense after winning pistol round with Chamber
+  - Why: Contesting mid early gives map control and early info; use the one-way smoke when enemies are on an eco or low buy and a standard smoke when they are full buying
+  - VOD check: Check the buy and whether the Chamber contests mid with the Teleport and smoke call
+  - Look for on screen: Check the round-start buy (Outlaw, best shield, Trademark) and then watch for the Teleport placed at start, the Trademark set for the beam, and the Chamber moving to top mid rather than staying at B site.
+  - Exception: The one-way smoke is for low-buy rounds; full-buy rounds use a standard smoke.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=381s)
+- **C0823** [Defense] Tell a teammate to defend B site and place your Teleport in a corner so you can still aggress mid with allies and rotate quickly to support B
+  - When: Anti-eco round with an extra teammate on B site
+  - Why: The Teleport gives a fast rotation while the teammate holds B
+  - VOD check: Check whether the team has a plan for B when the Chamber goes mid
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=538s)
+- **C0824** [Defense] If you cannot read the enemies, take mid control with a Teleport and a standard smoke from the controller and rotate fast toward B; the first four rounds are learning rounds and a pattern is not a fact yet
+  - When: Unclear pattern in rounds three and four on Corrode defense
+  - Why: You will rarely make a mistake taking mid control and you can pick up a kill for your team
+  - VOD check: Check whether the player takes mid when unsure of the enemy plan
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=577s)
+- **C0827** [Defense] Do not place the Teleport on the line of sight at A short if you cannot trust teammates to hold that line; instead put it on a position that lets you aggress mid with teammates, fall back to a safe angle, and Teleport back toward the site; if you go deep to mid, place the Teleport deeper in that corner and commit
+  - When: Chamber on Corrode A short defense
+  - Why: If you Teleport in front of an unsupported line you get stuck and die
+  - VOD check: Check the Teleport placement versus teammate support
+  - Look for on screen: Check where the Teleport is placed from A Yard: not on the A short sightline unless teammates hold it, otherwise deeper in the corner toward mid, with the Chamber later falling back to a safe angle and teleporting toward the site.
+  - Exception: Deep placement is only when you plan to fight on mid a lot.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=817s)
+- **D0072** [Defense] Take the mid fight from top mid or from the A link side using a one way flash and a molly, and play off reads about what the enemy does with their smokes.
+  - When: Defending Corrode and wanting to contest mid without losing control
+  - Why: Contesting mid from these spots lets you punish pushes with utility if the enemy does not smoke you off.
+  - VOD check: Check whether the defender sits passively or uses flash and molly to contest mid when the enemy mid smokes are not thrown.
+  - Exception: If the enemy smokes the mid, do not push through it; wait for the smoke to fade before clearing.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=265s)
+- **D0079** [Defense] Throw a molly for anti flood, for example to deny the area the enemy floods into, and communicate with the Viper so the orb or ult comes down at the right time.
+  - When: Defending against a flood on Corrode with a Phoenix or any molly agent
+  - Why: The enemy floods in when your site utility is away, and a molly denies the flood space.
+  - VOD check: Check whether the defender has a molly or utility ready when the enemy flood happens.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=857s)
+- **D0108** [Defense] Put counter utility on mid from the A link side, such as a blind or an ult, because defenders struggle to hold mid when the attackers have an info scan and several players going through it. Several defenders must be in mid to trade out.
+  - When: Defending mid on Corrode
+  - Why: Without counter utility mid is won by the attackers.
+  - VOD check: Check whether the defense has utility to deny the mid push or just holds it with one player.
+  - Look for on screen: Look for purple smoke or scan haze on mid stairs and count defenders: if only one is near mid it is not the several-defender setup the rule asks for.
+  - said by dopai (agreement 1); coached rank: Radiant (NA ladder rank 18); [source](https://www.youtube.com/watch?v=yVV89rVas3E&t=399s)
+- **D0110** [Defense] Dump your utility to stall the attackers in mid so the top mid smoke fades, then fight or run through it. Having three players top mid and one A link helps the defense hold mid.
+  - When: Defending mid on Corrode against a smoked top mid
+  - Why: The utility dump delays the attackers until the smoke goes away, and the numbers on top mid win the fight.
+  - VOD check: Check whether the defenders stall mid with utility until the smoke fades.
+  - Look for on screen: Look for the top mid smoke on screen and defenders dumping utility into mid until the smoke fades, with three players top mid and one on A link
+  - said by dopai (agreement 1); coached rank: Radiant (NA ladder rank 18); [source](https://www.youtube.com/watch?v=yVV89rVas3E&t=783s)
+
+## Defense setup
+
+- **C0074** [Defense setup] Hold the pixel angle from the elbow; if enemies hyperfocus the short you get a free kill
+  - When: You play A site from the elbow as Hush alone
+  - Why: Enemies focusing elsewhere makes this a free pick
+  - VOD check: Check angle used
+  - Look for on screen: Look for the Hush holding a fixed pixel angle from the A elbow with the crosshair parked on the far short corner, ready to take a free kill if enemies focus the short.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YMryVozNwpA&t=835s)
+- **C0947** [Defense setup] Make fast contact moves and support teammates with refrag and trading rather than playing passively; start rounds with info plays (jump spotting from bottom mid, short, or jiggle peeking from site) instead of giving up B main, mid and A main for free
+  - When: Defending on Corrode in solo queue
+  - Why: Rotations take too long to wait for contact, and you cannot let enemies reach your position and explode onto the site with no info for your teammates
+  - VOD check: Check whether the team gives up main and mid control without info and rotates late
+  - Look for on screen: Look at where defenders stand at round start compared with the two circled zones, and whether main and mid are given up with no info and the team rotates late.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1580s)
+- **C0949** [Defense setup] Defend B site in round one and rotate fast toward A if needed
+  - When: First round on defense on Corrode
+  - Why: About 60 percent of first rounds in the coach's analysis of 100 ranked matches had enemies executing B, and retakes after a B take in round one only win about 30 percent
+  - VOD check: Check whether the player or team commits to B in round one
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1740s)
+- **C0950** [Defense setup] Start in the B main area at minimum jiggle peeking the main angle (or with an Operator hold the enemies), then reposition to secondary, third and fourth spots; with teammates fight aggressively with flashes and stuns for B main; chamber can teleport in and take corners, double bait setups work; avoid the front corner without movement or teleport agents
+  - When: Defending B site on Corrode
+  - Why: Without movement agents you can get stuck alone in the corner
+  - VOD check: Check the positions of the defenders at start and whether they reposition after the first fight
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1760s)
+- **C0951** [Defense setup] Use the smoke and wrap around it to pop out with Stinger, Bucky, Judge or Shorty, trade for a few kills, delay the enemies, and push a bit
+  - When: Eco and low-economy rounds on defense on Corrode
+  - Why: Short-range weapons with smoke let you trade for kills and delay when economy is low
+  - VOD check: Check whether eco rounds use the smoke plus short-range wrap
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1825s)
+- **C0952** [Defense setup] With movement agents (Chamber teleport, Omen, Jett) take an off angle on the edge of the top of the little house, as far to the edge as possible; with non-movement agents play a safer spot around the box with pop flash, stun or smoke; use tight off angles as third positions because lurking enemies are never aware of them
+  - When: Choosing secondary positions on B defense on Corrode
+  - Why: Enemies who clear B main place crosshair on the usual spot but may not be ready for the edge, and off angles give 1 fight then you can reset
+  - VOD check: Check the secondary and third positions in the VOD and whether they are off angles or predictable
+  - Exception: Non-movement agents should use the safer secondary spots.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1840s)
+- **C0953** [Defense setup] Take mid control every round rather than the full A main unless you take it with utility; defend the elbow as priority and use jiggle peek for info then second, third and fourth positions; do not go into A short unless you are certain they are not splitting the site
+  - When: Defending A site on Corrode
+  - Why: If enemies smoke you off in short you are useless; elbow is the key
+  - VOD check: Check whether the defender leaves the elbow and goes into short without info
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1985s)
+- **C0954** [Defense setup] Use the angle from the back overlooking short; it is overlooked because attackers pre-aim the box and elbow, so take a free kill when the enemies do not smoke it
+  - When: Defending A short with an Operator on Corrode
+  - Why: Players overlook the angle because they focus on the elbow
+  - VOD check: Check whether the Operator uses this angle during A executes
+  - Exception: Enemy smoke off this angle makes it useless.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=2065s)
+- **C0956** [Defense setup] If starting top mid, drop down immediately behind the wall and look for timing to kill or build a crossfire; when taking mid control, controller smokes in the position pressure the attackers; avoid playing window and the other spot because enemies smoke them off
+  - When: Mid control on defense on Corrode
+  - Why: Window and that spot become useless with attacker smokes; the controller smoke applies pressure because many teams do not know how to exit from it
+  - VOD check: Check whether defenders sit at window or drop behind the wall
+  - Look for on screen: Look for defenders standing at Mid Window (arched opening); the rule wants them to drop behind the wall instead and look for crossfire
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=2140s)
+- **C0957** [Defense setup] Use mid control to go for fast flanks rather than slow lurks: when five attackers are on one site you can walk in and be behind them; also take the edge off angle and use pop flash or paranoia and teleport then reset
+  - When: Using mid control on defense on Corrode
+  - Why: Edge angles are about 70/30 fights for you and flanking from mid gets you behind the attackers instantly
+  - VOD check: Check whether the player uses mid control for flanks and the edge off angle
+  - Look for on screen: Look for the blue teleport preview ring with distance readout in mid, followed by a fast flank into an attacked site or a reset back to mid; check use of paranoia or pop flash before the teleport
+  - Exception: Not always wanted; maybe in eco or disadvantage rounds.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=2180s)
+
+## Economy and weapons
+
+- **C0958** [Economy and weapons] Use a variety of weapons; ask what weapon gives the easiest kill or number advantage next round and buy it, for example an Operator if the enemy is not clearing an area with utility
+  - When: Weapon choice on Corrode
+  - Why: The map is built from small sectors where different guns work, and every weapon is viable
+  - VOD check: Check the weapon choices against the situation rather than always rifles
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=2255s)
+
+## Post-plant
+
+- **C0354** [Post-plant] Fight for elbow and tower control during post-plants
+  - When: Attacking Corrode after taking B control
+  - Why: Teams that take elbow and tower won about 20 to 30 percent more post-plants, and defenders must retake through a narrow choke
+  - VOD check: Check post-plant control
+  - Exception: Patch/meta dependent (video date); map out of active pool
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1796s)
+- **C0790** [Post-plant] Plant at the far edge so the spike is fully visible and enemies cannot hide around corners, then hold the post-plant from short main
+  - When: Planting on Corrode A site from short
+  - Why: When the spike is visible from your hold positions, it is easier to play the post-plant and see defuse attempts
+  - VOD check: Check where the spike is planted relative to where the team holds
+  - Look for on screen: Check where the spike lies on A site (HUD spike icon) relative to the holder, that it sits at the far edge and fully visible from short main, and that defenders do not stand in corners that hide it.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=804s)
+- **C0935** [Post-plant] Do not plant and sit in B main; overextend to take city (CT side) and tower control, leaving a few players on site and a few in B main for the post-plant
+  - When: After taking B site on attack on Corrode
+  - Why: Teams that take city and tower control during the post-plant win far more often (about 70 percent higher chance per the coach) and the B main control is much easier
+  - VOD check: Check where the team positions after the plant and whether anyone holds city or tower
+  - Look for on screen: Look in the post-plant for where on the B site players hold, and whether the plant spot is at the circled left-centre area and anyone covers city or tower.
+  - Exception: If you do not need all of it, take B main first, then take city and tower with a few players.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=780s)
+- **C0936** [Post-plant] Position based on how your teammates are positioned to make crossfires and refrags; if everyone is in B main play with them, if they are in CT and tower play with them, and if they are on site play central and trade
+  - When: B site post-plant positioning on Corrode
+  - Why: No single spot is god-tier so crossfire with teammates matters most
+  - VOD check: Check whether the player holds a spot that has no teammate crossfire
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=860s)
+- **C0937** [Post-plant] If you will play post-plant from B main, plant at the default spot so a controller smoke or Viper cloud supports it, or plant closer to the wall if you do not want to overextend; another good plant uses the spammable wall, and the spike should be planted facing the direction that makes the plant circle small so you know where to spam
+  - When: Choosing the B site spike plant spot on Corrode
+  - Why: A planted position you can spam through walls gives you angle perception over defusers and makes it easy to find and kill them even when smoked
+  - VOD check: Check the plant location against the post-plant position and whether the player spams the plant after being smoked
+  - Look for on screen: Look for the plant in front of the crate row at B site and the planting direction; check whether the player holds from B main and spams the plant after it is smoked
+  - Exception: Be aware enemies can use recon to kill you in this spot and Chamber, Jett, Omen or Raze can reach high spots; use the cover angle to dodge the recon or reset.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=900s)
+- **C0942** [Post-plant] With high-pen weapons or utility (Sova ultimate, Killjoy nanoswarms, shock dart through the window), plant at the best default spot and spam it from long; if unsure how the post-plant will go, make an open plant visible from elbow, CT and the third area, planting in the corner nearest the teammates (site corner if the team plays from site, the elbow position if the team plays from elbow)
+  - When: A site post-plant on Corrode
+  - Why: An open plant lets you see and trade the defuse; the plant spot should match where your teammates are positioned
+  - VOD check: Check whether the plant matches where teammates are playing from
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1330s)
+
+## Retakes
+
+- **C0955** [Retakes] Retake B through CT and regain CT and tower control with your teammates in about 90 percent of cases when rotating from A to B, then do a standard retake: smoke enemies, take site control, and focus the elbow
+  - When: Retaking B site on Corrode
+  - Why: CT and tower control are as important for retakes as they are for post-plants
+  - VOD check: Check the retake path and whether the team regains city and tower control first
+  - Exception: The A retake is situational but B is set in stone.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=2070s)
+
+## Smokes
+
+- **C0355** [Smokes] Use the one-way when two or more teammates fight mid and enemies are on eco half-buy, and otherwise use the other smoke, even as a default every round
+  - When: Dropping the bottom mid smoke on Corrode defense
+  - Why: It conditions enemies to doubt whether to push mid
+  - VOD check: Check smoke type
+  - Exception: Patch/meta dependent (video date); map out of active pool
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1835s)
+- **C0933** [Smokes] Always put a smoke on the tower, sticking out a bit but pushed toward the enemy side so enemies cannot peek from certain spots, then put the second smoke on the B long angle (B main side) as the default setup; use Omen paranoia on back site or front site enemies
+  - When: Default B site execute on Corrode
+  - Why: A tower smoke that is too sticky gives enemies time to stay invisible while dropping down and your teammates may not react
+  - VOD check: Check smoke placement on the tower and whether the smoke covers or gives away positions
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=600s)
+- **C0943** [Smokes] Smoke top mid with the controller, ask Fade or Sova to send a hound or recon dart to scout behind and the A short side, use Omen teleport for safe initial space, and let movement agents take extra space quickly
+  - When: Taking mid in a full buy round when you have not decided A or B
+  - Why: Top mid smoke plus recon scouts the three directions enemies can come from
+  - VOD check: Check whether the mid smoke and recon are used before pushing mid
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1410s)
+- **C0944** [Smokes] Smoke far to the left to cut off that sector, take A short area first, then decide what to do next
+  - When: Taking mid in eco and half-buy rounds with short-range weapons
+  - Why: It cuts off the sector where enemies could shoot with long range and suits close-range weapons
+  - VOD check: Check the smoke position and the weapon types in these rounds
+  - Look for on screen: Look for the Omen aiming view in mid and where the circle lands, and what weapons the team holds in that eco or half-buy round.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1470s)

@@ -32,3 +32,5 @@ Rules are sorted into buckets: **general** play, **map**-specific, **agent**-spe
 - Ranks are unknown for many videos. Coach ranks (Radiant and similar) are self-reported.
 - This is historical coaching. Nothing was checked against the current game patch.
 - Raw transcripts are not in this repository (they belong to their creators). The scripts show how to fetch them again.
+
+**Quick start for a coaching agent:** open [consensus/views/README.md](consensus/views/README.md) and load the file for the VOD's map, the player's agent and role, plus `general.md`. Each rule gives when, action, why, a VOD check and a source link; rules marked ⚠ have coaches who disagree.

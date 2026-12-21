@@ -24,7 +24,7 @@ Checks done: every reviewer output passed the format validator. Quality was spot
 - The Woohoojin library has no footage check. About 1,028 canonical rules stayed unclear even with 640x360 frames; a second frame a few seconds later, or a frame at the coach's "here" moment, could rescue some.
 - Many CHARLATAN "gameplay with notes" videos show the notes only on screen, not in the captions. Those rules are missing and the notes could be read from stills.
 - Rank reads from small overlay icons are low confidence. Dopai's inventory ranks (rank_subject `unverified`) are often leaderboard placements, not tiers.
-- Agent and role tags exist on `consensus/rules.jsonl` records (same word lists as `work/build.py`) but there are no per-bucket markdown views for the new coaches yet.
+- Per-bucket markdown views (general, each map, each agent, each role, with coach disagreements flagged) are generated into `consensus/views/` by `python3 consensus/views.py`; re-run it after `consensus/build.py`. The Woohoojin library keeps its own views in `coaching/`.
 - A semantic (embedding) duplicate search would raise merge recall.
 - Nothing was checked against the current game patch. Patch and tier-list rules carry `Patch/meta dependent` in the exception field.
 

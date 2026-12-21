@@ -1,0 +1,928 @@
+# Map: Icebox
+
+149 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **D1583** [Agent usage] Dopai considers Omen better than Viper on Icebox, saying Omen gets double smokes and more TP options; Viper has a better lurk and solo play
+  - When: Choosing between Omen and Viper on Icebox
+  - Why: Omen teleports and smokes give more options on the map
+  - VOD check: Check the controller pick and what it is used for
+  - Exception: Dopai says Omen playing solo clutch is harder than Viper, and this is his opinion that a player disagreed with.
+  - said by charlatan, dopai (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=yv9wfYyxLuM&t=422s)
+- **C1071** [Agent usage] Consider Killjoy where the map needs her (Icebox, and she is also a meta pick on Ascent and good on Fracture) from Ascendant 1 up
+  - When: Playing Killjoy
+  - Why: She has fewer options than Cypher in solo queue because of the many counters and nerfs
+  - VOD check: Check map-specific agent selection
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1560s)
+- **C1676** [Agent usage] As a solo Sentinel buy a trademark and put the rest into Head Hunter; place the trademark where enemies cannot pass without destroying it (more visible but it still gives the info that enemies are behind you). With a second Sentinel such as Cipher or Killjoy skip the trademark and buy light shield, classic and four Head Hunter bullets.
+  - When: Chamber first round attack on Icebox pushing A
+  - Why: Even a destroyed trademark does its job of giving info; other placements can be smoked and passed.
+  - VOD check: Check the buy and trademark location.
+  - Look for on screen: Look at the first attack round on Icebox: check what is equipped and where the card-shaped ability (trademark) lands on the route to A; does it sit where enemies must destroy it to pass.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=362s)
+- **C2621** [Agent usage] Treat Icebox as the coach's best solo queue map and prioritize learning it.
+  - When: Choosing which map to play in solo queue
+  - Why: The coach says he has stated multiple times Icebox is the best solo queue map; Bind was his worst.
+  - VOD check: Check the player's win rate by map.
+  - Exception: Patch/meta dependent (video date unknown, circa 2022 to 2023).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rYH3coMTgm8&t=1259s)
+- **D0697** [Agent usage] Spam a bit when the orb comes up, then rotate to A when contact is made; get into a ratty position on top of nest next to your smoke
+  - When: Viper on Icebox playing fast rotate
+  - Why: Knowing your smoke timing allows an unusual position and four kills
+  - VOD check: Check whether the Viper uses smoke timing to get an off angle
+  - Look for on screen: Check the Viper has the knife out and is moving through A Site around 1:24 after the first contact; then see whether she sets up on top of nest beside her smoke
+  - Exception: It is a fast rotate position and usually an anchor does this
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=120s)
+- **D0699** [Agent usage] Be patient with your molly out, pop molly and wall when they enter, and run out to fast retake or flood catching the solo player ahead of the smoke
+  - When: A site is empty at the start and enemies start to take it
+  - Why: The enemy ahead of their teammates is behind the wall and the solo player can be caught
+  - VOD check: Check whether the player waits for the entry before using utility
+  - Look for on screen: Check the wall is dropped when attackers enter A (with molly) and the player then runs out to retake or flood, rather than popping it early.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=226s)
+- **W2752** [Agent usage] Do not expect many flash kills on this map and still use your flashes for information and plays; understand it is Phoenix's worst map and that pro teams sometimes skip a pop flash agent here
+  - When: Playing Phoenix, a flash agent, on Icebox
+  - Why: Flash agents need wide open space and Icebox has very little; enemies blinded in the middle of the site can usually run to close cover easily
+  - VOD check: Phoenix on Icebox expects kills from flashes in boxes with abundant cover and gets none, or the player says Icebox is their best Phoenix map while never using the flash
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=p83w9CVhCUU&t=126s)
+
+## Attack
+
+- **C1171** [Attack] Put a smoke on mid or tube (Viper poison cloud lineup or Omen smoke) with no gap left and right. This gives information, creates pressure, and later lets you flank or backstab from the smoke.
+  - When: Defaulting on Icebox attack with no plan or callouts.
+  - Why: Enemies do not know if you go mid or tube, especially without a Sentinel.
+  - VOD check: Check use of the mid smoke.
+  - Look for on screen: Check the smoke lands on mid or tube with no gap on the left or right, and that attackers later use it to flank or backstab.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1739s)
+- **C1172** [Attack] For A site the main smoke is the A smoke; for B site the main smoke is the back site CT smoke. With Viper use the wall to block CT vision or the B push wall across the tower blocking the right side and back site.
+  - When: Executing A or B site on Icebox.
+  - Why: One key smoke is enough.
+  - VOD check: Check execute smokes.
+  - Look for on screen: Check the A execute uses the main A smoke (and for B the back-site CT smoke); look for the A-marked box area as the smoke landing zone and confirm no gaps.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1822s)
+- **C1173** [Attack] Do not go from the left side because you are overexposed to tower and off angles unless countering operators. Go through the belt, place crosshair for a fast belt play, check jail, then decide to support from the belt or drop down and clear the pipes, close, boxes, tower, and generator.
+  - When: Pushing A main on Icebox.
+  - Why: You are fully overexposed on the left side.
+  - VOD check: Check pathing into A.
+  - Look for on screen: Check the attacker does not enter A main from the left side and goes through the belt; note whether an Operator on defense is being countered.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1906s)
+- **C1174** [Attack] Ride the edge of the belt so you can pull the knife out and reset if the fight goes bad. Clear each angle one by one with crosshair placement: jump spot first, then rafters, headshot position, window, and off angles. Practice in a custom server.
+  - When: Fighting from the belt on Icebox attack.
+  - Why: Resets and prevents wide peeking.
+  - VOD check: Check clearing order.
+  - Look for on screen: On Icebox attack, check the player stands on the edge of A Belt (the minimap marker at the belt) and clears angles in order (jump spot, rafters, headshot position, window, off angles), with knife out to reset when a fight goes bad
+  - Exception: Jet dash, Chamber or Vet teleport can clear differently.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1984s)
+- **C2686** [Attack] Push A site in round one with Classic, light shield, smoke and updraft or two smokes when executing
+  - When: First round on attack on Icebox as Jett
+  - Why: Executes are more consistent and Jett can dash into enemies faster with this buy
+  - VOD check: Check the round one buy and execute pattern
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=1205s)
+- **C2689** [Attack] Use an updraft with smoke to get on top of the crates in B main and pick enemies from there, left and right, without taking unnecessary damage
+  - When: Taking the B main area on Icebox as Jett
+  - Why: Peeking in the open exposes you to seven or eight angles in a predictable way
+  - VOD check: Check how the player enters B main
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=1371s)
+- **C2691** [Attack] Use an updraft only with a smoke; jump to the belt then pick enemies from there or smoke yourself, and do not take the risky objects on the angle or behind boxes
+  - When: Engaging A site from the belt on Icebox
+  - Why: Updrafting without a smoke is too risky and the area the player took was very dangerous
+  - VOD check: Check whether the updraft has smoke cover
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=1449s)
+- **D1809** [Attack] Do not take the zipline to top Nest and fight screens; instead clear the site, clear the gen (or generator area), drop down, go to the right side and hold the Rafters.
+  - When: Attacking B site: zipline up to top Nest and then fight into screens
+  - Why: It is a bad fight: you are untradable, and it favors defense because they can hold Rafters and crouch to finesse the angle.
+  - VOD check: Look for lone zipline to Nest followed by a screens fight.
+  - Exception: Only if you are down numbers and have a good timing.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=5s)
+- **D1811** [Attack] Take space on the site, use the grenade and boombot to fight before falling back, and do not fall back until your utility is used; play like a duelist and get in there.
+  - When: Raze takes B and fails to take space, then falls back before using her utility
+  - Why: Wasting the grenade or boombot and running away gives no benefit and loses the round.
+  - VOD check: Check whether grenade and boombot are used before the Raze falls back.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=125s)
+- **D1812** [Attack] Never start lower; go top pipes, which gives a bigger vantage point, and with Raze you can use the grenade to kill an enemy; lower is not bad sometimes.
+  - When: Choosing the route as a duelist (especially Raze) when starting on attack
+  - Why: There is no reason to go lower and die to an early peek; the only exception is a Viper who walls lower.
+  - VOD check: Check which route the player takes at the round start.
+  - Look for on screen: Check which lane the duelist takes at round start: the top pipes route (high ground, higher on the minimap) versus the lower route; the drawn red line on the board is the path the coach prefers, with the Raze grenade used from that vantage.
+  - Exception: With Viper, walling lower and crossing through the wall is a reason to go lower; going bottom can be good sometimes.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=210s)
+- **D1821** [Attack] Throw the grenade shallower so it lands in front of the default instead of deep gen, then Satchel toward the other side and go around; it is more consistent and you do not overexpose.
+  - When: Taking the right side after getting out of Rafters with Raze
+  - Why: The shallow grenade lands in the default position and is more reliable.
+  - VOD check: Check where the grenade lands relative to default.
+  - Look for on screen: Check where the Raze grenade lands after leaving Rafters: it should drop shallow in front of the default plant spot, not deep generator, then Satchel to the other side; look for the grenade impact relative to the default box and the Satchel direction.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=810s)
+- **W1327** [Attack] Threaten the mid lurk a lot on A hits and B hits, although sometimes you do go as five
+  - When: You attack on Icebox
+  - Why: Icebox is unique in that sense
+  - VOD check: The attackers hit A or B with no mid lurk threat at all, and the team always hits as five
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=7271s)
+  - ⚠ Coaches disagree: Icebox attack: Charlatan says ignore or avoid mid; Woohoojin says threaten the mid lurk a lot.
+- **W2463** [Attack] Go to B because they will have a hard time denying your plant
+  - When: The enemy team has no controller (no smokes) and a Sage, and your team has no Viper
+  - Why: With no controller and no smokes, the defenders cannot easily stop a plant on B
+  - VOD check: Check the enemy team comp at the start and which site the attackers choose
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=36s)
+- **W2467** [Attack] Follow a Tenz style hit: smoke first, prime the dash, then dash and updraft to fight from height, arriving at the site within about the first 10 seconds
+  - When: A Jett needs a better entry plan on Icebox
+  - Why: A higher level Jett fights at height, with smoke and a primed dash, instead of playing like a Chamber
+  - VOD check: Compare the Jett's first 10 seconds with this pattern: smoke, dash, updraft, fight
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=266s)
+- **W2661** [Attack] After contact, think about where the other three enemies are (rotating or holding other angles), and have someone watch your back such as under Tube instead of everybody looking the same way
+  - When: Team attacks B and makes contact with one enemy at Kitchen
+  - Why: The whole team was looking at one angle while a lurker could walk through the orb unseen
+  - VOD check: Look for attack rounds where all teammates face the same direction after contact and nobody watches the Tube side
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c_3FWi_dYj0&t=150s)
+- **W2665** [Attack] Pre-aim the Tube lurker around 1:32 on the round clock when the Tube is exposed, with the crosshair ready on where the enemy appears
+  - When: Team exposes the Tube side on a B attack at the standard round time
+  - Why: At that time the enemy lurker appears from Tube, and a crosshair that is not on them means you die for free
+  - VOD check: Check the crosshair position when the team exposes Tube at about 1:32 to 1:33 in the round
+  - Exception: A normal timing is assumed; the lurker may not come every round.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c_3FWi_dYj0&t=372s)
+- **W3032** [Attack] Lurk mid, using the orb so the enemy cannot collect information on the other side and is forced down the tube.
+  - When: You play Viper on Icebox attack and the enemy has no initiator
+  - Why: Without an initiator the enemy has no means to scout past the orb, so tube is their only good option.
+  - VOD check: Check whether Viper lurks mid when the enemy has no initiator.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=vssSgc7c-us&t=153s)
+- **W3033** [Attack] Start the mid lurk earlier in the round and leave when you see the enemy rather than waiting.
+  - When: You see enemy movement on mid lurk and you have the numbers
+  - Why: You started the mid lurk so late that the numbers advantage was lost.
+  - VOD check: Check the time into the round when the lurk starts.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=vssSgc7c-us&t=207s)
+- **W3215** [Attack] Default the wall so enemies cannot read where you are going; do not keep it up only when you actually use it.
+  - When: You play Viper on Icebox attack and throw the B wall
+  - Why: The enemy reads your wall as an indicator of where you are going, and a Viper wall in a place that you do not need gives away your plan.
+  - VOD check: Viper wall placement making the same predictable read each round.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Lw4js1vMkF4&t=201s)
+- **W3218** [Attack] Put the wall up and down occasionally, including fake pushes, to play mind games; cut the line of sight of the enemy holder so he feels pressured.
+  - When: The Viper wall is always used the same way on B
+  - Why: If the wall never goes up he is relaxed; when it goes up and noise happens with no contact, he leaves or uses recon, which opens the site.
+  - VOD check: Viper wall only going up when the team pushes behind it, so there is no variety.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Lw4js1vMkF4&t=395s)
+- **W3398** [Attack] Go toward kitchen instead of dashing to snowman and midsite
+  - When: After killing the site Viper, choosing a route to mid or B
+  - Why: Kitchen is a hot spot in mid to B, and teammates do not need to worry about snowman after the site player is dead
+  - VOD check: Check the Jett route after killing the site defender
+  - Exception: He does not hate the snowman route because it worked.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=OcV-kZnClrc&t=168s)
+- **W3406** [Attack] Start toward B with updraft and main control each round so they rotate, and make the A take easier
+  - When: Icebox attack against double smokes on A
+  - Why: Starting A did not give value because of the smokes
+  - VOD check: Check starts per round
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=OcV-kZnClrc&t=999s)
+- **W3407** [Attack] Hug the left screens wall and shift walk up, look Rafters and aim down for the shoulder of the guy tucked behind the box
+  - When: Icebox A attack peeking screens
+  - Why: You get angle advantage and see his shoulder, and pros get this kill all the time
+  - VOD check: Check wall hugging at the peek
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=OcV-kZnClrc&t=1039s)
+- **W3414** [Attack] Overheat, take more duels, use a smoke into midsite or toward snowman and do not go back to yellow for fifty fifty ego duels
+  - When: Executing B and then dropping back
+  - Why: The player has the ability to drop thirty and take more duels before falling back
+  - VOD check: Check fights on B executes
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=OcV-kZnClrc&t=1523s)
+
+## Attack execution
+
+- **C1425** [Attack execution] Buy a Sheriff and use only the important smoke for the screens when pushing A, and try one-taps. Avoid pushing through the exposed A link position at all. Push through the belt, then decide whether to drop down and clear angle by angle.
+  - When: Playing Omen on Icebox attack in round one with a Sheriff
+  - Why: The A link position exposes you to many angles, so dropping down and clearing one angle at a time is cleaner.
+  - VOD check: Look for a player entering the exposed A link position.
+  - Exception: Mechanically confident players can contest more.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=355s)
+- **C1427** [Attack execution] Buy a Ghost with shrouded steps and two smokes, place one smoke at the main cover position and the other on top of the A nest, then clear inside your own smoke and contest from there. Aim to cover as many angles as possible.
+  - When: Omen first round on Icebox attack, option with a Ghost
+  - Why: The goal in the first round is to cover as many angles from the enemies as you can.
+  - VOD check: Look for the first round smoke positions and the buy.
+  - Look for on screen: Check buy: gold sidearm bought with shrouded steps and two smokes in the ability bar; then look for one smoke on the main cover position and one on top of the A nest before the player moves up inside the smoke
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=437s)
+- **C1428** [Attack execution] Buy a Classic, light shield, two smokes and two shrouded steps. Teleport into the corner and use the teleport as a recon tool, reveal yourself and see where the enemies are. Smoke the screens and the top of the generator, move up inside the smoke and isolate enemies into 1 versus 1 gunfights, before they hurt your teammates.
+  - When: Omen first round on Icebox attack, safe option with Classic
+  - Why: You make space for your allies and can also flank from behind.
+  - VOD check: Look for teleport use as recon and smokes used to isolate fights.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=515s)
+- **C1430** [Attack execution] Use the most important smoke to cover the back site and the screens so you can isolate the site into sectors. Fight for sector one, then two, then three, and move with your teammates above them (to the nest) to support them at the back site and clear the CT angles. Pick the secondary smoke by weapon, round and enemy positions.
+  - When: Taking A site on Icebox with Omen smokes
+  - Why: Isolating the site in sectors makes the fights manageable.
+  - VOD check: Look for the main smoke and the player moving with teammates.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=595s)
+- **C1431** [Attack execution] Use your utility mostly for yourself and for hurting the enemies. Do not stack smokes if Viper already does the wall. Buy paranoia and two smokes instead of steps, drop down and clear angles, take the ropes, use a one-way for the rafters and surprise.
+  - When: Double controller (Omen and Viper) on Icebox
+  - Why: Avoid duplicate smoke coverage with a second controller.
+  - VOD check: Check for stacked smokes when two controllers are present.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=718s)
+- **C1436** [Attack execution] Give teammates a smoke on the boiler or triple smoke, and do not allow better-gunned enemies to contest you there. Teleport on top of the tube into the corner where you cannot be seen, clear the boiler and kitchen, and stay there only about 2 or 3 seconds after enemies reveal you.
+  - When: Your team is taking mid control on Icebox
+  - Why: On that spot you are overexposed without teammate cover.
+  - VOD check: Look for time spent on the tube after being revealed.
+  - Look for on screen: Look for the Omen standing on top of the tube in the corner and leaving after about 2 to 3 seconds once revealed; check smoke sphere on the boiler and player position in the minimap near tube and kitchen
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=1004s)
+- **C1438** [Attack execution] Reset the round: regroup toward B main and A main and hit the bomb sites as if the round just started. Clear all positions where enemies can backstab you and avoid risky 1 versus 1 fights.
+  - When: You traded kills in mid and your team is on top of the tube
+  - Why: Enemies must keep one or two players watching mid, and a regroup keeps teammates from making solo mistakes.
+  - VOD check: Look for a team that continues deeper into mid after trades.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=1168s)
+- **C1494** [Attack execution] Do not touch mid unless you really need to.
+  - When: First round and full buy rounds on Icebox attack
+  - Why: Mid lurk breaks up the push on A.
+  - VOD check: Check for players in mid.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=2060s)
+  - ⚠ Coaches disagree: Icebox attack: Charlatan says ignore or avoid mid; Woohoojin says threaten the mid lurk a lot.
+- **C1500** [Attack execution] Open the wall for teammates so they cross the area without fighting, then fight the enemies together.
+  - When: Pushing B on Icebox as Viper
+  - Why: Your teammates may die in a 50 versus 50 fight.
+  - VOD check: Check wall use.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=2524s)
+- **C1675** [Attack execution] A site is the default and number one priority on both attack and defense, B second, mid third. In the first four to six rounds pressure A, then test B, and use mid last when a gap exists to lurk, flank or split. Always push A in round one; if you lose, push B and mid in round two. If you win round one, push A three rounds in a row, then fake A in round four (an initiator plus a Sentinel with darts) and go B, whatever the outcome of the first three rounds.
+  - When: Default sites on Icebox
+  - Why: Enemies have mental pressure on A so B opens up or has one enemy; this is the best pattern in ranked from Iron to Immortal 3.
+  - VOD check: Check pattern of sites.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=284s)
+- **C1679** [Attack execution] Always pre-aim the top position because an Omen teleport or a Jett or Neon using the ropes can kill you; never peek from the belt without recon and initiator utility; do not swing 50/50 without the teleport. Keep the crosshair higher on top-to-bottom clearing.
+  - When: Pushing onto the belt
+  - Why: Enemies can come from above by ropes or teleport.
+  - VOD check: Check pre-aims at the belt.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=560s)
+- **C1681** [Attack execution] Ignore mid and B site; push A with the pattern (three times A, fake A then B) so teammates are not killed by a Shorty, Bucky or Sheriff peeking.
+  - When: Enemies on eco or half-buy and attacking Icebox
+  - Why: Teammates die easily from clearing mid on eco rounds.
+  - VOD check: Check mid fights in eco rounds.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=845s)
+  - ⚠ Coaches disagree: Icebox attack: Charlatan says ignore or avoid mid; Woohoojin says threaten the mid lurk a lot.
+- **C1688** [Attack execution] Fight from the top of the generator, extend the push with smoke, isolate fights, then get behind enemies rather than drop from there.
+  - When: Deciding whether to drop from the generator
+  - Why: Dropping in is risky.
+  - VOD check: Check drops.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=1239s)
+- **C2552** [Attack execution] Come to the angle, jump and teleport behind the box, pick enemies above or below, drop down and clear B main with allies, and wait until you and your allies reach the same position before executing; always jump while teleporting
+  - When: Taking B control on Icebox as Omen
+  - Why: From elevation you and your allies below make it hard for enemies to kill both
+  - VOD check: Look for the box teleport before the execute
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=1430s)
+- **C2553** [Attack execution] Smoke CT area, smoke the right side of the tower, flash the enemies on and below the tower, teleport into the cubby position you created and pick enemies behind the CT smoke, push through the smoke to kitchen, or shoot through a gap in the smoke at enemies behind the site
+  - When: Executing B site on Icebox as Omen
+  - Why: The cubby has several options and unpredictable play
+  - VOD check: Look for the same smoke and teleport pattern
+  - Look for on screen: Look for the teleport ring being placed on a cubby-style spot next to the smoke (not inside the smoke) on Icebox B; check the CT smoke and tower-side smoke are already down and the flash has gone before the teleport
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=1550s)
+- **D0704** [Attack execution] Throw the util for teammates and try to go with them, then play close to your smoke; if the wall delays you, wait a fuel cycle before pushing
+  - When: Viper on Icebox attack
+  - Why: You throw utility for teammates and not lurking
+  - VOD check: None observable
+  - Look for on screen: At round time around 1:04 with the Viper at A Site, check for liquid or fuel pools on screen and the Viper next to her smoke waiting to move with teammates rather than ahead of them
+  - Exception: If you are slowed and not close to the team, everything is delayed
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=560s)
+
+## Chamber
+
+- **D1961** [Chamber] Place the kitchen teleport where it makes your rotation much faster; a bottom-side TP keeps you safe from kitchen but is slower.
+  - When: Chamber on Icebox defense deciding where to place the teleport
+  - Why: A faster rotate is the main benefit of the kitchen teleport.
+  - VOD check: Look at where the teleport is placed on defense and the rotation time.
+  - Exception: The bottom-side teleport is not bad.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=0s)
+- **D1969** [Chamber] Push out and put the teleport down later or at a spot like pipes or top, because the only safe aggressive play is to push A and take a fight without the teleport early when a teammate has used utility for you; on A putting the TP up early is also fine.
+  - When: Chamber on Icebox A wants to push aggressively out of teleport range
+  - Why: Teammates making space with utility lets you push without the teleport.
+  - VOD check: Check whether the Chamber takes advantage of teammate utility.
+  - Look for on screen: Check that after a teammate uses utility into the outlined lane the Chamber pushes forward and takes the fight before placing the Teleport, instead of putting it down first at spawn.
+  - Exception: Unorthodox; depends on being comfortable playing without TP early.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=583s)
+
+## Defense
+
+- **C1167** [Defense] Spam the screen and tube walls with medium and high penetration weapons, including from B site when teammates fight enemies in window.
+  - When: Enemies push into the bomb site or plant on Icebox.
+  - Why: Walls are penetrable.
+  - VOD check: Check for missed chances to spam.
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1426s)
+- **C1161** [Defense] Always have information about whether enemies are in tube mid or lurking through A kitchen, with a setup for kitchen, tube or mid. Do not allocate too many resources to mid, but have information. Chamber places a trademark in kitchen almost every round, Killjoy places setups for tube and mid. Keep at least one teammate guarding mid with utility.
+  - When: Defending Icebox, A site is the default priority.
+  - Why: Information on mid stops backstabs and flanks.
+  - VOD check: Check whether the team has info on mid and kitchen.
+  - Look for on screen: Check whether the defense has a mid, tube and kitchen setup and info before the first contact, e.g. a trademark in kitchen and a Killjoy setup on tube and mid.
+  - Exception: If no utility, count enemies on the mini-map and track their push patterns and lurk tendencies.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=953s)
+- **C1162** [Defense] Use crosshair placement and angle abuse: play the off angle at top mid when enemies do not smoke off mid, because they rarely clear it, then drop off with a knife to reset. Chamber or Jet can use teleport or dash to an off angle under the window since enemies clear the window. Use double tower setups with one teammate above and one below, dropping down at round start. Play the off angle on A site in low and medium elo for headshots.
+  - When: Defending mid on Icebox.
+  - Why: Enemies rarely expect off angles and cannot kill two players on a double tower.
+  - VOD check: Check whether the player uses off angles.
+  - Look for on screen: Look for a mid defender holding the high off angle then dropping down with the knife out to reset, rather than staying exposed on the same angle.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1066s)
+- **C1163** [Defense] Abuse the elevation of the bomb site, moving to positions that let you see above enemy and teammate utility. Use the box edge for an off angle on the belt, best with operator or Outlaw. Learn operator and Outlaw for anti-eco and bonus rounds even on Sage, Cipher or Killjoy.
+  - When: Defending A site on Icebox.
+  - Why: Elevation lets you see over utility and the belt off angle kills without being seen.
+  - VOD check: Check high positions and weapon choices.
+  - Look for on screen: Check the A defender holds an Operator or Outlaw from a high position or box edge covering the belt, and sees over enemy and teammate utility.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1183s)
+- **C1164** [Defense] Hold the back off angle to kill enemies through belt, nest and pipes, then drop down with a knife out to take no damage and reset on a second angle. Hide from the initial push and peek when enemies are revealed on the mini-map or heard.
+  - When: Defending A site on Icebox with off angles and drop-offs.
+  - Why: Resets after a fight and keeps you alive.
+  - VOD check: Check whether the player uses drops to reset.
+  - Look for on screen: When defending A site on Icebox, check the player starts in the A Screen area and later uses a drop-down from the raised spot to reset on a lower angle with knife out; the drop itself is not visible in this frame
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1263s)
+- **C1165** [Defense] Start at the position that is closest to the ropes. Starting further away costs 0.5 to 0.6 seconds because of the barrier. With Jet stand by the barrier and use updraft at round start. With Omen aim on the wall line and teleport at round start.
+  - When: Aggressing by ropes onto the belt or pipes on Icebox.
+  - Why: You reach the position before enemies peek.
+  - VOD check: Check timing of aggressive rope plays.
+  - Look for on screen: Check the player starts at the spot closest to the ropes and is already at the barrier at round start (Jett updraft or Omen aim-line teleport) rather than a step back.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1304s)
+- **C1166** [Defense] Use the setup with a one-way smoke where enemies can push only through one position, play an off angle and lock the site. Use it for aggression, take ropes, wait for the moment and strike with shotguns such as Bucky, Shorty or Judge.
+  - When: Delaying an enemy push on A site with controllers.
+  - Why: It is impossible to pass.
+  - VOD check: Check whether the controller sets a one-way smoke.
+  - Look for on screen: Look for a one-way smoke where enemies can only push through one gap, with a defender at the off angle holding a shotgun (Bucky, Shorty or Judge) for the moment they step through.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1386s)
+- **C1168** [Defense] Clear the off angle on snowman that few players below Immortal 3 clear. Place the smoke at the edge so a circle forms on the ground; while your feet are inside it, enemies cannot see you. Play eco or half-buy rounds inside, and pop out when enemies are close, or teleport behind and onto the box for off-angle kills, asking for a smoke from teammates.
+  - When: Being smoked off on Icebox or playing in a one-way smoke.
+  - Why: Enemies do not clear the smoke.
+  - VOD check: Check one-way smoke usage.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1464s)
+- **C1169** [Defense] Avoid it. Always peek under the tube from left to right. When rotating from B to A, crouch jump to reveal mid enemies instead of fighting blind.
+  - When: Peeking the bottom of the tube from right to left.
+  - Why: The tube slopes to the right, so the enemy sees you first because of angle perception disadvantage.
+  - VOD check: Check peek direction.
+  - Exception: Holding the angle from the tube side is fine.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1584s)
+- **C1442** [Defense] Buy Classic, light shield, two smokes and two shrouded steps, or Shorty with two smokes, paranoia and a step, or Frenzy. Place the smokes as one-ways, wait for enemies using the ropes, or pick a timing to kill them. After a kill teleport somewhere to surprise them or use a fake step to confuse them.
+  - When: Playing Omen on Icebox defense in round one
+  - Why: The more confused enemies are the easier to outplay them.
+  - VOD check: Look for one-way smokes in the first round and post-kill teleports.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=1413s)
+- **C1443** [Defense] Give them a one-way smoke in B main so they take B control more easily. Note some one-ways no longer work.
+  - When: Teammates push B while you hold A with Omen
+  - Why: You support the push while the enemy attack site is still unknown.
+  - VOD check: Look for smokes in support of B pushes.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=1578s)
+- **C1476** [Defense] A site is the default site and first priority, B second, mid sometimes to punish. When enemies are on eco or half-buy expect a B and mid push or a default, since pushing an A site held by Operators with Classics, Stingers or Shorties is hard. A is default because it is harder to retake and easier to post-plant, but do not play it 24/7.
+  - When: Defending on Icebox
+  - Why: Default site is the one to play when you have no idea where enemies are going.
+  - VOD check: Check the defense setup against enemy economy.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=443s)
+- **C1478** [Defense] Make the wall thin and believable so enemies think no one can hide there, save enough toxin, hide looking into the wall, let enemies pass, then use timing for easy kills. Use a Molotov on the belt to support teammates if they are pushed.
+  - When: Viper first round on Icebox defense, first strategy
+  - Why: Enemies believe the position is empty.
+  - VOD check: Look for the hide position and timing.
+  - Look for on screen: Look for a thin green wall up while Viper hides looking at it and lets enemies pass before firing; check toxin remaining and the Molotov placed on the belt for teammates.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=639s)
+- **C1479** [Defense] Place the wall a bit curved over the generator and play on the nest. Wait until enemies execute, then open the wall, get behind it and surprise them as they move through the pipes, then reposition and isolate 1 versus 1 fights. Use a Molotov to deny space on the right after you open the wall.
+  - When: Viper first round on Icebox defense, second strategy
+  - Why: Enemies cannot see you through the wall until you open it.
+  - VOD check: Look for the wall shape and surprise timing.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=800s)
+- **C1480** [Defense] Hide on top of the A nest with a Ghost and a Molotov, and as enemies cross the key positions open the wall and kill them, then go up for more kills. The coach uses this type of play with almost every agent in a different way.
+  - When: Viper first round on Icebox defense, third strategy
+  - Why: If you do not show yourself for 20 or 30 seconds enemies do not clear that spot, since they cannot hold their crosshair at the rafters while also being exposed.
+  - VOD check: Look for the hide position and timing.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=883s)
+- **C1482** [Defense] Do not play mid in the first round with any agent. Do the A wall from the correct position, never the one that blocks your and your teammates' vision.
+  - When: Round one on Icebox defense
+  - Why: A wall blocking your own vision lets lurkers feel confident and swing at the right time.
+  - VOD check: Check wall placement on A site.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1166s)
+- **C1487** [Defense] Do not care about map control. Play a trading game with teammates, isolate the angles, play around the screens, and be ready to refrag teammates.
+  - When: Defender side with 2 versus 2, 3 versus 3 or a numbers advantage
+  - Why: You cannot cover every angle in those situations.
+  - VOD check: Look for players holding map control alone.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1489s)
+- **C1693** [Defense] Place the teleport closer to the wall even though it cuts some area of the map you can play.
+  - When: Chamber teleport placement on B site
+  - Why: Enemies dashing in can catch you without your gun if the teleport is too far.
+  - VOD check: Check teleport location.
+  - Look for on screen: Look at where the Chamber teleport marker sits on B site: check whether it is placed close to the wall or container edge rather than in open floor.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=1738s)
+- **C1698** [Defense] Vary the teleport setups: put it at the box to shoot the enemies, hold a tight pixel angle, or play behind the boxes; do not stick to one.
+  - When: Chamber teleport setups
+  - Why: Predictable setups get punished.
+  - VOD check: Check variety.
+  - Look for on screen: Look across several Icebox B defense rounds for teleport placement varying between box-top, tight pixel angle and behind boxes; check the marked spot is not the only one used.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=1980s)
+- **C2668** [Defense] Be passive and hold from the site, letting enemies come to you at choke points, instead of engaging them early; one good spot is on top of the nest from where you kill the player going onto the generator
+  - When: First round on defense on Icebox with a Classic or Shorty and Frenzy
+  - Why: Classic head shots rip people apart at choke points and an early engage gives away your position
+  - VOD check: Check whether the player pushes out early in round one on Icebox
+  - Look for on screen: At round one on Icebox defense, check whether the player is on or behind the A site structures at 1:37 (holding, pistol out) instead of walking out toward the enemy; the A Site label and green-lit generator-style panels are the cue.
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=122s)
+  - ⚠ Coaches disagree: Icebox defense: Charlatan says be passive and hold from the site; Woohoojin says be aggressive early and do not fall back.
+- **C2669** [Defense] Put three players on A site, one on B and one in mid, ideally Sage with a wall in the tube area watching under the tube and covering mid
+  - When: Setting up a first-round defense on Icebox
+  - Why: Gives each area coverage while keeping the site stacked for the early round
+  - VOD check: Check player spread at round start on defense
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=164s)
+- **C2670** [Defense] Go straight back up onto the rafters behind the site and fight from there; never stay in the area the coach calls the suicide area
+  - When: After dropping down from the generator on Icebox defense
+  - Why: On the rafters you can fight through walls and smokes; in the suicide area enemies can double swing you easily
+  - VOD check: Check where the player stands after leaving the generator
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=202s)
+- **C2674** [Defense] Avoid the pipes area and do not commit to gunfights there; instead have an ally hold from the rafters or tower and sit on the generator yourself watching the off angle for people coming up the ropes or onto the pipes
+  - When: Playing off the screens or pipes area with a Vandal on Icebox as Jett
+  - Why: Pipes angles give a bad angle perception advantage and rely on luck, mechanics and reaction time, and nobody expects a player on the generator
+  - VOD check: Check whether the player takes exposed gunfights on the pipes
+  - Look for on screen: Look for the player taking a gunfight in the A Pipes corridor (label A Pipes in top-left) while exposed in the corridor lane; the better play is an ally off the rafters or tower and the player on the generator.
+  - Exception: When your mechanics are very high a peek like that is not too bad but you still need to know when to dash away.
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=442s)
+- **C2675** [Defense] Wait in the overlooked spot while an ally baits and uses utility, then engage the enemies yourself using their sound when they are about zero to five meters away
+  - When: Holding a spot enemies overlook on Icebox with a Judge, Bucky or Shorty and light shield
+  - Why: Nobody checks that position and with a shotgun you are the one moving into the gunfight and picking them off
+  - VOD check: Check whether the player holds overlooked off angles and listens for footsteps
+  - Look for on screen: Check that the player waits at an overlooked spot around B Yellow with a shotgun while an ally uses utility, and engages only when footsteps are very close; the red stick-figure marker shows the spot the coach means.
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=561s)
+- **D1580** [Defense] Play closer to the site on defense so you have many teleport options such as belt, pipes, nest and jail; vary the position by round
+  - When: Omen on defense on Icebox who always plays far back (rafters) apart from the shorty round
+  - Why: Playing close gives you teleports to many spots, but playing far back leaves you with few options
+  - VOD check: Check Omen's defense position over several rounds: is it always the same back position
+  - Exception: Dopai does not mind a back position on the shorty round.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yv9wfYyxLuM&t=0s)
+- **D1802** [Defense] Do not fall back to a position that watches a cross nobody is using; push with them, or reposition to B main, clear the garage or hold the flank for the postplant.
+  - When: Your teammates are aggressively pushed up while you fall back to a cross-watching spot such as top white
+  - Why: The aggressive teammates mean the cross never comes, so top white does nothing.
+  - VOD check: Check teammate positions on the minimap against the player's fall-back position.
+  - Look for on screen: Compare the player dot on the minimap with teammate dots after a push: check whether the player is sitting at top white or a cross spot away from the group while teammates are pushed up on B yellow side.
+  - Exception: Holding the position for a postplant in case both teammates die is understandable.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XK3oUsySayM&t=155s)
+- **D1806** [Defense] Pick a jump spot where the fall-back route is short; if the enemy has Kayo (suppression) you cannot play the farther yellow spot and need the dodge knife, and from the close position you could never die because the route is so short.
+  - When: Choosing the jump spot or position from which you fall back
+  - Why: The far spot makes the fall-back route too long.
+  - VOD check: Check the length of the fall-back route in the clip.
+  - Exception: If you have an Operator, the farther line is excusable.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XK3oUsySayM&t=450s)
+- **D1816** [Defense] Play Omen: smoke bottom mid every round, teleport to top tube or toward mid for a better timing, flash yellow, smoke Rafters, and TP into your smoke; take an early fight and fall back, TPing between spots.
+  - When: Playing defense on Icebox in solo queue and choosing between Omen and Viper
+  - Why: Omen gives easy flashes and fast repositioning without the risk of dying to a peek; coach believes Omen is better than Viper on this map in solo queue.
+  - VOD check: Check the agent choice, smoke spots and teleport usage on Icebox defense.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=485s)
+- **D1817** [Defense] Do not let attackers get out through Rafters; it is a pet peeve of the coach.
+  - When: Defending B site and enemy attackers coming out of Rafters
+  - Why: Letting them drop down through Rafters gives them an easy position and leads to the repeated screens fight.
+  - VOD check: Check how often the enemy gets out of Rafters without a fight.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=612s)
+- **D1818** [Defense] Instead use a better start: look at the minimap, run through lower, boombot off a wall so it bounces to get aggro lower, break the dart if they use it, then fall back and use the grenade to fight.
+  - When: Raze starts the round on defense going to Nest with the rope and a random grenade
+  - Why: The coach calls the Nest rope plus random grenade a terrible play; the grenade you cannot peek off of wastes it and the position gives you nothing.
+  - VOD check: Check Raze utility and the starting route on defense.
+  - Look for on screen: During buy phase and the first seconds check the Raze route: running through lower and bouncing the boombot off a wall for aggro, not heading to Nest with the rope and a random grenade
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=695s)
+- **W1011** [Defense] Put your orb up first so your route involves a single danger, then cross, so fights come one at a time and you can fight back Yellow
+  - When: Rounding a corner on Yellow where you could be exposed to two dangers at once
+  - Why: You only have one crosshair, so being exposed to two dangers means your crosshair cannot be on both
+  - VOD check: Player who rounds a corner exposed to two angles without covering one first
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=iluPU_NVrv8&t=7603s)
+- **W1779** [Defense] Line the wall so a piece lands on the edge and blocks rafters, and throw it pretty round so the retake team can come down more safely
+  - When: Retaking A on Icebox with Viper's wall up
+  - Why: The piece on the edge blocks the exposed rafters sightline, making the retake safer
+  - VOD check: Viper wall on A leaves rafters exposed and retakers die from there
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=102s)
+- **W1780** [Defense] Jump up under the corner from pipes so you stand on that corner, then ad out of the corner and fight from there, and come down that way
+  - When: Retaking A through pipes on Icebox
+  - Why: The corner hides you from the enemy so they do not see you when you peek
+  - VOD check: Retaker jumps up in open view and gets killed instead of using the corner
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=179s)
+- **W1786** [Defense] Contest the other site's long yourself or take space up to the box to threaten a lurk, punishing their rotation
+  - When: Your team always rotates to the same site and then retakes the other, and the enemy always starts on that site
+  - Why: The enemy gives up that map control every round and contesting it makes faster assumptions possible when there is no info near you
+  - VOD check: Team repeats the same rotation without anyone taking the vacated map control
+  - Exception: He explained this pattern as the one to answer by taking space.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=535s)
+- **W2058** [Defense] Play passively from back yellow, take one shot to get your bullet in, then teleport or reposition back; call for the orb and cross to your teammate when pushed and play plant denial
+  - When: Defending B site back yellow on Icebox with an orb or teammate support available
+  - Why: The worst thing you can do from back yellow is die early; a safe angle that gets damage in and keeps you alive lets the team trade and deny the plant
+  - VOD check: Look for a back yellow defender who dies early in the round with no damage and no trade, or who stays on the angle after taking a shot
+  - Exception: Skip the cautious play when the teammate has already given up the angle and nothing else covers the site.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=P5GEfkd49yw&t=75s)
+- **W2276** [Defense] Play opposite side to the teammate who plays the other main, and bias your attention to the A main and B main areas
+  - When: Solo queue defense on Icebox choosing a position when a teammate (for example Neon) already holds one side
+  - Why: Mid on Icebox is weak and five players almost never go mid in solo queue, so one enemy is nearly guaranteed in A main or B main each round; opposite sides ensure you get impact on the round
+  - VOD check: Check the defense setup on Icebox: are two players covering the same side while the other side is empty
+  - Exception: He says it is not always true because the enemy can take mid control and then work into the mains slowly.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=rUzpQTiSi4A&t=223s)
+- **W2382** [Defense] Have the boiler player (the A side) rotate and ask one of the B rotators to pick up boiler, because the boiler player reaches A much faster
+  - When: The B player rotates to A on Icebox defense and the boiler is left empty
+  - Why: It takes the boiler player about three seconds to show up at A while it takes the B rotator about ten, so support gets to A sooner and the other player can still watch boiler
+  - VOD check: Check who rotates and how long they take to get to A
+  - said by woohoojin (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=5DwFgmsGTE4&t=1627s)
+- **W2469** [Defense] Do not rotate off B; stay and hold space because B is a super hard site to hit without smokes
+  - When: The enemy team has no smokes and your team has an Operator on B
+  - Why: The enemy cannot easily hit B without smokes and an Operator makes it harder
+  - VOD check: Check the rotation when the enemy has no smokes
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=447s)
+- **W2950** [Defense] Drop down and crouch against the nearby wall and commit to the spray when they peek.
+  - When: You defend on Icebox and expect the enemy to go mid
+  - Why: Enemies swing out looking elsewhere and you can lay them out from the crouch.
+  - VOD check: Check whether the defender uses this crouched drop hold when mid is expected.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PiMEHt4AWQE&t=3586s)
+- **W549** [Defense] Start on the box before the barriers drop, jump onto the rope exactly when the timer hits zero, come to the pipes and fight enemies there quickly; if nobody is there, flank with strong timing
+  - When: A low-rank player on Icebox defense at round start
+  - Why: The early timing wins the first fight and sets the player up for confident flank timing
+  - VOD check: Look at whether the Icebox defender takes the rope at timer zero and fights in pipes
+  - Exception: Caption transcription is unclear for exact callouts, so the exact spots are approximate.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=6396s)
+- **W556** [Defense] Be an aggressive, confident duelist early: peek, drop down, flash and take the fight, because low-rank attackers never counter early aggression with proper utility like a fast Sova dart or a Chamber updraft belt
+  - When: Defending on Icebox against a low-rank attacking team, where early aggression on A is the expected meta
+  - Why: A low-rank team has never faced an aggressive duelist and just throws suboptimal utility and lazy clears; higher-rated players are far more careful when peeking this early aggression
+  - VOD check: Look at whether the Icebox defender contests the A entry early or waits passively
+  - Exception: At higher Elo, opponents counter early aggression with Sova or Chamber, so this applies to low rank.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=7433s)
+  - ⚠ Coaches disagree: Icebox defense: Charlatan says be passive and hold from the site; Woohoojin says be aggressive early and do not fall back.
+- **W558** [Defense] Do not peek pipes from the far left; come up into the corner of the area and peek out from there
+  - When: Peeking pipes on Icebox A site as defender
+  - Why: Peeking from the far left is bad; the corner peek lets you dash forward and fight with an advantage
+  - VOD check: Look at the position from which the pipes peek is taken on Icebox
+  - Exception: Transcription is rough, so exact angle names are not certain.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=7702s)
+- **W562** [Defense] For the first 3 to 4 seconds ignore noise and just move fast; then use careful aggression with no falling back or backwards movement, drop down and come around, make noise when you can, be careful of mid, and after a kill dismiss or heal, flash, and re-swing again and again
+  - When: Icebox defense for a low-rank player at the start of the round
+  - Why: He wants a simple flowchart: speed first, no retreating, then repeated fights; killing three enemies is already a win and the rest does not matter
+  - VOD check: Look at the first 4 seconds of pace, any backwards movement after the first contact, and whether the player re-swings after each kill with a flash
+  - Exception: Shift-walking on the flank is fine at that point.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=8268s)
+  - ⚠ Coaches disagree: Icebox defense: Charlatan says be passive and hold from the site; Woohoojin says be aggressive early and do not fall back.
+- **W590** [Defense] Be faster to the pipes angle; if you and the attacker race with perfect execution the player coming through pipes wins and catches them off guard
+  - When: A race for pipes against an attacker such as Killjoy who is also taking the early position
+  - Why: The player who is already fighting the angle first gets the advantage; the execution of the initial task is what loses the round when strategy and mechanics are fine
+  - VOD check: Compare the clock when the defender reaches the pipes position with the attacker setup time
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=15120s)
+
+## Defense setup
+
+- **C1006** [Defense setup] Place the teleport in the corner on top of the screens, start the round hiding on tower, surprise enemies pushing through belt or A main (or when they are unaware of the peek), take a kill, teleport to screens, and pick one more safe fight before committing to 50/50s or fighting with teammates
+  - When: Chamber on A site of Icebox on defense
+  - Why: It gives a free early kill and safe retreat
+  - VOD check: Check the teleport placement and tower hide timing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=510s)
+- **C2282** [Defense setup] Do not default to B side on Icebox just because it is Viper; coach prefers playing A in the first round with a pistol strategy, because the default bomb site is harder to retake than the other site
+  - When: Viper on Icebox defense in the first round
+  - Why: Because of map design, retaking is harder on the default site, so defending it with the Viper wall is stronger
+  - VOD check: Check where Viper plays in round one on Icebox
+  - Exception: The coach says it is a first round plan only.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=40s)
+- **C2283** [Defense setup] Buy Frenzy or Classic and Shorty with Snake Bite, drop the wall, jiggle weapons into a corner created by the Viper wall, and wait there; when you hear enemies around corners or the pipes, activate the wall, let them pass, and peek or trade, then reposition at the back of the site
+  - When: Viper first round on Icebox with a Classic and Shorty strategy
+  - Why: Players rarely check the corner that Viper's wall creates, so you trade yourself or take two or more kills about 90 percent of the time, and it beats a default
+  - VOD check: Check whether the Viper activates the wall late and waits for enemies to pass instead of holding the corner passively
+  - Exception: Do not stay in place if enemies spam the corner.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=81s)
+- **C2290** [Defense setup] Keep the toxin (Toxic Screen) in the middle, keep it activated at the start of the round to apply pressure, and in some eco rounds use it to lurk or flank behind the enemies
+  - When: Viper on Icebox
+  - Why: Constant pressure on the middle disrupts enemy pushes
+  - VOD check: Check whether the Viper activates toxin at the start of rounds on Icebox
+  - Look for on screen: Look for the green poison cloud already on the ground at the defense spot within the first seconds of the round, and whether it is then activated.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=487s)
+- **C2312** [Defense setup] Throw one-way smokes on the pipes and use the ropes to jump to a position and wait for the right moment to surprise enemies, or pick them from the gap, and use shrouded step to surprise and delay the push
+  - When: Omen on Icebox defense in the first round hearing the push through the pipes
+  - Why: Omen finds opportunities to delay or stop the push
+  - VOD check: Check positions and timing of the surprise
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=720s)
+- **C2313** [Defense setup] Abuse off angles and position on top of the rafters and not below the site, using the verticality of A if teammates are below; when teleporting, a metal sound tells that the enemy is on the box
+  - When: Omen repositioning on A site on Icebox
+  - Why: Verticality gives angles and sound gives information
+  - VOD check: Check positions on the site
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=761s)
+- **C2315** [Defense setup] Expect the ultimate on A site, since on B there is nowhere to use it well; pick up a Judge, smoke, take the ropes, get into the smoke, wait for the ultimate to be planted, drop down and kill Killjoy and the plant, escape with one kill
+  - When: Enemy Killjoy has her ultimate on Icebox defense
+  - Why: The kill and plant delay the push even with one kill
+  - VOD check: Check if the defense reacts to enemy ultimates
+  - Look for on screen: Look for a defender getting up on the high position beside the dark smoke (ropes then smoke), waiting while the enemy Killjoy plants her ultimate, then dropping out of the smoke to kill the plant and Killjoy; check for a Judge in hand.
+  - Exception: Only when Killjoy has the ultimate.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=803s)
+- **C2642** [Defense setup] ADS with the gun model out of the way to see three angles from which enemies can engage, rather than hip fire where the gun blocks a quarter of the screen.
+  - When: Holding B site on Icebox from the bottom of the yellow crate, crouched, covering three angles
+  - Why: Gun models obstruct about one fourth of the screen and cannot be repositioned; ADS shrinks the model so you can see more angles with one crosshair placement.
+  - VOD check: Check whether the player holds multiple angles with a large gun model blocking view.
+  - Look for on screen: Check the player uses the crate position at B, crouched and ADS, covering three angles instead of hip fire.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dKQZhWNVY3g&t=364s)
+- **D0701** [Defense setup] Fight early space if no early utility is heard: sneak into a deep corner and hold
+  - When: Early gun round on Icebox as Viper
+  - Why: If they did not use utility at round start they may contact late; back off immediately if you hear a drone or many footsteps
+  - VOD check: Check whether the player backs off when hearing an early drone
+  - Look for on screen: At round start, check whether the Viper heads into the container yard toward a deep corner and holds it, and whether she backs off if a drone or other early utility is heard
+  - Exception: Risk is large; he assumed he would fight one or two not the team
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=412s)
+- **D1964** [Defense setup] Only one of you plays Yellow (the one with the Marshal) and the other plays closer; the Chamber with the teleport should be the close player; do not both hold Yellow unless you are baiting.
+  - When: Two defenders both want to hold Yellow on Icebox
+  - Why: One player should be close and the other far to cover the angles.
+  - VOD check: Look for two defenders in the same area.
+  - Exception: If one fights for the Yellow and the other goes after, it can work as a bait.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=159s)
+- **D1965** [Defense setup] Avoid playing top yellow every round unless you can one-tap; play close with a gun, or play your timing behind yellow and peek late for more consistency.
+  - When: Chamber considering holding top yellow
+  - Why: The angle from top yellow is hard to get kills from, and a jump peek, drone or jiggle forces a teleport that loses the position.
+  - VOD check: Check how often the Chamber loses the top yellow position to a single jiggle.
+  - Exception: If your crosshair placement is very good it can work.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=199s)
+- **D2045** [Defense setup] Almost always play Sage on a side toward A to delay with double slow and wall off the main; do not stay in mid as a body patrolling; make your Viper or KO cover mid and play toward anchor.
+  - When: Sage plays mid for info on defense
+  - Why: Playing mid for info gives no value apart from the fast-forward aggressive wall.
+  - VOD check: Look at where Sage is positioned each round.
+  - Exception: If you play mid you should slow and wall right away (the aggressive wall).
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=324s)
+
+## Economy
+
+- **C1176** [Economy] On defense start in mid, such as peeking tube with an Outlaw, and rotate fast between B and A. On attack against an eco enemy simply do a fast push onto A.
+  - When: Enemy is eco, half buy or bonus on Icebox.
+  - Why: Above 80 percent of eco enemy contact happens at mid or the B side, and they rarely make confident fast A pushes.
+  - VOD check: Check round starts vs enemy economy.
+  - Look for on screen: On defense versus an eco enemy, check the round starts with defenders pushing up through mid or tube toward the middle of the map and rotating quickly between B and A, matching the arrows from the bottom of the board; on attack, a fast A push
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=2187s)
+- **W158** [Economy] Overlap the rope sounds, silently tuck one player and let the other appear on Pipes to the scan.
+  - When: Two defenders expect a familiar A recon dart on a weak buy
+  - Why: Attackers may attribute the sound and scan to a single defender and miss the tucked player.
+  - VOD check: Rehearse the dismount audio and confirm only the intended player is scanned.
+  - Exception: Cavern’s setup depends on the opponent’s recon pattern. Do not force it against different clearing utility.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Qw-O8T3cHjI)
+- **W415** [Economy] Consider quick Mid cover and an early lurk to split B while the group pressures B Long.
+  - When: Viper is on a weak attacking buy against a stronger defense
+  - Why: A high-impact timing gives the weak buy another route to win besides an equal front-on fight.
+  - VOD check: Compare the orb timing, Mid route and first B Long contact.
+  - Exception: This was one proposed gamble. Do not repeat into demonstrated Mid traps.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Ql19A44au7s&t=1921s)
+
+## Economy and weapons
+
+- **C1433** [Economy and weapons] Buy Bulldog, Guardian or Outlaw, with the Bulldog as the best general choice for long-range fights and the Outlaw strong for body shots on common positions. Stinger is also fine.
+  - When: Bonus round or second round on Icebox after winning the pistol round
+  - Why: The Bulldog is strong on this map against Vandals and Phantoms for long-range gunfights.
+  - VOD check: Look at the weapons bought on the bonus round.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=877s)
+- **C1477** [Economy and weapons] Buy either Classic with a light shield and Snake Bite, Ghost with Snake Bite, or a Sheriff alone. Never play a Classic with a Molotov and poison cloud without the light shield. Prioritise the Snake Bite over poison cloud to stop the plant or defuse.
+  - When: Playing Viper in round one on Icebox defense
+  - Why: First rounds are explosive, the wall is already there for plans, and the molly is powerful to stop a plant or a defuse.
+  - VOD check: Look at the pistol round buy for Viper.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=561s)
+  - ⚠ Coaches disagree: Classic with light shield for Viper versus do not buy Classic with light shield.
+- **C1492** [Economy and weapons] Do not buy the Classic with light shield. Buy Snake Bite with a Ghost, or a Sheriff, with the wall.
+  - When: Viper first round on Icebox attack
+  - Why: Icebox is a medium to long range map and the Classic is not enough to fight on the rafters.
+  - VOD check: Look at the buy.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1977s)
+  - ⚠ Coaches disagree: Classic with light shield for Viper versus do not buy Classic with light shield.
+- **C1498** [Economy and weapons] Buy a Stinger in most rounds, a Spectre only in the second round after winning against eco enemies. Use Sheriff, Marshall, Outlaw, Bulldog or Guardian for half-buy or eco on this medium-long range map.
+  - When: Half-buy on Icebox
+  - Why: Spectre is hit or miss at the back of the site range.
+  - VOD check: Look at weapon buys.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=2344s)
+
+## Entry
+
+- **W145** [Entry] Look for a supported follow-up while the shield is active.
+  - When: Iso wins the opening duel from Belt or Pipes and has a live shield on a team hit
+  - Why: Waiting out the advantage can waste the chance to convert the opening into site control.
+  - VOD check: Check shield status, teammate spacing and the next contested lane.
+  - Exception: Do not chase into multiple defenders or assume historical shield mechanics still apply.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zSsq2hvKb6o&t=1580s)
+
+## Gunfight technique
+
+- **D1967** [Gunfight technique] Scale up tucked on the close wall side instead of holding W diagonally, then creep out; you avoid being exposed and can peek out to kill a corner player.
+  - When: Defender scaling up toward the Danger angle on Icebox after a scan
+  - Why: Walking diagonally exposes you to a horizontal swing and a weird timing where the enemy swings and tucks back.
+  - VOD check: Look for diagonal approaches into the Danger angle.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=384s)
+- **D2047** [Gunfight technique] Fake your bullet then drop down, because the enemy knows you are on Rafters, and then play around the cover in the box so the Jett cannot fight you, then swing past and wall off if you win.
+  - When: Defender on Rafters has been spotted and a fight was just taken
+  - Why: Dropping down changes the angle the enemy is aiming.
+  - VOD check: Look at what Sage does after revealing a position.
+  - Look for on screen: After a rafters fight check the next second: the player drops down or crouches to the box on the grating instead of holding the same rafters line and a Sage wall follows if the fight is won.
+  - Exception: It is a small thing and if the enemy is still planting it can work.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=488s)
+
+## Lurking
+
+- **D1803** [Lurking] Take kitchen control, call your teammates back, and hold the rotate from there: you can hear the rotators move from spawn to snowman and contest by going off the ledge, bouncing between the two angles.
+  - When: You killed the B anchor (Chamber) while lurking
+  - Why: Understand what opening you created: the B anchor is dead so B is open and the rotate is yours to hold; if it is a 3v2, take the free site and be vocal.
+  - VOD check: Check whether the lurk uses the opening after a kill or goes back the wrong way.
+  - Look for on screen: Check minimap dots after the Chamber kill: the player should be moving into the kitchen or left side of the map and not back toward A or spawn; red scribbles mark the area the coach cares about.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XK3oUsySayM&t=195s)
+- **W091** [Lurking] Activate it on some rounds without advancing, then use the familiar cue for a real move.
+  - When: Viper uses the same B screen on defaults
+  - Why: The screen alone becomes a less reliable indicator of presence.
+  - VOD check: Compare screen activation with actual B pressure across rounds.
+  - Exception: Reserve enough fuel for the main hit.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W-LTLtWAKA0&t=478s)
+- **W406** [Lurking] Test an earlier route under Tube toward B while tracking other sources of detection.
+  - When: The defending Sova repeatedly neglects Mid recon
+  - Why: An expected information check that never happens can leave a free timing before defenders adjust.
+  - VOD check: Verify prior recon paths and whether a trap or player still covers the route.
+  - Exception: An absent dart alone does not guarantee safe passage.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=J8wO-mv3kyk&t=1451s)
+
+## Plant
+
+- **W141** [Plant] Plan how to protect the plant before committing the execute, using available cover or Wingman.
+  - When: The team takes initial space yet repeatedly fails to plant
+  - Why: The defense can still win by denying the plant after conceding the approach.
+  - VOD check: Identify who is planting, who covers them and which denial tools remain.
+  - Exception: A wall or Wingman does not guarantee a safe plant.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RiEtwcYCK88&t=114s)
+
+## Post-plant
+
+- **C1689** [Post-plant] Plant the spike for the CT and play from the CT so only two angles to isolate; other positions have too many angles. Another idea is plant there and take the ropes to the kitchen when in numbers disadvantage to surprise enemies who do not clear city.
+  - When: One versus two, one versus three or one versus one on B site
+  - Why: Planting position decides how many angles you have to watch.
+  - VOD check: Check plant location.
+  - Look for on screen: Find the plant prompt and the spike icon on the HUD, then check which side of the B site the spike was planted and whether the player then holds from the CT side with only two angles; the frame does not itself prove the CT side.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=1283s)
+- **W2060** [Post-plant] Avoid standing in the yellow container in post-plant if another position is available
+  - When: Attackers have planted on Icebox and the post-plant positions are being picked
+  - Why: Yellow is an exposed spot that defenders can contest easily after the plant
+  - VOD check: Look for post-plant attackers who sit in yellow container and are killed as the retake arrives
+  - Exception: Only use yellow if the team has no other safe hold and has utility to cover it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=P5GEfkd49yw&t=1039s)
+
+## Practice
+
+- **W457** [Practice] Practice an Icebox double-satchel ultimate route in a custom lobby and preselect a usable launch when the ultimate is ready.
+  - When: A Raze player knows entry fundamentals but rarely combines satchels with Showstopper
+  - Why: The movement and timing need rehearsal before they can be coordinated with the team.
+  - VOD check: Check takeoff, destination, available cover and whether teammates can follow the disruption.
+  - Exception: This was a training challenge. Do not force an ultimate into clear counter-utility.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=tKBRprdzbus&t=432s)
+
+## Retake
+
+- **C1484** [Retake] Prepare for a hard A retake with many off angles and corners. If you hear a default plant close to you, throw the Molotov into the second box on the wall to cover the area and buy time for rotations, and play with teammates.
+  - When: Retaking A site versus B site on Icebox
+  - Why: B retake is much easier than A retake, and covering plant spots buys time.
+  - VOD check: Look for the Molotov lineup used to deny the plant.
+  - Look for on screen: Look at the rotation path after a B retake call: check whether defenders rotate B to A along that long route and where the Molotov is thrown if a default plant is heard near A.
+  - Exception: When you use improvised Molotov lineups, pay attention to map cracks.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1284s)
+- **W088** [Retake] Call a high-low swing and match the lower player’s timing.
+  - When: A teammate is low behind A site and you can reach Rafters
+  - Why: The opponent has to move their crosshair vertically between threats.
+  - VOD check: Check that both players see the same enemy at contact.
+  - Exception: Do not swing into obscuring utility alone.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W_T8IdrL-MY&t=299s)
+- **W089** [Retake] Approach 410 silently behind the screen before it falls.
+  - When: The team owns the front of A and Viper’s screen is about to drop
+  - Why: The screen can conceal an unexpected close retake position.
+  - VOD check: Compare the move to the screen drop and enemy audio cues.
+  - Exception: Check that the approach has been secured.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W_T8IdrL-MY&t=334s)
+
+## Rotations
+
+- **C2683** [Rotations] Go through mid when you can and think that someone can be in kitchen, tube or mid at all times; count the enemies and know where they are
+  - When: Rotating between A and B on Icebox
+  - Why: In Diamond and Immortal players love to sneak around and flank; mid awareness is the main problem of the map
+  - VOD check: Check whether the player checks mid on rotations and reacts to flankers
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=1000s)
+- **D2044** [Rotations] Rotate toward Screens and then wall off and play with the Classic (and wall off Maze), instead of rotating through rafters; rafters is good if you have a Deagle.
+  - When: Sage rotates from the site to cover with no one watching mid
+  - Why: Walling off Maze slows the enemy completely.
+  - VOD check: Check Sage's rotation routes.
+  - Exception: Rafters is fine with a Deagle.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=203s)
+- **W087** [Rotations] Consider an immediate A rotation while the last defender likely covers the Mid gap.
+  - When: A Mid defender is dead and three distinct opponents are seen at B
+  - Why: Kitchen, Boiler or Tube may need coverage after the pick.
+  - VOD check: Count distinct players and estimate how quickly A can be reinforced.
+  - Exception: With only two confirmed B, allow for an A anchor and clear accordingly.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=hwBL9m8COsA&t=178s)
+
+## Sage
+
+- **D2040** [Sage] Throw a more aggressive wall so teammates can go for kills; a defensive wall only makes them hold your site, while the aggressive one lets them cross and take more fights.
+  - When: Sage on Icebox defense when the team is down 4v5
+  - Why: The aggressive wall is how a down-numbers team makes plays.
+  - VOD check: Look at where the wall is placed in relation to the numbers.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=0s)
+- **D2041** [Sage] Throw your slows when delaying, and look only at the minimap and time your swing off your teammate's contact and callouts.
+  - When: Sage delaying a hit on Icebox with slow orbs
+  - Why: Slows are crucial for delay, and a swing off a teammate's contact makes your situation less claustrophobic.
+  - VOD check: Check whether Sage slows are used and swings are timed with teammates.
+  - Look for on screen: Look for Sage throwing slows before the delay and swinging off a teammate's contact call, not early
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=39s)
+- **D2042** [Sage] Throw the backside slow using the line-up (stand against the wall, aim at the top of the beam and throw) so teammates cannot be swung from backsite, and then get the wall back here; always do this backside slow when scaling A.
+  - When: Sage scaling A on Icebox with teammates
+  - Why: It stops an enemy swinging at your teammates while they scale, and lets you get the wall down.
+  - VOD check: Look for lineups on slows on this map.
+  - Look for on screen: Look for the standing spot against the wall, the crosshair on the top of the beam when the slow orb is thrown, and a backside slow thrown every time the team scales A
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=117s)
+- **D2043** [Sage] Show presence in mid instead of peeking B; peeking B rarely gets a kill because nobody pushes B, but mid gets kills from the person pushing.
+  - When: Sage wants to peek for info or a pick on defense
+  - Why: Mid is where enemies push so the information and kills are there.
+  - VOD check: Look at where Sage peeks and whether it gets anything.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=158s)
+- **D2046** [Sage] Place the wall straight (not diagonal) at the gen so attackers cannot get the angle on Screens, and then slow the right side after a fight; hold the slow.
+  - When: Sage walling the attackers scaling on Icebox
+  - Why: The straight wall keeps the angle off Screens and lets you tuck and play around.
+  - VOD check: Look at the wall shape and slow timing.
+  - Look for on screen: Look at the wall shape: it should run straight across the lane at the gen, not diagonal, so attackers cannot get the Screens angle, and then check for a slow on the right side
+  - Exception: You can leave a gap in the wall.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=404s)
+- **D2049** [Sage] Take the fight mid and call it, for example slow mid and double walk down, or trade the lurker and then Rez; it is powerful because they rarely go heavy mid.
+  - When: Sage with Resurrection on defense
+  - Why: You can kill or trade the one lurker and resurrect.
+  - VOD check: Check how Resurrection is used.
+  - Exception: Do not do it if they are heavy mid.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=600s)
+- **D2050** [Sage] Wall directly beneath yourself on Top Screens or at Maze so the enemy thinks you are closer and checks the wrong spot; tuck in the corner and hide.
+  - When: Sage on Top Screens
+  - Why: The enemy checks a closer spot because of the wall.
+  - VOD check: Look for a wall placed under the player.
+  - Look for on screen: Look for a Sage wall appearing below the player at Top Screens (or at Maze) on the minimap and the player tucked in the corner.
+  - Exception: Coach saw this from Austin.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=640s)
+
+## Sentinel
+
+- **W407** [Sentinel] Test turret coverage from Boiler, an Alarmbot under Tube and a Nanoswarm available for plant denial.
+  - When: Killjoy needs a repeatable setup covering Mid and a plant threat
+  - Why: The utility separates two information jobs and keeps a response for the plant.
+  - VOD check: Check the devices’ live ranges and which routes are actually seen from the setup.
+  - Exception: Verify current terrain and ability ranges before using this historical setup.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=J8wO-mv3kyk&t=1430s)
+
+## Smokes
+
+- **C2284** [Smokes] Do not place the wall in ways that block your own teammates' information; give the smoke to the enemies, not to your own side
+  - When: Viper placing wall on Icebox defense
+  - Why: A wall that blocks your teammates ruins their information
+  - VOD check: Check wall placement relative to teammates' vision
+  - Look for on screen: Check where the Viper wall line is relative to teammates' lines of sight on Icebox, and whether it blocks the defenders' own view
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=206s)
+- **D1581** [Smokes] Place smokes on top of things such as the top belt, top pipes or on top of the boxes, to cover the one-way and give a smoke that works with the Viper wall: the wall covers the close spots so smoke the higher spots. Dopai also mentions a one-way smoke on top nest that helps you pick enemies
+  - When: Omen smoking A or B site on Icebox on defense, especially with a Viper wall up
+  - Why: Smokes placed on top give you one-way fights and cover with the wall
+  - VOD check: Check where the Omen smokes land relative to belt, pipes, nest and boxes
+  - Exception: He says he is not sure about the exact placement for A and it may vary.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yv9wfYyxLuM&t=213s)
+- **W090** [Smokes] Consider leaving Nest visible so teammates can challenge plant spam.
+  - When: Planning Viper’s B screen with teammates able to hold Nest
+  - Why: A covered Nest player may fire on the planter without being traded.
+  - VOD check: Test whether teammates can actually punish the spam angle.
+  - Exception: Cover it if the team cannot contest it safely.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W-LTLtWAKA0&t=489s)
+
+## Sova
+
+- **D1945** [Sova] Use the line-up (one bounce, full charge) so the dart scans the far side safely; otherwise start from where your Omen is and drone, or jump peek; rarely dry peek the dart.
+  - When: Sova on Icebox attack throws a recon dart with no lineup
+  - Why: Chamber or Jett holding the angle punishes a dry-peeked dart.
+  - VOD check: Look for dry-peek darts that give no scan.
+  - Look for on screen: Look for Sova throwing from a fixed standing spot with a full-charge, one-bounce arrow and the scan revealing enemies; flag dry-peek arrows that give no scan
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=205s)
+- **D1946** [Sova] After the scan, drone right away so teammates can push with the wall and the enemy cannot fall back, with the goal of killing him.
+  - When: Sova dart scans an enemy (for example a Viper at Yellow) on Icebox
+  - Why: A scanned enemy without a Chamber teleport is stranded and killable if the team pushes.
+  - VOD check: Look for scans that give no follow-up push.
+  - Look for on screen: After the dart scans an enemy, look for a drone thrown right away and teammates pushing behind the wall; flag scans with no follow-up
+  - Exception: If the enemy has Chamber he may teleport away under pressure.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=245s)
+- **D1948** [Sova] Send the drone into the site earlier to get info for teammates, and consider a blind ult into the site on common angles when nobody is pushing, or after a drone tag.
+  - When: Sova on Icebox attack where the team sits around waiting
+  - Why: The drone info prevents plays such as an Omen dying to a re-smoked angle; the round would not have happened if you had droned earlier.
+  - VOD check: Check whether the Sova drone is used early on attack.
+  - Look for on screen: Check for a revealed enemy outline (drone tag or recon) and a bow ultimate going into the angle behind the yellow container early in the round, not after the team has waited.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=405s)
+
+## Utility
+
+- **C1481** [Utility] Place the cloud as a one-way smoke for your teammates on B site, which is better for retakes, rather than the other position, which is mostly for playing around it yourself.
+  - When: Placing the Viper poison cloud on defense
+  - Why: It is a one-way smoke for everything.
+  - VOD check: Look where the cloud is placed.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1087s)
+- **C1496** [Utility] Give your teammates the wall on the site they push, and use poison cloud to play with the enemy's mind. The most important A smoke is the one for the screens.
+  - When: Playing Viper on Icebox attack
+  - Why: Other A smokes are less relevant.
+  - VOD check: Check wall and cloud placement.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=2263s)
+- **D0698** [Utility] Toggle the wall so a teammate can fall back, drop it again to save fuel, combo molly and shock dart; when your util is up use it to limit where the enemy can be and pre aim those spots
+  - When: Viper wall and molly combination on a retake
+  - Why: Coordinating util lets you pre aim accurately
+  - VOD check: Check how Viper uses wall and fuel
+  - Look for on screen: Look for the green wall being toggled down or up during the retake and a molly or shock dart landing behind it, with the Viper keeping fuel.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=157s)
+- **W1778** [Utility] A forward placed orb is valid, especially when you play on site to hold; it still blocks the effective plant range
+  - When: Playing Viper on Icebox and placing the orb
+  - Why: He earlier thought the orb should be pulled back and admitted he was wrong after talking to coaches and analysts
+  - VOD check: Viper's orb is placed forward and still covers the plant spot
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=34s)
+- **W1781** [Utility] Use her ability to control both sides: put the wall up when teammates call it, aim to have the orb on B at minimum, and prefer playing A main choke where she can deal with it
+  - When: Choosing where to play Viper and where to put her wall and orb
+  - Why: Viper's strength is to control both sides; the A main choke is more reasonable for her than the huge B area
+  - VOD check: Viper takes both sides and the orb is thrown on B while she plays A
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=269s)
+- **W1783** [Utility] Normally the wall belongs on A because the retake is the real problem; only if you struggle with B and the enemy is not taking A move the wall to B long, but do not start there
+  - When: Playing Viper solo and deciding where the retake wall goes
+  - Why: A retake is usually the real problem on this map
+  - VOD check: Viper puts the wall on B long at the start of the round without a reason
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=369s)
+- **W2664** [Utility] Line up with the dot on the wall, aim between the two lines, one bar and no bounce, so the dart lands out on the belt and tags anyone there; use it as an occasional mix-up and not every round
+  - When: Sova player on defense wants a mix-up recon dart
+  - Why: The timing means an enemy who hops up does not get tagged, thinks you missed, then comes out and gets tagged
+  - VOD check: Look for the lineup being used as a one-time mix-up with a gun out ready to fight
+  - Exception: Not a throw every round dart.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c_3FWi_dYj0&t=266s)

@@ -1,0 +1,1170 @@
+# Agent: Viper
+
+190 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **D1583** [Agent usage] Dopai considers Omen better than Viper on Icebox, saying Omen gets double smokes and more TP options; Viper has a better lurk and solo play
+  - When: Choosing between Omen and Viper on Icebox
+  - Why: Omen teleports and smokes give more options on the map
+  - VOD check: Check the controller pick and what it is used for
+  - Exception: Dopai says Omen playing solo clutch is harder than Viper, and this is his opinion that a player disagreed with.
+  - said by charlatan, dopai (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=yv9wfYyxLuM&t=422s)
+- **B0297** [Agent usage] Stand your ground and take the first peeks without walling early. If you take damage, fall back and regen, then peek again and only pop the wall if they run closer.
+  - When: Playing Viper on defense with a regen shield and a weak early weapon (Classic, Ghost) against first peeks.
+  - Why: Walling too early hands the enemy free space; the regen shield means a lost peek is cheap.
+  - VOD check: Check if the Viper puts the wall up the moment contact starts instead of peeking first.
+  - Exception: When the enemy has pushed up close to you, popping the wall as an escape tool is fine.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=173s)
+  - ⚠ Coaches disagree: B0297 says do not wall early; D1917 and W1860 say throw the wall early or pre-round
+- **B0417** [Agent usage] Pop flashes through the Viper wall.
+  - When: Playing Skye with a Viper wall in front of enemies.
+  - Why: Many Skye players do not do these pop flashes but pop flashing is very good with Skye.
+  - VOD check: Check whether the Skye pop flashes through the wall.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro; [source](https://www.youtube.com/watch?v=UvY6LeJYz18&t=90s)
+- **C0476** [Agent usage] Use the wall to cover the site, split mid vision into segments and drop the poison cloud for the drop on B
+  - When: Playing Viper on Summit attack
+  - Why: Walls cover sectors one at a time
+  - VOD check: Check wall use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1168s)
+- **C0633** [Agent usage] Hierarchy given: Harbor is among the worst; Viper is mainly team play; Astra is too complicated and only worth mainning in high elo; Clove is decent and good if you do not want to learn another controller or rely on mechanics; Brimstone and Miks are similar and good on claustrophobic maps; Omen is the most versatile and self sustainable
+  - When: Choosing a controller for ranked solo queue
+  - Why: Based on solo carry potential and versatility in ranked
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TOFSAVqvQf4&t=797s)
+- **C0664** [Agent usage] Only play Viper solo on Breeze and Icebox; on other maps pair her with a second controller; Viper is team play oriented
+  - When: Playing Viper in ranked
+  - Why: Her nerfs cost her solo potential and attacking on maps like Bind without a second controller is nearly impossible
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): D tier for ranked solo queue.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=3468s)
+  - ⚠ Coaches disagree: C3227 says avoid Viper in solo queue everywhere; C0664 allows solo Viper on Breeze and Icebox
+- **C0757** [Agent usage] A Viper is no longer mandatory; a controller like Omen (or Clove as a solo controller) can work, and Omen gains many teleport plays here
+  - When: Picking a controller on reworked Breeze
+  - Why: The reworked map no longer depends on Viper walls to be playable
+  - VOD check: Look at the team composition and whether the controller choice suits the reworked map
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=736s)
+- **C0858** [Agent usage] A controller needs more than one smoke and some gimmick or power to be viable; one smoke is rarely enough for teammates, especially on defense; examples are Viper wall and ultimate, Brimstone three smokes and ultimate, Omen and Clove as the best solo controllers, and Astra fake smokes and Vault
+  - When: Evaluating whether a controller is viable in solo queue
+  - Why: Most players are in solo queue and cannot rely on teamplay
+  - VOD check: Check whether the controller's kit gives enough smokes per round for the team
+  - Exception: Patch/meta dependent (Harbor rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2l2xO0OVVDE&t=571s)
+- **C0925** [Agent usage] Pick Cipher or Chamber as sentinel, Gekko (then Breach or Fade) as initiator, Omen as controller, and Jett or Yoru as duelist; avoid Vyse and Sova below Immortal 1 and avoid double controller (Viper) below Immortal 3
+  - When: Solo queue pick on Corrode, rank below Immortal 1
+  - Why: Cipher tripwires and camera suit the paper-thin walls and setups; Chamber's teleport covers a choke; Gekko is versatile and self-sustaining; Omen has the highest win rate; Yoru teleports solve the slow rotations; Vyse and Sova are hard to carry with and double controller costs win rate in lower lobbies
+  - VOD check: Check the agent picks against the map and the player's rank and whether the pick fits the team
+  - Exception: Patch/meta dependent (Corrode guide). Almost any agent can work on this map; Sova is strong at Immortal 1 and above, Vyse is strong at Immortal 1 and above, and Clove or Astra are alternatives at high rank.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=30s)
+- **C1077** [Agent usage] Do not play Viper as a primary controller in solo queue (only on Breeze would the coach use her alone); prefer Omen up to Immortal 3, even on Icebox; Viper is good as a second controller
+  - When: Controller choice in solo queue
+  - Why: Playing a solo Viper makes it hard to win
+  - VOD check: Check how many controllers and agent choices are used
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=2105s)
+- **C1293** [Agent usage] Suppress cannot cancel abilities already deployed (Cipher, Killjoy, Viper, Skye, Phoenix, Vyse ultimate) but can cancel or prevent abilities being deployed (Jet, Neon, Raze, Sova, Gecko, Chamber ultimate) and disables their utility for 7 seconds. Yoru is invincible inside his ultimate and is the best counter.
+  - When: Using suppression from Tejo drone.
+  - Why: Know what suppress can stop.
+  - VOD check: Check suppress targets.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=281s)
+- **C1299** [Agent usage] It works like Breach ultimate but you control the start position and direction. It lands after 3 seconds, deals 60 damage per bomb, and is almost impossible to dodge vertically. The only consistent counter is to leave the ultimate completely. It combines with Breach and Fade ultimates and with or against Viper ultimate: it can cover the whole pit.
+  - When: Using Tejo ultimate.
+  - Why: Strong combination.
+  - VOD check: Check ultimate coverage.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=873s)
+- **C1301** [Agent usage] Tejo is a strong counter on open maps such as Abyss and Breeze against meta agents such as Cipher, Deadlock and Viper but not the best pick on those maps. The best maps are the claustrophobic ones: Bind, Sunset, Ascent, Split. On Fracture, Lotus, Haven, Pearl and Icebox he has decent solo carry potential.
+  - When: Choosing Tejo by map.
+  - Why: Map layout suits his delayed abilities.
+  - VOD check: Check agent-map fit.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=1147s)
+- **C1342** [Agent usage] Take more risk, such as setting a Yoru teleport for an outplay, instead of playing the default way.
+  - When: Numbers disadvantage in a post-plant, for example 3 versus 5 against a Viper ultimate
+  - Why: A default post-plant when behind will not give higher chances to win the round.
+  - VOD check: Check whether a team that is behind plays default or tries something.
+  - Look for on screen: When at a numbers disadvantage on Breeze A post-plant against Viper utility, check whether Yoru uses his teleport/outplay utility from angles like A Switch instead of holding passively.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=W-gIeZZuOu8&t=390s)
+- **C1422** [Agent usage] Pick a controller that is good for the specific map. In ranked, team composition does not matter beyond having a good controller for that map. On Icebox Omen is good up to Immortal 3, and from Immortal 3 learn Viper.
+  - When: Choosing a controller agent in ranked
+  - Why: A good map-appropriate controller matters more than a perfect composition.
+  - VOD check: Check whether the team has a controller suited to the map.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=82s)
+- **C1473** [Agent usage] Leave the comfort zone for two to three months, drop the static agents and play Omen. Invest about 400 to 500 hours on Omen.
+  - When: Player is stuck and plays passive agents like Killjoy, Cypher and Viper
+  - Why: Passive agents give too few high-action fights so the player never learns what a good engagement is, while Omen forces you to think and improves other agents too.
+  - VOD check: Look at whether the player avoids contested fights.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=165s)
+- **C1485** [Agent usage] Do not keep the wall active for too long. If you are not retaking, close it while your team rotates.
+  - When: Playing Viper after the nerf
+  - Why: Toxin and the wall cannot stay up for long.
+  - VOD check: Check when the wall is shut down.
+  - Exception: Patch/meta dependent (Viper nerf, video date not stated).
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1409s)
+- **C1523** [Agent usage] For a Platinum player: use an agent pool tied to the map. On Bind use Omen with Chamber secondary, Ascent Omen main with Chamber secondary, Split and Lotus Omen with Chamber secondary, Breeze Chamber with Viper secondary, Icebox Chamber main, and Sunset Omen or Chamber. Omen works up to Immortal 3 with good play; above that Viper is better.
+  - When: Player picks agents on different maps and wants a pool
+  - Why: Pick agents that fit the map so utility and the teleport suit the layout.
+  - VOD check: Check agent choice against the map being played.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=394s)
+- **C1589** [Agent usage] Do not touch Cipher in low Elo as you develop bad habits; use him as a fill-in from Ascendant 1 to Immortal 2 and a good main in high Elo; Clove is self-sustainable; Brimstone is map reliant (best on Pearl, Fracture, Bind) and works best in a double controller setup; Viper as solo controller only on Breeze and Icebox; Astra not before Immortal 3; Sage only a fill-in; Harbor is the worst.
+  - When: Choosing an immobile agent
+  - Why: Low-value kits teach bad habits or leave you without retakes.
+  - VOD check: Check agent choice for map and Elo.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1265s)
+- **C1754** [Agent usage] Only fill controllers; if you do not main a controller, learn Omen and Viper as secondary picks (Omen on every map, Viper on Breeze)
+  - When: Player queues agents and fills games, with a controller missing from the team
+  - Why: A team without a controller has about 20 percent lower win chance
+  - VOD check: Check agent select: is the team missing a controller and did the player pick a non-controller anyway
+  - Exception: Pick your mains normally when a teammate already has the controller
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=130s)
+- **C1755** [Agent usage] Use map-based picks: Omen first on Bind and Split, Omen and Phoenix on Lotus, Phoenix first on Ascent with Omen second, Yoru first on Haven, Yoru only on Breeze with Viper as the fill; on Sunset treat Omen and Phoenix equally and avoid Yoru
+  - When: Choosing between Omen, Yoru and Phoenix per map in solo queue
+  - Why: Omen has many executes and strategies on Bind and Split; Phoenix is a better duelist than Yoru on Lotus and Ascent; Yoru is underwhelming on Sunset; Breeze needs Viper
+  - VOD check: Check agent choice against the map being played
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=290s)
+- **C1883** [Agent usage] Position the teleport behind a box with a lineup and use it as a fake teleport to distract enemies when a teammate (for example Viper) goes alone; use a flash on the opposite side to fake your location when an Operator Raze is in the back site; use an improvised teleport to isolate and kill an Operator before the Jett connects
+  - When: Using Yoru teleport as a fake at round start
+  - Why: Fakes take attention off teammates and flashes from the opposite side fake your position
+  - VOD check: Check whether fakes are used to cover teammates
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1771s)
+- **C1927** [Agent usage] Viper is needed on Breeze and Pearl and recommended from Ascendant 1; Brimstone is a necessity on Bind and Fracture and is easy to learn; Sage is needed on Bind and Split but avoid filling her until Immortal 3; Astra has low solo carry potential up to Immortal 3 but is powerful after
+  - When: Controller picks by map
+  - Why: Some maps have strong requirements for specific controllers
+  - VOD check: Check controller picks per map
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=603s)
+- **C2181** [Agent usage] Use your ultimate when you have some kind of cover
+  - When: You play Viper
+  - Why: Cover makes the ultimate effective
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yfq58dRyET4&t=380s)
+- **C2508** [Agent usage] Group agents by similar gameplay: recon (Sova, Fade), immobile map control (Brimstone, Sage, Viper, Killjoy, Cipher, Astra), pop flash (Reyna, Yoru, KAY/O, Phoenix) and high mobility (Omen, Chamber, Jett, Raze, Neon)
+  - When: Grouping agents by playstyle (not by role) when picking a main
+  - Why: For example Chamber plays more like Jett than Sage
+  - VOD check: Not visible
+  - Exception: Tier placements are Patch/meta dependent (video date, Act 3 era).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=350s)
+- **C2546** [Agent usage] Fracture is the second worst map for Omen and Breeze is the worst; on Breeze play him only as a secondary or main duelist and have Viper as the controller
+  - When: Omen on Fracture and Breeze
+  - Why: Viper is must have on Breeze
+  - VOD check: Check team composition
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=745s)
+- **C2899** [Agent usage] Jett is good for grinding ranked solo queue, but readjust playstyle and positioning when Bucky and Stinger are nerfed or Sentinels and Viper are buffed. Reyna lets you focus on leading the team without thinking much about abilities or positioning.
+  - When: Choosing an agent to climb in solo queue
+  - Why: Agent power changes with balance patches, so playstyle must adapt. Reyna's simple kit frees attention for leading.
+  - VOD check: Check whether the player's Jett positioning still fits the current patch.
+  - Exception: Patch/meta dependent (2021-04-24).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=D0_AsJaJp78&t=1228s)
+- **C2902** [Agent usage] Avoid the highly immobile agents (Viper, Astra, Brimstone, Cipher, Killjoy, Sage) until about Immortal or Radiant level; pick a more mobile agent to learn on.
+  - When: Choosing a main agent in solo queue while below Immortal
+  - Why: The coach says these agents do not train reflexes, mechanics or map awareness, and the player depends heavily on allies since there is little they can do alone on attack.
+  - VOD check: Check which agent the player picks and whether they spend attack rounds waiting behind teammates instead of taking fights.
+  - Exception: Patch/meta dependent (video date). Coach states this is for solo queue climbing, not team play.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=120s)
+- **C3084** [Agent usage] Avoid Cipher, Viper, Sage and Killjoy in solo queue if you want to climb quickly
+  - When: Choosing agents for solo queue
+  - Why: Coach claims these are the worst solo queue picks and not even top players reach Radiant with Cypher solo
+  - VOD check: Look at agent pick versus impact on the round
+  - Exception: Cypher can work for duo or premade play according to the coach.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1516s)
+  - ⚠ Coaches disagree: C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+- **C3359** [Agent usage] Use the Viper pit ultimate on one site to bait enemies there, then rotate and push the other site fast while enemies are blinded on their minimap.
+  - When: Playing Viper and wanting to trick the enemy about which site you are on
+  - Why: Enemies inside the pit lose minimap information and teammates cannot see where Viper is, so the fake is believable and the rotation is hidden.
+  - VOD check: Check whether Viper uses her ultimate as a fake or fast-rotate tool and calls her position to teammates.
+  - Exception: Patch/meta dependent (2020-07-24, patch 1.04 Viper buffs).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=K0b-ZMuewoE&t=10s)
+- **C3380** [Agent usage] Prefer Cypher, Sage, Brimstone, Omen, Breach, Sova or Viper over Jett, Raze or Reyna, since duelists add little to team compositions beyond personal firepower.
+  - When: Choosing an agent in a coordinated team environment
+  - Why: Utility agents help the team more in organized play; the coach says Reyna in particular gives little in team play.
+  - VOD check: Check whether the team composition has enough utility and control in a coordinated game.
+  - Exception: Raze gives some extra firepower; coach's opinion in 2020 meta.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cJa2ttFF-0k&t=131s)
+- **C3545** [Agent usage] Pick agents with strong self-reliant abilities (Phoenix, Raze, Brimstone, Sage in the coach's list) for solo queue and agents that depend on coordination (Cypher, Sova, Viper, Breach) for a five stack or tournament play
+  - When: Choosing agents for solo queue versus a coordinated five stack
+  - Why: Team compositions and team play outweigh individual skill in coordinated play, while solo queue needs agents that carry without teammate follow-up
+  - VOD check: Check the agent picked vs the team's coordination level
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=82s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **C3551** [Agent usage] Use the smokes and the wall to retake or take sites, and plant with the ultimate; remember enemy reveal abilities (Cypher, Sova) expose you
+  - When: Playing Viper in a team
+  - Why: Viper has strong site control but is not invisible against reveal agents
+  - VOD check: Check whether the Viper plays around enemy reveal utility
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=724s)
+- **D0695** [Agent usage] Fast rotate: mollying early to show pressure then knifing out and running toward spawn, rotating immediately on first contact, as Nats does
+  - When: Playing Sentinel or Viper on defense
+  - Why: Fast rotating on Sentinel and Viper lets you catch fights on the real site
+  - VOD check: Check whether the sentinel player rotates early and has a second molly to rotate back
+  - Look for on screen: Look for the nAts sentinel playing the fast rotate in this Masters Tokyo 2023 Liquid round: molly thrown early, knife out, running back toward spawn, then a second molly to rotate back
+  - Exception: If the enemy waits out the molly and hits the other site, the turret shows it and you can use the second molly to rotate back
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=0s)
+- **D0697** [Agent usage] Spam a bit when the orb comes up, then rotate to A when contact is made; get into a ratty position on top of nest next to your smoke
+  - When: Viper on Icebox playing fast rotate
+  - Why: Knowing your smoke timing allows an unusual position and four kills
+  - VOD check: Check whether the Viper uses smoke timing to get an off angle
+  - Look for on screen: Check the Viper has the knife out and is moving through A Site around 1:24 after the first contact; then see whether she sets up on top of nest beside her smoke
+  - Exception: It is a fast rotate position and usually an anchor does this
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=120s)
+- **D1012** [Agent usage] Use creativity, not just lineups: follow one-way smokes as Omen and TP in unexpected situations, Astra pull back stars to isolate angles like a Jett smoke, and Viper orb drops that give a peek timing
+  - When: Using controller utility creatively
+  - Why: You do not have a flash or grenade, so you must be creative to get the advantage in duels, and cheese kills
+  - VOD check: Look for creative plays such as one-way follow, star pullbacks and orb drop peeks
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=360s)
+- **D1038** [Agent usage] Use one of three lineups from the same corner: (1) aim at the middle of the leaf and jump throw, (2) aim at the tip of the leaf and jump throw, (3) no jump, aim up from the leaf to about the middle of the object above and throw, biasing right not left, and it is lenient
+  - When: Throwing a Viper Molly from one corner at a fixed spot
+  - Why: The landings differ: one lands back in the area behind, another on top of the wall to deny the line of sight toward tunnel and hit the player there, and which to use depends on the situation
+  - VOD check: Look for the Viper Molly throw from this corner and where it lands
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=WFTYlL0pdLQ&t=150s)
+- **D1080** [Agent usage] Prefer Astra or Viper as the controller in solo queue over Omen and Brimstone.
+  - When: Solo queue player choosing a controller agent
+  - Why: Omen and Brimstone have to be close to the action to use their smokes, and their utility has delays, especially on defense; this is the coach's experience climbing on controller.
+  - VOD check: Check which controller the player picks and whether Omen or Brimstone smokes are placed late or from awkward positions compared with Astra stars or Viper wall and screen.
+  - Exception: Stated as the coach's own theory and experience, not a universal rule.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=u5FqZwCHf2Y&t=2s)
+  - ⚠ Coaches disagree: C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+  - ⚠ Coaches disagree: Prefer Astra in solo queue versus avoid Astra in solo queue until high elo
+- **D1194** [Agent usage] Hold the ultimate for the retake: with wall on mid and orb on B, to retake and defuse you need the ultimate on the bomb.
+  - When: Viper has wall on mid and orb on B and has not used the ultimate
+  - Why: Without the ult, retaking A and defusing becomes impossible to cover.
+  - VOD check: Check whether Viper saves the ult for a retake.
+  - Exception: This is the coach's guess at the pro's reasoning.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=249s)
+- **D1196** [Agent usage] Stay toward the brick area so that you can put the wall back up later in the round.
+  - When: Viper on attack not wanting to be too aggressive on the execute
+  - Why: Staying close to the wall lineup position lets you redeploy the wall.
+  - VOD check: Check Viper position and wall uptime.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=455s)
+- **D1222** [Agent usage] Dash through the orb for the most aggressive play; the coach says do this far more often.
+  - When: Jett facing an enemy Viper orb and a kill is available
+  - Why: It was the most aggressive play of the game and worked.
+  - VOD check: Look for passivity around orbs where dash was available.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qBwy3Mjm51A&t=684s)
+- **D1480** [Agent usage] Use post plant mollies to win rounds, since in solo queue you can choose to climb with them.
+  - When: Playing Brimstone or Viper in solo queue
+  - Why: Post plant mollies give consistent value.
+  - VOD check: Check whether the player uses Molly to deny defuse.
+  - Exception: Patch/meta dependent (video date unknown).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LQ9BBahlJf0&t=75s)
+- **W1087** [Agent usage] Give your teammate a call and ask when to wall; do not wall off the teammate's Operator angle, and wall after they take a shot if they prefer.
+  - When: Playing Viper while a teammate such as Chamber is holding an angle
+  - Why: Walling your own Operator or letting enemies cross through a gap loses fights; Woohoojin says he works with the teammate first before blaming them.
+  - VOD check: Viper wall that blocks a teammate's sightline or that goes up with no call during a rush.
+  - Exception: If the teammate does not respond after you have communicated, it is fine to blame them.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=557s)
+- **W1098** [Agent usage] Lurk with your Viper and use global utility, controlling the late B area, so the enemy cannot open the door and take Mound for free.
+  - When: Playing Viper attack in a double controller comp
+  - Why: With double controller, Viper has the tools for lurking and it is very strong, and watching your teammates die with no pressure applied is the result of not lurking.
+  - VOD check: Viper that never lurked in an attack half (zero of twelve rounds in this VOD).
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=1376s)
+- **W1147** [Agent usage] Usually push through the Viper hole rather than avoiding it, using the buddy system.
+  - When: Pushing into an enemy Viper wall (hole) on attack
+  - Why: A Viper wall asks attackers to either push into a wall or into four people; both are bad but pushing the Viper hole is generally the better of the two.
+  - VOD check: Attackers hesitating at the wall and wasting time instead of pushing together.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Y_7LG5uCK3Y&t=1424s)
+- **W1166** [Agent usage] Learn how other agents play, for example the Viper wall on Breeze, because it is designed for a purpose such as threatening a jump-up fight.
+  - When: Playing duelist or another role and not knowing how other agents' abilities are used
+  - Why: Even a duelist will meet Viper players who know how to throw the wall at higher ranks, so you need to know what the wall is built to do.
+  - VOD check: Player confused by or unprepared for a standard Viper wall.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=382s)
+- **W1249** [Agent usage] Do not throw it too early; throw it as the attackers come in, aiming to split them up and frag out; mostly avoid using the molly just to stall
+  - When: You play Viper (or another molly agent) and are about to throw a molly while the enemy is coming at you
+  - Why: A well-timed molly separates the enemies and forces them out; too many people use it to stall at the wrong time and it is rare that stalling is right
+  - VOD check: Molly is thrown before the enemy commits or while the enemy is still outside the area
+  - Exception: Sometimes you do want to stall with a molly, but it is rare.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=1007s)
+- **W1346** [Agent usage] Crouch at the front corner and use your ult to get plenty of room back, not as far forward as possible, and play out in the open rather than in the corner; do not tuck directly in a corner
+  - When: You are playing Viper and need space to plant while the enemy is nearby
+  - Why: The ult gives a decent amount of space to plant the bomb and still space to work with at the back
+  - VOD check: Viper stands in the corner where a clear or a wallbang hits her instead of in an open position with her ult
+  - Exception: It makes the plant a bit more stressful if you send it close.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=9928s)
+- **W1350** [Agent usage] Pick Viper and pair her with a second smoke agent such as Clove for double smokes on maps where that comp is strong
+  - When: Picking agents in a ranked or comp game when a teammate can lock a Sentinel and you want a team composition that is hard to read
+  - Why: Enemy teams in solo queue rarely know how to play against double smokes and are starved of information
+  - VOD check: Check the agent select and whether the team runs two smoke agents that cut off sightlines at the start of rounds
+  - Exception: Even without initiators the comp works best on maps where double smokes are good, so he does not use it on every map.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=yubl796pMLQ&t=41s)
+- **W1376** [Agent usage] Throw the wall and the orb, then fight instead of playing passively, and rotate and flank fast
+  - When: Playing Viper on defense on Breeze
+  - Why: Viper players are often too scared to take the fight after using utility; fast and aggressive play is what he praises
+  - VOD check: Check whether Viper uses wall and orb and then takes fights or stands back
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=234s)
+- **W1381** [Agent usage] Throw the orb as you lurk instead of using only a pistol, and consider the Ghost instead of the Sheriff for the lurk
+  - When: Lurking mid as Viper
+  - Why: The orb makes the lurk easier by giving cover; the orb is hard and needs practice
+  - VOD check: Check whether a lurking Viper uses the orb before the lurk fight
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=1041s)
+- **W1383** [Agent usage] Aim for quick body shots instead of careful head aim
+  - When: When your Viper ultimate has made the enemy defusers or holders drop to one health
+  - Why: Everything inside the ultimate is at 1 HP so a body shot kills them and controlled aiming wastes time
+  - VOD check: Check whether the player takes slow headshots while enemies are on one HP in the ultimate
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=1580s)
+- **W1619** [Agent usage] If the enemy commits to stopping your mid orb play, throw the orb up and go with your team, because that enemy has no impact on the rest of the round.
+  - When: Playing Viper and enemies are guarding against your mid orb play
+  - Why: A defender who is spending effort on stopping the orb play is not in the game elsewhere.
+  - VOD check: Viper throws the orb up and then joins the team while an enemy is held by it.
+  - said by woohoojin (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=6qxDapvpZMc&t=449s)
+- **W1859** [Agent usage] Play Viper on the weak side (the site with fewer defenders and harder for attackers to hit) and do not defend the strong side; use her stall utility to lock down chokes and help the other side with your wall or orb, as controllers play weak side and help strong side remotely
+  - When: You are playing Viper on defense
+  - Why: Viper has lots of stall utility and can control space alone, so it is wasted when she is positioned strong side with the rest of the team
+  - VOD check: Check which site Viper defends versus where the team has the most defenders
+  - Exception: On Haven the weak side is generally the C site, since it is hard to push out of the C long choke and one smoke can control it; on Breeze the weak side is generally B. Some maps like Fracture vary round to round.
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=DD9DUBq5wu8&t=641s)
+- **W1860** [Agent usage] Default your wall: throw the same wall every round before the round begins so it does not indicate where you will play, and use it to control space for the team
+  - When: You are playing Viper and especially when your team has a double controller
+  - Why: The default wall makes it hard for the enemy to read where you are, lets you start the round anywhere, and frees you to lurk or listen for timings
+  - VOD check: Check whether the Viper wall changes each round or is thrown late in a way that reveals the position
+  - Exception: On some maps such as Icebox default walls can be good even as a solo Viper.
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=DD9DUBq5wu8&t=1915s)
+  - ⚠ Coaches disagree: B0297 says do not wall early; D1917 and W1860 say throw the wall early or pre-round
+- **W1861** [Agent usage] Rat and lurk: play sneaky on offense, use utility that can be placed pre-round and put up for the team at any time from anywhere on the map, and anchor and lurk as a strong sentinel type
+  - When: You are playing Viper on offense
+  - Why: A Viper one trick should be one of the sneakiest players; playing like Brimstone with green utility is wasted
+  - VOD check: Check whether the Viper plays with the team on offense or lurks in a flank position
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=DD9DUBq5wu8&t=2344s)
+- **W1921** [Agent usage] Do not pick Clove on maps with long thin choke points such as Sunset, Breeze and Ascent; Icebox is the strongest map for Clove because of its vertical defensive strategies that give an advantage in dry engagements.
+  - When: A controller main is picking Clove instead of Omen or Viper
+  - Why: Clove has weak defensive holding power compared to other controllers, and abandoning Omen or Viper on long thin choke maps gives up a lot of holding power.
+  - VOD check: Check which controller was picked on Sunset, Breeze and Ascent and whether the team struggles to hold choke points without Omen or Viper smokes.
+  - Exception: Icebox is fine for Clove because the map verticality helps dry engagements.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-tZZLdfLOeY&t=197s)
+- **W2823** [Agent usage] Get aggressive after you have used your smokes: open doors, fight with the team and do not back away from corners; being crazy is the correct play when teammates are already fighting
+  - When: Controller player (Viper) on defense after using their smokes
+  - Why: Controllers below Radiant are too passive and hold back through fear; the lack of aggression costs fights, since the team is already committed
+  - VOD check: Viper backs up from a corner or does nothing while the whole team fights, even after her smokes are down
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=9eDqXULRpwI&t=36s)
+- **W3038** [Agent usage] Hold the Viper wall until the defuse so the defuser is walled off, instead of dropping it early.
+  - When: Pistol round on defense with a Viper and a planted spike being contested
+  - Why: Walling the bomb while defusing is very hard for the enemy to deal with on a pistol round.
+  - VOD check: Viper wall placed on the planted spike at defuse time on pistol round versus wall thrown away early.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DsBfg9uojCE&t=89s)
+- **W3184** [Agent usage] Stand off the most common spam axes, such as against a wall that is not on those lines.
+  - When: You are Viper after planting and have no good place to stand
+  - Why: The enemy spams straight along common axes; being off axis keeps you from being hit.
+  - VOD check: Viper standing on a spam line after the plant.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ussRBM9lNh8&t=1444s)
+- **W3227** [Agent usage] Unswing, take out the molly and jiggle toss it in that area instead of just swinging; use lineups only when they are good.
+  - When: You are Viper and an enemy ends up somewhere with no easy escape
+  - Why: The enemy either has to swing you or get mollied, so a close-range molly gets damage or a kill.
+  - VOD check: Viper swinging into an enemy instead of using the molly in the vicinity.
+  - Exception: If the molly lineup is bad, because of a weird wall angle, you might miss.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Lw4js1vMkF4&t=1324s)
+- **W701** [Agent usage] Consider playing Sova on this map because the agent has a lot of impact here, and Viper often struggles against the trips.
+  - When: Playing solo queue on Breeze when trying to climb.
+  - Why: Sova's recon and lineups break traps and have a large impact on the map.
+  - VOD check: Check the agent choice of the player on Breeze.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1307s)
+
+## Aim training
+
+- **B0298** [Aim training] Learn the three jump-throw levels: space then instant left click goes farthest; a slight delay (still rising) goes shorter; throwing while falling goes shortest. Use the farthest throw to land orbs cross-map.
+  - When: Trying to throw Viper orb lineups with jump throws.
+  - Why: Knowing the three distances makes jump-throw lineups much easier to learn and repeat; far throws can be done on every map.
+  - VOD check: Check whether the player uses jump throws and whether orbs land where intended.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=207s)
+
+## Attack
+
+- **C1158** [Attack] Prioritize the pathing that gets you into the safe two positions and fight from there. Never path from the right side unless you have cover such as Jet smoke or Cipher cages, because you are overexposed. Leave closing the switch to teammates since it is dangerous, and expect a peek out of the smoke. Develop lineups with Viper or Phoenix to flush enemies out of smoke.
+  - When: Pathing onto A site on Ascent.
+  - Why: Pathing from the right exposes you to many angles.
+  - VOD check: Check pathing into A.
+  - Look for on screen: Check that the attacker enters A along the arrowed lane into the two safe positions rather than from the right side, with cover (Jett smoke or Cipher cage) if they do use the right.
+  - Exception: Cover from utility changes this.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=690s)
+- **C1171** [Attack] Put a smoke on mid or tube (Viper poison cloud lineup or Omen smoke) with no gap left and right. This gives information, creates pressure, and later lets you flank or backstab from the smoke.
+  - When: Defaulting on Icebox attack with no plan or callouts.
+  - Why: Enemies do not know if you go mid or tube, especially without a Sentinel.
+  - VOD check: Check use of the mid smoke.
+  - Look for on screen: Check the smoke lands on mid or tube with no gap on the left or right, and that attackers later use it to flank or backstab.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1739s)
+- **C1172** [Attack] For A site the main smoke is the A smoke; for B site the main smoke is the back site CT smoke. With Viper use the wall to block CT vision or the B push wall across the tower blocking the right side and back site.
+  - When: Executing A or B site on Icebox.
+  - Why: One key smoke is enough.
+  - VOD check: Check execute smokes.
+  - Look for on screen: Check the A execute uses the main A smoke (and for B the back-site CT smoke); look for the A-marked box area as the smoke landing zone and confirm no gaps.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1822s)
+- **W1168** [Attack] Throw the Recon dart and drone out together: as you drone out the dart lands back and scans the Operator, so the Operator must break your drone and fall back, letting the team scale up.
+  - When: Attacking Breeze against an Operator holding A while the enemy plays Viper orb and trips on B
+  - Why: The Operator cannot fire two bullets at once, so the dart plus drone forces them to react and fall back and your team can push the site.
+  - VOD check: Sova on attack throwing only a drone and not using a dart combo against a known Operator.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=678s)
+- **W1321** [Attack] Use front-site smokes when you are taking front-site control and expect resistance (for example your team is contesting the front); use back-site smokes only when you are confident there is almost no resistance and you will take the whole site, such as after two picks and seeing no one else
+  - When: You attack a Bind site with Viper or controller smokes
+  - Why: The team is contesting front site and nobody pushes back site, so front-site smokes fit that round
+  - VOD check: Smokes are thrown to back site while the team is fighting in the front or the other way round
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=6933s)
+- **W1377** [Attack] Use the Viper wall to hop up, drop the orb on Nest or smoke Nest, take mid control and then choose a site to hit
+  - When: On attack with a double controller comp such as Viper plus Omen or Harbor and you want mid control
+  - Why: At higher ranks mid control opens both sites, and it works like taking mid control on Split
+  - VOD check: Check whether the team contests mid first with controller utility before choosing a site
+  - Exception: Mostly with double controller comps, which he says are the Breeze meta.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=648s)
+- **W1384** [Attack] Throw the wall so it cuts the yellow area in half and blocks off Nest, aiming from corner to corner on the mini map
+  - When: Throwing the Viper wall on attack towards the A site on Breeze
+  - Why: Nest control is not contestable for attackers any more and belongs to the defenders, so blocking it matters more than before
+  - VOD check: Check whether the wall covers the Nest angle at the beginning of the execute
+  - Exception: He says the old option to wall differently was when a lurker came up Nest, which no longer happens.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=1658s)
+- **W1633** [Attack] Put up the Viper wall, then shift walk out of it; the enemy has to fight you and cannot pop flash through the wall to punish you.
+  - When: Attacking Breeze against a team with no initiator, no pop flash and no drone or recon
+  - Why: Without initiators the defenders cannot clear or flash through the wall, so the wall gives a safe walk-out.
+  - VOD check: Attackers using a wall and shift walking out against defenders with no initiator.
+  - Exception: Does not apply if the defenders do have initiator utility.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=47s)
+- **W2463** [Attack] Go to B because they will have a hard time denying your plant
+  - When: The enemy team has no controller (no smokes) and a Sage, and your team has no Viper
+  - Why: With no controller and no smokes, the defenders cannot easily stop a plant on B
+  - VOD check: Check the enemy team comp at the start and which site the attackers choose
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=36s)
+- **W2473** [Attack] Contact: walk up with no utility and let the gunfight be the first point of contact instead of throwing util first.
+  - When: Taking mid on attack against a Viper mid anchor
+  - Why: Vipers usually do not pop the orb until they are spotted or hit by util; throwing util or a dog makes them instantly drop the orb, while a silent walk-up gets you much closer.
+  - VOD check: Look for attackers throwing util or a drone early and having Viper orb go up, versus a quiet group walk up mid.
+  - Exception: Against a team of equal skill he calls this the smarter slow play; against clearly weaker teams he says to disrespect them and test their A or B rather than play slow and disciplined.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=394s)
+  - ⚠ Coaches disagree: Walk up without utility versus throw utility in mid to pressure.
+- **W2480** [Attack] Throw the wall from deeper back instead of from the barriers so it covers a wider angle and gives defenders less space.
+  - When: Throwing the Viper wall on attack
+  - Why: A small position change that does not change the wall but leaves less room for defenders.
+  - VOD check: Compare wall position: from deep back versus right at the barriers.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=881s)
+- **W2481** [Attack] Throw the B-side wall and the mid-corner orb that blocks ropes and mail cross; let Cipher lurk A and contest top ramp with a cam and cages.
+  - When: Viper orb on attack with a Cipher in the team
+  - Why: Since the orb can no longer be picked up, this orb gets the most value: it blocks ropes fights, blocks mail cross, and lets you contact and wedge into the corner. The B wall also counters Omen one-way aggression because you can walk through it.
+  - VOD check: Check Viper wall and orb choices on attack: is orb corner mid thrown and is Cipher the A lurker.
+  - Exception: Without a Cipher, the Viper should wall A because you need A pressure; with Viper Omen Skye double duelist he says wall A and choose between the mid orb or B main orb. The B main orb outside garage he calls not as good anymore.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=962s)
+- **W2482** [Attack] Use target utility: dog or drone first to see where the enemy is, then target your smoke or stun where the info appeared.
+  - When: Executing with a Viper, Omen and recon agent comp
+  - Why: A smoke off the spot where the enemy was spotted isolates that player, whether there are one or two mid defenders, and forces help calls.
+  - VOD check: Look for smokes thrown blindly versus smokes placed where drone or dog just saw an enemy.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1044s)
+- **W2493** [Attack] Use Omen one-ways for post plant and to hold run-out; as Omen with Viper, contest mains and take control.
+  - When: Omen one-ways on Split
+  - Why: One-ways are great in post plant and for holding space, but attackers can see you so do not rely on fights from that angle.
+  - VOD check: Check one-way usage in post plant.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=2324s)
+- **W2496** [Attack] Contact mid with three players at once, send the best fragger first, and bait out the Viper orb then walk up and dog while the orb is down.
+  - When: Attacking mid with several players
+  - Why: Three players walking up together catch the Viper off guard; defenders who put up the orb for free gave up the contact play.
+  - VOD check: Look at group size on mid contact.
+  - Exception: He says do not contact death ball as a team of five, but take those 50/50 fights anyway since there are limited defender angles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=3114s)
+- **W3032** [Attack] Lurk mid, using the orb so the enemy cannot collect information on the other side and is forced down the tube.
+  - When: You play Viper on Icebox attack and the enemy has no initiator
+  - Why: Without an initiator the enemy has no means to scout past the orb, so tube is their only good option.
+  - VOD check: Check whether Viper lurks mid when the enemy has no initiator.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=vssSgc7c-us&t=153s)
+- **W3169** [Attack] Run forward, throw the lineup, orb up and then walk the hall aggressively, even knife out, instead of playing carefully.
+  - When: You play Viper on attack on Breeze and your team is coming out
+  - Why: Playing hall too passively puts the round on your team's shoulders; the aggression gets kills as the team fights.
+  - VOD check: Viper arriving late to hall or waiting while teammates take fights.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ussRBM9lNh8&t=346s)
+- **W3215** [Attack] Default the wall so enemies cannot read where you are going; do not keep it up only when you actually use it.
+  - When: You play Viper on Icebox attack and throw the B wall
+  - Why: The enemy reads your wall as an indicator of where you are going, and a Viper wall in a place that you do not need gives away your plan.
+  - VOD check: Viper wall placement making the same predictable read each round.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Lw4js1vMkF4&t=201s)
+- **W3218** [Attack] Put the wall up and down occasionally, including fake pushes, to play mind games; cut the line of sight of the enemy holder so he feels pressured.
+  - When: The Viper wall is always used the same way on B
+  - Why: If the wall never goes up he is relaxed; when it goes up and noise happens with no contact, he leaves or uses recon, which opens the site.
+  - VOD check: Viper wall only going up when the team pushes behind it, so there is no variety.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Lw4js1vMkF4&t=395s)
+- **W3398** [Attack] Go toward kitchen instead of dashing to snowman and midsite
+  - When: After killing the site Viper, choosing a route to mid or B
+  - Why: Kitchen is a hot spot in mid to B, and teammates do not need to worry about snowman after the site player is dead
+  - VOD check: Check the Jett route after killing the site defender
+  - Exception: He does not hate the snowman route because it worked.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=OcV-kZnClrc&t=168s)
+- **W872** [Attack] Have Viper throw her wall at the very start of the round so it covers mid to A, then gather the team at elbow, shift walk with no noise, and pop B together
+  - When: B execute on Breeze where the team wants to pop B and flood out of B site
+  - Why: The wall at round start pulls enemies out of their tunnel setup, and a quiet gathered team can then flood B site together
+  - VOD check: Attack on Breeze where Viper wall is thrown late or the team arrives at B in pieces with footsteps
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ctrl3PhP0bU&t=100s)
+
+## Attack execution
+
+- **C1305** [Attack execution] Scout first with the drone to find and suppress the Viper or other controller, then bombard the common defender angles with missiles and add a stun inside the lamps or on the site.
+  - When: Attacking A site on Bind with Tejo
+  - Why: Combining reveal, suppress, missile denial and stun takes extra space in a safe way and removes the defender's smoke or wall utility from the fight.
+  - VOD check: Look for the order drone, then missiles on common angles, then stun, before the team enters A.
+  - Look for on screen: Look for the Tejo opening the circular map overlay and placing missile strikes on common defender angles in A site after the drone scout; check stun placement near the lamps follows the missiles before the team enters A
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=961s)
+- **C1431** [Attack execution] Use your utility mostly for yourself and for hurting the enemies. Do not stack smokes if Viper already does the wall. Buy paranoia and two smokes instead of steps, drop down and clear angles, take the ropes, use a one-way for the rafters and surprise.
+  - When: Double controller (Omen and Viper) on Icebox
+  - Why: Avoid duplicate smoke coverage with a second controller.
+  - VOD check: Check for stacked smokes when two controllers are present.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=718s)
+- **C1500** [Attack execution] Open the wall for teammates so they cross the area without fighting, then fight the enemies together.
+  - When: Pushing B on Icebox as Viper
+  - Why: Your teammates may die in a 50 versus 50 fight.
+  - VOD check: Check wall use.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=2524s)
+- **C1881** [Attack execution] Buy Ghost, flash and fake out, or fake out and two teleports; push B for three rounds in a row to create an unpredictable pattern, then fake in the fourth round
+  - When: Attacking Breeze round one with Yoru and when the enemy has no Sentinel or Viper
+  - Why: Repeating one site three times builds mental pressure on one site and the fake works in the fourth round
+  - VOD check: Check pattern of site pushes
+  - Exception: Only when map design and compositions allow
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1652s)
+- **C2002** [Attack execution] Be unpredictable. Change your play or execute slightly if a play fails twice in a row, and apply small micro-changes even when something works
+  - When: The enemy team has run the same execute that already failed two times (same Jett updraft, Viper wall, plant spot and Chamber lurk)
+  - Why: You cannot execute a site five times the same way, enemies counter predictable plays
+  - VOD check: Team repeats the identical execute after it failed twice
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=577s)
+- **C2551** [Attack execution] Go through the cave, not the shop; jump spot enemies or pick them from the elevated position; place a smoke on top of the bridge for post plant and to cover angles, a mid air smoke, flash the left or right (right if enemies may hold the corner waiting for your teleport), and teleport as the smoke goes down; then place your crosshair where you saw enemies in previous rounds
+  - When: Pushing A site on Breeze as secondary duelist with a Viper smoke
+  - Why: The shop has Operator and shotgun danger, and dying in cave to an Operator is avoidable
+  - VOD check: Look for pushing A through cave versus shop
+  - Look for on screen: Check the Omen plays as a duelist when another controller is present, not as a smoker.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=1265s)
+- **C2708** [Attack execution] Do not push A main or B main; take mid or the short area instead
+  - When: First round on attack on Ascent against a team with Viper, Killjoy and Sage
+  - Why: The coach says pushing the main entrances into Viper, Killjoy and Sage utility in round one is a bad idea (his sentence is cut off, the reason is implied)
+  - VOD check: Check whether the team runs into A main or B main on round one against that composition
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AnHDMOUjZ4c&t=70s)
+  - ⚠ Coaches disagree: C0165 and C1182 push or clear through main first, C2708 says do not push A or B main
+- **C3610** [Attack execution] Use the toxin screen from the leaf spot with the lineup: aim at the corner of the leaf and put the line ending against the corner of the building wall so the wall covers the heaven side of A site and blocks vision from the ramp and above A rafters; then clear corners and enter with the team and use other smokes.
+  - When: Attacking Split A site as Viper
+  - Why: The one ability covers the heaven side, so you only need to clear the site corners.
+  - VOD check: Check Viper's wall placement and whether the team enters while it is active.
+  - Look for on screen: Look for Viper standing by the leaf spot at the fence and putting the wall line on the leaf corner, with the team entering A while the wall is up
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=1202s)
+- **D0704** [Attack execution] Throw the util for teammates and try to go with them, then play close to your smoke; if the wall delays you, wait a fuel cycle before pushing
+  - When: Viper on Icebox attack
+  - Why: You throw utility for teammates and not lurking
+  - VOD check: None observable
+  - Look for on screen: At round time around 1:04 with the Viper at A Site, check for liquid or fuel pools on screen and the Viper next to her smoke waiting to move with teammates rather than ahead of them
+  - Exception: If you are slowed and not close to the team, everything is delayed
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=560s)
+- **D1179** [Attack execution] Expect offense to be hard; take space and work the map, keep playing aggressive post-plant positioning even if it has not worked yet.
+  - When: Attacking with a team comp that has no walls against Viper and Harbor
+  - Why: The comp and enemy walls make offense hard; the aggressive positioning is a good play that needs only the shot.
+  - VOD check: Look at post-plant positioning aggression.
+  - said by dopai (agreement 1); coached rank: Bronze 3; [source](https://www.youtube.com/watch?v=kJLWW6tMQTE&t=805s)
+- **D1197** [Attack execution] Use a lineup from the barrier aiming high so the wall blocks the mid cross and jump up while leaving elbow open to walk down; do not line the wall up with the right side of the wooden box because the enemy can still jump up; use the poison orb for the other angle.
+  - When: Viper wall lineup to block the hit on B on Breeze (jump up and elbow)
+  - Why: The better lineup blocks jump up and elbow and lets you walk down elbow; the box lineup does not block jump up.
+  - VOD check: Check whether the wall lands to block jump up and open elbow.
+  - Look for on screen: Look for a Viper wall lined up from the barrier with the crosshair aimed high; check that the right side of the wooden box does not leave a jump-up line open.
+  - Exception: Not super specific; coach says a rough aim point is enough.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=584s)
+- **D1216** [Attack execution] Use the aggressive wall to take space: push up into the yellow area, walk up the pillar and go wide left; do not sit AFK holding on the site.
+  - When: Duelist attacking on Breeze with a Viper wall that is meant as an aggressive wall
+  - Why: The point of an aggressive wall is to take space, and the duelist who only holds gives up the benefit; the coach says he lacks the concept of taking space.
+  - VOD check: Look for the duelist standing still behind the wall instead of pushing the space it covers.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qBwy3Mjm51A&t=0s)
+- **D1679** [Attack execution] Do not push into the other side alone; wait for the Viper wall and go together with the team.
+  - When: Your team's Viper wall and teammates are going toward one site while you are on the other side
+  - Why: A lone push has no support from Neon, Cypher or Viper, who are all going to the other side, so you get isolated and traded for nothing.
+  - VOD check: Check where teammates are on the minimap when the player pushes; flag pushes made away from every teammate.
+  - Look for on screen: Check the minimap when the player steps through A Door to confirm whether teammates are nearby or grouped on the far side of the map.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SKQjNTkBhLk&t=110s)
+- **W1637** [Attack execution] Send one lurker, for example the Viper, to elbow or B and blast the wall; the defenders rotate and make noise and the lurker or the team gets a free kill or plant.
+  - When: Attacking a team that rotates very quickly
+  - Why: Quick rotators are drawn to the contact and the lurker punishes the rotation.
+  - VOD check: Attackers with no lurker against a team that rotates fast.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=309s)
+
+## Communication
+
+- **B0255** [Communication] Call where the Viper wall is (for example Viper wall A or Viper wall B) and read whether the enemy keeps hitting with the wall or the Viper is lurking with it.
+  - When: Playing against a Viper on Breeze
+  - Why: Breeze teams normally hit with their Viper wall, so the call gives the team a read on the enemy.
+  - VOD check: Check whether the team calls the Viper wall position each round.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FZESsnkwUyw&t=422s)
+
+## Controller
+
+- **W513** [Controller] Place the orb on A and the wall on B, and tell Phoenix to play with you in the open space.
+  - When: A Viper team has a Phoenix with a pop flash on Pearl
+  - Why: The pop flash and the wall together make a large open space easier to fight for.
+  - VOD check: Check whether flashes and walls were coordinated.
+  - Exception: Check the current agent kit.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=G0lLTBhEqiQ&t=1560s)
+
+## Defense
+
+- **C1152** [Defense] Camp behind a box that is no longer cleared, smoke enemies pushing A, wait for the switch hitter, peek him and kill him, teleport away, and play a retake. With Cipher use trips and a cage and play from short smoke. Works with Omen, Yoru, Jet or Viper dash.
+  - When: A passive setup with teleport or movement agents, when you cannot fight for market control.
+  - Why: Players do not expect anyone to play there and it gives a free kill, then you retake with teammates.
+  - VOD check: Check whether the player uses passive setups when team will not fight for control.
+  - Look for on screen: On a passive setup, check whether the player sits near A Rafters behind a box in a safe off-angle with a teleport or smoke for escape, instead of fighting for market control
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=393s)
+- **C1478** [Defense] Make the wall thin and believable so enemies think no one can hide there, save enough toxin, hide looking into the wall, let enemies pass, then use timing for easy kills. Use a Molotov on the belt to support teammates if they are pushed.
+  - When: Viper first round on Icebox defense, first strategy
+  - Why: Enemies believe the position is empty.
+  - VOD check: Look for the hide position and timing.
+  - Look for on screen: Look for a thin green wall up while Viper hides looking at it and lets enemies pass before firing; check toxin remaining and the Molotov placed on the belt for teammates.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=639s)
+- **C1479** [Defense] Place the wall a bit curved over the generator and play on the nest. Wait until enemies execute, then open the wall, get behind it and surprise them as they move through the pipes, then reposition and isolate 1 versus 1 fights. Use a Molotov to deny space on the right after you open the wall.
+  - When: Viper first round on Icebox defense, second strategy
+  - Why: Enemies cannot see you through the wall until you open it.
+  - VOD check: Look for the wall shape and surprise timing.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=800s)
+- **C1480** [Defense] Hide on top of the A nest with a Ghost and a Molotov, and as enemies cross the key positions open the wall and kill them, then go up for more kills. The coach uses this type of play with almost every agent in a different way.
+  - When: Viper first round on Icebox defense, third strategy
+  - Why: If you do not show yourself for 20 or 30 seconds enemies do not clear that spot, since they cannot hold their crosshair at the rafters while also being exposed.
+  - VOD check: Look for the hide position and timing.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=883s)
+- **D0079** [Defense] Throw a molly for anti flood, for example to deny the area the enemy floods into, and communicate with the Viper so the orb or ult comes down at the right time.
+  - When: Defending against a flood on Corrode with a Phoenix or any molly agent
+  - Why: The enemy floods in when your site utility is away, and a molly denies the flood space.
+  - VOD check: Check whether the defender has a molly or utility ready when the enemy flood happens.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=857s)
+- **D0178** [Defense] Place the poison orb on C long rather than mid site.
+  - When: Viper holds C on defense on Haven.
+  - Why: With the orb on C long you can decay enemies as they come out, so everyone arrives weakened.
+  - VOD check: Check where the viper orb lands on C site and what enemies are hit by it.
+  - Look for on screen: Look for where the green orb lands on C and whether enemies standing in it are hit while the purple smoke blocks the attacker lane.
+  - Exception: Mid site placement can be refreshed more easily, which is why many players use it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=2512s)
+- **D1648** [Defense] Use the wall to test the space together with the molly, contesting the site entrance; if you are not contesting the space with molly and just jump peeking, the wall loses value, so hold it instead of using it early
+  - When: Viper holding B site on Pearl and deciding when to place the wall
+  - Why: The wall's value comes from testing the entrance space and when you are not walling early it is stronger held
+  - VOD check: Check whether the Viper uses the wall at round start or holds it for the rotation
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fWa_xoA7CpQ&t=0s)
+- **D1649** [Defense] React with the molly immediately on the sound, peek out for a jiggle molly on the left side or right side; do not wait for the wall to come up before countering; your first instinct to counter should be molly
+  - When: Viper hears an enemy execute on Pearl B (grenade and smokes drop)
+  - Why: A late molly reaction lets the planter stick the plant
+  - VOD check: Check the delay between the execute sound and the molly use
+  - Look for on screen: On the execute sound (grenade and smokes landing at B), look for the molly thrown or a peek toward the far orange-lit crate area across the site within about a second, before any wall comes up.
+  - Exception: Dopai accepts waiting for the wall if you are playing safe.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fWa_xoA7CpQ&t=116s)
+- **D1650** [Defense] Play toward elbow and double up elbow with your teammate, molly it and hold elbow down for the round; Pros delay and hold elbow the entire round and stay alive instead of playing beside the site
+  - When: Viper or defender on Pearl is spotted and falls back, with Killjoy or another anchor
+  - Why: Doubling up on elbow is more consistent and keeps you alive
+  - VOD check: Check where the defenders reposition when spotted
+  - Exception: It did not matter in this round because they converted anyway.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fWa_xoA7CpQ&t=155s)
+- **D1816** [Defense] Play Omen: smoke bottom mid every round, teleport to top tube or toward mid for a better timing, flash yellow, smoke Rafters, and TP into your smoke; take an early fight and fall back, TPing between spots.
+  - When: Playing defense on Icebox in solo queue and choosing between Omen and Viper
+  - Why: Omen gives easy flashes and fast repositioning without the risk of dying to a peek; coach believes Omen is better than Viper on this map in solo queue.
+  - VOD check: Check the agent choice, smoke spots and teleport usage on Icebox defense.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=485s)
+- **W094** [Defense] Set B orb promptly before rotating to the A wall and prepare to stall the stairs.
+  - When: Viper intends to anchor A while helping B
+  - Why: The early setup lets one controller support both entrances.
+  - VOD check: Check arrival at A before the barrier drops.
+  - Exception: Verify setup timing and current ability restrictions.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=j3IXo8ek-0E&t=78s)
+- **W095** [Defense] Use the Mid screen to contest Doors and ask a teammate in Art to break recon.
+  - When: The opponents repeatedly rush Mid against Viper
+  - Why: A hidden close position fails if a dart or Haunt reveals it uncontested.
+  - VOD check: Check recon coverage, the Art player and the timing of the wall.
+  - Exception: Avoid repeating a revealed position.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=j3IXo8ek-0E&t=137s)
+- **W1082** [Defense] Do not leave the box unless you kill one enemy; instead put your orb up, move to the Bend position early (even using a Molly early to buy time), and fight from there. Do not give up the site to play for retake.
+  - When: Playing Viper on C site on Lotus when the enemy rushes your site
+  - Why: Leaving the site alone gives up the position to the whole team, and fixing an orb or wall detail while being rushed wastes time.
+  - VOD check: Viper leaving the C box and giving the site to a rush while a teammate such as Chamber is holding with them.
+  - Exception: Leave the box only if you or a teammate already killed one enemy or you have 1v1 control of the next fight.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=221s)
+- **W1779** [Defense] Line the wall so a piece lands on the edge and blocks rafters, and throw it pretty round so the retake team can come down more safely
+  - When: Retaking A on Icebox with Viper's wall up
+  - Why: The piece on the edge blocks the exposed rafters sightline, making the retake safer
+  - VOD check: Viper wall on A leaves rafters exposed and retakers die from there
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=102s)
+- **W2042** [Defense] Use the Viper mid wall; it is strong against teams that test mid very often.
+  - When: You play Viper on Pearl defense against a team that tests mid frequently
+  - Why: The mid wall slows and punishes mid pressure; this is in his Viper Pearl guide.
+  - VOD check: Check whether the Viper uses the mid wall when the enemy team repeatedly tests mid.
+  - said by woohoojin (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=7DHqo71v3H0&t=1240s)
+- **W2476** [Defense] Orb mid to deny it outright every round; a one-way orb on mail gives up mid space and is only acceptable in ranked.
+  - When: Viper playing mid on defense
+  - Why: Denying mid outright is objectively the best option. A one-way orb on mail gives the enemy mid, ropes and lots of free space, and any decent team will bait the orb or just smoke it and take ropes.
+  - VOD check: Look at Viper throwing a mail one-way orb and the enemy walking through ropes and mid freely with no fight.
+  - Exception: In ranked, where teammates often default fast and do not play slow lurk-heavy, the mail one-way orb can be fine; he still prefers the mid denial orb.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=638s)
+- **W2479** [Defense] Let other players take the aggressive play; Viper should stay as the mid anchor and bait by jump spotting and orbing rather than taking fights herself.
+  - When: Viper deciding to be aggressive on defense
+  - Why: Viper sells the idea that mid is solo-held with quick rotates; she cannot be easily pushed off the orb, so she should stay the baiting anchor.
+  - VOD check: Look for Viper leaving mid to take fights and the defense losing control of mid.
+  - Exception: She can call for an aggressive play and a duelist can walk down while she baits.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=841s)
+- **W2487** [Defense] Dog only when Cipher cages are popped and he threatens to cross, or when the wall has been up several seconds; do not dog as soon as it goes up.
+  - When: Using Skye dog to counter a Viper wall or Cipher lurk
+  - Why: People bait the dog with tapping the wall; letting them feel comfortable means a solo Cipher walks up and you can fight him.
+  - VOD check: Watch dog timing versus wall taps and cage pops.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1517s)
+- **W2491** [Defense] Aim the mid orb at the bottom of the tile so it lands fast; throw the wall from ropes with a step to the side so it blocks more of top ramp but leaves a corner to play.
+  - When: Viper orbs and walls on defense
+  - Why: Faster orb and blocking top ramp more.
+  - VOD check: Check wall and orb positions on defense.
+  - Exception: Do not throw the wall from the corner because top ramp will be gapped.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=2033s)
+
+## Defense setup
+
+- **B0421** [Defense setup] Do not start in the same position each time; plan with your Waylay, for example when they do a ramp use the Yoru TPs, if he does this go through the Viper wall.
+  - When: Starting in the same position every round, including on pistol round.
+  - Why: It is a bad habit and makes you predictable.
+  - VOD check: Check the player's start position across rounds.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro; [source](https://www.youtube.com/watch?v=UvY6LeJYz18&t=297s)
+- **C2282** [Defense setup] Do not default to B side on Icebox just because it is Viper; coach prefers playing A in the first round with a pistol strategy, because the default bomb site is harder to retake than the other site
+  - When: Viper on Icebox defense in the first round
+  - Why: Because of map design, retaking is harder on the default site, so defending it with the Viper wall is stronger
+  - VOD check: Check where Viper plays in round one on Icebox
+  - Exception: The coach says it is a first round plan only.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=40s)
+- **C2283** [Defense setup] Buy Frenzy or Classic and Shorty with Snake Bite, drop the wall, jiggle weapons into a corner created by the Viper wall, and wait there; when you hear enemies around corners or the pipes, activate the wall, let them pass, and peek or trade, then reposition at the back of the site
+  - When: Viper first round on Icebox with a Classic and Shorty strategy
+  - Why: Players rarely check the corner that Viper's wall creates, so you trade yourself or take two or more kills about 90 percent of the time, and it beats a default
+  - VOD check: Check whether the Viper activates the wall late and waits for enemies to pass instead of holding the corner passively
+  - Exception: Do not stay in place if enemies spam the corner.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=81s)
+- **C2290** [Defense setup] Keep the toxin (Toxic Screen) in the middle, keep it activated at the start of the round to apply pressure, and in some eco rounds use it to lurk or flank behind the enemies
+  - When: Viper on Icebox
+  - Why: Constant pressure on the middle disrupts enemy pushes
+  - VOD check: Check whether the Viper activates toxin at the start of rounds on Icebox
+  - Look for on screen: Look for the green poison cloud already on the ground at the defense spot within the first seconds of the round, and whether it is then activated.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=487s)
+- **D0701** [Defense setup] Fight early space if no early utility is heard: sneak into a deep corner and hold
+  - When: Early gun round on Icebox as Viper
+  - Why: If they did not use utility at round start they may contact late; back off immediately if you hear a drone or many footsteps
+  - VOD check: Check whether the player backs off when hearing an early drone
+  - Look for on screen: At round start, check whether the Viper heads into the container yard toward a deep corner and holds it, and whether she backs off if a drone or other early utility is heard
+  - Exception: Risk is large; he assumed he would fight one or two not the team
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=412s)
+- **D1849** [Defense setup] Stop the early take by establishing strong control of the main entrance with slowing utility, for example Viper and Sage together using slow and molly, rather than conceding the area.
+  - When: Defenders keep losing the same site early in the half
+  - Why: Defense is harder than attack, so early utility that slows the enemy take buys time and info.
+  - VOD check: Check whether defenders concede the main entrance without using slow or molly utility.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8Maxc5y4mnU&t=653s)
+- **D1998** [Defense setup] Open the door or pinch at the same time as your teammates execute, pressuring so the enemy Chamber turns around; time your pinch faster and ask for utility.
+  - When: Enemy Viper wall goes up and the Skye dog is clearing back site
+  - Why: Pressure while teammates execute can make an enemy look at you and die.
+  - VOD check: Check the pinch timing compared to the execute.
+  - Look for on screen: Check whether the A Hall player times their door push/pinch with the teammates executing on site on the minimap.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=847s)
+- **D2045** [Defense setup] Almost always play Sage on a side toward A to delay with double slow and wall off the main; do not stay in mid as a body patrolling; make your Viper or KO cover mid and play toward anchor.
+  - When: Sage plays mid for info on defense
+  - Why: Playing mid for info gives no value apart from the fast-forward aggressive wall.
+  - VOD check: Look at where Sage is positioned each round.
+  - Exception: If you play mid you should slow and wall right away (the aggressive wall).
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=324s)
+
+## Economy
+
+- **W1526** [Economy] Do not spend an expensive ultimate such as Viper's pit on an eco round.
+  - When: Enemy team is on an eco round and you have a high value ultimate like Viper's
+  - Why: The ultimate is wasted against low-value guns and the team will not have it for a real round.
+  - VOD check: Viper or other ultimate used on a round where the enemy has no rifles.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=sWZ06LKytac&t=4824s)
+- **W2154** [Economy] Buy a Shorty on every map except Breeze; on Breeze buy it only if Viper's ultimate is online
+  - When: You have extra money after buying a rifle
+  - Why: When you get the pick it lets you go ropes, wall up and bunny hop in with the Shorty for infinite conversion, and is also useful for other entries
+  - VOD check: Look for players with extra money who do not buy a Shorty when they have the money to buy one
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=N42Tc8ipz-E&t=1112s)
+- **W415** [Economy] Consider quick Mid cover and an early lurk to split B while the group pressures B Long.
+  - When: Viper is on a weak attacking buy against a stronger defense
+  - Why: A high-impact timing gives the weak buy another route to win besides an equal front-on fight.
+  - VOD check: Compare the orb timing, Mid route and first B Long contact.
+  - Exception: This was one proposed gamble. Do not repeat into demonstrated Mid traps.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Ql19A44au7s&t=1921s)
+
+## Economy and weapons
+
+- **C1477** [Economy and weapons] Buy either Classic with a light shield and Snake Bite, Ghost with Snake Bite, or a Sheriff alone. Never play a Classic with a Molotov and poison cloud without the light shield. Prioritise the Snake Bite over poison cloud to stop the plant or defuse.
+  - When: Playing Viper in round one on Icebox defense
+  - Why: First rounds are explosive, the wall is already there for plans, and the molly is powerful to stop a plant or a defuse.
+  - VOD check: Look at the pistol round buy for Viper.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=561s)
+  - ⚠ Coaches disagree: Classic with light shield for Viper versus do not buy Classic with light shield.
+- **C1492** [Economy and weapons] Do not buy the Classic with light shield. Buy Snake Bite with a Ghost, or a Sheriff, with the wall.
+  - When: Viper first round on Icebox attack
+  - Why: Icebox is a medium to long range map and the Classic is not enough to fight on the rafters.
+  - VOD check: Look at the buy.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1977s)
+  - ⚠ Coaches disagree: Classic with light shield for Viper versus do not buy Classic with light shield.
+
+## Entry
+
+- **D2056** [Entry] Peek the gap on the right of the smoke backside instead of swinging through the smoke, or wait your smoke out; throwing the second smoke early to force the fight gains no tempo and encourages their Chamber to swing through the Viper wall.
+  - When: Jett has a smoke that is not flush and wants to take a fight
+  - Why: Swinging through smoke gives you the disadvantage.
+  - VOD check: Look for peeks through your own smoke.
+  - Look for on screen: Check whether Jett peeks the open right-hand gap along the outside edge of a non-flush smoke instead of walking straight through the smoke.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=333s)
+
+## Gunfight technique
+
+- **B0249** [Gunfight technique] Spam everything on the known spot with the Phantom when you hear them run out; you know they will come here; also, when the Viper wall is up you can dash in and dash out; never stand still as Jett.
+  - When: Player hesitates after peeking and the enemy comes to the same spot
+  - Why: A standing player gets killed and a moving one gives the enemy trouble.
+  - VOD check: Check how much the player stands still while holding.
+  - Look for on screen: When Jett holds an angle on a known enemy path with Dash active during post-plant, check whether she actively spams the expected peek spot and keeps moving instead of standing still waiting.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FZESsnkwUyw&t=177s)
+- **D1037** [Gunfight technique] Swinging is fine, but do not commit with a wide peek: jiggle a shot first to make sure they are not close enough to trade, while you still hold your wall and snake bite, and use those to milk more value (another half or full kill)
+  - When: After getting a first pick and a second pick as a duelist or Viper player, while the enemy might be close enough to trade you
+  - Why: You cannot know how close the enemies are, and committing out into a strafe can get you traded. Wall up delays them and makes them spam bullets
+  - VOD check: Check whether the player commits to the peek after the second shot without checking trade distance
+  - Look for on screen: Immediately after getting a pick on Breeze B Site, check whether the player jiggle-peeks back into cover beside the box rather than wide-swinging into potential trade fire.
+  - Exception: Pulling a Molly out can get you insta traded, so Dopai agrees with swinging but disagrees with the commit.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=WFTYlL0pdLQ&t=75s)
+
+## Lurking
+
+- **W078** [Lurking] Use the orb to advance, preserve fuel and open the door as teammates flood out.
+  - When: Viper is attacking A via Halls with teammates preparing Main
+  - Why: Simultaneous pressure divides attention between the door and Main.
+  - VOD check: Compare door timing to the entry and remaining fuel.
+  - Exception: Verify Halls access, detection utility and current map geometry.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vwXdzfthAVQ&t=446s)
+- **W091** [Lurking] Activate it on some rounds without advancing, then use the familiar cue for a real move.
+  - When: Viper uses the same B screen on defaults
+  - Why: The screen alone becomes a less reliable indicator of presence.
+  - VOD check: Compare screen activation with actual B pressure across rounds.
+  - Exception: Reserve enough fuel for the main hit.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W-LTLtWAKA0&t=478s)
+
+## Mindset
+
+- **D1914** [Mindset] Abandon the thought that you are a sentinel or anchor and should not fight; play more actively and fight when the info supports it.
+  - When: Sentinel or Viper anchor who thinks they should not take fights
+  - Why: Staying passive for 10 seconds after clearing the site meant the enemy went through B and they lost the trade.
+  - VOD check: Look for a player who sits after clearing with teammates dead.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=39s)
+
+## Mini-map
+
+- **B0286** [Mini-map] Treat it as a big call and highlight it: paint the picture; the first time they put the orb down B long they push; if it repeats say so; Viper's job is to paint as much as possible so decisions are calculated; without it you do not know what happens toward B long.
+  - When: Enemy Viper puts the orb down B long and the enemy pushes for the second time
+  - Why: Repeated patterns reveal enemy plans and calling them lets the team plan.
+  - VOD check: Check whether the team calls the repeated Viper orb pattern.
+  - Look for on screen: Look for a Viper orb sitting in B long on the minimap and the enemy pushing behind it; the second time it appears, check whether a teammate calls the repeated pattern aloud
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qj0FHPDN_-c&t=547s)
+
+## Positioning
+
+- **C2346** [Positioning] Play off angles as often as possible, especially below Immortal where enemies have poor crosshair placement and when fewer enemies are alive (lower chance of being traded), and especially on Jett, Reyna, Chamber or movement agents (Omen, Raze, Yoru, Neon); other controllers and Sentinels can create off angles with abilities (Viper wall, Sage wall)
+  - When: Deciding how often to play off angles
+  - Why: Lower ranks have poor crosshair placement and fewer enemies means fewer trades
+  - VOD check: Check for agent-appropriate off angles
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=600s)
+
+## Post-plant
+
+- **B0263** [Post-plant] Save the molotov and play lineups for the bomb at the end of the round: you can have lineups from the smoke spot, from inside lobby, from sand and from outside, and toward B from anywhere outside; finding bomb lineups converts rounds on Fracture.
+  - When: Controller (Brimstone-style or Viper-type molotov user) with a molotov on Fracture after the plant
+  - Why: The molotov is super win-condition on Fracture and lineups on the spike deny the defuse.
+  - VOD check: Check whether the player saves the molotov for the spike and uses lineups.
+  - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=41s)
+- **C0937** [Post-plant] If you will play post-plant from B main, plant at the default spot so a controller smoke or Viper cloud supports it, or plant closer to the wall if you do not want to overextend; another good plant uses the spammable wall, and the spike should be planted facing the direction that makes the plant circle small so you know where to spam
+  - When: Choosing the B site spike plant spot on Corrode
+  - Why: A planted position you can spam through walls gives you angle perception over defusers and makes it easy to find and kill them even when smoked
+  - VOD check: Check the plant location against the post-plant position and whether the player spams the plant after being smoked
+  - Look for on screen: Look for the plant in front of the crate row at B site and the planting direction; check whether the player holds from B main and spams the plant after it is smoked
+  - Exception: Be aware enemies can use recon to kill you in this spot and Chamber, Jett, Omen or Raze can reach high spots; use the cover angle to dodge the recon or reset.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=900s)
+- **C1309** [Post-plant] Use the drone suppress to shut off the enemy line-up utility and ultimate while defusing. Save the missiles for the defuse spot.
+  - When: Defusing against a post-plant with Brimstone or Viper lineup utility
+  - Why: Suppress stops the abilities and two missiles on one spot kill defusers, so saving the kit helps the post-plant.
+  - VOD check: Look for Tejo keeping the drone and missiles for the post-plant or defuse instead of using them earlier.
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=1238s)
+- **C2688** [Post-plant] Stay a bit more passive, play with your allies and support them so they are not in 1v1s; do not go solo hunting a Viper
+  - When: Post-plant or defending with teammates as Jett
+  - Why: You can use their lives to your advantage and refrag; fps games are about playing together with the team
+  - VOD check: Check whether the player leaves the group to hunt alone after the plant
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=1289s)
+- **D1195** [Post-plant] Preset the orb after the fight because you know where the bomb is, throw the Molly on the bomb off the wall, spam the defuser, then drop into the orb you set earlier to pick it up and orb peek the defuser.
+  - When: Viper retake after taking a fight on Chamber, knowing where the bomb is planted
+  - Why: It uses knowledge of the plant location with geometry for a safe retake; the coach calls it a very smart play.
+  - VOD check: Check orb placement before the retake and whether Molly lands on the bomb.
+  - Exception: Exact lineup depends on the geometry.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=378s)
+- **D1918** [Post-plant] Play the round slower and wrap around the edge of the ult toward Yellow instead of rushing through it; the enemy becomes paranoid and has to make a play to push through one side.
+  - When: After the plant, a Viper ult (auto-captions say alt or old) is up near the spike with a route around its edge
+  - Why: The ult cannot fully cover the exit, and a slow play forces them into a 50-50.
+  - VOD check: Look for players rushing through ult coverage that has an edge route.
+  - Exception: If the ult fully connects to a wall you are in big trouble.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=314s)
+- **W1094** [Post-plant] Plant against the wall, in the Viper wall line, so half of the bomb is behind the wall and you have less to spray if they defuse.
+  - When: You planted with a Viper wall available
+  - Why: Spraying less of the bomb makes it easier to defend while the wall protects it.
+  - VOD check: Bomb planted in the open instead of tucked against the wall.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=1027s)
+- **W1205** [Post-plant] Use unbreakable lineups, such as a KAY/O knife that lands off the map and shows whether anyone is on the bomb without peeking; use Viper, Sova shocks and Brimstone lineups, and do not rely on Killjoy mollies because they can be broken
+  - When: You are planting and want to stall a defuse with lineups
+  - Why: Breakable util can be destroyed and gives you false info, while an unbreakable lineup that tags players tells you if a defuse is happening and whether to throw another ability
+  - VOD check: Post-plant util that can be shot or destroyed instead of unbreakable lineups, and players peeking the bomb to check
+  - Exception: The KAY/O knife only tells you if someone is there; if nobody is tagged then you know the bomb is clear.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=1134s)
+- **W2859** [Post-plant] Check that no single utility, such as the first Killjoy molly, or the death of one user like Viper or Phoenix, opens a window to defuse; add a backup or place it so it cannot be broken.
+  - When: You design a planted-bomb stall plan with several utility pieces that can each be shot or whose users can be killed
+  - Why: A perfect or pro enemy team who knows the setup can shoot the first molly and kill the users, leaving a gap that lets them get on the bomb.
+  - VOD check: In a post-plant, look for a gap where nothing covers the bomb because a utility was shot, broken, or its user died.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=702s)
+- **W2863** [Post-plant] Throw the Brimstone molly before the plant so it lands within about five seconds of the plant, then land the Viper molly into the orb first and the Killjoy mollies into the smoke afterward rather than first.
+  - When: You time a Brimstone molly and Viper or Killjoy mollies for a planted bomb
+  - Why: The enemies cannot easily break a molly landing in a smoke, and the order leaves no early window they can break and use.
+  - VOD check: Check the order and landing times of the molly pieces relative to the plant time.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=1865s)
+- **W679** [Post-plant] Follow the most aggressive teammate out and swing with them instead of hiding while they fight
+  - When: Post-plant on attack where the team has planted and an aggressive teammate such as Jet or Viper swings the enemy while the player hides
+  - Why: The player said follow the most aggressive player out loud and then did not; the aggressive teammate gets the kill with confidence, and hiding gives up the fight
+  - VOD check: Look at post-plant positioning: whether the player joins the swing or stays back
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=39419s)
+
+## Practice
+
+- **W2824** [Practice] Watch a pro player of the same agent on that map; for example Xander on Viper Breeze is aggressive, goes first with the drone and uses the wall to rotate fast
+  - When: You believe a passive controller approach is correct on a map
+  - Why: Top Viper players are consistently aggressive and do not play passive, which shows that fear is the problem not caution
+  - VOD check: Player holds back as controller but never compared it with how the best players play the same agent on the map
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=9eDqXULRpwI&t=142s)
+- **W703** [Practice] Pick one lineup that you can throw consistently, and practice that timing instead of switching between many.
+  - When: Learning a hard Viper orb or wall lineup.
+  - Why: There are many ways to throw it, but the player must execute it reliably under pressure; different lineups require different delays and jump timings.
+  - VOD check: Check the lineup is hit consistently in rounds and not missed.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1540s)
+
+## Retake
+
+- **W089** [Retake] Approach 410 silently behind the screen before it falls.
+  - When: The team owns the front of A and Viper’s screen is about to drop
+  - Why: The screen can conceal an unexpected close retake position.
+  - VOD check: Compare the move to the screen drop and enemy audio cues.
+  - Exception: Check that the approach has been secured.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W_T8IdrL-MY&t=334s)
+
+## Settings
+
+- **C3729** [Settings] Keep show corpses on (otherwise sci-fi holograms of dead players block vision) and keep blood on (without blood you see faint sparks and cannot easily tell when you hit an enemy or that he is low). Keep bullet tracers on to find shooters behind smokes and Viper ultimates.
+  - When: Player has corpse and blood options changed
+  - Why: Holograms obstruct sight on angles such as A short, blood tells hits, and tracers reveal shooters through obstructions.
+  - VOD check: Check whether holograms or missing hit feedback cause misses.
+  - Exception: Patch/meta dependent (2020 video).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jfes-JTJlGE&t=521s)
+
+## Smokes
+
+- **C2284** [Smokes] Do not place the wall in ways that block your own teammates' information; give the smoke to the enemies, not to your own side
+  - When: Viper placing wall on Icebox defense
+  - Why: A wall that blocks your teammates ruins their information
+  - VOD check: Check wall placement relative to teammates' vision
+  - Look for on screen: Check where the Viper wall line is relative to teammates' lines of sight on Icebox, and whether it blocks the defenders' own view
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=206s)
+- **D1581** [Smokes] Place smokes on top of things such as the top belt, top pipes or on top of the boxes, to cover the one-way and give a smoke that works with the Viper wall: the wall covers the close spots so smoke the higher spots. Dopai also mentions a one-way smoke on top nest that helps you pick enemies
+  - When: Omen smoking A or B site on Icebox on defense, especially with a Viper wall up
+  - Why: Smokes placed on top give you one-way fights and cover with the wall
+  - VOD check: Check where the Omen smokes land relative to belt, pipes, nest and boxes
+  - Exception: He says he is not sure about the exact placement for A and it may vary.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yv9wfYyxLuM&t=213s)
+- **W090** [Smokes] Consider leaving Nest visible so teammates can challenge plant spam.
+  - When: Planning Viper’s B screen with teammates able to hold Nest
+  - Why: A covered Nest player may fire on the planter without being traded.
+  - VOD check: Test whether teammates can actually punish the spam angle.
+  - Exception: Cover it if the team cannot contest it safely.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W-LTLtWAKA0&t=489s)
+- **W097** [Smokes] Cut off only the space needed for the intended front-site plant.
+  - When: Planning a Viper wall for a B execute
+  - Why: Trying to claim all of B can leave Link exposed and too much space to fight for.
+  - VOD check: Trace the planter’s path and Link sightline.
+  - Exception: A coordinated deeper take can support another wall.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=j3IXo8ek-0E&t=737s)
+- **W1244** [Smokes] Do not walk through your own wall or smoke; wait for the enemy to walk through it toward you so you have the advantage
+  - When: You are standing safe behind a Viper wall or a smoke, such as when holding a retake or on Haven with a smoke on short
+  - Why: Walking through puts you at a huge disadvantage, and waiting puts the enemy at one
+  - VOD check: Player pushes through a Viper wall and gets killed by an enemy waiting on the other side, repeating the same mistake as earlier
+  - Exception: If you are smoked off and your team is holding for a retake you may have to push out, but that is suboptimal.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=USCayFgcmlU&t=372s)
+- **W287** [Smokes] Learn a B Main orb from the Mid route that lands at the same useful choke depth as the anchor setup.
+  - When: Viper wants to contest Mid while still covering B Main
+  - Why: The convenient pre-round barrier placement can leave attackers too much freedom at the smoke edge.
+  - VOD check: Inspect the landing and whether it preserves the intended B hold while Viper moves Mid.
+  - Exception: Recheck current barrier placement and agent mechanics in a custom.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0VLyBGR5sNA&t=1360s)
+- **W704** [Smokes] Place the wall slightly behind the top left corner of the pyramid, from behind the barrier nugget, and not in front of the corner.
+  - When: Viper placing the A wall on Breeze.
+  - Why: If the wall is in front of the corner the defender can play close cover and ADS spam; when it is behind the corner they must stand back and overexposed, and no one can stand up on the pyramid piece.
+  - VOD check: Look at the wall placement relative to the pyramid corner and whether enemies get a close cover spot.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1586s)
+
+## Sova
+
+- **D1946** [Sova] After the scan, drone right away so teammates can push with the wall and the enemy cannot fall back, with the goal of killing him.
+  - When: Sova dart scans an enemy (for example a Viper at Yellow) on Icebox
+  - Why: A scanned enemy without a Chamber teleport is stranded and killable if the team pushes.
+  - VOD check: Look for scans that give no follow-up push.
+  - Look for on screen: After the dart scans an enemy, look for a drone thrown right away and teammates pushing behind the wall; flag scans with no follow-up
+  - Exception: If the enemy has Chamber he may teleport away under pressure.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=y8JbmyHUVKA&t=245s)
+
+## Team composition
+
+- **W1937** [Team composition] Make C site as weak as you can while still holding it and make A as strong as possible, so a Viper on A is slightly better than an Omen all else equal.
+  - When: Choosing controllers for a Lotus defense, for example Omen versus Viper on A
+  - Why: Viper's wall and molly strengthen A, and the opponents were not respecting the defense on C because the team had already beaten the C attacks.
+  - VOD check: Check which controller the defense picks on Lotus and whether the strongest utility is stacked on the site being attacked most.
+  - Exception: Stated as his own opinion and guess from pro play with an analyst-designed Lotus comp, not a hard rule.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5to375fjxu8&t=704s)
+
+## Trading
+
+- **W2615** [Trading] Do not peek to trade when you cannot actually trade; a dry peek through a Viper wall into possibly two enemies is not a trade; play with the team instead and rest your recon until it can be used
+  - When: A teammate has just died and the player tries to peek in for a trade
+  - Why: The player was not in position to trade, so the peek was only a dry peek
+  - VOD check: Look for peeks after a teammate death that happen from outside trade range into multiple angles
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JHN4yjv4hh4&t=1496s)
+
+## Utility
+
+- **B0295** [Utility] Tap the wall button so the wall starts up and down, not as a single fixed line.
+  - When: Playing Viper on Breeze and placing the wall in mid on defense.
+  - Why: It makes the enemy team fear an instant peek or a double-door push, which adds an extra question mark to the map.
+  - VOD check: Check where the Viper wall is placed in mid and whether the wall is pulsed or left as one fixed line.
+  - Look for on screen: Look for a Viper wall drawn as a long diagonal line across the middle toward B; check in footage whether the wall is tapped on and off in pulses or left standing as one fixed line
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=94s)
+- **B0301** [Utility] Place the utility deeper into the enemy lobby (run up a bit if needed) instead of near your own side.
+  - When: Viper placing orb/molly lines on defense.
+  - Why: A deeper placement forms a tighter choke for the enemy to run through and gives easier kills.
+  - VOD check: Check where the Viper utility lands relative to the enemy lobby.
+  - Look for on screen: Compare the minimap Viper orb circle and Toxic Screen wall line positions to verify the orb lands deeper toward the enemy lobby entrance instead of close to the defender side.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=421s)
+- **B0302** [Utility] Throw the molly so it makes enemies swing out of the pillar area.
+  - When: Retaking with Viper molly.
+  - Why: It pushes defenders out of cover into your fire; a high-arc lineup lands with good timing.
+  - VOD check: Check retake molly placement and whether defenders are flushed out.
+  - Look for on screen: Check whether the Viper sets up and arcs a retake Snake Bite over cover toward the pillar side to flush defenders out rather than holding it unused.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=498s)
+- **B0309** [Utility] Move the wall slightly left so the angle is removed completely.
+  - When: Viper wall placement on defense versus an enemy Viper.
+  - Why: The enemy loses that play and has to move into the open.
+  - VOD check: Check wall placement relative to the angle being removed.
+  - Look for on screen: Check the green wall line on the minimap during buy phase to confirm it shifts far enough left to seal off the angled opening instead of leaving a gap.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=772s)
+- **B0311** [Utility] Throw the molly to remove a peek angle while scaling, so enemies who peek are vulnerable and hiders may be tagged.
+  - When: Scaling B as Viper with molly.
+  - Why: It forces the enemy to the other side and lets you scale freely.
+  - VOD check: Check molly use while scaling a site.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=877s)
+- **C1292** [Utility] Know that the drone cannot be tagged by recon darts or triggered by Sentinel utility, though it reveals Sentinel setups (Killjoy Nanoswarm, Cipher tripwires, Deadlock sensors, Vyse wall). It can be flashed, stunned, displaced, and cannot pass through Sage or Deadlock walls. Jet smokes are a strong counter and the drone is a strong counter for Viper ultimate because you can scout inside the pit.
+  - When: Stealth drone against other utility.
+  - Why: Knowing interactions lets you use or counter it.
+  - VOD check: Check use of drone vs Sentinel setups.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=204s)
+- **C1481** [Utility] Place the cloud as a one-way smoke for your teammates on B site, which is better for retakes, rather than the other position, which is mostly for playing around it yourself.
+  - When: Placing the Viper poison cloud on defense
+  - Why: It is a one-way smoke for everything.
+  - VOD check: Look where the cloud is placed.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=1087s)
+- **C1496** [Utility] Give your teammates the wall on the site they push, and use poison cloud to play with the enemy's mind. The most important A smoke is the one for the screens.
+  - When: Playing Viper on Icebox attack
+  - Why: Other A smokes are less relevant.
+  - VOD check: Check wall and cloud placement.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=2263s)
+- **C2488** [Utility] Use your utility faster and in time to support her: smokes earlier, flash the enemies as Neon pushes and use the Neon wall by teleporting to the other side of it to surprise enemies; do not play Omen like a slow Astra, Viper or Brimstone
+  - When: Your teammate (Neon) is entering fast
+  - Why: Speed of utility usage matters and Neon does not wait
+  - VOD check: Check smoke and flash speed against an entering teammate
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=2010s)
+- **D0698** [Utility] Toggle the wall so a teammate can fall back, drop it again to save fuel, combo molly and shock dart; when your util is up use it to limit where the enemy can be and pre aim those spots
+  - When: Viper wall and molly combination on a retake
+  - Why: Coordinating util lets you pre aim accurately
+  - VOD check: Check how Viper uses wall and fuel
+  - Look for on screen: Look for the green wall being toggled down or up during the retake and a molly or shock dart landing behind it, with the Viper keeping fuel.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=157s)
+- **D1917** [Utility] Only save the wall when you intend to use it for a retake; otherwise throw it early in the round to help hold the site.
+  - When: Defender has Viper wall available on defense
+  - Why: Early wall helps the site hold; saved wall must earn its place on the retake.
+  - VOD check: Check the round for a saved wall that never gets used.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=277s)
+  - ⚠ Coaches disagree: B0297 says do not wall early; D1917 and W1860 say throw the wall early or pre-round
+- **W080** [Utility] Save Snake Bite for a confirmed rush or a known retake target such as a scanned player at Bricks.
+  - When: Viper has support and the enemy has yet to commit
+  - Why: Early speculative delay can waste a later forced displacement.
+  - VOD check: Check target evidence and teammate proximity at cast time.
+  - Exception: Use earlier to survive an isolated rush.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=0jvBvTBHU80&t=536s)
+- **W1368** [Utility] Learn only a small number of lineups that give real value and do not collect many lineups, since lineups that can be countered by the enemy simply holding a different angle are worthless
+  - When: When learning lineups for an agent such as Sova or Viper
+  - Why: A lineup that the enemy avoids by one-waying a common angle gives no value; he says you do not need many at all
+  - VOD check: Check whether lineup utility is thrown in rounds where it cannot hit anything relevant
+  - Exception: On Sova on a map like Ascent a few lineups are definitely needed.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SvHETts59K0&t=1394s)
+  - ⚠ Coaches disagree: C0661 says learn 10 to 20 lineups per map; W1368 says learn only a few
+- **W1382** [Utility] Aim between the two lines coming from the umbrella above the middle section, crouch walk and throw, aiming slightly above the middle bit
+  - When: Throwing the Viper orb up onto the bridge on Breeze
+  - Why: The window is lenient and the crouch walk keeps the throw accurate, so you can reliably land the orb on the bridge
+  - VOD check: Check whether the player lands the bridge orb or throws it without a reference
+  - Exception: He says high or low does not matter much but high is better.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=1369s)
+- **W1635** [Utility] Do not pop the Fast Lane when it is not needed; the enemy has no pop flash or recon so they cannot push through the wall, and popping it gives them a chance to safely walk through.
+  - When: Playing Neon with a Viper wall up and a drone that has already cleared the area
+  - Why: The Fast Lane makes it easier for the enemy to sneak through the wall while you run through it.
+  - VOD check: Neon pops a wall that is not necessary and the enemy uses the gap.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=176s)
+- **W1713** [Utility] Place the orb or utility where it adds a new effect, such as orbing off the area so anyone hiding in it dies to the Viper Molly and anyone who leaves must jump out vulnerable
+  - When: You use abilities such as a Viper orb that overlap with a wall already blocking the same spot
+  - Why: A well placed orb turns a 90 to 10 fight into a 100 to 0 fight because enemies fighting from the orb are in the air and vulnerable
+  - VOD check: Overlapping utility such as an orb right behind a wall that already cuts the same area
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=C0cNoA-tpnI&t=1137s)
+- **W1778** [Utility] A forward placed orb is valid, especially when you play on site to hold; it still blocks the effective plant range
+  - When: Playing Viper on Icebox and placing the orb
+  - Why: He earlier thought the orb should be pulled back and admitted he was wrong after talking to coaches and analysts
+  - VOD check: Viper's orb is placed forward and still covers the plant spot
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=34s)
+- **W1781** [Utility] Use her ability to control both sides: put the wall up when teammates call it, aim to have the orb on B at minimum, and prefer playing A main choke where she can deal with it
+  - When: Choosing where to play Viper and where to put her wall and orb
+  - Why: Viper's strength is to control both sides; the A main choke is more reasonable for her than the huge B area
+  - VOD check: Viper takes both sides and the orb is thrown on B while she plays A
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=269s)
+- **W1783** [Utility] Normally the wall belongs on A because the retake is the real problem; only if you struggle with B and the enemy is not taking A move the wall to B long, but do not start there
+  - When: Playing Viper solo and deciding where the retake wall goes
+  - Why: A retake is usually the real problem on this map
+  - VOD check: Viper puts the wall on B long at the start of the round without a reason
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=369s)
+- **W3168** [Utility] Line up and aim at the bottom part, and throw when you intersect the slide; the throw timing depends on the orb, and early throws hit the roof while late throws bounce off the railing.
+  - When: You throw a Viper hall orb lineup with a jump throw on Breeze
+  - Why: Jump throws are finicky because the timing of the throw changes where the orb lands.
+  - VOD check: Viper orb landing short, on the roof or bouncing off the railing.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ussRBM9lNh8&t=252s)
+- **W358** [Utility] Time the delaying utility to enemy commitment such as execute smokes and entry abilities.
+  - When: A Viper player has limited stall utility and hears attackers nearby
+  - Why: Their short-lived utility loses value while the hit is stalled. Early denial can simply be waited out.
+  - VOD check: Compare the delay duration with the other side’s active utility.
+  - Exception: Use earlier if the goal is to protect an exposed teammate or deny information.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r8rT3CCC8D8&t=233s)
+- **W695** [Utility] Use the Viper ultimate to deny a choke point instead of popping it on the bomb site.
+  - When: Playing Viper on Breeze and deciding where to use the ultimate.
+  - Why: Ulting a site lets the enemies flood out and spam you, which loses the round more often than not; ulting a choke point is very effective.
+  - VOD check: Look at where Viper ult lands: on the site versus on a choke point, and what happens to the round.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck)
+- **W702** [Utility] Cut the box in half with your wall rather than wall behind it, so it covers the box properly.
+  - When: Viper throwing the wall from mid toward A from by the door.
+  - Why: The cut line decides where enemies can stand and stops free positions behind the box.
+  - VOD check: Look at where the wall lands relative to the box.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1418s)
+
+## Viper
+
+- **D1912** [Viper] Prefer the wall placement the coach shows, which keeps enemies in the checkpoint, lets you play the cubby with Sova or Fade and dodge the eyeball; saving the wall for a B retake is also a good option.
+  - When: Viper on Breeze deciding where to throw the wall on defense
+  - Why: The wall that keeps the enemy inside the checkpoint area gives you more control, and the retake wall closes distance later.
+  - VOD check: Look at where the Viper wall is thrown and whether it helps the defenders.
+  - Exception: The enemy might walk out of the checkpoint, which is a very small chance.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=0s)
+
+## post-plant
+
+- **C0477** [post-plant] Plan to fight more aggressively because there is no passive spot, and use lineups from A main with Brimstone, Viper, Sova or any grenade or Molotov except Raze
+  - When: Post-plant on A site on Summit
+  - Why: The skybox is open from spawn to the site
+  - VOD check: Check post-plant lineups
+  - Look for on screen: Look for post-plant utility thrown from A main toward the site (grenade or molly lineups) while players fight forward and do not sit passive after planting
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1249s)

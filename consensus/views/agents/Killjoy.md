@@ -1,0 +1,1106 @@
+# Agent: Killjoy
+
+181 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **D1177** [Agent usage] Place the turret where you can swing off it when it gets aggro, or stand where your Alarmbot or Molly goes off so you can swing with it; this is the most normal way to play Killjoy.
+  - When: Killjoy has setup on the left but plays close main on the right
+  - Why: Util that exists but is not played off gives no value; the coach calls this a very Killjoy thing to do.
+  - VOD check: Check if kills happen right after the turret or Alarmbot triggers.
+  - said by dopai, woohoojin (agreement 2); coached rank: Bronze 3; [source](https://www.youtube.com/watch?v=kJLWW6tMQTE&t=656s)
+- **B0342** [Agent usage] Do not lurk just because you are a Sentinel; scale with your teammates. Lurking is fine if you like it.
+  - When: Playing Killjoy on attack and feeling you must lurk because you are a Sentinel.
+  - Why: Filling gaps and lurking on attack is inaccurate use of the role; filling gaps is what a Sentinel does on defense, but on attack scaling with teammates is also an option.
+  - VOD check: Check whether the Killjoy is lurking at times when the team needed them.
+  - Exception: Lurking is fine when the player chooses it.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=229s)
+- **C0135** [Agent usage] Throw it as a delayed flash that explodes as you enter the site, and develop lineups because the trajectory is identical to Killjoy nanoswarm; or drop it behind yourself on the ground as a delayed pop flash and peek with it; or throw it as a bouncing grenade and use a fake and reactivate it to flash enemies in a window
+  - When: You are executing or taking space with Hush flash
+  - Why: Enemies must look toward the flash and if they do not kill you in less than a second they are blinded
+  - VOD check: Look for lineups used on execute and pops timed to the peek
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=5-lxi2vn3fY&t=1101s)
+- **C0451** [Agent usage] Expect strong defense and weaker attack, and play her more as you rank up
+  - When: Playing Killjoy
+  - Why: On defense players are reluctant to destroy her utility, but on attack she can be useless; the higher the rank the more valuable she is
+  - VOD check: Check attack results
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=751s)
+- **C0494** [Agent usage] Use turret and nanoswarm to cover chokes, ultimate covers a site
+  - When: Playing Killjoy on Summit
+  - Why: Covers crossfires
+  - VOD check: Check use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2780s)
+- **C0655** [Agent usage] Do not rely on Killjoy on many maps; use turret to reveal and nanoswarm to deny peeks and rotations, and play where the range of utility fits
+  - When: Playing Killjoy in ranked
+  - Why: Her utility range is small and about seven or eight of the twelve maps are weak for her; she has low solo carry potential
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): bottom of B tier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=2133s)
+- **C0991** [Agent usage] Choose agents by play style rather than role category: for a Yoru main (misdirection, repositioning, mind games) the best secondary is something like Omen rather than Cipher; Chamber and Killjoy are both sentinels but support very different play styles
+  - When: Player picking a secondary agent or choosing agents by role
+  - Why: Agents sharing patterns and instincts let you carry experience across and learn win conditions faster
+  - VOD check: Check whether the agent pool shares a common play style
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kfwmxAVeMbA&t=300s)
+- **C0994** [Agent usage] Pick agents that fit your personal strengths: if you win most 50/50 duels, Reyna and Iso are good one-tricks even though they are not the best for overall growth; also do not play aggressive-style agents if you are passive, or passive agents if you are aggressive (for example Cipher or Killjoy for an aggressive player, or Omen and Jett if you do not thrive in chaos)
+  - When: Player picks agents based on their strengths
+  - Why: Playing to your strengths and abusing them is the fastest way to rank up
+  - VOD check: Compare the player's play style and agent
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kfwmxAVeMbA&t=560s)
+- **C1071** [Agent usage] Consider Killjoy where the map needs her (Icebox, and she is also a meta pick on Ascent and good on Fracture) from Ascendant 1 up
+  - When: Playing Killjoy
+  - Why: She has fewer options than Cypher in solo queue because of the many counters and nerfs
+  - VOD check: Check map-specific agent selection
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1560s)
+- **C1232** [Agent usage] Move in clearing angles, and if you see an enemy and are not ready, reactivate refract and go back. You are fully invulnerable while returning, so ultimates such as Raze and Killjoy cannot hurt you. Getting two kills refreshes refract so you can use it two or three times in a round.
+  - When: Playing Waylay and getting into an unexpected fight while moving into a site.
+  - Why: Refract is a safe reset and info tool.
+  - VOD check: Check whether Waylay uses refract to retreat instead of dying.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Aci3fKRYDss&t=37s)
+- **C1293** [Agent usage] Suppress cannot cancel abilities already deployed (Cipher, Killjoy, Viper, Skye, Phoenix, Vyse ultimate) but can cancel or prevent abilities being deployed (Jet, Neon, Raze, Sova, Gecko, Chamber ultimate) and disables their utility for 7 seconds. Yoru is invincible inside his ultimate and is the best counter.
+  - When: Using suppression from Tejo drone.
+  - Why: Know what suppress can stop.
+  - VOD check: Check suppress targets.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=281s)
+- **C1297** [Agent usage] Use guided salvo to destroy any utility including Killjoy ultimate and Cipher setups (not Sage or Deadlock wall), cancel Gecko ultimate and counter Sova ult if you know the location. Against Chamber, put one rocket on the teleport and one on him. Players cannot heal while being bombarded.
+  - When: Salvo against specific abilities.
+  - Why: One projectile destroys most setups.
+  - VOD check: Check counters.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=755s)
+- **C1447** [Agent usage] Play Killjoy rather than Cypher on Ascent.
+  - When: Choosing between Killjoy and Cypher on Ascent
+  - Why: Killjoy is better than Cypher on this map.
+  - VOD check: Check agent choice.
+  - Exception: Patch/meta dependent (video date not stated).
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=165s)
+  - ⚠ Coaches disagree: C1447 play Killjoy rather than Cypher on Ascent, W2717 prefer Cypher over Killjoy
+- **C1473** [Agent usage] Leave the comfort zone for two to three months, drop the static agents and play Omen. Invest about 400 to 500 hours on Omen.
+  - When: Player is stuck and plays passive agents like Killjoy, Cypher and Viper
+  - Why: Passive agents give too few high-action fights so the player never learns what a good engagement is, while Omen forces you to think and improves other agents too.
+  - VOD check: Look at whether the player avoids contested fights.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=165s)
+- **C1544** [Agent usage] If a teammate does not listen to the call, use your Omen ultimate or teleport to rotate yourself and pick up the spike; compensate mistakes in low and medium Elo.
+  - When: Teammate Killjoy does not rotate when asked
+  - Why: Low-elo teammates do not always listen to calls.
+  - VOD check: Check if the player adapts to teammates who ignore calls.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=1966s)
+- **C1591** [Agent usage] Newcomers and players below Ascendant 1 should main movement and flash agents rated B plus or above; for duelists focus on Jett, Raze, Yoru, Neon; initiators Gecko, Breach, Fade or Sova; sentinels Cipher, Chamber, Killjoy; controllers Omen or Clove.
+  - When: Newcomers choosing a main
+  - Why: Matches the best learning agents for the Elo.
+  - VOD check: Check the agent fit.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1508s)
+- **C1676** [Agent usage] As a solo Sentinel buy a trademark and put the rest into Head Hunter; place the trademark where enemies cannot pass without destroying it (more visible but it still gives the info that enemies are behind you). With a second Sentinel such as Cipher or Killjoy skip the trademark and buy light shield, classic and four Head Hunter bullets.
+  - When: Chamber first round attack on Icebox pushing A
+  - Why: Even a destroyed trademark does its job of giving info; other placements can be smoked and passed.
+  - VOD check: Check the buy and trademark location.
+  - Look for on screen: Look at the first attack round on Icebox: check what is equipped and where the card-shaped ability (trademark) lands on the route to A; does it sit where enemies must destroy it to pass.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=362s)
+- **C2019** [Agent usage] You can dodge the lockdown by teleporting about 2 seconds before it detonates, then cancel your teleport to surprise the enemies pushing the site
+  - When: You are stuck on the bomb site, have your ultimate, and an enemy Killjoy lockdown is incoming
+  - Why: The lockdown does not hit you if you teleport away in time
+  - VOD check: Omen is hit by the lockdown while holding his ultimate
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=320s)
+- **C2034** [Agent usage] Use Jett movement abilities to outmaneuver Reyna's ultimate and escape any scenario with smokes. Do not fall all the way back if your Brimstone will destroy the Killjoy ultimate, and wait to kill Reyna when she uses her ultimate before she kills teammates
+  - When: You play Jett against an enemy Reyna or any ultimate
+  - Why: Jett's movement beats ultimate-based plays
+  - VOD check: Jett overly retreats or dies to Reyna in her ultimate
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rvRABXGw3AU&t=165s)
+- **C2508** [Agent usage] Group agents by similar gameplay: recon (Sova, Fade), immobile map control (Brimstone, Sage, Viper, Killjoy, Cipher, Astra), pop flash (Reyna, Yoru, KAY/O, Phoenix) and high mobility (Omen, Chamber, Jett, Raze, Neon)
+  - When: Grouping agents by playstyle (not by role) when picking a main
+  - Why: For example Chamber plays more like Jett than Sage
+  - VOD check: Not visible
+  - Exception: Tier placements are Patch/meta dependent (video date, Act 3 era).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=350s)
+- **C2902** [Agent usage] Avoid the highly immobile agents (Viper, Astra, Brimstone, Cipher, Killjoy, Sage) until about Immortal or Radiant level; pick a more mobile agent to learn on.
+  - When: Choosing a main agent in solo queue while below Immortal
+  - Why: The coach says these agents do not train reflexes, mechanics or map awareness, and the player depends heavily on allies since there is little they can do alone on attack.
+  - VOD check: Check which agent the player picks and whether they spend attack rounds waiting behind teammates instead of taking fights.
+  - Exception: Patch/meta dependent (video date). Coach states this is for solo queue climbing, not team play.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=120s)
+- **C3075** [Agent usage] Mix passive and aggressive play and switch positions a lot instead of staying anchored to the same site and spot
+  - When: Playing Cypher, Sage or Killjoy in lower ranks
+  - Why: Always playing the same passive position builds a bad passive playstyle and the enemy just attacks the site you are not on
+  - VOD check: Check if the Cypher always sits on the same site and places utility in identical positions every round
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1022s)
+- **C3084** [Agent usage] Avoid Cipher, Viper, Sage and Killjoy in solo queue if you want to climb quickly
+  - When: Choosing agents for solo queue
+  - Why: Coach claims these are the worst solo queue picks and not even top players reach Radiant with Cypher solo
+  - VOD check: Look at agent pick versus impact on the round
+  - Exception: Cypher can work for duo or premade play according to the coach.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1516s)
+  - ⚠ Coaches disagree: C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+- **C3150** [Agent usage] Use Raze abilities, except the boombot, to destroy the Killjoy ultimate device, such as dropping the C4 on it
+  - When: Facing an enemy Killjoy ultimate as Raze
+  - Why: Raze can destroy it with most of her abilities
+  - VOD check: Look for ignored Killjoy ultimates
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=1112s)
+- **C3231** [Agent usage] Pick Killjoy over Cypher in solo queue and Cypher over Killjoy in team play and esports
+  - When: Choosing between Killjoy and Cypher
+  - Why: The coach says Killjoy is better in solo queue and Cypher better with a coordinated team
+  - VOD check: Check the pick against team context
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=906s)
+- **C3300** [Agent usage] Prefer Killjoy, Raze, Jett, Brimstone or Omen in solo queue, and use Killjoy on defense where you control rotations and help both sites
+  - When: When picking agents for solo queue
+  - Why: On defense you control your own outcome, while attack in solo queue is random with four strangers; Killjoy gives control in your own hands
+  - VOD check: Check whether the player chooses agents that let them win defense rounds on their own
+  - Exception: Patch/meta dependent (Patch 1.04 era, mid 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=OJQflviB_Cg&t=720s)
+  - ⚠ Coaches disagree: C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+- **D0933** [Agent usage] Pick a simple agent until you are above Gold, such as Raze, Gekko or Jett, and Brimstone or Killjoy as decent but passive choices, and do not play overly passive on them
+  - When: Playing in Iron to Gold
+  - Why: A simple agent lets you focus on shooting mechanics
+  - VOD check: Check the agent choice for complexity
+  - Exception: Passive agents such as Killjoy and Brimstone require not playing overly passive.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pV0w5ldGHvU&t=170s)
+- **D1166** [Agent usage] Prefer Cipher over Killjoy on Breeze.
+  - When: Picking Killjoy on Breeze
+  - Why: Killjoy is mediocre there per the coach.
+  - VOD check: Check agent pick on the map.
+  - Exception: Personal opinion of the coach.
+  - said by dopai (agreement 1); coached rank: Bronze 3; [source](https://www.youtube.com/watch?v=kJLWW6tMQTE&t=39s)
+- **D1271** [Agent usage] Use utility actively on offense: push with cages, apply pressure and get lurk kills. Sentinels can do more than sit AFK on site.
+  - When: Sentinel (Cipher or Killjoy) on attack uses cages or utility to take space and lurk.
+  - Why: A Sentinel who makes pressure and gets lurks wins rounds, such as this Cipher did.
+  - VOD check: Check whether the Sentinel uses cages and lurks on attack.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mpMme_QWRRM&t=350s)
+- **D1709** [Agent usage] Pick Chamber to fight and get kills; if you want to play safe, pick a safer agent like Killjoy; if you pick Chamber, go fight.
+  - When: Playing Chamber while being passive or overthinking
+  - Why: Chamber is chosen to get kills, a passive Chamber contributes nothing.
+  - VOD check: Check whether the Chamber player takes fights or just plays passively behind teammates.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=6a-vcncUvag&t=110s)
+- **W1104** [Agent usage] Do not come out into the open; assume you cannot dodge a Phoenix flash and push the Killjoy Molly to get timing on the Phoenix instead.
+  - When: Facing a Phoenix and deciding how to leave a smoke or take space
+  - Why: Phoenix is the only flash Woohoojin says he never counts on dodging himself, so coming out in the open leads to death.
+  - VOD check: Player stepping out into open ground against a Phoenix with flash available.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=rZes3hpwMZE&t=54s)
+- **W1235** [Agent usage] Place the turret out as wide as you can, play in the corner at head height, and when the turret triggers shoot right away, because you react faster to sound than to sight
+  - When: You play Killjoy and want to kill with your turret setup
+  - Why: Audio reaction time is faster than visual reaction time, so you can dink or shoot without aim being required
+  - VOD check: Killjoy places the turret in a default spot and plays off-angle without reacting to its alert
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=1244s)
+- **W1238** [Agent usage] Use creative traps with your util so it catches enemies off guard; do not play like it could be another agent, and prepare in advance by watching high-level players on your agent and map (for example the FNS Killjoy Haven and Pearl VODs)
+  - When: You play Killjoy but only set up default util to watch a flank or cover a spot
+  - Why: Doing the default setup means your util never surprises anyone, so the defense looks the same on any agent; prep lacking caused a terrible defense
+  - VOD check: Killjoy sets turret and alarm bot in the usual spots with no unusual setups
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=1706s)
+- **W1330** [Agent usage] Pick an agent that does not require that kind of mental overhead, such as Killjoy, because it is faster to play
+  - When: You pick an agent for the Omen-meta maps and the player struggles with abilities that require leaving the game view (Omen smokes, Astra astral form)
+  - Why: It is a common problem and easier to avoid than to fix
+  - VOD check: Player is slow to place smokes or astral form and dies while using them
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=7470s)
+- **W1439** [Agent usage] Place the turret so the Killjoy can hug the left side and walk up behind its protection; the turret acts as insurance against a flash
+  - When: On Lotus attack when your team has two lurkers such as Killjoy and Omen and Killjoy walks up mid
+  - Why: If the turret sees them first the Killjoy gets a safe approach, and if they break it she has time for alarm bot and Molly; walking up with no info is uncomfortable since a flash can come at any time
+  - VOD check: Check whether the Killjoy uses the turret as cover when walking up or walks up without info
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=1058s)
+- **W2970** [Agent usage] Place the Killjoy lockdown or alt farther back where it cannot be pushed easily and use the Breach stun off it.
+  - When: You play Killjoy with a Breach teammate in a retake
+  - Why: A lockdown farther back is harder to push, and a closer one lets them push it easily.
+  - VOD check: Check where lockdowns are placed.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=1692s)
+- **W3315** [Agent usage] Take more aggressive space like an enemy Neon and keep pushing after a kill or when no enemy was seen
+  - When: Playing Killjoy passively on defense
+  - Why: The enemy Neon's energy and pushing wins and Woohoojin says that is how he wants the player to play Killjoy
+  - VOD check: Look at how often the Killjoy takes space after a kill
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zcIIQNmwx34&t=1573s)
+- **W3346** [Agent usage] Use the turret more to cover the flank
+  - When: Defense Killjoy using the turret
+  - Why: His notes call the turret usage questionable and want it on the flank
+  - VOD check: Look at turret placement on flanks
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=H10xa0GmjPc&t=2153s)
+
+## Attack
+
+- **C1242** [Attack] Destroy enemy Sentinel utility on B site and in garage as a default play: Sova shock the tripwire, Killjoy nanoswarm the turret, take garage control, smoke, destroy the turret, and reset.
+  - When: Executes are not working on Haven attack.
+  - Why: Defenders win by having too much information.
+  - VOD check: Check utility clear.
+  - Look for on screen: Look for the player damaging a robot or turret in front of them with a bolt or nanoswarm before pushing; flag a push into B or garage with the turret or tripwire still alive.
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=914s)
+- **C3133** [Attack] Destroy the wall as soon as you see it, and destroy all four blocks at the same time by shooting each one first and then breaking them together; do not leave three open angles to peek from; tell your Killjoy or team to break it within about five seconds
+  - When: Enemy Sage places a wall at the front of her side on Split
+  - Why: A wall left up gives the Sage a free peek and a cheap 400 credits is wasted if you just break it; expecting a Sage wall peek is common in lower ranks
+  - VOD check: Look at whether the team clears the wall in the first seconds or ignores it and walks into the Sage peek
+  - Look for on screen: Look for a team destroying the wall blocks together in the first seconds and not walking into the Sage peek.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=234s)
+- **W1201** [Attack] Start Brimstone on the A side so he can set up the cat and pillar smokes and have them land the moment Lockdown expires, with Yoru in position at the main as it ends, and send the Yoru teleport earlier so the room is not spotted
+  - When: You execute onto A with Killjoy Lockdown, Brimstone smokes and Yoru's teleport in an eco or coordinated hit
+  - Why: The smokes need to come out right as the Lockdown ends so defenders cannot push you, and Brimstone in mid loses the timing; late or exposed teleport gives away info
+  - VOD check: The Brimstone starts in mid instead of near the A site setup, the smoke lands after Lockdown has ended, and the Yoru teleport is spotted early
+  - Exception: He says the plan itself was good; the problem was execution.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=403s)
+- **W1226** [Attack] Throw the mollies on the A rush as you pop the entry so the backside is covered and the defender cannot escape, instead of saving the mollies for the post-plant
+  - When: You are on a fast A hit with Killjoy mollies
+  - Why: Molly on the fast hit traps defenders who fall back, forcing them to fight you in the open and get traded, while saving mollies for post-plant is, in his words, a noob Killjoy thing
+  - VOD check: Killjoy holds the mollies when the team hits A and uses them only after planting
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=254s)
+- **W1227** [Attack] Stay on A: the Lockdown secures the whole site so you can plant default easily and the only threat is Heaven, which is easy to handle; do not rotate to C
+  - When: You have Killjoy Lockdown on A and the team call to rotate to another site
+  - Why: On C the defenders have a shorter path and can fight you before you plant, but with Lockdown on A you have a guaranteed plant
+  - VOD check: Team gives up a locked A site to rotate to C
+  - Exception: If you call a different plan beforehand such as a quick hit A and wrap around, the other play can be good.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=418s)
+- **W1704** [Attack] Spam the turret in B main for one free spam at the start instead of using the Molly lineup first
+  - When: Attacking B main against a defender with a Killjoy turret and Odin
+  - Why: The turret is nearly always in the same spot; you get one free spam, then they move it and you can use other utility
+  - VOD check: Attacker shoots through the turret spot immediately on contact
+  - Exception: After the first spam they move the turret so you then need a Molly lineup.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=1236s)
+- **W1712** [Attack] Gamble that nobody dry walks short; players there almost always make noise to contest, so do not spend resources or time on that fear, or use a Killjoy turret if you are really scared
+  - When: Attacking Bind and you worry about an enemy dry walking A short around the U-Haul corner
+  - Why: Rounding that junction exposes a defender to two threats from two sides so players use utility first; a smart player trusts opponents not to make dumb decisions
+  - VOD check: Attackers waste utility or hesitate over a dry short that never comes
+  - Exception: You can watch it with a turret if you really want.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=C0cNoA-tpnI&t=766s)
+- **W1968** [Attack] Use a simple flowchart: if the enemy has neither Raze nor Killjoy start slow with a smoke and end B; if they lack Raze end A; if they lack Killjoy end C; if they have both end B.
+  - When: Attack pistol round on Lotus when you have no read on the opponents
+  - Why: Pick the site where their key utility is missing, so you hit where their defense is weakest.
+  - VOD check: Check at pistol round whether the attacking team chooses a site based on the enemy agent composition.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=202s)
+- **W1969** [Attack] Throw the same nade, then walk up and throw a Satchel on the ground to break all of her utility, then use one satchel to go in; this is boring but gets the job done, and double satchel is dangerous.
+  - When: Hitting C against a Killjoy on Lotus
+  - Why: The Satchel on the ground destroys all of the Killjoy's utility in one go, so you can enter safely.
+  - VOD check: Look for a Raze attacking C into a Killjoy without clearing her utility, and dying to turret or lockdown utility.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=244s)
+- **W2597** [Attack] Plant for the Mound by smoking the right side so the team controls that space, and make sure the planter can plant comfortably, then play post-plant off site
+  - When: Attack round where the team plans to plant at the Mound site against a defender who has a Breach and a Killjoy style setup
+  - Why: Taking control of the planting space is what lets the planter plant safely; the team also has to get off site because the enemy retake is strong
+  - VOD check: Look at attack rounds on the site where the smoke lands too close to the enemy instead of covering the side the planter needs
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EKV0hlZjGNk&t=546s)
+- **W2865** [Attack] Design the take so it does not depend on enemy Killjoy or other defenders whiffing, and make sure the plan works if the enemy shoots.
+  - When: You plan your site take around a strategy that relies on an enemy defender missing shots
+  - Why: A take with a hole that depends on the enemy missing is likely to lose the round to any competent player.
+  - VOD check: Look for plant sequences where a player is exposed to a known enemy with free shots.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=2320s)
+- **W3113** [Attack] Have Brimstone smoke deep mid, Sova dart Market, and Jett dash off the dart to appear in a surprising spot.
+  - When: You are on attack on Ascent with Brimstone, Sova, Killjoy, Reyna and Jett and want mid control on an economic disadvantage round
+  - Why: The enemy aims at the dart to shoot it and Jett arrives elsewhere with surprise.
+  - VOD check: Jett taking Market or mid without a smoke and dart setup.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=784s)
+
+## Attack execution
+
+- **B0238** [Attack execution] Fill in utility very fast and run with your team: put the star or smoke down as the flash goes and keep moving with the pack; do not be slow like a Killjoy; fill in utility while the molotov is active.
+  - When: Astra attacking with a Phoenix entry running up and flashing
+  - Why: Speed with utility gives the next scenario for the enemy to react to and keeps you together with the team.
+  - VOD check: Check the delay between teammate actions and Astra's utility.
+  - Look for on screen: When teammates push out of Fracture A Hall, check the delay before Astra deploys stars/smokes from her full stack of five and whether she moves forward alongside the entry pack.
+  - said by bonkar, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=622s)
+- **B0338** [Attack execution] Skip the alarm bot, buy a Sheriff, and swing with your team like a duelist instead of catching a timing.
+  - When: Playing Killjoy on a pistol round on attack on Pearl.
+  - Why: With no reveal or flash Killjoy has no utility to help teammates on a pistol round; you are a body, a semi-duelist, on Pearl.
+  - VOD check: Check whether the Killjoy uses alarm bot or holds a timing on a pistol attack instead of fighting with the team.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=40s)
+- **C0929** [Attack execution] If the enemy has no hardcore sentinel (Cipher, Killjoy or Vyse), execute B as five three rounds in a row and then fake B and hit A or fake A and hit B; if they have one of those sentinels, do five-man executes onto one site three times in a row
+  - When: Deciding attack pattern across rounds on Corrode
+  - Why: The enemy composition decides how easy a repeated execute is
+  - VOD check: Check whether the team adapts the site choice and fakes to the enemy sentinel
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=440s)
+- **C1400** [Attack execution] Buy Classic, light shield, alarm bot and one Nanoswarm, and use an aggressive setup that commits to opening the site. Place the alarm bot for the flank, throw the Nanoswarm up behind the generator while moving, activate it when it drops, and place the turret diagonally so it sees A short, then push with the aggressive teammate.
+  - When: Playing Killjoy on attack in the first round of Ascent
+  - Why: You cannot trust solo queue teammates to open the site, so a Killjoy using her kit aggressively helps open the site together.
+  - VOD check: Look for Killjoy placing the bot, swarm and turret before pushing with the team.
+  - Look for on screen: Check the buy screen at round start: Killjoy with alarm bot, nanoswarm and turret all charged and light shield selected, then look for placing bot, swarm and turret before the push.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=632s)
+- **C1409** [Attack execution] Drop the secondary Molotov onto the garden peek, the market peek and the stairs, so that enemies cannot peek your teammates from there as you enter, then clear the remaining angles. A Molotov also stops a jiggle peek from the common position.
+  - When: Killjoy pushing B site unsure whether the site can be taken or a post-plant will be played
+  - Why: You deny the common angles so teammates can enter safely.
+  - VOD check: Look for Molotov used to deny peeks before the entry.
+  - Look for on screen: Look at where the Killjoy stands at round start (Mid Top) and whether the Molotov is thrown to the garden, market and stairs peeks before the team enters B.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1211s)
+- **C1758** [Attack execution] Decide the site from team compositions: with a Sage wall push A with a five-man execute; with no Sage on your team, prefer B and use A only as a fake; if the enemy has a Sentinel such as Cypher, Deadlock, Killjoy or Sage, still push A because the Cypher usually plays B in round one
+  - When: Attacking Bind in round one or other rounds, choosing which site to hit
+  - Why: B is the easier site to attack and harder to defend on Bind, and rank solo queue has the lowest retake success on Bind B; planting A without a Sage wall is very hard
+  - VOD check: Check whether the attack site choice fits the teams' agents and that all five commit to one site
+  - Exception: Enemy Sentinel on A can change the pick
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=473s)
+- **C1789** [Attack execution] Do a five-man push to A tower with two smokes; do not risk teleport into the smoke; take tower control; with two or more kills on tower finish on A, with one or fewer go through W to B
+  - When: Enemies have Sage, Cypher, Deadlock or Killjoy (two or more Sentinels) on Split
+  - Why: Smokes on the tower stop enemies from using the smoke to play around it, and enemies peeking through your smoke give you shoulder info
+  - VOD check: Check kills traded on tower and subsequent site choice
+  - Look for on screen: Look for a five-man push to A tower with two smokes landing on the right-hand tower area, no teleport into the smoke, and count the kills traded on tower before choosing A or the route toward B
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=517s)
+- **C2020** [Attack execution] Place the first one-way smoke on top of the box to block vision of enemies on the rafters, then place the second lethal smoke for B tower, flash the back side or site for your team, then teleport inside the one-way and use your second teleport to make around six different outplays. Use the smoke to isolate an enemy Reyna into a 1v1 and get a surprise shorty kill, then spam smoke into CT to distract Killjoy so your Jett can kill her
+  - When: You play Omen on B site on attack on Split with a signature aggressive execute
+  - Why: The setup gives many unpredictable positions and isolates enemies
+  - VOD check: Omen on Split B attack uses no one-way or teleport trick and relies on mechanics
+  - Look for on screen: Look for two smoke circles around Split B (one over the box, one for B tower) and an Omen position beside them before the teleport and entry.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=347s)
+- **C2708** [Attack execution] Do not push A main or B main; take mid or the short area instead
+  - When: First round on attack on Ascent against a team with Viper, Killjoy and Sage
+  - Why: The coach says pushing the main entrances into Viper, Killjoy and Sage utility in round one is a bad idea (his sentence is cut off, the reason is implied)
+  - VOD check: Check whether the team runs into A main or B main on round one against that composition
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AnHDMOUjZ4c&t=70s)
+  - ⚠ Coaches disagree: C0165 and C1182 push or clear through main first, C2708 says do not push A or B main
+- **C2785** [Attack execution] Attack A site in that round.
+  - When: First attack round on Ascent where the enemy has only one sentinel (only Sage, Cipher or Killjoy)
+  - Why: That sentinel most likely plays B; B site is closed and a Killjoy nano swarm in speedway kills your allies unless you do an aggressive execute; A is wider open and easier to take.
+  - VOD check: Check whether the team attacks B into a Killjoy or Cipher with no aggressive plan.
+  - Exception: Probabilities, not certainty.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=160s)
+- **C2786** [Attack execution] Attack B site in the first round.
+  - When: First attack round on Ascent where the enemy has none of Killjoy, Sage or Cipher
+  - Why: Without those sentinels B is the better target.
+  - VOD check: Check first-round target vs enemy agents.
+  - Exception: Probabilities, not certainty.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=200s)
+  - ⚠ Coaches disagree: C2786 attack B in round one, C2979 do not attack B and go A against Killjoy
+- **C2950** [Attack execution] Choose the site that Killjoy's setup makes easier to take; here the team skipped B and went to A because B could not be taken effectively into Killjoy
+  - When: Attacking against a team that has Killjoy and you are deciding which site to hit
+  - Why: Killjoy's utility makes one site very hard to take, so attack where her setup is weaker
+  - VOD check: Check whether the team scouts which site the enemy Killjoy is on and picks the other site instead of forcing into her setup
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iBPoZodPL_0&t=330s)
+- **C2979** [Attack execution] Do not attack B site; go A site against Killjoy, and always go A when the enemy has both Cypher and Killjoy
+  - When: Attacking Ascent against a team that has Killjoy, especially Killjoy plus Cypher
+  - Why: B site into Killjoy utility gets the attackers killed very easily, so A site is the better choice
+  - VOD check: Check the enemy agent list on Ascent attack rounds and see whether the team goes B into Killjoy setups
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=qeiU3TRycTM&t=686s)
+  - ⚠ Coaches disagree: C2786 attack B in round one, C2979 do not attack B and go A against Killjoy
+- **D0705** [Attack execution] Take space aggressively: wide swing cat and mid, molly to clear pizza, use an Omen smoke and dart, and walk up mid to catch the Killjoy; do not be defined by your role
+  - When: Sentinel who is not five manning a rush
+  - Why: Roles do not matter to Nats; he knows what to do and flexible players catch the enemy off guard
+  - VOD check: Check whether the player stays in a role instead of adapting
+  - Look for on screen: Check the sentinel walks up mid with a smoke or molly placed ahead (pink dome) and clears pizza, wide swinging cat and mid rather than holding passive.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=597s)
+- **D1200** [Attack execution] Keep tree control; do not close or break the door and give up tree; set a crossfire from tree to the other angle or from late cat; fight the Killjoy to trade your Reyna and play for a trade rather than playing awkwardly open to Heaven and tree.
+  - When: A split on Ascent with the team down 4v5 and you control tree
+  - Why: By A splitting you already control tree and by breaking the door you give up that control and expose yourself to Heaven and tree.
+  - VOD check: Look for door closes or breaks that give up tree control.
+  - Look for on screen: Look at the A Tree position and whether the door is closed or broken, giving up Tree control.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tKJS43x3yjc&t=408s)
+
+## Awareness
+
+- **D1517** [Awareness] Do not instantly look at the flank. Deal with the threat in front, for example fight spawn, since the Killjoy died because the player was looking long.
+  - When: A teammate dies and the player instantly looks at the flank
+  - Why: Looking at the flank lets the enemy in front take the fight.
+  - VOD check: Check where the player looks after a teammate dies.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kZPU6preE0Y&t=128s)
+
+## Clutches
+
+- **D0878** [Clutches] Shoot the alarm bot, pick up a gun if you are low on ammo, and pre-fire the angle where you expect them to fight you off the alarm bot while keeping your spray ready for the other side
+  - When: In a 1v2 against a Killjoy alarm bot and a possible Phoenix flash
+  - Why: You expect the enemy to take the fight off the alarm bot, so a pre-fire gets the kill and a held spray covers the flash swing
+  - VOD check: Watch whether the player pre-fires the expected angle after the alarm bot trigger rather than peeking blindly
+  - Look for on screen: In a low-ammo 1v2 on Haven C Site when facing a Killjoy Alarmbot, check whether the player destroys the bot, grabs the nearby dropped rifle, and pre-fires the expected swing angle beside the boxes.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KYKA8gKX4IE&t=60s)
+
+## Communication
+
+- **B0211** [Communication] When you count four enemies on A, scream to cancel and go to the other site right away; also check who is on the other side: a Killjoy with info utility means the enemy knows where you are and can over-rotate away from her.
+  - When: Player hears or sees four enemies on one site on attack
+  - Why: Four on one site means the other site is weak; the enemy utility tells them where you are.
+  - VOD check: Check whether the player or team commits to the weak site after the enemy numbers are known.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=133s)
+- **C0522** [Communication] Tell the Killjoy to change it, with a turret that sees both enemies in garage and C long
+  - When: Teammate Killjoy has a poor setup on Haven defense
+  - Why: The setup left nothing for the site
+  - VOD check: Check turret placement
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=317s)
+- **C1519** [Communication] Give macro and micro info: what you see, what you want to do, and a plan. Be most active in the first rounds on both sides, in eco and half-buy rounds, in anti-eco rounds and bonus rounds. Later keep comms short and useful, such as asking a Cipher to put a camera at a spot or a Killjoy to shock a position.
+  - When: Player asks whether comms matter on Valorant
+  - Why: Game knowledge, decision making, team play and mechanical skill matter more than comms, but navigating teammates in key rounds wins rounds.
+  - VOD check: Check that the player calls plans in the first four rounds and eco rounds, and does not spam or stay silent.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=238s)
+- **W1250** [Communication] Check how much damage you did and tell the team, because it tells your teammate whether a follow up body shot kills; for example a Marshall body shot deals 101, so hitting someone for 50 lets Killjoy know
+  - When: You hit enemies for damage with a gun in a round
+  - Why: Damage info decides whether a second shot kills
+  - VOD check: Player hits an enemy for damage and does not communicate it, or does not check the damage
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=1074s)
+- **W1331** [Communication] Do not call flank unless you have seen it; do not worry the team about a likely flank, but call it only if your turret sees them and you need help
+  - When: You play Killjoy and the enemy is on an economic disadvantage round
+  - Why: Calling an expected flank without seeing it is a ghost comm; if the turret sees them you can say one flank and that you have it
+  - VOD check: Player calls flank from a guess on an eco round
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=7605s)
+- **W1814** [Communication] Ask teammates who may have audio or info (for example the Killjoy or sentinel) whether they heard anything on the site or whether it is clear
+  - When: There is time before a site hit and you do not know if a site is clear
+  - Why: It is cheap due diligence when you have time and a sentinel may have information or audio you lack
+  - VOD check: Check for site hits made without asking teammates about info when time was available
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=1479s)
+- **W716** [Communication] Call a high low to pull enough teammates over, or tell the Killjoy that the Chamber always pushes that site and let them use it.
+  - When: You are holding a position because you expect a Chamber or other flanker to push.
+  - Why: Holding the position alone turns you into the lurker; passing the read to the team lets teammates deal with it.
+  - VOD check: Look at whether the player calls the read out and gets help, or just holds alone.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=762s)
+
+## Crosshair placement
+
+- **C2855** [Crosshair placement] Reposition the crosshair to where the enemy might be, not behind you or nowhere.
+  - When: Falling back or destroying enemy utility such as a Killjoy lockdown
+  - Why: The Killjoy can be in B main waiting while you destroy the lockdown; the alarm bot may also give you away.
+  - VOD check: Check crosshair after destroying utility.
+  - Look for on screen: Watch the player's crosshair immediately after the Killjoy utility breaks to verify it resets back up to where an enemy could peek instead of lingering low.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=815s)
+
+## Defense
+
+- **C1161** [Defense] Always have information about whether enemies are in tube mid or lurking through A kitchen, with a setup for kitchen, tube or mid. Do not allocate too many resources to mid, but have information. Chamber places a trademark in kitchen almost every round, Killjoy places setups for tube and mid. Keep at least one teammate guarding mid with utility.
+  - When: Defending Icebox, A site is the default priority.
+  - Why: Information on mid stops backstabs and flanks.
+  - VOD check: Check whether the team has info on mid and kitchen.
+  - Look for on screen: Check whether the defense has a mid, tube and kitchen setup and info before the first contact, e.g. a trademark in kitchen and a Killjoy setup on tube and mid.
+  - Exception: If no utility, count enemies on the mini-map and track their push patterns and lurk tendencies.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=953s)
+- **C1163** [Defense] Abuse the elevation of the bomb site, moving to positions that let you see above enemy and teammate utility. Use the box edge for an off angle on the belt, best with operator or Outlaw. Learn operator and Outlaw for anti-eco and bonus rounds even on Sage, Cipher or Killjoy.
+  - When: Defending A site on Icebox.
+  - Why: Elevation lets you see over utility and the belt off angle kills without being seen.
+  - VOD check: Check high positions and weapon choices.
+  - Look for on screen: Check the A defender holds an Operator or Outlaw from a high position or box edge covering the belt, and sees over enemy and teammate utility.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1183s)
+- **C1177** [Defense] Play passive with the operator on rafters, because even one kill lets the Killjoy setup make a bigger numbers advantage. Then wait for the enemy execute and put them in bad fights with the site utility. Choose the site based on enemy patterns from previous rounds.
+  - When: Defending A site on Ascent with an operator and a full Killjoy setup on the site.
+  - Why: One kill plus the setup turns into a big numbers advantage.
+  - VOD check: Check whether the operator holder plays passively when the site is set up.
+  - Exception: If enemies seem scared, flush them out with a grenade when they are inside smoke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=41s)
+- **C1415** [Defense] On A, buy Classic, light shield and two Nanoswarms, and place the turret to scout both A main and A short, and stack Nanoswarms on a corner where enemies get stuck. On B, buy Classic, light shield and Shorty, put the turret looking at the market, jiggle peek mid, and if enemies push drop the Classic and use the Shorty in close range.
+  - When: Playing Killjoy on defense in round one on Ascent
+  - Why: Placing utility to scout and lock down choke points makes entry costly.
+  - VOD check: Check Killjoy setup in round one.
+  - Look for on screen: Open the round-one buy menu or scoreboard credits: look for Classic only, light shield and two Nanoswarms (A plan) or Shorty (B plan), and then the turret placed to see A main and A short or the market
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1702s)
+- **C1417** [Defense] Clear angles methodically, jiggle peek, and destroy the enemy Killjoy turret before dropping back. Do not pre-aim at the turret from the open, and scout and destroy it before it gives enemies information.
+  - When: Defending B main on Ascent with a Sova dart or recon utility
+  - Why: You deny the enemy team information and may delay their executes.
+  - VOD check: Look for angle clearing before destroying the turret.
+  - Look for on screen: Check defender starting at B Main and whether they clear angles by jiggle before shooting the turret, with the callout B Main shown in the minimap corner.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1867s)
+- **C1420** [Defense] Fight aggressively for B main. Ask Omen for a one-way, or Astra for a smoke or pull, then use smoke and Nanoswarm and push with a Shorty. Do not just play passively on B site.
+  - When: Enemy Killjoy has her ultimate or is close to it, and you are on an eco half round
+  - Why: About 80 percent of the time this tells you enemies are one point away from the ultimate or have it.
+  - VOD check: Look for utility in B main when the enemy Killjoy has the ultimate.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=2044s)
+- **C1604** [Defense] Expect a B push about 80 percent of the time; contest B main heavily and position on B. Counter with an Odin spam, an Omen one-way smoke, or a double base setup with a teleport and a teammate bait. Always check the scoreboard (tab) for ultimates.
+  - When: Enemy Killjoy has her ultimate or is one point away
+  - Why: The Killjoy ultimate on B is ten times more dangerous than on A because teammates on A can escape but on B they cannot.
+  - VOD check: Check whether the player checks the scoreboard and adapts to enemy ultimate status.
+  - Look for on screen: Look for the defender positioning on or near B main (pizzeria sign) in rounds where the enemy Killjoy ultimate is up, plus utility thrown toward B main; check whether the scoreboard is opened at round start.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=847s)
+- **C1621** [Defense] Use one of the three one-way smokes, teleport on top of or behind the box, use paranoia to delay and split enemies, and take a kill back; set up fake one-way smokes up high to kill enemies passing, and small setups with close-range weapons or deny the Killjoy ultimate.
+  - When: Contesting C site on Lotus as Omen with no teammates
+  - Why: You can control the map somewhat even alone.
+  - VOD check: Check the Omen setup.
+  - Look for on screen: Look for the Omen on Lotus C site holding one of the three one-way smoke spots, teleporting on or behind the box, and using paranoia to split enemies.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=278s)
+- **C2199** [Defense] Always track mentally where enemies were last seen and where the rest of the enemies could be, so you do not get flanked. Use utility to control flanks: ask Chamber to set a trip, Killjoy an alarm bot, Cipher a tripwire
+  - When: You defend on Ascent and enemies can flank through several routes
+  - Why: Getting flanked through the same routes is avoidable
+  - VOD check: Defender is flanked from unwatched routes with no flank-watch utility placed
+  - Look for on screen: Look for flank-watch utility on Ascent (Chamber trip, Killjoy alarm bot, Cypher tripwire) on the unwatched routes, and flag a defender being hit from a route with none placed
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=196s)
+- **D0521** [Defense] Have the Killjoy start by jump-spotting C so he can take space, or at least get C information, if the enemy is not there. The enemy's Vice setup was better because it jump-spotted for C info while playing the A line.
+  - When: Playing defense where you will not fight A and your Killjoy starts the round
+  - Why: Not fighting A without info on C leaves you open to a front B or front C lurk.
+  - VOD check: Check whether someone on defense jump-spots C early to get info.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=vnO2qwPUPqA&t=286s)
+- **D1042** [Defense] Change lane assignments, such as when the Sentinel or smoke player usually plays C on Haven, switch your Killjoy to play A, or swap who plays retake, move the Operator, and shift which side is strong
+  - When: On defense wanting to be unpredictable
+  - Why: It keeps the opposing team from reading you
+  - VOD check: Check whether positions are always the same in every round
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=240s)
+- **D1650** [Defense] Play toward elbow and double up elbow with your teammate, molly it and hold elbow down for the round; Pros delay and hold elbow the entire round and stay alive instead of playing beside the site
+  - When: Viper or defender on Pearl is spotted and falls back, with Killjoy or another anchor
+  - Why: Doubling up on elbow is more consistent and keeps you alive
+  - VOD check: Check where the defenders reposition when spotted
+  - Exception: It did not matter in this round because they converted anyway.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fWa_xoA7CpQ&t=155s)
+- **D1677** [Defense] Use Breach on Split by taking B main control or A main control: play one of the mains and stun, or stun from spawn; on A take the main control, kill the player and set up with the Jett and Killjoy; on B pick a line, then put the Killjoy turret and smoke B main; on retake A you have breach utility every round
+  - When: Breach on Split on defense
+  - Why: Breach is strong on Split because of the choke points where stun and flash work
+  - VOD check: Check Breach's position and use at round start on Split
+  - Look for on screen: On Split defense look for Breach at A Main or B Main early with stuns thrown down the mains, and Killjoy turret plus smoke on B Main on the B version.
+  - Exception: Rotating playstyle lets you play whatever you want.
+  - said by dopai (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=pdXma_hazWM&t=770s)
+- **W1236** [Defense] Molly an area, ask your smoker to smoke it, and pop the molly as the attackers hit the smoke; walk through the molly (taking almost no damage) and come out of the smoke from an unexpected side
+  - When: You play Killjoy with a smoker teammate defending A
+  - Why: Defenders coming out of the main are never looking that way, and the molly and smoke stop the shortcuts from doing anything
+  - VOD check: Killjoy mollies and smoke are thrown together on a hit rather than used independently, and the killjoy takes the kill from the side
+  - Exception: The exact molly spot is not clearly stated, so use the setup used in the FNS reference VOD.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=1378s)
+- **W1428** [Defense] Place the turret a bit wider so the attackers have to clear a corner and waste time, and pair it with a smoke thrown slightly bulbous to tuck safely
+  - When: When defending C site as Killjoy on Haven
+  - Why: Wide turret placement forces the enemy to spend time and utility on clearing, and the defender tucked in the corner dodges a default Recon dart
+  - VOD check: Check whether the Killjoy turret is placed to make the attackers clear extra angles
+  - Exception: The smoke trick works when the enemy has no Recon dart that scans the tuck spot.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RAG9Ne3obrI&t=1233s)
+- **W1457** [Defense] Place the Killjoy turret further up to get earlier and more aggressive info, and use a Sova smoke so you can get info after it
+  - When: On Ascent defense on an eco round of the enemy
+  - Why: Against an eco team the enemy is unlikely to fight for control, so early info is safe and cheap; he also notes the Sova smoke gives info afterwards
+  - VOD check: Check where the turret is placed on eco rounds and whether it gives early info
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=342s)
+- **W1696** [Defense] Use the turret to spot main for free and have the teammate bounce a shock dart onto the contact for free 75 damage, then fight
+  - When: Defending Ascent with a Killjoy and a Sova or other initiator on the same side
+  - Why: The turret warns you of the contact and the dart weakens the enemy, which also makes him easy to kill by another teammate; this is common in radiant lobbies
+  - VOD check: Defenders use the turret to spot a push and a shock dart lands right after the contact is announced, then they peek the damaged enemy
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=84s)
+- **W1699** [Defense] Use Sova as the B anchor rather than Killjoy, with fast rotation by the rest; use drone on suspicious timings and hold an angle with the Odin to get one kill and then another from a tricky angle
+  - When: Choosing the B anchor on Ascent
+  - Why: Sova can help A site with recon while still on B, and his Odin is immobile so it holds space well but is worse on retake; this is what an anchor should do, get one or two kills
+  - VOD check: Sova is the one holding B with drone and Odin and rotating helps are fast
+  - Exception: Anchoring is mostly fake in solo queue, but he still wants you to fast rotate.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=434s)
+- **W1952** [Defense] Predict a C hit and set up for it: Lotus C orb is the easiest orb to take, Killjoy ult from B or C is very hard for defenders to approach, while an A hit ult is the weakest because it must take space first and does not cover drop.
+  - When: Enemy team is one off the ultimate orb with a Killjoy ult and Jet knives, and the pre-round economy is known
+  - Why: The A ult requires taking the space first and is wallbangable, so statistically the factors point to C.
+  - VOD check: Check whether the defending player reads the ultimate economy and the enemy's likely site from the scoreboard before the round.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1MdhkRGiA_w&t=578s)
+- **W2113** [Defense] Use the Molly to split the enemy team and fight only the player who was cut off; do not peek out into the grass where the rest of the group is looking; back up and hold an off angle where they are pushing and kill them one by one
+  - When: Defending Haven with Killjoy when the alarm bot proc and you throw the Molly into a space the enemy is clearing
+  - Why: The teammates of the split player are in no danger and will be looking exactly where you peek from; the Molly bias also pushes them to your side so you kill them from the back
+  - VOD check: Look at fights after an alarm bot proc where the Killjoy swings into the group instead of backing up to an off angle
+  - Exception: Do not expose the Molly or the cut-off group to the full site; this applies the same way on C.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=507s)
+- **W2632** [Defense] Do not insta-Molly on hearing the dash, since players rarely dash instantly and it is probably up ramps; wait for the real push and throw the Molly when the Breach flash blinds your turret rather than waiting for the turret to see them
+  - When: Killjoy player hears an enemy dash and a Breach flash while holding with a turret and Molly
+  - Why: The blinded turret cannot see the push, so waiting for the turret means the Molly comes too late, while throwing it too early on a dash sound wastes it
+  - VOD check: Look for Killjoy Mollies thrown on dash audio alone or waited on a blinded turret
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VIT7FwQtC_Q&t=398s)
+- **W2633** [Defense] Place the alarm bot deeper than your Mollies and out far enough that enemies trigger it only when well exposed and far from cover, so it cannot be flashed by the Breach flash or triggered and hopped away from; use utility to play for info and damage
+  - When: Killjoy places an alarm bot in a defensive setup
+  - Why: A deeper alarm bot cannot be blinded by the Breach flash and gives free damage; if Killjoy is pushed and does no damage, the setup is not working
+  - VOD check: Look at alarm bot placement relative to enemy flash and whether pushes take damage before reaching the site
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VIT7FwQtC_Q&t=482s)
+- **W2692** [Defense] Place the alarm bot on the stairs in front of you so that it spots mid if you rotate to Heaven, then fight off contact on B; do not rotate through mid or flank out, and fight from Heaven instead
+  - When: Killjoy player on defense holds Ropes at B
+  - Why: The turret already spots A, so a second spotter is wasted; a bot behind you only triggers when you die
+  - VOD check: Look for alarm bots placed where they would not give useful info and for Ropes players who rotate through mid
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=6-AqPbQjBEU&t=656s)
+- **W2717** [Defense] Prefer Cypher over Killjoy; default Cypher cages on the A-side approaches so attackers have to gather information the hard way
+  - When: Playing a sentinel on Ascent defense and choosing between Cypher and Killjoy
+  - Why: Cypher cages deny the attackers' information on A, whereas Killjoy cannot lock down as much from a macro perspective on this map
+  - VOD check: Sentinel on Ascent defense who ignores setting cages to deny info or picks an agent whose utility does little on the defense layout
+  - Exception: He is describing his preference; the call is about the macro value of the sentinel on this map
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xFdfanpI828&t=638s)
+  - ⚠ Coaches disagree: C1447 play Killjoy rather than Cypher on Ascent, W2717 prefer Cypher over Killjoy
+- **W3005** [Defense] Go to the boxes by the stairs and crouch there; hold the stairs from this off angle and swing to fight when your teammates start fighting.
+  - When: You play Omen on B site on Ascent against a rush and Killjoy plays backsite
+  - Why: It is a great off angle that shields you from the lane enemy; pros cannot easily bang you there and the angle lets you swing out if the fight starts.
+  - VOD check: Check where the Omen holds B site against a rush and whether he crouches behind the box.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=4s)
+- **W590** [Defense] Be faster to the pipes angle; if you and the attacker race with perfect execution the player coming through pipes wins and catches them off guard
+  - When: A race for pipes against an attacker such as Killjoy who is also taking the early position
+  - Why: The player who is already fighting the angle first gets the advantage; the execution of the initial task is what loses the round when strategy and mechanics are fine
+  - VOD check: Compare the clock when the defender reaches the pipes position with the attacker setup time
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=15120s)
+
+## Defense setup
+
+- **B0353** [Defense setup] Use a double setup: turret and alarm bot spread apart so the enemy cannot line up; break of the turret creates a question mark, and the alarm bot controls the other side; ult retake from a corner.
+  - When: Important defense round as Killjoy where the team plays a full retake of a site.
+  - Why: The enemy does not know whether you are on the site.
+  - VOD check: Check whether the turret and alarm bot are spread or both in one spot.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=764s)
+- **C1955** [Defense setup] Play more aggressively and contest enemies instead of waiting on site; on Fracture when attackers have an AOE ultimate about 90 percent of the time they call a B push; reposition off the tower if enemies have Breach and Brimstone ultimates
+  - When: Defending Fracture when the enemy has Brimstone, Breach or Killjoy ultimates
+  - Why: Sitting on the site waiting to be stomped by ultimates loses the round
+  - VOD check: Check whether the player tracks enemy ultimates and repositions
+  - Look for on screen: Use the slide as source for the stat: the slide says 70 percent while the rule text says 90 percent, so treat the figure as roughly 70 percent; check the defense repositions off tower when enemies have AOE ultimates and expects a B push.
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=119s)
+- **C2315** [Defense setup] Expect the ultimate on A site, since on B there is nowhere to use it well; pick up a Judge, smoke, take the ropes, get into the smoke, wait for the ultimate to be planted, drop down and kill Killjoy and the plant, escape with one kill
+  - When: Enemy Killjoy has her ultimate on Icebox defense
+  - Why: The kill and plant delay the push even with one kill
+  - VOD check: Check if the defense reacts to enemy ultimates
+  - Look for on screen: Look for a defender getting up on the high position beside the dark smoke (ropes then smoke), waiting while the enemy Killjoy plants her ultimate, then dropping out of the smoke to kill the plant and Killjoy; check for a Judge in hand.
+  - Exception: Only when Killjoy has the ultimate.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=803s)
+- **C2445** [Defense setup] Use the surprise of your unknown position and kill them instead of revealing yourself with a flash and a Paranoia engagement
+  - When: You rotate fast behind the site and enemies do not know where you are, for example a Killjoy planting immediately
+  - Why: In Gold, Platinum and Silver lobbies enemies often do not observe, so being unpredictable is stronger than giving away position
+  - VOD check: Look for an unnecessary reveal while enemies are unaware
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=1000s)
+- **D1522** [Defense setup] Do not hold one spot for ages; the Jett held short for 17 seconds while the enemy Killjoy was on site with the bomb.
+  - When: Player holds short for a long time at round start while the enemy is on site
+  - Why: Passive holding wastes the round.
+  - VOD check: Check the time spent in one spot.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kZPU6preE0Y&t=436s)
+
+## Economy and weapons
+
+- **B0348** [Economy and weapons] Buy turret and Sheriff (or alarm bot and ghost, or Classic with light shields) according to preference.
+  - When: Defense pistol round as Killjoy.
+  - Why: The turret slows enemies and makes them easy to hit with two Sheriff body shots; the turret placed far back works as a sixth player.
+  - VOD check: Check the purchase and whether the turret and Sheriff are used together.
+  - Exception: Full utility is a bit trolled but double Molotov can get insane value.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=559s)
+- **B0358** [Economy and weapons] Do not be afraid to buy a Sheriff with Killjoy on a pistol round.
+  - When: Defense pistol round deciding between two Molotovs and a Sheriff as Killjoy.
+  - Why: If the enemy goes A, the 800 credits of two Molotovs toward B are wasted; a Sheriff is more consistent.
+  - VOD check: Check the buy and whether utility was used.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=985s)
+- **B0382** [Economy and weapons] Check the enemy economy on the scoreboard (hold tab all the time): can they have an Operator, force buys, or shotguns; adjust your push accordingly, for example do not push garage if a Killjoy likely has a Judge.
+  - When: Buying phase and deciding where to go this round.
+  - Why: Economy tells you which weapons they hold and where they will play them.
+  - VOD check: Check whether the player ever looks at the enemy's economy and adjusts their plan.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=YHe6LC-mQi0&t=102s)
+- **C0530** [Economy and weapons] Do not take unnecessary risks, fight with the Killjoy and abuse the gun advantage and refrag potential
+  - When: Second round against an eco enemy
+  - Why: Enemies are on eco so you do not need to gamble blind peeks
+  - VOD check: Check anti-eco peeks
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=827s)
+- **C3028** [Economy and weapons] Do not buy the Judge on attack; the Judge is good on defense and good with Jett on both attack and defense
+  - When: Buying a weapon for attack as an agent without a close-gap ability such as Cypher or Killjoy
+  - Why: Judge needs close range and agents without a gap closer cannot reach it
+  - VOD check: Check weapon choice against agent and side
+  - Exception: Agents with gap closers like Jett can use it on attack.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=m_yvo2SNdPU&t=514s)
+  - ⚠ Coaches disagree: do not buy Judge on attack versus Judge is great even on attack
+- **C3287** [Economy and weapons] Consider your agent: against Killjoy or Sova-style chip damage the Phantom still one-taps after 7 to 10 damage, and Jett closes distance with her dash
+  - When: When choosing a rifle based on your agent
+  - Why: The agent and utility change how much range and damage you need
+  - VOD check: Check whether the weapon buy matches the agent's role and utility
+  - Exception: Patch/meta dependent (after patch 1.07).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zCgQKoMpVFY&t=598s)
+
+## Gunfight technique
+
+- **B0215** [Gunfight technique] Use sound: if you cannot hear the turret you know it is not there; do not aim at a place where no turret is; aim at the real position; throw your medal to clear.
+  - When: Player aims at a Killjoy turret position when there is no turret sound
+  - Why: Aiming at knees or at the wrong place loses gunfights; the turret audio is a key info.
+  - VOD check: Check where the crosshair is on entry and whether the player listens to the turret sound.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=298s)
+- **D1572** [Gunfight technique] Shoot the Killjoy mollies first, then tap the bomb; do not start the tap and only then react to the molly
+  - When: Defusing or tapping the spike while a Killjoy molly (Nanoswarm) is placed on it
+  - Why: Tapping first gets you killed or forces you to cancel; Dopai says high-rank players always clear the mollies first
+  - VOD check: Check post-plant or retake where Killjoy is on the other team: does the player shoot the molly pods before starting the defuse
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0KdoNfglVgs&t=0s)
+
+## Info
+
+- **W2118** [Info] Learn which agents have different footsteps: Brimstone and Jet sound different; Breach and Brimstone sound identical, Jet and Raze are very hard to tell apart, Killjoy and Jet may be indiscernible, and KAY/O is different
+  - When: You hear footsteps of an enemy and want to identify the agent
+  - Why: Knowing the sound lets you predict who is coming and what they have, such as hearing that a team has Brimstone
+  - VOD check: Check whether the player reacts to the sound of a specific agent and positions accordingly
+  - Exception: Only some agents are distinguishable by footsteps.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=1232s)
+
+## Information gathering
+
+- **C1440** [Information gathering] Use what you know to immediately take more space from enemies instead of wasting time. Keep notes on how many enemies play A and B, and where players like Killjoy are, depending on where Cypher plays. Then execute with a teleport cross and a smoke to surprise defenders.
+  - When: Numbers advantage with lots of time, and you know where enemies are
+  - Why: You should read enemy positioning during rounds and not let them rotate for free.
+  - VOD check: Look for time spent idle when info is already known.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=1252s)
+
+## Macro
+
+- **D0938** [Macro] Use macro plays such as defaults, drawing fakes, reading and exploiting enemy tendencies (for example someone who rotates very early), and outline post-plants before you even get onto the site such as with Killjoy
+  - When: Practicing macro at high rank
+  - Why: These small things add up to big round changers
+  - VOD check: Look for defaults, fakes and early post-plant planning
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pV0w5ldGHvU&t=400s)
+
+## Mindset
+
+- **C0745** [Mindset] Get out of your comfort zone: use weapons you avoid (Operator, Judge, or Vandal and Phantom if you avoid them) and switch playstyle or role (for example from passive Cypher or Killjoy to Jett, Omen or Veil for two to three months)
+  - When: Stuck at the same rank for three acts
+  - Why: Stop hitting the same wall; develop different playstyles
+  - VOD check: None.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=1523s)
+- **C3057** [Mindset] Treat climbing as the goal so you play with and against better players, and pick agents and plays that help you climb fast
+  - When: Player picks a passive, low-impact agent (Cypher, Killjoy, Sage) and stays at the same rank for many games
+  - Why: Playing against the same level of opponents forever means you never learn anything new or progress
+  - VOD check: Check whether the player is making low-impact passive picks and playing the same way every game with no growth
+  - Exception: Cypher, Killjoy and Sage are said to hold players back below Immortal when they build a passive playstyle
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1s)
+- **D1355** [Mindset] Put yourself in the enemy's shoes, think about where they want to avoid, and be there. For example, a Killjoy setup on one site pushes the enemies to the other site, so you can predict it.
+  - When: Player wants to stay one step ahead of the enemy team.
+  - Why: Setups create a pseudo force field that makes enemies go elsewhere.
+  - VOD check: Check whether the player's rotation matches where the enemy is likely to go.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zbHcLnGBN9I&t=83s)
+- **W1470** [Mindset] Spend resources such as the Killjoy ultimate to secure the tenth round, because a comeback from ten rounds is almost impossible, while nine rounds is comebackable
+  - When: When your defense is far ahead, for example nine to one
+  - Why: The tenth round puts the team in a bin where it nearly always wins, so the ultimate is worth more now than in later rounds
+  - VOD check: Check whether the team uses the ultimate to close out a game when far ahead
+  - Exception: He says that he normally thinks round by round, but the score view is a valid argument here.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=2254s)
+- **W1703** [Mindset] Write the pattern down and use it as a prediction for later rounds
+  - When: You notice an enemy player plays the same setup in a certain situation, such as always taking his A setup when his Killjoy ultimate is available
+  - Why: The opponent repeats it as protocol, so you can predict where he will be and prepare
+  - VOD check: Player notes a pattern like one tied to an ultimate and acts on it in later rounds
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=1158s)
+- **W2370** [Mindset] Play simply and use the numbers; do not add chaotic plays like cages that make enemies blood out in different directions
+  - When: The team has a numbers advantage (for example three players pushing Tree versus one Killjoy)
+  - Why: Chaos favors the disadvantaged side; the more likely you are to lose, the happier you are to see randomness, so the advantaged team should avoid it
+  - VOD check: Check whether the player makes the fight random when they have the numbers
+  - Exception: He says do not double cage because someone could be in the cage.
+  - said by woohoojin (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=2415s)
+
+## Mini-map
+
+- **B0217** [Mini-map] Paint the picture as a team: two people in mid and two at a site paint their sections; once you have painted the whole map, identify the weak side and make the call; for example the Killjoy may be putting down info utility on a site.
+  - When: Enemy shows two players in mid, two on one site and one far away with a Killjoy that has information utility
+  - Why: Mini map gives you info on all areas and you can conclude where the enemy is weak.
+  - VOD check: Check whether the player and team gather information from teammates and the mini map before choosing a site.
+  - Exception: The enemy may play passive or you can die; bots exist.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=405s)
+- **B0222** [Mini-map] Use the turret sound and mini map: if the turret is going to bed the Killjoy has to be far away, so flood in and speed up; when you know both are far away, take space.
+  - When: Defenders have a Killjoy turret sound and one defender is seen far away on the mini map
+  - Why: The turret shows where she is and a far-away Killjoy and Raina means an open space.
+  - VOD check: Check whether the player uses the sound and mini map to decide to push.
+  - Exception: The Killjoy could technically flank through mid.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=675s)
+- **W1465** [Mini-map] Infer the formation from the first agents seen, for example Astra seen in tiles means the other four are probably on the A side, and Killjoy on top mid means the other four are probably on the B side
+  - When: At the start of a round on Ascent attack when you see the first enemy positions
+  - Why: Teams assign roles by agent, so the first agent you see tells you where the others are
+  - VOD check: Check whether the player uses the agent seen first to decide which site to hit
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=1466s)
+
+## Positioning
+
+- **W2003** [Positioning] Assume that the enemy who ignores you knows a teammate is covering you; daddy peek (jiggle) the angle and kill the player at the window if you see her, and be willing to shoot through the wall if you do not.
+  - When: You break a turret and an enemy Omen walks away without fighting you, and you expect a Killjoy or another enemy near the window
+  - Why: Someone playing window is likely holding angle advantage on you and will let you peek out, so you should use a safe peek to bait the shot first.
+  - VOD check: Look at whether the player makes a full commit peek into an angle that a teammate is controlling instead of a jiggle peek.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=IcjjW5wOMpI&t=253s)
+
+## Post-plant
+
+- **B0346** [Post-plant] Delay the ult by about 3 seconds and the Molotov by about 2 seconds, and place the alarm bot earlier into a corner.
+  - When: Using Killjoy ult and Molotov in post-plant.
+  - Why: It adds about 5 seconds on the bomb and lets a teammate (Reyna) lurk and play; using utility too early wastes it.
+  - VOD check: Check whether utility is used before the enemy commits to the bomb.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=417s)
+- **C0942** [Post-plant] With high-pen weapons or utility (Sova ultimate, Killjoy nanoswarms, shock dart through the window), plant at the best default spot and spam it from long; if unsure how the post-plant will go, make an open plant visible from elbow, CT and the third area, planting in the corner nearest the teammates (site corner if the team plays from site, the elbow position if the team plays from elbow)
+  - When: A site post-plant on Corrode
+  - Why: An open plant lets you see and trade the defuse; the plant spot should match where your teammates are positioned
+  - VOD check: Check whether the plant matches where teammates are playing from
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1330s)
+- **C1658** [Post-plant] Play slower, find out where the remaining enemies are, and do not commit to a one-versus-one with Sky once you revealed Sky is in showers and Sage on the back side; go back and fight together with teammate Killjoy. Position so you can refrag a teammate.
+  - When: Two versus two without knowing where the remaining enemies are
+  - Why: Playing together is safer than taking a 50/50 alone.
+  - VOD check: Check team positioning in small numbers.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=412s)
+- **C1962** [Post-plant] The teammate should have taken a half defuse because he was fully covered by smokes; do not play a one-versus-one if a full defuse can be made; the Jett should dash away to safety after killing a turret to reset before fighting Killjoy; kills do not matter, closing the round in an easy way matters
+  - When: Two versus one in which the enemy Killjoy is covered by Cipher smokes
+  - Why: The urge to get a Penta kill loses rounds
+  - VOD check: Check defuse decisions and post-fight resets
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=575s)
+- **W1205** [Post-plant] Use unbreakable lineups, such as a KAY/O knife that lands off the map and shows whether anyone is on the bomb without peeking; use Viper, Sova shocks and Brimstone lineups, and do not rely on Killjoy mollies because they can be broken
+  - When: You are planting and want to stall a defuse with lineups
+  - Why: Breakable util can be destroyed and gives you false info, while an unbreakable lineup that tags players tells you if a defuse is happening and whether to throw another ability
+  - VOD check: Post-plant util that can be shot or destroyed instead of unbreakable lineups, and players peeking the bomb to check
+  - Exception: The KAY/O knife only tells you if someone is there; if nobody is tagged then you know the bomb is clear.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=1134s)
+- **W2859** [Post-plant] Check that no single utility, such as the first Killjoy molly, or the death of one user like Viper or Phoenix, opens a window to defuse; add a backup or place it so it cannot be broken.
+  - When: You design a planted-bomb stall plan with several utility pieces that can each be shot or whose users can be killed
+  - Why: A perfect or pro enemy team who knows the setup can shoot the first molly and kill the users, leaving a gap that lets them get on the bomb.
+  - VOD check: In a post-plant, look for a gap where nothing covers the bomb because a utility was shot, broken, or its user died.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=702s)
+- **W2863** [Post-plant] Throw the Brimstone molly before the plant so it lands within about five seconds of the plant, then land the Viper molly into the orb first and the Killjoy mollies into the smoke afterward rather than first.
+  - When: You time a Brimstone molly and Viper or Killjoy mollies for a planted bomb
+  - Why: The enemies cannot easily break a molly landing in a smoke, and the order leaves no early window they can break and use.
+  - VOD check: Check the order and landing times of the molly pieces relative to the plant time.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=1865s)
+- **W2864** [Post-plant] Pre-throw the Killjoy molly and pop it early in a tricky spot with something spotting it so it cannot be broken before it activates.
+  - When: You use Killjoy mollies in a post-plant where good players can shoot them
+  - Why: High level players break thrown Killjoy mollies, and professional teams place them ahead of time for that reason.
+  - VOD check: Check whether a Killjoy molly is placed ahead of time or is thrown late in sight of the enemy.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=2108s)
+- **W2963** [Post-plant] Assume they are playing a retake, think how they will retake, such as a Killjoy alt, and counter it, for example with Aftershock or a Brimstone molly to deny a defuse, even sacrificing yourself.
+  - When: You plant with four or five enemies still alive
+  - Why: Radiant players recognize they are playing for retake and solve the problem right away; with a Killjoy and a Breach ult alive the retake is dangerous.
+  - VOD check: Check what the planter does immediately after the plant against a full-health enemy team.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=1090s)
+
+## Reading the enemy
+
+- **C2441** [Reading the enemy] Use the rule of fear: enemies who were crushed on a site tend not to push it again, so shift your odds guess accordingly (here about 20 percent A, 40 percent B, 40 percent C) and also account for an enemy Killjoy ultimate, which fits A best; play C and be ready to use a fast ultimate onto A if they push A with a Killjoy ultimate
+  - When: You have just destroyed an enemy push on one site on Haven
+  - Why: Solo queue players are afraid to push where they were just demolished
+  - VOD check: Check whether the defender re-rolls position after crushing a push
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=775s)
+
+## Retake
+
+- **C0299** [Retake] Wait for the utility instead of peeking out early
+  - When: Retaking with a teammate while the enemy has a Killjoy ultimate or other utility
+  - Why: Patience on retake keeps you from dying to utility
+  - VOD check: Check for early peeks before utility is ready
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=985s)
+- **C3169** [Retake] Wait for the smoke to disappear and push together; do not tap the bomb or push into the smoke; expect Killjoy to push out
+  - When: Enemy Killjoy is likely in a smoke after you threw lots of utility
+  - Why: The enemy can rotate around in smoke and the push loses the round
+  - VOD check: Check what the team does after utility
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=2851s)
+
+## Retakes
+
+- **C1988** [Retakes] Use the ultimate to reposition to a spot where you can snipe, ideally a deeper spot so enemies do not know where you teleported. Predict where enemies will be pushed by your teammates' ultimate, and then use paranoia to take sensor-tower control and a shallow smoke at the choke so you can play inside it
+  - When: Retaking a site with an Operator, enemies have planted and you have Raze or Killjoy ultimates to use
+  - Why: Hidden position adds pressure and lets you use the Operator to snipe from city or tower
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=745s)
+- **C2016** [Retakes] Cancel the ultimate teleport if it is not helping and play a proper 2v2 retake together with Cipher. Use the information from the Cipher ultimate to read where Killjoy planted and where Reyna will reposition, and smoke so that Cipher can cross safely and you can pick Reyna before she enters the smoke
+  - When: You are in a 3v2 retake after an A-side loss, you own only an Operator and a shorty, and your Cipher is weak
+  - Why: Using info and smokes wins the fight; the ultimate teleport still adds mental pressure
+  - VOD check: Retaker teleports alone with a weak weapon instead of playing with a teammate
+  - Look for on screen: Check on the tactical map whether the Omen places a smoke to block the enemy sightline for a teammate retake rather than solo teleporting.
+  - Exception: Using ultimate to apply pressure was a debatable trade-off by the coach.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=205s)
+- **C2058** [Retakes] Disengage, do not plant the spike, go back, regroup and reset the round if you have enough time and cannot destroy the Killjoy ultimate
+  - When: On attack you did not plant yet, and the enemy Killjoy uses her ultimate on the retake
+  - Why: Planting under the lockdown ultimate gives enemies a huge space advantage after the kill
+  - VOD check: Team plants the spike under the lockdown and loses
+  - Exception: If you can destroy the ultimate or lack time, plant.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=800s)
+- **W2742** [Retakes] Do not rush out; keep looking for the remaining enemy who could be at several known positions such as tiles or top mid
+  - When: Defender or retaker after clearing a site where all visible threats are dead but a player like Killjoy is unaccounted for
+  - Why: Even if you are blind and no one else is alive, an unknown Killjoy could be in one of several positions and punish a rush
+  - VOD check: Player rushes onto a site after a kill and dies to an unaccounted enemy in a standard position
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=2618s)
+
+## Risk taking
+
+- **C0284** [Risk taking] Only take risky off angles when you have an escape, for example knife running into an enemy smoke before a Killjoy ultimate goes off
+  - When: Taking a risky off angle against enemies leaving a smoke
+  - Why: Surprising enemies for easy frags is worth a risk when you can survive a failure
+  - VOD check: Check that each risky play has a clear fallback or reset route
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=383s)
+
+## Rotations
+
+- **C2031** [Rotations] Make rotations meaningful and slower until you are 100 percent confident where enemies commit. Do not over-rotate the whole team. Rotate to A but do not fully commit to the site if enemies probably took it already, keeping retake potential instead of map control when you have a numbers or economy advantage
+  - When: You defend Lotus, enemies first hit B site, and you have no information-gathering Sentinel such as Cipher or Killjoy
+  - Why: Over-rotating leaves the other site open
+  - VOD check: Several defenders abandon a site after only the first contact on the other site
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rvRABXGw3AU&t=40s)
+
+## Sentinel
+
+- **W407** [Sentinel] Test turret coverage from Boiler, an Alarmbot under Tube and a Nanoswarm available for plant denial.
+  - When: Killjoy needs a repeatable setup covering Mid and a plant threat
+  - Why: The utility separates two information jobs and keeps a response for the plant.
+  - VOD check: Check the devices’ live ranges and which routes are actually seen from the setup.
+  - Exception: Verify current terrain and ability ranges before using this historical setup.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=J8wO-mv3kyk&t=1430s)
+
+## Smokes
+
+- **D0338** [Smokes] Throw a deep short smoke so the Killjoy can hold short, and have the long player fall back and double hold short. Without the smoke you cannot hold it.
+  - When: Defending when you spot an attacker early and know two are crossing
+  - Why: The attackers cannot be on the line yet, and the smoke lets the defenders double hold short.
+  - VOD check: Check the position of the deep short smoke and whether a second defender falls back to short.
+  - Look for on screen: Check whether the controller places a deep A Short smoke on Haven when two attackers are spotted crossing so Killjoy and a second defender can hold short.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=466s)
+- **W3343** [Smokes] Use a smoke when it makes them walk into kills, because the enemy cannot easily leave once committed
+  - When: Defense where the enemy is committed to the hit with their own utility such as a Killjoy ultimate
+  - Why: The smoke increased the odds of kills; Astra could trade one smoke for two of the enemy's
+  - VOD check: Look at defensive smokes against committed hits
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=H10xa0GmjPc&t=1901s)
+
+## Strategy
+
+- **C3187** [Strategy] Work out where the enemies play, and attack the site where the worst or mispositioned agent is, for example the site with no Cypher or Killjoy where the enemy Reyna is alone
+  - When: The first four to five rounds
+  - Why: Looking for holes in the enemy setup gives easy rounds; the coach admits he missed this and never abused B
+  - VOD check: Check if the team keeps attacking the same site and compare with enemy positions
+  - said by charlatan (agreement 1); coached rank: Immortal 3; [source](https://www.youtube.com/watch?v=hBRre1WR73s&t=843s)
+
+## Teamplay
+
+- **C2215** [Teamplay] Play a bit slower. Do not swing a 50-50 fight alone without knowing where the enemy Jett is. Option one: flash enemies in the generator and play with the Reyna, or throw a smoke and a fake teleport so enemies do not know where you are, then kill Killjoy together. Option two: wait for Reyna to arrive, use a smoke and flash, and engage together. Never take that fight alone with a Bulldog
+  - When: You are in a 2v2 scenario with a Killjoy enemy and your Reyna teammate
+  - Why: Playing with a teammate wins fights
+  - VOD check: Omen swings a 50-50 alone
+  - Look for on screen: Check whether Omen waits to coordinate with the teammate on the right using smoke/flash/fake TP toward generator rather than swinging a 50-50 fight alone.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=830s)
+- **C2217** [Teamplay] Start a one-way smoke on mid to short. If your teammate is alone, use the ultimate to reposition towards the Killjoy and help her. Your primary focus on Ascent is defending short and garden, which were fully open in the match
+  - When: You are an Omen on defense and enemies move from mid to short
+  - Why: Passive play gives enemies space and control
+  - VOD check: Omen ignores a lone teammate
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=976s)
+- **C2351** [Teamplay] Do not waste time: if teammates are already pushing the angle you hold, push with them or rotate to another position; if teammates keep dying to bad fights (such as Ascent mid) figure out how to support them with presence and utility; if an enemy Killjoy has an ultimate on attack at Ascent take full control of A and B main; if you know all enemies go the opposite way take more map control or rotate to your team
+  - When: Deciding between aggressive or passive
+  - Why: Being useful to the team beats passive holding; the level of aggression depends on agent, rank, map, team and earlier rounds
+  - VOD check: Check whether the player is sitting on an angle while teammates have moved
+  - Exception: Solo aggressive plays with Cypher or similar are risky.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=919s)
+
+## Teamwork
+
+- **C1670** [Teamwork] Do not take risky rep to kill an enemy Killjoy; fight together on refrag potential.
+  - When: Five versus three with Raze and Ascent attackers
+  - Why: You can easily win together.
+  - VOD check: Check team fights.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=948s)
+
+## Trading
+
+- **W1437** [Trading] Stay in place and swing off the Killjoy contact instead of using a TP or setting up a high low
+  - When: When your teammate Killjoy has a contact line and there is little time before the fight
+  - Why: There is no time for a high low; a simple swing off the teammate wins the fight
+  - VOD check: Check whether the Omen uses unnecessary TP before swinging off a teammate contact
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=737s)
+
+## Utility
+
+- **B0344** [Utility] Use a lineup that lands the Molotov on the enemy, walk up and pop it, then swing to isolate the fight; or use the other lineup. If swinging in the open, jump the corner and throw the Molotov in the air.
+  - When: Killjoy taking a fight in mid with a Molotov.
+  - Why: You become a hard target to hit and an enemy swinging into a Killjoy Molotov is dead.
+  - VOD check: Check whether the Molotov is thrown while swinging and whether the player is a hard target.
+  - Look for on screen: When Killjoy takes mid control using a Nanoswarm molotov, check whether she throws it from a covered approach position behind the mid choke before swinging out.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=341s)
+- **C0181** [Utility] Teammates should get up there and drop on timing; do not drop Paranoia toward a one-way smoke because the smoke already blocks the vision, and the enemy will dodge to the right; use it so both enemies are blinded and then kill them
+  - When: Teammate Killjoy goes up and drops utility when teammates go from lower ground
+  - Why: Using the utility on the real path of enemies gives more than one kill
+  - VOD check: Check whether utility goes where enemies will actually move
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=908s)
+- **C0509** [Utility] Destroy the turret and do not let teammates ignore it
+  - When: Playing against a Killjoy turret
+  - Why: A turret can kill you or slow a push, especially in a 1v1 or when a Jett dashes in a smoke
+  - VOD check: Look for deaths to an ignored turret
+  - Exception: Patch/meta dependent (video date): turret fire rate buff.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pc9AXMW6zso&t=122s)
+- **C0510** [Utility] Destroy nanoswarms with lineups (for example Raze grenade or Sova arrows) before entering, and in post-plant clear the spike by listening, looking at the ground, above and in corners to find the nanoswarms
+  - When: Entering a site or clearing the spike against Killjoy nanoswarms
+  - Why: Ranked players do not destroy utility in time, and wasting about 10 seconds searching is costly
+  - VOD check: Look for deaths to uncleared nanoswarms
+  - Exception: Patch/meta dependent (video date): duration change.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pc9AXMW6zso&t=160s)
+- **C0673** [Utility] Ask Killjoy for an alarm bot toward the triangle flank when pushing B, and for a turret (or outer turret) holding the flank when pushing A; cover the flank positions
+  - When: Attacking Breeze with a Killjoy on your team
+  - Why: Flanks and lurks must be covered while the team executes
+  - VOD check: Check sentinel utility placement during executes
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=250s)
+- **C0917** [Utility] Hide it because enemies close to it can see and hear it, and they can sidestep it; use it like Killjoy Alarmbot and combine it with Raze utility, Odin or Phantom to finish enemies who are tethered and decayed
+  - When: Placing Veto Chokehold
+  - Why: Enemies inside the circle are tethered and lose HP, so two body shots kill instead of a headshot
+  - VOD check: Check whether the Chokehold is hidden and combined with damage
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=1058s)
+- **C1292** [Utility] Know that the drone cannot be tagged by recon darts or triggered by Sentinel utility, though it reveals Sentinel setups (Killjoy Nanoswarm, Cipher tripwires, Deadlock sensors, Vyse wall). It can be flashed, stunned, displaced, and cannot pass through Sage or Deadlock walls. Jet smokes are a strong counter and the drone is a strong counter for Viper ultimate because you can scout inside the pit.
+  - When: Stealth drone against other utility.
+  - Why: Knowing interactions lets you use or counter it.
+  - VOD check: Check use of drone vs Sentinel setups.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=204s)
+- **C1410** [Utility] Drop your Nanoswarm on that spot before initiating the push to destroy her utility, so that you take much less damage.
+  - When: Enemy Killjoy is spamming a spot with her utility before you push
+  - Why: Enemy Killjoy can stack Nanoswarms and a Molotov to deny the whole area.
+  - VOD check: Look for the swarm thrown at enemy utility before the push.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1373s)
+- **C1421** [Utility] Do not plant the lockdown where enemies can spam it, such as with high-penetration weapons like an Odin, and use a lockdown spot that cannot be spammed. Figure out your own lineups in a custom server.
+  - When: Playing Killjoy lockdown on attack
+  - Why: Lineups you find yourself are easier to remember.
+  - VOD check: Look at where the lockdown is thrown and whether it is destroyed.
+  - Look for on screen: Check the minimap Lockdown placement circle to confirm it is not positioned where enemies can easily spam or destroy it from high-penetration angles.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=2127s)
+- **C1437** [Utility] Use your utility to take it, such as paranoia to blind the Killjoy and take the easy frag.
+  - When: You can make a fight work in your favor, for example against an enemy Killjoy
+  - Why: Utility use that creates a one-sided fight is the best use.
+  - VOD check: Look for missed utility opportunities before a duel.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=1128s)
+- **C1601** [Utility] With two Sentinels (for example Chamber and Killjoy or Cipher) place the tripwire at its main spot every round, because you can play around it wherever you are, while the other Sentinel stacks a site. As a solo Sentinel it depends on what you guard.
+  - When: Placing the Chamber tripwire
+  - Why: A tripwire gives information with no need to be there.
+  - VOD check: Check whether the trip is in a reasonable spot.
+  - Look for on screen: In Ascent A Tree, verify whether the Chamber Trademark is placed inside the archway floor path with a fallback anchor near the room wall.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=647s)
+- **C1623** [Utility] Do not force shotguns on Lotus. Use deep smoke against Killjoy lockdown, peek out when she goes for it, kill the ultimate and trade yourself for it; also make cheesy B setups with a trip, cubby smoke and one-way smokes and doorway shotgun plays.
+  - When: Using shotguns on Lotus
+  - Why: Killing the lockdown with a trade is worth it when no other counter exists.
+  - VOD check: Check how the player counters enemy ultimates.
+  - Look for on screen: Look for B setups with a trip, cubby smoke and one-way smokes, and for the player smoking deep against Killjoy lockdown and trading into the ultimate.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=357s)
+- **C2043** [Utility] Track the enemy ultimate status to predict the next play. For example, if the enemy team has Killjoy ultimate on the attacker side of Ascent, fight for B main control, because about 90 percent of Killjoy players use the ultimate to push B and take it for free, and the lockdown behind the box cannot be destroyed through the wall
+  - When: You are planning the next enemy play on attack or defense
+  - Why: Ultimate status tells you where enemies will commit
+  - VOD check: Defender ignores the enemy Killjoy ultimate and loses B main
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=25s)
+- **C2440** [Utility] Be creative and use teammate or enemy utility against them, for example teleport into a corner when you hear the enemy Reyna reloading by the neon wall; also destroy enemy Killjoy nanoswarms when you know she has them
+  - When: You are playing Omen and teammates or enemies have utility on the map
+  - Why: Enemies cannot predict creative plays; ignoring destructible nanoswarms is a tier one mistake below Platinum
+  - VOD check: Check for unshot nanoswarms and for predictable Omen teleports
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=700s)
+- **C3121** [Utility] Ping the area where the trigger happened and shoot through the wall where you think the enemies are
+  - When: Cypher trip wire or Killjoy alarm bot triggered on a lane
+  - Why: The trigger tells you where an enemy is and the ping gives the aim point
+  - VOD check: Check what the player does when a trap triggers
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-UWHi--JfzQ&t=1066s)
+- **D0986** [Utility] Save your grenade for the execute so you can break trips, turrets and alarm bots instead of using it for early map control
+  - When: Using Raze grenade and utility on attack against Cypher or Killjoy
+  - Why: Executes convert more when you keep the extra util
+  - VOD check: Check whether the grenade is available when the execute needs to break utility
+  - Exception: In low Elo and rifle to rifle rounds this works even more.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=pmkYrCQLuAo&t=205s)
+- **D1175** [Utility] Save a Molly so you can retake and throw one on the fly if they come to your site.
+  - When: Killjoy with double Molly setup every round and economy is tight
+  - Why: Players end up broke a lot, and a classic only gets so much; double Molly setup every round means retake has no utility.
+  - VOD check: Check the Molly use per round.
+  - said by dopai (agreement 1); coached rank: Bronze 3; [source](https://www.youtube.com/watch?v=kJLWW6tMQTE&t=532s)
+- **W1148** [Utility] Use the Killjoy ultimate first, then smoke so the ult still has about two seconds left when you take control and the enemy must push through the smokes.
+  - When: Coordinating a Killjoy ultimate and Brimstone smokes to take a site
+  - Why: If the smokes are down first they are almost expiring by the time the ult is about to end, which leaves you hitting without smokes.
+  - VOD check: Smokes thrown before the ultimate with little overlap, so smokes expire while the attack is still going on.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Y_7LG5uCK3Y&t=1485s)
+- **W1351** [Utility] Place the shock dart or alarm utility so it covers the early rush route, and if you hear nothing from the rush path at round start throw it as anti-rush protection
+  - When: Defending a site against a fast rush with a Killjoy-style setup
+  - Why: Cheap automatic damage on the rush route buys time and gives the team info and a trade without needing to be there
+  - VOD check: Check whether defender utility is placed to cover rush paths and used in the first seconds of the round
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=yubl796pMLQ&t=785s)
+- **W1438** [Utility] Place the smoke so that enemies cannot peek and shoot without triggering the alarm; use a close pixel angle and talk to the team so the teammate gets the trade
+  - When: When you hold a site with a Killjoy alarm bot and a smoke
+  - Why: A smoke too far back leaves you exposed to enemy shots; with the alarm bot and the right smoke the enemy walks into the ping pong
+  - VOD check: Check whether the smoke covers the angle the enemy uses and whether the alarm bot is covered
+  - Exception: Kills on pixel angles are lucky and only pros take them since they practice them more; the aim of the angle is not to kill but to bait.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=878s)
+- **W1441** [Utility] Place the smoke further up so that your teammate can swing together with you and hold the same line; do not throw it too deep behind the fight
+  - When: When you are a controller on attack and your Killjoy or another teammate needs to swing off your contact
+  - Why: A smoke too far back leaves your teammate swinging into enemies that are holding at a distance, and you lose the cross
+  - VOD check: Check whether smoke placement lets teammates play together or sits too deep
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=1230s)
+- **W1998** [Utility] Place it so there are no gaps and the back edge clips the last player in line (usually Killjoy), so anyone coming out is stuck and cannot hide in smoke or run away.
+  - When: Brimstone placing the orbital strike (ultimate) on a group coming out of a smoke or a choke
+  - Why: If the strike lands too far forward, the space inside it is worthless and players can hide in the smoke or escape.
+  - VOD check: Look at the position of the ultimate relative to the choke and exits: is there a gap behind it where the enemies can run away?
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=D4LpkYENlL8&t=1482s)
+- **W2000** [Utility] Wait for the enemy utility sound (such as Fade's or Killjoy's Molly) and then throw your Molly; nobody dry walks out of a smoke, about nine times out of ten they pop utility, and that is your go sign.
+  - When: Enemies are about to come out of a smoke on a site hit
+  - Why: The enemy utility is the signal that they are coming out; throwing before it wastes the Molly while hoping to be right.
+  - VOD check: Look at what the enemy did right before the defender's Molly was thrown: was there a utility sound to react to?
+  - Exception: Occasionally a player walks out quietly, about once a week; he says it is not the rule.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=D4LpkYENlL8&t=1597s)
+- **W305** [Utility] Coordinate an Omen teleport toward Generator as the zone clears and blind the remaining refuge for the team.
+  - When: An attacking Killjoy Lockdown leaves a playable pocket on A
+  - Why: Lockdown narrows the possible defender positions and the blind can cover the area it misses.
+  - VOD check: Verify the actual ult boundary, teleport safety and blind path before attempting it.
+  - Exception: Abort if Lockdown is broken or the landing is still held.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VRlWjYmDQ_Y&t=5s)
+- **W3280** [Utility] Do not leave cover and pull out the nade to break an ultimate that does not threaten you
+  - When: Enemy Killjoy ultimate is about to land but would not catch anyone
+  - Why: The player exposed themselves and died for nothing
+  - VOD check: Look for a player leaving cover to destroy a harmless device
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=1331s)
+- **W3332** [Utility] Throw the Molly and then join your team instead of standing in place until teammates die
+  - When: Killjoy goes to a spot only to throw a Molly and then stands there for the rest of the round
+  - Why: The player stood doing nothing after a blocked lineup
+  - VOD check: Look at whether the Killjoy leaves her throw position
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=H10xa0GmjPc&t=478s)
+
+## attack execution
+
+- **C0468** [attack execution] With zero such sentinels run five-man executes on A and B; with one focus on A in rounds 3 to 4 because A execute, post-plant and retake are simpler; with two pressure mid, take A short and pivot to an A split
+  - When: Deciding your early plan based on enemy sentinels (Cipher, Killjoy, Sage, Vyse, Deadlock)
+  - Why: Sentinels can hold both sites easily
+  - VOD check: Check plan vs composition
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=738s)

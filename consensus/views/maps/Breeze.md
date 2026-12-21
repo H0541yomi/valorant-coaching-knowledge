@@ -1,0 +1,635 @@
+# Map: Breeze
+
+101 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **C0690** [Agent usage] Start in the B link with Ghost, two smokes and Shrouded Step; if enemies go A, walk down mid and smoke A main, clear bottom mid and support; if enemies go mid, drop the one-way unless they are smoking and stop the push; if enemies go B, drop a regular smoke, maybe teleport on top and play an off angle to kill over the smokes, then do a second smoke to reposition into the site
+  - When: First round Omen on Breeze defense
+  - Why: Semi-aggressive play stops pushes and backstabs enemies
+  - VOD check: Check the Omen's starting position and utility
+  - Look for on screen: Look at the buy: check the sidearm slot and that two smoke charges and one Shrouded Step are chosen with no extra items before the round starts on Breeze defense
+  - Exception: Do not start A site; B is easier to retake, as A site is too much of a gamble to hold.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1406s)
+- **C0757** [Agent usage] A Viper is no longer mandatory; a controller like Omen (or Clove as a solo controller) can work, and Omen gains many teleport plays here
+  - When: Picking a controller on reworked Breeze
+  - Why: The reworked map no longer depends on Viper walls to be playable
+  - VOD check: Look at the team composition and whether the controller choice suits the reworked map
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=736s)
+- **C1077** [Agent usage] Do not play Viper as a primary controller in solo queue (only on Breeze would the coach use her alone); prefer Omen up to Immortal 3, even on Icebox; Viper is good as a second controller
+  - When: Controller choice in solo queue
+  - Why: Playing a solo Viper makes it hard to win
+  - VOD check: Check how many controllers and agent choices are used
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=2105s)
+- **D1166** [Agent usage] Prefer Cipher over Killjoy on Breeze.
+  - When: Picking Killjoy on Breeze
+  - Why: Killjoy is mediocre there per the coach.
+  - VOD check: Check agent pick on the map.
+  - Exception: Personal opinion of the coach.
+  - said by dopai (agreement 1); coached rank: Bronze 3; [source](https://www.youtube.com/watch?v=kJLWW6tMQTE&t=39s)
+- **W1378** [Agent usage] Pick Omen and use his flash and one-way smokes to cover the whole lane at A main, and stall with him
+  - When: Picking Omen on Breeze after the agent changes
+  - Why: After the changes Omen can flash the full lane and one-way the full lane, which was awkward before the changes
+  - VOD check: Check whether Omen smokes and flashes are used to cover the A main lane and slow the enemy
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=691s)
+- **W701** [Agent usage] Consider playing Sova on this map because the agent has a lot of impact here, and Viper often struggles against the trips.
+  - When: Playing solo queue on Breeze when trying to climb.
+  - Why: Sova's recon and lineups break traps and have a large impact on the map.
+  - VOD check: Check the agent choice of the player on Breeze.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1307s)
+
+## Attack
+
+- **W1163** [Attack] Daddy-peek the line near shops and hold it briefly before continuing; do not lazily clear it.
+  - When: Attacking Breeze and scaling toward the shop area where a defender can hold the line behind a wall
+  - Why: The new wall means defenders can no longer be punished for holding there, and an agent like Viper can now play that line and escape by running; so the line is far more common and dangerous than on old Breeze.
+  - VOD check: Attackers casually walking through that line without a held peek, then being killed by a defender who is holding it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=176s)
+- **W1165** [Attack] Jump up around the one minute thirty mark on the round clock, crouch first before you jump up, and be pre-aimed on that side.
+  - When: Attacking Breeze and wanting to jump up onto the ledge on the defense side of Nest
+  - Why: At 1:30 the defenders have not yet come down, while at 1:20 to 1:25 they are close enough to see the barrel of your gun; crouching first means your head height is not seen over the ledge.
+  - VOD check: Attacker who jumps up while defenders are right underneath, or who does not crouch before the jump.
+  - Exception: Only when you are hunting a fight; defenders almost never hold that spot with an elbow holder.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=301s)
+- **W1168** [Attack] Throw the Recon dart and drone out together: as you drone out the dart lands back and scans the Operator, so the Operator must break your drone and fall back, letting the team scale up.
+  - When: Attacking Breeze against an Operator holding A while the enemy plays Viper orb and trips on B
+  - Why: The Operator cannot fire two bullets at once, so the dart plus drone forces them to react and fall back and your team can push the site.
+  - VOD check: Sova on attack throwing only a drone and not using a dart combo against a known Operator.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=678s)
+- **W1377** [Attack] Use the Viper wall to hop up, drop the orb on Nest or smoke Nest, take mid control and then choose a site to hit
+  - When: On attack with a double controller comp such as Viper plus Omen or Harbor and you want mid control
+  - Why: At higher ranks mid control opens both sites, and it works like taking mid control on Split
+  - VOD check: Check whether the team contests mid first with controller utility before choosing a site
+  - Exception: Mostly with double controller comps, which he says are the Breeze meta.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=648s)
+- **W1384** [Attack] Throw the wall so it cuts the yellow area in half and blocks off Nest, aiming from corner to corner on the mini map
+  - When: Throwing the Viper wall on attack towards the A site on Breeze
+  - Why: Nest control is not contestable for attackers any more and belongs to the defenders, so blocking it matters more than before
+  - VOD check: Check whether the wall covers the Nest angle at the beginning of the execute
+  - Exception: He says the old option to wall differently was when a lurker came up Nest, which no longer happens.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=1658s)
+- **W1633** [Attack] Put up the Viper wall, then shift walk out of it; the enemy has to fight you and cannot pop flash through the wall to punish you.
+  - When: Attacking Breeze against a team with no initiator, no pop flash and no drone or recon
+  - Why: Without initiators the defenders cannot clear or flash through the wall, so the wall gives a safe walk-out.
+  - VOD check: Attackers using a wall and shift walking out against defenders with no initiator.
+  - Exception: Does not apply if the defenders do have initiator utility.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=ZF7L5zXXCr0&t=47s)
+- **W3169** [Attack] Run forward, throw the lineup, orb up and then walk the hall aggressively, even knife out, instead of playing carefully.
+  - When: You play Viper on attack on Breeze and your team is coming out
+  - Why: Playing hall too passively puts the round on your team's shoulders; the aggression gets kills as the team fights.
+  - VOD check: Viper arriving late to hall or waiting while teammates take fights.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ussRBM9lNh8&t=346s)
+- **W3170** [Attack] Step on the gas when your team takes space; it is not a fixed timing window but about when your team is aggressing.
+  - When: Your team comes out aggressively on attack
+  - Why: In solo queue the team often aggresses very fast, and joining in immediately gets fights going; opening the door later is more valuable while fights happen.
+  - VOD check: Viper starting to push only after the team has already fought.
+  - Exception: The mid split is slower because only two go main.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ussRBM9lNh8&t=507s)
+- **W573** [Attack] Immediately push forward through Halls after the kill, with gun out, and swing to kill another while the enemies are caught off guard; use dismiss afterwards if needed
+  - When: On Breeze attack, the player kills a defender in Halls and then heals and tucks in or holds
+  - Why: When you kill a defender there is a hole in their defense; they cannot just peek you, and the defenders are looking toward the site because they do not think you are there; the player pushes quickly and faces opponents who have never met this confidence
+  - VOD check: Look at what the player does in the seconds after a Halls kill: heal and hold or run forward through the hole
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=11109s)
+- **W575** [Attack] Peek Halls, push Halls if the enemies are not there, or flank; keep it simple and be active
+  - When: On Breeze attack, deciding what to do instead of overthinking a lineup or the macro
+  - Why: Overthinking is why the player is in Silver; a team planting B while you sit idle does nothing; the only good play was pushing Halls
+  - VOD check: Look at whether the player is passive and waiting while teammates act elsewhere
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=11369s)
+- **W872** [Attack] Have Viper throw her wall at the very start of the round so it covers mid to A, then gather the team at elbow, shift walk with no noise, and pop B together
+  - When: B execute on Breeze where the team wants to pop B and flood out of B site
+  - Why: The wall at round start pulls enemies out of their tunnel setup, and a quiet gathered team can then flood B site together
+  - VOD check: Attack on Breeze where Viper wall is thrown late or the team arrives at B in pieces with footsteps
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ctrl3PhP0bU&t=100s)
+
+## Attack execution
+
+- **C0332** [Attack execution] Take elbow control as the number one objective, pathing from the left side and not the right
+  - When: Attacking B site on Breeze
+  - Why: About 99 percent of the time this gives you elbow and backside
+  - VOD check: Look for the team's route to elbow
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=998s)
+- **C0333** [Attack execution] Be ready for a fight there, jiggle peek the angle, hold it for two to three seconds, then move in
+  - When: Going to B on Breeze and approaching the elbow
+  - Why: Players like to peek this angle
+  - VOD check: Check peek technique
+  - Look for on screen: At B Elbow, check for a brief jiggle peek of the archway angle, a hold of about 2-3 seconds, then entry; flame ability use is visible in hand before the peek
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1020s)
+- **C0334** [Attack execution] Jump spot the elbow to see if an enemy is pushing, even if you have a trip wire or Trademark
+  - When: Before a five-man B execute on Breeze
+  - Why: It can scare an enemy back so they do not flank, and it gives free info if you have no sentinel
+  - VOD check: Check for jump spot before entering
+  - Look for on screen: Before the 5-man B execute, look for the player at B Elbow with knife out jump-peeking the elbow angle ahead of the group, even if a trip wire is placed
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1037s)
+- **C0335** [Attack execution] Use the full-buy default setup (smokes in the positions shown) when both teams are full buy or the enemy is on eco half-buy; mix it up or fully block vision on both sides and plant when you are on a low economy
+  - When: B site smokes on Breeze
+  - Why: Matches the economic situation
+  - VOD check: Check smoke setup versus economy
+  - Look for on screen: Compare smoke count and placement on B site to economy: look for both purple smokes placed at the entries on full-buy rounds, versus a full-block of both sides then plant on low economy
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1073s)
+- **C0336** [Attack execution] Never take the window peek without a teleport, dash or flash, and if a teammate does it, stand right behind to trade
+  - When: Teammates want to peek the window on Breeze
+  - Why: Window peek never works in the attacker's favor
+  - VOD check: Check window peeks and trade positioning
+  - Look for on screen: Look for the window peek taken only with a teleport, dash or flash, with a second player standing directly behind within trade range; check no solo window peek without utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1110s)
+- **C0338** [Attack execution] Start with the Operator or Vandal at the barrier, knife out, run, open the doors and pre-aim top mid to get a kill
+  - When: Teammates are doing a four or five-man push or two start bottom mid on Breeze
+  - Why: Defenders do not expect it and the coach gets many free kills
+  - VOD check: Look for this early door play
+  - Look for on screen: At barrier drop check the rifle (Operator or Vandal) is bought, knife is out during the run, doors are opened and the crosshair is placed on top mid before the first contact
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1189s)
+- **C0339** [Attack execution] Ask teammates to delay the smoke at the position shown, and do the fast peek first to check if the spot is occupied
+  - When: Teammates do an A split or fight for mid control on Breeze
+  - Why: You get there faster than an enemy walking bottom mid and know whether to smoke
+  - VOD check: Check timing and calls
+  - Look for on screen: Look for the fast peek before the smoke is thrown: one teammate peeks the smoke position first while the controller delays the smoke until the spot is checked
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1230s)
+- **C0391** [Attack execution] Take the aggressive peek through the doors with the teleport
+  - When: Start of a round on Breeze attack with a teleport
+  - Why: Many players hold top mid, the connector and the tower, so you get free kills
+  - VOD check: Check for the early peek
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=1028s)
+- **C0670** [Attack execution] Priorities: B site first, A site second, mid third; persuade teammates to five-man executes on B and A; with no hard sentinels (only Chamber or Vyse) five-man B three rounds then fake or switch on round four; with one sentinel (Sage, Cipher or Vyse) go A three rounds then change; with two or more sentinels split A with three or four through mid and one or two taking A main
+  - When: First four to six rounds on Breeze attack
+  - Why: This tests strengths and what you do depends on enemy composition
+  - VOD check: Check whether the team plays together and adapts to composition
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=53s)
+  - ⚠ Coaches disagree: C0671 focus on A site, C0670 B site first and A second on Breeze attack
+- **C0671** [Attack execution] Focus on A site; scale onto the site with a five-man push, using the smoke setup that allows aggressive plays and avoids long-range fights
+  - When: Eco, half buy or bonus rounds for the enemy on Breeze attack
+  - Why: Most fights become medium or close range
+  - VOD check: Check site choice in enemy low-economy rounds
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=170s)
+  - ⚠ Coaches disagree: C0671 focus on A site, C0670 B site first and A second on Breeze attack
+- **C0672** [Attack execution] Be careful when clearing main areas and watch for early aggressive peeks from B main, elbow, doors and A main; there is a counter for all four
+  - When: Clearing main areas on Breeze attack
+  - Why: Enemies often take early aggressive peeks
+  - VOD check: Check whether the player clears main areas carefully
+  - Look for on screen: Look for the player clearing main areas one at a time and checking the four early peeks (B main, elbow, doors, A main) rather than walking through; on the board the two circles mark the positions to check
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=206s)
+- **C0675** [Attack execution] Buy Ghost, two smokes and Shrouded Step; clear A main by jump spotting or info, spam the box position if you expect enemies to peek, ask a recon or flash agent to scout A main if enemies might be aggressive
+  - When: First round Omen on Breeze A attack
+  - Why: The box is spammable with medium and high penetration weapons
+  - VOD check: Check pre-round utility requests
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=333s)
+- **C0678** [Attack execution] Buy Ghost, two smokes, one Shrouded Step; smoke the CT as teammates move in and teleport around the Neon wall; avoid smokes that leave a side open
+  - When: First round B site execute as Omen
+  - Why: An open angle lets enemies scale out from city and make a crossfire
+  - VOD check: Check that the smoke setup closes the right angles
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=531s)
+- **C0682** [Attack execution] Your number one priority is clearing the back site; paranoia at the back site helps isolate one angle
+  - When: Breeze attack, after clearing A main
+  - Why: Everything else is secondary
+  - VOD check: Check priorities after entering the site
+  - Look for on screen: Look for the Omen with Paranoia equipped and thrown into the back site right after A main is cleared, so one angle is isolated; check he clears the back site before other priorities
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=915s)
+- **C0756** [Attack execution] Split with simple smokes: for A smoke the mid choke with any smoke and then smoke top bridge, or one position that covers several chokes; for B smoke the two key blocking spots and enter
+  - When: Executing an A or B split on reworked Breeze
+  - Why: The reworked site layouts make splits much easier because few smokes cut off the main angles
+  - VOD check: Check whether attackers using a split use a small number of smokes to block key chokes before entering
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=640s)
+- **C1881** [Attack execution] Buy Ghost, flash and fake out, or fake out and two teleports; push B for three rounds in a row to create an unpredictable pattern, then fake in the fourth round
+  - When: Attacking Breeze round one with Yoru and when the enemy has no Sentinel or Viper
+  - Why: Repeating one site three times builds mental pressure on one site and the fake works in the fourth round
+  - VOD check: Check pattern of site pushes
+  - Exception: Only when map design and compositions allow
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1652s)
+- **C2551** [Attack execution] Go through the cave, not the shop; jump spot enemies or pick them from the elevated position; place a smoke on top of the bridge for post plant and to cover angles, a mid air smoke, flash the left or right (right if enemies may hold the corner waiting for your teleport), and teleport as the smoke goes down; then place your crosshair where you saw enemies in previous rounds
+  - When: Pushing A site on Breeze as secondary duelist with a Viper smoke
+  - Why: The shop has Operator and shotgun danger, and dying in cave to an Operator is avoidable
+  - VOD check: Look for pushing A through cave versus shop
+  - Look for on screen: Check the Omen plays as a duelist when another controller is present, not as a smoker.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dXG4ktC_geA&t=1265s)
+- **D0467** [Attack execution] Plan in steps. Step one is to peek off the drone and take space. Step two is to scale to back site and drop smokes. Then pick one route (for example the right side), plan where to go for the post plant, and set up a crossfire there, such as holding the walk up and then peeking out.
+  - When: Planning a Breeze execute with Clove and a drone
+  - Why: Having steps means you know what to do after you make it through the choke.
+  - VOD check: Check if each step of the plan happens in order: drone peek, scale, smokes, post-plant crossfire.
+  - Look for on screen: On footage look for the steps in order: drone peek, scale to back site, smokes, then a post-plant crossfire; compare the route with the lines on the strategy board.
+  - Exception: Example only; Dopai chose the right-side route just for the example. Callouts in captions are garbled.
+  - said by dopai (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=ze8hjbrOI-U&t=658s)
+- **D1197** [Attack execution] Use a lineup from the barrier aiming high so the wall blocks the mid cross and jump up while leaving elbow open to walk down; do not line the wall up with the right side of the wooden box because the enemy can still jump up; use the poison orb for the other angle.
+  - When: Viper wall lineup to block the hit on B on Breeze (jump up and elbow)
+  - Why: The better lineup blocks jump up and elbow and lets you walk down elbow; the box lineup does not block jump up.
+  - VOD check: Check whether the wall lands to block jump up and open elbow.
+  - Look for on screen: Look for a Viper wall lined up from the barrier with the crosshair aimed high; check that the right side of the wooden box does not leave a jump-up line open.
+  - Exception: Not super specific; coach says a rough aim point is enough.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=584s)
+- **D1216** [Attack execution] Use the aggressive wall to take space: push up into the yellow area, walk up the pillar and go wide left; do not sit AFK holding on the site.
+  - When: Duelist attacking on Breeze with a Viper wall that is meant as an aggressive wall
+  - Why: The point of an aggressive wall is to take space, and the duelist who only holds gives up the benefit; the coach says he lacks the concept of taking space.
+  - VOD check: Look for the duelist standing still behind the wall instead of pushing the space it covers.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qBwy3Mjm51A&t=0s)
+- **D2051** [Attack execution] Avoid going five players into A Main, especially against KO's knife.
+  - When: Attacking Breeze A Main against a KO with all five players
+  - Why: A grouped five is easy to hit with a KO knife and other stops.
+  - VOD check: Look for all five players walking in together.
+  - Look for on screen: On Breeze attack look for the minimap showing all five player dots bunched at A Main behind a green wall, and a quick death from a knife-style Chamber/KO angle.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=42s)
+
+## Communication
+
+- **B0255** [Communication] Call where the Viper wall is (for example Viper wall A or Viper wall B) and read whether the enemy keeps hitting with the wall or the Viper is lurking with it.
+  - When: Playing against a Viper on Breeze
+  - Why: Breeze teams normally hit with their Viper wall, so the call gives the team a read on the enemy.
+  - VOD check: Check whether the team calls the Viper wall position each round.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FZESsnkwUyw&t=422s)
+
+## Defense
+
+- **B0194** [Defense] Start in different positions; on Breeze you must be alive and active with Sova; starting at the nest is solid because you can be anywhere on the map, but vary the position.
+  - When: Sova on Breeze defense starting in the same spot every round
+  - Why: Variation keeps you unpredictable and the nest lets you reach the whole map.
+  - VOD check: Check how many different start positions the Sova uses over a half.
+  - Look for on screen: Compare the minimap dot at the start of each round over a half; flag the same spot every round.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=200s)
+- **B0196** [Defense] Spam the wall when they plant and spam the area as they rotate in the double door; shot dart toward the lobby is also fine; you can do a lot of damage with spam on this map.
+  - When: Sova on Breeze defense when the enemy plants or rotates through a door
+  - Why: Spam through walls and doors gives free damage.
+  - VOD check: Check whether the Sova spams objects on the plant.
+  - Look for on screen: Check Sova has the bow out with a charged bolt around the plant and doors; flag bow staying holstered.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=251s)
+- **B0197** [Defense] Fall back to make the range longer and the angle better; throw the dart high for speed and an awkward angle for enemies; throw it somewhere high instead of low; if you are on top of the bridge fall back first.
+  - When: Sova on a bridge-type position throwing a low shot dart toward an angle
+  - Why: Longer range gives a better whip and higher shot darts are faster and harder to fight.
+  - VOD check: Check the dart height and the position of the player relative to the angle.
+  - Look for on screen: Look for the Sova position relative to the bridge and the rings (dart range): check the Sova falls back before throwing the dart high toward the angle.
+  - Exception: Standing closer is fine if a teammate holds you.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=283s)
+- **B0200** [Defense] Accept that Breeze defense is hard vs repeated executes, especially against a Neon; use start positions to counter the rush as you can.
+  - When: Defending Breeze against repeated executes with an enemy Neon and an uncoordinated ranked team
+  - Why: Neon runs over the defense and ranked teams lack coordination.
+  - VOD check: Check how the team defends against the repeated execute.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=513s)
+- **C0751** [Defense] Use a one-way smoke from the upper position to help control the narrowed mid choke area instead of fighting it without cover
+  - When: Defending the mid "aim" choke area on reworked Breeze, especially with a one-way smoke available
+  - Why: The reworked choke is narrower and simpler to contest, so one-way smokes make it easier for defenders to fight for it
+  - VOD check: Check whether defenders on Breeze contest the main mid choke with a one-way smoke or walk in exposed
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=112s)
+- **C0752** [Defense] Do not use the orange crate as a primary hold; treat it as the last cover you take, or only as an off angle for movement agents like Jett, Neon or Omen teleport
+  - When: Defending A site on reworked Breeze and tempted to hold the orange crate
+  - Why: The crate can no longer be played as a main position; it is only worth it as a secondary or third position
+  - VOD check: Look for a non-movement agent sitting on the orange crate as their main A site hold
+  - Look for on screen: Look for a non-movement agent holding from on top of or directly behind the orange crate as their main hold on A site; only Jett, Neon or Omen teleport should use it as an off angle
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=188s)
+- **C0753** [Defense] Use the extra back-side space and new cover to set crossfire, double bait and double tower setups instead of playing the back side alone
+  - When: Defending or post-planting A site on reworked Breeze with teammates
+  - Why: The back side used to be unplayable once you lost the front position; there is now more cover and corners for combined setups
+  - VOD check: Check whether defenders on A site isolate themselves at the back or set up in pairs with crossfire
+  - Look for on screen: Look for two defenders positioned at different back-side corners covering each other (crossfire, double bait or double tower) rather than one defender alone at the back; yellow outlines mark the corners
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=229s)
+- **C0754** [Defense] Contest top mid from the bottom position only if you accept exposure; without Jett, Neon, Omen or similar there is no jump up to take the high ground
+  - When: Contesting top mid on reworked Breeze without a movement agent
+  - Why: The jump-ups were removed, and from below you are exposed to both the doors and top mid
+  - VOD check: Look for non-movement agents peeking top mid from the bottom while exposed to the doors
+  - Look for on screen: Look for a non-movement agent peeking top mid from the bottom with no jump to the high ground; on the minimap check whether he is exposed to the doors while doing so
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=575s)
+- **C0755** [Defense] Stay ready for a fast lurk or flank through mid; do not assume the smoke lets you hold mid from the doors alone
+  - When: Defending mid on reworked Breeze after smoking bottom mid
+  - Why: Enemies have an extra choke point to take mid control, and one enemy can come through and kill you from behind the smoke
+  - VOD check: Check whether the defender holding mid from the doors checks the flank after the smoke goes down
+  - Exception: Patch/meta dependent (Breeze rework, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=617s)
+- **C1334** [Defense] Hold the peek from spawn at the best angle, which lets you dodge pop flashes with a few footsteps left and right and micro adjustments with the Marshall. Do not take the initial duel in the common spot.
+  - When: Holding A main on Breeze against an eco attack
+  - Why: Players who take the initial duel in that area get killed, and micro adjustments dodge pop flashes.
+  - VOD check: Look for micro adjustments with the Marshall while holding the angle.
+  - Look for on screen: Look for the defender standing at the spawn-side angle covering the stairs and making small left-right footsteps (strafe micro adjustments) with the Marshall instead of holding the common first-duel spot
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=qwjZZwHkeFU&t=1203s)
+- **C1706** [Defense] Put the clone in front of yourself behind a box, send the teleport toward A before the round for fast rotation, and when enemies push back site use the clone with one flash to make enemies think you are pushing and destroy the clone; once flashed by it, peek behind or on top of the back site boxes to take an easy kill and reposition with the teleport.
+  - When: Yoru defensive setup on B site on Breeze
+  - Why: The clone and flash fake a push.
+  - VOD check: Check clone and flash setup on B.
+  - Look for on screen: Look for the clone placed behind a box in front of the Yoru and the teleport sent toward A, then the flash with the clone as the enemy pushes back site.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0NHjEM_7Nw&t=212s)
+- **C2556** [Defense] Stand so bottom mid, top mid and B elbow line up on one crosshair line instead of exposing yourself to all three
+  - When: Holding mid from B tunnel on Breeze
+  - Why: Peekers from three spots force a diagonal flick or a double peek loss
+  - VOD check: Look for the player standing where all three peek spots are visible at once
+  - Look for on screen: Look for the defender standing tucked behind the wall edge so only one narrow slice of the lane is visible; check that bottom mid, top mid and B elbow are not all in view at once.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SFeke4vk_4s&t=114s)
+- **C2557** [Defense] Align the elbow position with the window position and hold that one line; the unprotected left wall walk in is only a small risk (coach estimates about 5 percent since solo queue players use abilities or walk the right wall to B back)
+  - When: Holding B main from B site on Breeze
+  - Why: Overexposure to elbow and window at the same time makes a kill nearly impossible; Viper in this spot is dangerous
+  - VOD check: Look for the stand spot in B site
+  - Look for on screen: Look for the B holder standing at the crate edge so the elbow line and the window line sit on one crosshair line, rather than being exposed to the open left wall.
+  - Exception: The gamble is based on how enemies in solo queue enter B.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SFeke4vk_4s&t=240s)
+- **D1192** [Defense] Play the ledge on B, jumping up on it for the Molly; the coach calls it the best spot for the B player because you get an off angle on the guy who runs out and on the guy going up mid tunnel.
+  - When: Defender playing B site on Breeze with a Phantom
+  - Why: It gives off angles on multiple approaches; it is good for a controller and bad for a flash player.
+  - VOD check: Check whether the B holder uses the ledge position.
+  - Exception: The coach says it is bad for a Flash player.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=169s)
+- **W1170** [Defense] Play a fast-rotate position so you can dart for either site, with darts for the A flood and the B flood.
+  - When: Playing Sova on Breeze defense
+  - Why: Sova's job is helping both sites quickly, and a fast-rotate spot enables the most help.
+  - VOD check: Sova locked in one site's area, or darts not thrown for the site that is being hit.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=799s)
+- **W1171** [Defense] Do not use the Recon on mid at the round start; save the dart for the site where it will be needed.
+  - When: Playing Sova on Breeze defense and thinking about using a Recon dart early on mid
+  - Why: The darts are too valuable early on; another agent could use them but Sova's darts matter for the A or B flood.
+  - VOD check: Sova throwing a Recon dart into mid at the start of the round and having none for the site hit.
+  - Exception: If you are a different agent, doing this is fine.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=840s)
+- **W1173** [Defense] Play more of the Nest hold, hold more often, and integrate a Recon dart into the playbook.
+  - When: Defending Breeze against a team that hits B repeatedly
+  - Why: The player was mostly playing A and winning with retakes; against a B-heavy team, a Nest hold with a dart gets more value.
+  - VOD check: Defender who never changes position against a team repeating B hits.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tUjixJx-w_Y&t=1302s)
+- **W1379** [Defense] Throw a Molly onto the spot that stops enemies holding tunnel, so the team can flood out of the exit without being peeked from that side
+  - When: On a B site retake when part of your team is still alive and you rotate in
+  - Why: Without the Molly the attackers can hold the tunnel angle and peek you while you come out
+  - VOD check: Check whether retaking players use a Molly to deny the tunnel before they flood out
+  - Exception: He says it works when the team is alive and rotating together, and that a strong angle may get countered once the map is better known.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=842s)
+
+## Defense setup
+
+- **C0342** [Defense setup] Be aggressive: take elbow control and push elbow with a teammate (knife out, jiggle peek, continue), then lurk, flank, or reset to help mid and A
+  - When: Defending Breeze without information on the enemy
+  - Why: It gives much info regardless of composition and is good for the first round
+  - VOD check: Check early aggression
+  - said by charlatan, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1382s)
+- **C0343** [Defense setup] Take the A-side main control (captions garble the name) with a one-way, paranoia and stun, push enemies back, and do not leave it for free if you have a controller
+  - When: Having no read on enemies on Breeze defense
+  - Why: Doing nothing leaves that space to the enemy
+  - VOD check: Check main control use
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1419s)
+- **C0689** [Defense setup] Priorities: B site, A site, then mid; start around top mid and doors with faster rotations; do not give enemies free space or play fully passive; play semi-aggressive to take A main, B main and mid control
+  - When: Breeze defense default positioning
+  - Why: It is easy to take map control after the redesign
+  - VOD check: Check whether the player leaves all areas open
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1369s)
+- **C0693** [Defense setup] Buy two smokes, one paranoia and one Shrouded Step only; use the cubby smoke to dodge enemies' spam and utility, then punish as they move in; do not start left; drop the Classic immediately at round start (shuffle weapons once) and keep it out of the enemies' view
+  - When: Classic and shorty strategy as Omen on Breeze defense
+  - Why: Paranoia is better than a second Shrouded Step; visible classic tells enemies your plan
+  - VOD check: Check buy and where the Classic is dropped
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1564s)
+- **C0695** [Defense setup] Expect B next; with two aggressive teammates start aggressively and take the full A main control with them: deep smoke, paranoia, then take control
+  - When: After enemies pushed A twice in a row (rule of three executes)
+  - Why: Chances are higher the third time that enemies change to B
+  - VOD check: Check read of enemy patterns
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1816s)
+- **C1879** [Defense setup] Play Sheriff or Ghost with utility, start on B (default site) and use a fast rotation teleport; Shorty and close range weapons are not viable
+  - When: First defender round on Breeze with Yoru
+  - Why: Breeze is a very long range map
+  - VOD check: Check first round buy and start on Breeze
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1529s)
+- **D1913** [Defense setup] Fight mid with the teammate or flank the enemy; do not rotate back to spawn and B, which is the worst option; if you have no info at all push the site, but a confirmed empty site means the enemy is elsewhere.
+  - When: Defender jump peeks and clears one site and sees nothing, with a teammate already fighting mid
+  - Why: Being active catches the enemy who are coming back, rotating away only wastes the info you got.
+  - VOD check: Check what the player does right after an info peek returns nothing.
+  - Exception: If everyone is not fighting you and you have no info, you could push the site.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=39s)
+- **D2066** [Defense setup] Contest part of mid early, for example go elbow or deep mid, so you can punish a split and are not pulled on rotates; mid control gives them mid door, nest and tunnel options.
+  - When: Defending Breeze where the enemy can take mid
+  - Why: If the enemy owns mid you are rotating all game.
+  - VOD check: Look for whether the defense ever fights mid or elbow.
+  - Look for on screen: On a Breeze defense VOD, look for at least one defender moving to elbow or deep mid in the first seconds and check minimap dots there, versus all defenders staying on sites.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=988s)
+- **D2067** [Defense setup] Spend about half of defense rounds (six) doing the mid walk down or the elbow walk down; use the other rounds on a site or B walk down to halls.
+  - When: Planning defense rounds across a half on Breeze
+  - Why: Otherwise you end up flanking after your teammates are dead and it becomes a retake simulator.
+  - VOD check: Count the rounds with mid or elbow control.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=1066s)
+
+## Economy
+
+- **B0306** [Economy] Skip the Sheriff so you can afford full shields.
+  - When: Round after buying only light shields, enemy team had an Outlaw last round, ranked game on Breeze.
+  - Why: Ranked has many Outlaw users and full shields make a big difference against them; buying Sheriff plus light shields is suboptimal.
+  - VOD check: Check weapon and shield purchases against the enemy's prior round weapons.
+  - Exception: Depends on rank and map; coach states it especially for Breeze in ranked.
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=605s)
+- **B0453** [Economy] A Spectre is bad on this map: buy a Vandal or pick a weapon up from the floor; a Judge in a lobby is acceptable.
+  - When: Buying a weapon on Breeze while holding a close-range lobby.
+  - Why: The Spectre is weak on Breeze; lobby is close range so a Judge can work.
+  - VOD check: Check weapon purchases on Breeze.
+  - Exception: Judge from a lobby works because it is close range.
+  - said by bonkar (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=A7j5PtROtJw&t=674s)
+  - ⚠ Coaches disagree: B0453 says Spectre is bad on Breeze, C0692 lists Spectre among good close weapons
+
+## Economy and weapons
+
+- **C0669** [Economy and weapons] Prioritize long-range weapons (Ghost, Bandit, Sheriff, Bulldog, Guardian, Vandal, Marshall, Outlaw, Operator); after the redesign close-range weapons are also viable
+  - When: Choosing weapons on Breeze
+  - Why: The map has many long and medium range fights
+  - VOD check: Check whether weapon choice suits range
+  - Exception: After the Breeze redesign close range weapons are easier to use.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=53s)
+- **C0692** [Economy and weapons] Use shotguns and close weapons (Stinger, Spectre, Judge, Bucky, Shorty) for free kills but pull out the Operator as soon as possible
+  - When: Defending on Breeze
+  - Why: There are many good off angles to punish enemies
+  - VOD check: Check weapon at round four
+  - Exception: About 70 percent of the old Breeze playbook still applies.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1521s)
+  - ⚠ Coaches disagree: B0453 says Spectre is bad on Breeze, C0692 lists Spectre among good close weapons
+- **C1333** [Economy and weapons] Consider forcing a Marshall.
+  - When: Eco round on Breeze on attack or defense
+  - Why: Breeze is an extremely long range map and a few head shots or body shots can get kills.
+  - VOD check: Check for Marshall use in eco rounds on Breeze.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=qwjZZwHkeFU&t=1161s)
+
+## Entry
+
+- **W116** [Entry] Consider sending pressure through Elbow.
+  - When: The main group commits B
+  - Why: A second route can divide defenders watching the main lane.
+  - VOD check: Check arrival timing at Elbow relative to B Main.
+  - Exception: Verify map layout and whether a split is safe.
+  - said by woohoojin (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=2VzDMaSO3uw&t=1534s)
+
+## Initiator
+
+- **W142** [Initiator] Use recon to check behind Pillar and route the drone through remaining back-site threats.
+  - When: Executing B with Sova
+  - Why: The two scans can clear different pieces of cover before the entry.
+  - VOD check: Compare the dart’s actual sightlines with the drone’s path.
+  - Exception: Recheck Pillar if the dart is broken early.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0VLyBGR5sNA)
+
+## Lurking
+
+- **W078** [Lurking] Use the orb to advance, preserve fuel and open the door as teammates flood out.
+  - When: Viper is attacking A via Halls with teammates preparing Main
+  - Why: Simultaneous pressure divides attention between the door and Main.
+  - VOD check: Compare door timing to the entry and remaining fuel.
+  - Exception: Verify Halls access, detection utility and current map geometry.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vwXdzfthAVQ&t=446s)
+
+## Post-plant
+
+- **D1195** [Post-plant] Preset the orb after the fight because you know where the bomb is, throw the Molly on the bomb off the wall, spam the defuser, then drop into the orb you set earlier to pick it up and orb peek the defuser.
+  - When: Viper retake after taking a fight on Chamber, knowing where the bomb is planted
+  - Why: It uses knowledge of the plant location with geometry for a safe retake; the coach calls it a very smart play.
+  - VOD check: Check orb placement before the retake and whether Molly lands on the bomb.
+  - Exception: Exact lineup depends on the geometry.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=378s)
+- **D1918** [Post-plant] Play the round slower and wrap around the edge of the ult toward Yellow instead of rushing through it; the enemy becomes paranoid and has to make a play to push through one side.
+  - When: After the plant, a Viper ult (auto-captions say alt or old) is up near the spike with a route around its edge
+  - Why: The ult cannot fully cover the exit, and a slow play forces them into a 50-50.
+  - VOD check: Look for players rushing through ult coverage that has an edge route.
+  - Exception: If the ult fully connects to a wall you are in big trouble.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=314s)
+- **W1372** [Post-plant] Plant on the open edge line away from the pyramid, standing so your back end sticks out further, and do not settle for the plant right against the pyramid
+  - When: Planting on Breeze A site when you are afraid of getting spammed on the plant
+  - Why: The enemy spam comes along the line close to the pillars almost every time, so the edge plant is safer than it looks; planting against the pyramid costs about 7 percent win rate and about 11 percent at high rank
+  - VOD check: Check where the spike is planted on Breeze A and whether it is tucked against the pyramid
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=1495s)
+
+## Retake
+
+- **D1916** [Retake] First think what you can smoke off, and close distance to the site with the wall up; use the wall for the retake, because if you hold it and then do not use it it was wasted and could have been used early in the round.
+  - When: Defender on Breeze retaking a site while holding a wall
+  - Why: A wall that cuts the site and lets you walk closer is the point of saving it.
+  - VOD check: Check whether the held wall was thrown for the retake.
+  - Look for on screen: Check whether the Viper's wall icon is still unused when the retake begins and whether it is thrown across the site as the team walks in; Mid Top with the stone arch is the area the player starts from.
+  - said by dopai, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=236s)
+- **C0691** [Retake] A site retake is easy because enemies have few angles; B site retakes are harder with many angles (window, B main, back site, elbow, broken wall)
+  - When: Retaking A or B on Breeze
+  - Why: Few angles on A make retakes simple fights
+  - VOD check: Check whether the team takes B retakes carefully
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1485s)
+- **C1209** [Retake] Check your back often, because not all five enemies were seen on the mini-map. Expect enemies anywhere when you lack information. Use teleport to gather info and for the initial gunfight, and reset utility as soon as it becomes useless.
+  - When: Retaking B site on Breeze with unknown enemy positions.
+  - Why: Missing info means enemies may be behind you.
+  - VOD check: Check whether the player checks behind.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=255s)
+- **D1988** [Retake] Break the wall in the retake so the planter and the other guy cannot cross back and forth, making the gap and making them uncomfortable.
+  - When: Retaking where two enemies can cross back and forth
+  - Why: The wall breaks lets enemies cross between positions safely.
+  - VOD check: Look at whether the wall is broken to open the cross.
+  - Look for on screen: Look for the wall segments being broken or shot open on the retake so the two enemies cannot cross back and forth through the gap.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=114s)
+- **W079** [Retake] Favor a safer spawn route until a teammate or trip covers Halls.
+  - When: Retaking A with uncertain Halls control
+  - Why: An unguarded Halls player can interrupt the retake from the side.
+  - VOD check: Locate the actual Halls watcher before committing.
+  - Exception: Use the faster group route when Halls is accounted for.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vwXdzfthAVQ&t=251s)
+
+## Rotations
+
+- **C0344** [Rotations] Rotate through mid and check bottom mid
+  - When: Rotating between A and B on Breeze defense
+  - Why: It takes much less time than through spawn or nest
+  - VOD check: Check rotation route
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1488s)
+- **C1332** [Rotations] Do a fast rotation on first contact between your team and the enemy, because the most common first-round attack is a full push on one site.
+  - When: First round of defense on Breeze
+  - Why: Early rounds usually have a full team push on one site.
+  - VOD check: Check rotation speed on first contact in round one.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=qwjZZwHkeFU&t=1076s)
+
+## Smokes
+
+- **C0341** [Smokes] Use the default shown and never drop the smoke at the exposed spot
+  - When: Default A site smoke setup on Breeze
+  - Why: There the enemy squad from bridge and orange box can see you, and enemies can kill you through the smoke or from the backside
+  - VOD check: Check smoke position
+  - Look for on screen: Check the player at A Shop/near the pyramids: the default smoke should land on the covering spot and not on the exposed spot; frame itself does not show the smoke landing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1307s)
+- **C0668** [Smokes] Place it so it extends a bit more to the right and is set higher so you can see the enemies' feet; or place it lower so you can walk into the smoke circle and pop onto enemies as they run in ('sneaky' smoke)
+  - When: Dropping the one-way smoke in the A main (aiming) area as Omen
+  - Why: A one-way that extends right and is high enough gives sight lines; the low variant lets you wrap enemies running you down
+  - VOD check: Check one-way placement height and position in A main
+  - Look for on screen: Check the one-way aim point in A main: the ring should be set higher to see the enemy feet or lower for the walk-in sneaky smoke; look at ring height above the ground before the throw
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=0s)
+- **C0676** [Smokes] First smoke for the middle of the site, second for the left side aimed toward the enemies so no one can stand on top of the box and surprise the team; then teleport behind the smokes and scale out with teammates (such as the Jett)
+  - When: Default A execute smokes as Omen
+  - Why: Giving enemies an option leaves an unexpected angle for teammates; the cubby enemy cannot see you with this smoke
+  - VOD check: Check the left smoke position against the box
+  - Exception: The coach says the midair option below is for more aggression.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=374s)
+- **C0677** [Smokes] Drop the second smoke in the air so it still covers teammates as it falls, teleport up into it, clear two angles and fire from above; this off angle sees the back site
+  - When: Omen needs to play more aggressively and take charge of the A execute
+  - Why: It gives cover and an aerial off angle for picks
+  - VOD check: Check the mini-map to confirm the smoke covers correctly
+  - Look for on screen: Check the second smoke is thrown into the air so it covers teammates as it falls, then Omen teleports up into it; on the minimap the smoke should land over the A site and Omen should hold an off angle looking at back site
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=492s)
+- **C0694** [Smokes] Run the enemies down after the smoke when you hear them move into it, close the gap and kill; expect an enemy on the right side of a slow peek; the barrier time is nearly the same for both teams
+  - When: Dropping a one-way smoke in A main and then going out as a slow peek
+  - Why: Enemies can be very fast on this peek
+  - VOD check: Look at what the player does once the smoke is up
+  - Look for on screen: After the one-way is up, look for the Omen closing distance on enemies as they move into the smoke and trading quickly, and check for a second enemy on the right side of the slow peek
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1686s)
+- **C0696** [Smokes] Default A main smoke pushes enemies back; retake smoke; cubby position smoke for shotgun play; do not smoke where it gives cover to enemies passing through the link; instead smoke so teammates only deal with a few angles one at a time
+  - When: Smoke options on Breeze defense
+  - Why: A smoke in the wrong place helps the enemy team
+  - VOD check: Check whether the smoke helps enemies
+  - Look for on screen: Look for the smoke ring placed to push enemies back from A main and not over the link area; check smoke is not a cover for enemies passing through the link
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1944s)
+- **W287** [Smokes] Learn a B Main orb from the Mid route that lands at the same useful choke depth as the anchor setup.
+  - When: Viper wants to contest Mid while still covering B Main
+  - Why: The convenient pre-round barrier placement can leave attackers too much freedom at the smoke edge.
+  - VOD check: Inspect the landing and whether it preserves the intended B hold while Viper moves Mid.
+  - Exception: Recheck current barrier placement and agent mechanics in a custom.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0VLyBGR5sNA&t=1360s)
+- **W704** [Smokes] Place the wall slightly behind the top left corner of the pyramid, from behind the barrier nugget, and not in front of the corner.
+  - When: Viper placing the A wall on Breeze.
+  - Why: If the wall is in front of the corner the defender can play close cover and ADS spam; when it is behind the corner they must stand back and overexposed, and no one can stand up on the pyramid piece.
+  - VOD check: Look at the wall placement relative to the pyramid corner and whether enemies get a close cover spot.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1586s)
+
+## Utility
+
+- **B0295** [Utility] Tap the wall button so the wall starts up and down, not as a single fixed line.
+  - When: Playing Viper on Breeze and placing the wall in mid on defense.
+  - Why: It makes the enemy team fear an instant peek or a double-door push, which adds an extra question mark to the map.
+  - VOD check: Check where the Viper wall is placed in mid and whether the wall is pulsed or left as one fixed line.
+  - Look for on screen: Look for a Viper wall drawn as a long diagonal line across the middle toward B; check in footage whether the wall is tapped on and off in pulses or left standing as one fixed line
+  - said by bonkar (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=-NC_bmFKHlI&t=94s)
+- **C0673** [Utility] Ask Killjoy for an alarm bot toward the triangle flank when pushing B, and for a turret (or outer turret) holding the flank when pushing A; cover the flank positions
+  - When: Attacking Breeze with a Killjoy on your team
+  - Why: Flanks and lurks must be covered while the team executes
+  - VOD check: Check sentinel utility placement during executes
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=250s)
+- **W080** [Utility] Save Snake Bite for a confirmed rush or a known retake target such as a scanned player at Bricks.
+  - When: Viper has support and the enemy has yet to commit
+  - Why: Early speculative delay can waste a later forced displacement.
+  - VOD check: Check target evidence and teammate proximity at cast time.
+  - Exception: Use earlier to survive an isolated rush.
+  - said by woohoojin (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=0jvBvTBHU80&t=536s)
+- **W1382** [Utility] Aim between the two lines coming from the umbrella above the middle section, crouch walk and throw, aiming slightly above the middle bit
+  - When: Throwing the Viper orb up onto the bridge on Breeze
+  - Why: The window is lenient and the crouch walk keeps the throw accurate, so you can reliably land the orb on the bridge
+  - VOD check: Check whether the player lands the bridge orb or throws it without a reference
+  - Exception: He says high or low does not matter much but high is better.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=12OZHDOp4O8&t=1369s)
+- **W3168** [Utility] Line up and aim at the bottom part, and throw when you intersect the slide; the throw timing depends on the orb, and early throws hit the roof while late throws bounce off the railing.
+  - When: You throw a Viper hall orb lineup with a jump throw on Breeze
+  - Why: Jump throws are finicky because the timing of the throw changes where the orb lands.
+  - VOD check: Viper orb landing short, on the roof or bouncing off the railing.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ussRBM9lNh8&t=252s)
+- **W3185** [Utility] Throw the Molly with a jump, follow it, and peek the angle as it lands.
+  - When: You use a Molly on Breeze to take a hit
+  - Why: The Molly forces the enemy into a peek and leaves them vulnerable, so you get kills.
+  - VOD check: Molly thrown without following it into the angle.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ussRBM9lNh8&t=1743s)
+- **W695** [Utility] Use the Viper ultimate to deny a choke point instead of popping it on the bomb site.
+  - When: Playing Viper on Breeze and deciding where to use the ultimate.
+  - Why: Ulting a site lets the enemies flood out and spam you, which loses the round more often than not; ulting a choke point is very effective.
+  - VOD check: Look at where Viper ult lands: on the site versus on a choke point, and what happens to the round.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck)
+- **W702** [Utility] Cut the box in half with your wall rather than wall behind it, so it covers the box properly.
+  - When: Viper throwing the wall from mid toward A from by the door.
+  - Why: The cut line decides where enemies can stand and stops free positions behind the box.
+  - VOD check: Look at where the wall lands relative to the box.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yfQnPKgADck&t=1418s)
+
+## Viper
+
+- **D1912** [Viper] Prefer the wall placement the coach shows, which keeps enemies in the checkpoint, lets you play the cubby with Sova or Fade and dodge the eyeball; saving the wall for a B retake is also a good option.
+  - When: Viper on Breeze deciding where to throw the wall on defense
+  - Why: The wall that keeps the enemy inside the checkpoint area gives you more control, and the retake wall closes distance later.
+  - VOD check: Look at where the Viper wall is thrown and whether it helps the defenders.
+  - Exception: The enemy might walk out of the checkpoint, which is a very small chance.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=0s)

@@ -1,0 +1,388 @@
+# Map: Summit
+
+55 rules. Rules said by more coaches come first in each topic.
+
+## Attack execution
+
+- **D0280** [Attack execution] If you throw deep smokes, send someone to take the space on the right side. Last round the team lacked space and lost, but when someone went right with the deep smokes they won space and got an opener.
+  - When: Attacking Summit with deep smokes
+  - Why: Deep smokes without a player taking space leave no space to fight.
+  - VOD check: Check that a teammate takes the right side space when deep smokes are used.
+  - Look for on screen: Look for deep smokes landing at the far end and a teammate moving to the right side of the street to take space at the same time.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=1973s)
+- **D0442** [Attack execution] Send the Fade prowler early to clear B main, then wall, back up, jump out, throw molly, smoke, throw a high flash, jump out, and clear close right.
+  - When: Executing B on Summit attack with Phoenix, Fade, and Clove or Omen-style smokes
+  - Why: Dopai calls the Phoenix B execute really strong; the wall and flash clear anyone close so you can scale out.
+  - VOD check: Check the order of utility in the B execute: prowler, wall, molly, smoke, flash, jump out.
+  - Exception: Patch/meta dependent (video date, Phoenix recently returning to the meta; Summit is new).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=496s)
+- **D0443** [Attack execution] Use the wall to clear close, flash to clear anyone close, and then scale out.
+  - When: Taking B as Phoenix on attack on Summit
+  - Why: The wall and flash combine to remove the close threats before you commit to the site.
+  - VOD check: Check whether close angles are cleared with wall and flash before entering.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=351s)
+- **D0444** [Attack execution] Go B with Phoenix.
+  - When: Playing Phoenix on Summit attack
+  - Why: Dopai's main takeaway from the clip is that B is the right place to take with Phoenix.
+  - VOD check: Count how often Phoenix executes B versus other sites.
+  - Exception: Patch/meta dependent (video date, Phoenix comeback and a new map).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=415s)
+- **D0447** [Attack execution] Walk out mid and fight without spending utility if the enemy is not holding it, and save your utility for later; double flash if needed.
+  - When: Taking mid on attack on Summit with Phoenix and another duelist
+  - Why: Saving utility means you can run through a smoke with utility on the next fight. Two duelists together can run around as a duo.
+  - VOD check: Check whether the player spends utility early on mid when it is not needed.
+  - Exception: Dopai is surprised no utility worked; results depend on the enemy not contesting mid.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=282s)
+
+## Defense
+
+- **D0427** [Defense] Place crosshair only for the close wall swing and do not over-peek, because the one-way smoke covers the back wall angle.
+  - When: Holding with a one-way smoke as Neon defender and expecting a swing
+  - Why: Because the one-way covers the back wall angle, any swinging enemy must swing close wall, so you only need that angle.
+  - VOD check: Check whether the defender places the crosshair at the close wall and does not over-peek the one-way.
+  - Look for on screen: Look at a Neon defender behind a one-way smoke: check whether the crosshair is on the near wall edge only and whether the player jiggles out far enough to be seen through the smoke.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=T2F8VHnU6K8&t=362s)
+- **D0428** [Defense] Fight from one consistent spot, use your utility, wall, and reposition to the site.
+  - When: Holding A as Neon on defense on Summit
+  - Why: Dopai calls it a consistent A-hold strategy for this player.
+  - VOD check: Check whether the player fights from the same spot and repositions after the wall.
+  - Look for on screen: Look for Neon throwing her wall, then repositioning to the site after it, while fighting from one repeated spot near the green crate stack.
+  - Exception: Auto-captions are unclear on exact positions.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=T2F8VHnU6K8&t=339s)
+- **D0429** [Defense] Fast rotate from mid, flood onto both sides, and on a few rounds start A main or B main to contest extreme positions.
+  - When: Neon on defense on Summit
+  - Why: The player mostly plays mid and floods onto both sites, with only a few contest rounds.
+  - VOD check: Count rounds: mostly mid fast rotate with a few extreme starts.
+  - Exception: Patch/meta dependent (Summit is new and Neon was recently nerfed).
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=T2F8VHnU6K8&t=395s)
+- **D0448** [Defense] Fight cat (the cat position), rotate based on pressure to look for fights, and do not contest the main for B.
+  - When: Playing defense with Phoenix on Summit
+  - Why: The player in this video mostly fights cat and rotates on pressure to look for fights.
+  - VOD check: Check whether the defender fights cat and rotates on pressure.
+  - Look for on screen: Look for the defender around B Trophy then A Link on the minimap, and check whether they rotate to where pressure is rather than holding main
+  - Exception: Patch/meta dependent (video date, Phoenix comeback and a new map).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=688s)
+
+## Defense setup
+
+- **D0369** [Defense setup] Do not break the door every single time you rotate, so you can still grab info in the mid round, and read the mini map to rotate off what teammates see.
+  - When: Rotating through mid on Summit defense when the mid door is open
+  - Why: Breaking the door every time costs you the chance to look for info mid round.
+  - VOD check: Check whether the player breaks the door each rotation or keeps it for info.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=1000s)
+  - ⚠ Coaches disagree: On Summit defense D0369 says do not break the mid door every rotation, D0396 says close the door, C0326 says always destroy the doors
+  - ⚠ Coaches disagree: Summit defense: always destroy the doors versus do not break the door every time you rotate.
+- **D0370** [Defense setup] Play window first, spot for info, break the door, rotate back and one-way cat, so the enemy cannot go cat and has to go B link into your crosshair.
+  - When: Defending Summit from window with a one-way smoke available
+  - Why: The smokes influence the enemy to hit B where you wait. The coach says the same happens on Pearl with a mid smoke.
+  - VOD check: Check the sequence of window info, door break and one-way and whether the attackers are pushed to B.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=1154s)
+- **D0371** [Defense setup] Go and get info in mid instead of playing back and forth in window; do not stay info starved.
+  - When: Defending after the attackers cancel a B hit and may rehit or go mid
+  - Why: Looking for info in mid makes your mid round a lot better.
+  - VOD check: Check whether the player takes mid info after a canceled hit instead of staying at window.
+  - Look for on screen: After the attackers cancel the B hit (round timer about 1:00), check that the defender is at Mid Bottom or mid taking info, not still shuttling in window; the Mid Bottom label with the stairs ahead is the cue.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=1224s)
+- **D0396** [Defense setup] Close the door on defense if you are not playing it.
+  - When: Defending Summit and the mid door is open
+  - Why: An open mid door lets the enemy take mid timing and kill; the coach says you have to start closing it.
+  - VOD check: Check whether the mid door is open without a defender on it.
+  - Look for on screen: Check whether the mid door is open with no defender on it by watching the Mid Bottom area; flag a door left open.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=P3sEBKCD8fw&t=1451s)
+  - ⚠ Coaches disagree: On Summit defense D0369 says do not break the mid door every rotation, D0396 says close the door, C0326 says always destroy the doors
+
+## Rotations
+
+- **D0426** [Rotations] Take the door route or the link route depending on what you hear: go through door if you did not hear the door break, link otherwise.
+  - When: Fast rotating on defense on Summit to a site
+  - Why: Use audio information to choose the safer route when you rotate.
+  - VOD check: Check whether the rotation route matches sound cues from the door.
+  - Look for on screen: Look at a fast rotation on Summit: check whether the player goes through the door when no door break was heard, or takes the link route after hearing the door.
+  - Exception: Auto-captions garble the callouts; verify on footage.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=T2F8VHnU6K8&t=273s)
+
+## Smokes
+
+- **D0445** [Smokes] Use the Phoenix wall to close off an angle and use the other agent's smokes aggressively or elsewhere; Phoenix lets you use your two dome smokes at other spots.
+  - When: Attacking with Phoenix wall on Summit with a smoke-heavy partner such as Clove
+  - Why: The wall replaces a smoke, which frees other smokes for different places.
+  - VOD check: Check whether the wall is replacing a smoke and where the freed smokes are used.
+  - Look for on screen: Look for the Phoenix wall placed to seal an angle at the entry, and check where the other agent's smokes go instead (not on that same angle)
+  - Exception: Patch/meta dependent (video date).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=116s)
+
+## attack execution
+
+- **C0316** [attack execution] Prefer attacking and ending on B site over A site in the early rounds
+  - When: Attacking Summit in the first three rounds
+  - Why: B site has more cover when entering, so it is easier to cut angles one at a time with smokes and utility; A site is claustrophobic with weird off angles you cannot account for and teammates' mistakes there are hard to correct
+  - VOD check: Check which site the team chooses in rounds 1 to 3 on Summit
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=37s)
+  - ⚠ Coaches disagree: Summit attack site priority: B first and repeated B pushes versus A as default site and A split.
+- **C0317** [attack execution] Run five-man B pushes three rounds in a row, then fake in the fourth round, and then use what you saw to decide your next plans
+  - When: Planning attack rounds across the first four rounds on Summit
+  - Why: Repeating B conditions the enemies to rotate toward B and puts more agents there, which makes the fake work and gives you information about what works
+  - VOD check: Look for a pattern of repeated B executes followed by a fake
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=74s)
+  - ⚠ Coaches disagree: Both plan three same-site executes then a fake in round four on Summit but C0317 says push B and C0463 says push A.
+  - ⚠ Coaches disagree: Summit attack site priority: B first and repeated B pushes versus A as default site and A split.
+- **C0319** [attack execution] Start fighting for mid control, such as bottom mid, to unlock more positions
+  - When: Five-man executes are not working on Summit, especially without an initiator or recon agent
+  - Why: Executes are tedious without initiators and mid control opens up more angles
+  - VOD check: Look for repeated failed executes without any attempt at mid control
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=277s)
+- **C0320** [attack execution] Leave the bottom mid doors open instead of destroying the switch, so a player can be placed inside and then the doors destroyed later
+  - When: Fighting for bottom mid control on Summit when not doing a straight split
+  - Why: A hidden player behind the doors becomes a playmaker
+  - VOD check: Check whether the switch is destroyed too early
+  - Look for on screen: Look for the bottom mid doors left intact during the mid fight (switch not shot early), with a player going inside bottom mid before the doors are destroyed later
+  - Exception: If the call is a one-four or two-three split through the area, destroying it is fine.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=321s)
+  - ⚠ Coaches disagree: C0320 and C0321 leave bottom mid open on attack, C0466 and C0485 destroy the switch or break doors with lineups; depends on split call
+- **C0324** [attack execution] Always clear the drop, hold the left crouch spot where enemies cannot see your head, and kill anyone who drops through; drop silently by holding shift
+  - When: Taking B site on Summit, in post-plant and entry
+  - Why: Enemies often send one player through their drop and it is a free kill
+  - VOD check: Look for deaths from an uncleared drop
+  - Look for on screen: Look for the player holding the left crouch spot on B and any enemy dropping through not being cleared; check the drop is cleared first and the player drops silently by holding shift
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=547s)
+- **C0462** [attack execution] Make A your default site, B second and mid third, and organize teammates to play together as five and apply pressure on A and B before defaulting or taking mid
+  - When: First four to six rounds attacking Summit in ranked solo queue
+  - Why: The map layout favors A and early info matters
+  - VOD check: Check early round plan
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=461s)
+  - ⚠ Coaches disagree: Summit attack site priority: B first and repeated B pushes versus A as default site and A split.
+- **C0463** [attack execution] Push A five-man three rounds in a row, then fake in round four by sending an initiator and a duelist with smokes, then adapt to what you saw
+  - When: Planning the first rounds on Summit
+  - Why: It conditions the enemy to over rotate
+  - VOD check: Check pattern
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=500s)
+  - ⚠ Coaches disagree: Both plan three same-site executes then a fake in round four on Summit but C0317 says push B and C0463 says push A.
+  - ⚠ Coaches disagree: Summit attack site priority: B first and repeated B pushes versus A as default site and A split.
+- **C0464** [attack execution] Track where enemies place their sentinels and how much pressure they apply in bottom mid, B main and A main, then decide your default strategy
+  - When: Early rounds on Summit
+  - Why: Sentinels are probably put on B like on Sunset
+  - VOD check: Check info tracking
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=542s)
+- **C0465** [attack execution] Take A short control, close the mid window and send a lurker or flanker through it
+  - When: Taking mid on Summit
+  - Why: Taking A short lets you pivot rounds many ways and gives information
+  - VOD check: Check mid priorities
+  - Look for on screen: Look for a player holding A short control first and a lurker moving through the mid window on the minimap; the yellow line marks the intended mid route on the board
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=580s)
+- **C0466** [attack execution] Smoke bottom mid, clear the short, destroy the switch with lineups through smokes and close the choke point just before executing
+  - When: Default mid play on Summit with a 1-3-1 start
+  - Why: Closing chokes removes enemy options
+  - VOD check: Check start formation
+  - Look for on screen: Look for smoke at bottom mid, the short being cleared, and the team gathered at the choke before the execute; the arrows show the 1-3-1 mid pathing on the board
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=616s)
+  - ⚠ Coaches disagree: C0320 and C0321 leave bottom mid open on attack, C0466 and C0485 destroy the switch or break doors with lineups; depends on split call
+- **C0468** [attack execution] With zero such sentinels run five-man executes on A and B; with one focus on A in rounds 3 to 4 because A execute, post-plant and retake are simpler; with two pressure mid, take A short and pivot to an A split
+  - When: Deciding your early plan based on enemy sentinels (Cipher, Killjoy, Sage, Vyse, Deadlock)
+  - Why: Sentinels can hold both sites easily
+  - VOD check: Check plan vs composition
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=738s)
+- **C0469** [attack execution] Prefer an A split with one or two through A main, three or four through mid, a controller smoke for bottom mid and clearing angles up front, rather than a B split
+  - When: Splitting a site on Summit
+  - Why: A split is twice as beneficial and 10 times easier since B has many off angles, crossfires and drop
+  - VOD check: Check split choice
+  - Look for on screen: On the minimap look for one or two players taking A main while three or four move through mid toward A, with a controller smoke on bottom mid
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=819s)
+  - ⚠ Coaches disagree: Summit attack site priority: B first and repeated B pushes versus A as default site and A split.
+- **C0470** [attack execution] Smoke bottom mid and the other choke, fight up front through those two choke points, use flashes and recon, close the doors
+  - When: Executing with a solo controller on Summit
+  - Why: Enemies cannot hold both sites with more than two players on one side
+  - VOD check: Check smoke use
+  - Look for on screen: Look for two smoke spots: bottom mid and the other choke, with attackers fighting forward through those two chokes before the doors close
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=899s)
+- **C0472** [attack execution] Clear from the upper spot with a double tower setup, double peek with a teammate and then drop down and fight with refrag
+  - When: Clearing A main on Summit
+  - Why: The defender is at a disadvantage
+  - VOD check: Check how A main is entered
+  - Look for on screen: Look for the player entering A Main from the upper spot with a teammate (double tower) and double peeking, then dropping down; the cafe sign and arch mark the area
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=972s)
+- **C0480** [attack execution] Expect Breach stun and Omen paranoia, start slower or counter it, and jump spot the main angle
+  - When: Going into B main on Summit
+  - Why: They lock you down
+  - VOD check: Check B main entry
+  - Look for on screen: Look for the player entering the corridor under the B Main label with the B mural ahead; check for Breach stun or Omen paranoia and whether the player jump spots or walks in on the entry.
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1500s)
+- **C0481** [attack execution] Jump spot, jiggle peek and use utility on off angles, check up and down angles, watch for Chamber Operator or Jett Operator and pop flashes, clear the tower and then destroy the doors
+  - When: Clearing B site on Summit
+  - Why: Many off angles exist
+  - VOD check: Check clearing order
+  - Look for on screen: Check B Main clearing: the double doors on the right and the B mural ahead are the landmarks; see whether the player jump spots and checks up and down angles before destroying the doors.
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1541s)
+- **C0482** [attack execution] Use deep smokes with paranoia and flash for the back site, clear the front, then the drop, then plant; if struggling take only the first sector with two smokes and utility on the left, teleport into the corner and clear the drop
+  - When: B site execute on Summit
+  - Why: It lets you take space step by step
+  - VOD check: Check execute
+  - Look for on screen: Look for a deep purple smoke placed in the B back-site hall with flash and paranoia thrown ahead, then clearing front, drop, plant in order.
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1704s)
+- **C0484** [attack execution] Send two top mid and one through tiles, and the tiles player clears A short, jump spots and supports top mid
+  - When: Three players take mid on Summit
+  - Why: Top mid has more angles to fight
+  - VOD check: Check allocation
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1786s)
+- **C0486** [attack execution] Take the A short off angle for a pick then drop down and reset
+  - When: Start of the round on Summit with Operator or movement agent
+  - Why: Faster than enemies
+  - VOD check: Check use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1937s)
+
+## defense setup
+
+- **C0326** [defense setup] Always destroy the doors
+  - When: Rotating from bottom mid on Summit defense
+  - Why: You must be able to rotate A or B and cannot leave it open
+  - VOD check: Check door status when rotating
+  - Look for on screen: When the player is at the Mid Bottom callout and about to rotate, check afterwards whether the nearby doors are destroyed or still intact; the frame itself does not show the doors
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=740s)
+  - ⚠ Coaches disagree: On Summit defense D0369 says do not break the mid door every rotation, D0396 says close the door, C0326 says always destroy the doors
+  - ⚠ Coaches disagree: Summit defense: always destroy the doors versus do not break the door every time you rotate.
+- **C0327** [defense setup] Prioritize A site on defense, play around A short, take cave control, and decide later from enemy patterns and economy
+  - When: Early rounds on Summit defense
+  - Why: Players in ranked push A more than B, A post-plants are easier with cave control, and A is hard to retake once enemies control the cave
+  - VOD check: Check early defense positions on A
+  - Look for on screen: On early defense rounds, check the player minimap marker sits around A Garden/A Short with A Cave controlled by one teammate, not on B; A Cave is the far-left pocket under A site
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=772s)
+- **C0328** [defense setup] Do not start on the exposed angles, and call info about A main and B main presence so teammates can rotate
+  - When: Playing alone on a site on Summit defense
+  - Why: Rotations take too long on this map and you cannot learn about an execute until it is already happening
+  - VOD check: Check info calls and starting positions
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=810s)
+- **C0330** [defense setup] Spend most of your resources taking mid space back, and prefer dropping a smoke or one-way onto the enemies at top mid, then fight them there and sneak a teammate into the other position for a lurk or flank
+  - When: Enemies fight for mid control on Summit defense
+  - Why: Option one (smoking top mid and fighting through short) leaves the enemy upper position to peek you from, while option two lets you use sound to make fast rotations or flanks
+  - VOD check: Check how mid is contested
+  - Exception: Early rounds can focus on B main and A main control with one-ways.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=886s)
+- **C0457** [defense setup] Do not start behind the doors, take more aggressive positions so enemies cannot shut you off
+  - When: Choosing starting positions on Summit defense
+  - Why: If the doors are closed you lose information and space for nothing
+  - VOD check: Check starting positions
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=140s)
+- **C0471** [defense setup] Expect a one-two-one-one setup with mid control important and at most two players on one side
+  - When: Defending Summit
+  - Why: Mid control decides the map
+  - VOD check: Check defender setup
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=936s)
+- **C0488** [defense setup] Treat it as a fast rotation map and prioritize early information and team play; A first, B second, mid third, play A first round then adapt to economy and composition, start mid when needed
+  - When: Defending Summit in ranked solo queue
+  - Why: The map is huge
+  - VOD check: Check priorities
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2021s)
+- **C0489** [defense setup] Start at choke points and give early info in B main and mid
+  - When: Starting positions on Summit defense
+  - Why: A site has few angles and crossfires
+  - VOD check: Check starting spot
+  - Look for on screen: Check the defender's position at round start near the A-signed gate/spawn exit, then whether they move to a choke and call early info from B main and mid.
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2099s)
+- **C0490** [defense setup] Use shotguns and Bandit to bait and hold behind boxes or corners
+  - When: Defending A site on eco or half-buy
+  - Why: A is claustrophobic
+  - VOD check: Check weapons
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2178s)
+- **C0491** [defense setup] Play mid and gamble, with two smokes smoke top mid and fight A short, and smoke A short to stop scaling
+  - When: Defending mid in eco rounds or against pressure
+  - Why: Smoke one area and hold the other
+  - VOD check: Check mid defense
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2257s)
+
+## post-plant
+
+- **C0325** [post-plant] Plant where the spike is visible from many angles and you can engage enemies in many ways, for example a spot you can cover from B main with a one-way smoke, and avoid the safe corner spot unless you have no other option
+  - When: Choosing a plant position on B site on Summit
+  - Why: It gives you more ways to hit defusers, while the safe spot is predictable
+  - VOD check: Check plant position choices
+  - Look for on screen: Look at where the spike lands on B site relative to B Main: a plant that B Main can cover with a one-way or smoke, versus a hidden corner plant; the double door at B Main is a landmark for orienting
+  - Exception: Plant in the safe spot if it is too risky elsewhere or you do not know the post-plant.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=624s)
+- **C0477** [post-plant] Plan to fight more aggressively because there is no passive spot, and use lineups from A main with Brimstone, Viper, Sova or any grenade or Molotov except Raze
+  - When: Post-plant on A site on Summit
+  - Why: The skybox is open from spawn to the site
+  - VOD check: Check post-plant lineups
+  - Look for on screen: Look for post-plant utility thrown from A main toward the site (grenade or molly lineups) while players fight forward and do not sit passive after planting
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1249s)
+- **C0478** [post-plant] Plant wide open toward the cave if you fight from cave and short, and plant wide open if passive so you see the defuser and can spam him through the wall
+  - When: Choosing a plant position on A site
+  - Why: It depends on where you play from
+  - VOD check: Check plant choice
+  - Look for on screen: Look for the spike plant prompt on A Site and the plant spot: wide open toward the cave if the team fights from cave and short, or open and passive so the defuser can be spammed through the wall
+  - Exception: Defusers are hard to find if enemies smoke it.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1331s)
+
+## smokes
+
+- **C0321** [smokes] Place the smoke according to what you want to fight for; to take bottom mid smoke the short area and leave bottom mid open
+  - When: Taking mid control on Summit
+  - Why: The smoke position decides which space you fight for
+  - VOD check: Check smoke placement versus the intended mid goal
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=362s)
+  - ⚠ Coaches disagree: C0320 and C0321 leave bottom mid open on attack, C0466 and C0485 destroy the switch or break doors with lineups; depends on split call
+- **C0322** [smokes] Use the far default smoke and a second smoke to cut off rotations, and do not drop close smokes
+  - When: Five-man push through A against enemies on eco or half-buy
+  - Why: Close smokes give enemies space to flood the site and kill you with shotguns or pistols
+  - VOD check: Look for close smoke setups against low-economy defenders
+  - Look for on screen: Look for the five-man push through A Link toward the A gate, with the first smoke landing far (at the far default) and a second smoke cutting rotations, not close smokes near the gate; check whether the defenders have low economy.
+  - Exception: Close smokes are fine when you have no recon agent, a bad team composition, or you are on a low economy yourself and want only mid and close-range fights.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=400s)
+- **C0475** [smokes] Smoke A short for the cross, use a flash or stun or recon on the left, and against eco or half-buy use only the short and a deep smoke for the city
+  - When: A site execute on Summit
+  - Why: You just fight for space and cut rotations
+  - VOD check: Check smoke setup
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1125s)
+
+## utility
+
+- **C0458** [utility] Learn lineups to destroy the switches on B site, mid and A short, for example two Sova shock darts or a Breach aftershock, mostly from your spawn
+  - When: Attacking on Summit with the destructible switches
+  - Why: Closing the doors removes enemy choke points and these lineups let you do it through smokes
+  - VOD check: Check whether the team has door lineups
+  - Look for on screen: Look for the team standing in front of or behind a closed double door at the spawn exit; check whether defenders start behind the doors (door closed between player and the lane) versus forward of them
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=162s)
+- **C0459** [utility] Use the wall at window height to see enemies in mid or A main, and place a wall so that when a teammate breaks the switch part of the wall stays up and you can kill players coming through B main
+  - When: Playing Sage on Summit
+  - Why: The wall is the same height as the windows and only limited vision on B side
+  - VOD check: Check wall use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=241s)
+- **C0460** [utility] Boost on top of a Sage wall and teleport through gaps behind the enemies, or on A retake teleport to one of three positions after doors close
+  - When: Playing Omen on Summit with a Sage wall or after enemies close doors
+  - Why: Enemies do not know where you teleported, good for 1v1s and chaotic rounds
+  - VOD check: Check Omen teleports in such rounds
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=311s)
+- **C0461** [utility] Do not stand under a closing door
+  - When: A wall or door is going down on Summit
+  - Why: Doors kill you when they shut
+  - VOD check: Check positions during door closing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=418s)
+- **C0487** [utility] Throw grenades through the gap to deny the peek
+  - When: Enemy Chamber puts a teleport and peeks aggressively on A short
+  - Why: You push enemies back while teammates take top mid
+  - VOD check: Check lineups
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1981s)

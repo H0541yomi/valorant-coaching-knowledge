@@ -1,0 +1,1667 @@
+# Map: Haven
+
+278 rules. Rules said by more coaches come first in each topic.
+
+## Agent usage
+
+- **C3223** [Agent usage] Omen is less useful on Haven because there are too many spots to smoke and other agents are better
+  - When: Playing Omen on Haven
+  - Why: Haven has three sites and many corners that one smoker cannot cover
+  - VOD check: Look at whether Omen smokes cover enough on Haven
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=120s)
+- **W2135** [Agent usage] Omen is generally the lurker, and Cypher watches the flank; Omen can flash for the side taking a rush
+  - When: Attacking Haven with Omen and Cypher on the team
+  - Why: Omen can control garage and smoke while listening for C rotators, which takes flank control away
+  - VOD check: Check Omen's route: does he lurk when the team hits A or is he passive?
+  - Exception: Sometimes Cypher lurks instead.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=752s)
+- **W2974** [Agent usage] Keep your first smoke for a smoke-dash on the site rather than throwing it early for little value.
+  - When: You play Jet or Reyna on Haven with other flash agents on your team
+  - Why: With Skye and Breach-style flashes on the team your early smoke is wasted, while a smoke for a dash gives you an option to force through.
+  - VOD check: Check where the Jet smoke is used and whether it is available for the dash on site.
+  - Exception: It can be fine alone against pistols.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gn9Wr2-o8q8&t=194s)
+- **W707** [Agent usage] Throw the grenade, come up into logs, dodge the Omen flash, then use the satchel to come up logs behind Jet instead of fighting from a normal peek.
+  - When: Raze attacking against Jet and Omen smokes, with the grenade thrown early at the Jet dash.
+  - Why: Jet dashes out and usually clears the other side first, so the Raze already behind her gets a strong flank where she is not looking; he found this more reliable after dying to the other route.
+  - VOD check: Look for Raze routes that dodge the flash and use the satchel to flank, compared to routes that peek in and die.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=49s)
+- **W714** [Agent usage] Do not use the double satchel rocket animation cancel montage play on site; come up with one satchel and then a second to split the enemies. Keep double satchel plays for eco or pistol rounds, such as taking B site fast or a play into A short.
+  - When: Raze attacking and deciding how to use double satchels.
+  - Why: The double satchel and rocket combination is bad in normal rounds, mostly for style, but some double satchels are effective on eco.
+  - VOD check: Look at when double satchel plays are used and whether on full buy rounds.
+  - Exception: Double satchel plays are fine on eco rounds or pistol rounds.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=556s)
+- **W717** [Agent usage] Time executes with your teammates' utility, such as Omen flash timing and entry on C or A up short with Jet, and not only on your own satchel plays.
+  - When: Raze attacking on Haven rounds that need to go onto a site.
+  - Why: The player never fulfilled the biggest part of their role; satchels are used pre-round for cheese plays while site executes have bad timing.
+  - VOD check: Look at how often Raze enters the site with teammate flashes and utility on attack.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=801s)
+- **W764** [Agent usage] Throw the teleporter toward the bomb or the plant spot before you jump out of garage, so that if you get the bomb you can plant fast.
+  - When: Yoru on attack on Haven who does not have the bomb.
+  - Why: Planning for the future lets a plant be fast and safer.
+  - VOD check: Look at whether the player sets the teleporter toward the plant.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=783s)
+- **W771** [Agent usage] Buy an Operator on defense, and with a duo teammate, such as Breach, post a teammate at a corner to lock down A while you lock down C with the Operator; do the same on C long and mid with window and grass.
+  - When: Playing Yoru on Haven defense and deciding what to buy.
+  - Why: Yoru Operator is dominating the meta on defense because every other agent is getting worse after the Chamber nerfs, so Yoru is relatively stronger.
+  - VOD check: Look at the defense buy and the positions of the Yoru and the duo.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1430s)
+
+## Attack
+
+- **C1242** [Attack] Destroy enemy Sentinel utility on B site and in garage as a default play: Sova shock the tripwire, Killjoy nanoswarm the turret, take garage control, smoke, destroy the turret, and reset.
+  - When: Executes are not working on Haven attack.
+  - Why: Defenders win by having too much information.
+  - VOD check: Check utility clear.
+  - Look for on screen: Look for the player damaging a robot or turret in front of them with a bolt or nanoswarm before pushing; flag a push into B or garage with the turret or tripwire still alive.
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=914s)
+- **W1229** [Attack] Treat B site as the coin flip site: only hit it when A and C are not working, you feel your back is against the wall, or you think a coin flip is good odds
+  - When: You choose which site to attack on Haven in solo queue
+  - Why: It is a low-odds site to hit in solo queue, and hitting B as a default is a bad habit
+  - VOD check: Attackers hit B by default in the first rounds rather than after A and C fail
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=675s)
+- **W1590** [Attack] Either go really fast or fake a lot; do not play the slow middle option.
+  - When: Attacking Haven in solo queue where enemy teams rotate and cancel quickly
+  - Why: Solo queue teams rotate fast and cancel quickly, and on Haven the push and pull is hard to time so a slow hit gets held by the stack.
+  - VOD check: Slow Haven attacks that stall and get held by rotated defenders.
+  - said by charlatan, woohoojin (agreement 2); coached rank: Radiant; [source](https://www.youtube.com/watch?v=YVVpR7kwwuU&t=319s)
+  - ⚠ Coaches disagree: Haven attack: Woohoojin says play slow and keep map control most rounds; others say go fast or fake and do not play slow.
+- **W3243** [Attack] Teleport forward at round start, like most professionals, to close the gap with your team, especially with Specter.
+  - When: You are Omen on Haven at the start of the round
+  - Why: Closing the gap means enemies cannot swing you when you are alone.
+  - VOD check: Omen starting far from the team and arriving late to the fight.
+  - said by charlatan, woohoojin (agreement 2); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=110s)
+- **C1184** [Attack] Plant the spike as soon as possible and waste enemy defuse time as much as possible, since the spike detonation is your main win condition.
+  - When: A 2v4 post-plant on Haven in a bonus round with a Spectre.
+  - Why: The main win condition is the spike detonating.
+  - VOD check: Check how fast the player plants and whether they waste defuse time.
+  - Exception: Unless enemies push you right away.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=481s)
+- **C2861** [Attack] Before the round, decide which site is easiest to take, which site is easiest to post-plant, and which enemy agents could hurt you if you hit that area.
+  - When: Planning the first attack round on any map
+  - Why: Every map needs a specific first-round plan, so the choice should come from these questions and not from habit.
+  - VOD check: Check whether the team's round-one attack had a clear site choice and whether it matched the enemy agents.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=79s)
+- **C2863** [Attack] Do not play A short as Jett. Let teammates with flashes or Raze and Sova utility clear it. Buy a light shield, a Classic and the updraft.
+  - When: Playing Jett on Haven attack, first round, while teammates clear A short
+  - Why: Every corner in A short is a pure 50/50 gunfight, with Bucky, Judge or Operator possible, and Jett's utility cannot safely clear that many angles.
+  - VOD check: Check whether Jett enters A short in round one or goes to A long.
+  - Look for on screen: At round start as Jett, check whether she leaves through the A Lobby toward A Long or walks into A Short; the rule wants her away from A Short in round one
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=157s)
+- **C2867** [Attack] Use two smokes to enter: one to cover you as you push from A long, a second smoke on the box so you can dash safely into the site and pull the gun for the gunfight. Then clear A short together with allies so short and main form a sandwich of the enemies.
+  - When: Jett and allies executing A site on Haven after winning round one
+  - Why: Jett's job is to apply pressure and take space with his body. Killing someone is a bonus. Covering yourself and then dashing in keeps you from being peeked and gives you time to ready the gun.
+  - VOD check: Check whether the team uses two smokes into A site and Jett enters between them, instead of Jett peeking alone.
+  - Look for on screen: After winning round one, check for the Jett pushing A Long with a smoke ahead and a second smoke on the A site box, then a dash in; frame shows only the A Long approach before smokes
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=359s)
+- **C2870** [Attack] Engage C from left to right, from the box area at the back of the site, and clear one angle at a time. Do not push the enemies from a position with ten or more angles on you. A smoke on top of C long and then a second smoke is the safer entry.
+  - When: Attacking C site on Haven
+  - Why: Pushing from the wrong spot exposes you to over ten angles. Clearing one angle at a time lets you hold the site with allies.
+  - VOD check: Check whether the player enters C from the left and clears angles one by one, or runs in wide.
+  - Look for on screen: Check for a smoke on top of C Long with a second smoke following, and Jett entering from the left side and box area in the back, not running wide into the site
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=560s)
+- **C2873** [Attack] Do not bait or flank alone while your allies hit another site. Baiting is only good to bait allies to reveal enemy positions. Stay with allies in solo queue.
+  - When: Attacking Haven when allies hit a site and you are alone elsewhere
+  - Why: A lone player cannot help allies or take the bomb; with the bomb on C long, being on A is useless. Allies might all die and you then cannot support them.
+  - VOD check: Check Jett's distance from teammates during site hits.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=834s)
+- **C2875** [Attack] Never dry-peek. Either bait allies to peek and refrag them, ping the spot and ask Omen, Brimstone or Astra for a smoke, or navigate your own smoke around the corner. Walk slowly behind it, and watch for an Operator.
+  - When: Pushing C long on Haven
+  - Why: The enemy does not know whether you are pushing, and you avoid dying to an Operator before you clear the site.
+  - VOD check: Check whether the player peeks C long without smoke or ally.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=960s)
+- **C2878** [Attack] Rotate to C with the bomb. Do not stay on A.
+  - When: Attacking Haven when your bomb carrier has moved to C long
+  - Why: With the bomb on C and you on A, you are not there to help when allies die, so the round is lost.
+  - VOD check: Check where Jett is when the bomb carrier goes to a different site.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=1246s)
+- **C2881** [Attack] Ask for smokes on both sides of the short area, then take it from the back, dash through the smoke and make a sandwich with allies. It is riskier and wide open but needed to be aggressive and creative.
+  - When: Taking A short on Haven as Jett when allies want it cleared quickly
+  - Why: Aggressive and creative play is needed in FPS. The plan makes the enemy fight on two sides.
+  - VOD check: Check smoke placements around A short.
+  - Exception: Riskier than the main plan; he stresses Jett should not push short normally.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=1508s)
+- **C3123** [Attack] Ping the wall where they push or the angle they hold at the start of the round and shoot 25 to 30 bullets with a Phantom or Vandal to stop or delay the push
+  - When: Attacking Haven when the enemies repeatedly push mid or hold the same angle over several rounds
+  - Why: If the enemies push the same way for several rounds you can surprise them and get early kills; the coach says he gets at least two kills per stream this way
+  - VOD check: Look for rounds where the team could have punished repeated enemy pushes
+  - Look for on screen: At round start look for the player standing in C Link with a rifle and a ping on the wall ahead, then sustained spraying at that ping (about 25 to 30 bullets) when enemies push through it
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-UWHi--JfzQ&t=1147s)
+- **C3275** [Attack] Pick the lone ally on the other route, such as the garage player, and play with him so you can refrag if he dies
+  - When: When attacking C site on Haven and teammates take different routes (C long, garage) with several enemies alive
+  - Why: If the ally dies alone and you are far away, nobody trades and the numbers advantage is wasted
+  - VOD check: Check whether the player trades teammates going through C garage or C long
+  - Look for on screen: Look at the minimap during a C-site attack on Haven: allies split between the C long lane and the garage lane; check which lone ally the player stays near and whether they trade when that ally dies.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Aq3PxQmPpFQ&t=118s)
+- **C3283** [Attack] Pick the Vandal to fight at that long range
+  - When: When attacking Haven C site through C long and contesting a sniper
+  - Why: The Vandal one-shots at distance where a Phantom would only leave the enemy with low health
+  - VOD check: Check whether the player buys Vandal for C long fights
+  - Look for on screen: At C long, check the weapon the player holds in the long corridor fight (rifle such as Vandal) rather than a short-range gun
+  - Exception: Patch/meta dependent (after patch 1.07).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zCgQKoMpVFY&t=275s)
+- **D1633** [Attack] Start at A long and flash lobby for info; if the enemy does not ping, you can fast rotate and leave
+  - When: Initiator start on attack on Haven who wants information
+  - Why: Alternate start gives information and flexibility
+  - VOD check: Check the starting spot and whether it gives information
+  - Look for on screen: Check the Skye start position at A long, with the minimap showing the yellow dot and a flash thrown into the lobby for info.
+  - Exception: Short start is also fine.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=uBuq57_NiN4&t=590s)
+- **W1198** [Attack] Fake C with the team, send one player to lurk an unexpected angle (an unusual position that nobody plays), and kill the defenders as they rotate to A; the more extreme variant takes Heaven control and uses a Sage wall to reach a surprising angle over the retake path
+  - When: You attack Haven and want to punish defenders who rotate after a fake
+  - Why: Defenders rotating and retaking do not think of the position, so the lurker gets free kills; the crazier the spot the less likely they are to ever look there
+  - VOD check: A player lurks in an uncommon spot on A after the team fakes C and picks off rotating defenders
+  - Exception: These are fun-day style tricks; the old Sage wall glitch that reached one spot no longer works.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7wW05tTLaiE&t=39s)
+- **W1225** [Attack] Push window only with safer positioning: keep the crosshair up at head height when you peek, and fight from a spot where you can back up and escape instead of exposing yourself on a crazy angle
+  - When: You are pushing into the C window and plan to fight there
+  - Why: Players peeking window often get laid out because the enemy is right there and the crosshair is down, and some over-swing; a safer position gives better escape and a free kill or damage
+  - VOD check: A player peeks into the C window with the crosshair low and gets shot without trade or escape
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=162s)
+- **W1226** [Attack] Throw the mollies on the A rush as you pop the entry so the backside is covered and the defender cannot escape, instead of saving the mollies for the post-plant
+  - When: You are on a fast A hit with Killjoy mollies
+  - Why: Molly on the fast hit traps defenders who fall back, forcing them to fight you in the open and get traded, while saving mollies for post-plant is, in his words, a noob Killjoy thing
+  - VOD check: Killjoy holds the mollies when the team hits A and uses them only after planting
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=254s)
+- **W1227** [Attack] Stay on A: the Lockdown secures the whole site so you can plant default easily and the only threat is Heaven, which is easy to handle; do not rotate to C
+  - When: You have Killjoy Lockdown on A and the team call to rotate to another site
+  - Why: On C the defenders have a shorter path and can fight you before you plant, but with Lockdown on A you have a guaranteed plant
+  - VOD check: Team gives up a locked A site to rotate to C
+  - Exception: If you call a different plan beforehand such as a quick hit A and wrap around, the other play can be good.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=418s)
+- **W1274** [Attack] Use the TP to Heaven right at the start from the guide, play aggressive TPs, and if nothing is seen and Reyna is short then jump out of Heaven and get your smokes down instead of tping back up
+  - When: You play Omen on an A hit on Haven
+  - Why: Aggressive TPs give more value; he explicitly wants more of them
+  - VOD check: Omen TPs to Heaven off the start and plays aggressive
+  - Exception: He says it depends on what he sees and he may TP back up later.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=2745s)
+- **W1418** [Attack] Use fakes and finesse to get onto a site against only one defender instead of pushing straight in
+  - When: On Haven attack where the defenders have to cover three sites with five players
+  - Why: Defenders cannot put two on each site so the attackers can usually find a site with one defender if they fake and rotate; pushing blindly wastes that advantage
+  - VOD check: Check whether the attack uses fakes and tempo changes or runs into a defender with no setup
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8fjNs0E2rmM&t=1258s)
+- **W1477** [Attack] Hit a site that has one player or less, and do not go A as five players with no control elsewhere
+  - When: On Haven attack when choosing which site to hit
+  - Why: Players who go A with all five and have no control elsewhere get stuck hitting three or four defenders on A, which is a bad strategy
+  - VOD check: Check how many defenders are on the site the team hits and whether the team has control elsewhere
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=58s)
+  - ⚠ Coaches disagree: Haven attack: Woohoojin says do not go A as five without control elsewhere; Charlatan says rush all five through one choke to A with no default or split.
+- **W1478** [Attack] Contest space away from the team: TP to grass or window or control garage, and combine it with a smoke such as the tower smoke so the C player cannot easily push
+  - When: On Haven attack on equal buy rounds when your team hits A and you play Omen
+  - Why: The Omen can then call the team off safely to rotate if the A hit meets three defenders, because there are no weird flankers behind them
+  - VOD check: Check whether the Omen controls space away from the team while the team hits A
+  - Exception: He says you cannot give up map control on Haven on equal buy rounds.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=69s)
+- **W1479** [Attack] Play slow on Haven most of the time and do not rush every round; keep map control
+  - When: On Haven attack when you want to rush every round
+  - Why: Rushing leaves the team to die to flankers in spawn or in corners when the hit is canceled; it is difficult in lower ranks and is not good most of the time
+  - VOD check: Check whether the team rushes a site and has no map control when it cancels
+  - Exception: He shows how to rush in case the team does it anyway.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=141s)
+  - ⚠ Coaches disagree: Haven attack: Woohoojin says play slow and keep map control most rounds; others say go fast or fake and do not play slow.
+- **W1480** [Attack] Mix up the pacing and join the team too; do not lurk every round, because the goal is to make the enemy worry about the lurk, not to kill every time
+  - When: When you lurk mid or C as Omen while your team hits A
+  - Why: If you get two big rounds from the lurk, the enemy team clears angles slowly and every second they spend clearing is time for your team to hit A successfully
+  - VOD check: Check whether the lurk is used as a pressure tool with changed pace or just a habit
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=192s)
+- **W1481** [Attack] Throw the tower smoke first, since the tower angle exposes your team first from both angles, then the Heaven smoke; use the mix-up smoke on the second ledge that blocks Heaven when the team has no entry, and teleport into it
+  - When: On Haven A hit with smokes
+  - Why: The tower angle is the first angle your team is exposed to, and the mix-up smoke blocks Heaven and short, so you can TP into it and play the corner or entry yourself
+  - VOD check: Check the order of smokes on A and whether the Omen takes the entry when the team has none
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=232s)
+- **W1483** [Attack] Take space with one smoke on link and a secondary smoke on top of the site to TP into, and play patiently in the smoke to find the right time to peek and kill
+  - When: On Haven B hit as Omen
+  - Why: The effective smoke area is large and hard for the enemy to spam, so the chance of dying in the smoke is low; you can also call the team off while the enemy believes you are not up there
+  - VOD check: Check whether the Omen uses a smoke and TP as a patient position or rushes in
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=372s)
+- **W1484** [Attack] Do not plant B too often in solo queue; after taking space push through link together, kill the one or two players in that area and then plant A in the corner open to Heaven and the main and short angles
+  - When: On Haven attack when you take B space and plan a plant
+  - Why: Planting A in the corner with full site control is the best A plant because it sees Heaven, main and short angles
+  - VOD check: Check whether the team plants B in solo queue or pushes through link as a group before planting A
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=413s)
+- **W1485** [Attack] Smoke garage hall first and work up in the cubby with teammates, then throw the flash backwards and slowly along the long so that the defenders cannot dodge it, with the Jett dashing out and the Omen coming up in his smoke
+  - When: On Haven attack when you hit C long as a full C long style
+  - Why: Defenders in the long cannot get out of the flash in time, and if they move to dodge they are exposed; the slow flash gives about 3.8 seconds of crowd control instead of 2.8 for a fast flash
+  - VOD check: Check whether the flash is thrown slowly and the team swings in time with it
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=452s)
+- **W1487** [Attack] Control garage with smoke on CT and play up there, and he does not recommend coming C; on the first smoke use the ledge so it is awkward for the enemy to jump out
+  - When: On Haven attack with a C split where two go garage and three go C long
+  - Why: The first smoke on the ledge makes it hard for them to jump out, and holding garage is safer than coming C when there is a lurker threat
+  - VOD check: Check whether the Omen smokes the ledge and controls garage after the split
+  - Exception: On an eco round do not split; play slow, smoke and contact explode instead.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=648s)
+- **W1488** [Attack] Do not split; take space slowly with the team, then explode out of the smoke on contact with a flash, such as Phoenix or Skye, and smoke CT before going
+  - When: On Haven attack on an eco round
+  - Why: Splitting on eco is weak; contact exploding takes space while the enemy has no good guns
+  - VOD check: Check whether the team splits on eco rounds or plays slow with contact explode
+  - Exception: If you have no flash the play is worse.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=666s)
+- **W1591** [Attack] Use only one ability before you enter, such as the nade or the boombot right at the start of the round, then satchel out; do not use the boombot and the nade and then satchel.
+  - When: Playing Raze on a fast Haven attack
+  - Why: Using several abilities before the satchel makes the entry too slow.
+  - VOD check: Raze uses boombot, nade, and then satchel, arriving late at the contact.
+  - Exception: In a slower default round it is fine to use more utility.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=YVVpR7kwwuU&t=361s)
+- **W2128** [Attack] Contest map control more aggressively and push forward more often, at least with teammates and from good angles, instead of waiting at spawn
+  - When: Attacking Haven and the team plays passively with no map control contested
+  - Why: An immortal level player takes space proactively; passive attacks give the enemy time and let the round decide itself
+  - VOD check: Count how often the player pushes forward into mid, garage or long early in attack rounds versus waiting
+  - Exception: Do not push alone into no-info areas; push with teammates or strong angles.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=53s)
+- **W2133** [Attack] Plant default with your numbers advantage; if you plant for long, plant against the platform so you gain spammable cover for the planter and defenders have no cover
+  - When: Haven C attackers with a numbers advantage and the player is afraid of garage and wants to plant long
+  - Why: A bad plant can leave a weird diffusable pixel on the site, and the platform plant gives the best post-plant protection; default is more consistent
+  - VOD check: Look for planted spots where the defuse can be reached from a spot the attackers cannot cover
+  - Exception: With a strong numbers lead it does not matter much.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=448s)
+- **W2406** [Attack] Be aware that people take mid control on Haven quickly, for example an aggressive Raze who starts Garage or B and pushes out mid after hearing noise at A
+  - When: The team fakes A and walks down C, and mid is open
+  - Why: If the enemy hears the noise at A they are likely to push out mid and catch the team from behind
+  - VOD check: Look at whether the team checks mid or leaves it open while making noise on the other site
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=137s)
+- **W2409** [Attack] Teleport to a spot where you can throw the smokes faster (for example over here), then flash across to hit backsite and short so the util is out when the team enters; being on site and fighting after using the utility is the radiant Omen difference
+  - When: An Omen on attack needs to throw the smokes and the flash in time to hit the site with the team
+  - Why: A good Omen teleport saved about two and a half seconds on throwing the smokes and flash and let the Omen hit with the team; the player's utility was used but they were not on site to shoot
+  - VOD check: Check the time between the team entering and Omen's smokes and flash, and whether the Omen is at the site when the team hits
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=322s)
+- **W2410** [Attack] Smoke top C (or smoke A main) and slowly take space up C long to make them worry that you will hit C; do not make contact at A main and short for the first few seconds
+  - When: The team is on an economic disadvantage on attack and wants to make the enemy worry about a site
+  - Why: You give them enough time (around 1:33 on the clock) to think that you could be past the smoke; the enemy may then rotate
+  - VOD check: Check the first seconds of the round for early contact and where the smoke is thrown
+  - Exception: It works best with a player who can break a dart or drone, but it is not the end of the world if not.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=443s)
+- **W2412** [Attack] Hit the site with the smokes and flash flying at the same time as the team enters; for the C hit use two smokes and then a flash as teammates hit C, for the A hit use the flash and a similar flash from short across the site
+  - When: Omen on attack and the team hits C or A
+  - Why: Having the utility in the air when the team enters makes a free kill (his example: a Raze who would have been blinded and free)
+  - VOD check: Check whether the flash lands as the teammates enter and the smokes have already landed
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=629s)
+- **W2418** [Attack] Shoot the dart from a safe place: start in a spot, break the dart and teleport across, or have your teammate shoot the dart for you, then throw the smoke and flash; do not shoot from the island side
+  - When: The team plays C side and the Sova is shooting recon darts from a place that reveals that the team is there
+  - Why: You do not want them to know you are on that side, because it is like an island and you can get stuck there
+  - VOD check: Check the dart location and whether the team has an escape from the island
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=1483s)
+- **W2425** [Attack] Do not throw the smoke that locks back site control when your team already has site control; save it for when you need to buy time or fight for back site
+  - When: Omen smokes the back site where teammates already have control and Sova is already on site
+  - Why: That smoke gives you back site control at the cost of giving the enemy some front site control, so it helps teammates exit CT; when the team already has the site, it is a needless reduction of your own control
+  - VOD check: Check the context of the smoke: who controls the site, and where teammates are
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=1921s)
+- **W2527** [Attack] Commit to the A hit and do not try to cancel or leave; the earlier lurk was meant to give them the option to leave, but now you have to hit.
+  - When: You have started an A hit on Haven with no lurker
+  - Why: A is the most committed site on the map; leaving after starting gives free kills to the many angles.
+  - VOD check: Look at attackers who start an A hit and then give up, exposed and dying for free.
+  - Exception: He said leaving is losing and hitting is also losing, but hitting loses less.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9T3gaFZoN-Q&t=1309s)
+- **W2529** [Attack] Work out which defender usually plays garage (typically a pop-flash agent) and if the enemy breach is not holding it, treat it as the weakest spot and hit it.
+  - When: Reading who is playing Haven garage on defense
+  - Why: Garage is weaker when a pop-flash player is not there; the team has no good way to fight for it.
+  - VOD check: Check whether attackers exploit empty or weakly held garage.
+  - Exception: It is solo queue so defenders do not always play standard.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9T3gaFZoN-Q&t=1650s)
+- **W2678** [Attack] Smoke the top left box (the short box) from long instead of entering without cover; the smoke covers you first and keeps you safer from spawn
+  - When: Jett entering a site without a dash available
+  - Why: Without a dash the player is exposed, and the smoke keeps a safer entry from spawn
+  - VOD check: Look at entries on the site when dash is down and whether a smoke is used to cover the entry
+  - Exception: It works if the enemy plays slowly; fast enemies may punish it.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=kbdl0zcFl_w&t=843s)
+- **W2977** [Attack] Group up and take C together as a team and trade each other; do not split off alone around the boxes.
+  - When: You split away from your team on Haven attack going to garage window and spawn side
+  - Why: Splitting gives the enemy a chance to play around the box, exposes you to noise and removes a trade.
+  - VOD check: Look for a player who leaves the team to go a different route into C.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gn9Wr2-o8q8&t=628s)
+- **W3020** [Attack] Prime your dash and run out to peek angles; clear logs and CT together by coming around, and do not walk through the spot exposed to two angles 180 degrees apart.
+  - When: You entry as Jet on Haven attack through the area toward logs and CT
+  - Why: Walking through that spot exposes you to two angles at once, while clearing logs and CT together minimizes the risk.
+  - VOD check: Check the entry path and whether the Jet dashes out to clear angles.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=iNM0YqUyIGY&t=251s)
+- **W3027** [Attack] Sync entry timing with the short players; let them scale up short first before the entry dashes out.
+  - When: You and your team attack Haven with short players and an entry through main
+  - Why: Dashing out early pressures the short players into pushing faster and makes the hit awkward.
+  - VOD check: Check whether the main entry starts before the short players are in position.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=iNM0YqUyIGY&t=728s)
+- **W3193** [Attack] Use fakes to bait rotations, instead of one-site fights with no bait.
+  - When: You attack on Haven against a team that rotates fast
+  - Why: The enemy has four defenders on the site within 10 to 15 seconds of the first fight, and nothing is done to counter that.
+  - VOD check: Attack rounds with real hits only and no rotation bait against fast-rotating defenders.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=vvtOA8FeAJo&t=1226s)
+- **W3242** [Attack] Throw the first garage smoke a bit deeper, then flash the right lane from the cubby for your duelist, then smoke CT and come out with the team.
+  - When: You are Omen on a C hit on Haven
+  - Why: The order of operations matters: the flash blinds the close angle and the team takes space together; being late leaves the team to take space alone.
+  - VOD check: Omen smoking garage then CT with no flash and staying far back in the formation.
+  - Exception: It is not what you should do every time.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=46s)
+- **W3246** [Attack] Smoke Heaven first; if you go main flash short and backside, if short flash graffiti and backside, ping the ground to know how high to aim, then throw the CT smoke, and a one-way CT if you already have picks.
+  - When: You hit A on Haven as Omen
+  - Why: The order and flash coverage allow the team to enter safely while the enemy sees nothing.
+  - VOD check: Omen throwing smokes and flashes in the wrong order.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=252s)
+- **W3248** [Attack] Stay closer to your teammates during the hit so your smokes and flashes are out in time; do not dial back your aggression.
+  - When: You are Omen hitting a site
+  - Why: The flash gets out when the team enters and Omen takes the site with them.
+  - VOD check: Omen far back in the formation with utility coming late.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=415s)
+- **W3392** [Attack] Route through garage instead of long, close to Omen and the team
+  - When: Neon with a Frenzy on pistol offense when only one enemy holds a spot
+  - Why: Garage is closer to the teammates who are already scaling, the enemy there is alone, and it is better for the Frenzy
+  - VOD check: Check the route chosen on pistol offense
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=6bb18IiWuBg&t=1763s)
+- **W870** [Attack] Smoke key spots and insert the Sage first to take away the enemy's info
+  - When: Attacking Haven against a team that has no recon or info utility
+  - Why: The enemy team has no recon, so denying all their info wins the Haven mini game
+  - VOD check: Attack where the team slowly walks in without sending Sage or smokes first when the enemy has no info agents
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mIf6sqEH7uE&t=568s)
+
+## Attack execution
+
+- **C0373** [Attack execution] Teleport on top of the position above the Sage wall or smoke and take kills from this off angle
+  - When: Your push on Haven is stopped by enemy utility
+  - Why: Enemies are unaware of the angle and it gives a numbers advantage so teammates can scale into the site
+  - VOD check: Check for off angles used when delayed
+  - Look for on screen: Look for an attacker holding the Operator at an off angle above an enemy smoke or wall after a push is stopped by smoke or fire; the check is a scoped player on elevated or off position rather than pushing through the utility.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=314s)
+- **C0541** [Attack execution] Scale through areas with cover for your eyes, and expect that about 90 percent of ranked Ciphers play C by default so be careful going C early
+  - When: Enemy has pop flashes or a Cipher on Haven
+  - Why: Pop flashes punish exposed scaling
+  - VOD check: Check cover vs flash
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=1436s)
+- **C0844** [Attack execution] Jump spot, move to the next angle, engage from there, scale up and clear off angles, jump spot again; always clear the two angles at A long even with recon; reveal enemies on the left and right mid-dash, dash into the position, hold it until teammates enter, focus on short, and then fight together; precision over speed; never isolate a fight when your team is elsewhere
+  - When: Executing Haven A site as Jett
+  - Why: Scaling faster than teammates leaves you alone and exposed
+  - VOD check: Check whether Jett dashes in before teammates arrive
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=uKVmaIN_Bes&t=839s)
+- **C0846** [Attack execution] Test enemies in garage and B; if you planted and have money buy Shorty, two smokes and maybe a light shield; jump to close the gap with enemies peeking garage, ask for a smoke in the window, take the gun of the killed enemy to win the round; do not scale slowly through garden in the second eco round as enemies will peek; if you go mid, bunny hop to the spot to avoid the peek
+  - When: Second round after losing the first round on Haven attack as Jett with a shorty and two smokes
+  - Why: Closing the gap with a shotgun gives the highest kill chance and slow play through a predictable peek is suicide
+  - VOD check: Check whether Jet closes the gap or slowly scales
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=uKVmaIN_Bes&t=947s)
+- **C0894** [Attack execution] Bunny hop into the angle to bait shots and reveal, engage together with teammates, scale up together and jump spot again; smoke CT and the box, then teleport on top to scout beneath, peek on timing together, or go under the window; use fake Steps to pressure
+  - When: First round five-man A push as Omen with Classic, light shield, two smokes and two Steps
+  - Why: Many options keep the enemy guessing
+  - VOD check: Check the A site pathing
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=1830s)
+- **C0896** [Attack execution] Start by teleporting to the position before enemies peek garage, expecting aggressive enemies (about 80 percent of the time); if they do not, jump spot and then push; place the smoke to give you cover; with a close-range weapon path from the right side so you do not expose to the long line of sight
+  - When: Second round on Haven attack with a Shorty after losing the first round
+  - Why: This counters an aggressive enemy and gets a kill and gun
+  - VOD check: Check the Teleport timing
+  - Look for on screen: Check HUD score 0 to 1 and the buy: Shorty in hand plus Omen kit; then at round start look for the Teleport used early before enemies peek garage, followed by a smoke and a push from the right side
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=2035s)
+- **C1847** [Attack execution] Do a five-man push onto A, buy classic, light shield and two satchels; use the nade on the back site and the double satchel under the tower to create space and pressure; path through A long the same way as with every agent
+  - When: First round on attack on Haven as Raze when the enemies have two Sentinels
+  - Why: Two Sentinels make other sites harder; the nade and double satchel create space
+  - VOD check: Check first-round buy and A site utility
+  - Look for on screen: Look at a Haven first attack round with five on A: nade thrown onto the back site, double satchel under the tower area (Towers), and entry through A Long as with other agents.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=970s)
+- **C1968** [Attack execution] Throw an instant smoke to prevent enemies from peeking teammates and use no one-way because enemies who peek through a smoke can be killed with the Judge; time executes with initiators and communicate rather than giving them silent treatment
+  - When: Playing Jett with a close range weapon on Haven
+  - Why: A dive duelist's timing depends on initiator flashes
+  - VOD check: Check communication with initiators on executes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=977s)
+- **C2119** [Attack execution] Use the smoke on long to block enemy vision when teammates are dying to enemies with an Operator, safely and slowly take every inch of the map one by one with Omen smokes to control what the enemy does and protect teammates. Even a single Tower smoke is fine for an A execute
+  - When: You do a slow A site execute on Haven with Omen and your teammates lose gunfights on long
+  - Why: Slowly navigating teammates prevents losing the long area
+  - VOD check: Omen has only one smoke and stands passively
+  - Look for on screen: Look for Omen aiming his smoke sphere (blue ring with distance bar) toward long and also a single tower smoke on A before the execute; check how many smokes are thrown and whether Omen moves up rather than standing still
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=500s)
+- **C2463** [Attack execution] Make the fewest rotations possible, lead teammates into the choke points and site, play default only when enemies are abusing you and hold where they will push next, and commit to a push instead of splitting around the map
+  - When: Attacking Haven in solo queue
+  - Why: Haven is large and enemies can flank at any moment, so teammates die rotating through open areas
+  - VOD check: Count how often the team rotates across the map between rounds
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=235s)
+- **C2464** [Attack execution] Rush with all five through one choke point toward A site with no default or split
+  - When: First round on attack in Haven
+  - Why: Attackers have the first round advantage and A is easiest to take and retake with the fewest teammate mistakes; defaulting in round one is the worst choice
+  - VOD check: Check round one is an aggressive five player push to A
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=275s)
+  - ⚠ Coaches disagree: Haven attack: Woohoojin says do not go A as five without control elsewhere; Charlatan says rush all five through one choke to A with no default or split.
+- **C2465** [Attack execution] Smoke the top of the site, throw a one-way smoke on top of the C area, push long with teammates, clear angles, teleport on top of your smoke and use the second teleport to outmaneuver enemies
+  - When: First round as Omen on Haven attack
+  - Why: You take control of the round yourself while the smoke also blocks the long tower and the short angle for teammates; you do not know teammates in round one so rely on your own capability while supporting them
+  - VOD check: Look at Omen smoke placement and aggressive teleport in the first round
+  - Exception: After three or four rounds you can rely on more default setups once you know teammates.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=355s)
+- **C2487** [Attack execution] Smoke the front of the B entrance, navigate your team in front of the site and execute a fast coordinated push into the site; do not fight in the choke point itself
+  - When: Pushing B site or garage on Haven
+  - Why: Fight enemies on the site and protect teammates until they reach the choke point
+  - VOD check: Check smoke before B entry
+  - Look for on screen: Check the smoke sits at the B entrance doorway before the team goes up the steps and that the team pushes together into the site instead of fighting at the entrance.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=1930s)
+- **C2804** [Attack execution] Attack A site; buy Classic, light shield and one smoke; smoke the site, dash in and support allies entering through the narrow chokes; split A with three in short and two in long and clear angles one by one.
+  - When: First attack round on Haven with Jett
+  - Why: A is a bit easier for the post-plant; Jett creates space with a smoke and dash.
+  - VOD check: Check the first-round attack target and Jett buy.
+  - Exception: With Reyna buy Ghost and Leer to enter, and with open areas such as mid prefer Ghost.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tWxLQ_oTSjs&t=595s)
+- **C2819** [Attack execution] Buy heavy shield, a good weapon such as the Judge if short on money, two smokes and a Shrouded Step; clear long with allies, smoke the site and boxes, flash the site and short, and teleport to sandwich enemies in short.
+  - When: Omen executing A site on Haven
+  - Why: The two smokes cover allies from long and tower and from the tower position toward short; Omen needs two smokes and Paranoia is optional.
+  - VOD check: Check Omen utility used on the A execute.
+  - Look for on screen: At the A execute buy, check the shield (heavy) and weapon (for example Judge if low on money) on the buy screen, then that two smokes and a Shrouded Step are bought and used
+  - Exception: Economy is agent specific; Jett needs only one smoke, Tailwind and a good gun.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tWxLQ_oTSjs&t=1822s)
+- **C2988** [Attack execution] Never engage enemies from window; peek mid or garden area instead when playing solo queue
+  - When: Attacking Haven and tempted to peek the window area
+  - Why: The window area can be covered from about seven enemy positions while you peek from only one, so you lose the fight
+  - VOD check: Check whether the player peeks window into several enemy angles at once
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bi70mNmQiOk&t=442s)
+- **C2989** [Attack execution] Guess likely positions and spam damage there to apply pressure and push enemies back so teammates fighting window area do not die, and spray at enemies who push mid every round
+  - When: Early in the round on attack on Haven when you suspect where enemies are but have no info
+  - Why: Pressure and chip damage forces enemies backward and buys space for the team
+  - VOD check: Check whether the player uses spray or poke into likely holds to push enemies off angles
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bi70mNmQiOk&t=480s)
+- **C2990** [Attack execution] Always use a smoke before clearing the garage, do not peek the area plainly because of operator angles, and use the updraft to counter an operator there; then hold the elevated spot for five to ten seconds to catch enemies picking teammates
+  - When: Engaging the garage area on Haven as Jett
+  - Why: Plain peeks get hit by an Operator held in that area
+  - VOD check: Check whether a smoke is used before the garage and whether the player peeks it without cover
+  - Look for on screen: Look for Jett holding a smoke or updraft ability (not a gun) before entering the garage lane; flag any plain gun peek into the lane with no smoke
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bi70mNmQiOk&t=520s)
+- **C2993** [Attack execution] Use the Jett updraft before the round starts to reach an elevated spot, smoke the window area, and glide; with a Sage teammate, get boosted by Sage wall and double updraft to reach the same spot
+  - When: Start of the attack round on Haven with Jett, before the round begins
+  - Why: Surprises enemies who do not expect Jett at that elevated spot
+  - VOD check: Check whether the Jett uses the pre-round updraft spot or Sage boost to gain an early angle
+  - Look for on screen: Look for Jett with hands-out ability pose before the buy phase ends, standing at an elevated or roof-edge position on Haven; then check for a smoke on the window area and a glide afterward, or a Sage wall with Jett double updraft
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bi70mNmQiOk&t=202s)
+- **C3458** [Attack execution] Buy a Ghost and use Blast Pack or Updraft to take C long, using the movement to help clear the corners and join teammates in site
+  - When: First pistol round attacking with Raze or Jett on Haven
+  - Why: Coach trusts his aim for one taps and uses the movement ability to get into the site faster
+  - VOD check: Check the buy and whether the player uses the ability to move into the site rather than walking
+  - Exception: Coach says fights like this are about 50/50 so only do it if confident in aim
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=1669s)
+- **C3713** [Attack execution] Have Sage place walls on the roofs at two spots, one from one step up and another from the second stair on the other side, then Jett uses two upward jumps and snipes with the Operator; from there she sees mid and surprises players on A long and window. The wall is invisible from A long.
+  - When: Sage and Jett boost combo on Haven garage
+  - Why: The boost gives an elevated angle enemies do not expect.
+  - VOD check: Check for Sage wall boost setups at garage and Jett positions.
+  - Look for on screen: Look for a Sage wall placed on the garage roof so the Jett can double-jump up, with the Jett holding an Operator angle to mid and A long.
+  - Exception: Patch/meta dependent (closed beta video, Haven layout and abilities changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=601s)
+- **D0183** [Attack execution] Send the entry in off-tempo, before the utility lands, instead of waiting for all smokes and darts to be thrown.
+  - When: An attacking team on Haven hits C site against a defense.
+  - Why: It catches defenders off guard, similar to an off-tempo exec in CS.
+  - VOD check: Check whether the first player moves before the smokes land and whether the defenders are caught.
+  - Look for on screen: Check the entry player's timing: do they move before the smokes and darts finish landing, and are defenders caught by it
+  - Exception: It is risky: a defender close left or close right kills the entry.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=2883s)
+- **D0184** [Attack execution] Run the same one-way smoke again, but put a chamber outlaw or similar punish to kill anyone peeking for info.
+  - When: The attacking team has walked up to C with a one-way smoke and contacted for three rounds in a row.
+  - Why: The defense has to respect the repeated walk-up, so you can punish the peek.
+  - VOD check: Compare round-to-round setups and see whether the team exploits what defenders have learned.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=3142s)
+- **D0201** [Attack execution] Use the anti-flood molly on entries; it deals a lot of damage and can get kills.
+  - When: Attacking a site on Haven as Phoenix.
+  - Why: Phoenix molly used as anti-flood did 227 damage in one round, and other players such as Slada do it every exec.
+  - VOD check: Look at where Phoenix throws his molly during an exec and the damage it does.
+  - Look for on screen: Look at where the molly lands on entries during a Haven site execute and whether it deals damage or forces enemies out of the entry.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ajpBlCMbUSk&t=1971s)
+- **D0248** [Attack execution] Just go B on Haven.
+  - When: The game is going badly and nothing else is working on Haven attack.
+  - Why: It has a decent success rate when nothing else works.
+  - VOD check: Look at which site the team chooses when the attack is struggling.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=691s)
+  - ⚠ Coaches disagree: Haven attack: Dopai says just go B; Charlatan says avoid attacking B.
+- **D0249** [Attack execution] Learn a fixed rush utility sequence: aim the dart at the branch with one bounce and half charge, jump around the corner with the team, start back site and shock the mid site trip, then rush.
+  - When: Initiator rushing C on Haven.
+  - Why: It is super important for initiators to know the rush util so they can execute quickly.
+  - VOD check: Look at the initiator's utility sequence during a rush.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=778s)
+- **D0256** [Attack execution] Use an early drone tag and then dart for the rush, and run the tagged enemy down.
+  - When: Rushing A on Haven as Sova.
+  - Why: An early drone tag is really good for rushes.
+  - VOD check: Look at the early drone and dart before a rush.
+  - Look for on screen: Look for Sova using drone or dart early in the round on Haven A approach and an enemy being tagged on the minimap before the team rushes; check the player runs the tagged enemy down
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1294s)
+- **D0269** [Attack execution] Before landing in your own smoke, look left and right and gather info first, then land inside the smoke so you fight from cover, and time the entry with your teammate coming out of spawn.
+  - When: Entering a Haven site with a Jett who has a smoke, dash and updraft
+  - Why: The smoke gives cover right after the dash, and the info lets the team swing immediately so the fight is hard to lose.
+  - VOD check: Check that the entry player clears angles on the dash and lands in smoke rather than in the open, and that a teammate swings out right after the info.
+  - Look for on screen: Look for the Jett looking left and right while dashing, then landing inside the smoke sphere rather than in the open, with a teammate swinging out right after
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=483s)
+- **D0270** [Attack execution] Consider the tunnel smoke instead of the default garage smoke so the team can take window and fight there.
+  - When: Attacking Haven with a smoke that blocks the garage side and a team afraid of crossing window
+  - Why: Players using the default garage smoke often get scared of crossing into window, while the tunnel smoke makes window takeable. It is an uncommon choice that works.
+  - VOD check: Check which smoke the controller throws and whether the team actually crosses window and wins fights there.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=419s)
+- **D0271** [Attack execution] Take the drop fight when the defenders have no player who can hold top B site, such as Jett, Omen or Chamber.
+  - When: Dropping into Haven B site on attack and deciding whether to take the fight
+  - Why: The drop fight is normally 50/50 or worse because of the top site off angle. With nobody there, you do not need to worry about that angle.
+  - VOD check: Look at the enemy agents and whether anyone can cover top B site before the team drops in.
+  - Look for on screen: At the moment of the drop check the enemy agent portraits in the top bar for Jett, Omen or Chamber before taking the fight.
+  - Exception: Against Jett, Omen or Chamber on defense, the top site angle makes the fight worse than 50/50.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=545s)
+- **D0272** [Attack execution] Use the utility timing to enter the smoke before the enemy has set up inside it, then dash into the info and trade.
+  - When: Entering a smoked angle on Haven when you have seen an enemy molly or utility land
+  - Why: If you saw the enemy molly come from a link, the Phoenix is not in the smoke yet, so you get a free entry.
+  - VOD check: Check whether the entry follows an enemy utility cast that tells you the defender is out of position.
+  - Look for on screen: Look for the player entering the smoke right after an enemy utility lands (molly or similar) and dashing in to trade.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=645s)
+- **D0323** [Attack execution] Flash right when coming out of the long smoke, never left, so the flash catches more of the player coming out default.
+  - When: Executing Haven long with Phoenix coming out of the long smoke
+  - Why: A right flash hits more of the default guy and the midsight smoke is more likely to hit him.
+  - VOD check: Check which side the flash is thrown and whether it hits the default player.
+  - Look for on screen: Check which side of the smoke the Phoenix flash is thrown (right) as he exits the long smoke.
+  - Exception: If a player is in the close right corner, the flash goes above him, so clear that corner first.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=1473s)
+- **D0588** [Attack execution] Tell the team to go mid while you hold A with the OP and look for a kill; use your teleport to fall back safely.
+  - When: Attacking Haven with a Chamber and OP
+  - Why: You get kills or at least hold space, and your teammates can fall back to you if mid does not work.
+  - VOD check: Check whether the player holds A and the teammates go mid.
+  - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=473s)
+- **D1487** [Attack execution] Use the double Satchel to short control because it is quick; if you miss, do it off a barrier. Do not Satchel into A site for an execute, it feels bad and does not work; use Satchel to take A short control quicker instead.
+  - When: Attacking A with Raze on Haven
+  - Why: The short Satchel is the faster way to take space; Satchel into the site is not good.
+  - VOD check: Check whether Raze tries to Satchel into the site.
+  - Exception: The slower option is to throw boombot and clear the side it bounces to.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=357s)
+- **D2027** [Attack execution] Wait for your teammates to be at default before scaling up, and clear the close corners while you wait (jiggle the right side then re-tuck) until teammates come up and clear the close right.
+  - When: Jett scaling up C Long while teammates are about to enter
+  - Why: You only need them to clear the right side corner of short, and going too early leaves you alone.
+  - VOD check: Look for Jett scaling before teammates are in position.
+  - Exception: It is fine to speed up when you kill Chamber early and the enemy is unlikely to have a setup.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=83s)
+- **D2028** [Attack execution] Either hold the angle the whole time, zigzag your way up so you are ready if he peeks, or use a second smoke to smoke off something so you see the feet if he swings; do this almost every fast C.
+  - When: Jett scaling up C Long while no teammate is holding the line
+  - Why: A smoke cuts the angle and lets you see his feet when he swings out.
+  - VOD check: Look for Jett scaling with no smoke or zigzag.
+  - Look for on screen: Look for the Jett zigzagging or holding the angle while scaling, with a second smoke thrown to cover the area marked by the red annotation.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=163s)
+- **D2029** [Attack execution] Smoke deeper (by the box or on it) instead of too close, and updraft dash if you have flashes; closer dash is OK.
+  - When: Jett smoke and dash into C site
+  - Why: A smoke too close does not cut off the angles.
+  - VOD check: Look at where the smoke lands relative to the box.
+  - Look for on screen: Check where the smoke is thrown relative to the box in the lane: on top of or deep beside it, with an updraft dash used with flashes.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=206s)
+- **D2031** [Attack execution] Insta swing garage and take the wide angle, skipping the window angle; the Sky preaim needs a hard flick to you while you are wide.
+  - When: Jett wants to fight garage when a teammate swings window
+  - Why: A wide angle is very easy while the enemy has to hit a hard flick from the preaim.
+  - VOD check: Look at how wide the Jett goes.
+  - Look for on screen: Check that the Jett swings from the marked doorway directly instead of spending time on the window angle, wide left.
+  - Exception: The other option is a one-way smoke start and getting close with a Breach flash after the smoke fades.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=321s)
+- **D2032** [Attack execution] Play close to dodge flashes and Omen blind, instead of defaulting to graffiti or logs, which are commonly hit by Breach flash, Breach stun and Omen blind.
+  - When: Jett with a smoke up on Haven with Sky flash and Omen blind possible
+  - Why: The default spots are the ones that get utility.
+  - VOD check: Look for the player getting hit by two flashes in the default spot.
+  - Look for on screen: Check whether the player stands at the marked default spot (graffiti or logs) and is hit by two flashes, or plays close.
+  - Exception: If the smoke is not up and they do not have Omen, it is OK to play there.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=361s)
+- **D2033** [Attack execution] Always smoke C Long, and ask for the Breach stun or flash for the angle on bricks or something to get the Operator off the angle.
+  - When: Entering C Long on Haven
+  - Why: In a higher elo lobby you get punished for free by the Operator if you do not.
+  - VOD check: Check smoke and Operator on C Long.
+  - Look for on screen: Look for the smoke on the red-circled corner and the angle on the bricks that the Operator is held from, plus a Breach stun or flash for that spot.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=449s)
+- **D2039** [Attack execution] Show pressure on two sites and lurk with it if you are using a smoke; for example smoke A Long cross every time, and after showing presence everywhere, lurk with the smoke so they do not expect it; use conditioning: train them to your habits and then exploit it.
+  - When: Attacking Haven with three sites
+  - Why: If no one shows pressure at C or A, everyone rotates mid, and Jett who never leaves is easy to predict.
+  - VOD check: Check whether the team shows presence on multiple sites.
+  - Look for on screen: On footage look for the Jett or Controller smoke at A long cross each round plus a later lurk with the smoke after showing presence on two sites.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=zghHCCjPqsE&t=942s)
+
+## Calling
+
+- **W219** [Calling] Consider whether they have a partner and whether C is now the thinner site.
+  - When: Choosing a site after seeing a support initiator use utility from A Short
+  - Why: Five defenders cannot cover three sites equally, and a drone user often has protection.
+  - VOD check: Mark known positions, likely partners and rotation time before committing.
+  - Exception: An isolated initiator is possible. This is a probability estimate.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DiE5O4gwBIU)
+
+## Defense
+
+- **W1497** [Defense] Rotate to contest space aggressively and see whether they contest it back; do not play passively
+  - When: On Haven defense when your team plays a site and nobody pushes you
+  - Why: There are three bomb sites, so many teams do not push you; if you gain space you can have three on A and know that they lose the mini game if they hit or rotate, and see whether they are five stacking
+  - VOD check: Check whether defenders only hold in one place or contest map space and what they find
+  - Exception: He says in lower ranks the enemy often does not contest space back.
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=1009s)
+- **W3083** [Defense] Play Jett angles that fit her, for example top side B, grasswalk or A, and avoid garage.
+  - When: You are playing Jett on defense on Haven
+  - Why: Garage favors flashing agents with utility; it is not a good Jett angle, so the least popular Jett angle is a poor choice.
+  - VOD check: Jett holding garage without utility instead of a usual Jett spot.
+  - Exception: She can also play C.
+  - said by dopai, woohoojin (agreement 2); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=XU2wm5z4WeQ&t=641s)
+- **B0218** [Defense] Use the smoke the coach calls the try smoke on A, the consistently best A smoke; it lets a player play front side or inside the smoke and is awkward for the enemy; it also smokes short for teammates flooding in and lets teammates coming from Heaven look long; do not smoke long.
+  - When: Defending Haven A site with a Controller and the enemy floods in
+  - Why: Long smoke lets the enemy flood in easily; the try smoke makes the enemy push through it.
+  - VOD check: Look at which A smoke the Controller uses and whether the defender positions use it.
+  - Look for on screen: Look for the Controller smoke landing at that upper-left A site edge on the minimap (not long), then check that front-side defenders play next to or inside it and the teammates coming from Heaven have a clear look long.
+  - Exception: There are different scenarios.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=481s)
+- **C0835** [Defense] Choose either Classic plus Shorty plus light shield, or Ghost or Sheriff plus smoke; hold a common angle, take a one-tap, try a kill through the wall, dash and take one more enemy, and then play with teammates; abuse common off angles to take body shots and deal damage before a retake
+  - When: First round defense on Haven as Jett
+  - Why: These setups take safe fights and deal as much damage as possible before the retake
+  - VOD check: Check the first round buy and whether Jett takes damage fights or sits passively
+  - Look for on screen: Look for the defender holding a common angle in the circled middle area and taking a one-tap or damage fight.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=uKVmaIN_Bes&t=354s)
+- **C0872** [Defense] Do not take the initial angle at round start unless it is a double tower setup with a teammate; use it as a secondary spot: first spot take one or two shots, reload Outlaw, then peek again, reload again, Teleport up as a third position to surprise enemies, then play default
+  - When: Chamber on Haven defense picking a first position with the Teleport
+  - Why: Using several positions surprises the enemy and each spot is only used briefly
+  - VOD check: Check how many different positions the Chamber uses and when
+  - Exception: Double tower setup with a teammate is the exception.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=0s)
+- **C0878** [Defense] Buy either Classic, light shield, one Shrouded Step, one smoke and Shorty, or no shield and just utility such as two smokes, Paranoia and one Step; if the enemy pushes C early, use the smoke for allies in the choke point and, if you have one smoke, use it for the point where teammates are stuck
+  - When: Round one Haven defense as Omen below Immortal
+  - Why: Using the smoke on the right target supports teammates; one smoke should help where allies are in trouble
+  - VOD check: Check smoke use in round one
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=461s)
+- **C0881** [Defense] Play garage in the second round and buy a Judge with heavy shield, or Outlaw with light shield, or Stinger with heavy shield and Shorty; do not play A site
+  - When: Second round defense on Haven
+  - Why: About 80 percent of the time the first contact in round two happens in mid and garage, so you should not leave teammates to defend it alone
+  - VOD check: Check where the player stands in round two
+  - Look for on screen: In round one check whether the player pressures forward (PRES), and in round two whether he is spread out to a different spot than round one.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=704s)
+- **C0885** [Defense] Use it in some eco or half-buy rounds as a situational play when enemies push garage and you can get above them with a Paranoia and a Teleport; need a lineup
+  - When: Using the Omen Teleport on top of the Haven garage door
+  - Why: The Teleport is loud and enemies will hear it; the play is better in low elo (Iron 1 to Diamond 3) and rarely works at Ascendant and above
+  - VOD check: Check how often the Teleport is used and whether enemies react
+  - Exception: Does not work well in higher elo.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=975s)
+- **C1100** [Defense] Defend A site in the first round. Use the classic pistol with a shorty, ask Omen for a fast smoke, and play the angle around the smoke. Tell your teammates your plan at the start.
+  - When: First round on defense on Haven.
+  - Why: Per rank data, about 60 percent of attackers push A in the first round.
+  - VOD check: Check where the player defends in the first round and whether pistol round setups are used.
+  - Exception: Shorty works when the smoke arrives in time; the coach notes it was too slow but shorty is still strong.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=995s)
+- **C1136** [Defense] Do not anchor C every round on autopilot because VCT Omens do it. Adapt to teammates and what enemies do.
+  - When: Playing Omen on Haven defense, adapting to enemies.
+  - Why: Anchoring C for 12 rounds in numbers-disadvantage retakes lost the half 2 to 10.
+  - VOD check: Check whether the player repeats the same position after it keeps failing.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CwiZZRZ3CNc&t=1844s)
+- **C1241** [Defense] Do not start on tower at the back; always start at the right spot, jiggle peek, love tap, spam through smoke, destroy enemy recon, and bait utility, instead of playing passive.
+  - When: Playing A site alone on Haven defense.
+  - Why: Enemies walk up when you are passive, execute on you, and give A for free.
+  - VOD check: Check starting position.
+  - Look for on screen: In the first seconds of the round, check the minimap dot sits at the right-side A spot (not the tower at the back) and that the player jiggles and spams utility through smoke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=835s)
+- **C1975** [Defense] Immediately drop a smoke in the middle of the choke point, step back into it to dodge the recon, then close the gap with the shorty for the kill
+  - When: First-round defense on Haven using the close-quarters shorty ambush, and the enemy uses recon utility (for example a Sova drone) to reveal that spot
+  - Why: The smoke lets you dodge the recon reveal and still get close range for an easy shotgun kill
+  - VOD check: Enemy recon dart or drone reveals a defender holding a close-quarters spot, and the defender stands still instead of smoking and repositioning
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=25s)
+- **C2065** [Defense] Use the one-way smoke on C long to stop enemy pushes, and also hide inside it to pick enemies on the right side when they execute the site, then teleport behind them after a kill, wait for the push, or peek from this spot once the smoke disappears. Enemies think it is a regular one-way smoke and will not expect you
+  - When: You play Omen on Haven defense on C long
+  - Why: Enemies do not expect you to play inside their smoke
+  - VOD check: Omen smoke at C long is thrown only for stalling, never used for outplays
+  - Look for on screen: Look for a purple smoke ball placed at the C long lane with the player standing next to or inside it; check whether the player later peeks or teleports out from it after a kill, rather than throwing it only to stall.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=100s)
+- **C2066** [Defense] Throw one smoke and also stand on one more smoke between the platform and default, to stop or delay the execute. It supports teammates at the back of the site, dodges utility such as Jett ultimate and lets them stay alive longer while you rotate. At the start of the round use a smoke on top of A main choke to support teammates who are being aggressive and want to take aim control
+  - When: You are Omen on Haven C site and enemies push your teammates
+  - Why: The platform-to-default smoke lets teammates outmaneuver enemies
+  - VOD check: Omen throws smoke only at the front of C site
+  - Look for on screen: Look for Omen on C site throwing one smoke at the front and standing on a second smoke between platform and default, plus an early smoke over A main choke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=161s)
+- **C2123** [Defense] Use the amazing but rarely used off angle in the city of Heaven to outplay enemies
+  - When: You defend A site of Haven in city of Heaven
+  - Why: Enemies do not expect it
+  - VOD check: None noted.
+  - Exception: Coach admits he could have avoided the fight and played with teammates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=700s)
+- **C2172** [Defense] Jumping on top of the double box is a good angle since it is rarely used and surprises enemies peeking from the window
+  - When: You defend on Haven C site and want to surprise enemies who peek the window
+  - Why: Unexpected angle
+  - VOD check: Defender on Haven C uses obvious angles
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yfq58dRyET4&t=120s)
+- **C2430** [Defense] Put two players on A site and be one of them; Omen buys classic, light shield, shorty and two smokes, keeps classic in hand while holding and fights from the short area with shorty without peeking the contested angle
+  - When: First round on Haven defense, since attackers send most rounds to A site (coach's data says over 60 percent)
+  - Why: Taking control of the round in your hands and abusing the common A push gives an easy early numbers advantage
+  - VOD check: Check that the defender holds A in round 1 with a pistol and shotgun setup and does not wide peek the enemy entry
+  - Exception: If the enemy has a Sova or Skye type information tool, have a teammate bait for you first; if enemies do not come through short, go through long and wait for teammates then backstab from short or rotate to B/C if enemies go there
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=37s)
+- **C2436** [Defense] Smoke the B entrance and stand in the middle of your own smoke, tap enemies who come into it, then reposition and kill them
+  - When: Holding B site on Haven as Omen with a Judge or close range weapon when enemies start pushing
+  - Why: People never spray through the middle of a smoke because they focus on the edges, so you are rarely hit there
+  - VOD check: Look for the Omen standing inside the smoke with a shotgun or Specter
+  - Look for on screen: Check Omen buying a Judge or Spectre and then standing inside his own smoke on B to tap enemies.
+  - Exception: If enemies push into the smoke you can tap them and move; no rotation is needed yet if everyone is safe
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=470s)
+- **C2438** [Defense] Play A site on top of the tower area and counter his teleport, since in low ranks players use Omen ultimate on top of or under the tower on A; or hold back in a spot, smoke twice, and wait for the enemy Omen to appear after he activates the ultimate then kill him; if he is not using ultimate, flash and engage together with teammates
+  - When: Enemy Omen has his ultimate available on Haven
+  - Why: Low elo enemy Omens use ultimate in predictable spots on A site
+  - VOD check: Check whether the defender uses the enemy Omen ultimate status to choose position
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=565s)
+- **C2442** [Defense] Choose between a regular smoke, a one-way smoke up high, or an elevated position with a one-way smoke; combine an elevated spot with a one-way smoke to surprise enemies and demolish their push
+  - When: Defending C site on Haven as Omen
+  - Why: Elevation plus a one-way smoke is very powerful and enemies cannot see you
+  - VOD check: Check for depth and use of elevated spots on defense
+  - Look for on screen: Look for Omen aiming a smoke at C site early and whether it is a one-way smoke from an elevated spot.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=855s)
+- **C2462** [Defense] Default to A site because it is the hardest site to retake, with C about 50/50 and B easier; but never keep a fixed default site in solo queue, always position based on what enemies are doing
+  - When: Choosing a site to play on Haven defense when you do not know what the enemy is doing
+  - Why: A site retake is a living hell for the defense
+  - VOD check: Check the defender has not locked onto one site all match
+  - Exception: Do not stay on a site the enemies abuse constantly.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=160s)
+- **C2803** [Defense] Stay stationary in your corner and let the enemies come; never peek the long corridor; crouch to narrow spread before the first shot, then switch to the Classic or smoke and escape toward allies.
+  - When: Player with the Shorty holding A site in the first round on Haven
+  - Why: Peeking risks not killing the enemy; a stationary hold is sneaky and a recon bot or drone is why you need the ally watching short.
+  - VOD check: Check whether the Shorty holder peeks instead of waiting.
+  - Look for on screen: Check the Shorty holder staying still in a corner at A Sewer at round start and not peeking the long corridor.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tWxLQ_oTSjs&t=439s)
+- **C2882** [Defense] Put two allies on A site, send one ally to A long to get intel and then return to short to bait. Buy a Classic, shorty, light shield and two smokes. Drop the weapons so the shorty is in hand and the Classic is on the floor. If enemies come through short, drop the shorty, pick up the Classic and fight or smoke away.
+  - When: First round defending Haven as Jett
+  - Why: The ally baits and destroys scout utility, and enemies entering short die. If they take B or C, the Classic and two smokes support a retake.
+  - VOD check: Check the weapon-drop trick in round one and the ally positions.
+  - Look for on screen: On first round defense, check what Jett holds when contact comes: the pistol out, shorty dropped on the floor (or held), and smoke thrown at the doorway into A short; frame shows the smoke but not the weapon drop
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=1674s)
+- **C2885** [Defense] Do not peek A short aggressively.
+  - When: Defending Haven as Jett
+  - Why: It never goes in your favour.
+  - VOD check: Check for aggressive short peeks.
+  - Look for on screen: On defense as Jett, check that she is not the first one stepping into the A Sewer/short doorway; look for her holding back from the wooden double door instead of wide-peeking it
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=1909s)
+- **C2887** [Defense] Use a double tower: you and your ally stand on the same horizontal line but at different heights.
+  - When: Defending Haven with an ally nearby
+  - Why: It gives two angles on the same enemy for a kill.
+  - VOD check: Check whether two defenders overlap angles.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=2029s)
+- **C2891** [Defense] Have an ally on A main and play a fast rotation between A, B and C. Be ready for the Omen teleport on tower or under tower, or in city, and clear those angles to surprise him. Rails let you go up for off-angles.
+  - When: Enemy Omen has his ultimate on Haven attack
+  - Why: Omen players usually teleport to tower, under tower or in city, so you can counter them.
+  - VOD check: Check whether the defense expects the Omen teleport.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=2226s)
+- **C3000** [Defense] Always play A site with at least two players
+  - When: First round on defense on Haven
+  - Why: Coach says having fewer than two on A site is the number one mistake he sees
+  - VOD check: Check that at least two defenders hold A site in the first round
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Sc87x_OeTMs&t=260s)
+- **C3122** [Defense] Ping the area, such as the garage door or the right side of the wall, and spray to delay or kill the push
+  - When: Enemy pushing Haven garage
+  - Why: Players often hug the wall or push in a predictable way so wall shots can get kills or slow them
+  - VOD check: Check how defenders respond to a garage push
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-UWHi--JfzQ&t=1109s)
+- **D0177** [Defense] Fake a C fight with a dart and a one way smoke, then triple push A.
+  - When: A defense has been showing C contact and wants an unexpected round.
+  - Why: The attack does not expect all defenders to move toward A.
+  - VOD check: Look for a defense that fakes one site utility pattern and then commits players to the other site.
+  - Look for on screen: Look for a defense that throws utility in one site then gets several players on A (three clustered on the minimap) while the dart and smoke stay on C
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=2405s)
+- **D0178** [Defense] Place the poison orb on C long rather than mid site.
+  - When: Viper holds C on defense on Haven.
+  - Why: With the orb on C long you can decay enemies as they come out, so everyone arrives weakened.
+  - VOD check: Check where the viper orb lands on C site and what enemies are hit by it.
+  - Look for on screen: Look for where the green orb lands on C and whether enemies standing in it are hit while the purple smoke blocks the attacker lane.
+  - Exception: Mid site placement can be refreshed more easily, which is why many players use it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=2512s)
+- **D0245** [Defense] Consider holding from heaven and dropping to fight forward instead of standing on site; do it only when you know the enemy is rushing.
+  - When: Defending as Sova on Haven and wanting to counter the flood from heaven.
+  - Why: You do not get the early A info or the early shock from heaven, so it only works if you know they are rushing.
+  - VOD check: Look at where the Sova starts and whether the enemy was rushing.
+  - Exception: Not when you need early info on A.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=458s)
+- **D0246** [Defense] Call a long smoke, dart, and sit in the smoke to get a free kill, or take the first kill before they get into the smoke.
+  - When: Defending A long on Haven against double dive duelists.
+  - Why: Against a double dive duelist you will get run down on site anyway, so try to get a kill before they get in; after the first kill the hit was dead.
+  - VOD check: Look for the defender sitting in the smoke and taking the first shot.
+  - Look for on screen: Check the long smoke is placed, the dart is destroyed or used, and the defender sits in the smoke taking the first shot.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=533s)
+- **D0528** [Defense] Reposition to the other side of the site (for example toward the plat side instead of staying upside toward garage), pop the cage and fight from the other angle.
+  - When: Anchoring a site on Haven with Cypher and you get spotted by the entry player early
+  - Why: The entry player now knows where the anchor is and can take the other side freely, so moving to the opposite side breaks that read and lets you take fights or punish.
+  - VOD check: Check whether the anchor stays in a spotted spot or repositions to the other side after being seen.
+  - Look for on screen: Check the minimap callout of the Cypher after the early spot: if the entry player has spotted him, the cue is a move to the opposite side of the site (plat side) with the cage popped, rather than staying in the same spot.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=75s)
+- **D0530** [Defense] Skip the camera for B info and put it on C for info instead: put your garage trip, run into window and B, and get B info by fighting. If you see nothing at window, walk down grass to get info rather than using the cam.
+  - When: Cypher playing B on Haven
+  - Why: Cam on C gives you info on the lane you do not hold; B can be scouted by playing it.
+  - VOD check: Check the cam and trip placement against the site the Cypher is holding.
+  - Exception: The caption is unclear on exact lane callouts; verify on footage.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=225s)
+- **D0532** [Defense] Dodge the util: go into the garage smoke, come back, dodge the dart, then pop the cage and go through after to get a kill; you do not always have to be on site. With two cages, cage the choke and run back and cage midsite.
+  - When: Cypher doing an early aggressive cam on C and enemy darts are coming in
+  - Why: You avoid enemy utility and still get impact.
+  - VOD check: Check if the Cypher uses the aggro cam then dodges the dart.
+  - Look for on screen: Look for the Cypher dodging early utility by stepping behind teal or smoke cover near the garage side, then coming back and popping the cage; check the minimap label changes between C Site and garage.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=332s)
+- **D0533** [Defense] Play in a position that your teammates will not rotate into, such as plat. This way you can ping pong with them and your teammates have info to fight off.
+  - When: Cypher anchoring a site and your teammates rotate into the same back box area
+  - Why: If everyone is in the same spot there is no info and no ping pong; separate angles let you juggle attention.
+  - VOD check: Check whether the anchor stands where teammates will rotate in.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=485s)
+- **D0534** [Defense] Play for retake and fast flanks, such as walking down C, instead of playing on site.
+  - When: Your site holds are not working against a double duelist or heavy utility
+  - Why: A fast flank is unexpected and sometimes the enemy has too much utility for a site hold.
+  - VOD check: Check whether retake and flanks outperform site holds in the game.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=547s)
+- **D1004** [Defense] Spot C long by jump peeking or holding a pixel angle, smoke C long, flash when they come out and take the duel, then smoke mid site and stay alive back plat
+  - When: Holding Haven C site as Omen
+  - Why: If you stall long enough your B rotators come in and you can hold the site
+  - VOD check: Check smoke and flash usage and survival
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=90s)
+- **D1008** [Defense] Smoke front short so it blooms towards default and people can sit in it or behind graffiti
+  - When: Defending Haven A as a controller
+  - Why: Mid site smokes are popular in VCT
+  - VOD check: Check smoke placement in Haven A
+  - Look for on screen: Look for a dark purple smoke that blooms from the front-short side toward the crate and default area; check teammates standing inside or behind the smoke and the wall art at the left of the crate
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=190s)
+- **D1042** [Defense] Change lane assignments, such as when the Sentinel or smoke player usually plays C on Haven, switch your Killjoy to play A, or swap who plays retake, move the Operator, and shift which side is strong
+  - When: On defense wanting to be unpredictable
+  - Why: It keeps the opposing team from reading you
+  - VOD check: Check whether positions are always the same in every round
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=240s)
+- **D1278** [Defense] Do not post long against a Cipher because of the cage; take the short peek instead.
+  - When: Defender holds A long against a Cipher.
+  - Why: Cipher cages let the enemy nullify the long angle.
+  - VOD check: Check whether the defender holds the angle that the cage can block.
+  - Look for on screen: Look for a purple cage ring on A long and whether the defender holding long gets blocked by it; they should take the short peek instead
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-nQctwasgrk&t=253s)
+- **D1599** [Defense] Play close on the left side, use the ad spam and wait for a kill then jump back with molly, or when the barrier comes walk up, flash and swing, kill and fall back; you want to play close and kill enemies since you have flashes
+  - When: Phoenix playing garage on Haven
+  - Why: Walls and doors cannot be broken quickly so close play is safe and the flashes give the first kill
+  - VOD check: Check where Phoenix stands at garage and whether they flash and peek
+  - Look for on screen: Check that the Phoenix stands on the left side close to the double doorway at garage and uses flash and swing, falling back after a kill with the barrier or molly.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ytEh5thK5Uw&t=493s)
+- **D1656** [Defense] Knife out and sprint to rotate fast so you are on short when they come, and fight short together with the Brimstone; play with your teammate and push the Brimstone smoke instead of watching it
+  - When: B player on Haven defense (the fast rotator) after flashing early and seeing nothing in mid
+  - Why: The B player is the fast rotator; letting a teammate die alone to a smoke push is wasted
+  - VOD check: Check how fast the B player rotates and whether they play with the nearest teammate
+  - Exception: You can flank mid instead if you want.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EOb8U5UykqM&t=29s)
+- **D1903** [Defense] Choose a mid walk-down while a teammate holds the window instead of the garage peek when survival chances are higher; the enemy's attention is on the window.
+  - When: Defender on Haven with the enemy hitting and a chance to peek garage versus walking mid down
+  - Why: The chance of surviving is higher than with the garage peek.
+  - VOD check: Look for a garage peek where the player dies without making use of teammates.
+  - Exception: Depends on the round and teammate positioning.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=N6jw-JWhFCM&t=0s)
+- **D1909** [Defense] Do it from the default box instead of the other box, because from there you can play a safe off angle and still fall back to the site and scoot over for info later.
+  - When: Defender wants to play a passive AFK style on a box on Haven
+  - Why: The default box lets you play off angle and also peek for info, while the other box needs a very hard read.
+  - VOD check: Look for the player's box position.
+  - Look for on screen: Check the minimap and callout C Site: the player is on the default box playing a safe off angle, can fall back to the site; flag a position on the other box.
+  - Exception: Only use the other box with a hard read and teammates who can hold the other side.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=N6jw-JWhFCM&t=435s)
+- **D1910** [Defense] Avoid the Seaside gamble and take repeated fights in mid garage and A Long and A Short lanes, switching between them; you gain value even if they do not come, and push C Long all the way when the round fits.
+  - When: Player wants to carry the game on defense
+  - Why: Ranked teammates will not reliably stop the other side's rush, so the Seaside play is too much of a gamble.
+  - VOD check: Look for solo gambles that depend on teammates stalling.
+  - Look for on screen: Check the player repeatedly takes fights from the box and lane positions and does not take a lone gamble; check minimap dot movement between mid garage, A Long and A Short lanes.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=N6jw-JWhFCM&t=476s)
+- **D1911** [Defense] Walk down mid and take the peek even without a teammate, and condition the enemy by playing top B so they do not instantly swing, then go for the mid walk down later.
+  - When: Taking the mid walk-down peek on Haven against a window swing
+  - Why: The enemy swings window for where your teammate is, not for the mid walk-down, so both flicks are hard and it is about 50-50 if you think about it consciously.
+  - VOD check: Check whether the player ever takes the mid walk down peek.
+  - Exception: Risky; depends on the read.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=N6jw-JWhFCM&t=555s)
+- **W1236** [Defense] Molly an area, ask your smoker to smoke it, and pop the molly as the attackers hit the smoke; walk through the molly (taking almost no damage) and come out of the smoke from an unexpected side
+  - When: You play Killjoy with a smoker teammate defending A
+  - Why: Defenders coming out of the main are never looking that way, and the molly and smoke stop the shortcuts from doing anything
+  - VOD check: Killjoy mollies and smoke are thrown together on a hit rather than used independently, and the killjoy takes the kill from the side
+  - Exception: The exact molly spot is not clearly stated, so use the setup used in the FNS reference VOD.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=1378s)
+- **W1334** [Defense] Favor Heaven as an angle for the retake, because normally a retake through Heaven gets smoked off, but without smokes it is a great angle
+  - When: You retake A on Haven and the attackers have no smokes
+  - Why: They cannot smoke it, so Heaven is a free strong angle
+  - VOD check: Defender retakes without using Heaven although the enemy lacks smokes
+  - Exception: If they have smokes, Heaven gets smoked off.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=8109s)
+- **W1335** [Defense] Play mid and hold window so you can rotate quickly off noise, because retake against an Operator is annoying; play the right side and do not hold window too long
+  - When: The enemy has an Operator on attack
+  - Why: Retaking against an Operator is hard, so be close to the sites to rotate quickly
+  - VOD check: Defender is on a site instead of mid and rotates late against an Operator
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=8183s)
+- **W1337** [Defense] Expect one player at garage, because they are not splitting A and an A rush would have shown by now; keep your crosshair wary of that threat
+  - When: You are on Haven defense and there is nobody at A short or A back and the attackers have not hit A in 16 seconds
+  - Why: If they are not splitting A it is unlikely they hit A as five; it looks like a default with some noise on A
+  - VOD check: Defender is surprised by a garage player after hearing A noise only
+  - Exception: He says this works at low rank too.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=8456s)
+- **W1411** [Defense] Do not fall back or hold passively; take the fight to the Omen together with your teammate, and if the Omen is slow just smoke and fall back
+  - When: On Haven defense when an enemy Omen pushes A main and other enemies push A short at the same time and you are on A site with one teammate
+  - Why: If you stay committed to the main hold you end up in a two versus one against the Omen with his team joining; pushing out at the Omen means the short players cannot join the fight without cancelling their hit
+  - VOD check: Check whether the player is stuck in a passive hold while two groups arrive and ends in a two versus one
+  - Exception: If they do push through the site with the short players, the teammates are coming; if the Omen plays slowly smoke and fall back.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8fjNs0E2rmM&t=79s)
+- **W1420** [Defense] Hold your site with the Operator and do not rotate off it until the enemy is fully committed to the hit on the other site, and trust your teammates
+  - When: On defense when you have an Operator and your teammates hold the other site with numbers on the mini-map
+  - Why: One lost hold does not mean you should never trust them; statistically they will hold more often than not, and a Jett with an Operator who is too light on her feet loses her own site
+  - VOD check: Check whether the OP player leaves her site early when three teammates are on the other site
+  - Exception: If you are on a rifle then rotating for a retake makes more sense. He says this advice is for a player near Radiant.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8fjNs0E2rmM&t=1783s)
+- **W1422** [Defense] Send the Skye dog to look instead of a flash, since the dog can tell apart the three options; and expect B rushes on enemy eco rounds
+  - When: On Haven defense when the enemy buys weaker or you must tell a B rush from a C split or slow default
+  - Why: If the dog sees nothing it is a C rush; if one player is back it is a slow default; if two are on grass it is a C split, while a flash only tells you who is blinded
+  - VOD check: Check what info utility is used on Haven defense and whether the player draws the right conclusion
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RAG9Ne3obrI&t=367s)
+- **W1423** [Defense] Expect the attackers to hit B and use the dog to see what they do instead of flashing for info
+  - When: On Haven defense when the enemy has a weak buy and your team has a strong buy
+  - Why: When the odds favor the defending team, attackers usually go for a common hit like B, so info can be taken in a safe way
+  - VOD check: Check whether the defense reads the buy of the enemy and positions for the likely site
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RAG9Ne3obrI&t=454s)
+- **W1428** [Defense] Place the turret a bit wider so the attackers have to clear a corner and waste time, and pair it with a smoke thrown slightly bulbous to tuck safely
+  - When: When defending C site as Killjoy on Haven
+  - Why: Wide turret placement forces the enemy to spend time and utility on clearing, and the defender tucked in the corner dodges a default Recon dart
+  - VOD check: Check whether the Killjoy turret is placed to make the attackers clear extra angles
+  - Exception: The smoke trick works when the enemy has no Recon dart that scans the tuck spot.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RAG9Ne3obrI&t=1233s)
+- **W1489** [Defense] Hold on the middle ledge, anywhere on it
+  - When: On Haven defense when you want to hold against lurkers on A while your team is on B or C
+  - Why: The lurkers look either at the ground or up at the double ledge, and nobody aims for the middle ledge
+  - VOD check: Check whether the defender holds a spot that the enemy lurker does not expect
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=695s)
+- **W1490** [Defense] Anchor C and use the slow flash down the long corridor when the enemy prepares to come out
+  - When: On Haven defense as Omen, where the best position is C
+  - Why: The long corridor is a good flash lane, and the slow flash gives more effective crowd control on them
+  - VOD check: Check where the Omen plays on defense and how the flash is thrown
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=735s)
+- **W1491** [Defense] Smoke the passive position and control backside, so your teammates can rotate out and fight, as you control all of C
+  - When: On Haven C defense against a team with no Recon or that does not Recon backside
+  - Why: The enemy cannot plant when your teammates can flood out and you hold backside; you do not need front site control to win the round with backside control
+  - VOD check: Check whether the Omen controls backside with a passive smoke when the enemy does not scan
+  - Exception: If the enemy has Sova dart or Fade eye, you must be ready to break it before it scans you.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=764s)
+- **W1492** [Defense] Smoke two long deeper, flash when they flash or dash out or show any sign of hitting, and then peek, usually around the right side angle
+  - When: On Haven C defense against a team that uses Recon well
+  - Why: A deeper smoke handles the recon pressure and the flash gives you the fight when they hit
+  - VOD check: Check whether the smoke is thrown deeper against a team with strong Recon
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=801s)
+- **W1493** [Defense] Throw the smoke and hold the angle so that when they flash you can peek, and clear their angles in order as they come out: start at the near angle, then look further, then swing
+  - When: On Haven C defense against strong pop flashers like Skye or Phoenix
+  - Why: From their view they flash and come out with a set pattern, so you swing when they are looking at the wrong angle
+  - VOD check: Check whether the defender swings in time after the flash with a clear order of angles
+  - Exception: This presumes their Recon is not that strong.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=823s)
+- **W1494** [Defense] Start on top of the middle box and hold the window; the alternative is up on the other box which is safer against grass but gives no info on grass
+  - When: On Haven B defense at the start of the round
+  - Why: From the box you can drop down before the grass player kills you; the other spot gives safety but less info
+  - VOD check: Check where the B defender starts the round
+  - Exception: The second position is a double edged sword because you do not get info on grass.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=885s)
+- **W1496** [Defense] Three stack A, then smoke yourself off as if it was a supporting smoke for B or C, and after they come out jump across and kill them
+  - When: On Haven defense on eco rounds or when the enemy rushes A a lot
+  - Why: People expect that smoke to be a hold smoke and they never shoot into a smoke; the trick is tricky and rarely expected
+  - VOD check: Check whether the defenders use the A short smoke as a bait when the enemy rushes A
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=934s)
+- **W1498** [Defense] Throw the retake flash slowly and not too early, and wait until your teammates are coming out; going Heaven requires courage, and hitting the jump spot makes the Hell guy unable to see you
+  - When: On Haven retakes as Omen
+  - Why: If the flash is thrown too early the team is not ready and nothing happens; a slow flash blinds longer
+  - VOD check: Check whether the retake flash is timed with teammates and not thrown early
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=1073s)
+- **W155** [Defense] Use a supported advanced C Long information position to detect approaching rotations early.
+  - When: The defense needs to cover C with a single player while supporting other sites
+  - Why: Earlier sound or vision buys time to bring back a second defender.
+  - VOD check: Check how much warning the position gave and whether someone covered the advance.
+  - Exception: Do not assume a close player can monitor Garage too.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YsE3IAJFxRU)
+- **W1596** [Defense] Throw the nade slightly in front of the entrance (close left or close right of it) as the enemy enters, not directly into the main, and favor the fights where the Jet dashes into your side.
+  - When: Raze defending Haven against an entrance where the Jet usually dashes default
+  - Why: Nades into the main just make enemies disperse and flood the site anyway.
+  - VOD check: Raze nade lands on the main where enemies spread instead of in front of the entrance on the dash side.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=YVVpR7kwwuU&t=1407s)
+- **W1724** [Defense] Prefer darts that land high on walls where players in main cannot shoot them, such as a retake dart from heaven slammed up high
+  - When: Playing Sova on Haven defense and throwing recon darts for retakes or rushes
+  - Why: Darts that cannot be shot from the attackers' position keep revealing them and cannot be broken without exposing themselves
+  - VOD check: Sova dart lands high out of reach for the main attackers and reveals them for a long time
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bU9E6O4nRrw&t=121s)
+- **W2009** [Defense] Let the Operator hold the angle and let a teammate (such as a Phoenix) peek grass or walk wide for you while you hold his window; do not take grass control alone.
+  - When: On defense you want to take grass control or hold a space with the Operator
+  - Why: Taking grass alone cannot work on Haven; with a teammate peeking and the Operator holding the angle behind them the control is safe, and C long, A lobby and window offer similar setups.
+  - VOD check: Look for an Operator player walking out alone into grass or window instead of letting a teammate take that space.
+  - Exception: Operator walking out is rarely acceptable, only if a teammate holds the window for him.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=IcjjW5wOMpI&t=700s)
+- **W2113** [Defense] Use the Molly to split the enemy team and fight only the player who was cut off; do not peek out into the grass where the rest of the group is looking; back up and hold an off angle where they are pushing and kill them one by one
+  - When: Defending Haven with Killjoy when the alarm bot proc and you throw the Molly into a space the enemy is clearing
+  - Why: The teammates of the split player are in no danger and will be looking exactly where you peek from; the Molly bias also pushes them to your side so you kill them from the back
+  - VOD check: Look at fights after an alarm bot proc where the Killjoy swings into the group instead of backing up to an off angle
+  - Exception: Do not expose the Molly or the cut-off group to the full site; this applies the same way on C.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=507s)
+- **W2139** [Defense] Hold B from back and do not peek out; stay close, get info, talk, and use your TP; hold the off angle
+  - When: Defending B site on Haven with an economy where the enemy is on a force or weak round
+  - Why: The players pushing want to see you and use cover; if you do not give them the fight they are exposed to multiple dangers, and you only need safe info and not to die when you are on a buy
+  - VOD check: Look for a defender who peeks out of the back hold toward the enemy to take a fight when there was no reason
+  - Exception: If they flash you, give up the angle.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=1021s)
+- **W220** [Defense] Cover a teammate’s walk into A Main, Grass or C Long from a protected long sightline.
+  - When: Taking advanced information with a scoped weapon available
+  - Why: The second gun can punish a contest while the advancing player earns earlier rotation information.
+  - VOD check: Check that the covering gun could see the actual challenge during the advance.
+  - Exception: Break off when utility removes the covering line.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YsE3IAJFxRU&t=315s)
+- **W229** [Defense] Vary the opening and use a scoped line to escort a teammate into C Cubby or Grass before rotating.
+  - When: The defending Operator is predictable on A
+  - Why: An established close player can retain the information after the sniper leaves.
+  - VOD check: Check which route was safe for the teammate and what the sniper covered next.
+  - Exception: Do not leave a teammate unsupported before the advance is secure.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JxDPg1F5IfU&t=2015s)
+- **W2405** [Defense] Use the off angle lineup (marked by the triangles on the ground): walk straight forward, crouch at the spot and aim at Grass, and hit an enemy who peeks Grass in the side of the head
+  - When: Defending Haven when the enemy contests Grass a lot early in the rounds
+  - Why: When they peek Grass they are not looking at your position, so you get a free shot at the side of their head
+  - VOD check: Check for the player crouching at that spot on defense and where the first shot lands as the enemy peeks Grass
+  - Exception: Use it when you know the enemy team contests Grass often early in the rounds.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=25s)
+- **W2407** [Defense] Take the off angle (for example by teleporting top site), because the enemy without a good pop flash is easy to kill from it
+  - When: You have time and the enemy has no good pop flash and you could take an off angle or teleport to a top site position
+  - Why: Off angles are really good when the enemy has no pop flash and you have time
+  - VOD check: Check the enemy utility seen and whether the defender takes the off angle at the start
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=181s)
+- **W2421** [Defense] Hop up on a ledge and run out, which also works with a gun in hand so you can fight
+  - When: You are in Heaven and need to leave without taking fall damage or making the jump sound
+  - Why: Running out from the ledge avoids fall damage and the jump sound
+  - VOD check: Check how the player drops out of Heaven and whether it makes a sound
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=1730s)
+- **W2680** [Defense] Post on the right side of the long cubby and hold Heaven from there, or smoke Heaven and hold from the boxes so only one angle matters
+  - When: Jett is posting on boxes where an enemy swing from Heaven or close box can punish the 50-50
+  - Why: On the boxes you are very open, and if they swing Heaven or the close box you lose the 50-50
+  - VOD check: Look for holds on the boxes where more than one angle can hit the player
+  - Exception: If Reyna pushes out first, the open boxes are less risky.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=kbdl0zcFl_w&t=1143s)
+- **W2685** [Defense] Lock down the lobby with the Op so the enemy is forced to hit the four stack or run into the Op, and use the Op to take map control
+  - When: Four teammates hold one site and the enemy is likely to hit it, and the player is the Operator
+  - Why: Enemies hitting a site held by four defenders is a favourable situation, and the Op denies the rotation
+  - VOD check: Look for Op positions that do not cut off rotations or use the lobby for map control
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=kbdl0zcFl_w&t=1794s)
+- **W2687** [Defense] Be patient with the Op, even in solo queue; holding a line for a long time can win, and higher-elo teams find where the Op is and force retakes
+  - When: Player has the Operator on defense and wants to be active but must hold a line
+  - Why: Patience with the Op wins, while rotating too early or moving makes you lose the Op minigame and give up free value
+  - VOD check: Look for Op players who leave the line early or play active when a hold was worth more
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=kbdl0zcFl_w&t=2038s)
+- **W2980** [Defense] Do not hold an angle they should not peek into; hold an angle they will give value, such as A main or C long, and ask a teammate to walk grass if you hold window.
+  - When: You hold an angle such as mid window on Haven that the enemy would not choose to peek
+  - Why: The angle is great only if they give it to you, and nobody should peek it.
+  - VOD check: Check whether the player holds an angle that enemies almost never take.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gn9Wr2-o8q8&t=1218s)
+- **W2981** [Defense] Use the Operator to position allies: get a teammate to walk up to an advanced position such as cubby on C, then rotate and control more space from a central position.
+  - When: You hold an Operator on Haven defense
+  - Why: On this map with an Operator you do not want to start on an extremity; a teammate in an advanced position minimizes the enemy gaining site control and reduces retakes.
+  - VOD check: Check if the Operator player uses teammates to take advanced positions and rotates.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gn9Wr2-o8q8&t=1234s)
+- **W3078** [Defense] The player in the more exposed, less surprising location shoots the dart; the player in the more hidden spot should not reveal their position by shooting it.
+  - When: You and a teammate hold C and an enemy Sova dart lands on the back wall
+  - Why: The hidden player's location is the surprise, so revealing it by shooting the dart gives it away; the other player has to take the shot or the hidden player gets tagged.
+  - VOD check: Dart landing on a wall and the designated player not shooting it, with a teammate then revealed or dying.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=XU2wm5z4WeQ&t=175s)
+- **W3188** [Defense] Throw the Kayo knife against the wall at the common default spot; if it sees nothing mid and nothing at grass, the five are almost certainly on A, so rotate.
+  - When: You are on defense on Haven and want to know if the enemy contests mid
+  - Why: If the knife sees nothing in those spots, the enemy is almost always in the other locations, so you gain info for rotations.
+  - VOD check: Kayo knife thrown at default positions with rotation following the info.
+  - Exception: The enemy may have dodged the knife if you threw it before.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=vvtOA8FeAJo&t=528s)
+- **W3189** [Defense] Buy an Operator for that angle, even as Brimstone.
+  - When: You play defense on Haven as Brimstone or another agent for an up angle
+  - Why: That gun is free value for the position.
+  - VOD check: Defender on that angle with no Operator.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=vvtOA8FeAJo&t=579s)
+- **W3190** [Defense] Do not play garage as Brimstone without a pop flash; put the Kayo in that location instead.
+  - When: You are Brimstone and think about playing garage
+  - Why: Brimstone has no good way to contest garage if smoked off, while the Kayo knife works well there.
+  - VOD check: Brimstone holding garage and being smoked off with no flash answer.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=vvtOA8FeAJo&t=628s)
+- **W3247** [Defense] Stand in the middle instead of the corner, because the teleport sound is heard.
+  - When: You stand in the corner of Heaven as Omen
+  - Why: The enemy hears the open TP before it happens and they clear the corner.
+  - VOD check: Omen predictably standing in the Heaven corner.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=362s)
+- **W3250** [Defense] Place it on the ledge so it is awkward for the enemy to jump through, not back where they can jump out onto the close ledge.
+  - When: You throw the window smoke as Omen on Haven
+  - Why: On the ledge it is hard for the other team to jump through; further back they get more space to work with.
+  - VOD check: Window smoke placed deep so that the enemy can jump onto the ledge.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=504s)
+- **W3268** [Defense] Play a Smurf playbook: buy a single Satchel to top metal, take a Ghost, win one fight at front cross or window before dropping off metal, and if nobody peeks fast rotate and flood out with nade and Satchel
+  - When: Raze on B site defense
+  - Why: He plays this on Haven B as his favorite spot and says the plan is to win one fight then rotate fast
+  - VOD check: Check the Raze position on B defense and whether the player takes one fight then drops
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=213s)
+- **W722** [Defense] Double up with a teammate holding short together, ideally agreed before the round, crouched; ideally high low.
+  - When: Being rushed on A site without utility and holding a short angle.
+  - Why: Attackers without utility must dry peek, and two defenders crouched together win that peek.
+  - VOD check: Look for lone holds against rushes instead of two players holding the angle.
+  - Exception: Where possible use a high low rather than a double hold.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=1512s)
+- **W766** [Defense] Shift and jump up out of the ledge, hold forward only (you can even have your gun out), and you will land without a jump noise; in a clutch run out of the smoke and fire bullets on landing.
+  - When: Escaping from Heaven or clutching on Haven A when the site is smoked.
+  - Why: It is silent, so enemies do not hear you.
+  - VOD check: Look at whether the player makes jump noise when leaving heaven.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=990s)
+- **W772** [Defense] Keep your gun out and be wary of the lurker option.
+  - When: Defending on Haven where a mid lurker through garage is common.
+  - Why: It is common on Haven to send a mid lurker through garage.
+  - VOD check: Look at whether the player is caught with a knife out in the garage lane.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1516s)
+- **W777** [Defense] Position in the region that their information tools cannot sniff out, such as backsite, during the smoke window, and accept being on an island.
+  - When: Defending Haven C before the attackers hit and the enemy does not have recon, dart, or Fade eye.
+  - Why: The enemy cannot easily clear you without info, and you are committed to holding the site; the downside is that they can only push you from the front.
+  - VOD check: Look at whether the player positions where the enemy cannot easily scan.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1776s)
+- **W778** [Defense] Take map control on C long and get a teammate at cubby to emphasize the strong side, then play C weak side and stack A, so you can keep your feet planted instead of rotating.
+  - When: Defending on Haven where the enemy attacks the open site and you keep rotating.
+  - Why: Rotate itis happens because the enemy tries to hit the site you are not on; with control of C long you do not need to rotate and avoid being hit in garage or spawn.
+  - VOD check: Look at rotations in which the defender gets caught in the garage or in spawn.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1852s)
+
+## Defense setup
+
+- **D1485** [Defense setup] Most of the time use a fast rotate and flood style: rotate to the attacked site, nade the flood deep or close depending on where they are, and flood in. Make sure you do not have to play a retake.
+  - When: Playing Raze on Haven B defense or in rotates
+  - Why: Retake on Haven feels terrible, so contest early and flood.
+  - VOD check: Check how quickly Raze rotates and whether the nade is used when the enemies come up on site.
+  - Exception: If you are forced to retake, use the C nade to stop the peek and Satchel out.
+  - said by charlatan, dopai, woohoojin (agreement 3); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=188s)
+- **C0053** [Defense setup] Play only the Sheriff and no other abilities and hold the tight pixel angle in the window as an off angle to get a free pick, then reposition down towards the safety; practice this position
+  - When: First round on Haven defense as Hush
+  - Why: Hush's displacement is her main power, so other abilities are not needed in round one
+  - VOD check: Check weapon and position in Haven window
+  - Look for on screen: Look at the Haven round one defense buy: Sheriff bought with no abilities, then the player heads to the window and holds the tight pixel angle for a free pick before dropping back.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YMryVozNwpA&t=175s)
+- **C0097** [Defense setup] Use the off angle without teleport first: drop down, decide to swing or jump up for a second peek, and use a third peek from the same angle, rather than burning the teleport. Three peeks give three kills versus two shots for two kills
+  - When: You can get a kill from a safe off angle at the site without needing to teleport
+  - Why: Not using the teleport keeps it for later and the off angle is safe if you do not commit
+  - VOD check: Check whether the Chamber uses the free angle before the teleport
+  - Look for on screen: Check the player takes shots from the off angle at C Long without using the teleport first; flag teleporting out after the first shot.
+  - Exception: Depends on enemy utility and kills so far.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=834s)
+- **C0268** [Defense setup] Use it in different ways in different rounds: a double tower setup to kill an enemy below with a teammate; hide from recon and peek on timing as the enemy scales up; hold the heavily overlooked off angle for a free pick, reset and decide your next step. There are at least 15 positioning setups on C compared with the three or four most players use
+  - When: You defend C site on Haven and want to abuse an elevated position on the sea side
+  - Why: Most players are repetitive and easy to counter; one position works three ways for three kills in three rounds
+  - VOD check: Check whether the player repeats one position every round
+  - Look for on screen: Look at the same site across several rounds and flag if the defender takes the identical elevated position every round, versus changing between double tower, hide-and-peek and off-angle setups
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dLU0Gin7UZc&t=987s)
+- **C0375** [Defense setup] Defend A site, use a Trademark on B main for info on lurks and flanks, put the teleport on top of the box, and consider a Bandit over Head Hunters
+  - When: First round on Haven defense
+  - Why: A site is harder to retake than other sites and ranked players mostly call A; Bandit has eight bullets
+  - VOD check: Check the first round setup
+  - Look for on screen: Look at the Haven defense round one: check buy of Bandit or Head Hunter, and that the trademark is placed on B main and the teleport on top of the box on A.
+  - Exception: Bandit choice is patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=393s)
+- **C0376** [Defense setup] Pre-aim the first angle that the short peek reveals, then switch to A long when teammates leave the site
+  - When: Peeking A short on Haven
+  - Why: Someone is always on that angle when enemies go A
+  - VOD check: Check pre-aim on the peek
+  - Look for on screen: Look for the player pre-aiming at the first angle revealed beyond the arch on the A short peek, and switching to A long when teammates have left the site.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=433s)
+- **C0525** [Defense setup] Let your teammates in long take first contact and prepare your movement and crosshair placement to swing out after them
+  - When: Fighting from A short in a crossfire setup
+  - Why: You cannot take the first contact and expect a refrag
+  - VOD check: Check who makes first contact
+  - Look for on screen: Look for the A long teammates making first contact and the A short player swinging after them.
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=512s)
+- **C3448** [Defense setup] Take a middle position near B and C short instead of committing to A or C alone
+  - When: Playing Raze or Jett on defense on Haven
+  - Why: From mid it is easy to retake A and C quickly, while a lone A player loses the C site with a long rotation and no useful kills
+  - VOD check: Check whether the player's position allows reaching either side fast and how long rotations take when the other site falls
+  - Exception: Coach says this applies to his Raze and Jett play; use A only when the team needs it
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=685s)
+- **C3449** [Defense setup] Take a Vandal for it because a Vandal is a one-hit headshot at that distance; tap and fall back and then shift to another position
+  - When: Holding an angle on Haven where a single peek duel is likely, with Raze or Jett
+  - Why: One tap kills prevent multi-fight trades and moving each time denies enemies a pre-aim
+  - VOD check: Look for the same spot being held repeatedly and for the weapon chosen to hold it
+  - Look for on screen: Check which weapon the player holds the B-site window angle with (a Vandal for the long one-tap) and whether the same position is held round after round; the red-framed window opening in this view is the angle in question.
+  - Exception: Coach says the rule is for the Vandal; a Phantom does not one-tap at that distance
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=763s)
+- **C3451** [Defense setup] Use unusual spots such as a lower stair position, a crouch spot wedged between a wall and the doors, or boxes the enemy does not pre-aim; pair it with a Raze Boom Bot to make the enemy think the area is empty
+  - When: Defending a Haven site against players who pre-aim standard head-height angles (all ranks up to Immortal)
+  - Why: Enemies check the usual corners and heights so an off-angle gives free first shots; a lower position also makes your recoil control easier
+  - VOD check: Check whether the player holds the default standing angle or uses a non-standard height and position and whether enemies pre-aim it
+  - Look for on screen: Look for the defender holding from a lower or odd spot beside the boxes or the doors (crouch spot or lower stair) rather than a standing head-height spot; check whether enemies pre-aim the height
+  - Exception: Coach notes enemy smokes or flashes can change which spots work
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=843s)
+- **C3452** [Defense setup] Hold it only as Jett who can dash back after a missed shot; do not take the same spot as Raze
+  - When: Using an overexposed position on Haven
+  - Why: Jett has a dash escape and a second chance after a miss while Raze is too slow and usually dies if the first shot misses
+  - VOD check: Look for the agent played and whether the player dies right after missing in an overexposed position
+  - Look for on screen: Look for an Operator or rifle on C site aimed at the box across the site: if the agent is Jett with Dash it can hold the exposed angle and dash back; flag the player dying right after a miss when playing Raze.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=961s)
+- **C3453** [Defense setup] Throw the grenade into the push route and then trigger a satchel for extra damage so the enemies either retreat or take 50 to 70 damage, then take the weakened fights
+  - When: Raze defending B on Haven against a five-player push with smokes
+  - Why: Coach says this forces enemies back or damages them before the duel starts
+  - VOD check: Check whether the Raze lands the grenade and satchel damage before the fight and the buy of Classic plus light armor to afford it
+  - Look for on screen: Check the buy before defending B on Haven: Classic and light armor chosen so the Raze can afford grenade and satchel utility; then check the grenade and satchel are used on the push route before the fight
+  - Exception: Coach's buy for this was a Classic with light armor and Raze utility (closed beta 2020); Patch/meta dependent
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=1235s)
+- **C3612** [Defense setup] Line the crosshair with the edge, move it up to the edge of the cloud and slightly above, and left-click the Showstopper or the Paint Shells so the bombs drop into the C cubby area; alternatively land between the cloud and the edge so the line of fire catches the pushing enemies.
+  - When: Raze defending C site on Haven against enemies coming from C long into C cubby
+  - Why: The bomb cluster covers the cubby and the lane they push through, killing or heavily damaging them.
+  - VOD check: Check where Raze's grenade lands when enemies enter C cubby on Haven.
+  - Look for on screen: Look at where the Raze Showstopper or Paint Shells lands in the C Cubby area when enemies push from C long, and whether it lands between the cloud and the edge
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=1393s)
+- **D0315** [Defense setup] Rotate to B and use the molly and flash over the top, fighting for back site on the flood rather than front site from garage.
+  - When: Defending Haven as Phoenix instead of the usual garage start
+  - Why: The molly is the same one you would use from garage, but fighting for back site is more consistent than fighting for front site.
+  - VOD check: Check the Phoenix start position and whether the molly lands on the choke.
+  - Look for on screen: Check the Phoenix start position at the round start is not garage and moves toward B with Molly and flash over the top.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=750s)
+- **D0320** [Defense setup] Throw the molly on every flood, sight hits and anti flood, to section off the site and isolate players, and hold back site after a B flood.
+  - When: Defending Haven floods as Phoenix
+  - Why: The molly separates the helpers from the fight, such as the Reyna who could not help Neon, and is why Phoenix is strong.
+  - VOD check: Check whether the molly is used on each flood and whether it separates defenders from helpers.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=1127s)
+- **D1484** [Defense setup] If you hold A short, sit on a box and crouch, then spray their feet for an easy kill, or play close and take a fight with Satchel. Standing up lets you see less from the box, so crouch. If you hold A long, either use the grenade first or push up to surprise them by being close.
+  - When: Playing Raze on Haven A short or A long defense
+  - Why: Crouching on the box gives a small hitbox and a first shot; a close fight uses Raze's kit.
+  - VOD check: Check Raze's position and stance on A defense.
+  - Look for on screen: Check Raze position and stance at A short or A long: sitting on a box and crouching, or pushing close, with grenade in hand.
+  - Exception: Some Razes do an instant early Satchel off the barrier but Dopai does not do it himself.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=66s)
+- **D1524** [Defense setup] Avoid C site. Spend most time on B to play fast flood style, with A and sometimes A for lobby control, and play C only once in a blue moon.
+  - When: Playing Jett on Haven defense
+  - Why: C is a bad site for Jett on defense; B and A are better.
+  - VOD check: Check where the Jett defends on Haven.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kZPU6preE0Y&t=514s)
+
+## Economy
+
+- **W288** [Economy] Have a teammate cover C Long from Platform while the cheaper weapon advances to Cubby.
+  - When: One defender has a Sheriff while teammates have rifles against a bonus buy
+  - Why: The supported advance earns ground without exposing a valuable rifle first.
+  - VOD check: Confirm the covering angle and whether the close player can safely take over the lane.
+  - Exception: Losing a player still costs the team. Do not take unsupported risks because the gun is cheap.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=pRb1zNvUldI&t=620s)
+
+## Economy and weapons
+
+- **C0086** [Economy and weapons] Round two: buy a Marshal, heavy shield and one Trademark. Round three: bonus round with that Marshal. Round four: you will have the money for the Operator. Outlaw in round two is fine only if the enemy did not plant or you are sure they will not force
+  - When: Chamber wins the pistol round on attack or defense and plans the round-four Operator purchase
+  - Why: Saves credits so you reach the Operator as soon as possible
+  - VOD check: Check the round-two purchase and whether the money reaches the Operator in round four
+  - Exception: Buy the Outlaw if you expect a force buy from the enemy.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=229s)
+- **C2871** [Economy and weapons] Push C site in round two. Buy a Vandal with light shield (or Judge with heavy shield) instead of Phantom with light shield. Judge with heavy shield is the preferred buy. Stinger, Sheriff and Judge only if not feeling it.
+  - When: Round two on Haven attack after winning round one, deciding what to buy
+  - Why: C is more open than A, with fewer shotgun angles. The Vandal one-taps, the Phantom does not, so a Phantom is risky when the buy is already weak.
+  - VOD check: Check the round-two buy and whether the player pushes C.
+  - Exception: Vandal with light shield is fine when feeling good that day.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=JFa6uro0JFI&t=677s)
+
+## Entry
+
+- **W118** [Entry] Coordinate a Garage split with the Long group.
+  - When: The group is hitting C Long
+  - Why: The Garage threat can pull defenders off the Long choke.
+  - VOD check: Check Garage control and arrival relative to Long.
+  - Exception: Do not force a solo Garage clear into a stack.
+  - said by woohoojin (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=2VzDMaSO3uw&t=1560s)
+- **W378** [Entry] Consider sealing Garage and securing the exit instead of immediately hunting every back-site player.
+  - When: Attackers have numbers pushing C Long and own front site with a clear way to hold it
+  - Why: Garage pressure can collapse the attacking formation while players overextend for low-value space.
+  - VOD check: Check attacker numbers, front-site control and the Garage sightline.
+  - Exception: A defender able to deny the plant from back site requires another solution.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=s3BjGQo8URs&t=1181s)
+
+## Gunfight technique
+
+- **D0318** [Gunfight technique] Keep jumping while crossing between the doors; the doors do not wall bang instantly so it is hard to die.
+  - When: Crossing between doors on Haven while fighting with Phoenix
+  - Why: Doors cannot be wall banged instantly so jumping in and out makes you hard to hit.
+  - VOD check: Check whether the player jumps in and out of the doors during fights.
+  - Look for on screen: Look for the player jumping while crossing the open gap between the lit Haven doors during a fight, instead of walking or standing still in the doorway
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=862s)
+
+## Map control
+
+- **W325** [Map control] Use the spare defenders to claim uncontested ground elsewhere and narrow the routes out.
+  - When: Three defenders are covering C and the attacking group is contained there
+  - Why: Controlling the exits can confine attackers to a small part of Haven and reveal a retreat early.
+  - VOD check: Check C coverage and the unguarded routes before grading the flank.
+  - Exception: An unseen lurker or weak C hold can make the push unsafe.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fboIfTXG7eg&t=944s)
+
+## Operator
+
+- **W393** [Operator] Ask for a flash or another way to move the holders before exposing the sniper.
+  - When: An Operator wants to dry-peek from Mid Window into several possible prepared positions
+  - Why: Several angles can already be aimed at the same window while the Operator can check only one.
+  - VOD check: Compare barrier timing and the number of opponents who could already hold the opening.
+  - Exception: An uncontested starting line or isolated target changes the calculation.
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=qbYyewtnqxo&t=1813s)
+
+## Planning
+
+- **W414** [Planning] Have one track site-level problems like a Platform anchor and anti-rush utility. Have the other track rotation speed, recon and which lanes are contested.
+  - When: Two players share calling duties on an attack
+  - Why: Separating the jobs keeps small clearing details from crowding out the decision to hit or rotate.
+  - VOD check: Check whether the next plan uses both the expected site response and wider defensive movement.
+  - Exception: Combine roles if only one player is willing to call.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YsE3IAJFxRU&t=565s)
+
+## Post-plant
+
+- **B0213** [Post-plant] Move the plant a little further up and face that direction so an ally can see if the spike is being tapped or defused; do not plant where you cannot see it from long or short.
+  - When: Planting the spike on Haven B in a corner
+  - Why: A plant visible from your angle lets you see defuse attempts.
+  - VOD check: Check the plant spot and whether teammates can see the spike.
+  - Look for on screen: After the Planted banner appears check that the plant spot is on a line visible from long and short and that a teammate has the spike in view (the spike or its defuse area on screen from the ally view), instead of a corner hidden behind crates.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=225s)
+- **C0542** [Post-plant] Take garage control, one locking garden and the other the window position, rather than pushing without info
+  - When: 2v2 post-plant on C site on Haven
+  - Why: Enemies can come through garage, long and city, and silent clears work in less than 10 percent of retakes
+  - VOD check: Check 2v2 post-plant
+  - Look for on screen: Look for the 2v2 post-plant players taking the garage-side doors first, with one locking garden and the other window, rather than walking into the open without info
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=1514s)
+- **C0898** [Post-plant] Main post-plant position should be up on the box, supporting teammates and fighting city, garage and long; if teammates hunt kills, drop down and stay close to them
+  - When: Post-plant on Haven C site
+  - Why: It gives a good angle on multiple entries
+  - VOD check: Check the post-plant position
+  - Look for on screen: Look for the post-plant Omen or defender smoke sitting in the arch, and where the player stands relative to the two green crates.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=2205s)
+- **C1947** [Post-plant] Play from an elevated position to support teammates on the site and throw off enemy crosshair placement during the retake
+  - When: Post-plant on Haven C site as Omen
+  - Why: Elevated positions are the best Omen spots
+  - VOD check: Check post-plant position
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=875s)
+- **C3706** [Post-plant] Use Jett to climb to a surprising spot and kill enemies arriving from B and C; enemies do not expect her at that position.
+  - When: After taking and planting A on Haven with a few enemies coming from B and C spawns
+  - Why: Enemies never check the elevated spot, so the player gets easy kills.
+  - VOD check: Look for post-plant positions that are off-angle versus standard ones.
+  - Look for on screen: Check post-plant Jett position on Haven A: look for Jett standing on a raised or odd perch with updraft used, not in the standard on-site spots; the frame only confirms the A Site label.
+  - Exception: Patch/meta dependent (closed beta video, Jett and Haven changed). Exact position not clear from captions.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=250s)
+- **D0988** [Post-plant] Go off site with teammates to play spam and hover near C long instead of fully going back, then recommit to the site fight if needed
+  - When: Post-planting Haven after the spike planted on C long with Jett
+  - Why: Disciplined play like this avoids overheating
+  - VOD check: Check Haven C long post-plant positioning
+  - Look for on screen: Check positions near C long after the plant: player staying near C long with an ally Killjoy rather than retreating fully.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=pmkYrCQLuAo&t=300s)
+- **D1488** [Post-plant] Play default so you can trade your teammates, from graffiti or Hell, and throw a Satchel to delay.
+  - When: Post plant on Haven as Raze after the plant
+  - Why: Playing default lets you trade.
+  - VOD check: Check the Raze position after the plant and whether he trades.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=476s)
+- **D1489** [Post-plant] Play close in a corner angle where you are not exposed to garage. Contest the smoke if there is one, play next to it, or Satchel the smoke and take it. If they have Omen and Breach, you can get utility from the line, so play close.
+  - When: Post plant on C site on Haven
+  - Why: The corner angle is safe from garage but Omen or Breach util can stun you.
+  - VOD check: Check the post-plant player position and whether he is hit by util.
+  - Look for on screen: Check where Raze stands post-plant on C: a close corner not visible from the garage, shown with the C Site callout.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=602s)
+- **W2098** [Post-plant] Take an angle at CT cross where the only line the enemy can look at you from exposes them to the back side of the site
+  - When: On Haven with the bomb down at C and nobody rotating through the usual route
+  - Why: The enemy cannot clear the angle without being fully exposed, so they die for free; these types of angles exist on every map but require information to play safely
+  - VOD check: Look for post-plant hold spots where the player picks an angle that is visible only from an exposed line
+  - Exception: It needs information about nobody rotating that way; without it the angle is risky.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=QLlu5nN-WDQ&t=466s)
+- **W2131** [Post-plant] Stay tucked in mid and hold the guy who might be coming behind; do not come out; wait for a defender to come into garage and kill them for free
+  - When: Haven post-plant where your Cipher or lurker won the 50 50 at full health and the enemy does not know that there are two attackers in garage
+  - Why: Cipher is usually the fifth person in the chain and the defenders do not expect you there; if the window defender comes in garage he is easy to kill and the round conversion goes up
+  - VOD check: Look for a post-plant player who leaves cover and exposes himself in garage when his team had an optimal post-plant
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=268s)
+- **W3021** [Post-plant] Hold CT and float to the box angle or hold garage; do not play an angle with no vision of CT.
+  - When: You are post-plant on Haven on the A side with the bomb down
+  - Why: The box angle covers CT and is powerful, while the other angle can be swung from two sides by an enemy behind.
+  - VOD check: Look at which post-plant angle the player holds on Haven.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=iNM0YqUyIGY&t=330s)
+- **W3245** [Post-plant] Use one-way smokes to stall: smoke on top of the box over the bomb so defusers show their legs, or one-way CT or garage depending on where they will come from.
+  - When: The bomb is planted in a corner and you are Omen
+  - Why: One-way smokes are very strong for stalling because the enemy cannot push through them and they cannot defuse in time.
+  - VOD check: Post-plant smokes not placed as one-ways on the bomb.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=LpktzqM0ACM&t=198s)
+- **W744** [Post-plant] Do not plant default; choose a plant with more flexibility and spammability.
+  - When: On Haven C site, enemies are far away or dead, you have time to plant anywhere, and the planter is not at risk.
+  - Why: Default plant is the least flexible because it is designed for planter safety, and safety is not needed when the planter is already safe.
+  - VOD check: Look at plants on default when no enemy can threaten the planter.
+  - Exception: When the planter is at risk, planter safety matters more.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=la4N14frtfk&t=186s)
+- **W745** [Post-plant] Prefer the platform plant over the plant next to default.
+  - When: Choosing between the plant next to default and the platform plant on Haven C site when attackers have no controller.
+  - Why: The platform plant has significantly more flexibility and is slightly easier to spam, so it is stronger.
+  - VOD check: Look at which of these two spots the plant was placed at in this situation.
+  - Exception: When the attackers have a controller alive the answer is less clear.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=la4N14frtfk&t=226s)
+- **W746** [Post-plant] Consider the boxes plant: a smoke on the double boxes creates a one way against the defuser, giving a higher surprise factor than the platform plant.
+  - When: Choosing the plant on Haven C site when a controller is alive and can smoke the double boxes.
+  - Why: The smoke turns the plant into a trap for the defuser, though the enemy Jet could smoke it off and the platform plant is more flexible.
+  - VOD check: Look at whether a controller smoke supports the chosen plant.
+  - Exception: There is no objective answer; he lists questions such as whether the enemy Jet can negate the one way.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=la4N14frtfk&t=263s)
+- **W767** [Post-plant] Stay quiet and hidden, ask a teammate to take the fight while you rat and get kills later, or use the CT smoke and swing off the contact with a flash, or fight from an angle up with cover against CT; aim for a one for zero, not a one for one.
+  - When: Post plant on Haven C site after you have site control.
+  - Why: The retaking defenders come in a group of three or four and will trade you if you fight in the open.
+  - VOD check: Look at post plant fights in the open that end in one for one trades.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1052s)
+
+## Reads
+
+- **W2904** [Reads] Expect another enemy near C long because initiators do not solo lurk, and do not expect anyone back at the site if their team already pushed garage.
+  - When: You killed an initiator at C long on Haven
+  - Why: The enemy team forms a chain, and nobody would sit way back when the team has pushed garage.
+  - VOD check: Check the player's predictions of enemy positions against the actual positions after a kill.
+  - Exception: He was occasionally wrong in this clip, but is right most of the time.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Cid14pZ-Ztc&t=1341s)
+
+## Retake
+
+- **C0735** [Retake] Do not take separate fights in garage; double up with a teammate in the city and let the other work alone while creating pressure together; wait for the third teammate to make a move
+  - When: Retaking C site on Haven with three teammates alive, one long and one CT
+  - Why: Splitting into one versus ones is a 50/50 gamble and you never want 50/50 gambles
+  - VOD check: Check retake pairing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=860s)
+- **C1096** [Retake] Use the lineup to clear back site, since many players get stuck there after the plant. Place your teleport in the corner. If enemies are on the bomb site, throw the flash first and fake teleport before it bounces so they eat the flash, then engage from behind. If you know exact enemy spots, do a real flash teleport.
+  - When: Retaking C site on Haven.
+  - Why: Players often stay in back site during post-plant, and the corner teleport enables various outplays.
+  - VOD check: Check whether retake teleport placement and fake flash are used.
+  - Look for on screen: On a Haven C retake VOD look for a purple Yoru teleport placed in the C Link corner and a flash thrown before the fake teleport.
+  - Exception: You might not always kill them, but it is worth trying when nothing better is available.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pESRU2RoZ_I&t=850s)
+- **C1352** [Retake] Set a teleport in the easy-to-throw corner on the bomb site, no specific lineup needed. Send a flash toward the teleport, use a fake teleport before the flash hits so enemies turn toward it and get blinded. Or combine the teleport with a flash while teammates distract enemies to blind enemies under tower and behind the back site.
+  - When: Retaking A site on Haven as Yoru
+  - Why: Most players check the teleport position by instinct, so they look into the flash.
+  - VOD check: Look for a teleport in the corner combined with a flash during a retake.
+  - Look for on screen: Look for a teleport thrown into an easy corner of the site on the A retake with a flash sent at it, and enemies turning toward the fake teleport sound before being blinded.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=W-gIeZZuOu8&t=840s)
+- **C1946** [Retake] Place a default smoke on top of C long and a one-way smoke on top of the site; use paranoia in the middle of the site then teleport into the smoke and use a second teleport anywhere to outplay; add fake teleports and wait for teammates' fights to play their contact; the smoke splits the site into two sectors and takes space inch by inch
+  - When: Retaking Haven C site (aggressive) as Omen
+  - Why: The one-way prevents enemies from peeking from several places and isolates enemies into easier fights
+  - VOD check: Check retake smoke and teleport placement
+  - Look for on screen: Look at an Omen Haven C retake: default smoke on top of C long, one-way smoke over the site, paranoia mid-site, then teleport into the smoke and teleport again to outplay.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=791s)
+- **C3454** [Retake] Retake from the C link area and use the satchel to jump on a box, drop the satchel first, and pick the angles from above before the enemies expect it; use the ultimate on the wall you think they hold
+  - When: Retaking C site on Haven after enemies hold it
+  - Why: Enemies in the side angles do not expect a high position and can be killed before they see you
+  - VOD check: Look for retake route (C link or short) and whether the player surprises with the movement ability or enters through the front
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=1315s)
+- **D0176** [Retake] Combine a viper molly on the default plant, a neon slide from heaven, and an omen blind that covers garage and hell angles so the only danger is a hidden defender in a few spots.
+  - When: Defenders need to retake C site on Haven against an attack that has taken the site.
+  - Why: The utility removes the angles the attackers would use to kill the retaking players.
+  - VOD check: Look at which angles the retake utility covers and where attackers could still hold.
+  - Look for on screen: Look for green and purple utility on the C site floor and check which angles it covers and where an attacker can still hold unaffected.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=2337s)
+- **D1486** [Retake] On C retake, use the nade to stop that peek, then Satchel out. For B you can use the nade and Satchel as well. You can also retake from Heaven because Raze can default and jump up to the ledge to peek.
+  - When: Forced to retake a site on Haven as Raze
+  - Why: Retake is hard on Haven, so use the nade and Satchel to create space.
+  - VOD check: Check retake utility usage.
+  - Exception: Dopai would rather flank through Link than retake.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=272s)
+- **D1597** [Retake] With molly: lob the molly, flash and go out; if you have no wall, aim the wall toward default, jump through it and pull it down and flash, so you land close to default. Both options exist, so choose based on what you want to do
+  - When: Phoenix retaking a Haven site with molly and wall available
+  - Why: Different setups give different options for the retake; molly clears the corner
+  - VOD check: Check Phoenix retake utility order and landing spots
+  - Exception: If you do not have molly or wall, jump through and flash out.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ytEh5thK5Uw&t=250s)
+- **D1598** [Retake] Do not wall plus molly together if you want to kill the defender who must go out wide from the molly; if you wall him off he just stays back
+  - When: Phoenix on a Haven retake deciding whether to use wall with molly
+  - Why: The molly forces him to move and walling blocks the kill you want
+  - VOD check: Check whether the wall blocks the player the molly was supposed to flush
+  - Look for on screen: Look at the order of Phoenix utility on the retake: check the wall is not placed between the molly and the defender who must run out wide
+  - Exception: Use the wall when you do not want to fight him.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ytEh5thK5Uw&t=328s)
+- **W2899** [Retake] Take the duel if your odds of winning the fight beat your odds of winning the round, instead of stunning to make the enemy run away.
+  - When: You are on defense after the bomb is planted on Haven C and consider a 50-50 duel against an attacker
+  - Why: After the plant attackers win about 70 percent of Haven C rounds so defenders win about 30 percent, which makes an even fight a strong chance.
+  - VOD check: Look for retakes where the defender passes on a good fight for utility and loses the opening.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Cid14pZ-Ztc&t=556s)
+- **W377** [Retake] Use the separating smoke and preserve back site so teammates can flood from CT into isolated fights.
+  - When: Defenders still own back C and the CT reinforcement path
+  - Why: Controlling the back half prevents arrivals from being shot from behind and lets them fight for front site together.
+  - VOD check: Check whether the smoke actually separates the attackers from the arriving defenders.
+  - Exception: If attackers already reached back site, clear that threat before flooding.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=s3BjGQo8URs&t=1156s)
+
+## Retakes
+
+- **C3601** [Retakes] Stand between the two boxes and aim the Molotov slightly above the center of the first open window, near the wood piece, so it flies through the window onto A site and stops an A long push; use the windows to drop Molotovs on parts of the site, then smoke below the site, kill enemies who already passed, clear under heaven, and then clear A short and remaining enemies.
+  - When: Retaking A site from B site on Haven with Brimstone
+  - Why: The Molotov passes through the open windows and cancels the push and removes a threat so you only worry about the remaining corners.
+  - VOD check: Check where Brimstone drops the Molotov and smoke during an A site retake and whether the retake clears corners in a safe order.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=357s)
+- **W2125** [Retakes] Take a flank route instead of going Heaven or taking the front fight; fights from a flank are more straightforward, even if the enemy expects it
+  - When: Haven retake as a defender when the team has a fight on site and the alarm bot was triggered
+  - Why: Front fights on the retake are annoying to take; a flank gives you a fight even with them expecting you and relieves the pressure on the others
+  - VOD check: Check a retake that goes through the front and dies, versus a retake with a flank
+  - Exception: Mix in real flanks and fakes since the enemy may expect the same flank every time.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=2630s)
+- **W2393** [Retakes] Route through Garage so you fight enemies one at a time when you know where they are located
+  - When: You retake and route through a path that exposes you to a simple crossfire from several enemies
+  - Why: Exposure to two enemy angles at once gives a simple crossfire; routing through garage lets you take fights more singly
+  - VOD check: Look at the retake route and how many enemy angles see the player at once
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X0IIk2HcyLI&t=610s)
+
+## Rotations
+
+- **C0091** [Rotations] Hold the aim area of the map (long, short and main triple-stacked) and play refrags together
+  - When: You killed the Sova and the Phoenix may flank or lurk
+  - Why: Enemies who flank can be caught by a team setup that trades
+  - VOD check: Look for solo holds instead of a stack
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=520s)
+- **C0518** [Rotations] Treat it as a slow rotation map: rotate fast on first contact in the first four rounds, and from round five base rotations on information collected in that and previous rounds
+  - When: Defending Haven
+  - Why: You cannot rotate however you want on a slow map
+  - VOD check: Check rotation timing relative to info
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=78s)
+- **C2461** [Rotations] Rotate only on two indicators: teammates dying on one area of the map, or enemies breaching a choke point such as top of a site entrance; start rotation and supporting smokes at that moment; rotate in step with teammates (if teammates leave B for A, slide slightly toward B and cover the B push) and never sit on one site
+  - When: Defending Haven with three sites, deciding when to rotate
+  - Why: Haven needs you to predict where enemies push next and anchoring one area gives you no control over the round
+  - VOD check: Check whether rotations are triggered by deaths or a choke breach instead of random
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=40s)
+- **D1525** [Rotations] Rotate in fast to C instead of staring at the garage door; double on C is the best setup, so rotate in and win.
+  - When: Jett is a B player while C teammates are still alive on site
+  - Why: Not rotating lets the teammates die on C alone.
+  - VOD check: Check Jett rotation timing.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kZPU6preE0Y&t=596s)
+- **W2126** [Rotations] Rotate to A with the knife out without waiting for contact; rotate faster in general
+  - When: Haven pistol round on defense and you have not seen anything on C in the first four seconds
+  - Why: Attackers usually rush on pistol rounds, so if nobody is at C they are likely elsewhere; C is easier to retake than A, and the same idea works for B
+  - VOD check: Look at how long the defender waits for contact before rotating when nothing is happening at his site
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=2669s)
+- **W3086** [Rotations] Rotate quickly to the site where the enemy is committing, using your dash or ability, instead of waiting.
+  - When: You see three players on C and your teammate pushes up mid, and you hold a site
+  - Why: Rotating late meant the enemies took the space and killed the teammate; you must compare your pacing to higher rated players.
+  - VOD check: Player rotating only after the site is already lost while the mini-map already showed the info.
+  - Exception: There is no always rule; the game is not a flowchart and this round it clearly made sense to rotate fast.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=XU2wm5z4WeQ&t=983s)
+
+## Sentinel
+
+- **W232** [Sentinel] Angle the camera so it sees a wide spawn exit and swing once the retaker is in open ground.
+  - When: Cypher is setting up a post-plant swing off defender spawn contact
+  - Why: A tag too deep in spawn lets the defender remove it safely and restart the retake.
+  - VOD check: Check where a tagged retaker can first get behind cover.
+  - Exception: Use a wider warning line if nobody can act on the contact.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ZqA1jVWFwOU&t=1174s)
+
+## Smokes
+
+- **C0531** [Smokes] Drop both smokes shown for them and then rotate
+  - When: Teammates are pressured on C site on Haven and enemies are full buy
+  - Why: One or two teammates at the back site get cover
+  - VOD check: Check smoke use in full buy rounds
+  - Exception: Not needed if teammates have their own setup.
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=878s)
+- **C2431** [Smokes] Throw two smokes on A site, one onto the A long area and one on top of the box, to delay the push
+  - When: Enemies start pushing A site on Haven as Omen
+  - Why: These are the best smokes to delay and stop the enemy push onto A
+  - VOD check: Check that smokes land on the A long approach and the box before the enemy arrives
+  - Look for on screen: Check where Omen stands at round start and whether two smokes land on A long and on the box before the enemy arrives.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=110s)
+- **C2437** [Smokes] Throw a one-way smoke to give you garage control and delay or stop the enemy push; if the nearby areas are open, hold both C long and garage from one position and reposition to safety if shot
+  - When: You lose control of the garage on Haven because a teammate dies there
+  - Why: It delays enemies and lets you hold two areas at once
+  - VOD check: Check for a smoke thrown after a garage teammate death and whether the player holds both C long and garage
+  - Look for on screen: Check Omen near C site after a garage teammate dies: smoke thrown and a position covering both C long and garage.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=520s)
+- **C2467** [Smokes] Buy a classic, light shield, two smokes and two shroud steps, and throw smokes immediately when the round starts so you can follow teammates and play aggressively
+  - When: Round one Omen buy and smoke timing on Haven attack
+  - Why: Late smokes mean you cannot support teammates and positioning is too slow; passive holding in the first round is wrong
+  - VOD check: Check smokes are thrown in the first seconds of the round
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=515s)
+- **C2468** [Smokes] Do not use the smoke that lets enemies pick you from three directions; place it so only one angle can see you, or use the one-way smoke up high, which is strongest because enemies peeking it die and it also helps the post plant
+  - When: Placing the C site smoke from Haven attack at the default execute
+  - Why: The bad smoke gives enemies three angles on you; a smoke should serve the push and what happens after the push
+  - VOD check: Check which angles enemies had on the player passing through the smoke
+  - Look for on screen: In that replay check Omen smoke landing on the C area and that enemies can see the player from only one angle; flag a smoke where the passing player can be shot from three directions.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=595s)
+- **C2484** [Smokes] Give your teammates a top smoke for the window before they peek
+  - When: Teammates peek the window area on Haven attack and you are Omen
+  - Why: Peeking the window without a flash or utility is worse than 50/50 because of operator or double bait setups
+  - VOD check: Check whether teammates peek the window without smokes
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=1740s)
+- **D0414** [Smokes] Use the normal short smoke instead of the mid-site smoke when the mid-site smoke is not needed.
+  - When: Playing Clove on Haven attack
+  - Why: Dopai says the number one mistake he sees in Clove Haven reviews is smoking mid-site when it is not good to do so.
+  - VOD check: Check whether the mid-site smoke was thrown before it is needed or while the enemies are not yet up.
+  - Look for on screen: Look for the Clove smoke dome landing over A site early in the round (timer around 1:28) and whether an enemy is already contesting there; check that the player did not use the mid-site smoke when short smoke was enough
+  - Exception: Mid-site smoke can be right when it fits the situation; Dopai later wonders if it would have been good in one round.
+  - said by dopai (agreement 1); coached rank: Radiant (leaderboard rank 2); [source](https://www.youtube.com/watch?v=Ifo6BlKsvfI&t=1194s)
+- **D0415** [Smokes] Use the turtle (site) smoke when you do not have control of short.
+  - When: Clove deciding on a site smoke when you have no short control
+  - Why: Without short control, the site smoke is the sensible choice.
+  - VOD check: Check whether short is controlled before choosing the smoke.
+  - said by dopai (agreement 1); coached rank: Radiant (leaderboard rank 2); [source](https://www.youtube.com/watch?v=Ifo6BlKsvfI&t=1316s)
+- **D0416** [Smokes] Hold your smoke at first and do not drop it too fast.
+  - When: Rushing C on Haven and holding smoke
+  - Why: If you drop it too early you do not have it for the re-entry or the next step.
+  - VOD check: Check when the smoke is used versus kept for the second push.
+  - said by dopai (agreement 1); coached rank: Radiant (leaderboard rank 2); [source](https://www.youtube.com/watch?v=Ifo6BlKsvfI&t=1434s)
+- **W120** [Smokes] Set the Garage smoke deeper inside the corridor to expose the flash’s approach.
+  - When: Hitting C from Long against a possible Skye flash out of Garage
+  - Why: A flash at the doorway can blind site immediately. A deeper smoke forces the bird to travel visibly and the defender to cover more ground.
+  - VOD check: Check the distance from the smoke edge to the doorway and the flash’s path.
+  - Exception: Check for a closer defender in the new pocket. Do not apply this automatically to every smoke.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JIpPbhUzBmI&t=1006s)
+
+## Teamplay
+
+- **C0731** [Teamplay] Put as much focus on teammates' patterns as on enemies; when you think enemies may go mid next round, hold the window for her and be ready to scale out and take fights together
+  - When: Teammate such as Clove pushes mid alone repeatedly on Haven without being punished
+  - Why: Good team play means reading teammates and supporting them
+  - VOD check: Check whether the player follows up on a teammate's repeated pattern
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=593s)
+
+## Trading
+
+- **W086** [Trading] Use Jett’s reveal to pre-aim the correct site angle before swinging.
+  - When: Following Jett up C Long with the flank watched
+  - Why: The second player is briefly shielded from new contacts by the order of exposure.
+  - VOD check: Verify flank coverage and the order in which enemies become visible.
+  - Exception: Do not look away if an independent threat can see you.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rK64OvTw7BA&t=101s)
+
+## Utility
+
+- **C0089** [Utility] Place it diagonally on the open side where enemies can peek without being spotted from the garden, not behind the cover in front of garage
+  - When: You place the Chamber Trademark to cover garage on Haven
+  - Why: Behind the cover it does not scout garage and enemies get triggered or avoid it
+  - VOD check: Check the Trademark placement angle
+  - Look for on screen: Check the Trademark is placed at an angle toward the open side and not behind cover; it should be on the ground by the end of the buy phase.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=393s)
+- **C3702** [Utility] Place the Breach flash into the box instead of through the open wall; it will not blind you or your team, and it flashes everyone in the window and C short corridor.
+  - When: Attack on Haven, team takes C short and Breach has his wall flash
+  - Why: A flash through the wall straight is easy for enemies to see and also blinds your own team; the box placement hides it and keeps allies safe.
+  - VOD check: Check where the Breach flash is placed on C short executes and whether teammates get flashed by it.
+  - Exception: Patch/meta dependent (closed beta video, Haven layout and Breach kit changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=60s)
+- **C3708** [Utility] Place the Sage wall near the doors so it blocks the entrance of C site, take a shot at one or two enemies from the angle, then retreat through the window.
+  - When: Defending Haven C short with Sage
+  - Why: The wall blocks the passage for both teams, and you get a surprise kill.
+  - VOD check: Check wall placement and the retreat route on C short.
+  - Look for on screen: Look for a Sage wall placed across the C short doorway, one or two shots taken from behind it, and a retreat through the window afterward.
+  - Exception: Patch/meta dependent (closed beta; glitch described no longer relevant).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=366s)
+- **W1482** [Utility] Ping the backside to get the right height, aim at head height on the ping, step backward and throw the flash so it travels slowly
+  - When: When throwing an Omen flash at a defender who cannot get out of the line of the flash
+  - Why: If the player cannot dodge the flash, a slower flash blinds him for longer in total because crowd control time equals travel time plus blind time, and the enemy is nervous while it is flying at him
+  - VOD check: Check whether the flash is thrown slowly at an undodgeable angle and not too fast
+  - Exception: It only works if the enemy cannot dodge it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=329s)
+- **W706** [Utility] Aim the grenade lower so it damages Jet where she dashes out, and not where it bounces into the smoke, so Jet is isolated and fighting alone.
+  - When: Attacking with Raze when the enemy Jet is about to dash out of a smoke after an Omen blind, with other enemies close behind her in the smoke.
+  - Why: The teammates behind Jet will not walk out into the grenade, so Jet has to fight for her life alone.
+  - VOD check: Look at where the Raze grenade lands relative to the dashed out Jet and how much damage it deals.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=10s)
+
+## Window
+
+- **W2013** [Window] Do not shift peek with an Operator since it is a slower weapon; instead jump onto the ledge and take your shot, because it is unlikely they will one tap you.
+  - When: Peeking window or an angle held by an enemy with an Operator
+  - Why: A shift peek with an Operator against a prepared holder dies to a single shot even from an Immortal 3 player; peeking like this holds you back from reaching Radiant.
+  - VOD check: Look for an Operator player slowly shift peeking a held angle and dying to the first shot.
+  - Exception: He says he would not do the ledge play himself now but has done it when in form.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=IcjjW5wOMpI&t=1107s)

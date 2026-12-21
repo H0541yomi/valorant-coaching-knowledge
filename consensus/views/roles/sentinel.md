@@ -1,0 +1,5117 @@
+# Role: sentinel
+
+876 rules. Rules said by more coaches come first in each topic.
+
+## Adaptation
+
+- **W3061** [Adaptation] Update your mental map using what the enemy actually did in the previous rounds, such as a Chamber that has been on arcade three rounds in a row.
+  - When: On later rounds you keep assuming enemy agents play their usual spots from earlier games
+  - Why: Your read in round four should come from this game, not from habits of past opponents; clearing for ghosts of games past wastes time.
+  - VOD check: Player clearing the usual rat spot when the enemy has been elsewhere all game.
+  - Exception: Round one reads should follow the expected agent positions.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JOqLLnNrHiE&t=1578s)
+
+## Agent usage
+
+- **D1177** [Agent usage] Place the turret where you can swing off it when it gets aggro, or stand where your Alarmbot or Molly goes off so you can swing with it; this is the most normal way to play Killjoy.
+  - When: Killjoy has setup on the left but plays close main on the right
+  - Why: Util that exists but is not played off gives no value; the coach calls this a very Killjoy thing to do.
+  - VOD check: Check if kills happen right after the turret or Alarmbot triggers.
+  - said by dopai, woohoojin (agreement 2); coached rank: Bronze 3; [source](https://www.youtube.com/watch?v=kJLWW6tMQTE&t=656s)
+- **W2360** [Agent usage] Crouch and line the trip up so it points at your head height, because then it cannot be crouched under or jumped over
+  - When: A Cypher player places a trip wire that the enemy crouches under or jumps over
+  - Why: The trip is crouchable if placed at the wrong height; at head height line it up crouching so that it blocks crouch and jump
+  - VOD check: Look at the height of the trip and how enemies pass it
+  - said by charlatan, woohoojin (agreement 2); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=1083s)
+- **B0001** [Agent usage] Do not put the trip on the flank every pistol round. Take aggressive plays when you take site, and save the trip for the post-plant where a trip plus pistol is very annoying to clear.
+  - When: Playing Chamber on a pistol round and tempted to place the trip on the flank
+  - Why: A flank trip only pays off if the enemy actually flanks. Saving it gives more reliable value.
+  - VOD check: Check whether Chamber places the trip on a flank on pistol rounds and whether it ever triggers or is simply wasted.
+  - Exception: Maybe the enemy flanks pistol rounds, in which case the trip could get value.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=38s)
+- **B0004** [Agent usage] Do not place teleports very early in every round. Use deeper, more annoying spots and place them when you are pushing or fighting; early short teleports are fine sometimes.
+  - When: Placing teleports for Chamber on attack
+  - Why: A deep teleport is harder for the enemy to deal with, and placing it with team pressure gets more value than placing it by habit.
+  - VOD check: Check when and where the teleport is placed each round, and whether it is placed at the same early spot every time.
+  - Exception: Short teleports can be very strong in the right spot.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=198s)
+- **B0116** [Agent usage] Counter the cage by droning immediately; you can drone straight through the cage; stay synced with your team and do not become fully AFK in the drone while teammates scale and take space.
+  - When: Cypher or Sova-type initiator facing an enemy who pops a cage after the first shot dart
+  - Why: The number one priority is to scale and go in with teammates; a drone far from the lobby makes you unable to help.
+  - VOD check: Check whether the player is stuck droning far from teammates when they take space.
+  - Look for on screen: Check on screen whether Sova uses the drone immediately through the cage while keeping pace near teammates rather than stalling far behind.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=223s)
+- **B0120** [Agent usage] Give the duelist a reveal instead of just a shot dart on the cage so they get maximum value; come out with a dart for them even if the enemy does not one-way.
+  - When: Cypher cage is placed as a one-way smoke and the team has a Raze or Reyna-type duelist playing around it
+  - Why: A duelist is a win condition and the info gets them value.
+  - VOD check: Check whether Sova's darts match what the duelist needs.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=396s)
+- **B0180** [Agent usage] Throw the one-way so it glides down and lands at the correct spot; a one-way that does not land properly is not good.
+  - When: Cypher one-way cage placement
+  - Why: The one-way only works if the landing is correct.
+  - VOD check: Check where the cage lands relative to the intended spot.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=722s)
+- **B0231** [Agent usage] Smoke the bomb and keep annoying the enemy with stars and the Chamber moving in; so as soon as the enemy shoots the player on the bomb, they are annoyed and you can play off each other.
+  - When: Astra smokes the spike while a teammate has to shoot the player defusing and a Chamber is close
+  - Why: The smoke and the Chamber together give a safe way to contest the spike.
+  - VOD check: Check how the player uses stars around the spike and whether teammates are close.
+  - Look for on screen: In a post-plant situation around B Site/Arcade as Astra, check whether she keeps stars placed on the spike/angles and activates smokes/utility while a teammate stays close to fight anyone tapping the bomb.
+  - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=214s)
+- **B0259** [Agent usage] Use pathing: dash on top of your Chamber for an over-under on the left side while he peeks right; land in your smoke, spot things and play on top; use an updraft in the cage for a high position.
+  - When: Jett with an entry Chamber peeking on one side
+  - Why: Over-under with a teammate gives double angles and Jett's tools let you get on top.
+  - VOD check: Look at whether Jett uses vertical pathing with a teammate.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FZESsnkwUyw&t=605s)
+- **B0321** [Agent usage] Pop the Seekers so they follow the Chamber, and flash while he shoots at the seeker.
+  - When: Skye against a Chamber with an Operator.
+  - Why: The Chamber has to shoot the seeker, which opens him to the flash; this is very annoying for an Operator player.
+  - VOD check: Check whether Seekers and flashes are combined against an Operator player.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=308s)
+- **B0342** [Agent usage] Do not lurk just because you are a Sentinel; scale with your teammates. Lurking is fine if you like it.
+  - When: Playing Killjoy on attack and feeling you must lurk because you are a Sentinel.
+  - Why: Filling gaps and lurking on attack is inaccurate use of the role; filling gaps is what a Sentinel does on defense, but on attack scaling with teammates is also an option.
+  - VOD check: Check whether the Killjoy is lurking at times when the team needed them.
+  - Exception: Lurking is fine when the player chooses it.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=229s)
+- **B0361** [Agent usage] Vary the TP and sometimes put it at a forward angle to take the first angle and force utility; buy the Shorty to answer a diver dropping in.
+  - When: Chamber on defense against a Waylay dive.
+  - Why: Forcing early utility out of them and a shotgun against a shotgun is solid; the forward TP risks being dived.
+  - VOD check: Check whether the TP is always in the same place and whether a Shorty is bought versus a diver.
+  - Look for on screen: Across defense rounds against dive agents, check on the minimap whether Chamber varies his teleport marker across forward A-site angles rather than keeping it in the same passive spot, and check the buy HUD for a Shorty.
+  - Exception: A forward TP can be dived by Waylay.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=231s)
+- **B0364** [Agent usage] Decide ahead how much your TP is worth versus that comp; trading it for two enemy abilities (Prowler and slide) is probably worth it.
+  - When: Chamber playing aggressive in lobby against a specific comp or team.
+  - Why: It changes the execute and gives information one to two seconds earlier, so the Molotov for the choke can be used.
+  - VOD check: Check when the player uses TP in lobby.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=343s)
+- **B0368** [Agent usage] Stand in the open and tank the Prowler, then TP out slightly before it hits you so you are not blinded.
+  - When: Chamber when the enemy has no flashes and uses Prowler.
+  - Why: Many players peek before the Prowler is broken; waiting on the TP wastes the Prowler.
+  - VOD check: Check how long the player stands before the TP.
+  - Exception: If the enemy has flashes this does not work.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=470s)
+- **B0370** [Agent usage] Take more first picks and play up; tell the Waylay to shoot the Prowler for you; make the enemy communicate and think.
+  - When: Chamber on defense against a dive comp where the player is too passive.
+  - Why: They cannot force you away: they cannot flash you; the teammate helps you in fights.
+  - VOD check: Check whether the player starts too deep.
+  - Exception: If Neon slides or Waylay dashes immediately it is a win.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=552s)
+- **B0404** [Agent usage] Activate yourself: put the TP off the barrier in a corner and TP across or into mid, and ask Sova for a dart or drone above the smoke before you TP into the smoke.
+  - When: Veto running back and forth in the start of a round.
+  - Why: Taking initiative with your TP lets you dodge an ult or kill people who run past.
+  - VOD check: Check whether the player uses the TP early.
+  - Look for on screen: Check whether the player places the TP off the barrier to move toward mid/smoke early instead of shuffling passively.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=i4OskUOAS7w&t=405s)
+- **B0444** [Agent usage] Look at the mini-map, jiggle and make yourself big so the enemy has to look at you; if they do not, kill them.
+  - When: Duelist entering while teammates (Waylay, Chamber) have not arrived yet.
+  - Why: It forces attention on you and gives teammates time to come around.
+  - VOD check: Check whether the player uses the mini-map to time the entry with teammates.
+  - said by bonkar (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=A7j5PtROtJw&t=172s)
+  - ⚠ Coaches disagree: Jiggle and make yourself big versus swing instead of jiggling
+- **C0037** [Agent usage] You do not always need Headhunter and Trademark; you can take a Trademark and Headhunter light shield with a Classic. Place the teleport in the right corner of the choke point so it lets you take any fight with teammates
+  - When: You play Chamber on an execute into a cramped site like Lotus C
+  - Why: Claustrophobic sites favor the Classic triple shot
+  - VOD check: Check teleport placement and weapon choice
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=600s)
+- **C0084** [Agent usage] Still take the fight: use the teleport peeker advantage for a dead-zone shot with the Headhunter. Do not skip a safe chance to get a kill
+  - When: You are Chamber with a teleport and Headhunter and you just spent shots from the Outlaw, and one enemy position is already known
+  - Why: Every safe opportunity you skip is a missed opportunity
+  - VOD check: Look for passive rounds where the Chamber had the teleport and Headhunter ready but did not take a safe shot
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=74s)
+- **C0085** [Agent usage] Do not lose the timing to fight with teammates by reloading; the Headhunter reload is about 3.8 seconds. Pull the Headhunter out and go fight with the team
+  - When: Chamber teammates are moving out to fight and your Headhunter is not loaded
+  - Why: Treat the Headhunter like any other weapon (Operator, Vandal, Phantom); there is no time for a long reload when enemies are already out
+  - VOD check: Look for reloading while teammates are in contact
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=108s)
+- **C0096** [Agent usage] Practice having a finger on the teleport key while you shoot, so you teleport as the bullet leaves the weapon. Do not commit to the fight
+  - When: You take a peek with a one-tap weapon (Guardian, Headhunter, Marshal, Outlaw or Operator) with Chamber teleport
+  - Why: Fast teleport keeps you alive and gives you a free kill
+  - VOD check: Check the time between the shot and the teleport
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=795s)
+- **C0122** [Agent usage] Do not be afraid to take space with your most aggressive teammates: use the wall to block the enemy vision at the back and tunnel teammates toward the site, then protect them and play a refrag together
+  - When: You play a Sentinel such as Sage
+  - Why: Sentinel support helps aggressive teammates
+  - VOD check: Look for Sage wall used to block enemy vision on execute
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ibdzEGPZGi4&t=725s)
+- **C0130** [Agent usage] Treat it as a Raze satchel on steroids, not a Jet dash: for example from Haven A main into A tower or from tower into A short on retakes. Do a super dash by placing the anchor about 30 to 45 degrees from where you want to end up, then turn about 45 degrees further so the anchor is at the edge of the screen and press S plus D or S plus A for a sideways extended dash; jumping before activating levitates and extends distance
+  - When: You use Hush's dash (flow) to reach positions
+  - Why: The super dash gives extra distance and lets you execute through smokes and reach positions otherwise unreachable
+  - VOD check: Look for dashes in a straight line versus super dashes
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=5-lxi2vn3fY&t=674s)
+- **C0131** [Agent usage] Place the anchor close to the wall low at the ground, then use W plus A or W plus D to gain faster momentum and delete the enemy (a fast Raze-style Ferrari peak); no super dash needed. You can also dash on top of boxes (for example a cubby on the seaside) and cancel the inaccuracy by crouching and looking slightly to the side
+  - When: An enemy is stuck in a corner and you play Hush
+  - Why: Very hard for enemies to react to
+  - VOD check: Look for anchors placed on the wall or ground for a fast peek
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=5-lxi2vn3fY&t=749s)
+- **C0135** [Agent usage] Throw it as a delayed flash that explodes as you enter the site, and develop lineups because the trajectory is identical to Killjoy nanoswarm; or drop it behind yourself on the ground as a delayed pop flash and peek with it; or throw it as a bouncing grenade and use a fake and reactivate it to flash enemies in a window
+  - When: You are executing or taking space with Hush flash
+  - Why: Enemies must look toward the flash and if they do not kill you in less than a second they are blinded
+  - VOD check: Look for lineups used on execute and pops timed to the peek
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=5-lxi2vn3fY&t=1101s)
+- **C0151** [Agent usage] Use the wall to block the enemy vision and space during executes, and hit the slow orbs as the enemies go for their execute so you separate enemies into two groups; use a second slow orb to slow their push while you remove a pin and play a refrag with teammates
+  - When: You play Sage on attack in the executes
+  - Why: Separating and slowing the enemies gives your team the numbers
+  - VOD check: Check slow orb timing on enemy pushes
+  - Exception: Sage is goated on this map per the coach; Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=398s)
+- **C0152** [Agent usage] Place the wall and hide behind it as the enemies move in, which also blocks recon abilities, and destroy enemy flashes and recon abilities yourself in solo queue; one or two rounds per half you can pick free kills from this wall outplay
+  - When: You play Sage on defense
+  - Why: Wall gives cover from recon and the surprise outplay
+  - VOD check: Check whether the player destroys enemy utility
+  - Look for on screen: Look for Sage angling her wall preview diagonally from a corner edge to create a hide spot blocking the hallway lane.
+  - Exception: Do not rely on teammates to destroy enemy utility.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=439s)
+- **C0161** [Agent usage] Do not overdo this outplay; use it only two or three times
+  - When: You use the Sage wall to boost yourself on top and take kills
+  - Why: Enemies will learn to prefire or pre-aim you
+  - VOD check: Check how often the same wall boost is repeated
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=790s)
+- **C0236** [Agent usage] Chamber, Iso and Jet are the best agents to tank the Raze ultimate (shield, dash, teleport); play a more passive setup that still gets a kill and lets you dodge or tank the ultimate; teleport away after the kill and reset the teleport
+  - When: The enemy Raze has her ultimate and you choose an agent or setup
+  - Why: Escape tools dodge the ultimate
+  - VOD check: Check setup choice into enemy ultimates
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=633s)
+- **C0238** [Agent usage] Put the Trademark for flanks and lurks, place the teleport in a corner so you can fight enemies on tower if your team goes there; support your teammates when they run it down and fight together
+  - When: You play Chamber on a first round attack execute with a Bandit
+  - Why: Chamber setup supports teammates
+  - VOD check: Check setup placement
+  - Look for on screen: On a Split attack execute with Chamber, check that the Trademark trip is placed across the Sewers doorway choke to catch flanks and lurks.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=753s)
+- **C0277** [Agent usage] Use the teleport to get onto a secondary off angle or safe angle from which you can take a second pick
+  - When: Playing Chamber after getting a first pick
+  - Why: Efficient teleport use lets you follow the first kill with another pick from an angle enemies do not expect
+  - VOD check: Check that after a Chamber kill he teleports to a safe off angle instead of staying on the same spot
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=10s)
+- **C0367** [Agent usage] Play semi-aggressively with a teleport setup that lets you surprise enemies on timing, and cover the teleport spot with your Trademark so you cannot be killed there
+  - When: Playing Chamber on attack or defense
+  - Why: The setup gives a safe trading position with teammates and a safe reset
+  - VOD check: Check where the teleport is placed and whether it is covered
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=50s)
+- **C0378** [Agent usage] Chamber and the Operator work well because you can abuse the peeker's advantage and one body shot is one kill, rather than gambling on headshots
+  - When: Choosing a weapon or agent on high ping
+  - Why: Operator is the most consistent weapon on high ping
+  - VOD check: Check ping against agent and weapon
+  - Exception: Only on high ping.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=511s)
+- **C0384** [Agent usage] Play more passively with the Operator but with teleport available take fights and peeks without fear
+  - When: Playing Operator on attack as Chamber
+  - Why: The teleport gives a safe reset
+  - VOD check: Look for Operator deaths
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=716s)
+- **C0417** [Agent usage] Be hard about when you use the updraft and for what, and make every execute an dash execute, and avoid using the updraft to scout
+  - When: Playing Jett against an enemy Cipher
+  - Why: A Cipher on the site makes updraft scouting costly
+  - VOD check: Check updraft use versus Cipher
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=520s)
+- **C0443** [Agent usage] Use the freedom the agent gives: lurk, flank, anchor sites or play with the team, use the teleport as a free potential kill and abuse the free Operators
+  - When: Playing Chamber in ranked solo queue
+  - Why: Your team is not reliant on what you do, and the Operator is a very strong weapon everyone should master
+  - VOD check: Check whether Chamber uses teleport and Operator for solo impact
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=236s)
+- **C0445** [Agent usage] Use him both aggressively with cages and cameras to take space on attack, and passively with lurk and flank play on defense
+  - When: Playing Cipher in ranked
+  - Why: He is a versatile sentinel playable on every map
+  - VOD check: Check how Cipher is used on attack and defense
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=357s)
+- **C0446** [Agent usage] Expect difficulty because you cannot cover flanks and lurks well and the attack side is weak, so avoid mixing it into solo play on maps that need it
+  - When: Playing Deadlock as a solo sentinel
+  - Why: Sound sensors are worse than motion sensors for covering flanks, and the wall is a worse Sage wall
+  - VOD check: Check Deadlock use on attack
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=402s)
+- **C0451** [Agent usage] Expect strong defense and weaker attack, and play her more as you rank up
+  - When: Playing Killjoy
+  - Why: On defense players are reluctant to destroy her utility, but on attack she can be useless; the higher the rank the more valuable she is
+  - VOD check: Check attack results
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=X7lJ3hPUEoY&t=751s)
+- **C0492** [Agent usage] Aim for double controller or double initiator and avoid double sentinel
+  - When: Composition on Summit
+  - Why: It is a brawl map; in solo queue you may not get it and Viper cannot be a solo controller on defense
+  - VOD check: Check comp
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2297s)
+- **C0494** [Agent usage] Use turret and nanoswarm to cover chokes, ultimate covers a site
+  - When: Playing Killjoy on Summit
+  - Why: Covers crossfires
+  - VOD check: Check use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2780s)
+- **C0495** [Agent usage] Play Sage only with a second sentinel, not as the only sentinel
+  - When: Playing Sage on Summit
+  - Why: You need info on B main, mid, A short and A main and cover flanks
+  - VOD check: Check comp
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=2905s)
+- **C0508** [Agent usage] Combine a cage and an early trip wire with waiting around a corner, and when an enemy trips it activate the smoke and kill the revealed enemy
+  - When: Using Cipher trip wires on attack-like aggressive setups
+  - Why: The trip reveals and tags the enemy so you get a kill through smoke
+  - VOD check: Check trip wire setups
+  - Exception: Patch/meta dependent (video date): the reveal speed buff.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pc9AXMW6zso&t=39s)
+- **C0511** [Agent usage] Be tricky with wall setups so that enemies feel pressured and do not know where you are, rather than placing the same mid wall every round
+  - When: Playing Sage in ranked solo queue
+  - Why: Predictable walls are just destroyed and give no value
+  - VOD check: Check whether wall placements vary
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pc9AXMW6zso&t=398s)
+- **C0563** [Agent usage] Make sure good smokes cover key choke points before you enter the site; do not dash or smoke-dash into a site overexposed to many angles; know the basic sentinel setups on every map (for example ask a Cipher for trips on B execute, default and A push)
+  - When: Playing Jet on attack and the controller has a bad or no smoke setup
+  - Why: A Jet needs cover before entering and you cannot blame teammates after entering overexposed
+  - VOD check: Look at whether the Jet enters before smokes or sentinel utility are placed
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=0s)
+- **C0632** [Agent usage] Prefer agents with high solo carry potential (such as Tejo, Omen, Jet, Raze, Veil, Chamber) in low elo (Iron 1 to Diamond 3) and consider team play controllers like Miks only in medium elo (Ascendant 1 to Immortal 2) where coordination can be expected
+  - When: Picking a main agent in ranked solo queue
+  - Why: In low elo teammates cannot use your support utility value, and Miks is team oriented rather than solo carry
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026); semi-aggressive support players or Clove and Brimstone mains may like Miks.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TOFSAVqvQf4&t=591s)
+- **C0637** [Agent usage] Controller suits players who like to think, play passive and aggressive and have strong macro and map awareness; duelist is the hardest carry role for first blood and numbers advantage and suits mechanically strong players who like split-second decisions; initiator is the most supportive, strategic role for team players; sentinel suits passive, slow, methodical players who like creative utility and have good timing sense
+  - When: Choosing a role to fit your playstyle
+  - Why: Each role fits a playstyle and teams need a good controller on every map
+  - VOD check: Check whether the player's habits match the role they play
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=210s)
+  - ⚠ Coaches disagree: duelist called easiest carry versus hardest carry role
+- **C0645** [Agent usage] Use the teleport for the initial duel to take space, info, first contact and the first pick; use Trademark to reveal enemies, cover flanks and lurks; Chamber relies heavily on mechanical skill
+  - When: Playing Chamber in ranked
+  - Why: The teleport gives the value; the Operator ultimate and Sheriff make a strong weapon economy
+  - VOD check: Check whether the Chamber teleports for first contact or for escape
+  - Exception: Patch/meta dependent (2026): bottom of S tier; not for every player.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=960s)
+- **C0647** [Agent usage] Pick Cypher or Chamber if you want a sentinel; play aggressive with cages and a shotgun, or passive; place trips in tricky spots because in low elo players rarely react in time to destroy them
+  - When: Playing Cypher in ranked
+  - Why: Cipher's kit is versatile for info, space and both playstyles
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): top of A tier after trip wire nerfs.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=1242s)
+- **C0655** [Agent usage] Do not rely on Killjoy on many maps; use turret to reveal and nanoswarm to deny peeks and rotations, and play where the range of utility fits
+  - When: Playing Killjoy in ranked
+  - Why: Her utility range is small and about seven or eight of the twelve maps are weak for her; she has low solo carry potential
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): bottom of B tier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=2133s)
+- **C0660** [Agent usage] Avoid Reyna (play Iso instead), Sage (other sentinels offer more) and Skye (better initiators exist) for ranked solo improvement
+  - When: Considering Reyna, Sage and Skye
+  - Why: Reyna is nerfed and depends on kills; Sage is too passive and gives no info; Skye's utility is easy to destroy and gives less value
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): all C tier.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=2721s)
+  - ⚠ Coaches disagree: Iso recommended for ranked improvement versus Iso to be avoided as a main
+- **C0663** [Agent usage] Avoid Veto in solo queue; his teleports and interceptor are noisy and easy to destroy while Choke Hold covers little space
+  - When: Considering Vyse or Veto in ranked solo queue
+  - Why: He tries to be everything but excels at nothing
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): C tier (agent name garbled in captions).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=3271s)
+- **C0665** [Agent usage] Place flashes or Razorvine in higher spots where enemies cannot immediately see them rather than on the ground in front of them, and deny space and rotations with Razorvine
+  - When: Playing Vyse in ranked
+  - Why: Spot is easy for enemies to see otherwise
+  - VOD check: None.
+  - Exception: Patch/meta dependent (2026): bottom of B tier; agent name garbled in captions (Vyse).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7y7GiOdIYqc&t=3586s)
+- **C0818** [Agent usage] Do not sit passively around the Teleport watching teammates die; use it for initial space and safe fights, and reset it if it is not useful; play with your teammates, refrag and get impactful kills
+  - When: Playing Chamber on attack after setting a Teleport
+  - Why: The Teleport is an escape and space tool like Jett dash; your priority is winning the round with your team, not staying near the circle
+  - VOD check: Check whether the Chamber stays idle around the Teleport while teammates fight
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=140s)
+- **C0854** [Agent usage] Prefer agents that are consistent, versatile and self-sustainable, such as Phoenix, Omen, Clove, Chamber, Jet, Reyna and Raze, which have consistent setups, can handle many scenarios and create outplays on their own
+  - When: Picking an agent to play in ranked solo queue
+  - Why: In solo queue you cannot rely on teammates, so a kit that works on its own makes you more reliable
+  - VOD check: Check whether the agent chosen has a solo-viable kit for the player's situation
+  - Exception: Team-play agents can be strong when the team coordinates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2l2xO0OVVDE&t=45s)
+- **C0862** [Agent usage] Chamber is strong for solo queue because his global Trip covers the flank and lurk, his Teleport gives a second chance to take another fight in low and medium elo, he works off angles and vertical positions, and he has a free sniper ultimate when utility is low
+  - When: Playing Chamber in solo queue
+  - Why: It makes it easier to make solo space, take solo picks and dodge abilities
+  - VOD check: Check whether the Chamber uses Trip for flank cover and Teleport for a second fight
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=481s)
+- **C0863** [Agent usage] Cipher is the best true sentinel to main from Iron 1 to Radiant: two trips cover flanks and the post-plant, two smokes, one-way smokes, ultimate reveal and a camera for info and aggression; be creative with trip placement because even high elo players often fail to destroy them in time
+  - When: Choosing a true sentinel for ranked
+  - Why: Cipher gives a solo player flank cover and a lot of flexible info
+  - VOD check: Check whether the Cipher uses trips creatively and covers flank and post-plant
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=630s)
+- **C0864** [Agent usage] Do not main Deadlock or Sage as a solo sentinel in solo queue; use them only in high elo (after Immortal 3) on some maps or as a secondary sentinel paired with another that holds flanks and lurks, for example Chamber, Veto or Vyse
+  - When: Playing Deadlock or Sage as a solo sentinel
+  - Why: They lack solo carry impact, versatility and flank cover
+  - VOD check: Check whether the sentinel on the team can cover the flank
+  - Exception: Patch/meta dependent (2025 agent tier list)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QLUEV6ilvqA&t=706s)
+- **C0889** [Agent usage] Do not engage a Sage with a 1v1 at 100 HP; use a smoke and fake Shrouded Steps, Paranoia or fake ultimate and pressure her; do not let her get to garage to revive an ally; this should be your autopilot reaction
+  - When: Omen 1v1 clutch vs a Sage who can revive
+  - Why: Omen is picked to apply pressure, and a plain duel gives away your advantage
+  - VOD check: Check whether the Omen uses fakes and smokes in clutches
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=1392s)
+- **C0904** [Agent usage] Get info first (jump spotting, jiggle peeking, utility), and when an enemy is stuck on the site, pop the ultimate yourself while dashing toward the enemy so he is hindered and you get a free kill
+  - When: Using Vyse (Veil) ultimate on a stuck enemy
+  - Why: The pop time is fast now so it is easier to hit an enemy you already know the position of
+  - VOD check: Check whether the player uses the ultimate with info on a known enemy
+  - Exception: Patch/meta dependent (late 2025 patch)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tHinNdWvBnA&t=868s)
+- **C0907** [Agent usage] Place it hidden in a corner above enemies, not in an obvious position; even when seen it still gives info that enemies are on the spike
+  - When: Placing a Cipher camera
+  - Why: Cameras are easy to spot but still give info
+  - VOD check: Check whether the camera placement is hidden
+  - Exception: Patch/meta dependent (late 2025 patch)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tHinNdWvBnA&t=1515s)
+- **C0910** [Agent usage] Play Veto only with strong awareness and game sense because every ability has a timer and the margin of error is tight; think two or three steps ahead before using any ability; he is not recommended below Gold or Platinum but works in any rank above that
+  - When: Deciding whether to play Veto
+  - Why: He has a high skill ceiling and is less versatile and self-sustainable than Omen, so low-awareness players struggle
+  - VOD check: Check whether the Veto player plans ability timings ahead
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=36s)
+- **C0911** [Agent usage] Veto is strongest on claustrophobic maps with lots of utility dumped through tight chokes, like Ascent and Bind; he is weakest on open maps with many entrances, such as Breeze and to a degree Haven
+  - When: Choosing a map for Veto
+  - Why: His Interceptor can negate utility-heavy executes through tight corridors, but open maps have too many chokes to cover
+  - VOD check: Check the map choice for Veto
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=76s)
+- **C0912** [Agent usage] Pair Veto with agents that have aggressive utility such as Omen, Yoru, Jet or Breach, and combine his Teleport with teammates' utility to execute together rather than walking through chokes; he can work with any composition, even as solo sentinel
+  - When: Choosing team composition around Veto
+  - Why: Aggressive utility plus his Teleports allow combined executes
+  - VOD check: Check the composition around Veto
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=196s)
+- **C0913** [Agent usage] Place a Teleport at the start of the round for fast rotations, flanks and lurks, and teleport back to teammates if the flank fails; for executes place the first Teleport on an off angle and the second elsewhere about two seconds before the execute, use Interceptor, teleport in together with teammates, and use the second Teleport to reset; timing is crucial because enemies see the Teleport on the ground
+  - When: Using Veto Teleport on attack
+  - Why: Teleports let you lurk or execute and then reset to your team
+  - VOD check: Check the Teleport timing and placement relative to the team execute
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=563s)
+- **C0914** [Agent usage] Place one Teleport on an off angle or in a bomb site and the second near the other site, for example on the tower or a corner, then play mid or market so you can support both sites quickly; use three to five off angles to fight safely before a 50/50
+  - When: Using Veto Teleports on defense, for example on Ascent
+  - Why: Two Teleports give fast rotations to support both sites
+  - VOD check: Check the Teleport positions on defense
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=686s)
+- **C0918** [Agent usage] Use it to tank enemy ultimates or utility, such as standing in Brimstone ultimate and killing with a Vandal or Phantom, or running through Breach ultimate with a teammate to reach a site; take many small duels in tight corridors and off angles and regen between fights; it does not counter Jett knives or Chamber Operator
+  - When: Using Veto ultimate
+  - Why: The ultimate gives immunity to abilities and regen between fights for the whole round
+  - VOD check: Check whether the ultimate is used to tank utility and take many duels
+  - Look for on screen: When the Veto ultimate ("EVOLUTION") bar is active above the health HUD, check whether the player uses it to push through enemy utility and take consecutive duels rather than playing passively.
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=1191s)
+- **C0925** [Agent usage] Pick Cipher or Chamber as sentinel, Gekko (then Breach or Fade) as initiator, Omen as controller, and Jett or Yoru as duelist; avoid Vyse and Sova below Immortal 1 and avoid double controller (Viper) below Immortal 3
+  - When: Solo queue pick on Corrode, rank below Immortal 1
+  - Why: Cipher tripwires and camera suit the paper-thin walls and setups; Chamber's teleport covers a choke; Gekko is versatile and self-sustaining; Omen has the highest win rate; Yoru teleports solve the slow rotations; Vyse and Sova are hard to carry with and double controller costs win rate in lower lobbies
+  - VOD check: Check the agent picks against the map and the player's rank and whether the pick fits the team
+  - Exception: Patch/meta dependent (Corrode guide). Almost any agent can work on this map; Sova is strong at Immortal 1 and above, Vyse is strong at Immortal 1 and above, and Clove or Astra are alternatives at high rank.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=30s)
+- **C0979** [Agent usage] Choose the agents that suit your play style and not just the tier list: a mechanically strong player can pick Iso, Chamber or Clove; a passive player with strong lurking and clutch timings can pick Cypher
+  - When: Player choosing an agent pool
+  - Why: No perfect agent pool exists, and the best pick is the one that fits the player's strengths
+  - VOD check: Check whether the agent fits the player's strengths
+  - Exception: Patch/meta dependent (video 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lQXeS_mr2EQ&t=2735s)
+- **C0991** [Agent usage] Choose agents by play style rather than role category: for a Yoru main (misdirection, repositioning, mind games) the best secondary is something like Omen rather than Cipher; Chamber and Killjoy are both sentinels but support very different play styles
+  - When: Player picking a secondary agent or choosing agents by role
+  - Why: Agents sharing patterns and instincts let you carry experience across and learn win conditions faster
+  - VOD check: Check whether the agent pool shares a common play style
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kfwmxAVeMbA&t=300s)
+- **C0994** [Agent usage] Pick agents that fit your personal strengths: if you win most 50/50 duels, Reyna and Iso are good one-tricks even though they are not the best for overall growth; also do not play aggressive-style agents if you are passive, or passive agents if you are aggressive (for example Cipher or Killjoy for an aggressive player, or Omen and Jett if you do not thrive in chaos)
+  - When: Player picks agents based on their strengths
+  - Why: Playing to your strengths and abusing them is the fastest way to rank up
+  - VOD check: Compare the player's play style and agent
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kfwmxAVeMbA&t=560s)
+- **C1025** [Agent usage] Do not main Chamber above Immortal 3; the teleport takes a bit long and you die in the middle of teleport even after a one second fight; Omen is a better choice there; Chamber is still strong in low and medium elo if mechanics are above average
+  - When: Chamber main in high rank
+  - Why: Players above Immortal 3 have reaction time and mechanics that punish the teleport delay
+  - VOD check: Check deaths mid-teleport
+  - Exception: Patch/meta dependent (video date unknown).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1425s)
+- **C1064** [Agent usage] Do not play Cypher too passively as a pure sentinel; on attack you do not need to lurk and flank every round; use several play styles such as the Judge, cages in the face of enemies and the camera as bait to aggress the enemies
+  - When: Playing Cypher in solo queue
+  - Why: Players tend to develop a bad passive play style with him
+  - VOD check: Check whether the Cypher player is passive or active
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1130s)
+- **C1065** [Agent usage] Understand that her sound sensors cannot be used like normal sentinel utility; she is a hit-or-miss hybrid sentinel
+  - When: Playing Deadlock
+  - Why: Her utility is not the same as a normal sentinel's
+  - VOD check: None in footage
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1200s)
+- **C1071** [Agent usage] Consider Killjoy where the map needs her (Icebox, and she is also a meta pick on Ascent and good on Fracture) from Ascendant 1 up
+  - When: Playing Killjoy
+  - Why: She has fewer options than Cypher in solo queue because of the many counters and nerfs
+  - VOD check: Check map-specific agent selection
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1560s)
+- **C1074** [Agent usage] Learn double satchel settling for about 30 minutes in a custom server; use grenades, boom bot, satchels and ultimate to take kills without seeing enemies, and one grenade can wreck a Cypher setup on any site
+  - When: Playing Raze
+  - Why: Raze is self-sustaining and beginner friendly
+  - VOD check: Check satchel use
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=1790s)
+- **C1076** [Agent usage] Remember his utility activates after about 1.5 to 2 seconds, so play him in a specific way with a specific mindset; his guided salvo can clear sentinel setups from afar and drone, suppress and recon are useful; he works best with team play
+  - When: Playing Tejo
+  - Why: His utility is strong but slower than other initiators
+  - VOD check: Check how Tejo utility timing is used
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=2025s)
+- **C1078** [Agent usage] Do not rely on Vyse for attack; she has weak attack utility (wall dodgable with Jett updraft or Reyna, easy to destroy vines, and enemies wait around corners); she is strong with teammates in high-low lobbies and pro play
+  - When: Playing Vyse on attack
+  - Why: Her attacker-side utility is not strong enough
+  - VOD check: Check Vyse attack results
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=2180s)
+- **C1079** [Agent usage] Play her in a cheesy way on claustrophobic maps with careful dashing and teleport; her teleport works in mid-air, so shotguns and Chamber and Jett setups can be abused safely
+  - When: Playing Veil
+  - Why: Veil lacks cover when taking space on attack so you must be careful where to dash
+  - VOD check: Check Veil positions on claustrophobic maps
+  - Exception: Patch/meta dependent (2025 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=RGUzSmbVXYc&t=2300s)
+- **C1205** [Agent usage] Use the teleport to bait enemy utility or to dodge it. While you have it you can play a bit more aggressive and make enemies waste abilities before teammates die to them. Always pay attention to the teleport reset time and use it when you expect a gunfight.
+  - When: Playing Chamber with teleport available on attack.
+  - Why: Dying without using the teleport means you could have done better.
+  - VOD check: Check whether the player dies with teleport unused.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=39s)
+- **C1225** [Agent usage] Use refract to escape rocket and ultimate damage, since you are invulnerable while traveling back. It also works mid-jump, unlike Chamber's teleport.
+  - When: Waylay is about to take damage from a big projectile or ultimate.
+  - Why: Invulnerable during the return.
+  - VOD check: Check whether the player escapes damage with refract.
+  - Exception: Suppression such as Kay/O chaos knife blocks it.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JqbHh3ymnjk&t=119s)
+- **C1232** [Agent usage] Move in clearing angles, and if you see an enemy and are not ready, reactivate refract and go back. You are fully invulnerable while returning, so ultimates such as Raze and Killjoy cannot hurt you. Getting two kills refreshes refract so you can use it two or three times in a round.
+  - When: Playing Waylay and getting into an unexpected fight while moving into a site.
+  - Why: Refract is a safe reset and info tool.
+  - VOD check: Check whether Waylay uses refract to retreat instead of dying.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Aci3fKRYDss&t=37s)
+- **C1279** [Agent usage] Use game knowledge and previous round information: bombard the positions enemies played before and enemy Sentinel setups from previous rounds. With no info pressure the most common locations on that site, before teammates move out of choke points. Develop default Tejo setups for each site and map.
+  - When: Tejo on attack with super aggressive teammates and no time to scout.
+  - Why: Enemies are repetitive.
+  - VOD check: Check utility timing relative to teammates.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=518s)
+- **C1293** [Agent usage] Suppress cannot cancel abilities already deployed (Cipher, Killjoy, Viper, Skye, Phoenix, Vyse ultimate) but can cancel or prevent abilities being deployed (Jet, Neon, Raze, Sova, Gecko, Chamber ultimate) and disables their utility for 7 seconds. Yoru is invincible inside his ultimate and is the best counter.
+  - When: Using suppression from Tejo drone.
+  - Why: Know what suppress can stop.
+  - VOD check: Check suppress targets.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=281s)
+- **C1297** [Agent usage] Use guided salvo to destroy any utility including Killjoy ultimate and Cipher setups (not Sage or Deadlock wall), cancel Gecko ultimate and counter Sova ult if you know the location. Against Chamber, put one rocket on the teleport and one on him. Players cannot heal while being bombarded.
+  - When: Salvo against specific abilities.
+  - Why: One projectile destroys most setups.
+  - VOD check: Check counters.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=755s)
+- **C1298** [Agent usage] Make death traps with Vyse walls, and bombard enemies tagged by Cipher tripwires, Deadlock sensors or Vyse razorvine. Remember rockets need to travel and have a 2 second delay, so teammates should delay their utility by 1 to 1.5 seconds, and you need a clear path for rockets.
+  - When: Defending with Tejo and Vyse or Cipher, Deadlock tags.
+  - Why: Delay and path matter.
+  - VOD check: Check utility timing with teammates.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=835s)
+- **C1301** [Agent usage] Tejo is a strong counter on open maps such as Abyss and Breeze against meta agents such as Cipher, Deadlock and Viper but not the best pick on those maps. The best maps are the claustrophobic ones: Bind, Sunset, Ascent, Split. On Fracture, Lotus, Haven, Pearl and Icebox he has decent solo carry potential.
+  - When: Choosing Tejo by map.
+  - Why: Map layout suits his delayed abilities.
+  - VOD check: Check agent-map fit.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=1147s)
+- **C1303** [Agent usage] Fire the stealth drone so its large radius tags every enemy in line of sight, which reveals and suppresses them, then enter behind it.
+  - When: Tejo attacker about to enter a site that has defender sentinel or controller utility
+  - Why: Suppressed defenders cannot use their abilities to hold the push, and the drone is not seen so defenders do not know where you are coming from.
+  - VOD check: Look for the drone landing in the middle of the site and defenders being revealed and suppressed, with teammates entering right after.
+  - Exception: Patch/meta dependent (January 2025, Episode 10 Act 1 new agent Tejo). The drone only tags enemies in line of sight, not behind walls.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9q5F31dkMcw&t=878s)
+- **C1356** [Agent usage] Use the trip to reveal enemies, not just tag them. Place it so you get a large circle to play around while it still gives info, and so it is hard for enemies to smoke or walk past it. On a Haven C execute, place it where it still works while you support the back site or the post-plant.
+  - When: Placing the Chamber Trademark trip
+  - Why: A trip placed in a spot that is hard to cross keeps giving flank information for the whole round.
+  - VOD check: Look for trips that are easy for enemies to smoke off or pass, or that stop covering the flank during the execute.
+  - Look for on screen: On Haven C side, check whether Chamber's Trademark trip is placed where it remains active and hard to smoke or walk past while the player supports back site or post-plant.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=196s)
+- **C1357** [Agent usage] On attack use the trip as a recon tool instead of covering flanks, and on defense cover the choke points that your main sentinel is not covering.
+  - When: Playing Chamber as a secondary sentinel
+  - Why: It adds information the main sentinel does not already give.
+  - VOD check: Check whether the trip overlaps with the main sentinel's coverage.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=235s)
+- **C1358** [Agent usage] Reset the trip, and reset it also when it is no longer useful and use it for a different purpose. On attack during the post-plant it can distract enemies.
+  - When: Your Chamber trip has been inactive for more than 3 or 4 seconds
+  - Why: That is enough time for enemies to pass it, and lurkers who see an inactive trip gain confidence to take space. A reset also gets it ready sooner for retakes. If the enemy destroys it you cannot use it again that round.
+  - VOD check: Look for trip that stays inactive for long periods and for trips destroyed by enemies.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=250s)
+- **C1364** [Agent usage] Place the teleport if there is even a 5 percent chance you will fight or you are moving through enemy territory. Every time you die without having used your teleport before the fight, you could have done better.
+  - When: Chamber with the first teleport available
+  - Why: Teleport gives you a safe way out of the fight, same as Jet's dash.
+  - VOD check: Check for deaths where the teleport was never placed.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=611s)
+- **C1365** [Agent usage] Stay in the fight for only one bullet or one burst, then teleport to reset for the next fight. Reset the ability when you leave its range or it is no longer useful, so you have it sooner.
+  - When: In a gunfight with the Chamber teleport ready
+  - Why: Overcommitting and teleporting late can mean you die mid-teleport, and this mostly happens against strong aimers in high elo.
+  - VOD check: Look at how many bullets are fired before the teleport is used.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=653s)
+- **C1366** [Agent usage] Use the Chamber ultimate.
+  - When: 1 versus 1 against an enemy with an Operator whose location you know
+  - Why: It is a better operator that is faster and has faster scope in time.
+  - VOD check: Check for the ultimate used against a known Operator position.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=695s)
+- **C1376** [Agent usage] Maximize its efficiency. It should either grant another off angle, let you defend multiple areas at once, or let you quickly support teammates wherever you start the round.
+  - When: Using the Chamber teleport
+  - Why: It is a versatile movement tool.
+  - VOD check: Check whether the teleport position creates a second angle or support route.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=1347s)
+- **C1382** [Agent usage] Do not move more than needed inside the razor vines unless you really must leave that position, because every movement inside them deals heavy damage.
+  - When: Your team is caught in Vyse razor vines
+  - Why: Damage per tick when moving through the vines was raised, so leaving the center can cost around 80 to 100 health.
+  - VOD check: Check whether a player takes heavy damage by moving unnecessarily inside the vines.
+  - Exception: Patch/meta dependent (Patch 9.11, 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=p-4p7qK7GGs&t=396s)
+- **C1407** [Agent usage] Do not pick a sentinel on attack on Ascent unless your mechanics are excellent for 50 versus 50 fights.
+  - When: Playing a sentinel on attack on Ascent in solo queue below about 450 to 500 rank rating
+  - Why: If your duelists, controllers and initiators are weak it is hard to have impact, and 99 percent of players lack that mechanical level.
+  - VOD check: Check agent selection against team composition on Ascent attack.
+  - Exception: Very strong mechanical skill.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1128s)
+- **C1447** [Agent usage] Play Killjoy rather than Cypher on Ascent.
+  - When: Choosing between Killjoy and Cypher on Ascent
+  - Why: Killjoy is better than Cypher on this map.
+  - VOD check: Check agent choice.
+  - Exception: Patch/meta dependent (video date not stated).
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=165s)
+  - ⚠ Coaches disagree: C1447 play Killjoy rather than Cypher on Ascent, W2717 prefer Cypher over Killjoy
+- **C1456** [Agent usage] Clear the back of your team or give that info to teammates. Check for lurkers, clear the area, then go back and fight with teammates.
+  - When: After using Kayo knife as Cypher
+  - Why: One trip is not enough.
+  - VOD check: Look for backs of the team left unchecked.
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=768s)
+- **C1459** [Agent usage] Before engaging, apply pressure with utility: use a cage and an aggressive camera to reveal and distract, then cross with a second cage, then peek the distracted enemy and kill.
+  - When: Low health 1 versus 2 against enemies, you have Cypher with a close-range weapon
+  - Why: A camera distracts the enemy so you get an easy kill.
+  - VOD check: Look for utility pressure before engagement.
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1044s)
+- **C1473** [Agent usage] Leave the comfort zone for two to three months, drop the static agents and play Omen. Invest about 400 to 500 hours on Omen.
+  - When: Player is stuck and plays passive agents like Killjoy, Cypher and Viper
+  - Why: Passive agents give too few high-action fights so the player never learns what a good engagement is, while Omen forces you to think and improves other agents too.
+  - VOD check: Look at whether the player avoids contested fights.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=U072VASRsqM&t=165s)
+- **C1523** [Agent usage] For a Platinum player: use an agent pool tied to the map. On Bind use Omen with Chamber secondary, Ascent Omen main with Chamber secondary, Split and Lotus Omen with Chamber secondary, Breeze Chamber with Viper secondary, Icebox Chamber main, and Sunset Omen or Chamber. Omen works up to Immortal 3 with good play; above that Viper is better.
+  - When: Player picks agents on different maps and wants a pool
+  - Why: Pick agents that fit the map so utility and the teleport suit the layout.
+  - VOD check: Check agent choice against the map being played.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=394s)
+- **C1544** [Agent usage] If a teammate does not listen to the call, use your Omen ultimate or teleport to rotate yourself and pick up the spike; compensate mistakes in low and medium Elo.
+  - When: Teammate Killjoy does not rotate when asked
+  - Why: Low-elo teammates do not always listen to calls.
+  - VOD check: Check if the player adapts to teammates who ignore calls.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=1966s)
+- **C1588** [Agent usage] Gecko is the most versatile and self-sustainable initiator; Phoenix is simple and falls off higher (cannot destroy Sentinel utility, no gap-closing tool); Breach needs team play, so consider him from Ascendant 1 (stuns are hit or miss); Skye and KAY/O fall off; Reyna is optimal low and medium Elo but suboptimal in high Elo.
+  - When: Choosing a flash agent
+  - Why: Self-sustainability and versatility drive the ratings.
+  - VOD check: Check agent choice for the situation.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1098s)
+- **C1589** [Agent usage] Do not touch Cipher in low Elo as you develop bad habits; use him as a fill-in from Ascendant 1 to Immortal 2 and a good main in high Elo; Clove is self-sustainable; Brimstone is map reliant (best on Pearl, Fracture, Bind) and works best in a double controller setup; Viper as solo controller only on Breeze and Icebox; Astra not before Immortal 3; Sage only a fill-in; Harbor is the worst.
+  - When: Choosing an immobile agent
+  - Why: Low-value kits teach bad habits or leave you without retakes.
+  - VOD check: Check agent choice for map and Elo.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1265s)
+- **C1591** [Agent usage] Newcomers and players below Ascendant 1 should main movement and flash agents rated B plus or above; for duelists focus on Jett, Raze, Yoru, Neon; initiators Gecko, Breach, Fade or Sova; sentinels Cipher, Chamber, Killjoy; controllers Omen or Clove.
+  - When: Newcomers choosing a main
+  - Why: Matches the best learning agents for the Elo.
+  - VOD check: Check the agent fit.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9mFOklqFZD8&t=1508s)
+- **C1598** [Agent usage] Buy shorty, light shield, classic and head hunter, drop the shorty and place the teleport at short; start by jiggle-peeking main to bait for one kill, or peek from short, then reposition to short as enemies close in and teleport away to make a numbers advantage. If enemies push B, reset the teleport, pick the classic from the ground and retake with a ghost from teammates.
+  - When: Chamber first round on Ascent defense
+  - Why: Chamber cannot hold the site alone; his job is to create numbers for the team.
+  - VOD check: Check shorty drop, teleport and utility.
+  - Look for on screen: Look at the buy phase of the first defense round on Ascent: check what was bought (shorty, light shield, classic, Head Hunter), whether the shorty is dropped, and where the player heads afterward (short vs main).
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=403s)
+- **C1618** [Agent usage] Main Chamber on Icebox and Breeze for now and consider duelists like Jett or Raze, Gecko, Breach, Clove, Omen on Ascent where those agents work better.
+  - When: Player has about 200 hours and plays Chamber on Ascent
+  - Why: Match the agent to the map.
+  - VOD check: Check agent choice.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=2027s)
+- **C1676** [Agent usage] As a solo Sentinel buy a trademark and put the rest into Head Hunter; place the trademark where enemies cannot pass without destroying it (more visible but it still gives the info that enemies are behind you). With a second Sentinel such as Cipher or Killjoy skip the trademark and buy light shield, classic and four Head Hunter bullets.
+  - When: Chamber first round attack on Icebox pushing A
+  - Why: Even a destroyed trademark does its job of giving info; other placements can be smoked and passed.
+  - VOD check: Check the buy and trademark location.
+  - Look for on screen: Look at the first attack round on Icebox: check what is equipped and where the card-shaped ability (trademark) lands on the route to A; does it sit where enemies must destroy it to pass.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=362s)
+- **C1927** [Agent usage] Viper is needed on Breeze and Pearl and recommended from Ascendant 1; Brimstone is a necessity on Bind and Fracture and is easy to learn; Sage is needed on Bind and Split but avoid filling her until Immortal 3; Astra has low solo carry potential up to Immortal 3 but is powerful after
+  - When: Controller picks by map
+  - Why: Some maps have strong requirements for specific controllers
+  - VOD check: Check controller picks per map
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=603s)
+- **C1928** [Agent usage] Omen can be played as duelist, initiator, controller and Sentinel; Jett received heavy nerfs and is not recommended for Iron to Platinum 3 where Raze and Omen are better; Raze can clear angles and corners for teammates and create varied gunfights
+  - When: Choosing between Omen, Jett and Raze
+  - Why: Versatility suits the learning journey
+  - VOD check: Check agent choice
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=769s)
+  - ⚠ Coaches disagree: avoid Jett at low elo versus Jett among best agents to learn
+- **C1930** [Agent usage] Do not recommend before Immortal 1; after that learn to place Cypher on attack more aggressively rather than only lurking and dying alone; his trips are right now indestructible
+  - When: Playing Cypher
+  - Why: Lone lurking costs rounds
+  - VOD check: Check lurk frequency and aggressiveness of Cypher
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=847s)
+- **C1934** [Agent usage] Avoid them as mains when your goal is improvement because they engrave bad mentality and playstyle and teach little; Harbor needs high game knowledge, Iso lacks versatility and forces 50/50 duels, Deadlock was underpowered
+  - When: Agents with poor solo carry or poor lessons (Reyna, Sage, Sova, Harbor, Iso, Deadlock)
+  - Why: They do not build adaptiveness
+  - VOD check: Check whether the agent teaches adaptiveness
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=Wg99BhuYnc8&t=1160s)
+  - ⚠ Coaches disagree: Iso recommended for ranked improvement versus Iso to be avoided as a main
+- **C2019** [Agent usage] You can dodge the lockdown by teleporting about 2 seconds before it detonates, then cancel your teleport to surprise the enemies pushing the site
+  - When: You are stuck on the bomb site, have your ultimate, and an enemy Killjoy lockdown is incoming
+  - Why: The lockdown does not hit you if you teleport away in time
+  - VOD check: Omen is hit by the lockdown while holding his ultimate
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=320s)
+- **C2034** [Agent usage] Use Jett movement abilities to outmaneuver Reyna's ultimate and escape any scenario with smokes. Do not fall all the way back if your Brimstone will destroy the Killjoy ultimate, and wait to kill Reyna when she uses her ultimate before she kills teammates
+  - When: You play Jett against an enemy Reyna or any ultimate
+  - Why: Jett's movement beats ultimate-based plays
+  - VOD check: Jett overly retreats or dies to Reyna in her ultimate
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rvRABXGw3AU&t=165s)
+- **C2139** [Agent usage] Use updraft then dash to dodge the tripwire when Cipher plays on site
+  - When: You push with Jett on a site where enemy Cipher has a tripwire
+  - Why: Dodges the trip
+  - VOD check: Jett walks into the Cipher tripwire
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LxHsVBKTNlM&t=200s)
+- **C2189** [Agent usage] A poor composition for the map is a tell for a lower-rank lobby
+  - When: Rank tell, gold clip on Breeze: the team composition is Jett, Reyna, Harbor and Sage with no suitable agents for the map
+  - Why: Team composition and fit for the map
+  - VOD check: Team picks agents without regard for what the map needs
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=BAVrfOjXJf8&t=88s)
+- **C2262** [Agent usage] Throw a smoke, then teleport with shrouded step to a spot like the box on the left and kill the pushing Chamber or Raze before they hit your teammates, using their predictable aggression against them
+  - When: Enemy Raze or Chamber are over aggressive and push the same way each round
+  - Why: When enemies repeat the same aggressive push every round, a one-time ambush from an unexpected spot punishes it
+  - VOD check: Check whether the player notices that enemies repeat the same push and uses a smoke plus teleport to ambush them
+  - Exception: Does not work against enemies who stop repeating the same push.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=PtkPZ8k2bSE&t=418s)
+- **C2508** [Agent usage] Group agents by similar gameplay: recon (Sova, Fade), immobile map control (Brimstone, Sage, Viper, Killjoy, Cipher, Astra), pop flash (Reyna, Yoru, KAY/O, Phoenix) and high mobility (Omen, Chamber, Jett, Raze, Neon)
+  - When: Grouping agents by playstyle (not by role) when picking a main
+  - Why: For example Chamber plays more like Jett than Sage
+  - VOD check: Not visible
+  - Exception: Tier placements are Patch/meta dependent (video date, Act 3 era).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=350s)
+- **C2511** [Agent usage] They are worth maining around Platinum or Diamond but need good smokes and sentinel teammates because they rely on positioning, mechanics and space control
+  - When: Pop flash agents (Reyna, Yoru, KAY/O, Phoenix)
+  - Why: They offer fewer scenarios and adapt less
+  - VOD check: Check team composition fit
+  - Exception: Tier placement is Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=470s)
+- **C2512** [Agent usage] Prefer movement based agents with map control and self sufficient utility for fast solo queue improvement; they can be passive or aggressive, abuse off angles and weapons, adapt to any situation and control rounds regardless of teammates
+  - When: High mobility agents (Omen, Chamber, Jett, Raze, Neon)
+  - Why: They put you in the widest range of learnable situations; Omen is best because of teleport, flash, two smokes and ultimate
+  - VOD check: Check whether the player uses vertical and off angle options
+  - Exception: Specific tier rankings are Patch/meta dependent (video date, Chamber and Jett lowered after nerfs).
+  - said by charlatan (agreement 1); coached rank: Iron 1 to Immortal 3; [source](https://www.youtube.com/watch?v=QXSXIHA6Alw&t=515s)
+- **C2619** [Agent usage] Make sure Sage is in the team composition on Split.
+  - When: Picking an agent on Split in solo queue
+  - Why: The coach says you cannot play Split without Sage; he names Viper and Sage as crucial on certain maps.
+  - VOD check: Check for Split comps without Sage.
+  - Exception: Patch/meta dependent (video date unknown, circa 2022 to 2023).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=wqu1BRFmQQA&t=736s)
+- **C2630** [Agent usage] Play only Jett, Omen and Chamber; Jett is the best overall agent to carry games alone.
+  - When: Climbing to Gold quickly as a low-rank player
+  - Why: The coach says these agents let you carry games by yourself all the way up.
+  - VOD check: Check whether the player picks agents the team needs but does not know.
+  - Exception: Patch/meta dependent (video date unknown, circa 2022); Raze also named as acceptable.
+  - said by charlatan (agreement 1); coached rank: Iron to Gold; [source](https://www.youtube.com/watch?v=CFBZKrNRJ_8&t=655s)
+- **C2697** [Agent usage] Smoke the tower and city areas and throw a fast Paranoia, then push in together with your allies as support
+  - When: Omen executing a site while teammates are pushing in quickly (for example a Jett dashing in, Raze satchelling, Cypher on tripwires)
+  - Why: Allies are already entering so enemies must be flashed as soon as possible; a slow Paranoia is useless here
+  - VOD check: Check that Paranoia lands while teammates are entering and not seconds after
+  - Exception: If the allies are not pushing, use the aggressive solo execute.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DBgZodaOp18&t=121s)
+- **C2899** [Agent usage] Jett is good for grinding ranked solo queue, but readjust playstyle and positioning when Bucky and Stinger are nerfed or Sentinels and Viper are buffed. Reyna lets you focus on leading the team without thinking much about abilities or positioning.
+  - When: Choosing an agent to climb in solo queue
+  - Why: Agent power changes with balance patches, so playstyle must adapt. Reyna's simple kit frees attention for leading.
+  - VOD check: Check whether the player's Jett positioning still fits the current patch.
+  - Exception: Patch/meta dependent (2021-04-24).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=D0_AsJaJp78&t=1228s)
+- **C2902** [Agent usage] Avoid the highly immobile agents (Viper, Astra, Brimstone, Cipher, Killjoy, Sage) until about Immortal or Radiant level; pick a more mobile agent to learn on.
+  - When: Choosing a main agent in solo queue while below Immortal
+  - Why: The coach says these agents do not train reflexes, mechanics or map awareness, and the player depends heavily on allies since there is little they can do alone on attack.
+  - VOD check: Check which agent the player picks and whether they spend attack rounds waiting behind teammates instead of taking fights.
+  - Exception: Patch/meta dependent (video date). Coach states this is for solo queue climbing, not team play.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=120s)
+- **C2904** [Agent usage] Choose only two agents total, and make the second one come from the same playstyle group as the first (for example Jett and Omen, not Cipher and Jett). Learn them deeply instead of rotating many agents.
+  - When: Picking main and secondary agents to improve
+  - Why: Mastering two agents builds understanding of how to play against any comp and how to build strategies from their abilities; more than two is pointless.
+  - VOD check: Check whether the player swaps among many unrelated agents across matches.
+  - Exception: Coach is speaking for players aiming for Radiant or a team.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=dzKWTpbT8zI&t=280s)
+- **C3075** [Agent usage] Mix passive and aggressive play and switch positions a lot instead of staying anchored to the same site and spot
+  - When: Playing Cypher, Sage or Killjoy in lower ranks
+  - Why: Always playing the same passive position builds a bad passive playstyle and the enemy just attacks the site you are not on
+  - VOD check: Check if the Cypher always sits on the same site and places utility in identical positions every round
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1022s)
+- **C3084** [Agent usage] Avoid Cipher, Viper, Sage and Killjoy in solo queue if you want to climb quickly
+  - When: Choosing agents for solo queue
+  - Why: Coach claims these are the worst solo queue picks and not even top players reach Radiant with Cypher solo
+  - VOD check: Look at agent pick versus impact on the round
+  - Exception: Cypher can work for duo or premade play according to the coach.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1516s)
+  - ⚠ Coaches disagree: C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+- **C3093** [Agent usage] Place unjumpable trip wires on both A long and B long to stop pushes; use cyber cages like smokes for crosses and pushing sites; use the camera as the main entry fragger and prioritize cages over trip wires
+  - When: Cypher on attack
+  - Why: Trip wires must be unjumpable since enemies can jump them; Omen can teleport past them
+  - VOD check: Check whether the Cypher places trips on both longs and uses cages to smoke crosses
+  - Exception: Omen can teleport over the trip wires.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=2552s)
+- **C3150** [Agent usage] Use Raze abilities, except the boombot, to destroy the Killjoy ultimate device, such as dropping the C4 on it
+  - When: Facing an enemy Killjoy ultimate as Raze
+  - Why: Raze can destroy it with most of her abilities
+  - VOD check: Look for ignored Killjoy ultimates
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=1112s)
+- **C3225** [Agent usage] Avoid Sage if you want to carry solo queue; the coach says she is useful on Split because you can defend mid more easily, and on Bind because you can take A site with the wall
+  - When: Playing Sage in ranked solo queue
+  - Why: Sage was nerfed heavily and the coach calls her bad for solo queue except on those maps
+  - VOD check: Look at whether the Sage wall is used for a clear purpose on Split or Bind
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=275s)
+- **C3231** [Agent usage] Pick Killjoy over Cypher in solo queue and Cypher over Killjoy in team play and esports
+  - When: Choosing between Killjoy and Cypher
+  - Why: The coach says Killjoy is better in solo queue and Cypher better with a coordinated team
+  - VOD check: Check the pick against team context
+  - Exception: Patch/meta dependent (video date)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QypKrewbdzA&t=906s)
+- **C3300** [Agent usage] Prefer Killjoy, Raze, Jett, Brimstone or Omen in solo queue, and use Killjoy on defense where you control rotations and help both sites
+  - When: When picking agents for solo queue
+  - Why: On defense you control your own outcome, while attack in solo queue is random with four strangers; Killjoy gives control in your own hands
+  - VOD check: Check whether the player chooses agents that let them win defense rounds on their own
+  - Exception: Patch/meta dependent (Patch 1.04 era, mid 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=OJQflviB_Cg&t=720s)
+  - ⚠ Coaches disagree: C3084 says avoid Cypher Viper Sage Killjoy; C3300 recommends Killjoy; D1080 prefers Astra and Viper over Omen and Brimstone while C3144 and C3300 recommend Omen; coach opinions and patch dependent
+- **C3332** [Agent usage] Main one duelist or control or sentinel agent and have a backup; he recommends Raze or Jett as first picks and Brimstone or Omen as the backup if your pick is taken
+  - When: When choosing agents for ranked solo queue
+  - Why: These agents are forgiving, let you carry alone without relying on teammates, and each agent has a different playstyle, positioning and weapon usage; for example Jett can play more aggressively with close-range weapons because her dash closes the gap, while Cypher plays more passively on defense
+  - VOD check: Check whether the player's weapon choice and aggression match the agent's kit
+  - Exception: Patch/meta dependent (Act 1, 2020).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KSNDoKUxJZA&t=254s)
+- **C3380** [Agent usage] Prefer Cypher, Sage, Brimstone, Omen, Breach, Sova or Viper over Jett, Raze or Reyna, since duelists add little to team compositions beyond personal firepower.
+  - When: Choosing an agent in a coordinated team environment
+  - Why: Utility agents help the team more in organized play; the coach says Reyna in particular gives little in team play.
+  - VOD check: Check whether the team composition has enough utility and control in a coordinated game.
+  - Exception: Raze gives some extra firepower; coach's opinion in 2020 meta.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=cJa2ttFF-0k&t=131s)
+- **C3419** [Agent usage] Judge an agent separately for solo queue and team play: for example Breach, Brimstone and Sage are strong in both, Cypher is strong only with a team that knows how to attack, and Jett or Reyna are weaker in team compositions.
+  - When: Choosing an agent depending on solo queue versus a coordinated five-stack
+  - Why: An agent's value depends on whether teammates coordinate to use it.
+  - VOD check: Check whether the agent fits whether the team is coordinated or solo queue.
+  - Exception: Patch/meta dependent (2020-06-03, patch 1.0 tier list).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=n7P6n0pUz6k&t=3s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **C3440** [Agent usage] Fill the gap: pick Sage if nobody has healing and walls, pick Brimstone if the team has no smokes to take a site, even when you prefer to main an entry agent
+  - When: Solo queue pick phase when the team lacks a support agent or lacks enough smokes to enter a site
+  - Why: Coach says Sage is close to mandatory in a team (heal, wall, slows, revive) and smokes let the team deny angles when entering a site
+  - VOD check: Check whether the team lacked a healer or smokes and whether the player filled that role or insta-locked a duelist anyway
+  - Exception: Coach also says to be a little selfish in solo queue and play the agent you know best when the composition is already covered (closed beta 2020 view)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3s)
+- **C3443** [Agent usage] Hold the Sage wall until enemies use abilities or get close to your area instead of placing it as soon as the round starts
+  - When: Sage on defense in lower ranks when the round starts
+  - Why: Coach calls early wall use a mistake because the wall has no value if it is wasted before the push arrives
+  - VOD check: Check the time into the round at which the wall is placed and whether enemies were already committing to the site
+  - Exception: The first round of the half can use the wall to stop an early rush; see the pistol round idea later in the video
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=403s)
+- **C3463** [Agent usage] Avoid Cypher if you want to carry solo games; use trip wires and camera only to deny pushes and get intel and expect to depend on the team to enter
+  - When: Playing Cypher in solo queue
+  - Why: Cypher has no escape tool or entry firepower so he needs a team to push sites
+  - VOD check: Look for Cypher being the only info source with no one entering
+  - Exception: Coach is happy to play Cypher in a coordinated five stack; Patch/meta dependent (2020 closed beta)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2191s)
+- **C3545** [Agent usage] Pick agents with strong self-reliant abilities (Phoenix, Raze, Brimstone, Sage in the coach's list) for solo queue and agents that depend on coordination (Cypher, Sova, Viper, Breach) for a five stack or tournament play
+  - When: Choosing agents for solo queue versus a coordinated five stack
+  - Why: Team compositions and team play outweigh individual skill in coordinated play, while solo queue needs agents that carry without teammate follow-up
+  - VOD check: Check the agent picked vs the team's coordination level
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=82s)
+  - ⚠ Coaches disagree: Breach is strong in solo and team per C3419 but a team-coordination agent per C3545; Jett and Reyna weak in teams vs Raze and Phoenix solo picks; both patch dependent
+- **C3549** [Agent usage] Use the heal, revive, slow and wall in odd positions to protect teammates and deny areas, on both attack and defense
+  - When: Playing Sage
+  - Why: Every ability helps teammates and herself, and coach calls her a must-have in solo queue and in teams
+  - VOD check: Check wall, slow and heal use during rounds
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=559s)
+- **C3551** [Agent usage] Use the smokes and the wall to retake or take sites, and plant with the ultimate; remember enemy reveal abilities (Cypher, Sova) expose you
+  - When: Playing Viper in a team
+  - Why: Viper has strong site control but is not invisible against reveal agents
+  - VOD check: Check whether the Viper plays around enemy reveal utility
+  - Exception: Patch/meta dependent (2020 closed beta, patch 0.49)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SOC18QRrhF8&t=724s)
+- **C3613** [Agent usage] Have Sage place a wall to boost Raze to a high angle, then pick enemies from above and use the satchel or rocket after hearing footsteps to catch them off guard.
+  - When: Using a Sage and Raze combo on a map
+  - Why: Enemies never expect a player to appear from above and the combo can be used on many maps.
+  - VOD check: Check whether the team uses a Sage wall boost to take a high angle with Raze.
+  - Exception: Patch/meta dependent (2020 closed beta).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=1472s)
+- **D0165** [Agent usage] Let the support or sentinel be the planned second contact when no other agent on the comp can fill that slot.
+  - When: Team composition has few players who can go in second behind the entry.
+  - Why: Someone must be the second body in, and the comp decides who that is.
+  - VOD check: Note who takes first and second contact each round and whether it matches what the composition can actually support.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=617s)
+- **D0296** [Agent usage] Play as the insurance policy: hold the gap, post up and wait for swings to punish, instead of being first contact or scaling. Always hold the holes your teammates leave and take freebie kills when they fight.
+  - When: Playing a Sentinel such as Cypher with teammates on attack or defense
+  - Why: A sentinel who holds the gaps gets free kills and covers the team. The coach says this is exactly how to play Sentinel.
+  - VOD check: Check whether the Sentinel stays on an angle that covers his teammates and punishes enemies who swing past, rather than first-peeking.
+  - Exception: Works better in the current meta with double duelist teams who scale; with double initiator comps you need more scalers because util is being used.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NcrC6_HyDsI&t=382s)
+- **D0297** [Agent usage] Hold angles for your team to scale when the team has double duelist. With double initiator comps, scale more.
+  - When: Deciding whether a Sentinel should hold gaps or scale
+  - Why: With double initiators using util there are fewer scalers, so the Sentinel must help scale.
+  - VOD check: Check the team comp and whether the Sentinel's role matches it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NcrC6_HyDsI&t=2094s)
+- **D0298** [Agent usage] Work out where to hold based on where your teammates are looking and swinging, hold that angle so they can scale, and take punishes.
+  - When: Playing Sentinel on attack with the team
+  - Why: The skill is identifying the right gap to hold from where teammates look.
+  - VOD check: Check whether the Sentinel's position covers the angle the teammates are not watching.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NcrC6_HyDsI&t=2389s)
+- **D0300** [Agent usage] Throw two cages on the site to make space for teammates, or go lurk on mid, instead of sitting on a camera watching teammates. Use your cage to make map control rather than staying passive.
+  - When: Playing Cypher on attack with the team
+  - Why: Sitting on camera and not using cages gives the team no benefit; the coach says this lets teammates fight without support and he wants to see a lurk or cages on the execute.
+  - VOD check: Count the cages thrown on the attack and whether the player lurks or only follows the team.
+  - Exception: Five-manning with the team is fine in ranked, but if they have four ults like cancel, a lurk would help.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NcrC6_HyDsI&t=609s)
+- **D0304** [Agent usage] If you take the early peek on Chamber and miss the kill, you get run down; do not rage peek the barrier every round, and use other layers.
+  - When: Playing Chamber and peeking early
+  - Why: The downside of an early peek is being run down when you do not get the kill.
+  - VOD check: Check whether the Chamber swings early every round and loses fights.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NcrC6_HyDsI&t=1659s)
+- **D0325** [Agent usage] Run the Cypher down before he gets the back site, since the aggro camera must be close, and it is scary to play the aggro cam without teammate support.
+  - When: Playing against a Cypher with the aggro camera
+  - Why: The camera has to be close to the enemy, so you know where he is.
+  - VOD check: Check whether the player prefires or runs the Cypher down and has teammate support.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=1723s)
+- **D0585** [Agent usage] Choose a role that fits how you want to play: Dopai's client wanted to play more solo and independent so he moved from duelist to Chamber, a sentinel that fits the 20 percent playstyle.
+  - When: A player's playstyle does not match their role (for example a 20 percent player on duelist)
+  - Why: Duelist roles tend to ask for the 80 percent pack playstyle; the player wanted impact through his own decisions.
+  - VOD check: Compare the role the player picks with the way they actually want to play.
+  - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=395s)
+- **D0680** [Agent usage] Fast rotate regardless of the agent
+  - When: Sentinel players who do not fast rotate
+  - Why: The framework works irrespective of your character; passive sentinels lose out on action
+  - VOD check: Check whether sentinels hold one site only
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hcXBI5jq7nQ&t=438s)
+- **D0695** [Agent usage] Fast rotate: mollying early to show pressure then knifing out and running toward spawn, rotating immediately on first contact, as Nats does
+  - When: Playing Sentinel or Viper on defense
+  - Why: Fast rotating on Sentinel and Viper lets you catch fights on the real site
+  - VOD check: Check whether the sentinel player rotates early and has a second molly to rotate back
+  - Look for on screen: Look for the nAts sentinel playing the fast rotate in this Masters Tokyo 2023 Liquid round: molly thrown early, knife out, running back toward spawn, then a second molly to rotate back
+  - Exception: If the enemy waits out the molly and hits the other site, the turret shows it and you can use the second molly to rotate back
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=0s)
+- **D0696** [Agent usage] Set an aggro cam to pressure the lurk then rotate toward ramp or mid noise and fight there
+  - When: Cypher on Split with a lone lurker
+  - Why: Fast rotate toward the mid noise lets you find kills even when your util is broken
+  - VOD check: Check where the Cypher goes after a broken utility
+  - Look for on screen: Look for the Cypher camera placed forward (an aggro cam) with its feed on screen at round start, then the player moving to ramp or mid after the camera is shot or a noise is heard
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=79s)
+- **D0702** [Agent usage] Play close to your cages: throw a second cage and go into it, use a trip high enough to dodge a Skye dog, and then knife out into the smoke to push
+  - When: Cypher on Split facing an enemy rush to his site after an early camera
+  - Why: Playing close to the choke lets you hold the site by instinct
+  - VOD check: Check whether the Cypher falls back or uses cages for the choke
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=453s)
+- **D0933** [Agent usage] Pick a simple agent until you are above Gold, such as Raze, Gekko or Jett, and Brimstone or Killjoy as decent but passive choices, and do not play overly passive on them
+  - When: Playing in Iron to Gold
+  - Why: A simple agent lets you focus on shooting mechanics
+  - VOD check: Check the agent choice for complexity
+  - Exception: Passive agents such as Killjoy and Brimstone require not playing overly passive.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pV0w5ldGHvU&t=170s)
+- **D0949** [Agent usage] Throw the net and swing off it, using it to cancel executes like a Molly or to set up a fight
+  - When: Using Deadlock's net before a fight
+  - Why: The net forces enemies into a crouch, they are easy to swing, so you get a one tap. It also makes noise when pulled out like a Cypher camera so it is easy to locate and pre-aim
+  - VOD check: Check whether the net is used with an immediate swing
+  - Exception: Patch/meta dependent (2024 Deadlock buffs).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=310s)
+- **D0950** [Agent usage] Use it in clutch situations or late-round situations like post-plants more than on executes
+  - When: Using Deadlock's ultimate
+  - Why: There are fewer players alive so they have a harder time shooting the cocoon to save the teammate, giving you a man up
+  - VOD check: Check whether Deadlock ult is used late round
+  - Exception: On executes it can still clear angles or capitalize on info. Patch/meta dependent (2024 Deadlock buffs).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=345s)
+- **D1166** [Agent usage] Prefer Cipher over Killjoy on Breeze.
+  - When: Picking Killjoy on Breeze
+  - Why: Killjoy is mediocre there per the coach.
+  - VOD check: Check agent pick on the map.
+  - Exception: Personal opinion of the coach.
+  - said by dopai (agreement 1); coached rank: Bronze 3; [source](https://www.youtube.com/watch?v=kJLWW6tMQTE&t=39s)
+- **D1256** [Agent usage] Place the smoke to cut the enemy's line of rotation (for example the Deadlock path into heaven), then updraft over the wall and grab the gun. Use the smoke to block the enemy so the chance of dying to the Deadlock is low.
+  - When: Jett player smokes off an enemy Deadlock wall or a rotation to take the gun or entry on a site.
+  - Why: The smoke blocks the rotator so you can enter safely over the wall.
+  - VOD check: Check where the Jett's smoke is placed relative to the enemy's rotation path and whether the player uses it before entering.
+  - Look for on screen: Check whether Jett places her smoke on the enemy rotation line between A Site and heaven/drop before updrafting over the barrier to secure the weapon or entry.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=p5rwq73ra9c&t=145s)
+- **D1271** [Agent usage] Use utility actively on offense: push with cages, apply pressure and get lurk kills. Sentinels can do more than sit AFK on site.
+  - When: Sentinel (Cipher or Killjoy) on attack uses cages or utility to take space and lurk.
+  - Why: A Sentinel who makes pressure and gets lurks wins rounds, such as this Cipher did.
+  - VOD check: Check whether the Sentinel uses cages and lurks on attack.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mpMme_QWRRM&t=350s)
+- **D1274** [Agent usage] Set up info cameras more aggressively, since the player has the skill for it, and do not pop the cage before the trip triggers.
+  - When: Cipher defender sets cages and trips together at a site.
+  - Why: The trip and cage setups did not convert; popping the cage first wasted them.
+  - VOD check: Check the order of cage and trip use.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mpMme_QWRRM&t=574s)
+- **D1389** [Agent usage] Take control by in-game leading: tell teammates the plan, map control, utility coordination, site hits and areas to control on defense. Duelists and initiators gain impact by being where the action is.
+  - When: Controller or Sentinel player wants more impact in the game.
+  - Why: Controllers and Sentinels have a harder time being active, so calling the game is how they have impact.
+  - VOD check: Check whether the player makes calls and plans with the team.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CnKVedWBhmg&t=322s)
+- **D1483** [Agent usage] Use Astra's utility to fight off of: pull people off the bomb so you can lurk, throw the star down and swing, or set up stars as an anchor on defense and pop them like a sentinel then swing.
+  - When: Playing Astra in solo queue
+  - Why: Astra's stars give solo queue players utility to fight with.
+  - VOD check: Check if the Astra pops stars to fight or just stands.
+  - Exception: Patch/meta dependent (video date unknown).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LQ9BBahlJf0&t=320s)
+- **D1534** [Agent usage] Keep the wall for the defuse on pistol rounds. For example wall off the left side or pillar so you can stick the defuse; on Icebox it is almost a guaranteed win if you wall the defuse on A or B.
+  - When: Sage on a pistol round with the bomb planted and a retake
+  - Why: A wall for the defuse blocks the enemy and makes the retake easy.
+  - VOD check: Check where the Sage places the wall on pistol round and whether it is saved for the defuse.
+  - Exception: On gun rounds wall mid instead, since Vandals break the wall quickly. This concept is not super important on other rounds.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=605s)
+- **D1535** [Agent usage] Throw the wall at the slant on a normal standard round, so the enemy cannot walk up and take that fight. If you leave a gap on purpose, both you and the enemy can play behind the wall; with a Judge or similar, that option can be good for corner fights.
+  - When: Sage throws the wall at the round start on defense
+  - Why: The shape of the wall decides who can hold behind it.
+  - VOD check: Check how the Sage places the wall and whether the gap helps.
+  - Look for on screen: Check where the Sage places the wall relative to the stairs or choke and whether any deliberate gap leaves room for both teams to play behind the wall.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=735s)
+- **D1538** [Agent usage] Use the ultimate as soon as you can; two or three mediocre ults are better than one really good one. Call for a play where the body falls to somewhere you can resurrect, for example have a teammate fight top and die so you can res, or call a double B main fight where he fights first, you trade, then res.
+  - When: Sage wants to use Resurrection and get more ultimates over a game
+  - Why: More ult uses give more value than saving for a perfect one.
+  - VOD check: Check ultimate timing and whether the Sage sets up the resurrection.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=901s)
+- **D1691** [Agent usage] Spread your traps and cage across lanes, for example double trips covering A and B approaches and a single cage for yourself, so your teammates stay centered and confident.
+  - When: As Cypher you can cover two lanes with global trips and cage while your teammates hold other areas together
+  - Why: Handling A with your utility lets your four teammates stay close together, which makes their hold stronger, and it shows pressure everywhere on the map.
+  - VOD check: Check whether the Cypher's utility is spread to cover two lanes and whether teammates are grouped because of it.
+  - Look for on screen: On the minimap as Cypher on defense, check whether traps/trips cover the opposite lane (such as A) while teammates position toward Mid and B.
+  - Exception: If you find yourself spread too thin or the setup is not working, set up closer to one site.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=272s)
+- **D1709** [Agent usage] Pick Chamber to fight and get kills; if you want to play safe, pick a safer agent like Killjoy; if you pick Chamber, go fight.
+  - When: Playing Chamber while being passive or overthinking
+  - Why: Chamber is chosen to get kills, a passive Chamber contributes nothing.
+  - VOD check: Check whether the Chamber player takes fights or just plays passively behind teammates.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=6a-vcncUvag&t=110s)
+- **D1714** [Agent usage] Swing the angle instead of jiggling, because the teleport gives you a way out if it goes wrong.
+  - When: Player has Chamber's teleport (an escape tool) but only jiggles at an angle
+  - Why: The teleport works as a get-out-of-jail card, so passive jiggling wastes it.
+  - VOD check: Check whether Chamber has the teleport ready when he jiggles instead of swinging.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=6a-vcncUvag&t=760s)
+  - ⚠ Coaches disagree: Jiggle and make yourself big versus swing instead of jiggling
+- **D1751** [Agent usage] Jiggle the shoulder to find position or jump peek instead of standing exposed; be careful when rotating to a spot that is fully exposed, such as the re-wrap spot at heaven.
+  - When: Playing Cypher with little self-sufficient utility and moving to peek an angle
+  - Why: Cypher has little self-sufficient utility, so peeking carefully gets the information and avoids free kills.
+  - VOD check: Check whether the player peeks Cypher angles with jiggles or jump peeks and where he is exposed.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=565s)
+- **D1753** [Agent usage] Adapt and fight with your teammates instead of only playing off your trips; your setups are good, the next step is adapting around them.
+  - When: Playing Cypher on defense, you are committed to your setup and do not fight with a teammate (for example a Raze) who is playing nearby
+  - Why: Being committed only to the setup means you do not trade or support your teammates when they fight nearby.
+  - VOD check: Check whether Cypher stays on his setup while a teammate fights nearby.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=760s)
+- **D1894** [Agent usage] Pick an initiator when you want to control where fights happen, because their utility is the most impactful, and a duelist or chamber has a hard time taking control on Bind or Haven A Long and garage without initiator utility.
+  - When: Player in ranked chooses between initiator and duelist or sentinel mains
+  - Why: Initiators dictate where map control happens, so you do not need teammates to help.
+  - VOD check: Look for solo duelists taking contested areas with no utility.
+  - Exception: If you have very good mechanics and teammates are poor, a self-sufficient agent like Fade lets you carry.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TCphGrvROT8&t=316s)
+- **D1896** [Agent usage] Ask teammates for utility, because you can only carry without utility up to a point; you will be Operatored over and over or killed by a Judge and take dry duels.
+  - When: High-rank player on an agent with little utility such as Jett or Chamber
+  - Why: Without utility you take dry duels all the time and die.
+  - VOD check: Look for dry duels where the player had no teammate utility.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0PThH7Egols&t=81s)
+- **W1087** [Agent usage] Give your teammate a call and ask when to wall; do not wall off the teammate's Operator angle, and wall after they take a shot if they prefer.
+  - When: Playing Viper while a teammate such as Chamber is holding an angle
+  - Why: Walling your own Operator or letting enemies cross through a gap loses fights; Woohoojin says he works with the teammate first before blaming them.
+  - VOD check: Viper wall that blocks a teammate's sightline or that goes up with no call during a rush.
+  - Exception: If the teammate does not respond after you have communicated, it is fine to blame them.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=557s)
+- **W1104** [Agent usage] Do not come out into the open; assume you cannot dodge a Phoenix flash and push the Killjoy Molly to get timing on the Phoenix instead.
+  - When: Facing a Phoenix and deciding how to leave a smoke or take space
+  - Why: Phoenix is the only flash Woohoojin says he never counts on dodging himself, so coming out in the open leads to death.
+  - VOD check: Player stepping out into open ground against a Phoenix with flash available.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=rZes3hpwMZE&t=54s)
+- **W1235** [Agent usage] Place the turret out as wide as you can, play in the corner at head height, and when the turret triggers shoot right away, because you react faster to sound than to sight
+  - When: You play Killjoy and want to kill with your turret setup
+  - Why: Audio reaction time is faster than visual reaction time, so you can dink or shoot without aim being required
+  - VOD check: Killjoy places the turret in a default spot and plays off-angle without reacting to its alert
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=1244s)
+- **W1238** [Agent usage] Use creative traps with your util so it catches enemies off guard; do not play like it could be another agent, and prepare in advance by watching high-level players on your agent and map (for example the FNS Killjoy Haven and Pearl VODs)
+  - When: You play Killjoy but only set up default util to watch a flank or cover a spot
+  - Why: Doing the default setup means your util never surprises anyone, so the defense looks the same on any agent; prep lacking caused a terrible defense
+  - VOD check: Killjoy sets turret and alarm bot in the usual spots with no unusual setups
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=1706s)
+- **W1330** [Agent usage] Pick an agent that does not require that kind of mental overhead, such as Killjoy, because it is faster to play
+  - When: You pick an agent for the Omen-meta maps and the player struggles with abilities that require leaving the game view (Omen smokes, Astra astral form)
+  - Why: It is a common problem and easier to avoid than to fix
+  - VOD check: Player is slow to place smokes or astral form and dies while using them
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=7470s)
+- **W1350** [Agent usage] Pick Viper and pair her with a second smoke agent such as Clove for double smokes on maps where that comp is strong
+  - When: Picking agents in a ranked or comp game when a teammate can lock a Sentinel and you want a team composition that is hard to read
+  - Why: Enemy teams in solo queue rarely know how to play against double smokes and are starved of information
+  - VOD check: Check the agent select and whether the team runs two smoke agents that cut off sightlines at the start of rounds
+  - Exception: Even without initiators the comp works best on maps where double smokes are good, so he does not use it on every map.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=yubl796pMLQ&t=41s)
+- **W1362** [Agent usage] Place the Sonic Sensor near ramps and in the ropes area to punish noisy pushes, and play Deadlock more like a duelist than a sentinel on this map
+  - When: Defending Split with a Deadlock when the enemy likes to double Satchel into ramps
+  - Why: Ramp pushes always make noise, so a sensor makes it very hard for enemies to scale ramps; the map also has many tight areas where the sensor fits well
+  - VOD check: Check where the Sonic Sensor is placed and whether enemies are stopped or revealed when they enter ramps or ropes
+  - Exception: He would not pick Deadlock in solo queue because there are no good pro VODs to learn from; his point is that Deadlock has merit on Split over a second duelist but is not a good agent generally.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=48yXd3pgzYg&t=354s)
+- **W1439** [Agent usage] Place the turret so the Killjoy can hug the left side and walk up behind its protection; the turret acts as insurance against a flash
+  - When: On Lotus attack when your team has two lurkers such as Killjoy and Omen and Killjoy walks up mid
+  - Why: If the turret sees them first the Killjoy gets a safe approach, and if they break it she has time for alarm bot and Molly; walking up with no info is uncomfortable since a flash can come at any time
+  - VOD check: Check whether the Killjoy uses the turret as cover when walking up or walks up without info
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=1058s)
+- **W1514** [Agent usage] Consider Deadlock on B site defense on Abyss because her ultimate and utility have real use on this map.
+  - When: Choosing agents for defense on Abyss B site
+  - Why: He had already said Deadlock might be reasonable on Abyss and this ultimate use case supports it.
+  - VOD check: Deadlock on Abyss B site defense using ultimate to take space or secure a kill.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=04MPWP4H4uI&t=408s)
+- **W1721** [Agent usage] Swing in and take the visible trip wires, because a suppressed Cipher's trips are totally visible
+  - When: Your KAY/O knife suppresses an enemy Cipher
+  - Why: Suppression reveals the tripwires so you can destroy them safely
+  - VOD check: Cipher hit by the knife followed by the trips being cleared
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=OtNx5LlWv0c&t=1600s)
+- **W1861** [Agent usage] Rat and lurk: play sneaky on offense, use utility that can be placed pre-round and put up for the team at any time from anywhere on the map, and anchor and lurk as a strong sentinel type
+  - When: You are playing Viper on offense
+  - Why: A Viper one trick should be one of the sneakiest players; playing like Brimstone with green utility is wasted
+  - VOD check: Check whether the Viper plays with the team on offense or lurks in a flank position
+  - said by woohoojin (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=DD9DUBq5wu8&t=2344s)
+- **W1994** [Agent usage] Do not carry the spike on Brimstone; give it to the Sage (or the planter who can plant optimally), throw smokes, stim and go first; if the teammate will not communicate you can carry it, but then delay the smokes.
+  - When: Pre-round on attack, a Brimstone player grabs the spike while a Sage or other planter is on the team
+  - Why: If the Brimstone carries the spike he cannot stim and take space, and a shy teammate may not ask for the bomb for fear of verbal abuse; there is no thought in the pre-round about who plants.
+  - VOD check: Check who picks up the spike at the start of the round and whether the planter is the player best placed to plant.
+  - Exception: It is fine if the Sage is bad and refuses to communicate and you accept the trade-off to plant correctly.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=D4LpkYENlL8&t=804s)
+- **W2086** [Agent usage] Play the position and role the pros give that agent on that map and do not freestyle your plan; make your pre-round plan consistent and reproducible, and only adapt mid-round to what the enemy does; for example on Haven an Omen jump spots C long, flashes, and anchors flank and short smoke
+  - When: It is the pre-round on a map and you have chosen an agent such as Omen or Sova style roles
+  - Why: If your initial plan strays from high level play it limits your potential like making up chess openings; consistent plans allow the team to follow them
+  - VOD check: Check whether pre-round setups and agent positions match pro defaults, or if the player uses a position no pro uses (for example Omen on A at ramps)
+  - Exception: Adapt freely in the middle of the half when the enemy does something unexpected.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=10mUnrhmp7s&t=825s)
+- **W2135** [Agent usage] Omen is generally the lurker, and Cypher watches the flank; Omen can flash for the side taking a rush
+  - When: Attacking Haven with Omen and Cypher on the team
+  - Why: Omen can control garage and smoke while listening for C rotators, which takes flank control away
+  - VOD check: Check Omen's route: does he lurk when the team hits A or is he passive?
+  - Exception: Sometimes Cypher lurks instead.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=752s)
+- **W2237** [Agent usage] Ask the Sage or the team to let you plant the bomb after the kill, because the plant and the orb give you the ultimate faster; do not skip free points
+  - When: You are Phoenix and the bomb can be planted
+  - Why: Plant plus orb brings you to four or five and the next round you only need one orb to use the ultimate again
+  - VOD check: Check whether Phoenix plants or gets orbs after a kill
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XrIrxWoQKsE&t=666s)
+- **W2266** [Agent usage] Stay up on the wall rather than dropping down, because the same wall position has repeatedly worked even at Radiant
+  - When: A Sage is up on a wall outside an area and the enemy likely already knows she is there
+  - Why: He has seen this pattern many times: the wall player kills the first peeker, the enemy call it out, and the next peeker comes to the predictable angle and also dies
+  - VOD check: Look at whether the wall holder commits to the wall position and kills the first and second peeks
+  - Exception: He says that in a perfect world he would tell the player to get off the wall since the enemy knows, but does not in this situation.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=208s)
+- **W2267** [Agent usage] Focus on solid fundamentals (aim, positioning, trading, awareness) rather than relying on the agent kit, because an easy agent only rewards you for being good at the game itself
+  - When: Playing an easy agent like Sage or Raze at a rank where fundamentals decide rounds
+  - Why: Sage gives little preparation advantage (walls and lineups are already known to everybody), so winning or losing boils down to basics
+  - VOD check: Look at how many of the deaths come from basic mistakes (bad peeks, no trade, no awareness) instead of kit failures
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=248s)
+- **W2361** [Agent usage] Do not use utility that only advertises your position when you already know where the enemy is; instead pick whether to push the enemy toward one site and set up accordingly
+  - When: A Sentinel uses a recon or camera that reveals nothing and only shows the enemy that you are there
+  - Why: The recon in his example was only advertising to the enemy team, telling them not to push; when the enemy explodes out you must choose a site, so you cannot keep them back all round
+  - VOD check: Check what the recon or camera revealed and whether the enemy reacted to it
+  - said by woohoojin (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=1179s)
+- **W2369** [Agent usage] Play kill setups: look enticing and let them push into you rather than discouraging pushes, and use the utility to kill
+  - When: A Sentinel plays defense in solo queue with setups that say do not push me
+  - Why: Solo queue lower ranks kill setups are broken; enemies that push into a setup walk into the trap while stalling setups waste utility
+  - VOD check: Check what the Sentinel setup does: kill or stall
+  - Exception: He says if you are a duo with a great Operator player and a team that trusts you holding B alone, lock down B main works too.
+  - said by woohoojin (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=2277s)
+- **W2464** [Agent usage] Take the fights up close and around the corner rather than at long range, as the Jett does; do not play an entry fight at range against a Chamber
+  - When: A Jett plays a duel against a Chamber at long range with a Sheriff
+  - Why: Chamber's Headhunter has no damage fall-off even at 47 meters, so he wins the long range fight and it makes entry hard
+  - VOD check: Look at the distance of the Jett's fights against a Chamber
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=92s)
+- **W2466** [Agent usage] Do your job: dash out, take fights and space, and tell your team to play it; do not worry about the flank, as the Chamber or Sage is responsible
+  - When: A Jett is playing solo duelist and worries about a flank or the other roles
+  - Why: If you die to the flank it is your Chamber's or your Sage's problem, not the duelist's job; this is why he tells people to stick to one role
+  - VOD check: Check whether the Jett is entering or holding back to watch the flank
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=225s)
+- **W2548** [Agent usage] Place the teleporter where you can both fall back into cover and travel far across; slightly more to the side of the pillar allows off angle plays.
+  - When: Placing the Chamber teleporter on defense
+  - Why: A better spot allows you to take off angle shots and still reach safety and teleport far across.
+  - VOD check: Check teleporter position relative to cover and the angle you are holding.
+  - Exception: The detriment is being one step slower on rotation, which he says is minor.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=835s)
+- **W2550** [Agent usage] Place the trip so it spots enemies early; if the trip spots them, teleport early and fight before they come around the corner; keep the door unbroken so they think they are safe and you can play an off angle from there.
+  - When: Setting up Chamber teleporter and trip on a site you want to defend with an off angle
+  - Why: An early trip spot lets you fight before they arrive; unbroken door makes enemies relax, and teleport gives you a way to escape.
+  - VOD check: Check whether the player uses the trip to trigger a fight on their own terms.
+  - Exception: If the trip is on the open they can break it from far away and run, so a deeper tucked trip works as a trap while a forward trip is for info only.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=1206s)
+- **W2551** [Agent usage] Wait about five seconds before placing the flank trip; enemies cannot flank instantly.
+  - When: Placing the Chamber trip to cover a flank at the start of a round
+  - Why: A trip gives no value for the first seconds and it is inactive if Chamber dies, so waiting avoids wasting it.
+  - VOD check: Look at trip timing at round start: is it placed immediately or after the flank time passes.
+  - Exception: He says the only argument for placing it early is saving time later.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=1680s)
+- **W2553** [Agent usage] Mostly play strong side, occasionally C to keep pressure of a floating operator and rarely B; take off angle engagements and use the teleport to escape.
+  - When: Playing Chamber on defense
+  - Why: The teleport removes the usual off angle weaknesses (flash, no close cover, trades, util dumps) so off angles are the core of the agent; he inflates kills if used well.
+  - VOD check: Check Chamber positioning and use of off angles with a teleport placed behind.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=2447s)
+- **W2662** [Agent usage] Do not rely on a heal continuing while you are being hit; damage interrupts healing, so get out of the fight first
+  - When: Player is healing with Sage or similar while taking damage
+  - Why: The heal is interrupted by damage
+  - VOD check: Look for heals attempted while under fire
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c_3FWi_dYj0&t=200s)
+- **W2755** [Agent usage] Give orb priority to ultimates that are easiest to get value from, for example Phoenix and Raze first, then Sage and Omen, because an ultimate's value depends on how easy it is to use
+  - When: Choosing whose ultimate orb to prioritize on the team
+  - Why: Phoenix ultimate is one of the easiest ultimates to use, Sage ultimate needs a dead teammate in a safe spot, and Omen ultimate has few situations where it is useful
+  - VOD check: Team gives the ultimate orb to an agent whose ultimate is hard to use while the easier one waits
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=p83w9CVhCUU&t=578s)
+- **W2970** [Agent usage] Place the Killjoy lockdown or alt farther back where it cannot be pushed easily and use the Breach stun off it.
+  - When: You play Killjoy with a Breach teammate in a retake
+  - Why: A lockdown farther back is harder to push, and a closer one lets them push it easily.
+  - VOD check: Check where lockdowns are placed.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=1692s)
+- **W3264** [Agent usage] Use the trap as an anti-trade tool so a teammate can hold an off angle that normally gets traded; the trap stuns anyone coming in to trade the first kill
+  - When: Defending with a Sentinel whose sound sensor or trip can reveal an enemy who tries to trade
+  - Why: Agents who cannot normally play off angles such as Killjoy can then play them; the trap supports the off angle so the second enemy is stunned
+  - VOD check: Check whether the trap covers the trade route of an off angle holder
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jIQpUEgkQWA&t=1010s)
+- **W3265** [Agent usage] Do not pick an agent that has no pro footage to learn from, or study it with lineups and prepared setups before playing it
+  - When: Picking an unproven agent such as Deadlock on solo queue without pro VODs to study
+  - Why: There are no pro VODs to learn from so the player has to invent tactics; he says that without that work a solo Sentinel Deadlock is trolling
+  - VOD check: Check the player's agent pick and whether lineups and prepared setups are used
+  - Exception: He says it is fine with a lot of prep and a real Sentinel on the team.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jIQpUEgkQWA&t=1256s)
+- **W3314** [Agent usage] Get into the fights earlier, support the teammates and do not hide at your post; if you are weak side then double up long
+  - When: Sentinel on defense who stays hidden while teammates fight for the site and dies last alive
+  - Why: Being last alive as a Sentinel is bad and the player watched his teammates die while he stayed in a corner
+  - VOD check: Look at rounds where the Sentinel is last alive after teammates fought without him
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zcIIQNmwx34&t=1530s)
+- **W3315** [Agent usage] Take more aggressive space like an enemy Neon and keep pushing after a kill or when no enemy was seen
+  - When: Playing Killjoy passively on defense
+  - Why: The enemy Neon's energy and pushing wins and Woohoojin says that is how he wants the player to play Killjoy
+  - VOD check: Look at how often the Killjoy takes space after a kill
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zcIIQNmwx34&t=1573s)
+- **W3327** [Agent usage] Do not place the wall where it gives cover to the enemy angle
+  - When: Sage places a wall on a retake or defense
+  - Why: The wall almost cost them the round because it gave enemies cover from the Heaven angle
+  - VOD check: Check wall placement relative to enemy angles
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=8FgzmwJhUAo&t=1510s)
+- **W3346** [Agent usage] Use the turret more to cover the flank
+  - When: Defense Killjoy using the turret
+  - Why: His notes call the turret usage questionable and want it on the flank
+  - VOD check: Look at turret placement on flanks
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=H10xa0GmjPc&t=2153s)
+
+## Aim training
+
+- **C0811** [Aim training] Place the Sage wall in the middle of the range, peek the spawned bot with one key, let go of the key when the crosshair is on the head, one tap, then press the opposite key to return behind the wall; goal is 50 bots in under 70 seconds
+  - When: Training dead zone timing with a Sage wall and Guardian on 50 bots
+  - Why: It trains firing a fully accurate shot at the right moment in movement before and after you shoot
+  - VOD check: Check whether the player shoots while still strafing instead of stopping first
+  - said by charlatan, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zVoAmdKQayM&t=697s)
+- **C2426** [Aim training] Build speed and reflexes while keeping accuracy high; keep an anchor point in the middle of the range for crosshair placement, flick to the target, kill it, then return the crosshair to the anchor point; the hard version is the hardest in the playlist: rely on muscle memory, peripheral vision and aim sense
+  - When: Doing reflex flick tasks
+  - Why: The anchor point mimics returning the crosshair to a head-level default
+  - VOD check: Check if the crosshair returns to the anchor point
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LqbMQs-8vCA&t=691s)
+- **C2533** [Aim training] Keep the crosshair on the target for as long as possible (50 to 70 percent accuracy) and reposition the mouse to the anchor point on the pad when you run out of space
+  - When: Improving tracking
+  - Why: Tracking is where many students struggle
+  - VOD check: Not visible
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=OmA9kBLaHvY&t=510s)
+- **C2538** [Aim training] Do the harder small and fast target tasks to build headshot precision and speed over time, using the anchor point and peripheral vision; even 30 to 40 percent accuracy is on the right path and you should not overthink it
+  - When: Speed and reflex tasks with small targets
+  - Why: Reflex and aim sense develop from fast reactions
+  - VOD check: Not visible
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=OmA9kBLaHvY&t=800s)
+- **C2572** [Aim training] Kill drones in a deliberate pattern (moving and still, left and right) with Vandal or Phantom bursts, with strafing, in the shortest time; also target switch with Operator or Marshal using the previous target as the anchor point for the next flick; slow mode then fast mode
+  - When: Target switching
+  - Why: A set pattern gives meaningful practice; random shooting does not
+  - VOD check: Not visible
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=es1GmY9qj1Y&t=935s)
+
+## Attack
+
+- **W2502** [Attack] Have the Raze (or utility player) break the Cypher trips on A before the team commits in.
+  - When: Attacking A site into a Cypher with tripwires
+  - Why: Unbroken trips give the defenders free info or damage on the entry.
+  - VOD check: Check whether trips on A are broken by Raze nade before the group enters.
+  - said by charlatan, dopai, woohoojin (agreement 3); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1qVYWqgzWjc&t=1075s)
+- **C1242** [Attack] Destroy enemy Sentinel utility on B site and in garage as a default play: Sova shock the tripwire, Killjoy nanoswarm the turret, take garage control, smoke, destroy the turret, and reset.
+  - When: Executes are not working on Haven attack.
+  - Why: Defenders win by having too much information.
+  - VOD check: Check utility clear.
+  - Look for on screen: Look for the player damaging a robot or turret in front of them with a bolt or nanoswarm before pushing; flag a push into B or garage with the turret or tripwire still alive.
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=914s)
+- **C1123** [Attack] Do not execute A or B site in the first round; push five-man onto tower, take control, then decide next steps from what you see.
+  - When: First round attacking on Split against Sage and Cipher.
+  - Why: Without information about positions, executing is suicide.
+  - VOD check: Check first-round decisions on Split attack.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CwiZZRZ3CNc&t=923s)
+- **C1155** [Attack] Abuse fast executes and splits onto A site, which is easier to execute and post-plant. Expect a Phoenix Molly flash setup, wait for enemy utility, peek at contact and take a kill; when teammates are on the line, drop down and push together.
+  - When: Attacking Ascent where the enemy has one or zero Sentinels.
+  - Why: A is easier to play, and teammates make fewer mistakes there.
+  - VOD check: Check enemy comp read and site choice.
+  - Exception: If five-man executes are not working, default instead.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=553s)
+- **C1158** [Attack] Prioritize the pathing that gets you into the safe two positions and fight from there. Never path from the right side unless you have cover such as Jet smoke or Cipher cages, because you are overexposed. Leave closing the switch to teammates since it is dangerous, and expect a peek out of the smoke. Develop lineups with Viper or Phoenix to flush enemies out of smoke.
+  - When: Pathing onto A site on Ascent.
+  - Why: Pathing from the right exposes you to many angles.
+  - VOD check: Check pathing into A.
+  - Look for on screen: Check that the attacker enters A along the arrowed lane into the two safe positions rather than from the right side, with cover (Jett smoke or Cipher cage) if they do use the right.
+  - Exception: Cover from utility changes this.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=690s)
+- **C1249** [Attack] Before anything else, destroy one brick in the wall, then regroup elsewhere.
+  - When: Enemy Sage walls mid or A main.
+  - Why: Fast pushes on A and B are painful otherwise.
+  - VOD check: Check wall destruction.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=1312s)
+- **C1250** [Attack] Do not do fast executes; take mid control, B tower and A tower first. For A, do a 4-1 push: four on A tower, one through main, then take A. For B, 1-4 split: mid control, tower control, one slowly in B main, then pinch.
+  - When: Enemy has two hardcore Sentinels on defense.
+  - Why: Fast executes are suicide.
+  - VOD check: Check execute choice versus Sentinels.
+  - Look for on screen: For a B split, check one player slowly enters B main after mid and tower control, then the rest pinch; for A, check a 4-1 push (four at A tower, one in main).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=1352s)
+  - ⚠ Coaches disagree: Rush and take duels versus no fast executes and take mid control first.
+- **C3133** [Attack] Destroy the wall as soon as you see it, and destroy all four blocks at the same time by shooting each one first and then breaking them together; do not leave three open angles to peek from; tell your Killjoy or team to break it within about five seconds
+  - When: Enemy Sage places a wall at the front of her side on Split
+  - Why: A wall left up gives the Sage a free peek and a cheap 400 credits is wasted if you just break it; expecting a Sage wall peek is common in lower ranks
+  - VOD check: Look at whether the team clears the wall in the first seconds or ignores it and walks into the Sage peek
+  - Look for on screen: Look for a team destroying the wall blocks together in the first seconds and not walking into the Sage peek.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=234s)
+- **C3134** [Attack] You can jump from a spot toward the box in front of the wall, release crouch as your feet touch the box, and get over the wall to surprise the Sage
+  - When: Enemy Sage wall at the start of the round on Split
+  - Why: The movement trick surprises a Sage who expects the wall to block you
+  - VOD check: Look for how the jump is timed; screen needed
+  - Look for on screen: Check the attacker jumping toward the box in front of the wall and the timing of crouch release to get over the wall.
+  - Exception: Needs practice; the coach calls it very easy.
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=250s)
+- **C3141** [Attack] Boost with the Raze C4 satchel or Jett updraft on top of the wall and peek the enemies from above after clearing one area first; never place the C4 in the wall so it does not get damaged
+  - When: Taking B with Sage, Jett and Raze while the enemy Sage uses a wall
+  - Why: It is one of the most surprising peeks because the enemy does not expect you from the top of the wall
+  - VOD check: Look at the boost positions
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=632s)
+- **D0970** [Attack] Choose based on your teammates: if your Cipher goes showers and a teammate goes short then you split yourself and go showers. On Bind the Raze typically goes hookah in the old meta, and in the new meta hookah is hard and everyone goes long
+  - When: Deciding which player goes where on Bind attack
+  - Why: Know where Raze good spots are on the map, which depends on what teammates are doing
+  - VOD check: Check that the player positions around the team plan
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=640s)
+- **D1717** [Attack] Do not push alone through the smoke because you lose Tree control; either run in with your team, or stay behind the smoke and hold Tree while the Chamber comes late.
+  - When: The site looks clear and you are the only player at Tree control
+  - Why: Moving through the smoke alone gives up the control you already have and it feels unnecessary.
+  - VOD check: Check whether the player gives up control by pushing the smoke alone when teammates are not near.
+  - Look for on screen: Check the player holding A Tree behind the smoke and not walking alone into it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rzo7zepGNNI&t=141s)
+- **D1746** [Attack] Read the lack of contest as a sign that the enemy Cypher is playing A or that they are stacked toward Dish, and push through the door on that read.
+  - When: You take A main control and see nothing there while playing a sentinel or smoker agent
+  - Why: A main is normally contested, so an empty A main means a weak A setup or a Dish-heavy setup; reading enemy setups is the key job on offense for a sentinel or smoker agent.
+  - VOD check: Check what the player concludes from an empty A main and whether the next action pushes the door or adapts.
+  - Look for on screen: Check the minimap for enemies on A main at the time of the take, and whether the player reads the lack of contest and pushes the door
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=205s)
+- **W1198** [Attack] Fake C with the team, send one player to lurk an unexpected angle (an unusual position that nobody plays), and kill the defenders as they rotate to A; the more extreme variant takes Heaven control and uses a Sage wall to reach a surprising angle over the retake path
+  - When: You attack Haven and want to punish defenders who rotate after a fake
+  - Why: Defenders rotating and retaking do not think of the position, so the lurker gets free kills; the crazier the spot the less likely they are to ever look there
+  - VOD check: A player lurks in an uncommon spot on A after the team fakes C and picks off rotating defenders
+  - Exception: These are fun-day style tricks; the old Sage wall glitch that reached one spot no longer works.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7wW05tTLaiE&t=39s)
+- **W1201** [Attack] Start Brimstone on the A side so he can set up the cat and pillar smokes and have them land the moment Lockdown expires, with Yoru in position at the main as it ends, and send the Yoru teleport earlier so the room is not spotted
+  - When: You execute onto A with Killjoy Lockdown, Brimstone smokes and Yoru's teleport in an eco or coordinated hit
+  - Why: The smokes need to come out right as the Lockdown ends so defenders cannot push you, and Brimstone in mid loses the timing; late or exposed teleport gives away info
+  - VOD check: The Brimstone starts in mid instead of near the A site setup, the smoke lands after Lockdown has ended, and the Yoru teleport is spotted early
+  - Exception: He says the plan itself was good; the problem was execution.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=403s)
+- **W1226** [Attack] Throw the mollies on the A rush as you pop the entry so the backside is covered and the defender cannot escape, instead of saving the mollies for the post-plant
+  - When: You are on a fast A hit with Killjoy mollies
+  - Why: Molly on the fast hit traps defenders who fall back, forcing them to fight you in the open and get traded, while saving mollies for post-plant is, in his words, a noob Killjoy thing
+  - VOD check: Killjoy holds the mollies when the team hits A and uses them only after planting
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=254s)
+- **W1227** [Attack] Stay on A: the Lockdown secures the whole site so you can plant default easily and the only threat is Heaven, which is easy to handle; do not rotate to C
+  - When: You have Killjoy Lockdown on A and the team call to rotate to another site
+  - Why: On C the defenders have a shorter path and can fight you before you plant, but with Lockdown on A you have a guaranteed plant
+  - VOD check: Team gives up a locked A site to rotate to C
+  - Exception: If you call a different plan beforehand such as a quick hit A and wrap around, the other play can be good.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=418s)
+- **W1359** [Attack] Read where their Sentinel is positioned, hit the site that the Sentinel is not holding, play fast, and put the bomb down instead of trying to kill every defender at the CT or screens
+  - When: After taking control of A Heaven on attack when you must choose the next site push
+  - Why: The defender at screens cannot stop the plant, so killing him is not needed; speed and getting the spike down is what matters
+  - VOD check: Check whether the player chases kills at CT or screens instead of planting after winning Heaven
+  - Exception: If the plant spot is awkward and exposed the round becomes losable, so choose a safe spot to plant.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=Hnxx8kOfmHg&t=459s)
+- **W1393** [Attack] Throw the KAY/O knife at Cypher and then take the other site quickly while he is panicking
+  - When: On attack when you suspect where an enemy Cypher is sitting, for example on a high camera
+  - Why: Knifing Cypher disables his cages and trips, takes away his info and calls everybody over, which opens the other site
+  - VOD check: Check whether KAY/O uses the knife on Cypher and whether the team hits right after it
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=521s)
+- **W1655** [Attack] Exploit the site with no Sentinel: walk up silently with shift walk, make contact quietly, then commit to it
+  - When: Enemy team stacks duelists and has no Sentinel holding a site, so that site has weaker info and lockdown
+  - Why: With no Sentinel the site lacks trips and cameras, and a quiet approach avoids giving away the hit
+  - VOD check: Team shift walks into the site the enemy composition cannot hold with utility and hits without sprinting noise
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VtHkIa79Egg&t=1020s)
+- **W1704** [Attack] Spam the turret in B main for one free spam at the start instead of using the Molly lineup first
+  - When: Attacking B main against a defender with a Killjoy turret and Odin
+  - Why: The turret is nearly always in the same spot; you get one free spam, then they move it and you can use other utility
+  - VOD check: Attacker shoots through the turret spot immediately on contact
+  - Exception: After the first spam they move the turret so you then need a Molly lineup.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=1236s)
+- **W1712** [Attack] Gamble that nobody dry walks short; players there almost always make noise to contest, so do not spend resources or time on that fear, or use a Killjoy turret if you are really scared
+  - When: Attacking Bind and you worry about an enemy dry walking A short around the U-Haul corner
+  - Why: Rounding that junction exposes a defender to two threats from two sides so players use utility first; a smart player trusts opponents not to make dumb decisions
+  - VOD check: Attackers waste utility or hesitate over a dry short that never comes
+  - Exception: You can watch it with a turret if you really want.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=C0cNoA-tpnI&t=766s)
+- **W1968** [Attack] Use a simple flowchart: if the enemy has neither Raze nor Killjoy start slow with a smoke and end B; if they lack Raze end A; if they lack Killjoy end C; if they have both end B.
+  - When: Attack pistol round on Lotus when you have no read on the opponents
+  - Why: Pick the site where their key utility is missing, so you hit where their defense is weakest.
+  - VOD check: Check at pistol round whether the attacking team chooses a site based on the enemy agent composition.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=202s)
+- **W1969** [Attack] Throw the same nade, then walk up and throw a Satchel on the ground to break all of her utility, then use one satchel to go in; this is boring but gets the job done, and double satchel is dangerous.
+  - When: Hitting C against a Killjoy on Lotus
+  - Why: The Satchel on the ground destroys all of the Killjoy's utility in one go, so you can enter safely.
+  - VOD check: Look for a Raze attacking C into a Killjoy without clearing her utility, and dying to turret or lockdown utility.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=244s)
+- **W2155** [Attack] Go to ropes with a Wall and bunny hop in, kill the defenders there, and then group with Sage; stay tucked in ropes while your team takes the Heaven plant
+  - When: After your team gets the first pick on Split and you have a Shorty
+  - Why: Ropes control makes the team nearly impossible to push; if the defenders go out to defuse you still hold Heaven control by hitting ropes
+  - VOD check: Look for a player who stays out on site instead of going ropes after the pick
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=N42Tc8ipz-E&t=1197s)
+- **W2371** [Attack] Use more variety: fakes can be strong against teams that rotate fast, avoiding the enemy Sentinel side is not always best, and sometimes you want the enemy to push into your players who are highly likely to convert
+  - When: The team is on attack and picks plays without diversity
+  - Why: Teams with a weak and strong side can be played with fakes, and simple three-holding sites are enough defense
+  - VOD check: Check how many different attack styles the team uses and whether the enemy rotation reacts to fakes
+  - said by woohoojin (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=2544s)
+- **W2416** [Attack] Go fast: sprint through, or around the world; do not shift walk with the knife out if the enemy cannot hear you
+  - When: The player is tagged by a Cipher camera or info and enemies are there, but the player keeps shift walking with the knife out
+  - Why: Shift walking has no value when you are already seen; the delay cost the player a 50-50 fight
+  - VOD check: Look at the player's movement speed after they are spotted by a camera or tag
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=1248s)
+- **W2463** [Attack] Go to B because they will have a hard time denying your plant
+  - When: The enemy team has no controller (no smokes) and a Sage, and your team has no Viper
+  - Why: With no controller and no smokes, the defenders cannot easily stop a plant on B
+  - VOD check: Check the enemy team comp at the start and which site the attackers choose
+  - said by woohoojin (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=7vxlQ7tTpso&t=36s)
+- **W2473** [Attack] Contact: walk up with no utility and let the gunfight be the first point of contact instead of throwing util first.
+  - When: Taking mid on attack against a Viper mid anchor
+  - Why: Vipers usually do not pop the orb until they are spotted or hit by util; throwing util or a dog makes them instantly drop the orb, while a silent walk-up gets you much closer.
+  - VOD check: Look for attackers throwing util or a drone early and having Viper orb go up, versus a quiet group walk up mid.
+  - Exception: Against a team of equal skill he calls this the smarter slow play; against clearly weaker teams he says to disrespect them and test their A or B rather than play slow and disciplined.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=394s)
+  - ⚠ Coaches disagree: Walk up without utility versus throw utility in mid to pressure.
+- **W2481** [Attack] Throw the B-side wall and the mid-corner orb that blocks ropes and mail cross; let Cipher lurk A and contest top ramp with a cam and cages.
+  - When: Viper orb on attack with a Cipher in the team
+  - Why: Since the orb can no longer be picked up, this orb gets the most value: it blocks ropes fights, blocks mail cross, and lets you contact and wedge into the corner. The B wall also counters Omen one-way aggression because you can walk through it.
+  - VOD check: Check Viper wall and orb choices on attack: is orb corner mid thrown and is Cipher the A lurker.
+  - Exception: Without a Cipher, the Viper should wall A because you need A pressure; with Viper Omen Skye double duelist he says wall A and choose between the mid orb or B main orb. The B main orb outside garage he calls not as good anymore.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=962s)
+- **W2490** [Attack] Use cages for A main, double cage top ramp if you have the A wall, and throw a cam where they must peek wide to break it; stop throwing a cam they pre-fire every round.
+  - When: Cypher on attack
+  - Why: Wide-peek cams make them respect the lurk and bait overextension for an operator to kill.
+  - VOD check: Look at Cypher cam spots on attack and whether the same cam gets pre-fired each round.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1914s)
+- **W2555** [Attack] Focus on coordination and finding their weakest site and patterns in their holds instead of individual tricks; you can still lurk and use teleports for off angles.
+  - When: Playing Chamber or any agent on attack
+  - Why: Offense is more about macro than individual play, and no solo play replaces coordination.
+  - VOD check: Check whether attacks are coordinated hits versus solo plays.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=2408s)
+- **W2597** [Attack] Plant for the Mound by smoking the right side so the team controls that space, and make sure the planter can plant comfortably, then play post-plant off site
+  - When: Attack round where the team plans to plant at the Mound site against a defender who has a Breach and a Killjoy style setup
+  - Why: Taking control of the planting space is what lets the planter plant safely; the team also has to get off site because the enemy retake is strong
+  - VOD check: Look at attack rounds on the site where the smoke lands too close to the enemy instead of covering the side the planter needs
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EKV0hlZjGNk&t=546s)
+- **W2637** [Attack] Break the mid Sage wall
+  - When: Attacking Split in higher ELO when the enemy has Sage
+  - Why: If you do not break it, the enemy has unlimited info on you
+  - VOD check: Look for attack rounds where the Sage mid wall stays up and the enemy gets free info
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VIT7FwQtC_Q&t=2123s)
+- **W2804** [Attack] Read the Sage slow together with a knife that finds nothing in hookah: hookah is empty and defenders are probably stacked long, so do not hit B; send three players showers instead
+  - When: Attacking Bind with a Cipher or KAY/O and the enemy Sage throwing a slow from the B side
+  - Why: A Sage slow plus an empty hookah shows two players are long and you would be hitting strong side with no lane control, which loses the round
+  - VOD check: Attackers hit B into strong side with no control of the lane after the enemy revealed their setup
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=668s)
+- **W2865** [Attack] Design the take so it does not depend on enemy Killjoy or other defenders whiffing, and make sure the plan works if the enemy shoots.
+  - When: You plan your site take around a strategy that relies on an enemy defender missing shots
+  - Why: A take with a hole that depends on the enemy missing is likely to lose the round to any competent player.
+  - VOD check: Look for plant sequences where a player is exposed to a known enemy with free shots.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=2320s)
+- **W2955** [Attack] Break the Sage wall or create a hole in it as an entry path before pushing, and do not throw a flash that only scares them away from a free fight.
+  - When: The enemy Sage wall on Fracture is still alive and you plan to enter or entry fragging
+  - Why: An unbroken wall tells them you cannot come that way, so they push out and chill; a hole forces them to spend resources holding Arcade.
+  - VOD check: Check whether the attackers break the wall before taking space.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=222s)
+- **W2961** [Attack] Slow down and work the map, break the Sage wall, bait rotations, hit the weak side, and mix in more fakes after successful hits; do not explode or rush.
+  - When: You attack with a composition that has no dash, satchel or fast entry fragger
+  - Why: Your comp cannot capitalize on Breach utility to rush.
+  - VOD check: Check the pacing of an attack when the composition lacks entry tools.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=785s)
+- **W3062** [Attack] Bring utility such as a drone before pushing the Chamber, unless you are going all in.
+  - When: You are pushing arcade into a Chamber who has been playing there
+  - Why: Contesting space means less information, and an unscouted peek gives a Chamber a free shot.
+  - VOD check: Player entering arcade without recon utility while a Chamber is known there.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JOqLLnNrHiE&t=1363s)
+- **W3113** [Attack] Have Brimstone smoke deep mid, Sova dart Market, and Jett dash off the dart to appear in a surprising spot.
+  - When: You are on attack on Ascent with Brimstone, Sova, Killjoy, Reyna and Jett and want mid control on an economic disadvantage round
+  - Why: The enemy aims at the dart to shoot it and Jett arrives elsewhere with surprise.
+  - VOD check: Jett taking Market or mid without a smoke and dart setup.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=7AyKVIz_qJU&t=784s)
+- **W784** [Attack] Exploit the rotation: walk B long and take a pick, let them all teleport to A, and then take A; have the Chamber call the switch.
+  - When: Attacking against a team that rotates very fast and contests every site hit.
+  - Why: A fast rotating team all goes where the hit happens, so a fake that draws them leaves the other site open.
+  - VOD check: Look at whether the attacking team reads the rotation and swaps site.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=260s)
+- **W870** [Attack] Smoke key spots and insert the Sage first to take away the enemy's info
+  - When: Attacking Haven against a team that has no recon or info utility
+  - Why: The enemy team has no recon, so denying all their info wins the Haven mini game
+  - VOD check: Attack where the team slowly walks in without sending Sage or smokes first when the enemy has no info agents
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mIf6sqEH7uE&t=568s)
+
+## Attack execution
+
+- **B0238** [Attack execution] Fill in utility very fast and run with your team: put the star or smoke down as the flash goes and keep moving with the pack; do not be slow like a Killjoy; fill in utility while the molotov is active.
+  - When: Astra attacking with a Phoenix entry running up and flashing
+  - Why: Speed with utility gives the next scenario for the enemy to react to and keeps you together with the team.
+  - VOD check: Check the delay between teammate actions and Astra's utility.
+  - Look for on screen: When teammates push out of Fracture A Hall, check the delay before Astra deploys stars/smokes from her full stack of five and whether she moves forward alongside the entry pack.
+  - said by bonkar, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=622s)
+- **C3101** [Attack execution] Destroy the Sage wall immediately
+  - When: Enemy Sage places a wall
+  - Why: Leaving it lets the enemy control the area
+  - VOD check: Check how soon walls are destroyed
+  - said by bonkar, charlatan (agreement 2); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=2974s)
+  - ⚠ Coaches disagree: C1821 says never destroy enemy Sage wall while controller alive; others say destroy it immediately
+- **D0613** [Attack execution] Only smoke rope if a player holds it and you have utility such as a Sage wall, Cypher cage, molly or boom bot to stop the swing through the smoke; otherwise smoke mail first
+  - When: Attackers taking mid control on Split with a smoke on the rope position
+  - Why: A rope smoke lets a defender wide peek or swing out of the smoke and kill you with no gap, and mid then punishes you
+  - VOD check: Check which smoke the attackers used for mid and whether a defender swung through or was held
+  - Look for on screen: Look at the smoke used to take mid: the mail smoke versus the rope smoke, and whether the mid fight is won after it.
+  - Exception: If you start with rope smoke for a fast B split you can do it off round-one-style plays when the rope is held or controlled with utility
+  - said by dopai, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lSxYHTNABuo&t=35s)
+- **B0007** [Attack execution] Push with the team to scale the take, for example rage push topside together with the team and place the teleport there, so the enemy gets an awkward angle. Hold smoke despawn timing on the follow-up.
+  - When: Team is taking a site and Chamber can push alongside the team
+  - Why: Scaling with the team and having your teleport ready gives much closer rounds and real value to teammates, compared to playing a separate lurk.
+  - VOD check: Compare rounds where the Chamber scales with teammates against rounds where he works alone, in terms of round results and trades.
+  - Look for on screen: Check whether Chamber scales along the topside push path shown toward B site alongside teammates rather than playing separately.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=404s)
+- **B0338** [Attack execution] Skip the alarm bot, buy a Sheriff, and swing with your team like a duelist instead of catching a timing.
+  - When: Playing Killjoy on a pistol round on attack on Pearl.
+  - Why: With no reveal or flash Killjoy has no utility to help teammates on a pistol round; you are a body, a semi-duelist, on Pearl.
+  - VOD check: Check whether the Killjoy uses alarm bot or holds a timing on a pistol attack instead of fighting with the team.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=40s)
+- **B0374** [Attack execution] Scale closer behind your teammates; be instant, not slow.
+  - When: Playing Chamber on attack with teammates scaling ahead.
+  - Why: Chamber has no attack utility except the trip, so being late loses the value of the push.
+  - VOD check: Check the player's distance behind teammates.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=795s)
+- **B0400** [Attack execution] Fake with bodies: make footsteps and throw utility at A, then TP across mid and take a peek, then TP to B; after a Sova dart and insta rotate, swing with two people at the real site with confidence.
+  - When: Faking a site as Veto with a Yoru and Sova.
+  - Why: Fakes with bodies that actually fight are the most powerful in ranked; people see two people insta swing and rotate.
+  - VOD check: Check whether fakes are only utility or include actual bodies.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=i4OskUOAS7w&t=185s)
+- **C0030** [Attack execution] Take elbow control first, as it is the most important area for a five-man A execute on Sunset, and use utility to pressure stuck enemies; do not execute where the enemy Sentinel is set
+  - When: You execute on A Sunset against a team that has Cipher and enemy Sentinels usually play B
+  - Why: Cipher players are usually the B players on this map, so go the other way
+  - VOD check: Check whether the team takes elbow before entering the site
+  - Look for on screen: Check on pre-round info or minimap where the enemy Cypher setup is placed so the team avoids executing straight into double trips.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=370s)
+- **C0055** [Attack execution] Swing for kills immediately in these windows (for example a jet stuck in a corner and the Cipher pin removed, with enemies under Sova dart pressure) and finish the round
+  - When: Enemies are heavily pressured or distracted by your teammate or your own utility
+  - Why: Enemies distracted by utility cannot take clean fights
+  - VOD check: Look for opportunities where enemies are pressured and the player acts
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YMryVozNwpA&t=235s)
+- **C0079** [Attack execution] Do a four-man push onto B site while one player (Cipher) lurks
+  - When: First round on attack on Corrode when the enemy has no hardcore sentinels
+  - Why: This is probably the best strategy against a team without hard sentinels
+  - VOD check: Check the round-one strategy
+  - Look for on screen: Check the minimap for four attackers together at B Main while one player is far away on the lurk path; flag pushes where the group is split or the lurker joins.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YMryVozNwpA&t=1020s)
+- **C0373** [Attack execution] Teleport on top of the position above the Sage wall or smoke and take kills from this off angle
+  - When: Your push on Haven is stopped by enemy utility
+  - Why: Enemies are unaware of the angle and it gives a numbers advantage so teammates can scale into the site
+  - VOD check: Check for off angles used when delayed
+  - Look for on screen: Look for an attacker holding the Operator at an off angle above an enemy smoke or wall after a push is stopped by smoke or fire; the check is a scoped player on elevated or off position rather than pushing through the utility.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=314s)
+- **C0408** [Attack execution] Avoid going A in the first round and use the C site early, checking how strong the enemy Cipher is there, and keep using C if it works
+  - When: First round attacking on Lotus in ranked solo queue
+  - Why: About 95 percent of ranked players on Lotus fight for A main even in the first round, so A is a 50/50 gamble where teammates can die from many angles you cannot cover
+  - VOD check: Check which site the team attacks in round one
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=60s)
+- **C0541** [Attack execution] Scale through areas with cover for your eyes, and expect that about 90 percent of ranked Ciphers play C by default so be careful going C early
+  - When: Enemy has pop flashes or a Cipher on Haven
+  - Why: Pop flashes punish exposed scaling
+  - VOD check: Check cover vs flash
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=1436s)
+- **C0566** [Attack execution] Hit the A site with a five-man push for three rounds in a row, then decide on round four whether to keep abusing it or fake and go B; never fake a site where the enemy sentinel is not playing; if the sentinel always plays B, fake B and go A
+  - When: Split attack where enemies have zero or one real sentinel
+  - Why: Sentinels rotate later and anchor, and their utility needs to be destroyed; a team without a Sage wall and hard choke defenders is weak at A main
+  - VOD check: Check whether the fake goes toward the site that actually has the sentinel
+  - Exception: When the enemy composition lacks agents that hold choke points, the coach says to skip default, fake or lurk early.
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=313s)
+- **C0573** [Attack execution] Consider a soft B split where the Cipher plays alone in the garage and the four others take mid, with the Sage walling the vents and smoke for B tower; with a Jett it should be easy to take a few picks there
+  - When: Split attack after winning a couple of early rounds with a Judge and Sage on the team
+  - Why: Enemies were weak at defending the A choke point and mid was a good option to take with a Judge
+  - VOD check: Check whether mid options are considered when the team has the right utility
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=877s)
+- **C0670** [Attack execution] Priorities: B site first, A site second, mid third; persuade teammates to five-man executes on B and A; with no hard sentinels (only Chamber or Vyse) five-man B three rounds then fake or switch on round four; with one sentinel (Sage, Cipher or Vyse) go A three rounds then change; with two or more sentinels split A with three or four through mid and one or two taking A main
+  - When: First four to six rounds on Breeze attack
+  - Why: This tests strengths and what you do depends on enemy composition
+  - VOD check: Check whether the team plays together and adapts to composition
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=53s)
+  - ⚠ Coaches disagree: C0671 focus on A site, C0670 B site first and A second on Breeze attack
+- **C0782** [Attack execution] Fight for extra space by taking city and elbow control, and have sentinel utility such as a Vyse wall for info at the back; once you hold elbow the enemies must come through one small choke that one smoke or utility can hold, and you can fight from a refrag setup or from tower
+  - When: Executing onto B site on Corrode attack and you reach the site
+  - Why: Teams that control city and elbow plus have sentinel utility on the back win about 80 percent more post-plants, because B site is a very up site for the retake and the post-plant becomes much easier
+  - VOD check: Check whether attackers stop at the site entry or also take elbow and city, and whether post-plants are held from those positions
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=0s)
+- **C0784** [Attack execution] Do two or three five-man pushes on A, then use a fake once the enemy rotates faster, and take B where usually only one defender, often a Cipher, holds
+  - When: Planning a fake after several early rounds of five-man pushes on Corrode
+  - Why: Repeated pressure on one site makes enemies rotate faster and weakens the other site
+  - VOD check: Check whether the team varies its site choice after repeated five-man pushes
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=158s)
+- **C0929** [Attack execution] If the enemy has no hardcore sentinel (Cipher, Killjoy or Vyse), execute B as five three rounds in a row and then fake B and hit A or fake A and hit B; if they have one of those sentinels, do five-man executes onto one site three times in a row
+  - When: Deciding attack pattern across rounds on Corrode
+  - Why: The enemy composition decides how easy a repeated execute is
+  - VOD check: Check whether the team adapts the site choice and fakes to the enemy sentinel
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=440s)
+- **C0932** [Attack execution] Use rechargeable or low-value utility such as Omen paranoia or a recon or flash to take the first space; jump spot the area and still expect a Chamber teleport and clear angles one at a time
+  - When: Clearing the initial space for B site
+  - Why: Using cheap utility keeps the valuable utility for the execute, and an empty jump spot does not prove the angle is empty
+  - VOD check: Check what utility is used for the first clear and whether angles are cleared one at a time
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=555s)
+- **C0938** [Attack execution] Expect enemy utility and aggression (Breach stun or flash, Kayo, Chamber), clear one angle at a time, check behind boxes and short, then execute with teammates; if pushed back, use pop flash, paranoia and recon to retake
+  - When: Taking A main (the aiming area) on Corrode attack
+  - Why: Attackers peek defenders first in this area and there are no one-way smokes at the start of the round, so regaining control is easier than on Ascent A main
+  - VOD check: Check whether players clear angles one at a time and whether they push into A main while ignoring enemy utility
+  - Look for on screen: At round start check the HUD label 'A Lobby' then watch the push into A main: one angle cleared at a time, with the player waiting for enemy utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1070s)
+- **C1278** [Attack execution] Destroy Sentinel setups as soon as the round starts, such as Cipher trips on Bind A, using the salvo directly or the drone to reveal first. Then the salvo recharges after 40 seconds and you can have it again for the actual execute. Take space or destroy setups, cut the noise for 40 seconds, then execute.
+  - When: Teammates play slow or default a lot and you have Tejo.
+  - Why: It puts pressure on enemies and resets cheaply.
+  - VOD check: Check whether the player resets executes.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=437s)
+- **C1398** [Attack execution] Push A together as five for the first three rounds in a row to test the enemy and create unpredictable pressure so they rotate faster, then in the fourth round fake A and go B.
+  - When: Attacking Ascent in the first rounds against a team with zero or one sentinel
+  - Why: Mental pressure on A makes enemies rotate to A quickly, which opens other options.
+  - VOD check: Look for repeated A pushes followed by a fake in round four.
+  - Exception: Against two sentinels, split the map from the first round instead.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=553s)
+- **C1400** [Attack execution] Buy Classic, light shield, alarm bot and one Nanoswarm, and use an aggressive setup that commits to opening the site. Place the alarm bot for the flank, throw the Nanoswarm up behind the generator while moving, activate it when it drops, and place the turret diagonally so it sees A short, then push with the aggressive teammate.
+  - When: Playing Killjoy on attack in the first round of Ascent
+  - Why: You cannot trust solo queue teammates to open the site, so a Killjoy using her kit aggressively helps open the site together.
+  - VOD check: Look for Killjoy placing the bot, swarm and turret before pushing with the team.
+  - Look for on screen: Check the buy screen at round start: Killjoy with alarm bot, nanoswarm and turret all charged and light shield selected, then look for placing bot, swarm and turret before the push.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=632s)
+- **C1401** [Attack execution] Use the 20 second rule: stop making noise for 20 seconds then re-hit the bomb site, or go back to mid, reset utility and fight for mid.
+  - When: Your attack on a site is stalled by enemy Cypher or Sage
+  - Why: Repeated pushes into a stalled site lose rounds.
+  - VOD check: Look for a team that keeps pushing into a stopped execute without a reset.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=755s)
+- **C1409** [Attack execution] Drop the secondary Molotov onto the garden peek, the market peek and the stairs, so that enemies cannot peek your teammates from there as you enter, then clear the remaining angles. A Molotov also stops a jiggle peek from the common position.
+  - When: Killjoy pushing B site unsure whether the site can be taken or a post-plant will be played
+  - Why: You deny the common angles so teammates can enter safely.
+  - VOD check: Look for Molotov used to deny peeks before the entry.
+  - Look for on screen: Look at where the Killjoy stands at round start (Mid Top) and whether the Molotov is thrown to the garden, market and stairs peeks before the team enters B.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1211s)
+- **C1450** [Attack execution] Buy Classic, light shield, one trip wire, two cages and a camera. Put the trip for the flank or lurk, use the camera to scout the site with allies, and use cages to enter the site together with teammates.
+  - When: Playing Cypher in round one on Ascent attack against one sentinel
+  - Why: The tools help your team enter the site together.
+  - VOD check: Check buy and utility use.
+  - Look for on screen: Look at the round-one buy with Classic and shield and the first utility thrown or set: a trip wire on the flank or lurk route, a camera set to scout the site, and cages used when entering with teammates
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=317s)
+- **C1461** [Attack execution] Use the camera to scout the site and logs and reveal enemies, or adjust depending where enemies commonly play based on the previous rounds.
+  - When: Your team pushes B site and you have the Cypher camera
+  - Why: Info from the camera helps you enter.
+  - VOD check: Look at the camera position and use.
+  - Look for on screen: Look for the Cypher camera placed overlooking the site and the camera view on screen with enemies revealed in the logs or on site; check it is placed where enemies played in previous rounds
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1167s)
+- **C1516** [Attack execution] Cut the noise for 20 seconds and rehit A, which might make enemies think you rotated. If you defend against a Sage with revive or one orb from revive, expect the enemy to end on the site where bodies lie, so keep the main control and retake the other site.
+  - When: Attack stopped and you are 2 versus 3, with Sage close to the revive
+  - Why: Enemy utility and ultimate status tell you a lot about their next move.
+  - VOD check: Look for reading of the enemy ultimate status.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=rxBHvpX0HRc&t=1153s)
+- **C1556** [Attack execution] Tell the Cipher to place a camera at a spot and the Gecko to flash through the window for elbow; if teammates do this you need no utility, otherwise use a pop flash. Without recon or flash do not die in the main areas or choke.
+  - When: Pushing A on Sunset with a Cipher and a Gecko
+  - Why: Teammate utility makes your own utility unnecessary and saves it.
+  - VOD check: Check calls to teammates.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=479s)
+- **C1561** [Attack execution] Place the Cipher camera to also see the tip of the gun on B main so you can jump spot or jiggle-clear the angle, then hug the wall and wait for teammates before contesting.
+  - When: Cipher camera and B main on Sunset
+  - Why: A camera lets you ignore B main and back box angles.
+  - VOD check: Check Cipher camera position.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=897s)
+- **C1608** [Attack execution] Look for chances to lurk, flank and take solo fights with the teleport because chamber has limited support options on attack. Default site is A, secondary mid, third B; test A and mid in the first three to five rounds and use B as last resort.
+  - When: Chamber on Ascent attack
+  - Why: Chamber is worse at executing than on defense.
+  - VOD check: Check lurking chances.
+  - Exception: Depends on team composition.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1398s)
+- **C1614** [Attack execution] You should close the doors as Chamber: use the teleport radius, go out with teammates, close the doors and teleport away, so the Jett does not need to dash to do it. Closing the doors leaves you overexposed from many angles.
+  - When: Closing the doors on Ascent as Chamber
+  - Why: The door-closing job is dangerous and Chamber can do it safely.
+  - VOD check: Check who closes the doors.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1735s)
+- **C1640** [Attack execution] C site is the default, A second, B last resort. In the first four to five rounds push C and A; try C three times in a row because C is the least guarded (max one Sentinel or two enemies) and the cleanest to play with refrag. Omen buys classic, light shield, two smokes and two shrouded steps; run in front of teammates, jump spot, smoke, jump spot again, then teleport in to support allies.
+  - When: Attacking on Lotus
+  - Why: C pushes are clean and easy to control with few teammate mistakes.
+  - VOD check: Check first rounds on Lotus.
+  - Look for on screen: Look at the first four or five attack rounds on Lotus: count how many go to C and A; check the Omen buy and the jump-spot, smoke, jump-spot, teleport sequence on entry.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=1629s)
+- **C1675** [Attack execution] A site is the default and number one priority on both attack and defense, B second, mid third. In the first four to six rounds pressure A, then test B, and use mid last when a gap exists to lurk, flank or split. Always push A in round one; if you lose, push B and mid in round two. If you win round one, push A three rounds in a row, then fake A in round four (an initiator plus a Sentinel with darts) and go B, whatever the outcome of the first three rounds.
+  - When: Default sites on Icebox
+  - Why: Enemies have mental pressure on A so B opens up or has one enemy; this is the best pattern in ranked from Iron to Immortal 3.
+  - VOD check: Check pattern of sites.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=284s)
+- **C1758** [Attack execution] Decide the site from team compositions: with a Sage wall push A with a five-man execute; with no Sage on your team, prefer B and use A only as a fake; if the enemy has a Sentinel such as Cypher, Deadlock, Killjoy or Sage, still push A because the Cypher usually plays B in round one
+  - When: Attacking Bind in round one or other rounds, choosing which site to hit
+  - Why: B is the easier site to attack and harder to defend on Bind, and rank solo queue has the lowest retake success on Bind B; planting A without a Sage wall is very hard
+  - VOD check: Check whether the attack site choice fits the teams' agents and that all five commit to one site
+  - Exception: Enemy Sentinel on A can change the pick
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=KtysodJfMK0&t=473s)
+- **C1787** [Attack execution] Abuse mid and B: send one teammate through B main to lurk while four push through mid with the spike; with Omen buy classic, light shield, two smokes and two flash/step utility; smoke the usual spots and push with allies onto the site
+  - When: First round on Split attack when enemies have no Sage
+  - Why: Without a Sage wall, mid and B are weak points for the enemy
+  - VOD check: Check round one choice vs. the enemy composition
+  - Exception: Enemy Sage or two Sentinels changes this
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=436s)
+- **C1789** [Attack execution] Do a five-man push to A tower with two smokes; do not risk teleport into the smoke; take tower control; with two or more kills on tower finish on A, with one or fewer go through W to B
+  - When: Enemies have Sage, Cypher, Deadlock or Killjoy (two or more Sentinels) on Split
+  - Why: Smokes on the tower stop enemies from using the smoke to play around it, and enemies peeking through your smoke give you shoulder info
+  - VOD check: Check kills traded on tower and subsequent site choice
+  - Look for on screen: Look for a five-man push to A tower with two smokes landing on the right-hand tower area, no teleport into the smoke, and count the kills traded on tower before choosing A or the route toward B
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=517s)
+- **C1790** [Attack execution] Avoid pushing B in round one when the enemy has Sage and Breach; if you do, use an aggressive Omen execute (smoke to cover going out, smoke tower, teleport to a position with six different follow-ups) and do not overuse it: two or three times a match, fake it other times
+  - When: Pushing B site on Split in round one
+  - Why: Sage wall and a Breach flashless Aftershock can stomp the push; enemy executes are easier to read the more often you repeat them
+  - VOD check: Check frequency of repeated executes
+  - Exception: Not for use every round
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=630s)
+- **C1847** [Attack execution] Do a five-man push onto A, buy classic, light shield and two satchels; use the nade on the back site and the double satchel under the tower to create space and pressure; path through A long the same way as with every agent
+  - When: First round on attack on Haven as Raze when the enemies have two Sentinels
+  - Why: Two Sentinels make other sites harder; the nade and double satchel create space
+  - VOD check: Check first-round buy and A site utility
+  - Look for on screen: Look at a Haven first attack round with five on A: nade thrown onto the back site, double satchel under the tower area (Towers), and entry through A Long as with other agents.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=970s)
+- **C1854** [Attack execution] Be aware enemies may lurk behind you; protect the team's back when executes are delayed
+  - When: Attacking Sunset without a Sentinel on your team
+  - Why: Sunset is a small map and fast lurks to backstab are common
+  - VOD check: Check for flank deaths on Sunset attack
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=1229s)
+- **C1881** [Attack execution] Buy Ghost, flash and fake out, or fake out and two teleports; push B for three rounds in a row to create an unpredictable pattern, then fake in the fourth round
+  - When: Attacking Breeze round one with Yoru and when the enemy has no Sentinel or Viper
+  - Why: Repeating one site three times builds mental pressure on one site and the fake works in the fourth round
+  - VOD check: Check pattern of site pushes
+  - Exception: Only when map design and compositions allow
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1652s)
+- **C1888** [Attack execution] Check whether the enemy has Sage; if not you can abuse mid; otherwise usually push five-man A tower
+  - When: Attacking Split in round one with Raze
+  - Why: Without Sage the mid is open
+  - VOD check: Check round-one site choice and enemy composition
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=196s)
+- **C1914** [Attack execution] Use five-man pushes in the first three to four rounds, test enemies on B and A, execute the same site three times in a row to set an unpredictable pattern and then fake, split or use a different execute in round four; if the enemy has Cypher, abuse A in the first rounds, otherwise B (default); Sunset walls are paper and the common Cypher trip wires can be destroyed with lineups through five walls, even with a classic
+  - When: Attacking Sunset in the first rounds
+  - Why: The pattern creates surprise in the fourth round
+  - VOD check: Check pattern of site picks in the first rounds
+  - Look for on screen: Look for the team hitting the same site for the first three rounds with all five players together, then a fake, split or different execute in round four; check the site pick pattern across the first rounds on the scoreboard and minimap
+  - Exception: Patch/meta dependent (2023); the wall bug may be fixed
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=1923s)
+- **C1915** [Attack execution] Make sure nobody dies in B main before your execute: clear every corner, use a double bait, pop flashes, Cypher camera, Skye flash, jump spots, and your own Boom Bot or nade; on A use Cypher camera, Omen flash on contact, Sova recon dart at elbow; take the elbow first about 90 percent of the time and then execute
+  - When: Pushing B main or A on Sunset
+  - Why: Dying early in the main area ruins executes
+  - VOD check: Check utility used before execute
+  - Look for on screen: Look for recon or camera utility (Cypher camera, Skye flash or hawk, Sova dart) placed before anyone walks into B main or A elbow; check no teammate dies in B main before the execute and elbow is taken first
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=2004s)
+- **C1945** [Attack execution] Either do an aggressive Omen play to kill him before he kills teammates behind you, or push slowly and destroy his utility before entering the site; wait for an undisciplined mistake; sometimes take a risky play to catch enemies off guard if your teammates can play refrag
+  - When: Attacking against Cypher after the Cypher buffs
+  - Why: Cypher utility can cost your team the round
+  - VOD check: Check how the player deals with Cypher utility
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=700s)
+- **C2002** [Attack execution] Be unpredictable. Change your play or execute slightly if a play fails twice in a row, and apply small micro-changes even when something works
+  - When: The enemy team has run the same execute that already failed two times (same Jett updraft, Viper wall, plant spot and Chamber lurk)
+  - Why: You cannot execute a site five times the same way, enemies counter predictable plays
+  - VOD check: Team repeats the identical execute after it failed twice
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=DHhP1a9Jnx4&t=577s)
+- **C2020** [Attack execution] Place the first one-way smoke on top of the box to block vision of enemies on the rafters, then place the second lethal smoke for B tower, flash the back side or site for your team, then teleport inside the one-way and use your second teleport to make around six different outplays. Use the smoke to isolate an enemy Reyna into a 1v1 and get a surprise shorty kill, then spam smoke into CT to distract Killjoy so your Jett can kill her
+  - When: You play Omen on B site on attack on Split with a signature aggressive execute
+  - Why: The setup gives many unpredictable positions and isolates enemies
+  - VOD check: Omen on Split B attack uses no one-way or teleport trick and relies on mechanics
+  - Look for on screen: Look for two smoke circles around Split B (one over the box, one for B tower) and an Omen position beside them before the teleport and entry.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=347s)
+- **C2095** [Attack execution] Abuse mid as much as you can
+  - When: You attack on Split against enemies who do not have Sage or a good mid setup
+  - Why: Mid is weaker without Sage or good setup
+  - VOD check: Attackers ignore mid when the defenders lack mid setups
+  - Exception: Does not apply against Sage or a strong mid setup.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=M-dZx7ogq9w&t=177s)
+- **C2125** [Attack execution] Think about prioritization and order of smokes. The most important single smoke is city on B, throw it as a one-way. The first smoke goes at the first angle where your most aggressive teammate will engage. If kale in the window is more aggressive than the Cipher in B long, throw city first and then the elbow smoke. These are the perfect default smokes for a B push
+  - When: You are Omen pushing B site on Bind and setting default smokes
+  - Why: Smoke order should follow who will fight first
+  - VOD check: Omen throws the elbow smoke first with no consideration
+  - Look for on screen: Check smoke order on a B push: city one-way smoke thrown first when the window teammate is the most aggressive, then the elbow smoke; look at which angle the first teammate engages and which smoke goes down first
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=815s)
+- **C2126** [Attack execution] Do not take a 50-50 1v1. Use smoke on that angle to force her push and wait inside the smoke with a shorty for an easy kill. Tell the Sage teammate not to shoot, because enemy Sage can shoot back and kill you by accident. Look for high-percentage gunfights
+  - When: You know an enemy Sage is at elbow on Bind
+  - Why: Taking kills with shorties is 10 times easier than with a Vandal
+  - VOD check: Player takes an equal gunfight instead of waiting in a smoke
+  - Look for on screen: Look for the player waiting inside or beside the purple smoke aimed at elbow (not stepping out to a 50-50), with the Sage teammate told not to fire; check that the enemy Sage has to push into the smoke
+  - Exception: The coach could also have played on refrag with his Sage.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=870s)
+- **C2144** [Attack execution] Use updraft to get on the pillar and then dash again into tower or bomb site without going through the choke where Cipher trips or other utility can kill you. Clear tower elbow and the whole site this way
+  - When: You attack A site on Split as Jett
+  - Why: Avoids the choke killzone
+  - VOD check: Jett walks through the choke on Split A
+  - Look for on screen: At the A attack start check Jett has Updraft and Dash charges and uses Updraft to reach the pillar and dash into tower or site; flag a walk through the A main choke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LxHsVBKTNlM&t=395s)
+- **C2320** [Attack execution] Choose between splitting the site or pushing B rather than walking all in on A; Pearl is big so enemies can flank and take map control, and A fast push can end in fighting four enemies
+  - When: First round on Pearl when the enemy has a Sage or a composition that can delay you at the choke point
+  - Why: Pearl is a huge map and a fast A push gets flanked
+  - VOD check: Check the site choice in round one and whether it makes sense against Sage
+  - Exception: Option depends on the team composition.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=120s)
+- **C2328** [Attack execution] Do not contest B main directly; teleport to a position and clear the angles for teammates, surprising the Chamber with Operator; if the Chamber played aggressive A in the previous round and you won the previous round on B, expect him to play B
+  - When: Attacking Pearl B main with Omen against a Chamber who could hold with the Operator
+  - Why: Contesting B directly is too dangerous with Omen against an Operator
+  - VOD check: Check how the player enters B main
+  - Look for on screen: Compare the orange icon position (likely the enemy Chamber hold) with where the attackers teleport and clear angles; look for no direct B main contest
+  - Exception: Based on a read of previous rounds.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=364s)
+- **C2708** [Attack execution] Do not push A main or B main; take mid or the short area instead
+  - When: First round on attack on Ascent against a team with Viper, Killjoy and Sage
+  - Why: The coach says pushing the main entrances into Viper, Killjoy and Sage utility in round one is a bad idea (his sentence is cut off, the reason is implied)
+  - VOD check: Check whether the team runs into A main or B main on round one against that composition
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AnHDMOUjZ4c&t=70s)
+  - ⚠ Coaches disagree: C0165 and C1182 push or clear through main first, C2708 says do not push A or B main
+- **C2785** [Attack execution] Attack A site in that round.
+  - When: First attack round on Ascent where the enemy has only one sentinel (only Sage, Cipher or Killjoy)
+  - Why: That sentinel most likely plays B; B site is closed and a Killjoy nano swarm in speedway kills your allies unless you do an aggressive execute; A is wider open and easier to take.
+  - VOD check: Check whether the team attacks B into a Killjoy or Cipher with no aggressive plan.
+  - Exception: Probabilities, not certainty.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=160s)
+- **C2786** [Attack execution] Attack B site in the first round.
+  - When: First attack round on Ascent where the enemy has none of Killjoy, Sage or Cipher
+  - Why: Without those sentinels B is the better target.
+  - VOD check: Check first-round target vs enemy agents.
+  - Exception: Probabilities, not certainty.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=P9txf_o3yKw&t=200s)
+  - ⚠ Coaches disagree: C2786 attack B in round one, C2979 do not attack B and go A against Killjoy
+- **C2939** [Attack execution] Go first for your allies even if you play Cipher; use abilities to enter the site and let allies pass the choke points.
+  - When: Playing any agent on attack in solo queue
+  - Why: The coach says your allies get killed at the choke points otherwise, and you cannot rely on random teammates.
+  - VOD check: Check whether the player uses utility to open entries or waits for others.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kV_tEPPXveE&t=914s)
+- **C2950** [Attack execution] Choose the site that Killjoy's setup makes easier to take; here the team skipped B and went to A because B could not be taken effectively into Killjoy
+  - When: Attacking against a team that has Killjoy and you are deciding which site to hit
+  - Why: Killjoy's utility makes one site very hard to take, so attack where her setup is weaker
+  - VOD check: Check whether the team scouts which site the enemy Killjoy is on and picks the other site instead of forcing into her setup
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iBPoZodPL_0&t=330s)
+- **C2979** [Attack execution] Do not attack B site; go A site against Killjoy, and always go A when the enemy has both Cypher and Killjoy
+  - When: Attacking Ascent against a team that has Killjoy, especially Killjoy plus Cypher
+  - Why: B site into Killjoy utility gets the attackers killed very easily, so A site is the better choice
+  - VOD check: Check the enemy agent list on Ascent attack rounds and see whether the team goes B into Killjoy setups
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=qeiU3TRycTM&t=686s)
+  - ⚠ Coaches disagree: C2786 attack B in round one, C2979 do not attack B and go A against Killjoy
+- **C2993** [Attack execution] Use the Jett updraft before the round starts to reach an elevated spot, smoke the window area, and glide; with a Sage teammate, get boosted by Sage wall and double updraft to reach the same spot
+  - When: Start of the attack round on Haven with Jett, before the round begins
+  - Why: Surprises enemies who do not expect Jett at that elevated spot
+  - VOD check: Check whether the Jett uses the pre-round updraft spot or Sage boost to gain an early angle
+  - Look for on screen: Look for Jett with hands-out ability pose before the buy phase ends, standing at an elevated or roof-edge position on Haven; then check for a smoke on the window area and a glide afterward, or a Sage wall with Jett double updraft
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=bi70mNmQiOk&t=202s)
+- **C3100** [Attack execution] Smoke the cross with a push and use available smokes (Omen, Cypher cages and Jett smokes); counter an enemy Operator with utility and ultimate rather than peeking it
+  - When: Pushing a site on attack
+  - Why: Without a smoke the enemy in the cross or screens kills you; seven smokes are available between Omen, Cypher and Jett
+  - VOD check: Look at whether pushes go without smoking a cross
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=3162s)
+- **C3428** [Attack execution] Use Sage wall to boost two or three teammates up so they can check many angles on the site, then smoke and enter.
+  - When: Attacking B on Ascent with Sage on the team
+  - Why: Sage wall boosts let teammates see over many defender angles, which punishes a single defender.
+  - VOD check: Check whether attackers use a Sage wall boost on B before entering.
+  - Exception: If the enemy has no Sage, one defender can usually hold B.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Zjavc5twzM&t=335s)
+- **C3508** [Attack execution] Put Brimstone in B main to smoke the stairs, B alley and the other needed spots; put Sage in mid and have her wall the ropes to block the fast rotation from A
+  - When: Attacking B on Split with Brimstone and Sage
+  - Why: Three smokes cover the entry for the two in B main while heaven players clear their side; the wall stops the A rotation
+  - VOD check: Look for smoke placement in B main and wall placement near the ropes
+  - Look for on screen: Look for Brimstone smokes landing on B main stairs and B alley and a Sage wall near the ropes in mid, matched against the callouts B Main and Mid on the minimap.
+  - Exception: Brimstone and Sage specifics are from 2020 closed beta; Patch/meta dependent
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=faGL3vgG1OU&t=670s)
+- **C3510** [Attack execution] Take mid, use the Sage wall or smokes to block sight, send only one or two players up the ropes (not four), and put three on A main and ramps
+  - When: Attacking A on Split
+  - Why: Only two ropes means players coming up one at a time die to pops and molotovs
+  - VOD check: Count players using the ropes and check the wall or smoke before the entry
+  - Look for on screen: Look for how many players go up the ropes (one or two) versus gather at A main and ramps; check a Sage wall or smoke is down before the rope entry
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=faGL3vgG1OU&t=823s)
+- **C3572** [Attack execution] Check corners one by one methodically; use tripwires to stop the enemy pushing behind you, use the camera while moving onto site, where you know an enemy is, place two traps and a smoke wall instead of wasting time, kill the enemy, clear the remaining corners, then plant.
+  - When: Practising a site attack alone, for example with Cypher on attack
+  - Why: Clearing corners one at a time with utility protects you from enemies hiding in different positions and reduces risk.
+  - VOD check: Check whether the player clears corners in a consistent order when entering a site and uses utility to cover their back.
+  - Exception: The coach says Cypher is not an attack agent but can be used this way. Patch/meta dependent (2020 closed beta) agent kit.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3J4GD4qpoDQ&t=723s)
+- **C3713** [Attack execution] Have Sage place walls on the roofs at two spots, one from one step up and another from the second stair on the other side, then Jett uses two upward jumps and snipes with the Operator; from there she sees mid and surprises players on A long and window. The wall is invisible from A long.
+  - When: Sage and Jett boost combo on Haven garage
+  - Why: The boost gives an elevated angle enemies do not expect.
+  - VOD check: Check for Sage wall boost setups at garage and Jett positions.
+  - Look for on screen: Look for a Sage wall placed on the garage roof so the Jett can double-jump up, with the Jett holding an Operator angle to mid and A long.
+  - Exception: Patch/meta dependent (closed beta video, Haven layout and abilities changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=601s)
+- **D0119** [Attack execution] Take the top mid fight while the wall is up instead of forcing B main, because a lone Chamber cannot break the wall quickly or safely on a pistol round.
+  - When: Pistol round attack on Sunset when the defense has walled B main
+  - Why: Breaking the B main wall alone takes too long or gets the player killed, so the mid fight is the better use of time.
+  - VOD check: Check whether the attackers force into a walled B main or contest top mid while the wall is up.
+  - Look for on screen: Look at a Sunset pistol round: attackers contest Mid Courtyard (top mid) while B main wall is active, rather than going into the walled B main.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=167s)
+- **D0132** [Attack execution] Hold at round start and work with a pair of two on one lane while the others freeze; avoid taking solo B long and solo shower, and avoid hookah and short pops against Chamber, since the extremities were punished.
+  - When: Attacking Bind with a group that holds at the start of the round
+  - Why: Solo and pop plays were punished by the Chamber, while pairs worked better.
+  - VOD check: Check whether the attackers send solo players into B long or shower.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=2755s)
+- **D0271** [Attack execution] Take the drop fight when the defenders have no player who can hold top B site, such as Jett, Omen or Chamber.
+  - When: Dropping into Haven B site on attack and deciding whether to take the fight
+  - Why: The drop fight is normally 50/50 or worse because of the top site off angle. With nobody there, you do not need to worry about that angle.
+  - VOD check: Look at the enemy agents and whether anyone can cover top B site before the team drops in.
+  - Look for on screen: At the moment of the drop check the enemy agent portraits in the top bar for Jett, Omen or Chamber before taking the fight.
+  - Exception: Against Jett, Omen or Chamber on defense, the top site angle makes the fight worse than 50/50.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=545s)
+- **D0412** [Attack execution] Dash early into main to push the enemy Chamber back, dash A-line off information from the left side, and save the dash for the site if the information is not broken.
+  - When: Attacking with Waylay on Sunset
+  - Why: Early pressure forces the Chamber back and information tells you where the dash is safe.
+  - VOD check: Check the dash timing against information that was gained or not.
+  - Exception: Based on the takeaways list read at the end; auto-caption is unclear on exact positions.
+  - said by dopai (agreement 1); coached rank: Radiant (leaderboard rank 2); [source](https://www.youtube.com/watch?v=Ifo6BlKsvfI&t=1129s)
+- **D0588** [Attack execution] Tell the team to go mid while you hold A with the OP and look for a kill; use your teleport to fall back safely.
+  - When: Attacking Haven with a Chamber and OP
+  - Why: You get kills or at least hold space, and your teammates can fall back to you if mid does not work.
+  - VOD check: Check whether the player holds A and the teammates go mid.
+  - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=473s)
+- **D0615** [Attack execution] Use the rope smoke to counter the Operator because the line is deeper
+  - When: Defenders have an Operator or Chamber money and open the round holding in line with rope
+  - Why: Mail smoke lets the Operator player get a free fight at the start
+  - VOD check: Check which smoke was used against an Operator player and whether the Operator got a free pick
+  - Look for on screen: Look for an Omen dropping Dark Cover on rope in line with mid when the defenders open with an Operator, and check whether the Operator gets a pick.
+  - Exception: Good defenders will stand in front of the smoke at round start and swing through it; only Chamber, Jett or a rare few can do it without being traded
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lSxYHTNABuo&t=270s)
+- **D0703** [Attack execution] Run it down with the team after caging the entries (double cage a ramp if all teammates go A site; cage both main and A ramp if split) and look for fights and trades
+  - When: Cypher on Split attack with teammates all going to a site
+  - Why: Playing with the team and throwing util for them helps trades
+  - VOD check: Check whether the sentinel throws util for the team
+  - Look for on screen: Look for cage cylinders placed in the A entries (A ramp or main) before teammates walk out, and the Cypher following with his team rather than hanging back
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=526s)
+- **D0705** [Attack execution] Take space aggressively: wide swing cat and mid, molly to clear pizza, use an Omen smoke and dart, and walk up mid to catch the Killjoy; do not be defined by your role
+  - When: Sentinel who is not five manning a rush
+  - Why: Roles do not matter to Nats; he knows what to do and flexible players catch the enemy off guard
+  - VOD check: Check whether the player stays in a role instead of adapting
+  - Look for on screen: Check the sentinel walks up mid with a smoke or molly placed ahead (pink dome) and clears pizza, wide swinging cat and mid rather than holding passive.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=597s)
+- **D1044** [Attack execution] Read that their market setup is weak and force market with an Omen blind plus split, and avoid running into B main trips
+  - When: Pre-round when the enemy Cypher plays double trips in B main
+  - Why: The Cypher cannot cover market well if both trips are in B main
+  - VOD check: Check whether attacks exploit enemy utility placement
+  - Exception: Specific to that round, the call came from a teammate (Fade) and not Dopai.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=295s)
+- **D1045** [Attack execution] Default generic strong: a 1-3-1 with the controller or Sentinel on one wing, three toward mid (initiator, duelist, flex such as Raze) and one on the other wing, to establish mid control and break Sentinel utility. Another default is the Sentinel holds mid, the rest take space, such as a 2-2 with a Sova dart long and join short
+  - When: Calling a default on attack
+  - Why: The goal is to find out what is happening and what the defense setup is by burning utility, getting some kills and map control
+  - VOD check: Check what the default is trying to learn and whether it is executed
+  - Exception: The 1-3-1 is described for Haven as the example map.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=345s)
+- **D1047** [Attack execution] Turn it into a fake: walk toward A, call a smoke on top mid so teammates do not die, and double walk up
+  - When: Mid-round on attack after a failed B hit, with a Cypher lurking A main instead of B main
+  - Why: The rotator left, so the A hit feels free, and B pressure gave Skye elbow for free
+  - VOD check: Check if the team uses a failed hit to fake and punish the rotation
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=500s)
+- **D1130** [Attack execution] Hug the far left wall, jump up there and peek out from the ledge rather than jumping up where you expose to an enemy angle (for example a Cypher), so you never take a duel without a proper peek.
+  - When: Taking Hookah on Bind by jumping up to the ledge
+  - Why: Jumping up in the open exposes you to the angle and gives info for free; higher rank players punish this.
+  - VOD check: Look for jumps up to the ledge that are seen by an enemy, versus hugging the left wall.
+  - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=JkY2CGD158s&t=396s)
+- **D1200** [Attack execution] Keep tree control; do not close or break the door and give up tree; set a crossfire from tree to the other angle or from late cat; fight the Killjoy to trade your Reyna and play for a trade rather than playing awkwardly open to Heaven and tree.
+  - When: A split on Ascent with the team down 4v5 and you control tree
+  - Why: By A splitting you already control tree and by breaking the door you give up that control and expose yourself to Heaven and tree.
+  - VOD check: Look for door closes or breaks that give up tree control.
+  - Look for on screen: Look at the A Tree position and whether the door is closed or broken, giving up Tree control.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tKJS43x3yjc&t=408s)
+- **D1229** [Attack execution] Use double Satchel from the box up the ramp so that you are close to break the trip.
+  - When: Raze entry up the A ramp with trips (Cypher) on the enemy side
+  - Why: The pro always has a close nade and breaks the tripwires up close; both guns are weak at long range.
+  - VOD check: Check whether Raze breaks trips with a nade near and ramp entry.
+  - Look for on screen: Use as a diagram of the pro's Split plan: look in footage for the Raze starting on A ramp, jump peeking, then rotating to mid ropes when nothing is seen; the map board shows the intended icon positions
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8gxaSB846CM&t=394s)
+- **D1404** [Attack execution] Push Halls with Dash active, since the enemy is probably doubled up on Water, and take Halls control. It is low risk because you can Dash back out.
+  - When: Attacking after killing the enemy Cipher and the player has Dash ready
+  - Why: Taking Halls gives an easy post plant, and pushing with an escape ready costs little even if an enemy is there.
+  - VOD check: Check if the player pushed Halls after the Cipher kill, or stayed back in a spot where he could be flanked from Water and spawn.
+  - Look for on screen: Check the dash ability slot is lit or selected right after the Cipher kill and the player shifts toward Halls (location label near C Site or Halls) instead of holding the corner.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_KkClw25al0&t=134s)
+- **D1958** [Attack execution] Save a teleport for Pillar, put the first at Pillar and use the second to scale into the site, and place one at the choke point before you enter; use teleports aggressively as an entry tool, not just safe.
+  - When: Chamber attacker placing teleports for an execute on B
+  - Why: Placing them safe means you never use them into the execute.
+  - VOD check: Look at where the teleports are placed and used.
+  - Exception: One teleport may be placed early to retain space when you teleport backwards.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PZbOyNNmE6c&t=479s)
+
+## Awareness
+
+- **D1517** [Awareness] Do not instantly look at the flank. Deal with the threat in front, for example fight spawn, since the Killjoy died because the player was looking long.
+  - When: A teammate dies and the player instantly looks at the flank
+  - Why: Looking at the flank lets the enemy in front take the fight.
+  - VOD check: Check where the player looks after a teammate dies.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kZPU6preE0Y&t=128s)
+
+## Calling
+
+- **W273** [Calling] Call the cancel promptly and evaluate the teleporter route to A.
+  - When: An attacking group sees four B defenders including both sentinels
+  - Why: Most of the denial tools are already identified at B, opening a temporary numbers advantage elsewhere.
+  - VOD check: Count distinct defenders, check time and account for the remaining A player’s ultimate.
+  - Exception: Check the exit is safe and account for defenders already rotating.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=SrXFGW71-m0&t=869s)
+
+## Chamber
+
+- **D1961** [Chamber] Place the kitchen teleport where it makes your rotation much faster; a bottom-side TP keeps you safe from kitchen but is slower.
+  - When: Chamber on Icebox defense deciding where to place the teleport
+  - Why: A faster rotate is the main benefit of the kitchen teleport.
+  - VOD check: Look at where the teleport is placed on defense and the rotation time.
+  - Exception: The bottom-side teleport is not bad.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=0s)
+- **D1969** [Chamber] Push out and put the teleport down later or at a spot like pipes or top, because the only safe aggressive play is to push A and take a fight without the teleport early when a teammate has used utility for you; on A putting the TP up early is also fine.
+  - When: Chamber on Icebox A wants to push aggressively out of teleport range
+  - Why: Teammates making space with utility lets you push without the teleport.
+  - VOD check: Check whether the Chamber takes advantage of teammate utility.
+  - Look for on screen: Check that after a teammate uses utility into the outlined lane the Chamber pushes forward and takes the fight before placing the Teleport, instead of putting it down first at spawn.
+  - Exception: Unorthodox; depends on being comfortable playing without TP early.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=583s)
+- **D1974** [Chamber] Put a teleport and hide, then take a timing peek; or hold the TP and put it down later, or put a trip on the wall and fight mid or A.
+  - When: Chamber playing alone on B on defense
+  - Why: Playing Chamber solo on B is tough.
+  - VOD check: Look at the Chamber's positioning on B.
+  - Look for on screen: Check Chamber at B Link and whether a teleport or trip is placed there with a timing peek.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=soHs6t0DoME&t=325s)
+- **D2016** [Chamber] Put the first teleport close so you can go as far as possible; tuck the second into a corner: on the left it can dodge the Breach stun if you run straight across and jump at the end, on the right it reaches the front door and lets you push up for a more aggressive angle; put the alarm bot on the floor and not tucked into the corner.
+  - When: Chamber setup on Fracture defense
+  - Why: A tucked alarm bot catches nobody off guard because the enemy can walk up and crouch beside it, while out in the open it gives them less time.
+  - VOD check: Look at where the teleports and alarm bot are placed.
+  - Exception: Tucking the first TP into a corner is OK but risky against a quick Sand split.
+  - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=0s)
+
+## Clutch
+
+- **C0077** [Clutch] Fake footsteps so the enemy thinks you are going to the site or the short, then play for the enemy pushing you or sitting in lamps; this intuition comes with years of experience
+  - When: 1v1 without information, such as against a Cipher
+  - Why: It is game sense that develops over time
+  - VOD check: Check use of fake footsteps and prediction
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=YMryVozNwpA&t=950s)
+- **C0162** [Clutch] Reset the Trademark if you do not need it, place it on one side to give info, and clear the other side yourself. After revealing the enemy on one side, fake a rotation to the other side and play cat and mouse; play the timer slowly rather than forcing the fight
+  - When: You are in a 1v1 post-plant as Chamber
+  - Why: Experienced players play slowly; the enemy is in panic mode while you can wait and relax
+  - VOD check: Check whether the player forces the 1v1 or waits for the timer
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=818s)
+- **C1367** [Clutch] Rely on consistent weapons such as the Operator, Outlaw, Marshall or Chamber ultimate rather than rifles.
+  - When: Clutching a round or playing a 1 versus 1
+  - Why: First-bullet inaccuracy makes a Vandal risky.
+  - VOD check: Look for the weapon choice in clutches.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=740s)
+- **C1936** [Clutch] Do not be hasty: use one smoke at a pillar and one on the spike to make the enemy think you come from a specific direction; play slower and make enemies overthink
+  - When: One versus one with low HP against a Cypher with plenty of time on the spike
+  - Why: Enemies tend to make a bad decision, such as pushing out of showers into your smoke before the defuse starts
+  - VOD check: Check whether the player hurries the defuse
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=81s)
+- **C1992** [Clutch] Anchor one site and play for the retake on a 1v3 retake potential, not to kill the planter or guard the bomb site. Cut off every position the enemy could lurk to, and do not stand on the site where you can be hit from many angles
+  - When: You are alone in a 1v3 and the enemy Jett took the spike and heads to a site while your teammates rotated together
+  - Why: Playing disciplined and staying alive keeps control of the round outcome, and isolating the angles removes luck and timing
+  - VOD check: Solo defender stands on site with many exposed angles instead of an isolated retake position
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=985s)
+- **C2232** [Clutch] Wait for the enemies to push you, do not go for kills. Use the ultimate to kill the one at the back site. Slow down and be patient and let the enemies make mistakes and overthink, which gives you at least twice as many clutches won
+  - When: You are in a 1v2 clutch after killing a Sage
+  - Why: Undisciplined players chase kills
+  - VOD check: Clutcher pushes the enemy instead of waiting
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=VvAhr2R1uLo&t=500s)
+- **D1980** [Clutch] After killing with Dismiss, reopen the door so enemies cannot tell you dismissed away; also do not hold the reload-for-Chamber walk-up because time is against you.
+  - When: Clutching with Reyna after using dismiss
+  - Why: Enemies knew the player had dismissed because the door stayed closed, and holding for a Chamber walk-up almost never works when time is short.
+  - VOD check: Look for a closed door after a dismiss and whether the player wastes time reloading.
+  - said by dopai (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=Z0sMZ6KTAJc&t=117s)
+
+## Clutch situations
+
+- **C1216** [Clutch situations] Keep your location secret and play slower, clear angles one by one, and avoid crossfires. Do not rush. Never play based on emotions.
+  - When: 1v2 clutch with time and unknown position of the Cipher.
+  - Why: You have 10 times higher chances of winning, and enemies often make undisciplined mistakes.
+  - VOD check: Check whether the player rushes in crossfires.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=583s)
+
+## Clutches
+
+- **D0878** [Clutches] Shoot the alarm bot, pick up a gun if you are low on ammo, and pre-fire the angle where you expect them to fight you off the alarm bot while keeping your spray ready for the other side
+  - When: In a 1v2 against a Killjoy alarm bot and a possible Phoenix flash
+  - Why: You expect the enemy to take the fight off the alarm bot, so a pre-fire gets the kill and a held spray covers the flash swing
+  - VOD check: Watch whether the player pre-fires the expected angle after the alarm bot trigger rather than peeking blindly
+  - Look for on screen: In a low-ammo 1v2 on Haven C Site when facing a Killjoy Alarmbot, check whether the player destroys the bot, grabs the nearby dropped rifle, and pre-fires the expected swing angle beside the boxes.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KYKA8gKX4IE&t=60s)
+
+## Communication
+
+- **B0123** [Communication] Tell your teammate to run with you or wait, and call for help in mid when you know a Cypher is there; communicate which player stays and which rotates.
+  - When: Sova and Reyna or another anchor play the same space and a teammate could be pinged
+  - Why: Calling helps teammates play off each other; there are known enemy positions.
+  - VOD check: Listen for calls asking for help in mid.
+  - said by bonkar (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=nn1svoLim5s&t=567s)
+- **B0211** [Communication] When you count four enemies on A, scream to cancel and go to the other site right away; also check who is on the other side: a Killjoy with info utility means the enemy knows where you are and can over-rotate away from her.
+  - When: Player hears or sees four enemies on one site on attack
+  - Why: Four on one site means the other site is weak; the enemy utility tells them where you are.
+  - VOD check: Check whether the player or team commits to the weak site after the enemy numbers are known.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=133s)
+- **C0427** [Communication] Ask a teammate such as Chamber to destroy the utility before you take space
+  - When: Enemy has a utility like Gekko flash you must handle
+  - Why: Paying attention to the enemy agents and utility on attack prevents aggression with no gain
+  - VOD check: Check utility awareness
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=960s)
+- **C0522** [Communication] Tell the Killjoy to change it, with a turret that sees both enemies in garage and C long
+  - When: Teammate Killjoy has a poor setup on Haven defense
+  - Why: The setup left nothing for the site
+  - VOD check: Check turret placement
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=317s)
+- **C0562** [Communication] Only micro-correct teammates when you really need specific utility from them or their bad utility is ruining your chances; prioritize correcting sentinels and controllers
+  - When: Teammate is making a mistake in solo queue
+  - Why: Over-correcting wastes focus; sentinels and controllers' utility matters most for your executes
+  - VOD check: Look for requests for specific utility (trips, smokes) rather than constant criticism
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=0s)
+- **C0737** [Communication] Lead teammates on a macro level and try even if they will not listen: in the first four attack rounds say where to go, for example against a Vyse on defense plan an execute on one site three times in a row as five to test enemies and create an unpredictable pattern; micromanage bad utility politely, for example ask for a smoke for link instead of another spot when doing a default push on B
+  - When: Ranked solo queue communication
+  - Why: You do not need to be an IGL but you should try; if you do not try, you do not know what works
+  - VOD check: Check early-round calls and polite corrections
+  - Exception: Teammates may not listen.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=901s)
+- **C1519** [Communication] Give macro and micro info: what you see, what you want to do, and a plan. Be most active in the first rounds on both sides, in eco and half-buy rounds, in anti-eco rounds and bonus rounds. Later keep comms short and useful, such as asking a Cipher to put a camera at a spot or a Killjoy to shock a position.
+  - When: Player asks whether comms matter on Valorant
+  - Why: Game knowledge, decision making, team play and mechanical skill matter more than comms, but navigating teammates in key rounds wins rounds.
+  - VOD check: Check that the player calls plans in the first four rounds and eco rounds, and does not spam or stay silent.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=2Rn3H0vCMt4&t=238s)
+- **C2142** [Communication] Tell your teammate to hide and let you take the first contact with the enemy Jett because you can dash away if you miss, then she peeks for an easy kill. Communicate with teammates well so you do not lose these easy rounds
+  - When: You are in a 2v1 with a Sage who has less than 50 HP with a Classic, and you have Ghost with 100 HP and dash ready
+  - Why: Peeking on a teammate contact converts the 2v1 into an easy trade
+  - VOD check: Teammates peek separately and lose a 2v1
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=LxHsVBKTNlM&t=347s)
+- **D0339** [Communication] Ask your teammates for numbers and what they heard, for example whether Chamber was heard on the air.
+  - When: At the start of a round or after info is called
+  - Why: Asking confirms the information and numbers so you decide accordingly.
+  - VOD check: Check if the player asks teammates for numbers and info.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=498s)
+- **D1202** [Communication] Call "I'm swinging" so teammates can trade.
+  - When: Player swings a peek without telling teammates and the Chamber teammate is not fighting
+  - Why: Swinging in front of a teammate who is not fighting loses the round.
+  - VOD check: Look for peeks not matched by teammate fighting.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tKJS43x3yjc&t=122s)
+- **D1747** [Communication] Relay the read to your team right away, for example "Cypher is here".
+  - When: You read the enemy setup (for example the enemy Cypher spot) on offense
+  - Why: The team can only use the read if it is called; picking up the setup is very important.
+  - VOD check: Check if the player's read is spoken or just acted on.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=255s)
+- **D1755** [Communication] Be as vocal as possible on defense and optimize the pre-round more: tell the team where you are and where they should go.
+  - When: Playing a defense-sided agent such as Cypher
+  - Why: On offense the team can adapt to you; on defense your setup depends on others, so you should lead the comms.
+  - VOD check: Check how much the Cypher speaks in the pre-round and defense.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=885s)
+- **D1975** [Communication] Do not call where you are going; ask a teammate for help, such as telling the initiator you will fight mid and asking for an eye or slow; this changes the setup and puts teammates in place.
+  - When: Chamber wants to change the defense setup but teammates stay in place
+  - Why: Chamber's identity on defense is getting first bloods and asking for help is standard teamwork, so teammates fall into place.
+  - VOD check: Check whether the Chamber asks initiators for help.
+  - Exception: If teammates do not respond you still have mid control by double fighting mid.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=soHs6t0DoME&t=404s)
+- **W1250** [Communication] Check how much damage you did and tell the team, because it tells your teammate whether a follow up body shot kills; for example a Marshall body shot deals 101, so hitting someone for 50 lets Killjoy know
+  - When: You hit enemies for damage with a gun in a round
+  - Why: Damage info decides whether a second shot kills
+  - VOD check: Player hits an enemy for damage and does not communicate it, or does not check the damage
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=1074s)
+- **W1331** [Communication] Do not call flank unless you have seen it; do not worry the team about a likely flank, but call it only if your turret sees them and you need help
+  - When: You play Killjoy and the enemy is on an economic disadvantage round
+  - Why: Calling an expected flank without seeing it is a ghost comm; if the turret sees them you can say one flank and that you have it
+  - VOD check: Player calls flank from a guess on an eco round
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=7605s)
+- **W1691** [Communication] Only give a specific util call when you are directly involved and need it to play off it; otherwise say the goal, such as whether it is a B hit, and let them choose how
+  - When: You want to tell a teammate how to use their utility, such as telling a Cipher where to place a trip or a Sova where to recon
+  - Why: The teammate knows their agent better than you statistically; backseat util calls annoy people and get ignored
+  - VOD check: IGL calls specific util placements for a teammate who is far from the action, repeating it every round
+  - Exception: You can call it if you will fight off the util, but do not do it too often with one teammate.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=x4cZpT1THoY&t=881s)
+- **W1814** [Communication] Ask teammates who may have audio or info (for example the Killjoy or sentinel) whether they heard anything on the site or whether it is clear
+  - When: There is time before a site hit and you do not know if a site is clear
+  - Why: It is cheap due diligence when you have time and a sentinel may have information or audio you lack
+  - VOD check: Check for site hits made without asking teammates about info when time was available
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=1479s)
+- **W1974** [Communication] Update the call; if the flank call has to sit for ten seconds the lone teammate gets nervous, so tell them quickly when it is safe and who is coming (for example the Chamber first).
+  - When: You call a flank for a lone teammate who is holding while the spike is being defused
+  - Why: A teammate alone watches their crosshair, hears the spike tap, and after four or five seconds panics and peeks because of the time that has passed, not because they ignore your call.
+  - VOD check: Look for a player peeking too early after a call and how long ago the call was made.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=620s)
+- **W2271** [Communication] Mark or ping your setup so your teammates know about the one-way and can fall back to it or fight with it
+  - When: A Sage has a one-way wall or healing setup ready that teammates do not know about
+  - Why: Teammates cannot use a setup they do not know exists; being laser focused on your own setup without telling others wastes it
+  - VOD check: Check whether the player calls or pings the one-way and whether the team fights next to it
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=958s)
+- **W2306** [Communication] Speak up in the buy phase and say the plan you want, for example that you can solo anchor a site with the Operator and ask a teammate to buy it for you
+  - When: You want your teammates to play a specific plan or give you a weapon (for example you want to solo anchor with an Operator) but you only ask for the weapon and say nothing else
+  - Why: Solo queue teammates do not think about macro; if you do not say the plan nobody will do it, and the responsibility to call it is on the player who cares
+  - VOD check: Look for rounds where three players stack a site every round and the player never says a plan in the buy phase
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=aNRmYdRI-_I&t=34s)
+- **W3004** [Communication] Call the enemy agent and position, for example Sage on site, instead of just saying swing.
+  - When: An enemy is fighting a teammate and you give a callout
+  - Why: A bare swing call tells the team nothing about where or who the enemy is.
+  - VOD check: Listen for callouts that name the agent and position.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mJrTY6AwLfM&t=1170s)
+- **W716** [Communication] Call a high low to pull enough teammates over, or tell the Killjoy that the Chamber always pushes that site and let them use it.
+  - When: You are holding a position because you expect a Chamber or other flanker to push.
+  - Why: Holding the position alone turns you into the lurker; passing the read to the team lets teammates deal with it.
+  - VOD check: Look at whether the player calls the read out and gets help, or just holds alone.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=c9glPS_puk0&t=762s)
+
+## Crosshair placement
+
+- **C0587** [Crosshair placement] Pre-aim and clear the headshot angle over the Sage wall immediately; do not give your back to the angle
+  - When: Re-clearing mid on defense with your own Sage wall placed on mid
+  - Why: An enemy can peek over the wall at head height
+  - VOD check: Look for the player turning their back to an angle covered only by the wall
+  - Look for on screen: When clearing past your own Sage wall, check whether the player pre-aims the headshot level gap right above the top of the wall instead of turning away from it.
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=1958s)
+- **C2855** [Crosshair placement] Reposition the crosshair to where the enemy might be, not behind you or nowhere.
+  - When: Falling back or destroying enemy utility such as a Killjoy lockdown
+  - Why: The Killjoy can be in B main waiting while you destroy the lockdown; the alarm bot may also give you away.
+  - VOD check: Check crosshair after destroying utility.
+  - Look for on screen: Watch the player's crosshair immediately after the Killjoy utility breaks to verify it resets back up to where an enemy could peek instead of lingering low.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=815s)
+- **W669** [Crosshair placement] Keep laser focus on head height; do not worry about whether someone lurks, whether Cipher has a cam, or whether Recon has been used; rotate fast off noise and aim at head height
+  - When: Defensive rounds for a low-rank player after rotating to a noise
+  - Why: Knee-height crosshair placement on the rotation loses the fight and points; head height is the main thing for the defense homework
+  - VOD check: Look at crosshair height during rotations when the gun is out versus knife or flash out
+  - Exception: He is lenient on hard vertical angles but says level ground peeks with a low crosshair are inexcusable.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=35584s)
+
+## Cypher utility
+
+- **C3064** [Cypher utility] Place trip wires so the enemy has to expose themselves to destroy them and so the placement delays the push; avoid common spots where players simply crawl in and break it, and use more passive tripwire spots
+  - When: Placing Cypher trip wires on defense
+  - Why: Standard trip wire spots are easy to clear and give you no delay or info
+  - VOD check: Look at whether trip wires are placed in obvious spots that are cleared with no cost to the enemy
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=450s)
+- **C3088** [Cypher utility] Use the camera as the entry fragger and scout instead of flanking or walking into the site yourself, for example check B long from B tower
+  - When: Cypher has a camera and is deciding how to scout
+  - Why: The camera gets info without risking yourself
+  - VOD check: Check whether the Cypher walks into danger while the camera is idle
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1922s)
+- **C3095** [Cypher utility] Place the trip wire behind you to stop enemies from flanking from behind, and not forward
+  - When: Cypher pushing a site with one trip wire
+  - Why: It stops push from sewers or behind while the group hits the site
+  - VOD check: Look at trip wire placement during an attack
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=2781s)
+
+## Decision making
+
+- **C0733** [Decision making] Learn timings and utility of every agent; for example against a Sage expect that she may place a wall and peek on top, so pre-aim top left or top right while teammates destroy the wall; against Cypher expect trips and use movement abilities such as Veil's dash to bomb the back site
+  - When: Improving decision making
+  - Why: Decision making improves with analysis and knowledge of how enemy agents play
+  - VOD check: Check pre-aim against known agent habits
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=702s)
+- **D0593** [Decision making] Take the risk and go forward without waiting for the full utility; otherwise wait for the entry agent and for initiator utility and smokes
+  - When: The player has precise info (for example heard where an enemy anchor or key player is) and the team utility is not yet down
+  - Why: Normal round flow is wait for entry and teammate utility, but valuable info on a site anchor removes the need to wait
+  - VOD check: Check whether the player pushed early with a heard or seen enemy position, versus pushed with no info and no utility
+  - Exception: If you never got info on the anchor, wait for the initiator to use utility first
+  - said by dopai (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=rumC0AEQ67k&t=101s)
+
+## Defense
+
+- **D1784** [Defense] Do not sit passive on the small site; fight Mound first, make them use utility (flash, dog, drone, turret), and then fall back.
+  - When: Defending a small bomb site without sentinel utility
+  - Why: Passive site sits lose to a rush, and fighting the Mound first removes their utility before the site hit.
+  - VOD check: Check where defenders sit and how much utility they take from the enemy before falling back.
+  - said by charlatan, dopai (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=emZleioO_bk&t=715s)
+- **B0045** [Defense] It is fine not to smoke and to invite the enemy into B; ask the Cipher to take contact and play blind in hand.
+  - When: Enemy has been in mid and you and your Cipher are on the B side with the Neon flanking
+  - Why: Inviting them in tells them to come to your strong side.
+  - VOD check: Check whether the player uses smokes in every situation or can leave the lane open on purpose.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xPU0EgL5pMo&t=806s)
+- **C0816** [Defense] Put the Teleport on an off angle or elevated spot, most often on top of the roof, rather than a common angle; in the first round use the roof as a secondary position, take a short fight, drop behind the roof, and isolate fights left and right
+  - When: Defending B site on Corrode as Chamber and placing the Teleport
+  - Why: The Teleport is a tool to reach off angles and elevated positions so you can take one fight and then fall back; sitting at a one-and-done angle wastes it
+  - VOD check: Check whether the Chamber Teleport is placed on an off angle or roof versus a common angle, and whether the player uses it for a second safe angle
+  - Look for on screen: At round start on defense check where the Teleport lands: on the roof or an off angle on B site rather than on the open common line; later in the round see whether the Chamber uses that roof spot for a short fight and then drops back behind it.
+  - Exception: Teleport placements that are very risky should be avoided.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=0s)
+- **C0820** [Defense] Buy a Classic, light shield and Headhunters (or light shield, two Headhunters and a Trademark); put the Teleport on the roof and hold an aggressive tight angle wide; if recon hits you, eat it and try to kill one enemy; then take the off angle, drop toward top mid, take another headshot and slowly return to your team for the retake
+  - When: First round Chamber defense on Corrode as the solo sentinel
+  - Why: The Teleport lets you scale to an off angle and hold a tight angle wide for a pick
+  - VOD check: Check the buy and the first round position of the Chamber
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=302s)
+- **C0821** [Defense] Play top mid and contest mid aggressively: buy an Outlaw with the best shield available and a Trademark, place the Teleport at start, put the Trademark for the beam, Teleport top mid, reset the Teleport, then use a one-way smoke from the controller; check the left side deep as enemies have better timing to push into the corner
+  - When: Second round on Corrode defense after winning pistol round with Chamber
+  - Why: Contesting mid early gives map control and early info; use the one-way smoke when enemies are on an eco or low buy and a standard smoke when they are full buying
+  - VOD check: Check the buy and whether the Chamber contests mid with the Teleport and smoke call
+  - Look for on screen: Check the round-start buy (Outlaw, best shield, Trademark) and then watch for the Teleport placed at start, the Trademark set for the beam, and the Chamber moving to top mid rather than staying at B site.
+  - Exception: The one-way smoke is for low-buy rounds; full-buy rounds use a standard smoke.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=381s)
+- **C0827** [Defense] Do not place the Teleport on the line of sight at A short if you cannot trust teammates to hold that line; instead put it on a position that lets you aggress mid with teammates, fall back to a safe angle, and Teleport back toward the site; if you go deep to mid, place the Teleport deeper in that corner and commit
+  - When: Chamber on Corrode A short defense
+  - Why: If you Teleport in front of an unsupported line you get stuck and die
+  - VOD check: Check the Teleport placement versus teammate support
+  - Look for on screen: Check where the Teleport is placed from A Yard: not on the A short sightline unless teammates hold it, otherwise deeper in the corner toward mid, with the Chamber later falling back to a safe angle and teleporting toward the site.
+  - Exception: Deep placement is only when you plan to fight on mid a lot.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=817s)
+- **C0872** [Defense] Do not take the initial angle at round start unless it is a double tower setup with a teammate; use it as a secondary spot: first spot take one or two shots, reload Outlaw, then peek again, reload again, Teleport up as a third position to surprise enemies, then play default
+  - When: Chamber on Haven defense picking a first position with the Teleport
+  - Why: Using several positions surprises the enemy and each spot is only used briefly
+  - VOD check: Check how many different positions the Chamber uses and when
+  - Exception: Double tower setup with a teammate is the exception.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=0s)
+- **C1136** [Defense] Do not anchor C every round on autopilot because VCT Omens do it. Adapt to teammates and what enemies do.
+  - When: Playing Omen on Haven defense, adapting to enemies.
+  - Why: Anchoring C for 12 rounds in numbers-disadvantage retakes lost the half 2 to 10.
+  - VOD check: Check whether the player repeats the same position after it keeps failing.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CwiZZRZ3CNc&t=1844s)
+- **C1152** [Defense] Camp behind a box that is no longer cleared, smoke enemies pushing A, wait for the switch hitter, peek him and kill him, teleport away, and play a retake. With Cipher use trips and a cage and play from short smoke. Works with Omen, Yoru, Jet or Viper dash.
+  - When: A passive setup with teleport or movement agents, when you cannot fight for market control.
+  - Why: Players do not expect anyone to play there and it gives a free kill, then you retake with teammates.
+  - VOD check: Check whether the player uses passive setups when team will not fight for control.
+  - Look for on screen: On a passive setup, check whether the player sits near A Rafters behind a box in a safe off-angle with a teleport or smoke for escape, instead of fighting for market control
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=393s)
+- **C1161** [Defense] Always have information about whether enemies are in tube mid or lurking through A kitchen, with a setup for kitchen, tube or mid. Do not allocate too many resources to mid, but have information. Chamber places a trademark in kitchen almost every round, Killjoy places setups for tube and mid. Keep at least one teammate guarding mid with utility.
+  - When: Defending Icebox, A site is the default priority.
+  - Why: Information on mid stops backstabs and flanks.
+  - VOD check: Check whether the team has info on mid and kitchen.
+  - Look for on screen: Check whether the defense has a mid, tube and kitchen setup and info before the first contact, e.g. a trademark in kitchen and a Killjoy setup on tube and mid.
+  - Exception: If no utility, count enemies on the mini-map and track their push patterns and lurk tendencies.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=953s)
+- **C1162** [Defense] Use crosshair placement and angle abuse: play the off angle at top mid when enemies do not smoke off mid, because they rarely clear it, then drop off with a knife to reset. Chamber or Jet can use teleport or dash to an off angle under the window since enemies clear the window. Use double tower setups with one teammate above and one below, dropping down at round start. Play the off angle on A site in low and medium elo for headshots.
+  - When: Defending mid on Icebox.
+  - Why: Enemies rarely expect off angles and cannot kill two players on a double tower.
+  - VOD check: Check whether the player uses off angles.
+  - Look for on screen: Look for a mid defender holding the high off angle then dropping down with the knife out to reset, rather than staying exposed on the same angle.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1066s)
+- **C1163** [Defense] Abuse the elevation of the bomb site, moving to positions that let you see above enemy and teammate utility. Use the box edge for an off angle on the belt, best with operator or Outlaw. Learn operator and Outlaw for anti-eco and bonus rounds even on Sage, Cipher or Killjoy.
+  - When: Defending A site on Icebox.
+  - Why: Elevation lets you see over utility and the belt off angle kills without being seen.
+  - VOD check: Check high positions and weapon choices.
+  - Look for on screen: Check the A defender holds an Operator or Outlaw from a high position or box edge covering the belt, and sees over enemy and teammate utility.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IuZMVqZwUMU&t=1183s)
+- **C1177** [Defense] Play passive with the operator on rafters, because even one kill lets the Killjoy setup make a bigger numbers advantage. Then wait for the enemy execute and put them in bad fights with the site utility. Choose the site based on enemy patterns from previous rounds.
+  - When: Defending A site on Ascent with an operator and a full Killjoy setup on the site.
+  - Why: One kill plus the setup turns into a big numbers advantage.
+  - VOD check: Check whether the operator holder plays passively when the site is set up.
+  - Exception: If enemies seem scared, flush them out with a grenade when they are inside smoke.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=41s)
+- **C1207** [Defense] Buy a classic, shorty, three Headhunters and trademark. Play B site. Place the teleport inside the tube as an escape onto the site, drop a shorty on site for close-range kills if enemies dive, place the trademark for B long, and start in hookah holding a tight pixel angle with Headhunter. Fire one bullet, take an off angle and fire one more, then teleport into the tube. Never die before you teleport.
+  - When: First round on Bind defense with Chamber.
+  - Why: Surprise enemies with the shorty on site without taking pointless 50/50 fights.
+  - VOD check: Check whether the player dies before using the teleport.
+  - Look for on screen: Look at the Bind defense round one buy: classic, shorty, three Head Hunters and trademark; then check teleport inside the tube and a shorty dropped on site.
+  - Exception: If enemies execute A, reset utility and retake with classic and three Headhunters.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=118s)
+- **C1211** [Defense] Punish them by holding a tight angle. Place crosshair for the furthest enemy peek, such as slightly left if they peek from right, so they run into it on a wide swing and you micro-correct for a jiggle. Never look at your crosshair when holding angles; watch for the first pixels or color changes of the enemy outline instead.
+  - When: Enemies jiggle peek A main or B main on Split and you hold operator or Chamber ultimate.
+  - Why: Reaction time and vision placement beat jiggle peeks.
+  - VOD check: Check crosshair position and whether the player reacts to pixel changes.
+  - Look for on screen: Check the defender with an Operator or Chamber ultimate holds a tight angle on A main or B main; look at crosshair placed for the furthest peek edge, not at crosshair itself, and the reaction to the first pixels of the enemy.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=372s)
+- **C1217** [Defense] Buy the trademark and place it on top mid. Start in market and place the teleport on top of the off angle. At round start close the market doors to bait enemies into thinking you are passive but go aggressive on mid. Use the teleport as an escape. If enemies execute A, flank or rotate through top mid; if B, use the off angle to see them rushing. Hold the off angle all the way to the right behind cover to dodge enemy utility.
+  - When: Aggressive Chamber setup on Sunset defense in the first round if you are the only Sentinel.
+  - Why: B is the default bomb site on Sunset, and the teleport gives another safe angle.
+  - VOD check: Check use of market doors and teleport.
+  - Exception: Market doors should always be closed when your team is not fighting for mid or when rotating from B to A.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=625s)
+- **C1234** [Defense] B site is your default on defense. Start around mid for information and to destroy enemy recon like Cipher cameras, play fast rotations between B and A but stay closer to B. In the first round start on B site.
+  - When: Defending on Abyss when you have no idea what enemies will do.
+  - Why: Mid info and fast rotation.
+  - VOD check: Check starting positions on Abyss.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=39s)
+- **C1235** [Defense] Use the ghost shorty strategy: start on B, drop the shorty at the back site, buy a Ghost, hide from drone and recon, and surprise one enemy from the ledge. Jiggle peek and love tap without committing, then drop down with a knife out to the back site, and pick up the shorty to kill enemies pushing the back site. A Jet can peek and escape with dash; controllers should smoke to cover escape. Ideally have a teammate destroy enemy recon.
+  - When: First round on Abyss defense with a non-Sentinel agent (duelist, controller or initiator).
+  - Why: You do not need much utility for the A retake, and enemies at the back do not expect a shorty behind cover.
+  - VOD check: Check whether the player uses the ledge peek and shorty drop.
+  - Exception: Do not use it with Sentinels, who rely on tripwires and sensors; danger from Sova dart or being muled.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MYuaV1J27ds&t=80s)
+- **C1363** [Defense] Use Stinger, Shorty and a few Head Hunters as combos, starting in B window holding a tight angle with the Head Hunter, then Shorty for the narrow choke, then Stinger for close to medium range.
+  - When: Playing Chamber on defense on Bind with a half buy
+  - Why: Bind is claustrophobic, so you have a good weapon for each range and are unpredictable.
+  - VOD check: Look for weapon swaps matched to the range of each fight.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=535s)
+- **C1373** [Defense] Setup one: buy Classic, Shorty, light shield and one Head Hunter, put the teleport into elbow, and ask a teammate to bait and destroy recon utility, then take kills with Shorty as enemies enter the choke point, swap to Classic with the drop button and reset by teleport. Setup two: buy Classic, four Head Hunters and a light shield, put the teleport behind the box on tower, play behind the pillar on A site and surprise rushers with a fast peek.
+  - When: First round defense as Chamber on Split
+  - Why: It is a claustrophobic map where those weapons are enough to win the round.
+  - VOD check: Look for the first round buy and positions.
+  - Look for on screen: On the round-one buy screen look for Classic, Shorty, light shield and one Head Hunter, then the teleport placed into elbow; setup two is Classic, four Head Hunters and light shield with the teleport behind the box on tower
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=1061s)
+- **C1375** [Defense] Get the Operator as soon as you can and play semi-aggressive, using the teleport in main A, main B and mid peeks to get kills, gather info, or pressure. Do not play passively and give map control away.
+  - When: Chamber on Split defense from the first full buy
+  - Why: Even when you get no kills, info and pressure are worth it.
+  - VOD check: Look for aggressive info plays rather than passive holds.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=1267s)
+- **C1415** [Defense] On A, buy Classic, light shield and two Nanoswarms, and place the turret to scout both A main and A short, and stack Nanoswarms on a corner where enemies get stuck. On B, buy Classic, light shield and Shorty, put the turret looking at the market, jiggle peek mid, and if enemies push drop the Classic and use the Shorty in close range.
+  - When: Playing Killjoy on defense in round one on Ascent
+  - Why: Placing utility to scout and lock down choke points makes entry costly.
+  - VOD check: Check Killjoy setup in round one.
+  - Look for on screen: Open the round-one buy menu or scoreboard credits: look for Classic only, light shield and two Nanoswarms (A plan) or Shorty (B plan), and then the turret placed to see A main and A short or the market
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1702s)
+- **C1417** [Defense] Clear angles methodically, jiggle peek, and destroy the enemy Killjoy turret before dropping back. Do not pre-aim at the turret from the open, and scout and destroy it before it gives enemies information.
+  - When: Defending B main on Ascent with a Sova dart or recon utility
+  - Why: You deny the enemy team information and may delay their executes.
+  - VOD check: Look for angle clearing before destroying the turret.
+  - Look for on screen: Check defender starting at B Main and whether they clear angles by jiggle before shooting the turret, with the callout B Main shown in the minimap corner.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1867s)
+- **C1420** [Defense] Fight aggressively for B main. Ask Omen for a one-way, or Astra for a smoke or pull, then use smoke and Nanoswarm and push with a Shorty. Do not just play passively on B site.
+  - When: Enemy Killjoy has her ultimate or is close to it, and you are on an eco half round
+  - Why: About 80 percent of the time this tells you enemies are one point away from the ultimate or have it.
+  - VOD check: Look for utility in B main when the enemy Killjoy has the ultimate.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=2044s)
+- **C1465** [Defense] Buy Classic, light shield, two cages and a trip. Place the trip where an attacker usually goes during an A push, play inside the enemy smoke passively, take the easy kill and then play the retake. Alternatively buy two trips and play a passive setup.
+  - When: Playing Cypher in round one on Ascent defense, A site
+  - Why: Nobody expects a trip there, and two cages allow outplays.
+  - VOD check: Look for the trip placement and the buy.
+  - Look for on screen: Look for a tripwire beam set across an archway or the usual attacker path on A site, and check the Cypher is positioned passively inside the smoke after placing it
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1374s)
+- **C1468** [Defense] Always have info on mid. A trip in mid is mandatory, the second trip goes on a choke point or to counter the push, and use the camera for short.
+  - When: Playing a sentinel on Ascent defense in Gold to Diamond
+  - Why: Players in these ranks have bad timing perception and map awareness, so lurks and flanks through mid are often unseen.
+  - VOD check: Look for trip placement in mid.
+  - Look for on screen: Look for a Cypher tripwire visible as a thin blue line across the Mid Market lane or choke, placed before the round starts or early.
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1537s)
+- **C1604** [Defense] Expect a B push about 80 percent of the time; contest B main heavily and position on B. Counter with an Odin spam, an Omen one-way smoke, or a double base setup with a teleport and a teammate bait. Always check the scoreboard (tab) for ultimates.
+  - When: Enemy Killjoy has her ultimate or is one point away
+  - Why: The Killjoy ultimate on B is ten times more dangerous than on A because teammates on A can escape but on B they cannot.
+  - VOD check: Check whether the player checks the scoreboard and adapts to enemy ultimate status.
+  - Look for on screen: Look for the defender positioning on or near B main (pizzeria sign) in rounds where the enemy Killjoy ultimate is up, plus utility thrown toward B main; check whether the scoreboard is opened at round start.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=847s)
+- **C1620** [Defense] Start passive with one-way smokes and paranoia to split the enemies, use shotguns in setups, hold an elevated position, buy a high penetration weapon and spam walls for cheesy kills in equal half-buy rounds. It is almost always better to play a five versus five retake than die alone. When passive play is not working, go aggressive: ask teammates for flashes or aids, teleport behind the rubble and take rubble control, use paranoia.
+  - When: Defending A or C on Lotus without a Sentinel
+  - Why: Retakes keep numbers; aggression is the answer when passive play fails.
+  - VOD check: Check whether the player adapts after passive play fails.
+  - Look for on screen: Look at Lotus A or C defense without a Sentinel: check for one-way smokes and paranoia thrown at the marked areas of the site, and whether the player adapts to aggression.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=160s)
+- **C1621** [Defense] Use one of the three one-way smokes, teleport on top of or behind the box, use paranoia to delay and split enemies, and take a kill back; set up fake one-way smokes up high to kill enemies passing, and small setups with close-range weapons or deny the Killjoy ultimate.
+  - When: Contesting C site on Lotus as Omen with no teammates
+  - Why: You can control the map somewhat even alone.
+  - VOD check: Check the Omen setup.
+  - Look for on screen: Look for the Omen on Lotus C site holding one of the three one-way smoke spots, teleporting on or behind the box, and using paranoia to split enemies.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=278s)
+- **C1693** [Defense] Place the teleport closer to the wall even though it cuts some area of the map you can play.
+  - When: Chamber teleport placement on B site
+  - Why: Enemies dashing in can catch you without your gun if the teleport is too far.
+  - VOD check: Check teleport location.
+  - Look for on screen: Look at where the Chamber teleport marker sits on B site: check whether it is placed close to the wall or container edge rather than in open floor.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=1738s)
+- **C1698** [Defense] Vary the teleport setups: put it at the box to shoot the enemies, hold a tight pixel angle, or play behind the boxes; do not stick to one.
+  - When: Chamber teleport setups
+  - Why: Predictable setups get punished.
+  - VOD check: Check variety.
+  - Look for on screen: Look across several Icebox B defense rounds for teleport placement varying between box-top, tight pixel angle and behind boxes; check the marked spot is not the only one used.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=1980s)
+- **C1742** [Defense] Tell teammates to pre-fire the position every round, since the enemy Cipher should always have a camera there; activate the dash first. Use the ultimate and aggressively contest the enemies.
+  - When: Aggressive play toward A main as Jett
+  - Why: Pre-fire cleans out the camera.
+  - VOD check: Check pre-fire call.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1060s)
+- **C2072** [Defense] Smoke it off, fall back into the site to support Cipher, flash to delay the push after the tripwire broke, then pick off the enemy Raze instead of waiting for her to peek you. Change positions between fights, and hold a close angle with a shorty
+  - When: You hold a pixel angle in hookah and hear many enemies on long (Ascent)
+  - Why: Picking first counters the peeker's advantage; changing positions keeps enemies from knowing where you are
+  - VOD check: Defender holds the same spot for all fights and dies to a peeker's advantage
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=435s)
+- **C2169** [Defense] Do not start the round passively at the back of the B site. Jump spot or jiggle peek the B long and window angles for information, take one tap kill if possible and go back onto the site, play an off angle. Even as Cipher do not sell the info to your team
+  - When: You defend B site on Bind at the start of a round (common mistake in Diamond)
+  - Why: Starting far back gives up map control to enemies, who can crawl up, and gives your teammates on A no info to rotate, so enemies can execute the site aggressively
+  - VOD check: Defender stands at the back of the site at round start and takes no information
+  - Exception: On an equal-economy half buy with shorty or Judge, a more passive start in the first round is acceptable.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tw-FMyHXdfw&t=2s)
+- **C2199** [Defense] Always track mentally where enemies were last seen and where the rest of the enemies could be, so you do not get flanked. Use utility to control flanks: ask Chamber to set a trip, Killjoy an alarm bot, Cipher a tripwire
+  - When: You defend on Ascent and enemies can flank through several routes
+  - Why: Getting flanked through the same routes is avoidable
+  - VOD check: Defender is flanked from unwatched routes with no flank-watch utility placed
+  - Look for on screen: Look for flank-watch utility on Ascent (Chamber trip, Killjoy alarm bot, Cypher tripwire) on the unwatched routes, and flag a defender being hit from a route with none placed
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=196s)
+- **C2211** [Defense] Play short this round, because enemies are most likely to abuse that area. Make a fast rotation between short, top mid and B
+  - When: In the last round you demolished the enemy B push, you have a Cipher setup and a Sova on B and two teammates controlling A main
+  - Why: They took a beating on B so they will go to the weakest area
+  - VOD check: Player repeats the same site setup instead of adapting
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=675s)
+- **C2669** [Defense] Put three players on A site, one on B and one in mid, ideally Sage with a wall in the tube area watching under the tube and covering mid
+  - When: Setting up a first-round defense on Icebox
+  - Why: Gives each area coverage while keeping the site stacked for the early round
+  - VOD check: Check player spread at round start on defense
+  - said by charlatan (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=CdDTRaEGtvA&t=164s)
+- **C2714** [Defense] Do not peek A ramp as a rule because nothing works in your favor there; only surprise a Cipher who is using cages to cross A main into the tower, since Cipher players usually do this
+  - When: Defending A site on Split and thinking about peeking A ramp
+  - Why: Ramp is a very dangerous position; this was a read on a common Cipher habit
+  - VOD check: Check if the player peeks A ramp without a specific read
+  - Look for on screen: Check the minimap for a defender moving to A Ramps or peeking down ramp with no recent Cipher cage sound or reveal; flag peeks without a specific read.
+  - Exception: The coach did it only as a surprise against a known Cipher habit.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XLber5VoScE&t=166s)
+- **C3059** [Defense] Expect a Jett to peek the ramp spot early with a Sage boost, play more passive toward screens and CT against Omen teleports and kill the Omen before his team pushes, and never play vents when Brimstone has his ultimate
+  - When: Defending Split against a Jett with her ultimate, an Omen with a teleport, or a Brimstone with his ultimate
+  - Why: These ultimates punish a standard setup: Omen teleports deep behind CT, Brimstone ultimate kills anyone in vents, and Jett can peek the ramp at round start
+  - VOD check: Check which enemy ultimates are up at round start and whether the player still sits in vents or open mid positions anyway
+  - Exception: Other ultimates like Sage and Phoenix are situational and matter less.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=60s)
+- **C3062** [Defense] Have an ally bait on the rafters, buy shorty, light shield, one trip wire and one cyber cage, set the trip wire and cage, and wait on the spot with the shorty for the enemies pushing A, then fire both shots and swap to classic or retreat with the cage
+  - When: Playing Cypher on Split defense in the first round
+  - Why: Most teams attack A first on Split, so the shorty gets collateral kills when the enemies cluster on the first contact
+  - VOD check: Look for the shorty being held from the start of the round and used on the first push instead of a pistol being left unequipped
+  - Look for on screen: At the first buy-phase end or round start check which weapon is equipped; the rule expects the shorty held (not knife or pistol) while the player waits at the A site spot, and the minimap label should read A Site rather than rafters or mid.
+  - Exception: Swap to the classic pistol when retaking B site because the pistol is better for a retake than the shorty; the transcript is garbled on the equipping detail.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=314s)
+- **D0135** [Defense] Use a Skye flash on B long or insta shower to mask the Chamber OP, use Yoru in place of the Chamber on some rounds so it seems like the OP is there, and use the OP on the opposite sites. Use the Yoru TP and jump in mid round for info, and contest the A short lurk with Yoru at the start, then take the hookah TP to pressure splitting attackers. Hold hookah better once the enemy pops it. Do not play for a full retake on either site.
+  - When: Defending Bind with a team that wants to mask the Chamber OP
+  - Why: Masking the OP prevents the attackers from reading where the OP is.
+  - VOD check: Check whether the defense hides the OP position and adapts to the hookah pop.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=3317s)
+- **D0413** [Defense] Use Vulnerable early on the Chamber at C.
+  - When: Playing C side on defense with Vulnerable
+  - Why: Dopai calls an early Vulnerable on Chamber really strong.
+  - VOD check: Check if the C defender debuffs Chamber early in the round.
+  - Look for on screen: Look for the pink Vulnerable-style beam landing on the enemy Chamber near C Lobby early in the round (timer around 1:37 left), from the C-side defender
+  - said by dopai (agreement 1); coached rank: Radiant (leaderboard rank 2); [source](https://www.youtube.com/watch?v=Ifo6BlKsvfI&t=335s)
+- **D0521** [Defense] Have the Killjoy start by jump-spotting C so he can take space, or at least get C information, if the enemy is not there. The enemy's Vice setup was better because it jump-spotted for C info while playing the A line.
+  - When: Playing defense where you will not fight A and your Killjoy starts the round
+  - Why: Not fighting A without info on C leaves you open to a front B or front C lurk.
+  - VOD check: Check whether someone on defense jump-spots C early to get info.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=vnO2qwPUPqA&t=286s)
+- **D0528** [Defense] Reposition to the other side of the site (for example toward the plat side instead of staying upside toward garage), pop the cage and fight from the other angle.
+  - When: Anchoring a site on Haven with Cypher and you get spotted by the entry player early
+  - Why: The entry player now knows where the anchor is and can take the other side freely, so moving to the opposite side breaks that read and lets you take fights or punish.
+  - VOD check: Check whether the anchor stays in a spotted spot or repositions to the other side after being seen.
+  - Look for on screen: Check the minimap callout of the Cypher after the early spot: if the entry player has spotted him, the cue is a move to the opposite side of the site (plat side) with the cage popped, rather than staying in the same spot.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=75s)
+- **D0530** [Defense] Skip the camera for B info and put it on C for info instead: put your garage trip, run into window and B, and get B info by fighting. If you see nothing at window, walk down grass to get info rather than using the cam.
+  - When: Cypher playing B on Haven
+  - Why: Cam on C gives you info on the lane you do not hold; B can be scouted by playing it.
+  - VOD check: Check the cam and trip placement against the site the Cypher is holding.
+  - Exception: The caption is unclear on exact lane callouts; verify on footage.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=225s)
+- **D0532** [Defense] Dodge the util: go into the garage smoke, come back, dodge the dart, then pop the cage and go through after to get a kill; you do not always have to be on site. With two cages, cage the choke and run back and cage midsite.
+  - When: Cypher doing an early aggressive cam on C and enemy darts are coming in
+  - Why: You avoid enemy utility and still get impact.
+  - VOD check: Check if the Cypher uses the aggro cam then dodges the dart.
+  - Look for on screen: Look for the Cypher dodging early utility by stepping behind teal or smoke cover near the garage side, then coming back and popping the cage; check the minimap label changes between C Site and garage.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=332s)
+- **D0533** [Defense] Play in a position that your teammates will not rotate into, such as plat. This way you can ping pong with them and your teammates have info to fight off.
+  - When: Cypher anchoring a site and your teammates rotate into the same back box area
+  - Why: If everyone is in the same spot there is no info and no ping pong; separate angles let you juggle attention.
+  - VOD check: Check whether the anchor stands where teammates will rotate in.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=485s)
+- **D0587** [Defense] Trip hookah and OP long on B while four teammates stack A; rotate with the teleporters to help B.
+  - When: Defending Bind with a Chamber and OP as a solo anchor
+  - Why: Bind has no mid, so the four teammates can rotate quickly with the TPs to help the solo anchor on B.
+  - VOD check: Check the trip placement and the OP position on B and the team's rotations.
+  - Look for on screen: Look for the Chamber placing a trap in the corridor leading toward hookah on Bind and then holding the long angle with the Operator; check the teammates rotate through the teleporters to B
+  - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=450s)
+- **D0947** [Defense] Throw the barrier wall while Brimstone smokes short, and ask for the Brimstone smoke on short at the round start
+  - When: Defending Bind as Deadlock with a Brimstone, at the start of the round
+  - Why: The wall inside the smoke stops fast rushes because it is hard to shoot the wall in the smoke, unlike a Sage wall, since you must aim at the orbs
+  - VOD check: Check whether wall and smoke are combined on short
+  - Look for on screen: Look for a wall and a smoke both landing on short at round start on Bind, and whether the Deadlock throws her barrier while the Brimstone smoke goes down
+  - Exception: On attack, the same trick works by throwing the wall into the smoke during an execute to stop people from running out or flooding the site. Patch/meta dependent (2024 Deadlock buffs).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=235s)
+- **D1042** [Defense] Change lane assignments, such as when the Sentinel or smoke player usually plays C on Haven, switch your Killjoy to play A, or swap who plays retake, move the Operator, and shift which side is strong
+  - When: On defense wanting to be unpredictable
+  - Why: It keeps the opposing team from reading you
+  - VOD check: Check whether positions are always the same in every round
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=240s)
+- **D1278** [Defense] Do not post long against a Cipher because of the cage; take the short peek instead.
+  - When: Defender holds A long against a Cipher.
+  - Why: Cipher cages let the enemy nullify the long angle.
+  - VOD check: Check whether the defender holds the angle that the cage can block.
+  - Look for on screen: Look for a purple cage ring on A long and whether the defender holding long gets blocked by it; they should take the short peek instead
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-nQctwasgrk&t=253s)
+- **D1638** [Defense] Use the camera that sees the link, and pair it with a trip so that enemies cannot go out; the camera is the only one that sees the link
+  - When: Cipher camera placement on Lotus
+  - Why: The camera gives info on the link and the trip blocks the exit
+  - VOD check: Check the camera and trip placement
+  - Look for on screen: Check the Cipher camera is placed to see the link opening and that a tripwire is placed next to it so enemies cannot walk out
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1IgegXmdFM8&t=122s)
+- **D1641** [Defense] Do not pop the cage early if your breach is not close: just tap the bomb and play left side or hold the right with the other player; popping gives the enemy space to walk up close. If your breach is close to you, then hold the cage
+  - When: Cipher or a defender deciding whether to pop the cage (Spycam or cage utility) early while your breach is far from you
+  - Why: If the enemy walks up close when your teammate is far, you get stuck on backside
+  - VOD check: Check the cage timing against the position of the nearby teammate
+  - Look for on screen: Look for a cage ring on the floor with the breach not close by; check whether the player pops it early and lets enemies walk up close
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1IgegXmdFM8&t=396s)
+- **D1650** [Defense] Play toward elbow and double up elbow with your teammate, molly it and hold elbow down for the round; Pros delay and hold elbow the entire round and stay alive instead of playing beside the site
+  - When: Viper or defender on Pearl is spotted and falls back, with Killjoy or another anchor
+  - Why: Doubling up on elbow is more consistent and keeps you alive
+  - VOD check: Check where the defenders reposition when spotted
+  - Exception: It did not matter in this round because they converted anyway.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fWa_xoA7CpQ&t=155s)
+- **D1651** [Defense] Hold the mid space and make a play to take mid space instead of adding more players; if the enemy goes through your Cipher they should flank together
+  - When: Team already has three players in mid and a fourth is added
+  - Why: Too many players in mid wastes priority and positions
+  - VOD check: Check the number of players in mid
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fWa_xoA7CpQ&t=194s)
+- **D1677** [Defense] Use Breach on Split by taking B main control or A main control: play one of the mains and stun, or stun from spawn; on A take the main control, kill the player and set up with the Jett and Killjoy; on B pick a line, then put the Killjoy turret and smoke B main; on retake A you have breach utility every round
+  - When: Breach on Split on defense
+  - Why: Breach is strong on Split because of the choke points where stun and flash work
+  - VOD check: Check Breach's position and use at round start on Split
+  - Look for on screen: On Split defense look for Breach at A Main or B Main early with stuns thrown down the mains, and Killjoy turret plus smoke on B Main on the B version.
+  - Exception: Rotating playstyle lets you play whatever you want.
+  - said by dopai (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=pdXma_hazWM&t=770s)
+- **D1754** [Defense] Ask your team in the pre-round to push the lanes, for example arcade, Dish or main, so the enemies are drawn into your setup, instead of changing your own position to adapt.
+  - When: You set up a strong Cypher site and want enemies to come into it
+  - Why: When teammates are fighting in front of the setup, the enemy rushes straight into it and you get value from the traps.
+  - VOD check: Check pre-round comms for any request about the team's pushes.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=800s)
+- **D1829** [Defense] Double up with the Raze and fight for arcade, and let Cypher deal with B main; do not take the unnecessary B main fight.
+  - When: Your Cypher sets up on the site and you can contest arcade
+  - Why: The round did not need that fight, and teammates cover B.
+  - VOD check: Check whether the player takes a needless fight on the lane covered by Cypher.
+  - Look for on screen: On the minimap check which lane near B is marked and whether the player joins the Raze at the arcade side while the Cypher covers the other lane (B main); look for the player taking a duplicate fight in the Cypher lane.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=315s)
+- **W094** [Defense] Set B orb promptly before rotating to the A wall and prepare to stall the stairs.
+  - When: Viper intends to anchor A while helping B
+  - Why: The early setup lets one controller support both entrances.
+  - VOD check: Check arrival at A before the barrier drops.
+  - Exception: Verify setup timing and current ability restrictions.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=j3IXo8ek-0E&t=78s)
+- **W1004** [Defense] Anchor harder, contest map control and rotate less fast
+  - When: Facing a team that plays proper slow macro and map control
+  - Why: A team that plays slow and takes space punishes constant fast rotation
+  - VOD check: Defense that keeps rotating while the enemy takes control step by step
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=iluPU_NVrv8&t=5990s)
+  - ⚠ Coaches disagree: Anchor harder and rotate less versus move toward the pressured site instead of anchoring.
+- **W1089** [Defense] Aim to kill two and die or kill one and survive; if you do neither you have failed the job.
+  - When: Playing as the C-site anchor on Lotus
+  - Why: The anchor delays and takes value; losing a round at C is mostly your fault unless you did one of those two things.
+  - VOD check: C anchor who gets no kill and dies, or who leaves site early without value.
+  - Exception: Not your fault if you killed one and got off site alive, or killed two and died.
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=LpJlMDiRtYc&t=762s)
+- **W1214** [Defense] Break the Sage wall immediately; your instinct on seeing a wall should be to break it
+  - When: You are retaking a spike and the attackers put a Sage wall to block part of the site
+  - Why: The wall isolates the only retake threat to one lane and lets the attackers focus all their efforts on that lane, which is a major problem because it gives them info and safety
+  - VOD check: A Sage wall stays standing during the retake and teammates keep pushing into one lane
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=507s)
+- **W1236** [Defense] Molly an area, ask your smoker to smoke it, and pop the molly as the attackers hit the smoke; walk through the molly (taking almost no damage) and come out of the smoke from an unexpected side
+  - When: You play Killjoy with a smoker teammate defending A
+  - Why: Defenders coming out of the main are never looking that way, and the molly and smoke stop the shortcuts from doing anything
+  - VOD check: Killjoy mollies and smoke are thrown together on a hit rather than used independently, and the killjoy takes the kill from the side
+  - Exception: The exact molly spot is not clearly stated, so use the setup used in the FNS reference VOD.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vPqXF4lPQnM&t=1378s)
+- **W1317** [Defense] Once you have showers control they cannot hit A, so you can come out or keep controlling showers; if the enemy keeps teleporting to B and planting for free, delay your own TP: stay long and anchor, check the map, and only TP when they come out killing your friends
+  - When: You took showers control after the A hit and you are on defense
+  - Why: Showers control stops the A plant; but if they play B dynamically, you must anchor
+  - VOD check: Defender keeps teleporting every round while the enemy plants B unopposed
+  - Exception: He says it is unlikely people will play that dynamically at this rank.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=6700s)
+- **W1428** [Defense] Place the turret a bit wider so the attackers have to clear a corner and waste time, and pair it with a smoke thrown slightly bulbous to tuck safely
+  - When: When defending C site as Killjoy on Haven
+  - Why: Wide turret placement forces the enemy to spend time and utility on clearing, and the defender tucked in the corner dodges a default Recon dart
+  - VOD check: Check whether the Killjoy turret is placed to make the attackers clear extra angles
+  - Exception: The smoke trick works when the enemy has no Recon dart that scans the tuck spot.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RAG9Ne3obrI&t=1233s)
+- **W1457** [Defense] Place the Killjoy turret further up to get earlier and more aggressive info, and use a Sova smoke so you can get info after it
+  - When: On Ascent defense on an eco round of the enemy
+  - Why: Against an eco team the enemy is unlikely to fight for control, so early info is safe and cheap; he also notes the Sova smoke gives info afterwards
+  - VOD check: Check where the turret is placed on eco rounds and whether it gives early info
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=342s)
+- **W1490** [Defense] Anchor C and use the slow flash down the long corridor when the enemy prepares to come out
+  - When: On Haven defense as Omen, where the best position is C
+  - Why: The long corridor is a good flash lane, and the slow flash gives more effective crowd control on them
+  - VOD check: Check where the Omen plays on defense and how the flash is thrown
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O7PRCZ_sDao&t=735s)
+- **W1504** [Defense] Play an aggressive playbook: place the teleporter far forward at the round start, push forward and take space, and if you do not see them keep pushing; do not play passively on the box
+  - When: On Fracture defense with Chamber when you have no Operator
+  - Why: The teleport makes aggressive space contest safe and gives powerful early control and info, and the student must learn the power of it by pushing to the limit
+  - VOD check: Check whether Chamber places his TP forward and takes space when no Operator is bought
+  - said by woohoojin (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=HD-prKiPzS0&t=324s)
+- **W1696** [Defense] Use the turret to spot main for free and have the teammate bounce a shock dart onto the contact for free 75 damage, then fight
+  - When: Defending Ascent with a Killjoy and a Sova or other initiator on the same side
+  - Why: The turret warns you of the contact and the dart weakens the enemy, which also makes him easy to kill by another teammate; this is common in radiant lobbies
+  - VOD check: Defenders use the turret to spot a push and a shock dart lands right after the contact is announced, then they peek the damaged enemy
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=84s)
+- **W1699** [Defense] Use Sova as the B anchor rather than Killjoy, with fast rotation by the rest; use drone on suspicious timings and hold an angle with the Odin to get one kill and then another from a tricky angle
+  - When: Choosing the B anchor on Ascent
+  - Why: Sova can help A site with recon while still on B, and his Odin is immobile so it holds space well but is worse on retake; this is what an anchor should do, get one or two kills
+  - VOD check: Sova is the one holding B with drone and Odin and rotating helps are fast
+  - Exception: Anchoring is mostly fake in solo queue, but he still wants you to fast rotate.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=434s)
+- **W1900** [Defense] Split the roles: one initiator plays A, and another agent such as Raze or Omen plays with flank or anchor duty
+  - When: Both initiators are playing the same site on Bind defense and the enemy rushes A
+  - Why: Both initiators know to Recon B long, but you need an anchor on A; the result was that nobody held A against an A rush
+  - VOD check: Check the agent positions at the start of the round and whether both initiators are on the same site
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=xSvLpoUs1ds&t=348s)
+- **W1913** [Defense] Swing wide on the angle and hold, and if the enemy swings you, snap your TP back onto the boxes and take another fight; be greedy
+  - When: You play Chamber on defense against a team with no Breach, so you have no stun to fear
+  - Why: If they have a Breach stun you almost always burn your TP when you swing wide, but with no stun you can swing out and retreat safely
+  - VOD check: Look for Chamber swings that burn the TP when the enemy had no stun utility
+  - Exception: Against a team with a Breach stun, do not swing wide this way.
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=5TBHMuI1W-U&t=419s)
+- **W1952** [Defense] Predict a C hit and set up for it: Lotus C orb is the easiest orb to take, Killjoy ult from B or C is very hard for defenders to approach, while an A hit ult is the weakest because it must take space first and does not cover drop.
+  - When: Enemy team is one off the ultimate orb with a Killjoy ult and Jet knives, and the pre-round economy is known
+  - Why: The A ult requires taking the space first and is wallbangable, so statistically the factors point to C.
+  - VOD check: Check whether the defending player reads the ultimate economy and the enemy's likely site from the scoreboard before the round.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1MdhkRGiA_w&t=578s)
+- **W2097** [Defense] Hold from the arcade side and take an angle where teammates can join the fight and where the enemy is exposed to all of your site, such as an angle that hits them in the back as they clear arcade; avoid duelling exposed to main with no help
+  - When: Defending Fracture when the enemy are coming out of Gen and canteen and you are low HP or alone, with full information from a Cypher
+  - Why: If you fight where your teammates cannot see the fight, you are alone in a 1v1 at low HP; a good angle makes it very hard for the enemy to peek you because they expose themselves to the whole site
+  - VOD check: Look for a low-HP defender who swings out into a duel on the wrong side of arcade with no teammates able to trade
+  - Exception: If the enemy count is far lower than yours and you have more HP, taking the angle is fine.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=QLlu5nN-WDQ&t=386s)
+- **W2113** [Defense] Use the Molly to split the enemy team and fight only the player who was cut off; do not peek out into the grass where the rest of the group is looking; back up and hold an off angle where they are pushing and kill them one by one
+  - When: Defending Haven with Killjoy when the alarm bot proc and you throw the Molly into a space the enemy is clearing
+  - Why: The teammates of the split player are in no danger and will be looking exactly where you peek from; the Molly bias also pushes them to your side so you kill them from the back
+  - VOD check: Look at fights after an alarm bot proc where the Killjoy swings into the group instead of backing up to an off angle
+  - Exception: Do not expose the Molly or the cut-off group to the full site; this applies the same way on C.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=507s)
+- **W2354** [Defense] Wallbang the B main line from the side past the box so your bullets are not blocked by the box, along the line where players actually walk, and line up the angle with two reference marks to hit the line where they walk
+  - When: Defending Ascent B main and enemies are coming through B main with a Sentinel or initiator, with lots of space to spam
+  - Why: Players rarely walk along the center line; they sneak to the corner to dodge wallbangs, so you hit the line where they are; standing too close to the box blocks your bullets
+  - VOD check: Check where the wallbang is placed and whether the bullets hit the box or the player lane
+  - Exception: Do this when you are confident they cannot counter spam the same line.
+  - said by woohoojin (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=332s)
+- **W2474** [Defense] Avoid relying on close site trips when the attackers have a Raze grenade lineup; Cypher needs the Raze to break trips himself.
+  - When: Cypher setting close tripwires on A site against a Raze
+  - Why: A Raze grenade bounced off the wall breaks all the close trips at once, so a Cypher can hard counter you if you have no Raze or other way to break trips.
+  - VOD check: Watch rounds where attackers have a Raze and the Cypher trips are all destroyed with one nade, or where your team has no trip breaker and gets hurt by them.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=517s)
+- **W2479** [Defense] Let other players take the aggressive play; Viper should stay as the mid anchor and bait by jump spotting and orbing rather than taking fights herself.
+  - When: Viper deciding to be aggressive on defense
+  - Why: Viper sells the idea that mid is solo-held with quick rotates; she cannot be easily pushed off the orb, so she should stay the baiting anchor.
+  - VOD check: Look for Viper leaving mid to take fights and the defense losing control of mid.
+  - Exception: She can call for an aggressive play and a duelist can walk down while she baits.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=841s)
+- **W2485** [Defense] Start at the A heaven side, pre-fire the Cipher cam, break the dog before it sees you, then fall back and use micro changes: flash elbow, flash over screens, and off angles.
+  - When: Skye playing A anchor on defense
+  - Why: Skye is the best A anchor: she can deny the lurk and hold a position while others clear.
+  - VOD check: Look at Skye positioning on A and whether she plays off a teammate with alternating fights.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1242s)
+- **W2487** [Defense] Dog only when Cipher cages are popped and he threatens to cross, or when the wall has been up several seconds; do not dog as soon as it goes up.
+  - When: Using Skye dog to counter a Viper wall or Cipher lurk
+  - Why: People bait the dog with tapping the wall; letting them feel comfortable means a solo Cipher walks up and you can fight him.
+  - VOD check: Watch dog timing versus wall taps and cage pops.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1517s)
+- **W2489** [Defense] Sit on the cam and do not tag anyone with it; wait until the attackers overextend then trap them with Omen blind and Raze nade. Stay in the cam all round.
+  - When: Cypher cam trap plays on A
+  - Why: Trap cams give info without them knowing, and leaving the cam or tapping over and over reveals it.
+  - VOD check: Check Cypher is in the cam and not leaving it and tapping.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=r7htJmHVj5U&t=1751s)
+- **W2547** [Defense] Place a Chamber trip far forward on A to get early info so you can rotate back in time if they return.
+  - When: You are rotating off A site when the enemy is playing slower
+  - Why: Early information lets you leave the site safely and still return.
+  - VOD check: Look at whether a trip gives early warning when the player rotates off a site.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=elzUXaYY--4&t=701s)
+- **W2632** [Defense] Do not insta-Molly on hearing the dash, since players rarely dash instantly and it is probably up ramps; wait for the real push and throw the Molly when the Breach flash blinds your turret rather than waiting for the turret to see them
+  - When: Killjoy player hears an enemy dash and a Breach flash while holding with a turret and Molly
+  - Why: The blinded turret cannot see the push, so waiting for the turret means the Molly comes too late, while throwing it too early on a dash sound wastes it
+  - VOD check: Look for Killjoy Mollies thrown on dash audio alone or waited on a blinded turret
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VIT7FwQtC_Q&t=398s)
+- **W2633** [Defense] Place the alarm bot deeper than your Mollies and out far enough that enemies trigger it only when well exposed and far from cover, so it cannot be flashed by the Breach flash or triggered and hopped away from; use utility to play for info and damage
+  - When: Killjoy places an alarm bot in a defensive setup
+  - Why: A deeper alarm bot cannot be blinded by the Breach flash and gives free damage; if Killjoy is pushed and does no damage, the setup is not working
+  - VOD check: Look at alarm bot placement relative to enemy flash and whether pushes take damage before reaching the site
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VIT7FwQtC_Q&t=482s)
+- **W2692** [Defense] Place the alarm bot on the stairs in front of you so that it spots mid if you rotate to Heaven, then fight off contact on B; do not rotate through mid or flank out, and fight from Heaven instead
+  - When: Killjoy player on defense holds Ropes at B
+  - Why: The turret already spots A, so a second spotter is wasted; a bot behind you only triggers when you die
+  - VOD check: Look for alarm bots placed where they would not give useful info and for Ropes players who rotate through mid
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=6-AqPbQjBEU&t=656s)
+- **W2717** [Defense] Prefer Cypher over Killjoy; default Cypher cages on the A-side approaches so attackers have to gather information the hard way
+  - When: Playing a sentinel on Ascent defense and choosing between Cypher and Killjoy
+  - Why: Cypher cages deny the attackers' information on A, whereas Killjoy cannot lock down as much from a macro perspective on this map
+  - VOD check: Sentinel on Ascent defense who ignores setting cages to deny info or picks an agent whose utility does little on the defense layout
+  - Exception: He is describing his preference; the call is about the macro value of the sentinel on this map
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xFdfanpI828&t=638s)
+  - ⚠ Coaches disagree: C1447 play Killjoy rather than Cypher on Ascent, W2717 prefer Cypher over Killjoy
+- **W278** [Defense] Decide which site can receive immediate support and place a flexible defender within reach.
+  - When: On a three-site map, two isolated anchors both plan only to delay
+  - Why: Two simultaneous weak holds can leave neither anchor with a realistic reinforcement time.
+  - VOD check: Compare travel time with the actual delay available on each site.
+  - Exception: A deliberate stack may concede a site for a coordinated retake.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=wln7NXFn16s&t=1138s)
+- **W2784** [Defense] Play Omen on A rather than B: his flash is strong along the exit path and he is a good A anchor with a one-way for A main and a one-way for tree
+  - When: Omen on Ascent defense choosing which site to play
+  - Why: The flash and one-ways suit A, and Omen players generally do not play B for that reason
+  - VOD check: Omen anchors B site on Ascent instead of A where his utility fits
+  - said by woohoojin (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=LmZ_uuhWd-A&t=1199s)
+- **W2916** [Defense] Do not play close to B main on top; play backside and jump spot with your flash out.
+  - When: You play Omen on B defense at close left on top of the double box near B main against Sky, Sage, Neon, Jet and Astra
+  - Why: The Sage wall on the right of B main blocks crossfire from Heaven and lets them Sky flash out of B main; Jet smoking toward the pillar and dashing will clear her left and see you, so teammates swing out and prefire you.
+  - VOD check: Check where the Omen holds B main against this enemy composition and whether the position gets pre-fired.
+  - Exception: It works for him on some rounds but not as well on Omen.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=bF_u_ZFAdtE&t=667s)
+- **W3005** [Defense] Go to the boxes by the stairs and crouch there; hold the stairs from this off angle and swing to fight when your teammates start fighting.
+  - When: You play Omen on B site on Ascent against a rush and Killjoy plays backsite
+  - Why: It is a great off angle that shields you from the lane enemy; pros cannot easily bang you there and the angle lets you swing out if the fight starts.
+  - VOD check: Check where the Omen holds B site against a rush and whether he crouches behind the box.
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=1jBoLIFpZI0&t=4s)
+- **W3363** [Defense] At round start place the camera on the bush on the side shown, behind the wall, then run back; you need to air strafe around the corner
+  - When: Cipher on Pearl pistol round when anticipating a B rush
+  - Why: The camera is hidden so enemies never see it and you see their backs as they come out; they feel uncomfortable looking that way
+  - VOD check: Check whether the Cipher camera sits on the bush and is placed fast
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=zU8iVFo-Xzs&t=1009s)
+- **W3373** [Defense] Ping the back wall on both corners and line the pings up, then spam along the whole wall
+  - When: Cipher with the Odin in the dugout on Pearl A
+  - Why: Two pings let the spam cover everyone along the wall instead of one angled spot, and enemies will break your trips
+  - VOD check: Check whether two pings are placed before the spray
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=zU8iVFo-Xzs&t=2118s)
+- **W3380** [Defense] Put the cage on the first step so you see their heads from the wall, take the first fight safely and then drop into the dugout
+  - When: Cipher cage on Pearl A at round start
+  - Why: A Neon cannot then take a dumb fifty fifty that you cannot trade
+  - VOD check: Check where the cage lands
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=zU8iVFo-Xzs&t=2795s)
+- **W3382** [Defense] In the pre-round stand at the corner shown at the top left of the texture, ping the side of the mid doors, aim a little above the flower pot and spray at the 1:37 time mark
+  - When: Cipher or Sentinel using the Odin on Pearl mid
+  - Why: It hits an enemy coming through the wall and is a free kill if they peek mid
+  - VOD check: Check the pre-round setup
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=zU8iVFo-Xzs&t=2975s)
+- **W556** [Defense] Be an aggressive, confident duelist early: peek, drop down, flash and take the fight, because low-rank attackers never counter early aggression with proper utility like a fast Sova dart or a Chamber updraft belt
+  - When: Defending on Icebox against a low-rank attacking team, where early aggression on A is the expected meta
+  - Why: A low-rank team has never faced an aggressive duelist and just throws suboptimal utility and lazy clears; higher-rated players are far more careful when peeking this early aggression
+  - VOD check: Look at whether the Icebox defender contests the A entry early or waits passively
+  - Exception: At higher Elo, opponents counter early aggression with Sova or Chamber, so this applies to low rank.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=7433s)
+  - ⚠ Coaches disagree: Icebox defense: Charlatan says be passive and hold from the site; Woohoojin says be aggressive early and do not fall back.
+- **W590** [Defense] Be faster to the pipes angle; if you and the attacker race with perfect execution the player coming through pipes wins and catches them off guard
+  - When: A race for pipes against an attacker such as Killjoy who is also taking the early position
+  - Why: The player who is already fighting the angle first gets the advantage; the execution of the initial task is what loses the round when strategy and mechanics are fine
+  - VOD check: Compare the clock when the defender reaches the pipes position with the attacker setup time
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=15120s)
+- **W775** [Defense] Move toward the site that has the pressure instead of defaulting in the anchor role; do not put the round in your teammates' hands.
+  - When: Playing anchor on defense in solo queue after most of the pressure in the round is on one site.
+  - Why: Defaulting to anchor is not incorrect for the map but it is not optimal in solo queue.
+  - VOD check: Look at whether the player stays in the default anchor spot while pressure is elsewhere.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=1667s)
+  - ⚠ Coaches disagree: Anchor harder and rotate less versus move toward the pressured site instead of anchoring.
+- **W788** [Defense] Always keep an anchor on the other site, even if you are five on B; the anchor can play passively, come out to angles, or take the strongest anchor spot.
+  - When: On Bind defense with most of your team on B and a risk of the enemy teleporting to rotate quickly.
+  - Why: Teleporters make it easy for teams to rotate quickly, so an unattended site can be hit for free.
+  - VOD check: Look at whether an anchor is left on A when the team stacks B.
+  - said by woohoojin (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=GmRa6kMMkdg&t=605s)
+
+## Defense setup
+
+- **C2932** [Defense setup] Be patient: anchor your site, do not over-rotate when two or three teammates already hold the other site, and hold your angle or tactic. Do not follow others blindly; play with your own judgment.
+  - When: Defending when enemies show up on a site
+  - Why: If four players cannot hold a site, a fifth rotating will not change it; making your own mistakes teaches you more than copying others, and teleporters allow rotation anyway.
+  - VOD check: Look for rotations made when the site you left already had enough defenders.
+  - Exception: Learn when aggression is correct and when passivity is, as the coach says.
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kV_tEPPXveE&t=522s)
+- **B0092** [Defense setup] Use the ultimate to anchor a site when the enemy tries to hit; the ult works from mid on pretty much every side and map, and lets you play solo on the weak side so teammates can stack the other side.
+  - When: Waylay has the ultimate on defense and wants to anchor a site, usually alone
+  - Why: The enemy does not want to hit into the ult, so you can hold a site alone and your teammates can stack the other.
+  - VOD check: Check whether the player anchors with the ult and communicates where teammates should be.
+  - Exception: Without the ult, Waylay is not the best anchor.
+  - said by bonkar (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=G8F8xBkzxqU&t=384s)
+- **B0353** [Defense setup] Use a double setup: turret and alarm bot spread apart so the enemy cannot line up; break of the turret creates a question mark, and the alarm bot controls the other side; ult retake from a corner.
+  - When: Important defense round as Killjoy where the team plays a full retake of a site.
+  - Why: The enemy does not know whether you are on the site.
+  - VOD check: Check whether the turret and alarm bot are spread or both in one spot.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=764s)
+- **B0360** [Defense setup] Put the trip in the choke so it slows everyone down and isolates the first diver; kill that diver and let teammates come and hold the choke.
+  - When: Defending against a double-dive comp (for example Waylay and Neon) as Chamber.
+  - Why: You deal with one dueller instead of four people running you down.
+  - VOD check: Check whether the trip is placed in the choke the divers must pass through.
+  - Look for on screen: When defending against a multi-duelist dive at a site choke (as marked by the orange circle), check whether Chamber's trip is placed inside that choke to slow and isolate the first entry.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=192s)
+- **B0362** [Defense setup] Take forward (extremity) peeks with the trip down so the second duelist cannot follow; spot them 2 seconds earlier so rotates come faster.
+  - When: Chamber on defense against a team that sends two duelists through a choke.
+  - Why: Early information makes rotates faster and the trip makes it hard for the team behind to follow.
+  - VOD check: Check whether the player gets early information from forward peeks.
+  - Look for on screen: On the minimap during early defense rounds, check whether the player steps forward to take early extremity peeks for info while their trip covers the choke behind them.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=271s)
+- **C0094** [Defense setup] Pick one of three plans: (1) hold a tight angle, take the first shot or a shot through the smoke, then wait for enemies to overswing and take a fast crouch shot from the closer wall, (2) drop onto the off angle at round start, take a shot and jump out, (3) jump to cover and use the teleport on a timing to surprise and peek. Do not blend plans mid-round
+  - When: You start a Chamber round with no plan
+  - Why: Plan one can fail as an enemy Jet can pass on the other side; a clear plan decides where you are and what you do
+  - VOD check: Ask the player what the plan was before the round and check whether he switched mid-round
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=675s)
+- **C0153** [Defense setup] Narrow the angle as tight as your reaction time allows and one-tap or burst at the first pixel of the enemy; after two kills reposition away; you can place the wall below you and peek above the cover for a second pick
+  - When: You hold A short as Sage on defense
+  - Why: Nobody expects secondary aggression after two kills; with a numbers advantage there is no reason to keep fighting
+  - VOD check: Look for repositioning after a kill and for tight crosshair placement
+  - Look for on screen: Check whether the defender holds ADS tightly flush to the vertical corner edge aimed at the single narrow gap toward the doorway.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=474s)
+- **C0232** [Defense setup] Use the Chamber teleport as a fast rotation tool: after taking a kill from the vents, teleport to B tower; defending B tower matters more than vents and you never want to get stuck in the vents; enemies do not expect you to be on B tower so quickly. After using the teleport, reset it so you have it again for the retake
+  - When: You defend the mid area of Split as Chamber and need to gamble or rotate fast
+  - Why: Surprise rotation gives free kills and a second teleport for the next fight
+  - VOD check: Check rotation use of the teleport
+  - Look for on screen: After a kill from the vents check that the next frames show the Chamber on B Stairs or B tower within a few seconds (Teleport used), and that the Teleport is put back down again for the retake.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=426s)
+- **C0251** [Defense setup] Start around a teleport that you place under the Hell, take fights and teleport into the smoke under the Hell when blinded, retrieve the teleport so enemies do not see it, then keep silent and surprise the enemies; destroy a Sova drone with a shot; this works in some full-buy rounds against flash and recon heavy teams
+  - When: It is an eco round and you play Chamber on the A site
+  - Why: Enemies do not expect the teleport at that position
+  - VOD check: Check use of the setup
+  - Exception: Needs good aim; the coach played on high ping.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=1317s)
+- **C0431** [Defense setup] Ask a teammate for a one-way smoke on the C long and use dash to bait a pick, hide the teleport so the Chamber survives
+  - When: Defending Lotus against a C push
+  - Why: Without the one-way smoke the Chamber dies every round
+  - VOD check: Check smoke use
+  - Look for on screen: Check the Lotus defence round where the attackers hit C: look for a one-way smoke on C long being thrown by a teammate and a Chamber who dashes to bait then teleports away and survives
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=1075s)
+- **C0513** [Defense setup] Consider Vyse, as the coach says she is the only agent that can properly defend that site
+  - When: Defending C site on Lotus
+  - Why: Her defensive utility is very strong there
+  - VOD check: Check agent choice on C defense
+  - Exception: Patch/meta dependent (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pc9AXMW6zso&t=548s)
+- **C0592** [Defense setup] Gamble on B in the fourth round and take a semi-aggressive peek in the beam area with a dead zone barrier (Cipher/Gatekeeper style) dropped at the round start; read enemy ultimate status (Tejo ultimate suggests a B push in solo queue)
+  - When: Defending Split B vs an enemy who plays A, B, A pattern
+  - Why: A fast dead zone peek has below ten percent chance of death unless an Operator holds the angle; solo queue players build a tendency to go B with a Tejo ultimate
+  - VOD check: Check whether the player reads ultimate status and enemy pattern
+  - Look for on screen: Look for the player opening the scoreboard during the round to read enemy ultimate status and round history, then check the B defence setup (barrier dropped at round start, semi-aggressive peek in the beam area) in the fourth round
+  - Exception: The reading is a tendency, not a rule; ultimate is good for either site.
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=2281s)
+- **C0952** [Defense setup] With movement agents (Chamber teleport, Omen, Jett) take an off angle on the edge of the top of the little house, as far to the edge as possible; with non-movement agents play a safer spot around the box with pop flash, stun or smoke; use tight off angles as third positions because lurking enemies are never aware of them
+  - When: Choosing secondary positions on B defense on Corrode
+  - Why: Enemies who clear B main place crosshair on the usual spot but may not be ready for the edge, and off angles give 1 fight then you can reset
+  - VOD check: Check the secondary and third positions in the VOD and whether they are off angles or predictable
+  - Exception: Non-movement agents should use the safer secondary spots.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1840s)
+- **C0998** [Defense setup] Hold an off angle that counters Omen and Jett players who climb the boxes every round; if nobody gets on the high angles for five or six seconds, reposition and use the teleport to fight elsewhere
+  - When: Defending Ascent mid with Chamber while enemies keep climbing the high double boxes
+  - Why: The angle punishes the habit of climbing these boxes every round
+  - VOD check: Check whether the player stays on an angle for a long time with no enemies
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=185s)
+- **C1006** [Defense setup] Place the teleport in the corner on top of the screens, start the round hiding on tower, surprise enemies pushing through belt or A main (or when they are unaware of the peek), take a kill, teleport to screens, and pick one more safe fight before committing to 50/50s or fighting with teammates
+  - When: Chamber on A site of Icebox on defense
+  - Why: It gives a free early kill and safe retreat
+  - VOD check: Check the teleport placement and tower hide timing
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=510s)
+- **C1018** [Defense setup] Use the trademark mostly for A or B tower because that information is extremely important; use bomb-site traps only when nobody guards those two choke points
+  - When: Chamber on Split defense
+  - Why: Information from towers is the most valuable
+  - VOD check: Check where the traps are placed
+  - Look for on screen: Look at where the Chamber places traps in the opening seconds on Split: on the A or B tower choke points first, and only on the bomb site if no one guards those two chokes
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1090s)
+- **C1021** [Defense setup] Hold the off angle in Bind window with the teleport, replicating the crosshair placement and position shown in the clip; always place a trap for areas that you and teammates are not guarding
+  - When: Defending Bind with Chamber when enemies do not use recon on the window area
+  - Why: Enemies without recon do not clear this angle
+  - VOD check: Check if the window angle is held with a teleport and trap coverage
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1230s)
+- **C1566** [Defense setup] Play more aggressively toward B main or A main to find picks, especially with Yoru if the enemy has no Cipher camera.
+  - When: Passive defense early in the game is not working
+  - Why: If passivity fails you must test aggression.
+  - VOD check: Check how many rounds the player persists with passive play.
+  - Exception: Early rounds can be passive.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=1264s)
+- **C1744** [Defense setup] Do not stay in elbow for Cipher to peek with an Operator; go slowly toward the site, use the Deadlock wall and engage the Cipher when he goes for the spike. Tell Sova to rotate back and play with you.
+  - When: Enemy Cipher has revealed your position in elbow
+  - Why: Staying lets the Operator kill you.
+  - VOD check: Check repositioning after being revealed.
+  - Look for on screen: After being revealed in Sunset A elbow, check whether the player stays peeking the corner against the enemy instead of backing off toward site behind cover or team utility.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1146s)
+- **C1814** [Defense setup] Learn the one-way smoke from every angle fast; use the one-way smoke when teammates are not fighting mid, because it beats a Sage wall use 90 percent of the time versus an Omen smoke at the usual spot
+  - When: Omen on Split defense in every round
+  - Why: It denies the enemy an easy mid push and stops them without exposing you
+  - VOD check: Check whether the player uses the one-way smoke
+  - Look for on screen: On a Split defense VOD, look for Omen standing on the side the coach marked with checks and using the one-way smoke from mid-side spots instead of the usual spot, while the ovals show where mid, nose and tower control are contested.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2142s)
+- **C1821** [Defense setup] Never destroy the enemy Sage wall if the enemy controller is alive; use smoke, paranoia on the back site and kill the stuck enemy in a one versus five fight first
+  - When: Retake or defense when the enemy has not planted or you have a number advantage
+  - Why: Destroying the wall gives enemies chances to isolate you in one-versus-one fights
+  - VOD check: Check wall destruction timing
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2618s)
+  - ⚠ Coaches disagree: C1821 says never destroy enemy Sage wall while controller alive; others say destroy it immediately
+- **C1823** [Defense setup] Do not start in vents if passive, because vents get smoked, molotoved, slowed and walled; start on B tower; if enemies push mid, teleport onto B tower to connect with teammates; the exception is Chamber with the Operator or when enemies are not smoking it
+  - When: Starting in vents on Split defense
+  - Why: Losing B tower gives enemies control of an important area
+  - VOD check: Check start positions and rotations
+  - Look for on screen: Check the defender's spawn-time position: callout reads Mid Vent at 1:40 means they chose to start in vents; look for whether they stay there or move to B Tower when a smoke or wall lands on vents.
+  - Exception: Chamber with Operator or when enemies do not smoke vents
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2788s)
+- **C1955** [Defense setup] Play more aggressively and contest enemies instead of waiting on site; on Fracture when attackers have an AOE ultimate about 90 percent of the time they call a B push; reposition off the tower if enemies have Breach and Brimstone ultimates
+  - When: Defending Fracture when the enemy has Brimstone, Breach or Killjoy ultimates
+  - Why: Sitting on the site waiting to be stomped by ultimates loses the round
+  - VOD check: Check whether the player tracks enemy ultimates and repositions
+  - Look for on screen: Use the slide as source for the stat: the slide says 70 percent while the rule text says 90 percent, so treat the figure as roughly 70 percent; check the defense repositions off tower when enemies have AOE ultimates and expects a B push.
+  - Exception: Patch/meta dependent (2024)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=119s)
+- **C2157** [Defense setup] Take a closer angle, expecting Sage to use her wall, and use smokes and shorty to take an easy kill and surprise them. Keep the shorty as secondary weapon
+  - When: You stopped a push on B site and your teammate lurking Gekko died, so enemies will rotate fast to A
+  - Why: It was an easy read that enemies would rotate fast to A
+  - VOD check: Player rotates passively and gets caught
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1HUYJqLFTh8&t=75s)
+- **C2315** [Defense setup] Expect the ultimate on A site, since on B there is nowhere to use it well; pick up a Judge, smoke, take the ropes, get into the smoke, wait for the ultimate to be planted, drop down and kill Killjoy and the plant, escape with one kill
+  - When: Enemy Killjoy has her ultimate on Icebox defense
+  - Why: The kill and plant delay the push even with one kill
+  - VOD check: Check if the defense reacts to enemy ultimates
+  - Look for on screen: Look for a defender getting up on the high position beside the dark smoke (ropes then smoke), waiting while the enemy Killjoy plants her ultimate, then dropping out of the smoke to kill the plant and Killjoy; check for a Judge in hand.
+  - Exception: Only when Killjoy has the ultimate.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=803s)
+- **C2445** [Defense setup] Use the surprise of your unknown position and kill them instead of revealing yourself with a flash and a Paranoia engagement
+  - When: You rotate fast behind the site and enemies do not know where you are, for example a Killjoy planting immediately
+  - Why: In Gold, Platinum and Silver lobbies enemies often do not observe, so being unpredictable is stronger than giving away position
+  - VOD check: Look for an unnecessary reveal while enemies are unaware
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=1000s)
+- **C2448** [Defense setup] Instead of standing in an exposed off angle, play the window with two one-way smokes, let enemies into the garage, then flash and kill them blinded; remove unnecessary danger like a Cypher camera revealing you
+  - When: You hold an off angle where two enemies can pick you at once and the enemy has a Reyna with a flash and a Cypher camera
+  - Why: Needless risk when better positions exist
+  - VOD check: Check for exposed positions where two enemies can trade on you
+  - Look for on screen: Check whether the defender stands in this exposed off angle facing the double doors where multiple enemies can push and trade together instead of playing safer cover or using utility
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=1160s)
+- **C2859** [Defense setup] Place the wall diagonally so it blocks the whole short or B main; avoid straight wall placement; ask Sage for a wall when you have no answer to the push.
+  - When: Sage placing a wall on Ascent
+  - Why: Enemies must break all four blocks to push speedway and you can stand on top; a flat wall is poor.
+  - VOD check: Check wall angle.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=n8Wg-wnEAJU&t=1063s)
+- **C3090** [Defense setup] Go to the other site or B tower while watching the camera, since you can hold a different position
+  - When: Cypher has placed camera and trips on one site
+  - Why: The enemies went B only about one or two times in 10 to 11 rounds, so you do not need to sit on B
+  - VOD check: Check player positions versus where the enemy actually attacks
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=2074s)
+- **C3479** [Defense setup] Play near Heaven, use the Sage wall and slow orbs to slow pushes and place smokes from there
+  - When: Playing Sage or Brimstone defense on Split
+  - Why: Heaven allows easy smokes and helps control the push
+  - VOD check: Check position and use of wall and slows
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3500s)
+- **C3480** [Defense setup] Drop two satchels around the wall to hit the enemies shooting at it
+  - When: Round one on Split defense with a Sage wall and enemies shooting it with pistols
+  - Why: Enemies stand close behind the wall to shoot it so the explosions hit them
+  - VOD check: Look for the satchel damage on enemies shooting the wall
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=3581s)
+- **D0001** [Defense setup] Place the trip and camera for early info, tap the camera to see whether the enemy is on your side, then rotate to the other site if they are not. Spawn-rotate info setups are what high-ranked Ciphers do.
+  - When: Playing Cipher on defense, early in the round
+  - Why: Early camera info lets you commit to the correct site or leave quickly, so you hold the site that is being hit without overcommitting.
+  - VOD check: Check where the camera and trip are placed in the first seconds and whether the player taps the camera and then rotates based on what it shows.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 3 NA leaderboard); [source](https://www.youtube.com/watch?v=09Z1Na2w_GQ&t=40s)
+- **D0042** [Defense setup] If the camera and blind stop you from running up with your teammate, begin the round with your gun out. Shoot the camera, then throw the dart after the blind, so your teammates are already up at elbow and you fight with them.
+  - When: Playing the right side on defense against Cipher camera and Omen blind
+  - Why: If you fall back while your teammates fight up, you are mismatched. Syncing the timing with teammates is the goal.
+  - VOD check: Check whether the player fights in sync with the team or falls back alone.
+  - Exception: Coach says it is high risk to drop down alone, which is why he does not like the right side.
+  - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=986s)
+- **D0299** [Defense setup] Use the main cage instantly and then fight heaven; a late cage on main costs the player the fight.
+  - When: Playing Cypher on Ascent defense when contact is made on main
+  - Why: A cage thrown too late on main does not slow the enemy and the player dies.
+  - VOD check: Check how fast the cage on main goes down after the first contact.
+  - Look for on screen: Check how fast Cypher throws the cage after first contact on main (ability icon used); flag a cage thrown only after the first duel is lost.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NcrC6_HyDsI&t=274s)
+- **D0359** [Defense setup] Do not stack heavy on that side; let your team break and fight and take space somewhere else, such as walking up mid or B main, for a free kill.
+  - When: Defending against a team that breaks the Sage wall every round
+  - Why: Letting them break the wall causes a rotation and a timing for someone, and you do not fight A main as a defender.
+  - VOD check: Check whether the defenders stack to fight the wall or spread out to take space elsewhere.
+  - Look for on screen: Check whether defenders avoid over-stacking the contested wall zone shown in the minimap ring and instead spread to take space elsewhere.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=2218s)
+- **D0577** [Defense setup] Hard anchor toward B and never push B long; mix up your setups with different trip and camera placements (for example a camera on street sometimes and a trip other times), keep your trip to hold the choke, and rotate when needed.
+  - When: Playing Cypher on defense on Pearl
+  - Why: Many different B setups make you harder to read, and the player had a high win rate with simple B anchoring.
+  - VOD check: Check whether the Cypher uses the same setup every round.
+  - Exception: Dopai expected more adaptability, for example switching to A, but the pro stayed on B all game.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qK9bRN1pgzE&t=732s)
+- **D0581** [Defense setup] Be patient with rotates: if the enemy comes to your site, hold and take kills; if they are not defaulting on your side or execute the other side, slowly take space and look for a lurker.
+  - When: Defending as a 20 percent player (site anchor, extremities on the map)
+  - Why: Unless you have Yoru TP or Omen, even a fast rotate will not make it in time for the other site hold.
+  - VOD check: Check whether the anchor rotates too early or holds and takes space.
+  - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=108s)
+- **D0582** [Defense setup] An 80 percent defender should rotate to help a teammate on site, otherwise the site anchor dies alone; a site anchor who rotates on the first sign of life leaves a large part of the map open for lurkers and fakes.
+  - When: A defender has mismatched roles with their teammates in a round
+  - Why: If both roles are not played, there is a hole in the defense.
+  - VOD check: Check whether the rotators help the anchor and whether the anchor stays put.
+  - Exception: There is a lot of nuance; the 80/20 framework leaves gaps in gameplay.
+  - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=150s)
+- **D0586** [Defense setup] Accept the trade-off: you cannot hold down both A and B. For a solo anchor, call a 1-4 setup where you play solo with an OP to get an early pick and info while four teammates play the other side.
+  - When: A defender tries to hold both sites at once
+  - Why: Trying to do everything means falling for fakes; with a 1-4 you punish the lurker, mitigate retake simulator, and can save the OP if the enemy goes the other way.
+  - VOD check: Check whether the team commits to one setup per round.
+  - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=434s)
+- **D0624** [Defense setup] Fight the lurker as the A anchor: push out for info, aggro cam, grab the orb; if the lurker is not there flank sewers, push spawn or rotate quickly
+  - When: Defending A site on Split as the A anchor with an enemy lurker
+  - Why: The anchor and lurker are the most powerful roles on this map; killing a lurk opens space
+  - VOD check: Check whether the A anchor reacts to lurks aggressively or hides passively
+  - Look for on screen: Look for the A anchor pushing out for info or the orb when a lurk is expected versus hiding passively.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lSxYHTNABuo&t=829s)
+- **D0643** [Defense setup] Call for Sage wall and a mid smoke so the attackers must slow down and use utility; goal is to delay mid completely
+  - When: Defending Split with a Sage playing mid and no enemy Skye
+  - Why: Forcing the attackers to spend utility slows their take of mid
+  - VOD check: Check whether the team used wall and smoke to delay mid
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=227s)
+- **D0716** [Defense setup] Anchor an extremity and recar into the enemy rather than always fast rotating; take the TP afterwards in case of a split and TP back
+  - When: Yoru defending
+  - Why: Playing extremity and anchoring finds the lurker early and wins fights you would not win on fast rotate
+  - VOD check: Check whether the player recars an extremity and then uses TP to adjust
+  - Exception: Risky play with high reward; typical result is one or two kills
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=310s)
+- **D0730** [Defense setup] Contest an extremity hard, fast rotate when the other site is anchored by a teammate, and combo the Yoru util with teammates util (for example early ult followed by ISO for a kill, then TP back)
+  - When: Pro level Yoru defending with an anchor on the other site
+  - Why: Anchor teammates let you rotate freely; comboing util disorients attackers
+  - VOD check: None observable
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=882s)
+- **D1091** [Defense setup] Play fairly passive and anti-rush, avoid hard peeking the Chamber, and prefer a position like U-Haul where you can nade the push; also consider holding B to stop a B split instead of A.
+  - When: Defending a round where the enemy has money for an op, Chamber and Phoenix ult
+  - Why: With a strong enemy buy and flash agents, a hard peek into a Chamber is risky, and holding the side that stops their split limits their options.
+  - VOD check: Check the scoreboard credits at round start and whether the player takes wide peeks against an op or Chamber that is likely to be bought.
+  - Look for on screen: Check the TAB scoreboard credits during buy phase to see whether the enemy can afford an Operator or key ultimates before choosing an aggressive peek.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=519s)
+- **D1522** [Defense setup] Do not hold one spot for ages; the Jett held short for 17 seconds while the enemy Killjoy was on site with the bomb.
+  - When: Player holds short for a long time at round start while the enemy is on site
+  - Why: Passive holding wastes the round.
+  - VOD check: Check the time spent in one spot.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kZPU6preE0Y&t=436s)
+- **D1606** [Defense setup] Play the initiator as a rotator, not a site anchor: use your info and utility to support teammates, since an initiator who is stuck on site supports nobody but themselves
+  - When: Initiator (Fade, Sova, Skye, Breach and so on) playing defense and anchoring a site alone
+  - Why: An initiator's job is to initiate for teammates, and you cannot initiate yourself
+  - VOD check: Check where the initiator stands on defense and whether their utility ever helps another teammate
+  - Exception: Sova on B anchor with the dart wobbing play is a past meta exception, but now the Killjoy is the anchor and the Sova leaves with the spam
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=0s)
+- **D1607** [Defense setup] Start in the mains to get early info; if there is no one there, rotate toward center map and use your info to get more info, then support teammates; if the anchors are alive and enemies smoke the site, use the initiator utility such as darts and the Fade eye to go through and support
+  - When: Initiator on defense at the start of the round
+  - Why: Early info plus mid position lets the rotator support either site
+  - VOD check: Check where the initiator is at 20 seconds and whether the utility was used for info
+  - Look for on screen: Check the minimap at roughly 15-25 seconds into defense rounds to verify whether the initiator rotates off their initial main hold into the highlighted Mid/market/tree area to gather info and support.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=43s)
+- **D1613** [Defense setup] Deduce that the enemy can only be mid or B: if you break or scan and see nothing in mid, you can gamble stack toward B and flank with a teammate so you pinch the enemy
+  - When: Defending after the A anchor's Fade eye or scan comes back with nothing on A
+  - Why: Information on where the enemy is not lets you commit rotations
+  - VOD check: Check whether the team uses the scan to decide rotations
+  - Look for on screen: When an A-side scan finds no enemies, check the minimap for whether defenders rotate off A through Mid/Market toward B to stack or pinch.
+  - Exception: The coach also notes the team's default call of staying put may stop this play.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NWkB8Hy5mIo&t=645s)
+- **D1688** [Defense setup] Use the enemy comp to predict their routes: a comp without movement agents such as Raze or Jett rarely goes heavy B main and is much more likely to take other, more direct routes; the wall-out B main style fits Sage comps and the double Satchel Jet dash style fits movement comps.
+  - When: Reading what the attacking comp will do on defense, for example an enemy comp with no movement abilities
+  - Why: Without movement abilities they have no way to run out B safely, so playing heavy for B main wastes resources.
+  - VOD check: Check the enemy agents in the scoreboard and whether the player's defensive setup matches the likely routes of that comp.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=5s)
+- **D1758** [Defense setup] Swap to the site your teammates are losing and anchor or fight there, and have at least one aggressive cam in the half.
+  - When: Your team keeps losing one site and you are playing the other
+  - Why: Switching up is good; swapping makes sense when teammates are being rolled.
+  - VOD check: Count how often the player stays on the same site while teammates lose.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=1095s)
+- **D1824** [Defense setup] Smoke or trip your side, go to the sands to fight with your Raze and be more active, instead of leaving Breach alone; recognize that Cypher has a Shorty and that your teammates flank.
+  - When: Your teammate flank (Raze) is pushing fast and the Cypher has only a Shorty
+  - Why: Cypher is useless for a double swing right now, so you need your own fights to support the Raze flank.
+  - VOD check: Check minimap positions of the teammates and the player's reaction.
+  - Look for on screen: Check the minimap when a teammate flanks or plays far forward to see whether the player rotates along the highlighted connector path to support the fight instead of holding passively.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=108s)
+- **D1830** [Defense setup] Know your Cypher's tripwire and setup positions before you take a fight; after the B main fight fall back by Updraft onto top gen or sit site and play off the tripwire instead of walking into his setup.
+  - When: You do not know where your Cypher's setup is before you fall back or fight
+  - Why: Falling into the Cypher setup creates the same failed result again and the trip shuts your position.
+  - VOD check: Check whether the player's fall-back path interacts with the teammate's setup.
+  - Look for on screen: Check on B Site when falling back after a fight whether the player retreats toward the elevated platform or teammate setup indicated on the minimap instead of drifting into an unguarded corner.
+  - Exception: If the enemy has a Fade dog, the tripwire does nothing.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=CqXRS402RAg&t=370s)
+- **D1849** [Defense setup] Stop the early take by establishing strong control of the main entrance with slowing utility, for example Viper and Sage together using slow and molly, rather than conceding the area.
+  - When: Defenders keep losing the same site early in the half
+  - Why: Defense is harder than attack, so early utility that slows the enemy take buys time and info.
+  - VOD check: Check whether defenders concede the main entrance without using slow or molly utility.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8Maxc5y4mnU&t=653s)
+- **D1921** [Defense setup] If you switch which site you anchor, switch where you throw your wall; do not throw a wall at one site but actually play the other.
+  - When: Anchor who changes the site they hold but keeps the same utility placement
+  - Why: A Sova or Viper stuck on the wrong site cannot get info.
+  - VOD check: Check if utility matches the position.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=514s)
+- **D1952** [Defense setup] Leave early, reposition toward double doors and get mid control earlier, then flank with the Operator.
+  - When: Chamber defender when double Brimstone smokes go up on the enemy side
+  - Why: The enemy will not push through the smoke and delays, and their post-plant is strong so flanking matters.
+  - VOD check: Look for a defender who sits still while the enemy is smoked.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PZbOyNNmE6c&t=96s)
+- **D1964** [Defense setup] Only one of you plays Yellow (the one with the Marshal) and the other plays closer; the Chamber with the teleport should be the close player; do not both hold Yellow unless you are baiting.
+  - When: Two defenders both want to hold Yellow on Icebox
+  - Why: One player should be close and the other far to cover the angles.
+  - VOD check: Look for two defenders in the same area.
+  - Exception: If one fights for the Yellow and the other goes after, it can work as a bait.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=159s)
+- **D1965** [Defense setup] Avoid playing top yellow every round unless you can one-tap; play close with a gun, or play your timing behind yellow and peek late for more consistency.
+  - When: Chamber considering holding top yellow
+  - Why: The angle from top yellow is hard to get kills from, and a jump peek, drone or jiggle forces a teleport that loses the position.
+  - VOD check: Check how often the Chamber loses the top yellow position to a single jiggle.
+  - Exception: If your crosshair placement is very good it can work.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=199s)
+- **D1976** [Defense setup] Play with teammates more and get supporting utility, because initiators are carrying your utility; play an Operator more and float around the map and be unpredictable.
+  - When: Chamber lone-wolfs on defense and rotates back to spawn every time
+  - Why: Lone wolfing means you get no support for first bloods and rely on yourself.
+  - VOD check: Look at rounds without any supporting utility.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=soHs6t0DoME&t=445s)
+- **D1998** [Defense setup] Open the door or pinch at the same time as your teammates execute, pressuring so the enemy Chamber turns around; time your pinch faster and ask for utility.
+  - When: Enemy Viper wall goes up and the Skye dog is clearing back site
+  - Why: Pressure while teammates execute can make an enemy look at you and die.
+  - VOD check: Check the pinch timing compared to the execute.
+  - Look for on screen: Check whether the A Hall player times their door push/pinch with the teammates executing on site on the minimap.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=847s)
+- **D2045** [Defense setup] Almost always play Sage on a side toward A to delay with double slow and wall off the main; do not stay in mid as a body patrolling; make your Viper or KO cover mid and play toward anchor.
+  - When: Sage plays mid for info on defense
+  - Why: Playing mid for info gives no value apart from the fast-forward aggressive wall.
+  - VOD check: Look at where Sage is positioned each round.
+  - Exception: If you play mid you should slow and wall right away (the aggressive wall).
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=324s)
+
+## Economy
+
+- **W1610** [Economy] Buy the Judge on Split on equal rounds and be willing to be called cringe; practice it so you improve.
+  - When: Playing Split as a controller, sentinel or duelist on an equal buy
+  - Why: It is strong on this map and if you are bad with it that is because you do not practice it.
+  - VOD check: Player on Split not buying the Judge on a rifle-equal round even though the map suits it.
+  - Exception: If the round warrants a different weapon or the player cannot afford it.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mbBKSagB254&t=1582s)
+- **W2095** [Economy] Avoid buying Sheriff on round two, especially on attack; buy Spectre or another stronger option instead, and let only a lone lurker like Cipher or Omen use a pistol
+  - When: Second round of a half (after the pistol round) when the team can buy a mix of guns
+  - Why: Statistically a Sheriff gives a worse win chance than a Spectre and creates a recipe for disaster on this buy
+  - VOD check: Look at round two buys: Sheriff or an eco pistol across the team instead of a full buy of weak guns
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=QLlu5nN-WDQ&t=207s)
+
+## Economy and weapons
+
+- **B0002** [Economy and weapons] Do not buy and place the trip on an eco round. Use it on site if you get into a fight; if the chance never comes, keep the credits.
+  - When: Chamber on a full eco or save round wondering whether to place the trip
+  - Why: Saved credits are the difference between an Operator with light shields and an Operator with no armor. Placing it gives a lower win chance than using it in a real take.
+  - VOD check: Check the eco rounds where Chamber spends credits on a trip that is placed far from any fight, and what the next buy looks like.
+  - Exception: A trip could win a round in rare cases, but that is not the reliable play.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=97s)
+- **B0348** [Economy and weapons] Buy turret and Sheriff (or alarm bot and ghost, or Classic with light shields) according to preference.
+  - When: Defense pistol round as Killjoy.
+  - Why: The turret slows enemies and makes them easy to hit with two Sheriff body shots; the turret placed far back works as a sixth player.
+  - VOD check: Check the purchase and whether the turret and Sheriff are used together.
+  - Exception: Full utility is a bit trolled but double Molotov can get insane value.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=559s)
+- **B0358** [Economy and weapons] Do not be afraid to buy a Sheriff with Killjoy on a pistol round.
+  - When: Defense pistol round deciding between two Molotovs and a Sheriff as Killjoy.
+  - Why: If the enemy goes A, the 800 credits of two Molotovs toward B are wasted; a Sheriff is more consistent.
+  - VOD check: Check the buy and whether utility was used.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=985s)
+- **B0359** [Economy and weapons] Buy a Vandal or Outlaw with light shields, or save by buying only Chamber utility so you can afford an Operator next round.
+  - When: Chamber player wins a 3-kill pistol round and has a lot of money.
+  - Why: An Outlaw conditions the enemy to buy full shields next round; a Vandal with light shields gives a much better gun for the bonus round; saving gives an Operator.
+  - VOD check: Check what the player buys after a big pistol win.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=119s)
+- **B0382** [Economy and weapons] Check the enemy economy on the scoreboard (hold tab all the time): can they have an Operator, force buys, or shotguns; adjust your push accordingly, for example do not push garage if a Killjoy likely has a Judge.
+  - When: Buying phase and deciding where to go this round.
+  - Why: Economy tells you which weapons they hold and where they will play them.
+  - VOD check: Check whether the player ever looks at the enemy's economy and adjusts their plan.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=YHe6LC-mQi0&t=102s)
+- **C0086** [Economy and weapons] Round two: buy a Marshal, heavy shield and one Trademark. Round three: bonus round with that Marshal. Round four: you will have the money for the Operator. Outlaw in round two is fine only if the enemy did not plant or you are sure they will not force
+  - When: Chamber wins the pistol round on attack or defense and plans the round-four Operator purchase
+  - Why: Saves credits so you reach the Operator as soon as possible
+  - VOD check: Check the round-two purchase and whether the money reaches the Operator in round four
+  - Exception: Buy the Outlaw if you expect a force buy from the enemy.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=229s)
+- **C0229** [Economy and weapons] Buy a Marshal with a Trademark (save the Bandit from round one) and farm enemy body shots because the enemy has no shields; the Marshal plus Bandit also gives you a good bonus round three, and then you get the Operator in round four
+  - When: You are Chamber on defense and won the pistol round (anti-eco round two)
+  - Why: Managing the economy so you have the Operator in round four
+  - VOD check: Check round-two purchase
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=35s)
+- **C0530** [Economy and weapons] Do not take unnecessary risks, fight with the Killjoy and abuse the gun advantage and refrag potential
+  - When: Second round against an eco enemy
+  - Why: Enemies are on eco so you do not need to gamble blind peeks
+  - VOD check: Check anti-eco peeks
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=827s)
+- **C0762** [Economy and weapons] Choose the pistol based on the agent: Jett and Velocity-style kits that only need one smoke can buy Bandit plus smoke; Sage should keep money for her wall; Chamber should not buy it because of his Headhunter and combos; Omen cannot afford it with his smoke
+  - When: Deciding on the first round buy on attack or defense
+  - Why: Buy decisions depend on how much utility the agent needs in the first round, and the wall or smoke often matters more than the pistol
+  - VOD check: Check whether the first round buy fits the agent kit and utility needs
+  - Exception: Patch/meta dependent (Bandit weapon release, early 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=AgR9y4iW7pM&t=391s)
+- **C0822** [Economy and weapons] Buy the Outlaw rather than a Bulldog with a light shield; if you buy a Bulldog always get a heavy shield and spend the rest on utility; the other option is saving for an Operator in round four, or a heavy shield with Stinger and four Headhunters or a Trademark with six or seven Headhunters
+  - When: Defending against an eco round with 3000 credits as Chamber
+  - Why: The Outlaw plus Headhunters kills fast with two body shots and gives the best chance of winning round three; Bulldog with light shield is never an option
+  - VOD check: Check the weapon and shield bought in the second round against eco enemies
+  - Exception: Saving for an Operator is possible if you want it in round four.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=500s)
+- **C0826** [Economy and weapons] Choose between a glass cannon Operator, asking an Omen to buy the Operator while you buy a Vandal and heavy shield, or a Vandal or Phantom with heavy shield, utility and a Shorty; when you know enemies go A, adapt the Teleport accordingly
+  - When: Round four on defense with around 4750 credits as Chamber
+  - Why: Different buy options depend on teammates and the enemy plan
+  - VOD check: Check the buy against the economy and plan
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=779s)
+- **C1010** [Economy and weapons] Prioritize Headhunter with a heavy shield if you can afford it; choose between a five-man execute on an area where eco weapons work, a fake to make the enemy over-rotate, or a default hoping for an enemy mistake or a win in 50/50s; use the default if enemies play very aggressively and you expect an overextension
+  - When: Chamber on attack in eco rounds in solo queue
+  - Why: The options use eco weapons at their strongest
+  - VOD check: Check the plan in eco rounds
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=770s)
+- **C1017** [Economy and weapons] Buy Judge plus Headhunter; it gives a tricky play style so enemies do not know what to expect and easy kills if you position properly; in the clip a teleport in the vents would have been better with this combo than the first setup
+  - When: No money for a Phantom or Vandal as Chamber on defense, especially on claustrophobic maps like Split
+  - Why: It is a strong low-economy combo
+  - VOD check: Check the buy and position
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1000s)
+- **C1118** [Economy and weapons] Use the operator as a strong pick, especially with agents like Sage or Cipher, to punish bad utility usage, pathing, and positioning and to get free kills when aim is inconsistent that day.
+  - When: Playing in ranks below Immortal.
+  - Why: Players below Immortal position and use utility badly.
+  - VOD check: Check whether the player uses operator when aim is off.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CwiZZRZ3CNc&t=660s)
+- **C1230** [Economy and weapons] Use every weapon depending on your and enemy economy and map. Shorty, operator and Outlaw when you can punish, Judge, Bucky and Stinger on close-range maps or eco rounds. Avoid Frenzy and Spectre when Stinger exists.
+  - When: Buying weapons with mobile agents such as Jet, Raze, Omen, Chamber and Waylay.
+  - Why: Free kills.
+  - VOD check: Check weapon choices.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=JqbHh3ymnjk&t=652s)
+- **C1362** [Economy and weapons] Buy four Head Hunters unless you must save economy. When you miss an Operator or Outlaw shot or run out of bullets in your main gun, pull out the Head Hunter.
+  - When: Almost every round, as Chamber or on any agent that uses sniper-type weapons
+  - Why: The Head Hunter has a much faster pullout time than other secondary weapons.
+  - VOD check: Look for the pistol swap speed after a missed Operator or Outlaw shot or empty gun.
+  - Exception: Save economy rounds.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=495s)
+- **C1374** [Economy and weapons] Prioritise a Classic with a light shield or regen shield, plus Head Hunters, a Shorty, or a trip. If you buy a trip, place it on tower.
+  - When: First round buy for Chamber on Split
+  - Why: Split is extremely narrow with many close corridors, so other pistols are not worth it. Information and control of tower matter more than the bomb sites.
+  - VOD check: Check the pistol round buy.
+  - Look for on screen: Look at the pistol-round buy: Classic with a light shield plus Head Hunters, Shorty or a trip, and a trip placed on tower
+  - Exception: If nobody holds towers, place trips on both tower positions.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=1142s)
+- **C1379** [Economy and weapons] Consider buying the Odin for spam.
+  - When: Playing Chamber on open maps like Lotus, Ascent and Haven when there is a chance for free kills
+  - Why: It can pick up free kills in some situations.
+  - VOD check: Look for the weapon buy on these maps.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=1521s)
+- **C1610** [Economy and weapons] With a secondary Sentinel use classic, light shield and four head hunters; as the main Sentinel use light shield, two head hunters and trademark, or ghost, trademark and head hunter, or only head hunters and trademark.
+  - When: Chamber buys on Ascent attack
+  - Why: Less trademark need when another Sentinel is there.
+  - VOD check: Check the buy.
+  - Exception: Patch/meta dependent (video date 2024).
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1524s)
+- **C1684** [Economy and weapons] Drop your main gun to teammates and use the ultimate in that round, as you would use the Jett ultimate.
+  - When: Chamber ultimate is built up
+  - Why: It converts the ultimate into a primary weapon and gives your team a gun.
+  - VOD check: Check the ultimate economy decision.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=985s)
+- **C3028** [Economy and weapons] Do not buy the Judge on attack; the Judge is good on defense and good with Jett on both attack and defense
+  - When: Buying a weapon for attack as an agent without a close-gap ability such as Cypher or Killjoy
+  - Why: Judge needs close range and agents without a gap closer cannot reach it
+  - VOD check: Check weapon choice against agent and side
+  - Exception: Agents with gap closers like Jett can use it on attack.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=m_yvo2SNdPU&t=514s)
+  - ⚠ Coaches disagree: do not buy Judge on attack versus Judge is great even on attack
+- **C3287** [Economy and weapons] Consider your agent: against Killjoy or Sova-style chip damage the Phantom still one-taps after 7 to 10 damage, and Jett closes distance with her dash
+  - When: When choosing a rifle based on your agent
+  - Why: The agent and utility change how much range and damage you need
+  - VOD check: Check whether the weapon buy matches the agent's role and utility
+  - Exception: Patch/meta dependent (after patch 1.07).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zCgQKoMpVFY&t=598s)
+- **C3361** [Economy and weapons] Prefer Shorty as the first weapon, Ghost as second choice and Classic as third; if on Sage, buy armor, Classic and abilities.
+  - When: First round pistol buy
+  - Why: These are the pistol choices the coach considers strongest for the opening round, with Sage armor plus ability value being better than a pricier pistol.
+  - VOD check: Check what pistol and armor the player buys in the first round and whether it matches the agent.
+  - Exception: Patch/meta dependent (2020-07-24, patch 1.04 Classic changes).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=K0b-ZMuewoE&t=400s)
+- **C3579** [Economy and weapons] Pick from four buys: Classic plus light shield plus abilities for a strong-ability agent or when rushing in tight corridors (not recommended for Cypher on attack); Frenzy plus light shield for close-quarter defending; Ghost plus abilities (the coach's favourite) for mid and long range fights such as long angles on Split and Haven; Sheriff only if you are a confident headshot player.
+  - When: The first round (pistol round) with 800 credits
+  - Why: Each pistol suits a different range and play style, and Ghost is good at medium and long range while Frenzy is better close up.
+  - VOD check: Check the pistol-round buy against the map and the player's position and range of fights.
+  - Exception: Patch/meta dependent (2020 closed beta): weapon and shield prices and stats changed later.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FI1SZjWa_uU&t=405s)
+- **C3655** [Economy and weapons] Buy Ghost plus some abilities (for example Cypher with tripwire, cage and spy camera) as the best first buy for about 90 percent of agents; use Ghost as a one-tap weapon up to about 30 meters, crouch and strafe at close range, and tap heads at all ranges.
+  - When: Choosing the first-round purchase
+  - Why: The Ghost is extremely accurate at long and short range, kills unarmored enemies with a headshot, has medium wall penetration and 15 bullets, so you can one-tap a whole team in the pistol round.
+  - VOD check: Check the pistol-round buys and whether the player taps heads with Ghost.
+  - Exception: Patch/meta dependent (2020 closed beta).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ogh9zScC_TY&t=1058s)
+- **C3720** [Economy and weapons] Choose Vandal if you hold long corridors or mid, play behind the team (for example Sova or Sage) and take mid to long range fights; it suits players good at aim and single taps. Choose Phantom if you are an entry fragger or camp near sites and fight close range in front of the team (for example Jett, Phoenix, Raze); it suits players good at spray control.
+  - When: Player picks the rifle for the role
+  - Why: Vandal gives one-shot headshots at any distance; Phantom gives better close-range time to kill and magazine.
+  - VOD check: Check whether the rifle matches the agent role and typical fight distance on the map in the VOD.
+  - Exception: Patch/meta dependent (closed beta video).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=m9rGUkt0F34&t=443s)
+- **D1528** [Economy and weapons] Buy light armor every round until you have about 5K saved, even on rounds where you could afford full utility and a gun and still keep 3000. If you are missing utility, trade your armor for utility. This applies to every agent, even more for Sage because the slows are so big.
+  - When: Player has enough money for a gun, full utility and heavy armor, but is below about 5000 credits banked
+  - Why: The 600 credits saved per round builds up over time, and light armor versus heavy armor only changes about a handful of deaths over 100 games. The coach copied this from Fnatic.
+  - VOD check: Check each buy round: armor type, money left and whether the player bought utility. Look for rounds where heavy armor was bought while utility was left unbought.
+  - Exception: Full armor can be good on maps where you die while planting, such as Icebox or Pearl B site, where the extra 25 health can keep you alive with utility. On defense light armor is more fine because Vandal is more common on attack. Dopai notes he does not know if it converts in your rank games.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=1s)
+- **D1530** [Economy and weapons] Buy the slows rather than the extra armor or the wall if it is one or the other. The double slow is the best part of the Sage kit.
+  - When: Sage player must choose between slows and armor or the wall when short on credits
+  - Why: The Sage slows are more valuable than the wall in his own Sage games.
+  - VOD check: Check what Sage buys in low credit rounds.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=120s)
+- **D1963** [Economy and weapons] Buy what you can on the second round, at least a good gun such as a Marshal or Stinger, then rely on Deagle bullets in the third round if needed, so you secure the round; this applies to every agent but more so to Chamber.
+  - When: Second round after a pistol round loss or win as Chamber
+  - Why: Teammates will probably not buy a good gun, and you want to secure the round.
+  - VOD check: Check what the player buys on round two.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=120s)
+
+## Entry
+
+- **D2052** [Entry] Do not make getting the orb a priority; follow the dog early and scale with it, because the dog clears the left and the Chamber is on the right.
+  - When: Fade dog is clearing the left side and the Jett wants to take orb before scaling
+  - Why: Picking the orb costs tempo; by the time you go out the dog dies and you peek nothing.
+  - VOD check: Look at whether Jett uses the dog's scan or stops for an orb.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=89s)
+- **D2056** [Entry] Peek the gap on the right of the smoke backside instead of swinging through the smoke, or wait your smoke out; throwing the second smoke early to force the fight gains no tempo and encourages their Chamber to swing through the Viper wall.
+  - When: Jett has a smoke that is not flush and wants to take a fight
+  - Why: Swinging through smoke gives you the disadvantage.
+  - VOD check: Look for peeks through your own smoke.
+  - Look for on screen: Check whether Jett peeks the open right-hand gap along the outside edge of a non-flush smoke instead of walking straight through the smoke.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=oawcrXibcdo&t=333s)
+- **W294** [Entry] Focus on getting the group onto site and trust the assigned flank player unless new evidence appears.
+  - When: A sentinel already owns flank coverage during a committed hit
+  - Why: Rechecking every teammate’s job can make the entry miss the immediate fight.
+  - VOD check: Compare the entry’s attention with the actual formation and confirmed flank calls.
+  - Exception: React to a broken trip, a direct call or a known uncovered route.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Us0zEVbfYhI&t=1100s)
+
+## Game plan
+
+- **C0553** [Game plan] Make a plan based on the map and enemy composition before round one; example: attack C site three rounds in a row, then fake C push on the fourth round, when only the sentinel (Chamber) tends to defend C early
+  - When: Loading screen before the match, when map and agent compositions are known
+  - Why: Ranked defenders often put only the sentinel on that site, so it is easy to take; C area is simpler for teammates to play post plant and retake without mistakes; repeating three times builds pressure so enemies overrotate on the fake
+  - VOD check: Check whether the player or team entered the match with a plan and adapted it as rounds went on
+  - Exception: Applies to a specific composition on a specific map described in the video (the map name is not clear in the captions).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0q_AxntJ5EM&t=415s)
+
+## Gunfight technique
+
+- **B0138** [Gunfight technique] Keep moving as much as possible while the enemy shoots, because a moving target is hard to hit; do not stand still unless you know you will kill them.
+  - When: Taking a fight against an enemy Sage who stands still while shooting
+  - Why: Moving made you a hard target and standing still is the way to get hit.
+  - VOD check: Look at the player's movement while taking fire.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=RNbf9yZGPyQ&t=341s)
+- **B0215** [Gunfight technique] Use sound: if you cannot hear the turret you know it is not there; do not aim at a place where no turret is; aim at the real position; throw your medal to clear.
+  - When: Player aims at a Killjoy turret position when there is no turret sound
+  - Why: Aiming at knees or at the wrong place loses gunfights; the turret audio is a key info.
+  - VOD check: Check where the crosshair is on entry and whether the player listens to the turret sound.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=298s)
+- **C0044** [Gunfight technique] Use a semi-automatic weapon (Headhunter) instead of the ultimate to finish, because even if you miss one shot you still have six more
+  - When: You are in a 2v1 round finish situation with a Chamber
+  - Why: More consistent than a single-shot ultimate
+  - VOD check: Check weapon choice when finishing the last enemy
+  - Exception: Not specified.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=862s)
+- **C1571** [Gunfight technique] Move into the site and slowly close the gap with your teammate, hide from short and elbow, wait for him to fight, then use pop flashes to support the refrag.
+  - When: Cipher is fighting in elbow while enemies are revealed
+  - Why: Playing refrag potential wins the round.
+  - VOD check: Check closing the gap after the ultimate.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=X6veC3rbo-4&t=1830s)
+- **C1665** [Gunfight technique] Kill the enemy separated from the rest of the team first; let the Cipher wait in B main and get info instead of entering the site; use both satchels to enter safely. Playing safe and smart creates crossfire.
+  - When: Three versus two with enemies on A site and in city spawn
+  - Why: Isolated enemies are easy kills.
+  - VOD check: Check entry with teammate.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=795s)
+- **C2015** [Gunfight technique] Do a fast jiggle peek, burst fire the moment you release your D key, press A to go back, and make sure your crosshair is placed and ready to engage. Mastering this movement matters a lot
+  - When: You hold a Vandal or Phantom and want a quick peek-kill like Jett or Chamber players do, with any agent
+  - Why: The play is not exclusive to Jett or Chamber; with one-tap weapons and good mechanics any agent can do it
+  - VOD check: Player peeks and shoots while moving instead of stopping to burst, or never uses jiggle peeks
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=150s)
+- **C2473** [Gunfight technique] Commit to the gunfight, control the spray toward the enemy and do not start moving as soon as you shoot
+  - When: You have a kill advantage and a low HP enemy is in front of you (a Sage with 10 HP)
+  - Why: Confidence is important and reading the numbers shows the enemy is nearly dead
+  - VOD check: Check whether the player stops committing in a winning fight
+  - Exception: Do not commit if you are not jiggle peeking correctly.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=NZRhsdegGc0&t=995s)
+- **D1572** [Gunfight technique] Shoot the Killjoy mollies first, then tap the bomb; do not start the tap and only then react to the molly
+  - When: Defusing or tapping the spike while a Killjoy molly (Nanoswarm) is placed on it
+  - Why: Tapping first gets you killed or forces you to cancel; Dopai says high-rank players always clear the mollies first
+  - VOD check: Check post-plant or retake where Killjoy is on the other team: does the player shoot the molly pods before starting the defuse
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0KdoNfglVgs&t=0s)
+- **D1954** [Gunfight technique] Do not go wide; tuck back and play the cover, since enemies know you pushed and will re-fight, and take first-kill then information.
+  - When: Chamber with no teleport ready who just killed the first enemy
+  - Why: Without a getaway ability the second kill is not worth the risk.
+  - VOD check: Look for wide pushes without teleport after the first kill.
+  - Exception: If you have a teleport down or are playing Jett or Raze going wide is right.
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PZbOyNNmE6c&t=217s)
+- **D1972** [Gunfight technique] Do not peek the angle the Jet is dashing away from, and after you get kills wait longer, swing after the smoke fades, and do not take greedy extra fights; a clean two kills is the perfect play.
+  - When: Chamber is on an anti-flash bait setup and the Jet dashes away
+  - Why: Going for more against better players gets punished and turns a won round into a winnable one.
+  - VOD check: Look for greedy extra peeks after kills.
+  - Look for on screen: After a teammate dashes away into a smoke or after getting kills on an anti-flash setup, check whether the player holds patiently until the smoke fades instead of greedily swinging out
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=soHs6t0DoME&t=205s)
+- **W1218** [Gunfight technique] Commit hard to the fight and take it; he says duels like this are about 60/40 in your favor, and Dash away only if a second person joins
+  - When: You are in a one versus one with the knife out, dash available and a high ground advantage against a Sage with no good cover
+  - Why: Radiant Jett players fight to the death for these duels, knives add about five percent odds, you have slight high ground and the Sage has no cover
+  - VOD check: Jett avoids a duel against a single Sage while having Dash ready and a good position
+  - Exception: He says avoid them only when they are clearly unfavorable.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=4rLpq225myw&t=1247s)
+- **W1897** [Gunfight technique] Do not stay out jiggling; come up closer so you are not exposed, ask a teammate to cover your other angle (for example heaven), or play tighter and jiggle only occasionally
+  - When: You jiggle an angle against a Chamber with a Headhunter and stay exposed the whole time
+  - Why: Staying exposed on a jiggle gives the chamber a roughly 50-50 fight that gets worse in higher elo; each engagement should be min-maxed, without being passive
+  - VOD check: Check how long the player stays exposed and whether other angles are covered by a teammate
+  - said by woohoojin (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=xSvLpoUs1ds&t=76s)
+- **W2162** [Gunfight technique] Shoot and run rather than taking a fight against Cipher that gives less than 50 percent odds; if you can get out, get out
+  - When: You are in a 1v1 with a Cipher who has a wall-hack style info advantage and an enemy trip stopping you
+  - Why: Cipher has the information, so peeker's advantage is the best you can do and off angle advantage is not possible
+  - VOD check: Look at fights where the player pushes a Cipher head to head when they have a disadvantage
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=N42Tc8ipz-E&t=2269s)
+- **W2801** [Gunfight technique] Accept that they know where you are and use the freedom: throw pre-fire bullets from a safe distance and contest after you get info instead of swinging to aim first
+  - When: Your location has already been revealed, for example by an enemy Cipher cam on the Jet
+  - Why: When your location is known the cost of giving it away no longer matters, so you can take free pre-fire shots
+  - VOD check: Player swings out to aim after being spotted when they could have pre-fired from a safe spot
+  - said by woohoojin (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=V72GdSucoZg&t=379s)
+- **W3162** [Gunfight technique] Hold your angle still and tap the enemy when you see them, instead of jiggling in front of the Operator.
+  - When: You hold an angle against an enemy Chamber with an Operator
+  - Why: A jiggle into a Chamber Operator hold gives them an easy shot.
+  - VOD check: Player jiggling at an angle an Operator-holding enemy has covered.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=NvrWNmZB1Bo&t=586s)
+- **W3257** [Gunfight technique] Have the weapon out and ready before the enemy fast swinger can see you; the swing can reach you around 1:38 on the clock before your nade explodes or the Satchel lands
+  - When: Taking space with the knife out or the gun not ready against an enemy Reyna or Chamber who can swing fast
+  - Why: At higher rank the Reyna or Chamber swings past the nade, fights, then dismisses or teleports back, and a player with the knife out is already dead
+  - VOD check: Look at whether the player has the gun out and aim ready when entering contact range right after a nade is thrown
+  - Exception: He notes lower rank lobbies rarely do this, so it is less likely to punish at low elo.
+  - said by woohoojin (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=ENAa0Cm6c30&t=562s)
+- **W570** [Gunfight technique] Do not flash at the start of the round; walk up to the corner first, throw the flash before you peek so the holder has to shoot at it, then swing; also make the swing itself faster instead of hopping and stretching out
+  - When: An enemy Chamber or another duelist is holding you from an off angle on defense
+  - Why: A flash is the counter to an off angle: the enemy has to react to the flash and you swing with an advantage; slow, stretched swings get you killed
+  - VOD check: Look at flash timing relative to the corner and the swing speed and stretching of the peek
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=10489s)
+
+## Info
+
+- **W2118** [Info] Learn which agents have different footsteps: Brimstone and Jet sound different; Breach and Brimstone sound identical, Jet and Raze are very hard to tell apart, Killjoy and Jet may be indiscernible, and KAY/O is different
+  - When: You hear footsteps of an enemy and want to identify the agent
+  - Why: Knowing the sound lets you predict who is coming and what they have, such as hearing that a team has Brimstone
+  - VOD check: Check whether the player reacts to the sound of a specific agent and positions accordingly
+  - Exception: Only some agents are distinguishable by footsteps.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=KaTtDxG5Nx0&t=1232s)
+
+## Information
+
+- **C2960** [Information] Check the corners and the side where the enemy is likely to be instead of walking or waiting without clearing anything
+  - When: A teammate (Sage in this clip) walks or waits near a smoke with an enemy likely hiding beside or behind it
+  - Why: The coach says it was obvious the enemy was there and she checked nothing, including the left side
+  - VOD check: Check whether the player clears likely hiding spots next to or behind smokes before moving
+  - Look for on screen: Check whether the player clears the corners beside the doorway and smoke rather than standing still facing the smoke.
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=iacixBvujUc&t=575s)
+- **D0257** [Information] If you did not see the shock, trips or cam on one site, assume the Cipher is on the other; fake one site and walk the other.
+  - When: You attack and want to guess where the enemy Cipher is.
+  - Why: No util on a site means the setup is elsewhere.
+  - VOD check: Look at what info the team uses to infer where the sentinel is.
+  - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1363s)
+- **W1039** [Information] Play a pixel angle or stay tucked to collect the info rather than commit to a fight, and have teammates ready to help
+  - When: You want info on the enemy but they have a Sage with a resurrection and you are alone
+  - Why: Pixel angles are really good for info, and you can keep fighting if flashed while staying aggressive in solo queue
+  - VOD check: Player who gets killed in a wide hold when he only wanted the info
+  - Exception: It is only valid when playing for info and not the kill.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=iluPU_NVrv8&t=12844s)
+
+## Information gathering
+
+- **C0382** [Information gathering] Assume they are lurking or flanking behind you
+  - When: You do not see an enemy Sentinel for 20 to 30 seconds or longer
+  - Why: Sentinels often play alone
+  - VOD check: Look for surprise from a Sentinel behind
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=664s)
+  - ⚠ Coaches disagree: do not cover the flank vs assume they are flanking behind you
+- **C1440** [Information gathering] Use what you know to immediately take more space from enemies instead of wasting time. Keep notes on how many enemies play A and B, and where players like Killjoy are, depending on where Cypher plays. Then execute with a teleport cross and a smoke to surprise defenders.
+  - When: Numbers advantage with lots of time, and you know where enemies are
+  - Why: You should read enemy positioning during rounds and not let them rotate for free.
+  - VOD check: Look for time spent idle when info is already known.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=1252s)
+
+## Initiator
+
+- **W139** [Initiator] Prepare an early defensive Sova shock dart for the confirmed wire.
+  - When: An attacking Cypher consistently trips the B Main flank at the same spot
+  - Why: Removing the trip early takes away unattended flank information.
+  - VOD check: Check whether the wire was actually there and whether it broke.
+  - Exception: This lineup is precise. Never assume a route is clear from the cast alone.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6iImR5JlSBM&t=344s)
+
+## Lurking
+
+- **D1009** [Lurking] Do not lurk too much. Be with your teammates, trade, and strengthen executes, and mix lurks in. Your sentinel can lurk, or you can smoke for your teammates and pick up the flank after
+  - When: As a controller who lurks every round
+  - Why: Controllers who lurk every round never get to play the game, and when the enemy expects you on the execute your lurk is stronger
+  - VOD check: Check whether the controller lurks every round
+  - Exception: Lurking has its place, and the important skill is knowing when to lurk and when to be with teammates.
+  - said by bonkar, charlatan, dopai (agreement 3); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=203s)
+- **B0005** [Lurking] Do not lurk. Stay with the team and get kills from good angles, or tell the team to give you time on the flank.
+  - When: Chamber on attack with very aggressive teammates who are rushing sites, in a rushy rank (Diamond to low Immortal)
+  - Why: Chamber has no utility to help the team take site, only angles and teleport escapes, so a far lurk with aggressive teammates gives nothing and he gets stuck waiting.
+  - VOD check: Check rounds where teammates dive a site and the Chamber is alone on the other side with no impact.
+  - Exception: When the team is slow and you have called a lurk, a passive hold can work.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=270s)
+- **B0011** [Lurking] Be more aggressive looking for kills, or scale with the team. If you give no utility, give firepower.
+  - When: Chamber lurks on the opposite side from the team and gives no cross-map smokes or reveals
+  - Why: You are not giving the team anything except a flank trip and shooting, so passive play wastes a player.
+  - VOD check: Check whether the lurker takes proactive fights or just waits with a passive trip while his team loses the round.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=613s)
+- **B0014** [Lurking] Be satisfied with the space you have and read the round better rather than taking the deepest angle. You can take back your teleport silently so the enemy does not hear a Chamber teleport and is less alarmed.
+  - When: Setting up a lurk with a trap and teleport at a good spot
+  - Why: If the enemy trips your trap and does not see a Chamber teleport, they assume the player may be elsewhere and are not strongly aware of the lurk.
+  - VOD check: Check whether the player takes unnecessary deep angles when his team already has the space.
+  - Look for on screen: Check the minimap position to see whether the lurker holds the highlighted space near the site edge instead of overextending deep.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=847s)
+- **B0202** [Lurking] Lurking is fine if you are insane at it; you do not have to lurk as Sova or trip flank as Cypher; a Cypher can play second entry; do not follow imaginary rules that someone must do this because of the agent.
+  - When: Player asks whether it is bad to lurk as Sova or as a Cypher in ranked
+  - Why: Teammates expect you to take on a role but it is inaccurate; play different ways on the same agent.
+  - VOD check: Look at what role the player picks and whether it is a conscious decision.
+  - Exception: If you are winning games lurking, go for it.
+  - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=643s)
+- **B0329** [Lurking] Pop your ult and run with it, making yourself big on the flank so the enemy has to look at you; do not wait.
+  - When: Flanking as Skye with a Chamber trip nearby.
+  - Why: Forcing the enemy to respect the flank makes teammates (Reyna) find more value; utility used too early does nothing.
+  - VOD check: Check how the flanker uses ult and utility relative to the enemy execute.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fO3cvj5anng&t=749s)
+- **B0349** [Lurking] Break the tripwire immediately and go to mid or continue the flank.
+  - When: Lurking and seeing an enemy trap (Cipher tripwire) in your path.
+  - Why: Freezing is the typical mistake; breaking it instantly creates a question mark behind the enemy.
+  - VOD check: Check how fast the lurker breaks a tripwire.
+  - Exception: Continuing the flank or going to mid are both fine.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=624s)
+- **C0123** [Lurking] Check for a flank and lurk, then come back to support teammates before the smoke expires
+  - When: Your execute took a long time and you did not see a lurker such as Cipher
+  - Why: The lurker might be behind your team
+  - VOD check: Check whether the player checks flanks after a long execute
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ibdzEGPZGi4&t=748s)
+- **C0157** [Lurking] In the first four rounds play as a pack with five-man executes. Lurk only in three cases: you have good information that enemies are repetitive, team executes are not working so a different approach is needed, or you must constantly pressure a choke point (for example enemy Cipher always uses a camera deep in B main: destroy the util, push enemies back, reset the round and decide as a team)
+  - When: You consider lurking alone on attack
+  - Why: Lurking alone is a rare play in ranked
+  - VOD check: Check whether lurks fall into one of the three cases
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Q91Ab72MDKY&t=587s)
+- **D0572** [Lurking] Lurk A main while your teammates go mid and then split onto the site. A Cypher lurk rate is high because camera and cage cover the map wherever you go.
+  - When: Playing Cypher on Pearl attack
+  - Why: The lurk away from the team makes pressure and gets kills when the team splits; Dopai notes the pro lurks most rounds and still wins.
+  - VOD check: Count how many rounds the Cypher lurks versus plays with the team.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qK9bRN1pgzE&t=159s)
+- **D0573** [Lurking] Lurk most rounds with the cage and camera, make pressure rather than staying silent, mix up occasionally by going with the team, and when you go with the team avoid using your utility so the enemy still thinks you are lurking.
+  - When: Cypher lurking on attack and sometimes joining the team
+  - Why: Mixing up keeps the enemy unsure where the Cypher is; the lurk is not completely silent but it makes pressure.
+  - VOD check: Check the utility use of the Cypher in rounds where he plays with the team.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qK9bRN1pgzE&t=434s)
+- **D0809** [Lurking] Pick up the flank and let the team play site, while watching the mini map to know when to go back; consider enemy rotate timing, whether a fake happened, and utility holding the choke (smoke or molly)
+  - When: Team has no Sentinel on attack
+  - Why: Reading these factors lets you leave the site while your team stays secure
+  - VOD check: Check if the duelist's flank watch was safe
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FDzY4JgaCFk&t=356s)
+- **D1268** [Lurking] Do not try to kill the site player; your job is to contain the rotators. After the kill, run spawn, place the cage on the crossing, and go into heaven to slow the rotation so teammates can kill the site player at U-Haul.
+  - When: Cipher lurker on Bind attack has killed a player and the team is hitting site.
+  - Why: Slowing the rotators means their only retake path is from pipes and the B players rotate a lot slower; this makes the site easier for your team.
+  - VOD check: Check whether the lurker's actions slow the rotation or just go for kills on the site.
+  - Exception: The coach notes many people think killing the site player is better, and he does not say it is wrong.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mpMme_QWRRM&t=79s)
+- **D1646** [Lurking] Use the camera when lurking because the enemy cannot hear the camera so they do not get the info on your being there
+  - When: Cipher or another lurker needs info while lurking
+  - Why: Enemy cannot hear the camera so you keep stealth while getting info
+  - VOD check: Check whether the lurker uses the camera quietly
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1IgegXmdFM8&t=932s)
+- **D1748** [Lurking] Group with the team on rounds where you have the ultimate so you can use it together on the site; going to A main with the team is more consistent than a 50-50 lurk.
+  - When: You are a Cypher with the ultimate and choosing between lurking and grouping
+  - Why: The Cypher ultimate does little for a lurking player, and a lurk only pays off when it works.
+  - VOD check: Look at the ultimate use on a lurk versus with the team.
+  - Exception: If you win a lurk 1v1 or a lurk kill on the other site gives pressure, that is more impactful than going with the team; if your team is taking the site well, lurking is fine.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=300s)
+- **D1760** [Lurking] Vary between lurking and going with the team, because after two or three lurks the enemy knows you lurk; run it down with the team sometimes to secure space and make the post-plant stronger.
+  - When: You lurk every round as Cypher
+  - Why: A predictable lurk loses its value.
+  - VOD check: Count rounds where the same player lurks on each side.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=42jeh-COyvM&t=1250s)
+- **D1803** [Lurking] Take kitchen control, call your teammates back, and hold the rotate from there: you can hear the rotators move from spawn to snowman and contest by going off the ledge, bouncing between the two angles.
+  - When: You killed the B anchor (Chamber) while lurking
+  - Why: Understand what opening you created: the B anchor is dead so B is open and the rotate is yours to hold; if it is a 3v2, take the free site and be vocal.
+  - VOD check: Check whether the lurk uses the opening after a kill or goes back the wrong way.
+  - Look for on screen: Check minimap dots after the Chamber kill: the player should be moving into the kitchen or left side of the map and not back toward A or spawn; red scribbles mark the area the coach cares about.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XK3oUsySayM&t=195s)
+- **D1992** [Lurking] After hitting the trip, jump peek and play safe, holding your spot so your teammates get time on site to close the distance.
+  - When: Flanking into an Operator holding the angle after hitting a Chamber trip
+  - Why: Fighting the Operator is a hard fight and the trip warns them.
+  - VOD check: Look at what the flanker does after the trip breaks.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=333s)
+
+## Macro
+
+- **D0938** [Macro] Use macro plays such as defaults, drawing fakes, reading and exploiting enemy tendencies (for example someone who rotates very early), and outline post-plants before you even get onto the site such as with Killjoy
+  - When: Practicing macro at high rank
+  - Why: These small things add up to big round changers
+  - VOD check: Look for defaults, fakes and early post-plant planning
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pV0w5ldGHvU&t=400s)
+
+## Mind games and reads
+
+- **C0777** [Mind games and reads] Use enemy patterns and ultimates: for example, if an enemy jump spots a position each round, place the crosshair there next round with the Operator; avoid fighting from lamps or back site on Bind if the enemy has Brimstone ultimate; be ready for aggressive Chamber or Jet Operator peeks on Split A main and B area when they have the money
+  - When: Tracking enemy habits, utility and economy to anticipate fights
+  - Why: Anticipating common habits lets you be mentally and physically ready for fights
+  - VOD check: Check whether the player adapts crosshair and positioning to what the enemy did earlier in the match
+  - Exception: Depends on that habit repeating.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=o-Hf7_6wmLs&t=796s)
+
+## Mindset
+
+- **B0271** [Mindset] Do not leave a teammate alone: go help them and fight; you must risk it all to win it all; you cannot rank up without taking risks; take risks especially in a 3v5.
+  - When: Four versus five and the player leaves a teammate (Cypher) on the site
+  - Why: Leaving them reduces your chance to win the round and passive play does not win.
+  - VOD check: Check whether the player helps a teammate who is alone on site.
+  - said by bonkar, woohoojin (agreement 2); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=548s)
+- **B0071** [Mindset] Move on from mistakes and keep using Prowler or utility to remove the Chamber from lines; do not sit and think about the last round.
+  - When: Player is thinking about last round's mistake while a Chamber is on the other side doing the same thing each round
+  - Why: Overthinking a mistake makes you lazy and passive for the next round.
+  - VOD check: Look for passive or hesitant utility use right after the player makes an error.
+  - Exception: If the enemy is already pushed up, do not use Prowler since it has no point.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=380s)
+- **B0258** [Mindset] Do not spectate your teammates: keep running left or take the smoke, be snappy and go with the entry; be active instead of watching the Sage and Chamber do the entry.
+  - When: Teammates are planting and the player stands still in a corner after taking some space
+  - Why: You are not playing the game anymore when you only spectate.
+  - VOD check: Count how much time the player stands in a corner while teammates take space.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=FZESsnkwUyw&t=573s)
+- **B0276** [Mindset] Be aggressive no matter your agent role: smoker, sentinel or initiator; sometimes rotate or push up like the Jett did to find kills one after another; do not wait until you lose five rounds to start doing things.
+  - When: Team loses several rounds in a row and the player starts playing differently
+  - Why: You get kills when you are active and the team benefits.
+  - VOD check: Compare the player's aggression before and after a losing streak.
+  - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=801s)
+- **C0745** [Mindset] Get out of your comfort zone: use weapons you avoid (Operator, Judge, or Vandal and Phantom if you avoid them) and switch playstyle or role (for example from passive Cypher or Killjoy to Jett, Omen or Veil for two to three months)
+  - When: Stuck at the same rank for three acts
+  - Why: Stop hitting the same wall; develop different playstyles
+  - VOD check: None.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=1523s)
+- **C0829** [Mindset] Be less passive, pick off angles instead of common angles even with a Teleport, improve Trademark and Teleport setups, and learn to read the enemy
+  - When: Review summary for Chamber on defense
+  - Why: The diamond Chamber's Teleport efficiency was close to zero and the enemies were unreadable to him
+  - VOD check: Check the Chamber's positions across rounds
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=1006s)
+- **C1026** [Mindset] The more versatile you become the more success you will find; play Chamber in multiple ways and not only with Headhunter tips
+  - When: Chamber player relies only on Headhunter
+  - Why: Versatility with strong fundamentals reaches high ranks even with mediocre mechanics
+  - VOD check: Check whether the player uses only one play style
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1480s)
+- **C1901** [Mindset] Adapt: for example change how you use the Boom Bot when a Sage wall looks suspicious; try new things; use the ultimate to protect the spike planter and prevent peeks behind an Astra wall; pay attention when your signature ability recharges because that piece can win the round
+  - When: Reusing an execute that you used last round
+  - Why: Being predictable gets punished
+  - VOD check: Check whether the player varies executes
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=1003s)
+- **C1903** [Mindset] Prepare crosshair placement for the known repeat; and remember you must also be unpredictable and tweak your own repeated plays
+  - When: Enemy repeats a setup, for example Sage wall on mid and a jump spot
+  - Why: Repeated patterns are predictable on both sides
+  - VOD check: Check whether the player reads and uses enemy patterns
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=G6729x2C9bI&t=1130s)
+- **C2339** [Mindset] Shift the gameplay: add aggression, communicate (tell Sage to take B main control with a slow orb, flash, and push B long), aggression only when it makes sense (on eco or half buy rounds without good economy, play long range with a Sheriff)
+  - When: Default play has not worked for many rounds in a row
+  - Why: Enemies may not know how to react to aggression
+  - VOD check: Check whether the team switches after several failing rounds
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xONmxCB8gq4&t=765s)
+- **C3057** [Mindset] Treat climbing as the goal so you play with and against better players, and pick agents and plays that help you climb fast
+  - When: Player picks a passive, low-impact agent (Cypher, Killjoy, Sage) and stays at the same rank for many games
+  - Why: Playing against the same level of opponents forever means you never learn anything new or progress
+  - VOD check: Check whether the player is making low-impact passive picks and playing the same way every game with no growth
+  - Exception: Cypher, Killjoy and Sage are said to hold players back below Immortal when they build a passive playstyle
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1s)
+- **D0891** [Mindset] Understand that these stories inspire but also tempt you, so plan realistically rather than copying the underdog story
+  - When: Deciding to try to go pro in VALORANT and seeing a story like Sentinels' Masters win
+  - Why: Dopai says he truly understands the pull, but a realistic plan is needed
+  - VOD check: Not visible in footage, a mental approach topic.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=MoEXe_WT9sk&t=45s)
+- **D1355** [Mindset] Put yourself in the enemy's shoes, think about where they want to avoid, and be there. For example, a Killjoy setup on one site pushes the enemies to the other site, so you can predict it.
+  - When: Player wants to stay one step ahead of the enemy team.
+  - Why: Setups create a pseudo force field that makes enemies go elsewhere.
+  - VOD check: Check whether the player's rotation matches where the enemy is likely to go.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zbHcLnGBN9I&t=83s)
+- **D1617** [Mindset] Do not be scared of the lurker: when you spot him on the jump peek, smoke and hold, flash him and take the fight; use your flash and smoke to fight rather than abandon the space
+  - When: Player is scared of a lurker (for example on Chamber or a flanker) and gives them space
+  - Why: The lurker has no advantage a flash and smoke cannot beat; giving him all space gets you killed from behind
+  - VOD check: Check whether the player retreats or leaves space when a single enemy appears
+  - Look for on screen: When an enemy lurker is spotted on a jump peek along the contested route, check whether the player smokes, flashes, and fights for that space rather than retreating down the lane.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YHYTJjWUKOo&t=79s)
+- **D1694** [Mindset] Use your good aim by playing more actively and shooting people instead of camping on a cam, and consider grouping with teammates to make sure the hold goes correctly.
+  - When: You are hitting your shots and feeling good in a game while playing a sentinel setup that makes you passive
+  - Why: Sitting on camera wastes a player who is hitting heads, and being with teammates helps them hold.
+  - VOD check: Check whether a player with strong aim in that game keeps sitting on utility instead of taking fights.
+  - Exception: If you are far ahead, the coach also accepts doing the setup and playing it safe.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G21fpG0YyYQ&t=519s)
+- **D1914** [Mindset] Abandon the thought that you are a sentinel or anchor and should not fight; play more actively and fight when the info supports it.
+  - When: Sentinel or Viper anchor who thinks they should not take fights
+  - Why: Staying passive for 10 seconds after clearing the site meant the enemy went through B and they lost the trade.
+  - VOD check: Look for a player who sits after clearing with teammates dead.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=39s)
+- **D1968** [Mindset] Be more active: push up with teammates and use their utility, for example peek the backside to get the second kill and hold the aggressive space with the Operator.
+  - When: Chamber is playing passive angles and waiting for the enemy
+  - Why: Sitting on a passive angle for a minute means you never get the duel.
+  - VOD check: Look at how often the Chamber moves up when teammates make space.
+  - Look for on screen: With Chamber's Operator on Icebox B Yellow, check whether the player moves up past Yellow to hold the forward lane circled on the minimap alongside pushing teammates instead of staying passive behind cover.
+  - Exception: Playing within TP range is the comfortable choice and fair when a teammate runs it down alone.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=503s)
+- **D2026** [Mindset] Get more confidence, take more wide swings and take more fights in general.
+  - When: Chamber player who plays timid
+  - Why: The coach's overall read is that the player is too cautious.
+  - VOD check: Count wide swings and fights taken.
+  - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=608s)
+- **W1286** [Mindset] Count a round as a win if you slowly aimed for the head, took your time and moved between your shots, even if you died without kills; count it as a loss if you rushed shots like against the Sage
+  - When: You want to know how to judge whether a round went well
+  - Why: You can only improve how you fight by judging the process; kills will follow
+  - VOD check: Player spams shots without moving or aiming at the head
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=3872s)
+- **W1470** [Mindset] Spend resources such as the Killjoy ultimate to secure the tenth round, because a comeback from ten rounds is almost impossible, while nine rounds is comebackable
+  - When: When your defense is far ahead, for example nine to one
+  - Why: The tenth round puts the team in a bin where it nearly always wins, so the ultimate is worth more now than in later rounds
+  - VOD check: Check whether the team uses the ultimate to close out a game when far ahead
+  - Exception: He says that he normally thinks round by round, but the score view is a valid argument here.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=2254s)
+- **W1703** [Mindset] Write the pattern down and use it as a prediction for later rounds
+  - When: You notice an enemy player plays the same setup in a certain situation, such as always taking his A setup when his Killjoy ultimate is available
+  - Why: The opponent repeats it as protocol, so you can predict where he will be and prepare
+  - VOD check: Player notes a pattern like one tied to an ultimate and acts on it in later rounds
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Q5L3CYM4o14&t=1158s)
+- **W1924** [Mindset] Treat it as a mental wall in every round: do not plan to back up, go for the fight at full speed and use ad peaks, and call teammates to help.
+  - When: The team has walled or boxed you in (for example a Sage wall) and you must fight several enemies with no retreat
+  - Why: Acting as if retreating is impossible forces the aggression that wins fights against weaker players.
+  - VOD check: Look for a player backing up or hiding when there is no real threat instead of committing to the fight.
+  - Exception: He notes he is not following a script blindly; he had planned to fall back in his own clip.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=s9CAD6UXU0A&t=160s)
+- **W2370** [Mindset] Play simply and use the numbers; do not add chaotic plays like cages that make enemies blood out in different directions
+  - When: The team has a numbers advantage (for example three players pushing Tree versus one Killjoy)
+  - Why: Chaos favors the disadvantaged side; the more likely you are to lose, the happier you are to see randomness, so the advantaged team should avoid it
+  - VOD check: Check whether the player makes the fight random when they have the numbers
+  - Exception: He says do not double cage because someone could be in the cage.
+  - said by woohoojin (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=_NN0bXpw8xU&t=2415s)
+- **W2385** [Mindset] Fight for the space with the team (for example with the Cipher) instead of trying to find any way to control the space that avoids the gunfight
+  - When: A player uses utility to control space instead of fighting for the space
+  - Why: The real problem is the player not looking to fight for the space; controlling through avoidance with utility gives up the fight
+  - VOD check: Look at whether the player uses utility to avoid fights
+  - said by woohoojin (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=5DwFgmsGTE4&t=1865s)
+- **W604** [Mindset] Follow the order of information, then prepare, then decide how you will take the fight before the fight, then fight; listen for enemy footsteps and do not make noise that gives away your position
+  - When: In a clutch the player loses a one-on-one to an enemy such as Cipher after giving away information through noise
+  - Why: Information lets you be prepared and decide the fight in advance; at low rank players bleed information and give it away through noise, and you do not need to be perfect, but you must not make noise while the bomb is ticking because the round becomes unwinnable
+  - VOD check: Look at footsteps from the player and the enemy before each clutch fight and what the player did with the audio information
+  - Exception: He does not need perfect silence right now, only awareness that the decision to clomp footsteps near the bomb was unacceptable.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=19211s)
+- **W666** [Mindset] First prove you can be the second man and follow a teammate and trade them aggressively without fail, and only then discuss when it is appropriate not to, which may even be half the time
+  - When: The player wants to do advanced plays like watching Cipher cam, shift-walking through smoke or choosing when not to trade before mastering following and trading
+  - Why: Basics come before advanced decisions: the foundation is sand and the second story windows do not matter until it is solid; trading is the most basic fundamental thing in the game
+  - VOD check: Look at whether basic trading is done consistently before judging advanced choices
+  - Exception: Some advanced choices like shift-walking through that smoke were justifiable in that hit, but the basics come first.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=34534s)
+- **W963** [Mindset] Take fights like any other player, use agent abilities to your advantage and frag, and ego peek more
+  - When: Controller or Sentinel player in solo queue who believes they cannot take fights because the team needs their utility
+  - Why: Pros in solo queue also take fights, and the 100 plus players he coached who ego peeked more all ranked up. Role duty does not matter in solo queue
+  - VOD check: Controller or Sentinel who always backs away from fights to save utility or smokes
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=iluPU_NVrv8&t=994s)
+
+## Mini-map
+
+- **W1400** [Mini-map] Notice repeated enemy habits and exploit them in the next rounds, use the previous rounds as the plan
+  - When: When the same enemy plays the same spot every round, for example Cypher playing the same lane
+  - Why: Most players do the same thing every round on autopilot, so a read from round five is useful only if it is taken to heart in the next rounds
+  - VOD check: Check whether the player changes the plan after seeing the same enemy setup repeatedly
+  - said by charlatan, dopai, woohoojin (agreement 3); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=1221s)
+- **B0006** [Mini-map] Adapt to what the enemy is doing. Hold a read for a couple of rounds, then if they are not aggressive, move deeper or scale with your team and make your presence felt.
+  - When: Chamber is holding a passive teleport or lurk, but the enemy team has not been aggressive and your own team is the one pushing
+  - Why: You get no value from a passive position against a team that does not peek. Letting them know you are aggressive and can teleport out forces them to fight you.
+  - VOD check: Check whether the player holds the same passive position across many rounds even when the enemy shows no aggression.
+  - Exception: Against very aggressive enemies a passive hold can give value.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=TjMHDi_L9To&t=343s)
+- **B0217** [Mini-map] Paint the picture as a team: two people in mid and two at a site paint their sections; once you have painted the whole map, identify the weak side and make the call; for example the Killjoy may be putting down info utility on a site.
+  - When: Enemy shows two players in mid, two on one site and one far away with a Killjoy that has information utility
+  - Why: Mini map gives you info on all areas and you can conclude where the enemy is weak.
+  - VOD check: Check whether the player and team gather information from teammates and the mini map before choosing a site.
+  - Exception: The enemy may play passive or you can die; bots exist.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=405s)
+- **B0222** [Mini-map] Use the turret sound and mini map: if the turret is going to bed the Killjoy has to be far away, so flood in and speed up; when you know both are far away, take space.
+  - When: Defenders have a Killjoy turret sound and one defender is seen far away on the mini map
+  - Why: The turret shows where she is and a far-away Killjoy and Raina means an open space.
+  - VOD check: Check whether the player uses the sound and mini map to decide to push.
+  - Exception: The Killjoy could technically flank through mid.
+  - said by bonkar (agreement 1); coached rank: Gold 2; [source](https://www.youtube.com/watch?v=wK1Xd_nfB7k&t=675s)
+- **C0248** [Mini-map] Keep the information about enemy positioning in every round (for example Chamber always plays C so he is far from A) to know how fast he can rotate and what he will do
+  - When: Rank solo queue and you track enemy habits
+  - Why: Future rounds use this info
+  - VOD check: Check whether the player updates info
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=1233s)
+- **C0595** [Mini-map] Take a quick peek at the mini-map every time, taking brief cover if possible, even when an enemy might peek you; then decide, e.g. drop down, kill the enemy behind the box together with the Sage and then the others
+  - When: Someone dies or someone gets a frag
+  - Why: Knowing where enemies are decides the right fight
+  - VOD check: Look for mini-map checks after every kill
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=2485s)
+- **C0684** [Mini-map] Leave other fights to teammates and keep your location secret; do not smoke tower cover blindly; use a trip-style smoke to support teammates or reposition
+  - When: Spike planted, teammate fights a separate fight in a 2v3 while enemy Cipher and Reyna are near
+  - Why: You lack info about how much space enemies have
+  - VOD check: Look for smokes that reveal your location
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1091s)
+- **C0685** [Mini-map] Use enemy ultimate status to predict what enemies will do next (about 99 percent of the time) and kill the Cipher as he uses the ultimate
+  - When: Enemy ultimate status
+  - Why: It tells you their next action
+  - VOD check: Check whether the player uses ultimate info
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1175s)
+- **C0698** [Mini-map] Smoke bottom mid and rotate to help; expect Cipher to play elbow or A main alone; if you lurk or flank, walk and clear every angle as if an enemy is there until you know where all enemies are
+  - When: Two enemies seen on mid on the mini-map
+  - Why: Information from the mini-map tells you where to move
+  - VOD check: Check reaction to mini-map info
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=2074s)
+- **C0887** [Mini-map] Pay attention to where teammates are; if C long is open, focus on jump spotting C long from the site and fall back to play with a teammate such as Sage
+  - When: Teammates leave a position and the choke point on the other side is open
+  - Why: Failing to track teammates leaves a flank open
+  - VOD check: Check whether the player notices when a teammate leaves a position
+  - Look for on screen: Check the minimap when teammates leave C Long or adjacent sites to see whether the Garage player shifts attention to jump spot C Long or falls back toward a teammate.
+  - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=1299s)
+- **C1782** [Mini-map] Check the mini map for where teammates are and what utility they used, take callouts into account and hold a safer angle where the enemy actually is; after a kill, reposition (reload, then move to a spot that supports the Cypher or the other site)
+  - When: Player dies because he ignores callouts and teammates' positions, for example a teammate says enemies are in vents or a teammate passively plays mid
+  - Why: Mini-map blindness is the cause of many stupid deaths and the enemies can only be in the spots your team is not covering
+  - VOD check: Look for deaths where the mini map or a teammate callout already showed where enemies were
+  - Look for on screen: Check the minimap teammate positions and callouts before scoped deaths to verify whether the player was holding an angle that ignored known enemy presence.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=0s)
+- **D0136** [Mini-map] Listen for the camera pop, work out where the lurker is from it, and be ready for the fight there.
+  - When: Hearing audio cues such as a Cipher camera break on defense
+  - Why: The sound tells you the enemy position before you see them, so you can pre-aim the fight.
+  - VOD check: Check whether the player reacts to a camera break sound and holds the right angle.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=j2Gijc_i_E0&t=154s)
+- **W1319** [Mini-map] Look at the minimap the moment there is no danger to you, and kill or at least damage or wallbang the enemy you can see, for example the Sage
+  - When: You play a refrag role such as Brimstone behind the first entry
+  - Why: Refrag has to check the minimap; on a Reyna you are almost always first in line so this skill is not needed, but on a role like Brimstone it matters a lot
+  - VOD check: Player stands still without checking the minimap and without damaging visible enemies when there is no danger
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=6767s)
+- **W1397** [Mini-map] Check which enemy agents are one point from their ultimate; if a one-off Sage trades with you, press the advantage and push in, since she will have the ultimate and the kill is wasted if you leave
+  - When: Before and during a round when you look at the enemy ultimate points on the scoreboard
+  - Why: Ultimate economy changes what the enemy can do next round and a kill is not worth much if the enemy gets the ultimate
+  - VOD check: Check whether the player checks the scoreboard in the pre-round and reacts to enemy ultimate states
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=z7IB4I5-Og4&t=847s)
+- **W1465** [Mini-map] Infer the formation from the first agents seen, for example Astra seen in tiles means the other four are probably on the A side, and Killjoy on top mid means the other four are probably on the B side
+  - When: At the start of a round on Ascent attack when you see the first enemy positions
+  - Why: Teams assign roles by agent, so the first agent you see tells you where the others are
+  - VOD check: Check whether the player uses the agent seen first to decide which site to hit
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ex4jIdBNk7s&t=1466s)
+- **W1820** [Mini-map] Do not dry peek a site against operator money or without checking for utility, and avoid peeking out with 3v5 even if the position seems safe; an Omen anchor should not take wide peeks
+  - When: You are deciding to dry peek or push out a site with a numbers disadvantage
+  - Why: Discipline is hard but dying to a known threat such as an operator is a preventable throw
+  - VOD check: Check for pushes into sites where an enemy Operator was known or where a lone defender took a wide peek
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=DuGFgQVcuwM&t=2387s)
+
+## Movement
+
+- **C3691** [Movement] Bunny hop through it: bind jump to scroll wheel and jump again just before landing, repeatedly.
+  - When: Player walks through slowing or damaging utility like Sage slow orb or Phoenix molotov
+  - Why: Hopping keeps friction from slowing the player, speeds up passing through terrain and abilities, and takes much less damage from Phoenix fire; a Sage slow orb is crossed in two or three hops.
+  - VOD check: Check whether the player walks through slow orbs or fire instead of hopping.
+  - Exception: Bunny hopping only gives a slight speed boost that fades quickly, so it is not a major speed tool.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1ZcaoJPM2AM&t=679s)
+
+## Operator
+
+- **C0027** [Operator] Keep the Operator out, not the Headhunter; if you miss the Operator shot, switch instantly to the Headhunter to finish the enemy
+  - When: You are in a 1v1 with very low HP and hold an Operator on Chamber
+  - Why: The Operator kills with one shot while the Headhunter is the follow-up
+  - VOD check: Check weapon choice in low HP 1v1
+  - Exception: Not specified.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=280s)
+- **C0042** [Operator] Take aggressive Operator peeks and punish the repetitive defenders, since you still have a teleport to escape if you miss
+  - When: You are attack side with an Operator on Chamber and the enemy defenders are repetitive
+  - Why: Safe because of the teleport; repetitive defenders are easy to punish
+  - VOD check: Check peek frequency against repetitive defenders
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=790s)
+- **C0045** [Operator] Place the teleport toward B stairs, hug the wall and pre-aim the top for a pick on lurkers or enemies coming from the stairs
+  - When: You play Chamber on Lotus mid
+  - Why: Gives an aggressive setup against mid
+  - VOD check: Look for this setup
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=880s)
+- **C0125** [Operator] After a kill, use the wall to block the enemy execute; if enemies do not come out, take an additional pick, heal, and repick before the enemies commit to an execute or fall back
+  - When: You hold an early aim angle with the Operator as Sage
+  - Why: Both the Operator and Sage slows or wall deal with the enemy
+  - VOD check: Look for repeat picks on an early angle
+  - Look for on screen: Check whether Sage places the wall across the corridor opening after taking an early pick or blocking the execute.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ibdzEGPZGi4&t=810s)
+
+## Peeking
+
+- **D2000** [Peeking] Be more thorough: peek the near angle first, then peek the deep angle in case he is holding it; you knew the chamber was there so clear deeper.
+  - When: Defender peeking out of spawn toward a known Chamber position
+  - Why: A Chamber holding the deep line kills a player who only clears the near one.
+  - VOD check: Look at how many angles the player clears.
+  - Look for on screen: Check whether the player clearing out of B Elbow checks both the nearer edge and the deeper archway opening where the enemy silhouette stands.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iqSRkjkdqww&t=975s)
+
+## Planning
+
+- **W414** [Planning] Have one track site-level problems like a Platform anchor and anti-rush utility. Have the other track rotation speed, recon and which lanes are contested.
+  - When: Two players share calling duties on an attack
+  - Why: Separating the jobs keeps small clearing details from crowding out the decision to hit or rotate.
+  - VOD check: Check whether the next plan uses both the expected site response and wider defensive movement.
+  - Exception: Combine roles if only one player is willing to call.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YsE3IAJFxRU&t=565s)
+
+## Positioning
+
+- **C1700** [Positioning] Do not force yourself to always play inside the range of the trip and teleport; if there is a better play or an angle to hold for your teammates, do that.
+  - When: Playing near the Chamber tripwire and teleport
+  - Why: Support teammates over staying near utility.
+  - VOD check: Check positions.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=SgjIycGt7Hw&t=2066s)
+- **C2346** [Positioning] Play off angles as often as possible, especially below Immortal where enemies have poor crosshair placement and when fewer enemies are alive (lower chance of being traded), and especially on Jett, Reyna, Chamber or movement agents (Omen, Raze, Yoru, Neon); other controllers and Sentinels can create off angles with abilities (Viper wall, Sage wall)
+  - When: Deciding how often to play off angles
+  - Why: Lower ranks have poor crosshair placement and fewer enemies means fewer trades
+  - VOD check: Check for agent-appropriate off angles
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=600s)
+- **W2003** [Positioning] Assume that the enemy who ignores you knows a teammate is covering you; daddy peek (jiggle) the angle and kill the player at the window if you see her, and be willing to shoot through the wall if you do not.
+  - When: You break a turret and an enemy Omen walks away without fighting you, and you expect a Killjoy or another enemy near the window
+  - Why: Someone playing window is likely holding angle advantage on you and will let you peek out, so you should use a safe peek to bait the shot first.
+  - VOD check: Look at whether the player makes a full commit peek into an angle that a teammate is controlling instead of a jiggle peek.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=IcjjW5wOMpI&t=253s)
+- **W2332** [Positioning] Choose an angle that is higher or less expected (for example an Omen teleport onto the box next to you) so the enemy peeks into you late, and hold the area (for example Heaven) from a position they do not look at
+  - When: Playing an off angle with a Sage wall that gives the angle height but is a normal and expected Sage wall position
+  - Why: A normal Sage wall position can be found on a whim in ranked and the enemy peeks directly next to you; a high unexpected angle gives a much bigger advantage
+  - VOD check: Look at where the off angle is and whether the enemy has to check it when they enter
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=VB1FvgNfj3A&t=2663s)
+
+## Post-plant
+
+- **B0036** [Post-plant] Tuck a bit deeper and look for an off angle on the Chamber; use teleport to reposition, and do not peek out of the angle since he has to come to you.
+  - When: Omen post-plant after planting the spike, with a Chamber breaking the market door and pushing in
+  - Why: The Chamber will look at the first angle and then run to the spike, so a slightly tucked spot becomes an off angle, and you do not need to peek.
+  - VOD check: Check whether the player peeks when he has a good post-plant position with time on his side.
+  - Look for on screen: Look for the Omen tucked deeper in an off angle after the plant while an enemy comes through the market door, using teleport to reposition instead of peeking
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=xPU0EgL5pMo&t=215s)
+- **B0346** [Post-plant] Delay the ult by about 3 seconds and the Molotov by about 2 seconds, and place the alarm bot earlier into a corner.
+  - When: Using Killjoy ult and Molotov in post-plant.
+  - Why: It adds about 5 seconds on the bomb and lets a teammate (Reyna) lurk and play; using utility too early wastes it.
+  - VOD check: Check whether utility is used before the enemy commits to the bomb.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=417s)
+- **B0373** [Post-plant] Do not just sit; keep a plan and look for a pick, playing more in the open with your TP.
+  - When: Attack post-plant as Chamber after the bomb is down.
+  - Why: Just because the bomb is down does not mean the round is over; the enemy takes actions and you just sit.
+  - VOD check: Check whether the player sits passively post-plant.
+  - said by bonkar (agreement 1); coached rank: Tier 2 pro player; [source](https://www.youtube.com/watch?v=PKx2CnkLOhk&t=763s)
+- **C0040** [Post-plant] Before planting, close the doors to remove extra angles; scout with the Chamber teleport to see how many enemies rotated
+  - When: You plant after a rotate with a 2v2 or fewer players
+  - Why: Fewer angles around the plant and more info on enemy numbers
+  - VOD check: Look for door closure and scouting before plant
+  - Look for on screen: Check whether Chamber places a teleport anchor to scout enemies/angles in a low-player post-plant or retake scenario.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=720s)
+- **C0240** [Post-plant] Play patiently; the enemy is under pressure; use smokes on the spike, spam it down with the Ghost to find the Cipher before he sticks the spike defuse, switch to the Ghost for more bullets
+  - When: You are in a 1v1 post-plant with the spike down
+  - Why: The enemy has to defuse and find you
+  - VOD check: Check patience in 1v1
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=828s)
+- **C0571** [Post-plant] Stay on the Raze contact and take fights around the elbow rather than playing behind the screens; position near where you can swing with your Raze and support your Sage; reposition to the back site after finishing a fight; never play the forbidden screens area, especially if a teammate is already there
+  - When: Post-plant on Split A site after taking site control
+  - Why: The screens area is spammable by enemy utility and gets you stuck; staying close lets you trade for teammates
+  - VOD check: Check position after site take and whether the Jett is behind the screens
+  - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=677s)
+- **C0791** [Post-plant] Do not lock onto one angle; use an improvised double tower setup or hold different angles and swing together with your teammate, reset yourself when an enemy appears, and use utility like a Deadlock sensor together; you do not need a fancy setup if the spike is visible and the enemy is known to be on site
+  - When: 2v1 post-plant against one remaining enemy with a plant already down and info on his position
+  - Why: If both players stare at the same angle or only one player swings, a Spectre or Stinger enemy can win the 2v1; swinging together wins
+  - VOD check: Check whether both players hold the same angle or take separate angles and swing together
+  - Exception: Do not overcomplicate when the enemy position is already known.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=837s)
+- **C0942** [Post-plant] With high-pen weapons or utility (Sova ultimate, Killjoy nanoswarms, shock dart through the window), plant at the best default spot and spam it from long; if unsure how the post-plant will go, make an open plant visible from elbow, CT and the third area, planting in the corner nearest the teammates (site corner if the team plays from site, the elbow position if the team plays from elbow)
+  - When: A site post-plant on Corrode
+  - Why: An open plant lets you see and trade the defuse; the plant spot should match where your teammates are positioned
+  - VOD check: Check whether the plant matches where teammates are playing from
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1330s)
+- **C1183** [Post-plant] Take the off angle against the tower peek; they cannot get proper crosshair placement, and it is easier to control spray and spam enemies above you. Notice that closed doors were not destroyed, which allows you to focus on only one angle.
+  - When: Post-plant clutch on Ascent where the enemy Sage rotated from A main to short and enemy Astra is on tower.
+  - Why: Players on tower cannot place crosshair for this off angle.
+  - VOD check: Check use of off angles against tower.
+  - Look for on screen: Look for a post-plant defender taking the off angle against the tower peek instead of the standard angle, with the doors still intact so only one angle needs watching
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=435s)
+- **C1197** [Post-plant] Players rarely play on refrag potential and want to be heroes; expect it and read these plays. Cipher players often lurk alone.
+  - When: Clutch with a high chance that enemies play alone.
+  - Why: Easy to read.
+  - VOD check: Check reads.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=1030s)
+- **C1658** [Post-plant] Play slower, find out where the remaining enemies are, and do not commit to a one-versus-one with Sky once you revealed Sky is in showers and Sage on the back side; go back and fight together with teammate Killjoy. Position so you can refrag a teammate.
+  - When: Two versus two without knowing where the remaining enemies are
+  - Why: Playing together is safer than taking a 50/50 alone.
+  - VOD check: Check team positioning in small numbers.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=412s)
+- **C1874** [Post-plant] Have a plan; play on refrag potential; use teleports as fakes (for example teleport into the drop and play the opposite direction) to keep your location secret and outplay Cypher
+  - When: Numbers advantage on attack as Yoru after the plant
+  - Why: Wasted teleports with no plan lose the advantage you built
+  - VOD check: Check whether utility is used with a plan after the plant
+  - Look for on screen: In a post-plant numbers advantage on B Site as Yoru, check whether his teleport is placed as a fake/misdirection toward one exit while he holds or plays from the opposite side.
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=FTAfC4hlB10&t=1175s)
+- **C1962** [Post-plant] The teammate should have taken a half defuse because he was fully covered by smokes; do not play a one-versus-one if a full defuse can be made; the Jett should dash away to safety after killing a turret to reset before fighting Killjoy; kills do not matter, closing the round in an easy way matters
+  - When: Two versus one in which the enemy Killjoy is covered by Cipher smokes
+  - Why: The urge to get a Penta kill loses rounds
+  - VOD check: Check defuse decisions and post-fight resets
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=575s)
+- **C2180** [Post-plant] Clear or at least gain information on the B site before you commit planting the spike. Otherwise you can get spammed or walled and die
+  - When: You plant without a Harbor bubble or Sage wall
+  - Why: Without protection a planter is exposed
+  - VOD check: Plant on an uncleared site without a wall or bubble
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yfq58dRyET4&t=345s)
+- **D0948** [Post-plant] Throw the sensor on a choke point or on the spike right after taking site, then swing off its stun, especially if the enemy has no smoke
+  - When: Post-planting as Deadlock
+  - Why: It works like a Killjoy Molly on the bomb, so you can play the post-plant and swing off the stun
+  - VOD check: Check whether the sensor is thrown on the spike or choke after taking site
+  - Exception: Patch/meta dependent (2024 Deadlock buffs).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=275s)
+- **D1195** [Post-plant] Preset the orb after the fight because you know where the bomb is, throw the Molly on the bomb off the wall, spam the defuser, then drop into the orb you set earlier to pick it up and orb peek the defuser.
+  - When: Viper retake after taking a fight on Chamber, knowing where the bomb is planted
+  - Why: It uses knowledge of the plant location with geometry for a safe retake; the coach calls it a very smart play.
+  - VOD check: Check orb placement before the retake and whether Molly lands on the bomb.
+  - Exception: Exact lineup depends on the geometry.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Y28D9vMRG9w&t=378s)
+- **D2024** [Post-plant] Look for a replay straight away: throw down your teleports and swing to even up the numbers, then try to get on site; do not take it too slowly.
+  - When: Chamber is down numbers after picking up the bomb and enemies know where he is
+  - Why: Being slow got the player smoked off and the Raze did everything.
+  - VOD check: Check how long the player waits before taking a fight when behind.
+  - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=519s)
+- **W1205** [Post-plant] Use unbreakable lineups, such as a KAY/O knife that lands off the map and shows whether anyone is on the bomb without peeking; use Viper, Sova shocks and Brimstone lineups, and do not rely on Killjoy mollies because they can be broken
+  - When: You are planting and want to stall a defuse with lineups
+  - Why: Breakable util can be destroyed and gives you false info, while an unbreakable lineup that tags players tells you if a defuse is happening and whether to throw another ability
+  - VOD check: Post-plant util that can be shot or destroyed instead of unbreakable lineups, and players peeking the bomb to check
+  - Exception: The KAY/O knife only tells you if someone is there; if nobody is tagged then you know the bomb is clear.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=MSFK_Jp8Fok&t=1134s)
+- **W2131** [Post-plant] Stay tucked in mid and hold the guy who might be coming behind; do not come out; wait for a defender to come into garage and kill them for free
+  - When: Haven post-plant where your Cipher or lurker won the 50 50 at full health and the enemy does not know that there are two attackers in garage
+  - Why: Cipher is usually the fifth person in the chain and the defenders do not expect you there; if the window defender comes in garage he is easy to kill and the round conversion goes up
+  - VOD check: Look for a post-plant player who leaves cover and exposes himself in garage when his team had an optimal post-plant
+  - said by woohoojin (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=BnX10v1Zz3s&t=268s)
+- **W2408** [Post-plant] Stall but also be proactive: swing off CT or take an off angle to fight Garage instead of just spamming bullets from the back
+  - When: The bomb is down and the team plays a passive stall with Cipher bullets from behind
+  - Why: Passive play is too passive for solo queue; the whole team would have to do it for it to work and in solo queue they will not
+  - VOD check: Check whether post plant players just spam bullets from a distance or take timing swings
+  - Exception: He says he does not want a W-key push, just a more proactive play, and it could work if the whole team did it but not in solo queue.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zxgudnl0abU&t=241s)
+- **W2859** [Post-plant] Check that no single utility, such as the first Killjoy molly, or the death of one user like Viper or Phoenix, opens a window to defuse; add a backup or place it so it cannot be broken.
+  - When: You design a planted-bomb stall plan with several utility pieces that can each be shot or whose users can be killed
+  - Why: A perfect or pro enemy team who knows the setup can shoot the first molly and kill the users, leaving a gap that lets them get on the bomb.
+  - VOD check: In a post-plant, look for a gap where nothing covers the bomb because a utility was shot, broken, or its user died.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=702s)
+- **W2863** [Post-plant] Throw the Brimstone molly before the plant so it lands within about five seconds of the plant, then land the Viper molly into the orb first and the Killjoy mollies into the smoke afterward rather than first.
+  - When: You time a Brimstone molly and Viper or Killjoy mollies for a planted bomb
+  - Why: The enemies cannot easily break a molly landing in a smoke, and the order leaves no early window they can break and use.
+  - VOD check: Check the order and landing times of the molly pieces relative to the plant time.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=1865s)
+- **W2864** [Post-plant] Pre-throw the Killjoy molly and pop it early in a tricky spot with something spotting it so it cannot be broken before it activates.
+  - When: You use Killjoy mollies in a post-plant where good players can shoot them
+  - Why: High level players break thrown Killjoy mollies, and professional teams place them ahead of time for that reason.
+  - VOD check: Check whether a Killjoy molly is placed ahead of time or is thrown late in sight of the enemy.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=EbEk5sXbOOM&t=2108s)
+- **W2963** [Post-plant] Assume they are playing a retake, think how they will retake, such as a Killjoy alt, and counter it, for example with Aftershock or a Brimstone molly to deny a defuse, even sacrificing yourself.
+  - When: You plant with four or five enemies still alive
+  - Why: Radiant players recognize they are playing for retake and solve the problem right away; with a Killjoy and a Breach ult alive the retake is dangerous.
+  - VOD check: Check what the planter does immediately after the plant against a full-health enemy team.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=vW2xHNNmcRA&t=1090s)
+
+## Practice
+
+- **B0079** [Practice] Play some games on agents with no abilities (Chamber, Reyna, Jett) in ranked and only focus on gunfights, then return to Fade or Sova and use abilities only occasionally.
+  - When: Player is stuck because mechanics are the weak point and the player leans on abilities
+  - Why: Leaning on abilities avoids gunfights, so you do not practice them, and mechanics fall further behind in a spiral.
+  - VOD check: Check whether the player avoids fights and how often they bait with abilities.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=747s)
+- **C2502** [Practice] Sit with both feet flat on the floor, keep an anchor point for the aiming hand between elbow and middle forearm, and be consistent
+  - When: Aim stability and body position
+  - Why: Body stability supports aim stability and a floating arm lacks control
+  - VOD check: Not visible
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=QxtfkSMwcGA&t=630s)
+- **C2733** [Practice] Either open a new account and place again to reach Silver or Gold, or on a single account do much more aim training, improve crosshair placement, and improve positioning relative to enemies and allies; use simple agents such as Reyna, Jett, Omen, Raze, Phoenix, KAY/O and avoid sentinels.
+  - When: Player is placed in Iron and wants to rank up
+  - Why: Low ranks have many smurfs and trolls; mechanics, crosshair placement and positioning are the way out; sentinels are not needed in those lobbies.
+  - VOD check: Check crosshair height, positioning versus enemies and allies, and the agent pick.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3ioJCY4zvHE&t=792s)
+- **W3263** [Practice] Prepare against odd combos in a custom game: set up the three agents, play the setup against it, and try until you find a consistent way out
+  - When: A team uses a surprising trick that works only because opponents have not seen it, such as a Sova dart combined with Deadlock grab and Sheriff spam
+  - Why: He says it works because nobody has seen it and once you know it is coming you can play around it, and about an hour of custom practice is enough
+  - VOD check: Check whether the player has an answer for a repeated enemy setup instead of dying to it each time
+  - Exception: He admits that the gimmick is only strong in an unprepared pro match.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jIQpUEgkQWA&t=713s)
+- **W3358** [Practice] Run to full speed on the ground first, then jump and air strafe by holding W the whole time while holding D or A with a smooth aim in that direction, and hold crouch in the air; jump with the scroll wheel
+  - When: Cipher or any agent jumping onto an elevated spot or bunny hopping around
+  - Why: You do not gain speed while jumping, so get full speed first and aim smoothly because jitter kills momentum; the scroll wheel jump hits the landing frame window
+  - VOD check: Look for jumps lined up straight and slow versus air strafing around corners
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=zU8iVFo-Xzs&t=187s)
+
+## Reading the enemy
+
+- **C2441** [Reading the enemy] Use the rule of fear: enemies who were crushed on a site tend not to push it again, so shift your odds guess accordingly (here about 20 percent A, 40 percent B, 40 percent C) and also account for an enemy Killjoy ultimate, which fits A best; play C and be ready to use a fast ultimate onto A if they push A with a Killjoy ultimate
+  - When: You have just destroyed an enemy push on one site on Haven
+  - Why: Solo queue players are afraid to push where they were just demolished
+  - VOD check: Check whether the defender re-rolls position after crushing a push
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=775s)
+
+## Retake
+
+- **C0299** [Retake] Wait for the utility instead of peeking out early
+  - When: Retaking with a teammate while the enemy has a Killjoy ultimate or other utility
+  - Why: Patience on retake keeps you from dying to utility
+  - VOD check: Check for early peeks before utility is ready
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=985s)
+- **C1221** [Retake] Take space in lamps with the teleport to safely engage. Shotguns let you close the gap in lamps. Shoot or avoid the trap. During a defuse, pressure the Cipher with utility instead of doing nothing, and use the reset trademark as a reveal. If a Cipher uses both cages, close the gap through smokes and delete him with the Judge.
+  - When: Retaking A site on Bind with a Judge while the middle of the site is blocked by a wall.
+  - Why: Teleport escape makes it less risky.
+  - VOD check: Check retake utility use.
+  - Look for on screen: Look at the retake start for the spike planted icon, then check the minimap for the player moving into lamps with the teleport and using utility on the Cipher; check the Judge used after closing the gap.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yh9Z5TpD5o8&t=918s)
+- **C1593** [Retake] Use the trademark as an aggro and scouting tool to reveal enemies and clear angles, including through enemy smokes, then move out without worrying about those angles. Reset your teleport before the retake so you have it for the site.
+  - When: Chamber on a retake with no need to flank or lurk
+  - Why: Revealed enemies let you cross faster and fight with known positions.
+  - VOD check: Check whether the trademark sits unused while the team retakes.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=7s)
+- **C2299** [Retake] Throw a default smoke, teleport into it, help Fade kill Sage, or wait for the Chamber below the window, drop on him, kill him and take the gun, then go to Sage; always keep the play of teleporting around the window area in mind
+  - When: Omen on Bind B side when Fade and teammates are in trouble against Chamber and Sage
+  - Why: Window teleport lets Omen outmaneuver enemies on B site
+  - VOD check: Check if Omen has a plan of using the window teleport when the team is in trouble
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=HQblkTiowns&t=201s)
+- **C3169** [Retake] Wait for the smoke to disappear and push together; do not tap the bomb or push into the smoke; expect Killjoy to push out
+  - When: Enemy Killjoy is likely in a smoke after you threw lots of utility
+  - Why: The enemy can rotate around in smoke and the push loses the round
+  - VOD check: Check what the team does after utility
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=2851s)
+- **D1531** [Retake] Keeping the wall up while waiting for your teammates is fine, but once the retake starts be ready to break it, ideally right after the first fight or kill. Breaking the wall removes some of the crossfire or creates pressure on the other side.
+  - When: Retaking B on Split as Sage with the mid wall up and enemies in a crossfire
+  - Why: The enemy is thinking the same thing and has a crossfire set up; the hardest part of the retake is that crossfire, and the wall keeps you funneled into one spot.
+  - VOD check: Check when the Sage breaks the wall during a retake and whether teammates are funneled into one spot.
+  - Look for on screen: Look for red arrow or wall overlays in the review and check the position of the Sage wall relative to the two firing angles. Check that the wall is broken after the first fight or kill rather than kept as the retake starts.
+  - Exception: If you have Raze or Breach to clear backside, keeping the wall up can be good. Here the comp was weak with no Raze, Jett or initiator but had good stopping power.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=322s)
+- **D1532** [Retake] Look B main first, then swivel to backside, since the first player to peek B main is exposed to the full B main while backside cannot yet shoot the teammate. Wait until your Astra is deeper, or jiggle the angle, before you hold the left.
+  - When: Entering B main on a retake on Split, where the Sage is first to peek an angle
+  - Why: The split crossfire exposes the first peeker to one angle at a time, and the box player cannot see B main through the wall.
+  - VOD check: Check which angle the Sage clears first and whether teammates fall back and she is baited.
+  - Look for on screen: Check where the crosshair goes first when entering B main from the retake side (full B main lane before backside) and whether the Sage waits for Astra or jiggles before committing.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=485s)
+- **D1920** [Retake] Throw utility to get the enemy's attention (mollies, wall or orb) so you can close the distance while the flank comes; mollies that imply the retake make enemies come out.
+  - When: Retaking a site against a Chamber looking for a peek
+  - Why: With no pressure on the retake the enemies feel safe and aware of the flank, and a wall makes them scared and pushes them out.
+  - VOD check: Look for retakes with no pressure that die on the flank.
+  - Look for on screen: When retaking through the Mid Top arch tunnel against a Chamber, check whether utility (wall, orb, or molly) is used to pressure the archway line before committing to the dry peek.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=438s)
+
+## Retakes
+
+- **C0093** [Retakes] Have Brimstone or Raina clear garage and you hold inside. Do not walk into the garage with the Operator
+  - When: A 3v5 retake where you hold the Operator on Chamber
+  - Why: One dead-zone shot reveals you and you lose the Operator; you have no info on whether someone is there
+  - VOD check: Look for the Operator holder clearing a dark corner alone
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=632s)
+- **C1470** [Retakes] Use the camera to scout not only the site but also logs and main, pick it up to reset it (it returns in about 15 seconds), cross with a cage, pick up a dropped Vandal, use a trip inside the cage so enemies cannot surprise you, refrag teammates from cover, and use the camera as bait.
+  - When: Retaking with Cypher on a site
+  - Why: Efficient utility use gets easy kills.
+  - VOD check: Look for a retake with scout, cage, trip and refrag.
+  - Look for on screen: Check whether the retaking Cypher scouts the stairs, window, and site lanes with camera/cage before crossing and refragging from cover.
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1624s)
+- **C1988** [Retakes] Use the ultimate to reposition to a spot where you can snipe, ideally a deeper spot so enemies do not know where you teleported. Predict where enemies will be pushed by your teammates' ultimate, and then use paranoia to take sensor-tower control and a shallow smoke at the choke so you can play inside it
+  - When: Retaking a site with an Operator, enemies have planted and you have Raze or Killjoy ultimates to use
+  - Why: Hidden position adds pressure and lets you use the Operator to snipe from city or tower
+  - VOD check: None noted.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=745s)
+- **C2016** [Retakes] Cancel the ultimate teleport if it is not helping and play a proper 2v2 retake together with Cipher. Use the information from the Cipher ultimate to read where Killjoy planted and where Reyna will reposition, and smoke so that Cipher can cross safely and you can pick Reyna before she enters the smoke
+  - When: You are in a 3v2 retake after an A-side loss, you own only an Operator and a shorty, and your Cipher is weak
+  - Why: Using info and smokes wins the fight; the ultimate teleport still adds mental pressure
+  - VOD check: Retaker teleports alone with a weak weapon instead of playing with a teammate
+  - Look for on screen: Check on the tactical map whether the Omen places a smoke to block the enemy sightline for a teammate retake rather than solo teleporting.
+  - Exception: Using ultimate to apply pressure was a debatable trade-off by the coach.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=205s)
+- **C2022** [Retakes] Use your smoke on a choke point to isolate an enemy Sage alone on the site, placing the smoke deeper toward A main than the coach did. If you are left in a 2v1 do not wait for the teammate to tap the spike
+  - When: You retake a site on Fracture as Omen (Brimstone is a better controller there but Omen works below Immortal 1)
+  - Why: A misplaced smoke gave up the advantage
+  - VOD check: Smoke placed too shallow on the site choke
+  - Look for on screen: Check where the Omen smoke lands relative to the site choke near A Drop and whether it is too shallow; look for the Sage left alone on site and the smoke sitting deeper toward A main
+  - Exception: Omen is weaker than Brimstone on Fracture; works up to Immortal 1.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=410s)
+- **C2058** [Retakes] Disengage, do not plant the spike, go back, regroup and reset the round if you have enough time and cannot destroy the Killjoy ultimate
+  - When: On attack you did not plant yet, and the enemy Killjoy uses her ultimate on the retake
+  - Why: Planting under the lockdown ultimate gives enemies a huge space advantage after the kill
+  - VOD check: Team plants the spike under the lockdown and loses
+  - Exception: If you can destroy the ultimate or lack time, plant.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=800s)
+- **C2059** [Retakes] Be extremely adaptive, think two steps ahead and use your full brain capacity. Be creative with your utility to isolate gunfights and close the gap. For example smoke on top of the site but teleport onto the Sage wall to make enemies think you went into the smoke. Be willing to tank one shot of the Sova ultimate to full defuse and use shrouded step to escape the second shot
+  - When: You are in a 1v2 retake as Omen with only a Judge
+  - Why: Fakes make enemies guess where you are
+  - VOD check: Retaker walks in without using fakes
+  - Exception: The play was risky.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=866s)
+- **D1780** [Retakes] Do not flash through a Harbor wall or a deep cage; fight somewhere else instead of the flash through.
+  - When: You retake against a team with Harbor wall and a Cypher cage
+  - Why: Harbor slows you down and a cage makes sound and lets them spam you, so flashing through them is bad on retakes.
+  - VOD check: Check whether retakes are flashed through those utilities.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=emZleioO_bk&t=520s)
+- **W2742** [Retakes] Do not rush out; keep looking for the remaining enemy who could be at several known positions such as tiles or top mid
+  - When: Defender or retaker after clearing a site where all visible threats are dead but a player like Killjoy is unaccounted for
+  - Why: Even if you are blind and no one else is alive, an unknown Killjoy could be in one of several positions and punish a rush
+  - VOD check: Player rushes onto a site after a kill and dies to an unaccounted enemy in a standard position
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=G1rWVGNbfEw&t=2618s)
+
+## Risk taking
+
+- **C0284** [Risk taking] Only take risky off angles when you have an escape, for example knife running into an enemy smoke before a Killjoy ultimate goes off
+  - When: Taking a risky off angle against enemies leaving a smoke
+  - Why: Surprising enemies for easy frags is worth a risk when you can survive a failure
+  - VOD check: Check that each risky play has a clear fallback or reset route
+  - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=383s)
+
+## Rotations
+
+- **C2031** [Rotations] Make rotations meaningful and slower until you are 100 percent confident where enemies commit. Do not over-rotate the whole team. Rotate to A but do not fully commit to the site if enemies probably took it already, keeping retake potential instead of map control when you have a numbers or economy advantage
+  - When: You defend Lotus, enemies first hit B site, and you have no information-gathering Sentinel such as Cipher or Killjoy
+  - Why: Over-rotating leaves the other site open
+  - VOD check: Several defenders abandon a site after only the first contact on the other site
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rvRABXGw3AU&t=40s)
+- **C2038** [Rotations] Do not rotate on first contact if there is no reason to. Look at the mini-map and see unprotected areas; anchor the other site in case they rotate back or lurk. If teammates have trouble defending, run toward them if they revealed all enemies there
+  - When: You hold a site where your teammates stopped the push and you have no idea where the rest of the enemies are
+  - Why: Good decision making and game awareness win many easy rounds
+  - VOD check: Defenders rotate away from a site on the first contact and leave it empty
+  - Exception: If teammates are struggling, join them.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rvRABXGw3AU&t=370s)
+  - ⚠ Coaches disagree: Ignore the anchor and rotate fast versus anchor the other site.
+- **D1465** [Rotations] If you rotate to A and see nothing, walk through and push the A smoke to confirm 100 percent that they are not there, so your teammates can rotate from B. As Jett with smoke up, wait in the corner for the smoke to fade and then push short; with no smoke, instantly push short. An initiator gets info with util, and the anchor on the other side pushes to contain.
+  - When: Rotating to A and seeing nothing at the A entrance
+  - Why: Confirming that A is empty lets your teammates leave A, rather than rotating blindly.
+  - VOD check: Check if the rotator checks A before leaving.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6QmdXcRYGbg&t=291s)
+- **D1544** [Rotations] Be the mid player on the rotate: use the drone to clear the lurker space around mid, then sync up with your Sage or teammate; if you have no drone, go with a teammate and double up to clear it
+  - When: Sova or a Drone and Dart agent rotates from A site toward mid
+  - Why: Clearing the lurk space on the rotate keeps the team from being flanked and lets the team trade
+  - VOD check: Look for rotators moving into mid alone, without checking or clearing the lurk space and with no teammate nearby
+  - Look for on screen: Check on the minimap whether a player rotating from A toward mid clears the mid/lurk lane instead of moving straight through unassisted.
+  - Exception: If your duo is aware and rotating with you, a simpler route works.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=0EDL5ljsKqY&t=372s)
+- **D1904** [Rotations] Look at the minimap before you rotate, and if the stalling power on the other site is good stay on your lane for info or push up to hold it; rotate only if there is no wall or smoke, and even then prefer the flank to keep lobby control.
+  - When: Defender about to rotate to the other site while utility (Sage wall, smoke) is stalling the enemy on the other site
+  - Why: Stalling utility on the other side buys time, so leaving early gives up your own lane for nothing.
+  - VOD check: Check whether the player looks at the minimap and sees stalls before leaving.
+  - Exception: If Sage did not wall and there is no smoke, you may rotate with the Operator.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=N6jw-JWhFCM&t=40s)
+- **D2044** [Rotations] Rotate toward Screens and then wall off and play with the Classic (and wall off Maze), instead of rotating through rafters; rafters is good if you have a Deagle.
+  - When: Sage rotates from the site to cover with no one watching mid
+  - Why: Walling off Maze slows the enemy completely.
+  - VOD check: Check Sage's rotation routes.
+  - Exception: Rafters is fine with a Deagle.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=203s)
+- **W1281** [Rotations] Rotate fast and be at every fight; the only way to win every round is to be at the fights, and if you are rotating late because of anchor worry or a lurker, you are last in the rotate which is bad
+  - When: You are on defense and the enemy hits a site
+  - Why: At this elo the lurkers are not a concern; being too worried about anchoring gets you to the fight too late
+  - VOD check: Rotation arrives after the enemy has already planted or already won the fight
+  - Exception: He says this is a decision for this elo, and the round lost by arriving late must be considered an L.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=3274s)
+- **W1785** [Rotations] Let the enemy fake you the first time: rotate to the called site and ask your team to pick up the other; then start reading their fakes
+  - When: Solo queue and you see enemy info, such as a Chamber mid and a Sova dart on A
+  - Why: Solo queue teammates may not coordinate, and it is better to learn how they play after letting them fake once
+  - VOD check: Player stays on a site against info or rotates late after an obvious A pressure
+  - Exception: If they fake and win the round, then you start reading into it.
+  - said by woohoojin (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=0tyl6jLyZ1k&t=462s)
+- **W2521** [Rotations] Take the route that lets your teammate leave their site immediately and tell them you have it (for example, say you have B), even if the route is longer on paper.
+  - When: Rotating from one site to another as a controller or sentinel while the other site has a teammate (Haven example, Icebox boiler similar)
+  - Why: Both rotations run in parallel, so help arrives at A in about 5 seconds instead of about 8 seconds when the other player has to stay to guard the mid lurk; lower-rated games lack this call.
+  - VOD check: Look at rotations where one player has to wait at their site because no one told them the site is covered, or where the rotator goes through spawn.
+  - Exception: Applies only if the enemy has no real lurk threat; the controller and sentinel must know who the enemy lurker is and how often they lurk.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9T3gaFZoN-Q&t=363s)
+- **W2635** [Rotations] Stay relaxed and ready to rotate, and rotate only when it is clear the enemy has hard committed to the other site
+  - When: Sentinel has four teammates on the other site and the enemy is not hard committed to the Sentinel's site
+  - Why: The Sentinel has four teammates on the other side, so rotating early is not needed until the commit is clear
+  - VOD check: Look for Sentinel rotations that happen before a hard commit or after it was obvious
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VIT7FwQtC_Q&t=842s)
+
+## Sage
+
+- **D2040** [Sage] Throw a more aggressive wall so teammates can go for kills; a defensive wall only makes them hold your site, while the aggressive one lets them cross and take more fights.
+  - When: Sage on Icebox defense when the team is down 4v5
+  - Why: The aggressive wall is how a down-numbers team makes plays.
+  - VOD check: Look at where the wall is placed in relation to the numbers.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=0s)
+- **D2041** [Sage] Throw your slows when delaying, and look only at the minimap and time your swing off your teammate's contact and callouts.
+  - When: Sage delaying a hit on Icebox with slow orbs
+  - Why: Slows are crucial for delay, and a swing off a teammate's contact makes your situation less claustrophobic.
+  - VOD check: Check whether Sage slows are used and swings are timed with teammates.
+  - Look for on screen: Look for Sage throwing slows before the delay and swinging off a teammate's contact call, not early
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=39s)
+- **D2042** [Sage] Throw the backside slow using the line-up (stand against the wall, aim at the top of the beam and throw) so teammates cannot be swung from backsite, and then get the wall back here; always do this backside slow when scaling A.
+  - When: Sage scaling A on Icebox with teammates
+  - Why: It stops an enemy swinging at your teammates while they scale, and lets you get the wall down.
+  - VOD check: Look for lineups on slows on this map.
+  - Look for on screen: Look for the standing spot against the wall, the crosshair on the top of the beam when the slow orb is thrown, and a backside slow thrown every time the team scales A
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=117s)
+- **D2043** [Sage] Show presence in mid instead of peeking B; peeking B rarely gets a kill because nobody pushes B, but mid gets kills from the person pushing.
+  - When: Sage wants to peek for info or a pick on defense
+  - Why: Mid is where enemies push so the information and kills are there.
+  - VOD check: Look at where Sage peeks and whether it gets anything.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=158s)
+- **D2046** [Sage] Place the wall straight (not diagonal) at the gen so attackers cannot get the angle on Screens, and then slow the right side after a fight; hold the slow.
+  - When: Sage walling the attackers scaling on Icebox
+  - Why: The straight wall keeps the angle off Screens and lets you tuck and play around.
+  - VOD check: Look at the wall shape and slow timing.
+  - Look for on screen: Look at the wall shape: it should run straight across the lane at the gen, not diagonal, so attackers cannot get the Screens angle, and then check for a slow on the right side
+  - Exception: You can leave a gap in the wall.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=404s)
+- **D2049** [Sage] Take the fight mid and call it, for example slow mid and double walk down, or trade the lurker and then Rez; it is powerful because they rarely go heavy mid.
+  - When: Sage with Resurrection on defense
+  - Why: You can kill or trade the one lurker and resurrect.
+  - VOD check: Check how Resurrection is used.
+  - Exception: Do not do it if they are heavy mid.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=600s)
+- **D2050** [Sage] Wall directly beneath yourself on Top Screens or at Maze so the enemy thinks you are closer and checks the wrong spot; tuck in the corner and hide.
+  - When: Sage on Top Screens
+  - Why: The enemy checks a closer spot because of the wall.
+  - VOD check: Look for a wall placed under the player.
+  - Look for on screen: Look for a Sage wall appearing below the player at Top Screens (or at Maze) on the minimap and the player tucked in the corner.
+  - Exception: Coach saw this from Austin.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=640s)
+
+## Sentinel
+
+- **W083** [Sentinel] Use a fixed visual height reference and test both crouching and jumping underneath or over it.
+  - When: Reproducing a Cypher trip from a pro VOD
+  - Why: A tiny anchor shift can change the wire angle and leave a bypass.
+  - VOD check: Test both bypasses from the enemy side.
+  - Exception: A deliberate combat trip can have a different goal.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=leypoxRAvKk&t=1170s)
+- **W172** [Sentinel] Camera-check or jump-spot the suspected angle before committing when time permits.
+  - When: Cypher takes repeated dry 50/50 swings with camera available
+  - Why: A precise location can convert an open duel into a pre-aimed one.
+  - VOD check: Check whether a ready camera had vision and whether the player acted on the information.
+  - Exception: Using the camera can lose an immediate trade timing.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=iU2X1v8wMfY&t=1588s)
+- **W213** [Sentinel] Let the camera see less of the approach than your gun can cover on the swing.
+  - When: Setting up a Cypher post-plant camera for a contact swing
+  - Why: Late camera contact catches the opponent away from safety instead of letting them retreat to remove the dart.
+  - VOD check: Trace the camera’s first detection point and the player’s shot to that point.
+  - Exception: A pure early-warning flank camera has a different purpose.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ZqA1jVWFwOU&t=1122s)
+- **W232** [Sentinel] Angle the camera so it sees a wide spawn exit and swing once the retaker is in open ground.
+  - When: Cypher is setting up a post-plant swing off defender spawn contact
+  - Why: A tag too deep in spawn lets the defender remove it safely and restart the retake.
+  - VOD check: Check where a tagged retaker can first get behind cover.
+  - Exception: Use a wider warning line if nobody can act on the contact.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ZqA1jVWFwOU&t=1174s)
+- **W350** [Sentinel] Bias the trip toward the sideways launch path around the window frame and test it in a custom game.
+  - When: Cypher expects Raze to satchel out of Hookah
+  - Why: The overhead obstruction can force a lateral exit that misses a wire aimed only at a normal drop.
+  - VOD check: Compare the wire height and angle to the airborne path.
+  - Exception: Recheck current collision, wire mechanics and alternate exits.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=aYo6E5ag0Ho&t=450s)
+- **W386** [Sentinel] Place the reachable anchor so destroying it pulls the attacker’s crosshair away from the intended swing.
+  - When: Cypher is setting a wire near Drop and plans to peek on the break
+  - Why: An anchor aligned with the defender lets the attacker break the wire and hold the peek with minimal adjustment.
+  - VOD check: Trace the attacker’s aim from the easiest visible anchor to Cypher’s position.
+  - Exception: Check both anchors and account for utility that destroys wires without aiming.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=leypoxRAvKk&t=2431s)
+- **W407** [Sentinel] Test turret coverage from Boiler, an Alarmbot under Tube and a Nanoswarm available for plant denial.
+  - When: Killjoy needs a repeatable setup covering Mid and a plant threat
+  - Why: The utility separates two information jobs and keeps a response for the plant.
+  - VOD check: Check the devices’ live ranges and which routes are actually seen from the setup.
+  - Exception: Verify current terrain and ability ranges before using this historical setup.
+  - said by woohoojin (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=J8wO-mv3kyk&t=1430s)
+- **W418** [Sentinel] Plan an information cue, a favorable first fight and a way to survive or threaten a second kill.
+  - When: The anchor’s rush response depends on winning an even duel at the choke
+  - Why: A rushed site can collapse after a single trade if the anchor has no second action.
+  - VOD check: Check for a planned response to multiple enemies and an exit after the first kill.
+  - Exception: Do not impose a two-kill quota when delaying or retreating is the stronger play.
+  - said by woohoojin (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=iU2X1v8wMfY&t=1614s)
+
+## Set plays
+
+- **W321** [Set plays] Stay unseen while attackers scale, then use the plant start as the shared signal to collapse.
+  - When: Practicing a coordinated hidden site flood with Cypher camera coverage
+  - Why: The camera supplies information without revealing the stack and the planter briefly cannot fire.
+  - VOD check: Check the first exposure against the plant sound and the other defenders’ readiness.
+  - Exception: This was a team challenge. Abandon it if the setup is detected or camera information disappears.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Ef8MotGIJIA&t=2026s)
+
+## Settings
+
+- **C2590** [Settings] Put movement abilities (Jett dash and updraft, Raze satchel, Reyna dismiss, Chamber teleport) on mouse buttons and keep non-movement equip abilities on nearby keys like Q.
+  - When: Binding movement abilities
+  - Why: A movement ability on a far keyboard key makes you twist your fingers, miss the direction key, and dash the wrong way; on the mouse you can dash freely while WASD stays untouched.
+  - VOD check: Check for mistimed or wrong-direction dashes caused by finger gymnastics.
+  - Exception: Ability one can sit anywhere as long as it can be pressed instantly mid-fight.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kVz5yH3q6s8&t=628s)
+
+## Smokes
+
+- **D0338** [Smokes] Throw a deep short smoke so the Killjoy can hold short, and have the long player fall back and double hold short. Without the smoke you cannot hold it.
+  - When: Defending when you spot an attacker early and know two are crossing
+  - Why: The attackers cannot be on the line yet, and the smoke lets the defenders double hold short.
+  - VOD check: Check the position of the deep short smoke and whether a second defender falls back to short.
+  - Look for on screen: Check whether the controller places a deep A Short smoke on Haven when two attackers are spotted crossing so Killjoy and a second defender can hold short.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=466s)
+- **D1006** [Smokes] Throw supporting smokes with intent beyond standard smokes: for example on Ascent A with a B rush smoke back site B so your A anchor can stay alive, or flood smokes in front of spawn by stairs so a CT player can run out and help
+  - When: On defense when a site is attacked and your teammates are fighting
+  - Why: A midsite smoke implies teammates fight on site and a flood smoke implies they run out of spawn to help, which simplifies the game and helps teammates directly
+  - VOD check: Check whether smokes are placed to support specific teammates
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=140s)
+- **W1880** [Smokes] Prefer the deeper smokes, not the close ones
+  - When: You are attacking Bind with a big gun advantage and no Sage on the enemy team, and you are deciding where to place smokes
+  - Why: Close smokes give the enemy counterplay, because they can use a pop flash to close the gap and find cheap kills
+  - VOD check: Check where the smokes land relative to the enemy positions and the economy situation
+  - said by woohoojin (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=EXH0UJbgFlc&t=391s)
+- **W287** [Smokes] Learn a B Main orb from the Mid route that lands at the same useful choke depth as the anchor setup.
+  - When: Viper wants to contest Mid while still covering B Main
+  - Why: The convenient pre-round barrier placement can leave attackers too much freedom at the smoke edge.
+  - VOD check: Inspect the landing and whether it preserves the intended B hold while Viper moves Mid.
+  - Exception: Recheck current barrier placement and agent mechanics in a custom.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0VLyBGR5sNA&t=1360s)
+- **W3343** [Smokes] Use a smoke when it makes them walk into kills, because the enemy cannot easily leave once committed
+  - When: Defense where the enemy is committed to the hit with their own utility such as a Killjoy ultimate
+  - Why: The smoke increased the odds of kills; Astra could trade one smoke for two of the enemy's
+  - VOD check: Look at defensive smokes against committed hits
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=H10xa0GmjPc&t=1901s)
+
+## Space control
+
+- **W3051** [Space control] Use utility first, such as a dart, and take space only if no one is there; do not just swing.
+  - When: You want to take more space and an enemy Chamber could be holding it
+  - Why: Peeking without information gives a Chamber a free shot at about 70 percent and he teleports away, so you kill him zero percent of the time.
+  - VOD check: Player swinging into a Chamber position with no utility.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=JOqLLnNrHiE&t=548s)
+
+## Strategy
+
+- **C3187** [Strategy] Work out where the enemies play, and attack the site where the worst or mispositioned agent is, for example the site with no Cypher or Killjoy where the enemy Reyna is alone
+  - When: The first four to five rounds
+  - Why: Looking for holes in the enemy setup gives easy rounds; the coach admits he missed this and never abused B
+  - VOD check: Check if the team keeps attacking the same site and compare with enemy positions
+  - said by charlatan (agreement 1); coached rank: Immortal 3; [source](https://www.youtube.com/watch?v=hBRre1WR73s&t=843s)
+
+## Teamplay
+
+- **C0090** [Teamplay] Play with the team: do not take unnecessary 50/50 fights or overextend. Let a teammate make first contact (bait with the Brimstone) and play refrags together. Save your weapon for the next bonus round
+  - When: You hold Chamber with a damaged weapon investment and your Brimstone and Gecko teammates are nearby
+  - Why: Enemies with a Sheriff can kill you with one body shot at 47 HP; being first contact is a bad trade. Losing the weapon forces a bonus round with weak guns and your clutch chance drops to about 10 to 20 percent
+  - VOD check: Look for solo fights taken while teammates are not in position, and weapon loss from over-extending
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=437s)
+- **C0416** [Teamplay] Follow up your teammate and do not leave them alone; rotate with the knife out when the timing is gone
+  - When: A teammate Chamber is fighting and you are nearby
+  - Why: The coach calls not following the Chamber a huge mistake
+  - VOD check: Check the distance to the teammate
+  - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=483s)
+- **C1987** [Teamplay] Support the most aggressive teammate who you know will take a fight or space. Instead of an aggressive gamble, do a default switch smoke to kill a Cipher camera or trap and let your Sova push faster into the site
+  - When: You are a support agent (Omen or Sova) with an aggressive duelist taking site control alone
+  - Why: The duelist was overexposed and died alone because the support was focused on the unscouted flank, and then the Sova died to a flanker
+  - VOD check: Duelist takes space alone while Omen and Sova are watching elsewhere with no support
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=655s)
+- **C2215** [Teamplay] Play a bit slower. Do not swing a 50-50 fight alone without knowing where the enemy Jett is. Option one: flash enemies in the generator and play with the Reyna, or throw a smoke and a fake teleport so enemies do not know where you are, then kill Killjoy together. Option two: wait for Reyna to arrive, use a smoke and flash, and engage together. Never take that fight alone with a Bulldog
+  - When: You are in a 2v2 scenario with a Killjoy enemy and your Reyna teammate
+  - Why: Playing with a teammate wins fights
+  - VOD check: Omen swings a 50-50 alone
+  - Look for on screen: Check whether Omen waits to coordinate with the teammate on the right using smoke/flash/fake TP toward generator rather than swinging a 50-50 fight alone.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=830s)
+- **C2217** [Teamplay] Start a one-way smoke on mid to short. If your teammate is alone, use the ultimate to reposition towards the Killjoy and help her. Your primary focus on Ascent is defending short and garden, which were fully open in the match
+  - When: You are an Omen on defense and enemies move from mid to short
+  - Why: Passive play gives enemies space and control
+  - VOD check: Omen ignores a lone teammate
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=jsLPKxu6cYo&t=976s)
+- **C2351** [Teamplay] Do not waste time: if teammates are already pushing the angle you hold, push with them or rotate to another position; if teammates keep dying to bad fights (such as Ascent mid) figure out how to support them with presence and utility; if an enemy Killjoy has an ultimate on attack at Ascent take full control of A and B main; if you know all enemies go the opposite way take more map control or rotate to your team
+  - When: Deciding between aggressive or passive
+  - Why: Being useful to the team beats passive holding; the level of aggression depends on agent, rank, map, team and earlier rounds
+  - VOD check: Check whether the player is sitting on an angle while teammates have moved
+  - Exception: Solo aggressive plays with Cypher or similar are risky.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=919s)
+- **C2352** [Teamplay] Play with the team with trade potential (someone to trade you or bait); solo plays are fine when you think they benefit the team, for example Omen on Bind smoking an enemy Chamber's position after the spike is planted on A and flanking; do not be a passive potato because you learn by failing
+  - When: Playing solo versus with the team
+  - Why: Playing together gives trades and you learn by trying
+  - VOD check: Check for solo plays with no trade support
+  - Exception: Solo plays with controllers and Sentinels such as Cypher are poor.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=q5ZYUnfQVok&t=1000s)
+- **C3157** [Teamplay] Wait for the Omen and Sage and push together instead of pushing one by one
+  - When: Pushing a site after a numbers advantage
+  - Why: Everyone pushing alone loses an easy 3v2
+  - VOD check: Look at spacing in the push
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=vNGMuCJqFMc&t=1664s)
+- **W864** [Teamplay] Follow the first player out, fight at the same time as them, and after taking shots on an enemy knife out and run up into their face instead of routing behind alone
+  - When: Attacking with a numbers advantage, for example following the Sage out of the choke
+  - Why: The enemy is busy with your teammate, so running at them is safe. Avoiding the fight and routing behind exposes you to the flanker. Fighting head on is only bad when you lack numbers
+  - VOD check: Player who has teammates fighting nearby but loops around away from the fight, or hangs back and gets flanked
+  - Exception: When you do not have numbers, fighting head on is bad.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mIf6sqEH7uE&t=85s)
+- **W928** [Teamplay] Trust that they cleared the angle. Do not check for it. Look at your mini map, plan your utility, and go for the plant
+  - When: Your duelist or Sage runs out first and you are the next player in
+  - Why: Professionals trust their teammates this way, and even if you die to a missed angle this is a good habit for long-term climbing, even though solo queue teammates have taught you otherwise
+  - VOD check: Player who stops to check an angle a teammate just ran past, or spends time re-clearing it
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=j01wsPa1kek&t=1248s)
+
+## Teamwork
+
+- **C1670** [Teamwork] Do not take risky rep to kill an enemy Killjoy; fight together on refrag potential.
+  - When: Five versus three with Raze and Ascent attackers
+  - Why: You can easily win together.
+  - VOD check: Check team fights.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=GohSIImSI2A&t=948s)
+- **C2757** [Teamwork] Drop the spike to the safer ally before going through the danger zone.
+  - When: Spike carrier is about to go into a more dangerous mid area with a safer ally like Sage nearby
+  - Why: The carrier is in higher danger and can die and lose the spike, which actually happened.
+  - VOD check: Check whether the spike carrier dies in mid and the spike is lost.
+  - Exception: Coach also praises always carrying the spike and playing around it, so do not hand it off lightly.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=486s)
+- **D1962** [Teamwork] Push up with your teammate (double flank) instead of teleporting back, so you keep your space and can trade; a rotate teleport that goes backward gives no benefit.
+  - When: Teammate pushes a lane and the Chamber holds the angle then teleports backwards when the push starts
+  - Why: The TP back loses space, and if the teammate dies you have to run all the way back, while pushing with him lets you trade and keep the space.
+  - VOD check: Look for a Chamber who teleports backward when a teammate pushes.
+  - Look for on screen: On Icebox B site around Yellow, check whether Chamber pushes forward up the lane with the teammate visible ahead instead of teleporting backward when the push begins.
+  - Exception: A teleport helps if you are going toward another contested area.
+  - said by dopai (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=xephTD04G_w&t=41s)
+- **W765** [Teamwork] Put the teleporter in a spot to deal with the expected flank before the push.
+  - When: Pushing with the team as Yoru when you have no trip or Cypher on your side.
+  - Why: The enemy will take space and flank, so be prepared before it happens.
+  - VOD check: Look at where the teleporter is when the team starts the push.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=2nKKFWd4DRE&t=838s)
+
+## Trading
+
+- **B0153** [Trading] Move left toward your teammates so you are tighter and your spacing is better; the number one priority is to play with and off your teammates, and jump corners with a movement speed boost.
+  - When: Player stands far right on a site while the team swings left to fight a Chamber
+  - Why: Spacing of 0.2 seconds instead of 2.5 seconds between you and teammates is a massive difference; you cannot help when you are far away.
+  - VOD check: Measure the distance between the player and teammates when the team swings.
+  - Exception: The player is not wrong about the corner threat, but position is the problem.
+  - said by bonkar (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=0K-ZJEXSvIg&t=576s)
+- **B0275** [Trading] Fight with your teammate instantly: if the Chamber is shooting, jump the next angle and shoot aggressively; stop thinking too much and go.
+  - When: Teammate is spraying in a fight and the player is moving away toward city spawn
+  - Why: Backing away while the teammate goes forward makes the teammate die alone.
+  - VOD check: Check the direction of movement relative to the fighting teammate.
+  - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=757s)
+- **C1180** [Trading] Retake together with a teammate such as Jet instead of gambling on him staying alive. Use your grenade to deny at least one angle on the bomb site and then hit the timing for the retake.
+  - When: A retake on Ascent where an enemy Sage walled the CT and destroying the wall takes too long.
+  - Why: In ranked solo queue it is better not to gamble on a teammate staying alive and use him to fight together.
+  - VOD check: Check whether the player retakes alone or in sync.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kCJXV4z34vo&t=290s)
+- **D1417** [Trading] Stay paired with your teammate so that when the Skye dies to the Cipher you can trade instantly. Initiators should also use util for something, such as the eye for main control.
+  - When: The player rotates away from a teammate early in the round
+  - Why: Being next to a teammate lets you trade; rotating alone loses the trade.
+  - VOD check: Check distance between the player and his partner when the partner dies and whether a trade happens.
+  - Look for on screen: Early in the round in connectors like Haven A Link, check on the minimap whether the initiator stays paired close enough to trade the teammate instead of rotating away with knife out.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XMvbXNlxtiA&t=224s)
+- **W1130** [Trading] Cover your teammate's option even if your read says the odds are low, such as holding a spot to cover the Chamber.
+  - When: You think an enemy might not be where you expect, for example Fade solo lurking, and your teammate has an exposed option
+  - Why: Covering costs little because there is no negative for the team if you are wrong, while ignoring a flank option can get a teammate killed.
+  - VOD check: Player gambling that a flank is not coming and leaving a teammate uncovered.
+  - said by woohoojin (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=iD5At8kjTLY&t=1423s)
+- **W1437** [Trading] Stay in place and swing off the Killjoy contact instead of using a TP or setting up a high low
+  - When: When your teammate Killjoy has a contact line and there is little time before the fight
+  - Why: There is no time for a high low; a simple swing off the teammate wins the fight
+  - VOD check: Check whether the Omen uses unnecessary TP before swinging off a teammate contact
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=737s)
+- **W1979** [Trading] Stay next to the teammate and peek off their contact: hug the wall nearby and swing in when they see an enemy; with the last two players alive, walk with the teammate and hold together.
+  - When: You and a Sage (or another teammate) are holding together and want to cover each other
+  - Why: If you stand close to the teammate you can peek off everything they see, and deeper angles can only be seen by the teammate peeking way out; together you are free against someone teleporting or rotating.
+  - VOD check: Look at the distance between two players holding together and whether the second peeks when the first makes contact.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=aKrVwMpuLmA&t=1269s)
+- **W2178** [Trading] Stay near the teammate who is facing the lone enemy, for example next to Chamber, with your knife out to trade
+  - When: Your team has more players than the enemy in an area and you are deciding whether to rotate
+  - Why: With 3 players against 1 the round is a complete win unless the enemy picks you off one by one; staying close prevents that and makes any 1v1 a trade
+  - VOD check: Check whether the player leaves a teammate alone to rotate to a site when an advantage exists
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=c26pvXHbUtY&t=864s)
+- **W664** [Trading] Learn to be a confident, fast second man who trades teammates; this is needed in every role, because with only two players the Sentinel or the duelist also has to trade aggressively
+  - When: The player behaves like a Sentinel, holding teammates back or covering their back while they push out as the second player
+  - Why: If you learn the passive holding style first you do yourself a disservice; every role has to play second man in every game, and trading speed is what he wants the student to learn first
+  - VOD check: Look at whether the player holds the back or stays behind while the first player scales out, or follows right behind
+  - Exception: With four people the Sentinel can hold the back, but the second-man trading skill is still needed.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=34118s)
+- **W672** [Trading] Dismiss toward and latch onto the most aggressive teammate who is furthest forward, such as the Cipher, and fight alongside them; on attack you just latch on to the most aggressive player and trade them
+  - When: Playing Reyna on attack after the dismiss on site when the situation is hectic
+  - Why: Once on site there is no thinking required; sticking with the player at the front makes you the trade and keeps you in the fight
+  - VOD check: Look at where Reyna goes after dismiss: toward the furthest-up teammate or somewhere else
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=36465s)
+
+## Ultimate usage
+
+- **C3083** [Ultimate usage] Use the ultimate when you have it to secure the round, for example against an enemy on low HP, but not when it is a hopeless 4v1
+  - When: Cypher has his ultimate and a round is on the line
+  - Why: Ultimates not used are wasted value
+  - VOD check: Check unused ultimates at round end
+  - Exception: Not worth it in a 4v1 situation.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1358s)
+
+## Utility
+
+- **C3602** [Utility] Jump from A rafters (heaven) and place the camera at the high angle the coach shows, which lets you see enemies attacking A before the round even starts.
+  - When: Cypher on Split A defense with rafters (heaven) access
+  - Why: The coach calls it a very strong spot because it gives early info on the A attack.
+  - VOD check: Check whether the Cypher camera covers the A attack lanes, and whether it is in a spot enemies cannot easily shoot.
+  - Look for on screen: Look for Cypher jumping up to the rafters from A and placing the camera high so it sees the A attack lanes before the round starts
+  - Exception: Patch/meta dependent (2020 closed beta): camera spots may be changed or removed.
+  - said by charlatan, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=519s)
+- **B0069** [Utility] Use the Prowler to make the enemy look at it; the enemy shooting the Prowler gives your team free information and kills, and a Prowler is the safer option than peeking.
+  - When: Sova holds a lane with Prowler against Sova and Chamber positions
+  - Why: Enemies who look toward the Prowler get distracted and killed by teammates.
+  - VOD check: Look for enemies who shoot the Prowler and whether the Sova player follows up on it.
+  - Look for on screen: Check whether the player sends the Prowler through the arched A Main doorway and follows up when an enemy shoots or looks at it.
+  - said by bonkar (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=gViM6AuMNqc&t=257s)
+- **B0166** [Utility] Do not tether too early: wait for Reyna and Chamber to get into position, then tether, Prowler and scale out with the Phoenix; tether to get them low and then spam; use Prowler to do something if the tether is wasted.
+  - When: Fade throws a tether early with Reyna and Chamber not yet in position
+  - Why: Tethering too early wastes it and does not help your team win the fight.
+  - VOD check: Check the timing of the tether relative to teammates getting in position.
+  - Exception: You cannot control the Phoenix.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=148s)
+- **B0290** [Utility] Get the info instead of looking for a timing and killing everyone; the teammates play the round; with an eco do not randomly walk up where the Chamber has painted the picture; just chill if four teammates are playing the round.
+  - When: Sky or entry player with a flash on an eco round walks into the unknown while teammates are leaning
+  - Why: The role of this player is information for teammates; random walking does not lead to anything.
+  - VOD check: Check what the player does during an eco when teammates are already playing.
+  - Exception: You can win eco rounds with a classic if a timing is found.
+  - said by bonkar (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qj0FHPDN_-c&t=766s)
+- **B0344** [Utility] Use a lineup that lands the Molotov on the enemy, walk up and pop it, then swing to isolate the fight; or use the other lineup. If swinging in the open, jump the corner and throw the Molotov in the air.
+  - When: Killjoy taking a fight in mid with a Molotov.
+  - Why: You become a hard target to hit and an enemy swinging into a Killjoy Molotov is dead.
+  - VOD check: Check whether the Molotov is thrown while swinging and whether the player is a hard target.
+  - Look for on screen: When Killjoy takes mid control using a Nanoswarm molotov, check whether she throws it from a covered approach position behind the mid choke before swinging out.
+  - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=341s)
+- **B0398** [Utility] Throw the trap toward the back wall instead of the near corner, and consider TPing into the Clove smoke to a forward angle.
+  - When: Playing Veto on defense and throwing the trap while standing in a Clove smoke.
+  - Why: The back-wall placement gets more value because enemies cannot flood out as deep; the TP into the smoke is a good play.
+  - VOD check: Check where the trap lands and whether the TP is used.
+  - Look for on screen: Check whether the defender throws the trap past the near corner inside the Clove smoke and considers teleporting into the smoke for a forward angle.
+  - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=i4OskUOAS7w&t=46s)
+- **C0035** [Utility] Get the maximum from utility instead of its basic purpose: for example place the Chamber teleport on top of the double boxes to take an off angle when you go for the aggressive Operator peek
+  - When: You use a mobility or utility ability like Phoenix or Chamber teleport
+  - Why: A surprise off angle gives an extra fight and a kill
+  - VOD check: Look for utility placed to create off angles rather than only for escape
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3MWMVwZpwc4&t=549s)
+- **C0083** [Utility] Choose one of two plans: peek and trade the enemies before the recon reveals your angle (then teleport away), or hide behind cover until the recon passes and then kill the enemies who follow it. Never wait for the recon to tag you or hold an angle the recon is clearing right now
+  - When: An enemy recon ability (drone or dart) is flying toward you and you play Chamber with a teleport
+  - Why: Diamond and Ascendant players misuse recon: enemies swing together with the recon instead of waiting for it to clear angles, so about 80 percent of the time you get a free pick on that timing
+  - VOD check: Look for the player standing in the recon path and getting tagged, instead of swinging early or hiding until it passes
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=0s)
+- **C0089** [Utility] Place it diagonally on the open side where enemies can peek without being spotted from the garden, not behind the cover in front of garage
+  - When: You place the Chamber Trademark to cover garage on Haven
+  - Why: Behind the cover it does not scout garage and enemies get triggered or avoid it
+  - VOD check: Check the Trademark placement angle
+  - Look for on screen: Check the Trademark is placed at an angle toward the open side and not behind cover; it should be on the ground by the end of the buy phase.
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=393s)
+- **C0121** [Utility] Place the teleport toward the market behind the pillar, wait for the enemy recon abilities to be inside the B main choke point, then peek for a kill when the recon is very close and reset to the market
+  - When: You play Chamber and the enemy uses recon abilities such as a Sova drone in B main
+  - Why: Surprise passive setup that uses the recon timing
+  - VOD check: Check the teleport placement and timing against recon
+  - Look for on screen: Look for the Chamber teleport placed behind the tall pillar in the market area, then a peek on B main choke when a recon tool is close, and a reset to that pillar spot.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ibdzEGPZGi4&t=700s)
+- **C0181** [Utility] Teammates should get up there and drop on timing; do not drop Paranoia toward a one-way smoke because the smoke already blocks the vision, and the enemy will dodge to the right; use it so both enemies are blinded and then kill them
+  - When: Teammate Killjoy goes up and drops utility when teammates go from lower ground
+  - Why: Using the utility on the real path of enemies gives more than one kill
+  - VOD check: Check whether utility goes where enemies will actually move
+  - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=908s)
+- **C0239** [Utility] Always destroy enemy Sentinel setups, recon abilities and utility that could hurt you and your teammates, because in solo queue you do not know if teammates will; retrieve your own abilities that are useless for the post-plant
+  - When: Enemy Sentinel utility threatens you or your team (trips, recon)
+  - Why: Do not let teammates be tagged by the Cipher trip
+  - VOD check: Look for destroyed enemy utility
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=xTS9uBlZryg&t=770s)
+- **C0509** [Utility] Destroy the turret and do not let teammates ignore it
+  - When: Playing against a Killjoy turret
+  - Why: A turret can kill you or slow a push, especially in a 1v1 or when a Jett dashes in a smoke
+  - VOD check: Look for deaths to an ignored turret
+  - Exception: Patch/meta dependent (video date): turret fire rate buff.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pc9AXMW6zso&t=122s)
+- **C0510** [Utility] Destroy nanoswarms with lineups (for example Raze grenade or Sova arrows) before entering, and in post-plant clear the spike by listening, looking at the ground, above and in corners to find the nanoswarms
+  - When: Entering a site or clearing the spike against Killjoy nanoswarms
+  - Why: Ranked players do not destroy utility in time, and wasting about 10 seconds searching is costly
+  - VOD check: Look for deaths to uncleared nanoswarms
+  - Exception: Patch/meta dependent (video date): duration change.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pc9AXMW6zso&t=160s)
+- **C0673** [Utility] Ask Killjoy for an alarm bot toward the triangle flank when pushing B, and for a turret (or outer turret) holding the flank when pushing A; cover the flank positions
+  - When: Attacking Breeze with a Killjoy on your team
+  - Why: Flanks and lurks must be covered while the team executes
+  - VOD check: Check sentinel utility placement during executes
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=250s)
+- **C0915** [Utility] Place it hidden in a corner above the choke point where it can see enemy abilities, and only activate it when you are certain the enemy is executing or dumping utility (it lasts 10 seconds, is on a 45-second cooldown if destroyed and 30-second if recalled); on attack place it where it denies enemy utility so you can take the space for free
+  - When: Using Veto Interceptor
+  - Why: One bullet destroys it, it has a short range, and enemies can bait it out with a cheap ability
+  - VOD check: Check whether the Interceptor is activated at the right time and hidden
+  - Look for on screen: Check whether the Veto places the Interceptor tucked out of sight near a choke before enemy utility arrives and activates it as projectiles bounce in, rather than leaving it exposed to gunfire.
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=852s)
+- **C0916** [Utility] Put it behind cover at the entrance so enemy Raze grenades, Fade Haunt and other abilities are destroyed, and take the area for free
+  - When: Using Veto Interceptor on attack to take space
+  - Why: It negates enemy projectiles in range
+  - VOD check: Check whether attackers take space under Interceptor
+  - Look for on screen: Check whether the attacker places the Interceptor tucked behind entrance corner cover on the minimap/POV before pushing through to take space.
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=1018s)
+- **C0917** [Utility] Hide it because enemies close to it can see and hear it, and they can sidestep it; use it like Killjoy Alarmbot and combine it with Raze utility, Odin or Phantom to finish enemies who are tethered and decayed
+  - When: Placing Veto Chokehold
+  - Why: Enemies inside the circle are tethered and lose HP, so two body shots kill instead of a headshot
+  - VOD check: Check whether the Chokehold is hidden and combined with damage
+  - Exception: Patch/meta dependent (Veto release, 2026)
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O0-CzuKVM20&t=1058s)
+- **C1000** [Utility] Reset the utility as soon as it is deactivated or useless and use the teleport for as many gunfights as possible in a round
+  - When: Chamber trademark or other utility becomes deactivated or useless
+  - Why: Enemies see a deactivated trap and know the area is left open
+  - VOD check: Check for deactivated traps left unrebuilt and unused teleports
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=295s)
+- **C1004** [Utility] Use the trademark to eliminate one rotation path (CT), and take an easy kill if she goes through the other; her other route is slow and leaves her in a poor position for the retake
+  - When: Chamber knows an enemy is on a site and wants to deny her escape (example with Fade on B)
+  - Why: Closing one route makes the rotation predictable
+  - VOD check: Check where the trap is placed relative to the enemy's possible routes
+  - Look for on screen: Check whether Chamber places the Trademark at the stair base to lock off that rotation route while holding the alternate escape angle.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=430s)
+- **C1012** [Utility] Use the teleport first for safety and then take the fight; if you die without using the teleport you could have done something better
+  - When: Fighting in open areas with multiple enemy angles as Chamber
+  - Why: The teleport gives a safe retreat
+  - VOD check: Check whether the teleport is used before and after fights
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=830s)
+- **C1024** [Utility] It is fine to use the teleport to avoid a gunfight and reposition safely
+  - When: Chamber wants to avoid an unnecessary gunfight
+  - Why: Not every fight is necessary
+  - VOD check: Check unnecessary fights
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=fw_VbMbTi8w&t=1370s)
+- **C1277** [Utility] Do not rely on suppress; it only lasts 7 seconds. Reveal the setup and destroy the utility first before anything else, using guided salvo if Sova or Raze do not do it. Be precise and careful not to hit your teammates, such as placing rockets on opposite ends of Cipher setups on Haven C garage. If one projectile can destroy multiple setups, do so and use the second to pressure.
+  - When: Enemy Sentinel guards the site with utility.
+  - Why: Suppress is too short.
+  - VOD check: Check whether Sentinel utility is cleared before the execute.
+  - Look for on screen: Check whether Tejo drones down the choke to reveal Sentinel setups and utility before spending salvo or entering.
+  - Exception: Good Ciphers reset trips before you destroy them.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_DAxdH_Tvw4&t=358s)
+- **C1292** [Utility] Know that the drone cannot be tagged by recon darts or triggered by Sentinel utility, though it reveals Sentinel setups (Killjoy Nanoswarm, Cipher tripwires, Deadlock sensors, Vyse wall). It can be flashed, stunned, displaced, and cannot pass through Sage or Deadlock walls. Jet smokes are a strong counter and the drone is a strong counter for Viper ultimate because you can scout inside the pit.
+  - When: Stealth drone against other utility.
+  - Why: Knowing interactions lets you use or counter it.
+  - VOD check: Check use of drone vs Sentinel setups.
+  - Exception: Patch/meta dependent (video date 2025).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=41hEUqAje2M&t=204s)
+- **C1369** [Utility] Place the trip in a position that is almost impossible to cross when doing a full push onto A or B site, instead of the default ones, and deny the fast flank through the link.
+  - When: Playing Chamber post-plant or defaulting on attack on Bind A site when enemies keep smoking or teleporting past the default trip
+  - Why: The default trip is easy to cross with a smoke or an Omen teleport, and enemies rarely use the other path to flank.
+  - VOD check: Look at where the trip is placed on Bind and whether enemies pass it.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=yIRRRwqBA7E&t=823s)
+- **C1410** [Utility] Drop your Nanoswarm on that spot before initiating the push to destroy her utility, so that you take much less damage.
+  - When: Enemy Killjoy is spamming a spot with her utility before you push
+  - Why: Enemy Killjoy can stack Nanoswarms and a Molotov to deny the whole area.
+  - VOD check: Look for the swarm thrown at enemy utility before the push.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=1373s)
+- **C1421** [Utility] Do not plant the lockdown where enemies can spam it, such as with high-penetration weapons like an Odin, and use a lockdown spot that cannot be spammed. Figure out your own lineups in a custom server.
+  - When: Playing Killjoy lockdown on attack
+  - Why: Lineups you find yourself are easier to remember.
+  - VOD check: Look at where the lockdown is thrown and whether it is destroyed.
+  - Look for on screen: Check the minimap Lockdown placement circle to confirm it is not positioned where enemies can easily spam or destroy it from high-penetration angles.
+  - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=os6MIezxNns&t=2127s)
+- **C1437** [Utility] Use your utility to take it, such as paranoia to blind the Killjoy and take the easy frag.
+  - When: You can make a fight work in your favor, for example against an enemy Killjoy
+  - Why: Utility use that creates a one-sided fight is the best use.
+  - VOD check: Look for missed utility opportunities before a duel.
+  - said by charlatan (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=9Erig0k-UyM&t=1128s)
+- **C1460** [Utility] Place a trip wire for B main and keep trip wires ready for a potential lurk or flank. Delay placing it if the enemy keeps destroying them with a recon dart, and save one for post-plant.
+  - When: Your team attacks B on Ascent as Cypher
+  - Why: Trip wires give early info about lurks and flanks.
+  - VOD check: Look for trips used or saved.
+  - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1126s)
+- **C1601** [Utility] With two Sentinels (for example Chamber and Killjoy or Cipher) place the tripwire at its main spot every round, because you can play around it wherever you are, while the other Sentinel stacks a site. As a solo Sentinel it depends on what you guard.
+  - When: Placing the Chamber tripwire
+  - Why: A tripwire gives information with no need to be there.
+  - VOD check: Check whether the trip is in a reasonable spot.
+  - Look for on screen: In Ascent A Tree, verify whether the Chamber Trademark is placed inside the archway floor path with a fallback anchor near the room wall.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=647s)
+- **C1617** [Utility] Use the teleport only for one bullet or one burst, then leave; a second burst is too risky because the teleport takes about 750 milliseconds and staying longer raises the chance of dying in mid-teleport.
+  - When: Using the Chamber teleport in a fight
+  - Why: The teleport delay is slow.
+  - VOD check: Check the number of shots before teleporting.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=PoQOa1a7ztw&t=1948s)
+- **C1623** [Utility] Do not force shotguns on Lotus. Use deep smoke against Killjoy lockdown, peek out when she goes for it, kill the ultimate and trade yourself for it; also make cheesy B setups with a trip, cubby smoke and one-way smokes and doorway shotgun plays.
+  - When: Using shotguns on Lotus
+  - Why: Killing the lockdown with a trade is worth it when no other counter exists.
+  - VOD check: Check how the player counters enemy ultimates.
+  - Look for on screen: Look for B setups with a trip, cubby smoke and one-way smokes, and for the player smoking deep against Killjoy lockdown and trading into the ultimate.
+  - Exception: Not stated.
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=357s)
+- **C1828** [Utility] Smoke the position, flash enemies back, fight those there, tap the spike and wait for spam, then enter the smoke to surprise; isolate the fights into two separate fights
+  - When: Enemies have Sage wall on the A or B entry
+  - Why: Separate fights are easier to win
+  - VOD check: Check how the player handles a Sage wall
+  - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=3084s)
+- **C1845** [Utility] Use the Raze ultimate close to enemies because the explosion radius can kill; if you only have an Operator for the retake play slower and wait for a mistake while pushing with teammates at a proper distance to refrag
+  - When: Retaking against a planted spike with an enemy Sage wall and Raze ultimate
+  - Why: The ultimate's big radius works even when a wall blocks a direct hit
+  - VOD check: Check ultimate usage in retakes
+  - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=YsVwbOb_2tM&t=877s)
+- **C2043** [Utility] Track the enemy ultimate status to predict the next play. For example, if the enemy team has Killjoy ultimate on the attacker side of Ascent, fight for B main control, because about 90 percent of Killjoy players use the ultimate to push B and take it for free, and the lockdown behind the box cannot be destroyed through the wall
+  - When: You are planning the next enemy play on attack or defense
+  - Why: Ultimate status tells you where enemies will commit
+  - VOD check: Defender ignores the enemy Killjoy ultimate and loses B main
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=25s)
+- **C2182** [Utility] Pay attention to when and how you use your utility, because even Immortal players have bad utility usage. For example use the aggressive truck dash after noticing a Cipher, but timing of the utility was completely off
+  - When: You use utility on attack
+  - Why: Poor timing wastes the utility
+  - VOD check: Utility thrown at the wrong moment
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Yfq58dRyET4&t=401s)
+- **C2275** [Utility] Flash the area first before moving, because Operator holders punish exposed Omen
+  - When: Omen faces a Jet with an Operator or Chamber with an Operator
+  - Why: Blinding the angle takes away the Operator's shot
+  - VOD check: Check whether flashes are used before the player exposes to Operator angles
+  - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=-EiCgM9aodw&t=409s)
+- **C2289** [Utility] Use smart ping on the position you want to hit (where you think Sage will stand) and as soon as the sound bar crosses the ping, throw the Molotov, then run forward
+  - When: Throwing a Molotov lineup quickly without a prepared lineup
+  - Why: It gives an accurate fast throw when there is no time for an exact lineup
+  - VOD check: Check if a ping was placed before the molly
+  - Exception: Only when there is no time for a standard lineup.
+  - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=446s)
+- **C2440** [Utility] Be creative and use teammate or enemy utility against them, for example teleport into a corner when you hear the enemy Reyna reloading by the neon wall; also destroy enemy Killjoy nanoswarms when you know she has them
+  - When: You are playing Omen and teammates or enemies have utility on the map
+  - Why: Enemies cannot predict creative plays; ignoring destructible nanoswarms is a tier one mistake below Platinum
+  - VOD check: Check for unshot nanoswarms and for predictable Omen teleports
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=to-JMHeoY5I&t=700s)
+- **C2739** [Utility] Use abilities to open or clear the door from the opposite side rather than using bodies; have allies use ability from across the teleporter so you can shoot enemies when it opens.
+  - When: Allies on Sage and Jett are opening a door or teleporter where enemies are holding with shotguns
+  - Why: Opening with bodies gets teammates killed without information; coordinated utility lets the shooter punish the opened angle.
+  - VOD check: Check whether teammates open a teleporter or door with their body and die, or with utility while a shooter is ready.
+  - Exception: Map and teleporter location are not named in the caption.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IilYj9LiyFc&t=625s)
+- **C2752** [Utility] Tell your Sage not to use that wall placement; it hurts your own team.
+  - When: Sage places a wall on the site during an attack
+  - Why: The wall placement shown restricts you and your allies more than the enemies.
+  - VOD check: Check wall placements that block teammates entering rather than enemies.
+  - Look for on screen: Check whether a teammate Sage wall sits along the entry lane edge blocking teammates' sightlines or movement into A site.
+  - said by charlatan (agreement 1); coached rank: Gold; [source](https://www.youtube.com/watch?v=-rzbQkBUcoE&t=329s)
+- **C3081** [Utility] Use all your trip wires every round, even on the other site, mid, vents, or a tower, rather than saving them
+  - When: Round start with Cypher utility in the pocket
+  - Why: Trip wires are free and unused utility is wasted; cyber cage may be saved for retakes
+  - VOD check: Check whether the player ends rounds with unused trip wires or whole utility
+  - Exception: Saving the cyber cage for a retake on your own site is fine.
+  - said by charlatan (agreement 1); coached rank: Silver; [source](https://www.youtube.com/watch?v=RTpHk-1p5-E&t=1276s)
+- **C3121** [Utility] Ping the area where the trigger happened and shoot through the wall where you think the enemies are
+  - When: Cypher trip wire or Killjoy alarm bot triggered on a lane
+  - Why: The trigger tells you where an enemy is and the ping gives the aim point
+  - VOD check: Check what the player does when a trap triggers
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-UWHi--JfzQ&t=1066s)
+- **C3469** [Utility] Use Raze's utility to destroy the wall as soon as possible and engage the enemies behind it
+  - When: Enemy Sage places a wall as you attack with Raze
+  - Why: Raze counters Sage walls with her explosive abilities and that makes the engagement quick
+  - VOD check: Look for how long a wall stays up when an explosive agent is on the team
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=I47MHKqJP6Q&t=2866s)
+- **C3603** [Utility] Place a camera on the ledge corner in the B lobby area so it sees the enemy spawn exits and tells you whether they go mid or B; if they see it, pick it up and move it; also place cameras in out-of-bounds-looking spots to watch heaven and B main, or on the building where enemies do not look.
+  - When: Cypher on Split B side defending B or Mid pushes
+  - Why: Enemies rarely check those spots so you get info on who goes mid, B or heaven for free.
+  - VOD check: Check Cypher camera placement for out-of-sight spots on Split B.
+  - Look for on screen: Look for the camera at an elevated, hard-to-shoot spot with the stairs or lane in its view, and check whether enemies can easily shoot it from the ground.
+  - Exception: Patch/meta dependent (2020 closed beta): out-of-bounds camera spots were later changed.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=597s)
+- **C3607** [Utility] Place the Barrier Orb at the rafters spot the coach shows to create an off angle enemies will not expect, and use the mirrored trick on the opposite side to peek B rafters; combos with Jett can reach high spots.
+  - When: Sage on Split A rafters (heaven) defense or attack
+  - Why: The off angle gives an easy kill when enemies peek.
+  - VOD check: Check wall placement and whether the player peeks from the unexpected side behind it.
+  - Exception: Patch/meta dependent (2020 closed beta).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=884s)
+- **C3608** [Utility] Optionally place the wall at the spot he shows to see enemies on the site or mid before the round starts, accepting that you lose the wall.
+  - When: Sage on Split with no other source of information
+  - Why: It gives the team information on enemy positions.
+  - VOD check: Check whether the wall is spent for information in rounds without other info.
+  - Look for on screen: Look for the Sage wall placed at the rafters or A upper area and whether it is used for information when no other source is present.
+  - Exception: The coach says it may not be the best idea since you lose the wall, but it can win rounds.
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3jeJ4rnsrdE&t=1002s)
+- **C3705** [Utility] Drop Cypher cage traps inside the teleporter: they open the teleporter doors on the other side permanently and can be activated through the teleporter, which helps teammates across the map or confuses enemies with open doors.
+  - When: Defending Bind with Cypher and the teleporter
+  - Why: The open doors give false information to enemies and a view for your teammates.
+  - VOD check: Check teleporter door states and cage placements.
+  - Exception: Patch/meta dependent (closed beta video, teleporter behavior may have changed).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=208s)
+- **C3708** [Utility] Place the Sage wall near the doors so it blocks the entrance of C site, take a shot at one or two enemies from the angle, then retreat through the window.
+  - When: Defending Haven C short with Sage
+  - Why: The wall blocks the passage for both teams, and you get a surprise kill.
+  - VOD check: Check wall placement and the retreat route on C short.
+  - Look for on screen: Look for a Sage wall placed across the C short doorway, one or two shots taken from behind it, and a retreat through the window afterward.
+  - Exception: Patch/meta dependent (closed beta; glitch described no longer relevant).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=WwZsyv9-wZc&t=366s)
+- **D0163** [Utility] Wait for initiator utility such as a prowler or recon to clear close angles before stepping out; do not rely on a lucky kill to justify it.
+  - When: A sentinel or support walks out to fight before an initiator has cleared the close space and before the tripwire is checked.
+  - Why: Going out without that info is generally considered a bad decision even when the execution works and gets the kill.
+  - VOD check: Look for a support player breaking a tripwire or stepping out with no clearing util landed first, and count how often it works versus how often it kills them.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=283s)
+- **D0167** [Utility] Hold the wall until the enemy spends enough utility to force it, then use it; trade one wall or slow for several enemy abilities.
+  - When: A sentinel has a wall and a slow and enemies are pushing a site.
+  - Why: Making the enemy burn two prowlers and wall or haunt utility before you commit yours gives you a good trade and keeps your utility for the key moment.
+  - VOD check: Check whether the player burns wall or slow on the first sound or only after the attackers have spent util.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=967s)
+- **D0172** [Utility] Use slows and walls reactively off contact rather than on round start, and time them to cancel the enemy's execute utility.
+  - When: A sentinel or support is defending and the attackers have not made contact yet.
+  - Why: Picky timing means you trade your slow for their key ability, such as a neon wall, and keep the hold safe.
+  - VOD check: Check whether the player throws slows at round start or waits for contact or the enemy exec.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4u4g7nC2v0o&t=1648s)
+- **D0535** [Utility] Pop a cage so the enemy has to use utility to go through it, such as the Phoenix flash, and have another cage to sit in and act as an anti-flash; when they flash, you go through and get the kill. Throw unusual cages on site against flashes.
+  - When: Holding a site with Cypher against a Phoenix flash
+  - Why: One cage forces the flash and the other acts as anti-flash.
+  - VOD check: Check whether the Cypher places a second cage as anti-flash.
+  - Exception: Works if you have a spare cage and stay on site.
+  - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=617s)
+- **D0574** [Utility] Place the camera so it sees all of mid, ideally also able to see the A walk, to go for a mid lurk.
+  - When: Cypher camera for a mid lurk on Pearl
+  - Why: A camera that covers mid and the walk gives info to lurk and dodge enemy flashes.
+  - VOD check: Check what the camera covers and what info it gives.
+  - Look for on screen: Check the Cypher camera position at Mid Shops: whether the feed shows mid and the A walk and gives info on enemy movement.
+  - Exception: Dopai notes his own camera angle was worse than the pro's.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qK9bRN1pgzE&t=375s)
+- **D0945** [Utility] Swing right after you throw your own utility, such as a Deadlock net or Raze grenade, for example swinging after a grenade on short on Bind
+  - When: Taking a duel after using your own utility
+  - Why: It is a sure way to get kills after utility
+  - VOD check: Check whether the player swings immediately after their own utility lands
+  - Exception: Flash and swing is the obvious example but there is an exception covered later (see flash agent rule).
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=155s)
+- **D0986** [Utility] Save your grenade for the execute so you can break trips, turrets and alarm bots instead of using it for early map control
+  - When: Using Raze grenade and utility on attack against Cypher or Killjoy
+  - Why: Executes convert more when you keep the extra util
+  - VOD check: Check whether the grenade is available when the execute needs to break utility
+  - Exception: In low Elo and rifle to rifle rounds this works even more.
+  - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=pmkYrCQLuAo&t=205s)
+- **D1175** [Utility] Save a Molly so you can retake and throw one on the fly if they come to your site.
+  - When: Killjoy with double Molly setup every round and economy is tight
+  - Why: Players end up broke a lot, and a classic only gets so much; double Molly setup every round means retake has no utility.
+  - VOD check: Check the Molly use per round.
+  - said by dopai (agreement 1); coached rank: Bronze 3; [source](https://www.youtube.com/watch?v=kJLWW6tMQTE&t=532s)
+- **D1257** [Utility] Shoot through the wall (such as a Deadlock sound barrier) or scale up and enter; do not just hold a smoke. It is only a wall and dies to shots.
+  - When: Player holds a smoke or a wall of enemy utility instead of pushing.
+  - Why: Holding behind the enemy's wall wastes time; entering kills the person behind it.
+  - VOD check: Check whether the player holds a wall that could be shot or is pushing past it.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=p5rwq73ra9c&t=251s)
+- **D1273** [Utility] Place trips on the weak side or the side the enemy rotates through. If your team stacks A, play B with the trips; if two players are on a site, play trips and retake. Do not put trips where teammates fight in front of them, since the trips get no value.
+  - When: Cipher plays double kill trips on the same site where teammates are already fighting.
+  - Why: Trips in front of teammates are never triggered; weak side trips catch rotations.
+  - VOD check: Check whether trips are placed where they trigger.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mpMme_QWRRM&t=463s)
+- **D1295** [Utility] Flash toward where the enemy will be, not the wrong angle: peek the first angle and flash around the other one so the Chamber is blind. Do not flash the angle where nobody stands.
+  - When: Phoenix flash peek against a Chamber.
+  - Why: The enemy is blinded when the flash is thrown where he stands; the wrong flash does nothing.
+  - VOD check: Check where the flash lands relative to the enemy.
+  - Look for on screen: Check whether the player curves the Phoenix flash around the active enemy doorway opening rather than flashing an empty angle.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=iM9Qtuupfqk&t=351s)
+- **D1537** [Utility] Do not use Resurrection when you are up two players; it is a big advantage already and you do not need to invest more than you should. The same goes for other agents, for example a Breach at 5v3.
+  - When: Sage is up two players, such as 5v3, 4v2 or 3v1, and considers using her ultimate resurrection
+  - Why: Up two numbers is a huge advantage.
+  - VOD check: Check when the Sage uses the ultimate and the player count.
+  - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ZtF8yXKXhhs&t=860s)
+- **D1645** [Utility] Late pop the cage to show a bit of pressure; it forces one of the attackers to stay
+  - When: Cipher choosing to pop the cage late rather than early
+  - Why: Pressure with utility affects enemy decisions even if the cage is not full
+  - VOD check: Check the cage timing
+  - Exception: It can be useless if enemies cross in a different place and your teammates are not there.
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1IgegXmdFM8&t=686s)
+- **D1647** [Utility] Get as much value as you can out of the setup every round, and in early round fights as the lurker you are expecting the next duel and the enemy is not ready, which is easier than a duelist's 50/50 where both are ready; if you want early round fights, play something like Chamber
+  - When: Cipher player gets setup value and aggressive lurk fights
+  - Why: The setup is the strength of the agent; lurk fights are not equal to duelist fights
+  - VOD check: Check how Cipher uses the setup and whether the player takes early duels
+  - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1IgegXmdFM8&t=965s)
+- **D1745** [Utility] Run up close and use the dog to guide your teammate through the entry instead of letting him go in blind.
+  - When: A teammate (such as Chamber) is entering a site and could die to a corner
+  - Why: The Chamber should not die there because the dog can clear the way.
+  - VOD check: Check for teammates dying to a corner that the dog could have cleared.
+  - said by dopai (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=LB3uoln3LaM&t=650s)
+- **D1970** [Utility] Punish the enemy who breaks the trip, as it is common for someone to peek a head through the door and break it; use it as a distraction.
+  - When: Chamber has a trip near a door and an enemy is likely to break it
+  - Why: A broken trip gives the position of the enemy.
+  - VOD check: Check whether the Chamber punishes the trip breaker.
+  - Look for on screen: When Chamber has a trip placed near a choke or doorway, check whether he holds the highlighted peek angle ready to punish the enemy who swings out to shoot the trip
+  - said by dopai (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=soHs6t0DoME&t=39s)
+- **D2048** [Utility] Throw out your utility like there is no tomorrow: wall one side, slow another, swing something.
+  - When: Sage in a bad spot with the team about to lose a fight
+  - Why: You may still trade and you get more value from your life by throwing utility.
+  - VOD check: Look at unused utility in a dying position.
+  - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=565s)
+- **W1148** [Utility] Use the Killjoy ultimate first, then smoke so the ult still has about two seconds left when you take control and the enemy must push through the smokes.
+  - When: Coordinating a Killjoy ultimate and Brimstone smokes to take a site
+  - Why: If the smokes are down first they are almost expiring by the time the ult is about to end, which leaves you hitting without smokes.
+  - VOD check: Smokes thrown before the ultimate with little overlap, so smokes expire while the attack is still going on.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Y_7LG5uCK3Y&t=1485s)
+- **W1304** [Utility] Be careful when you decide to break a low wall, because the enemy will break it at the last second and run after you; the same pattern happens at the doors on Ascent
+  - When: You are holding against a Sage wall that is nearly broken
+  - Why: It is a common pattern and the student died to it
+  - VOD check: Player breaks a Sage wall or door when it is almost down and dies to an immediate push
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=Eq82ZgE3yxs&t=5918s)
+- **W1351** [Utility] Place the shock dart or alarm utility so it covers the early rush route, and if you hear nothing from the rush path at round start throw it as anti-rush protection
+  - When: Defending a site against a fast rush with a Killjoy-style setup
+  - Why: Cheap automatic damage on the rush route buys time and gives the team info and a trade without needing to be there
+  - VOD check: Check whether defender utility is placed to cover rush paths and used in the first seconds of the round
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=yubl796pMLQ&t=785s)
+- **W1438** [Utility] Place the smoke so that enemies cannot peek and shoot without triggering the alarm; use a close pixel angle and talk to the team so the teammate gets the trade
+  - When: When you hold a site with a Killjoy alarm bot and a smoke
+  - Why: A smoke too far back leaves you exposed to enemy shots; with the alarm bot and the right smoke the enemy walks into the ping pong
+  - VOD check: Check whether the smoke covers the angle the enemy uses and whether the alarm bot is covered
+  - Exception: Kills on pixel angles are lucky and only pros take them since they practice them more; the aim of the angle is not to kill but to bait.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=878s)
+- **W1441** [Utility] Place the smoke further up so that your teammate can swing together with you and hold the same line; do not throw it too deep behind the fight
+  - When: When you are a controller on attack and your Killjoy or another teammate needs to swing off your contact
+  - Why: A smoke too far back leaves your teammate swinging into enemies that are holding at a distance, and you lose the cross
+  - VOD check: Check whether smoke placement lets teammates play together or sits too deep
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=hiRdpzHIpME&t=1230s)
+- **W1513** [Utility] Use Deadlock's ultimate so the cocoon is pulled along a path over the void and block the cocoon's path with a wall so it times out over the abyss and the captured enemy falls.
+  - When: Deadlock defending an Abyss site where attackers must cross near the edge of the map
+  - Why: He called it a genuinely competitive use of the ult because even if the enemy breaks the cocoon they still drop off the map, so it can kill instead of only delaying.
+  - VOD check: Deadlock ultimate used on B site Abyss aimed over the edge, enemy dying to a fall instead of to the cocoon being shot.
+  - Exception: Players who jump with the cocoon or time the jump can still escape; it needs a lineup and positioning, so it is not guaranteed.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=04MPWP4H4uI&t=226s)
+- **W1515** [Utility] Place the sound sensor where attackers cannot destroy it until after they jump, and hold an angle so that even a silent jump still gets punished; possibly use two players on the setup.
+  - When: Placing a Deadlock sound sensor to stop attackers jumping past it on Abyss
+  - Why: A sensor placed in the open can be silent-jumped around at a high level, so the setup must still produce a kill when the sensor is avoided.
+  - VOD check: Sensor in the jump path where enemies can walk or silent jump past without the sensor triggering.
+  - Exception: His own demonstration failed, so he says the exact setup is unsure; he calls this a top level consideration.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=04MPWP4H4uI&t=543s)
+- **W1519** [Utility] Hold Breach's stun off the minimap and throw it at the enemy the moment Yoru sees them, then let Yoru kill the stunned player; secure the orb first so Yoru can ultimate.
+  - When: Breach and Yoru on the same team vs a Cipher or a holder that Yoru can see
+  - Why: The stun cannot miss if aimed at the spotted position, and the stunned enemy is easy to kill.
+  - VOD check: Breach stun thrown onto a spotted enemy on the minimap with a teammate ready to trade or kill, not thrown early.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lAAniifBG-w&t=1091s)
+- **W1939** [Utility] Place the Sound Sensor so enemies do not see it before it triggers and it covers the spot where they come to fight the player on the opposite side; while you play contact, a teammate swings off angle to use the sensor, because the wide hitbox always hits them.
+  - When: Deadlock on defense in a Split fight where attackers walk up to contact
+  - Why: The sensor is hard to hear from the far side and enemies only hear it when closer, by which time they have already made contact and it triggers; it works because few players play Deadlock and know how to react.
+  - VOD check: Look for Deadlock Sound Sensors placed where attackers will not see them early and whether the team plays contact with a swing that triggers them.
+  - Exception: Caption quality is poor on the exact spot, so verify the location before teaching the position.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5to375fjxu8&t=1025s)
+- **W1998** [Utility] Place it so there are no gaps and the back edge clips the last player in line (usually Killjoy), so anyone coming out is stuck and cannot hide in smoke or run away.
+  - When: Brimstone placing the orbital strike (ultimate) on a group coming out of a smoke or a choke
+  - Why: If the strike lands too far forward, the space inside it is worthless and players can hide in the smoke or escape.
+  - VOD check: Look at the position of the ultimate relative to the choke and exits: is there a gap behind it where the enemies can run away?
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=D4LpkYENlL8&t=1482s)
+- **W2000** [Utility] Wait for the enemy utility sound (such as Fade's or Killjoy's Molly) and then throw your Molly; nobody dry walks out of a smoke, about nine times out of ten they pop utility, and that is your go sign.
+  - When: Enemies are about to come out of a smoke on a site hit
+  - Why: The enemy utility is the signal that they are coming out; throwing before it wastes the Molly while hoping to be right.
+  - VOD check: Look at what the enemy did right before the defender's Molly was thrown: was there a utility sound to react to?
+  - Exception: Occasionally a player walks out quietly, about once a week; he says it is not the rule.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=D4LpkYENlL8&t=1597s)
+- **W2200** [Utility] Place the Sage wall so that the left side is denied, which forces the enemy to take the slightly worse right side or give up the angle
+  - When: The enemy holds an angle behind boxes where a left side finesse peek is the better option
+  - Why: The box on the right side is bangable and the left side is the better one for the enemy, so the wall makes the fight worse for them
+  - VOD check: Look at where the Sage wall is placed relative to the angle the enemy will finesse
+  - said by woohoojin (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=aC94yeomX6E&t=1181s)
+- **W2270** [Utility] Do not commit to double slow lineups on a guess; use info from teammates and the mini map to decide where the slow goes, and only use it when it will help the team
+  - When: Sage on defense setting a slow lineup (double slow on a site) while the enemy is actually mid and the slow is aimed at a different place
+  - Why: Slows set at a place the enemy is not at waste the setup and leave the team without help against the real push
+  - VOD check: Look for slows thrown in lineup positions while teammates call enemies elsewhere
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=zAoXJgipe0g&t=728s)
+- **W305** [Utility] Coordinate an Omen teleport toward Generator as the zone clears and blind the remaining refuge for the team.
+  - When: An attacking Killjoy Lockdown leaves a playable pocket on A
+  - Why: Lockdown narrows the possible defender positions and the blind can cover the area it misses.
+  - VOD check: Verify the actual ult boundary, teleport safety and blind path before attempting it.
+  - Exception: Abort if Lockdown is broken or the landing is still held.
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=VRlWjYmDQ_Y&t=5s)
+- **W3280** [Utility] Do not leave cover and pull out the nade to break an ultimate that does not threaten you
+  - When: Enemy Killjoy ultimate is about to land but would not catch anyone
+  - Why: The player exposed themselves and died for nothing
+  - VOD check: Look for a player leaving cover to destroy a harmless device
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=gBrxodae3Ao&t=1331s)
+- **W3332** [Utility] Throw the Molly and then join your team instead of standing in place until teammates die
+  - When: Killjoy goes to a spot only to throw a Molly and then stands there for the rest of the round
+  - Why: The player stood doing nothing after a blocked lineup
+  - VOD check: Look at whether the Killjoy leaves her throw position
+  - said by woohoojin (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=H10xa0GmjPc&t=478s)
+- **W3375** [Utility] Check their economy and move the second trip toward where they are likelier to plant, for example default on the site
+  - When: Cipher on defense versus an economy round attacker
+  - Why: On a poor economy they are less likely to take long fights
+  - VOD check: Check trip placement versus enemy economy
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=zU8iVFo-Xzs&t=2255s)
+- **W3385** [Utility] Break a hole in the wall so the enemy must pull a player back to cover the choke
+  - When: Enemy Sage wall is up and gives mini-map info
+  - Why: The wall tells them you have not walked through that area so they place zero troops there
+  - VOD check: Check whether the player shoots the wall
+  - Exception: He says breaking it is depressing; you may run out of Frenzy bullets.
+  - said by woohoojin (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=zU8iVFo-Xzs&t=3506s)
+- **W612** [Utility] Decide how you will fight before you break it: whether to commit to a spray, take an off angle hold wide, or hold tight, and only then break the trip and hold the fight, for example by spraying across the angle
+  - When: You see an enemy tripwire from Cipher and want to break it
+  - Why: The Cipher likely swings from the stairs off the trip, so breaking it before you plan the fight gives away information and gets you killed on your right
+  - VOD check: Look at whether the player breaks tripwires before they have a plan for the fight and where they stand afterwards
+  - Exception: If Cipher is known to be on the stairs, you can dismiss and peek for free information since they already know you are there.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=jBj1mAjM31c&t=21209s)
+- **W731** [Utility] Do not throw a smoke for no value; instead join your teammate, such as a Cypher, and tell them you cover their approach, for example the stairs.
+  - When: Playing Omen where a smoke would add no value because the enemy cage or smoke is already there.
+  - Why: A smoke that adds nothing wastes a resource, and covering the teammate gives real value.
+  - VOD check: Look for smokes thrown for no purpose when a teammate needs help.
+  - said by woohoojin (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=p2Z5DJOAbbs&t=792s)
+- **W792** [Utility] Expect the trip and slow down slightly as you approach likely trip positions instead of sprinting.
+  - When: Walking into an area where an enemy Cypher may have tripwires.
+  - Why: He does not get hit by trips much because he expects them, which is the same as expecting flashes.
+  - VOD check: Look at whether the player sprints into likely trips.
+  - said by woohoojin (agreement 1); coached rank: multiple; [source](https://www.youtube.com/watch?v=8umFqan58I0&t=2261s)
+
+## attack execution
+
+- **C0464** [attack execution] Track where enemies place their sentinels and how much pressure they apply in bottom mid, B main and A main, then decide your default strategy
+  - When: Early rounds on Summit
+  - Why: Sentinels are probably put on B like on Sunset
+  - VOD check: Check info tracking
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=542s)
+- **C0468** [attack execution] With zero such sentinels run five-man executes on A and B; with one focus on A in rounds 3 to 4 because A execute, post-plant and retake are simpler; with two pressure mid, take A short and pivot to an A split
+  - When: Deciding your early plan based on enemy sentinels (Cipher, Killjoy, Sage, Vyse, Deadlock)
+  - Why: Sentinels can hold both sites easily
+  - VOD check: Check plan vs composition
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=738s)
+- **C0481** [attack execution] Jump spot, jiggle peek and use utility on off angles, check up and down angles, watch for Chamber Operator or Jett Operator and pop flashes, clear the tower and then destroy the doors
+  - When: Clearing B site on Summit
+  - Why: Many off angles exist
+  - VOD check: Check clearing order
+  - Look for on screen: Check B Main clearing: the double doors on the right and the B mural ahead are the landmarks; see whether the player jump spots and checks up and down angles before destroying the doors.
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1541s)
+
+## utility
+
+- **C0459** [utility] Use the wall at window height to see enemies in mid or A main, and place a wall so that when a teammate breaks the switch part of the wall stays up and you can kill players coming through B main
+  - When: Playing Sage on Summit
+  - Why: The wall is the same height as the windows and only limited vision on B side
+  - VOD check: Check wall use
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=241s)
+- **C0460** [utility] Boost on top of a Sage wall and teleport through gaps behind the enemies, or on A retake teleport to one of three positions after doors close
+  - When: Playing Omen on Summit with a Sage wall or after enemies close doors
+  - Why: Enemies do not know where you teleported, good for 1v1s and chaotic rounds
+  - VOD check: Check Omen teleports in such rounds
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=311s)
+- **C0487** [utility] Throw grenades through the gap to deny the peek
+  - When: Enemy Chamber puts a teleport and peeks aggressively on A short
+  - Why: You push enemies back while teammates take top mid
+  - VOD check: Check lineups
+  - Exception: Early impressions of a new map (video date).
+  - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=9ZKAxsxvJRs&t=1981s)
