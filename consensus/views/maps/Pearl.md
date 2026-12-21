@@ -44,6 +44,7 @@
   - When: Attacking toward a choke such as B link where defenders hold the crossfire
   - Why: Without the smoke they pre-aim the choke and punish the run-out; with it they have a worse angle and you get the kill.
   - VOD check: Check if smokes are thrown before the swing and whether crossing happens.
+  - Look for on screen: Look at the red-circled B link choke area: check whether a smoke is thrown there before the swing, and whether two attackers cross together rather than one peeking alone.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Cagm2HwctlE&t=469s)
 - **W1127** [Attack] Assume there is probably pressure from mid, a late mid lurker, because the enemy would otherwise leave their chain broken; do not run through the mid doors with the knife out.
   - When: Attacking Pearl with a plant in the open when you see one enemy in A main and noise on B
@@ -210,6 +211,7 @@
   - When: You play Omen on defense on Pearl B site, like Jett
   - Why: Using one spot differently each round makes you unpredictable
   - VOD check: Defender holds the same off angle every round
+  - Look for on screen: On Pearl B site look for the player standing on the raised box or elevated corner next to the blue wall rather than the standard defender spot, and compare the position across rounds (long off angle, elevated spot, different timing).
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=195s)
 - **C2083** [Defense] Assume enemies are already there and do not stay exposed. Drop down from behind the site and use your utility to isolate enemies into easy 1v1 gunfights
   - When: You are on defense on Pearl and B long has been wide open for the last 20 seconds
@@ -225,6 +227,7 @@
   - When: Viper holding B site on Pearl and deciding when to place the wall
   - Why: The wall's value comes from testing the entrance space and when you are not walling early it is stronger held
   - VOD check: Check whether the Viper uses the wall at round start or holds it for the rotation
+  - Look for on screen: Look for a Viper with the fuel bar visible who throws the wall together with the molly at the site entrance while contesting space, and holds the wall instead of using it early; check the fuel bar and whether the player only jump peeks
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fWa_xoA7CpQ&t=0s)
 - **D1649** [Defense] React with the molly immediately on the sound, peek out for a jiggle molly on the left side or right side; do not wait for the wall to come up before countering; your first instinct to counter should be molly
   - When: Viper hears an enemy execute on Pearl B (grenade and smokes drop)
@@ -335,6 +338,7 @@
   - When: Playing Jett on Pearl defense
   - Why: Everyone goes B on this map, and a retake on B is trash because they plant and spam you from one spot. A retake on A is easier since the corridor can be pushed even through a smoke. Jett is one of the few agents that can contest B Long.
   - VOD check: Check which site the Jett defends each round and whether he dies in a B retake.
+  - Look for on screen: Look for Jett positions on or near B site and B long (not mid or A) in the footage, and check that she plays that area each round.
   - Exception: Art with knives, occasional mid door peek and flank.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6QmdXcRYGbg&t=0s)
 - **D1500** [Defense setup] If they pull back, spam the smoke, wait a little, then flash and fight; do not overextend or peek wide. You can also Molly the pillar and delay with wall. If you play aggressive, use the surprise factor: get a kill, flash for another fight, wall and get out.
@@ -384,6 +388,7 @@
   - When: Playing Cypher on Pearl attack
   - Why: The lurk away from the team makes pressure and gets kills when the team splits; Dopai notes the pro lurks most rounds and still wins.
   - VOD check: Count how many rounds the Cypher lurks versus plays with the team.
+  - Look for on screen: Look at the Cypher on attack: check if he goes to A main alone or with one teammate while the rest go mid, where the camera and cage are placed along the way, and whether he lurks with the knife out.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qK9bRN1pgzE&t=159s)
 - **D0573** [Lurking] Lurk most rounds with the cage and camera, make pressure rather than staying silent, mix up occasionally by going with the team, and when you go with the team avoid using your utility so the enemy still thinks you are lurking.
   - When: Cypher lurking on attack and sometimes joining the team
@@ -412,6 +417,7 @@
   - When: Repositioning during the round on Pearl
   - Why: It is a shorter path to Art.
   - VOD check: Check the route of the reposition.
+  - Look for on screen: Look for the route of the Jett reposition: whether she goes through backside before Art rather than through Secret; the diagram does not label those areas.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6QmdXcRYGbg&t=498s)
 
 ## Post-plant
@@ -457,6 +463,7 @@
   - When: The first teammate in mid dies and the player must rotate
   - Why: Keeping some mid control forces the enemy to go a longer way and avoids a big gap in the centre.
   - VOD check: Check the route of rotating players after the first death and whether the enemy gets free Art and mid.
+  - Look for on screen: Look for red arrows drawn over the stairway frame: the longer arrow marks the rotate route; check on the minimap that the rotating player goes through the Art side and not back through spawn.
   - Exception: They say pushing on A can also be fine, or test with Prowlers whether they commit to an A or B split.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XMvbXNlxtiA&t=1s)
   - ⚠ Coaches disagree: Rotate through Art rather than spawn versus rotate through spawn quickly.
@@ -494,6 +501,7 @@
   - When: You are tempted to run out of the Heaven smoke before your teammates on B have made contact
   - Why: Running out before Peak and Chamber have any contact gets you killed with no information.
   - VOD check: Check whether the player leaves the smoke before a teammate has any contact.
+  - Look for on screen: Use the minimap in the footage: look for the player staying in a smoke while teammates fight on B, and check whether they leave the smoke only after a contact marker appears on the minimap.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Cagm2HwctlE&t=165s)
 - **W1688** [Rotations] Come out of A main instead, where you take head-on duels and have an extra body, rather than a crossfire from the links
   - When: Team gives up mid and you need to flank, and coming out of A link or B link is hard

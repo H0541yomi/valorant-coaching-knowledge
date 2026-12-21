@@ -43,6 +43,7 @@
   - When: Jett has the gun advantage after a kill and chooses to dash away.
   - Why: Running away gave up the advantage that the player had; the coach compared it to a clip with the same position where the player kept fighting.
   - VOD check: Check whether the dash is used to leave a fight that could be won.
+  - Look for on screen: Look for the moment right after a Jett kill with three enemies still in the lane; check whether Jett stays in the fight (no dash) versus dashes away, and count kills taken after that point.
   - said by dopai, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=ocClvZm6LWg&t=40s)
   - ⚠ Coaches disagree: stay in the fight when winning versus dash away after the first kill
 - **W1239** [Agent usage] Do not take the first fight yourself; let the first-contact player swing the first fight, play second in line, then trade and take the entry after; take the first fight only if it is a safe peek such as a jump spot or a pre-fire
@@ -95,6 +96,7 @@
   - When: Playing Jett against an enemy Cipher
   - Why: A Cipher on the site makes updraft scouting costly
   - VOD check: Check updraft use versus Cipher
+  - Look for on screen: Look for Jett using updraft only to move onto a specific position during an execute and using dash into the site, and not updrafting to look around; count updrafts per round
   - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=520s)
 - **C0428** [Agent usage] Peek in a way that you can still dash properly and do not overextend beyond the line shown
   - When: Peeking enemies around the rubble mound as Jett
@@ -492,11 +494,13 @@
   - When: Choosing where to dash after smoking as Jett entry
   - Why: Staying close to cover reduces the angles that can see you.
   - VOD check: Check the landing spot of the dash and how many angles can see it.
+  - Look for on screen: Find the moment the smoke lands (screen goes white) then the dash: note the dash end point against nearby walls and boxes, and count on the minimap how many lanes can still see that spot.
   - said by dopai (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=YczrbYeeQHg&t=150s)
 - **D0435** [Agent usage] Dash right so that you can take back space, then clear the space; re-smoke if needed and then make your way right.
   - When: Jett dash direction on attack
   - Why: Most Jetts go to the right side so they get back-side space; going left leaves no space.
   - VOD check: Check which direction the Jett dashes and whether the team gets space.
+  - Look for on screen: Watch from round clock 1:24: smoke goes down, dash direction after smoke (left or right on the minimap), then check whether the player clears the close corner on arrival and whether a second smoke is thrown.
   - Exception: The exact side depends on the map position in this clip.
   - said by dopai (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=YczrbYeeQHg&t=187s)
 - **D0933** [Agent usage] Pick a simple agent until you are above Gold, such as Raze, Gekko or Jett, and Brimstone or Killjoy as decent but passive choices, and do not play overly passive on them
@@ -527,6 +531,7 @@
   - When: After taking a shot and dashing back as Jett
   - Why: The smoke makes the enemy think you will fight again so your teammate is not alone on site, and creates pressure and another timing
   - VOD check: Check if the Jett uses smoke after the dash back
+  - Look for on screen: Look for a smoke dome and a dash-back after a shot, then another smoke thrown on the opposite side or a re-dash through the first smoke.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kAPXKMw_jq0&t=465s)
 - **D1031** [Agent usage] Learn the habits and best practice for each agent separately, and treat the smoke as Jett's main tool aside from the dash, becoming skilled and comfortable at it: get a kill, dash away, updraft, smoke again, go for another kill
   - When: Learning Jett as a player who also plays Raze
@@ -850,6 +855,7 @@
   - When: Astra on attack against an Operator or an enemy who likes to OP
   - Why: A good duelist will pro you out and sit and hold; retake with an Operator is annoying for them.
   - VOD check: Check whether the team uses utility to force the Operator into a retake.
+  - Look for on screen: Look for star charges still unspent at round start, the team splitting into lanes, and later all-in utility with double smoke on the site; check the Operator player gets pushed into retake
   - Exception: The enemy can pop dash in the open.
   - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=794s)
 - **C0573** [Attack execution] Consider a soft B split where the Cipher plays alone in the garage and the four others take mid, with the Sage walling the vents and smoke for B tower; with a Jett it should be easy to take a few picks there
@@ -914,6 +920,7 @@
   - When: Jett pushing as five fast
   - Why: Pressure from there makes you a valuable asset.
   - VOD check: Check updraft use.
+  - Look for on screen: Check whether the player dashes from the smoke into the site instead of updrafting onto a box, and whether teammates have a position to trade.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1791s)
   - ⚠ Coaches disagree: every execute should use updraft versus do not updraft because noise gives it away
@@ -921,6 +928,7 @@
   - When: Playing Jett with a close range weapon on Haven
   - Why: A dive duelist's timing depends on initiator flashes
   - VOD check: Check communication with initiators on executes
+  - Look for on screen: Look for an instant smoke thrown to cover a teammate peek, then the player holding a shotgun behind it; check for callouts to initiators before the execute.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=977s)
 - **C2002** [Attack execution] Be unpredictable. Change your play or execute slightly if a play fails twice in a row, and apply small micro-changes even when something works
   - When: The enemy team has run the same execute that already failed two times (same Jett updraft, Viper wall, plant spot and Chamber lurk)
@@ -1068,11 +1076,13 @@
   - When: Jett pushing a site behind teammates with utility
   - Why: Too many Jetts dash in and die; a patient player sitting on top sight waits for utility to open the space.
   - VOD check: Check whether the Jett waits for utility and a teammate before dashing and swinging.
+  - Look for on screen: Look for the Jett walking (not dashing or updrafting) behind a line of teammate smokes at the entry, letting a teammate go first; check that no dash or updraft is used until the smokes are cleared
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=407s)
 - **D0313** [Attack execution] You can insta peek out of your smoke on one side to look at one angle while the smoke covers the other side, then flick back to look at the first angle after the smoke fades. Works better with a drone tag, dart or flash to peek off.
   - When: Jett entering a site with a smoke and dash
   - Why: The smoke gives cover from the right while you look left. Coach does not normally advise instant swings out of smoke because you do not buy time.
   - VOD check: Check whether the swing out of smoke is covered on the other side and whether recon or a flash supports it.
+  - Look for on screen: Look for the coach drawing a Jett entry route on the Haven planner or a Haven clip where Jett peeks out of her smoke on one side then flicks back to the other side after the smoke fades, ideally with a dart, drone or flash thrown first
   - Exception: Patch dependent (2026): the coach does not like doing it after the Jett smoke nerf.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=606s)
 - **D0314** [Attack execution] Prefer entering via the floor instead of top because you control the mid site smoke before enemies get into it.
@@ -1097,6 +1107,7 @@
   - When: Entering Ascent with a Jett flooding into the market smoke
   - Why: It cancels one of the fast floods and separates the site hold.
   - VOD check: Check whether the entry goes into the market smoke and whether the defenders lose their flood.
+  - Look for on screen: Look for Jett on an Ascent mid or market approach dashing twice in a row into the market smoke dome and ending inside or at the edge of it, rather than stopping outside; check the dash cooldown and the defenders' position after the dash
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=2540s)
 - **D0331** [Attack execution] Do not waste the dash: double smoke and scale with the Neon, and dash forward to get better spacing with the Neon while the dash is active. A solo Jett might smoke dash to pull the crosshair of the market player instead.
   - When: Jett on Ascent attack with a Neon teammate
@@ -1320,12 +1331,14 @@
   - When: Defending a Lotus bomb site alone after you lost the timing on enemies
   - Why: Dying alone in the main area leaves the team a four versus five.
   - VOD check: Check whether the player dies alone in main area instead of using site off angles.
+  - Look for on screen: Look for the Omen casting smoke or teleport from the site and check whether the player ends up in a site off-angle rather than main.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=2s)
 - **C1742** [Defense] Tell teammates to pre-fire the position every round, since the enemy Cipher should always have a camera there; activate the dash first. Use the ultimate and aggressively contest the enemies.
   - When: Aggressive play toward A main as Jett
   - Why: Pre-fire cleans out the camera.
   - VOD check: Check pre-fire call.
+  - Look for on screen: Check Jett early in the round: is the dash held until the peek, are teammates pre-firing the A main position, and is there an enemy camera or figure at the spot looked at.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1060s)
 - **C2066** [Defense] Throw one smoke and also stand on one more smoke between the platform and default, to stop or delay the execute. It supports teammates at the back of the site, dodges utility such as Jett ultimate and lets them stay alive longer while you rotate. At the start of the round use a smoke on top of A main choke to support teammates who are being aggressive and want to take aim control
@@ -1338,6 +1351,7 @@
   - When: You play Omen on defense on Pearl B site, like Jett
   - Why: Using one spot differently each round makes you unpredictable
   - VOD check: Defender holds the same off angle every round
+  - Look for on screen: On Pearl B site look for the player standing on the raised box or elevated corner next to the blue wall rather than the standard defender spot, and compare the position across rounds (long off angle, elevated spot, different timing).
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=195s)
 - **C2674** [Defense] Avoid the pipes area and do not commit to gunfights there; instead have an ally hold from the rafters or tower and sit on the generator yourself watching the off angle for people coming up the ropes or onto the pipes
   - When: Playing off the screens or pipes area with a Vandal on Icebox as Jett
@@ -1387,6 +1401,7 @@
   - When: Holding Ascent A site as Omen
   - Why: It buys time for your teammates to rotate and lets you isolate the Jett after the engagement
   - VOD check: Check whether the Omen smoke is deeper than the entrance and the flash timed on exit
+  - Look for on screen: On Ascent A look for the Omen smoke landing deeper inside A main beyond the arched entrance, and a flash timed to when enemies walk out of it (such as a Jett dash).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=50s)
 - **D1558** [Defense] Fight cat more aggressively inside the smoke: take the first kill, then satchel out; if they go fast mid B, satchel up for a quick flank
   - When: Jett (or Raze following Jing's example) on A site defense on Ascent with an Omen smoke on cat
@@ -1425,11 +1440,13 @@
   - When: Enemy Jett has her ultimate on defense
   - Why: Jett players on this map commonly updraft to a certain position to kill players in a lane
   - VOD check: Check that the player considers enemy ultimate status when picking pre-aim positions
+  - Look for on screen: When the enemy Jett has an ultimate check the player pre-aims the spot where she updrafts and goes back to the other area if she does not use it.
   - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=639s)
 - **C0583** [Defense setup] Ask the controller before the round to give a smoke at the cubby if enemies push A; play around the cubby with a shorty ghost or classic light shield to isolate enemies and get picks, then back away and reset, using the dash into the smoke to retake with teammates; Ghost, Bandit or Sheriff also work holding the angle then reset to another angle
   - When: Jett first round on Split defense with a controller teammate, shorty strategy
   - Why: The smoke dodges enemy spam and the drone and isolates fights
   - VOD check: Check whether the Jett coordinates with the controller and plays the cubby
+  - Look for on screen: Look for a smoke at the cubby and a shorty or ghost player near the boxes; check whether a second smoke covers the dash landing near close-left boxes.
   - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=1686s)
 - **C0839** [Defense setup] Do not start on the final position; begin at a spot that abuses common angles, off angles and safe fights, and then fall back through second, third and fourth angles while taking one-taps, burst fire and damage; only take a 50/50 fight once you reach the back site after already dealing damage or killing enemies
   - When: Defending a bomb site with any agent (example Jett on Haven A site)
@@ -1518,6 +1535,7 @@
   - When: Playing Jett on Pearl defense
   - Why: Everyone goes B on this map, and a retake on B is trash because they plant and spam you from one spot. A retake on A is easier since the corridor can be pushed even through a smoke. Jett is one of the few agents that can contest B Long.
   - VOD check: Check which site the Jett defends each round and whether he dies in a B retake.
+  - Look for on screen: Look for Jett positions on or near B site and B long (not mid or A) in the footage, and check that she plays that area each round.
   - Exception: Art with knives, occasional mid door peek and flank.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6QmdXcRYGbg&t=0s)
 - **D1492** [Defense setup] Stay behind the box where they cannot wallbang you, then use Dash to take a fight after the flash wears off and swing.
@@ -1712,6 +1730,7 @@
   - When: Jett dashes out of a choke point after smoking
   - Why: Left side is more common and easier to clear as you dash without having to worry about mouse movement.
   - VOD check: Look for dashes where the player does not check any corner.
+  - Look for on screen: Find the Jett dash out of the smoke at the choke point and check which close corner the crosshair points at during the dash (left side or right side), and whether the teammate takes the other corner.
   - Exception: Right side is harder angle but less common.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=t4W-8A-68ho&t=205s)
 - **D1938** [Entry] Take space with Dash up and updraft to see over the smoke, then dash backwards; do not pop dash and waste it fully; either get into the dart or smoke and look to peek.
@@ -1821,11 +1840,13 @@
   - When: You hold a Vandal or Phantom and want a quick peek-kill like Jett or Chamber players do, with any agent
   - Why: The play is not exclusive to Jett or Chamber; with one-tap weapons and good mechanics any agent can do it
   - VOD check: Player peeks and shoots while moving instead of stopping to burst, or never uses jiggle peeks
+  - Look for on screen: Look for a caption or keystroke overlay of the D-release moment: player taps D to peek, fires a burst right as D is released, taps A to return, with the rifle out and crosshair already at head height on the angle
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=150s)
 - **C2061** [Gunfight technique] Listen to the footsteps from both sides, realize that Omen is a bit faster than Jett and use the one-way smoke to kill Omen before Jett peeks
   - When: You listen to footsteps in a retake and you know the enemy composition
   - Why: Using sound to get timing advantage
   - VOD check: Player peeks without listening
+  - Look for on screen: Look for Omen standing inside or behind a one-way smoke aiming at a peek point, killing Omen before Jett peeks, followed by a Clutch banner; check the order of the two kills and the health on the HUD
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=958s)
 - **C2107** [Gunfight technique] Jump when entering the smoke to mess up their aim, and jump when facing Jett shorty too, especially with a Judge that is precise in the air
   - When: You expect an enemy Omen to play inside the smoke with a shorty on an eco round, or an enemy Jett with a shorty
@@ -1861,6 +1882,7 @@
   - When: Taking small peeks off a teammate's contact
   - Why: Small peeks isolate fights and give time to convert the next one
   - VOD check: Check whether the player peeks small and then fights the next player
+  - Look for on screen: Look for the 'Deliberate Peeks' caption segment: a player shoulder-peeks a corner so only a sliver of body shows, kills one enemy, and a second enemy is visible but not yet shooting; check that the player pulls back or fights the second duel after.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XDWupzsOk3w&t=156s)
 - **D1134** [Gunfight technique] Hug the close wall against flash agents rather than taking a long-range duel.
   - When: Taking a long range duel against flash agents such as Skye or Jett with an op
@@ -1871,6 +1893,7 @@
   - When: Jett swings after being smoked off or after a flash
   - Why: Dash makes your swing quick and unpredictable; waiting in smoke wastes the ability.
   - VOD check: Check if Dash is used or wasted and whether the swing is delayed.
+  - Look for on screen: Look for a Jett after a smoke or flash and whether the dash/updraft icon is consumed as they swing (dash popped on exit or updraft over the smoke), versus the player sitting in the smoke with the dash charge unused.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8A7RXJuZGEM&t=79s)
 - **D2035** [Gunfight technique] Play for your life: tuck into the corner and jiggle and dash back in or pop dash and leave; do not give the enemy the first kill early.
   - When: Jett after a good kill sequence with the dash available and the team is not ready
@@ -1984,6 +2007,7 @@
   - When: Jett player is in a round with low HP or a bad start and hesitates to go forward.
   - Why: The coach says the player needs more fights, overheat and confidence; the round was winnable by going forward step by step.
   - VOD check: Check whether the player backs off when a forward sequence with his kit would have won the round.
+  - Look for on screen: Look for a Jett going forward early in a round with the ability row visible; check the chain of kill, smoke, pick up a gun, play behind a corner, peek, dash, updraft, rather than the Jett holding back at low HP.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ocClvZm6LWg&t=1s)
 - **D1491** [Mindset] Homework: on every offense pop Dash and swing, take way more aggressive offense, and run it down. It is always better to overheat when you play duelist; get the kills before your teammates die.
   - When: Player is a baiting Jett in Platinum with strong mechanics but plays scared
@@ -2025,6 +2049,7 @@
   - When: You spot a defender who is off site and need to decide your entry
   - Why: It tells you how the defenders play the round.
   - VOD check: Check whether the entry player uses the spotted defender position to choose the route.
+  - Look for on screen: Look at the minimap for a spotted defender off-site and then the entry route the player takes around the B-site corner.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=1792s)
 - **W1177** [Mini-map] On every attack round go first until the choke, then go out second on the site behind the entry; he suggests scoring yourself on the percentage of attack rounds where you do this
   - When: You are on attack with a first-contact agent such as Neon and a Jett or another entry on the team
@@ -2211,6 +2236,7 @@
   - When: Default A execute smokes as Omen
   - Why: Giving enemies an option leaves an unexpected angle for teammates; the cubby enemy cannot see you with this smoke
   - VOD check: Check the left smoke position against the box
+  - Look for on screen: Look at the Omen smoke map view: check that the first dome sits in the middle of the site and the second is on the left side of the box so no one can stand on top of it, then see the teleport behind the smokes.
   - Exception: The coach says the midair option below is for more aggression.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=374s)
 - **D1471** [Smokes] Do not use both smokes at once; keep one so you can extend the smoke to backside to push an enemy. Use smokes to isolate angles on your entry, for example smoke off and swing Link, isolate one angle with the smoke and fight the guys on the right.
@@ -2276,6 +2302,7 @@
   - When: A teammate such as Jett is in a fight and you are behind him
   - Why: Swinging after the fight lets you trade, but the close right player can come in unexpectedly.
   - VOD check: Check whether the player swings with the teammate fight and whether he checks the close right player.
+  - Look for on screen: Look at the minimap for the Jett position and who swings after him; check the timing of the player's swing just after Jett's fight and the close-right corner.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=841s)
 - **W086** [Trading] Use Jett’s reveal to pre-aim the correct site angle before swinging.
   - When: Following Jett up C Long with the flank watched
@@ -2386,6 +2413,7 @@
   - When: You come out of a smoke on Jett and need to keep covering your position
   - Why: It keeps cover while you peek and prevents the enemy from pre-aiming the exit.
   - VOD check: Check the smoke cover at the exit.
+  - Look for on screen: Look for a Jett leaving a smoke, then throwing another smoke at their feet or in front of themselves so the smoke continues to cover them, rather than stepping fully out into the open.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Cagm2HwctlE&t=430s)
 - **W1072** [Utility] Spend the utility, for example Raze remote or Jett knives, on the high-odds fight; accept that you may waste it and take a decision that wins most of the time.
   - When: Having a strong utility play available but fearing that the enemy may not be there to be hit

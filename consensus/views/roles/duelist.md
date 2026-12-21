@@ -74,6 +74,7 @@
   - When: Jett has the gun advantage after a kill and chooses to dash away.
   - Why: Running away gave up the advantage that the player had; the coach compared it to a clip with the same position where the player kept fighting.
   - VOD check: Check whether the dash is used to leave a fight that could be won.
+  - Look for on screen: Look for the moment right after a Jett kill with three enemies still in the lane; check whether Jett stays in the fight (no dash) versus dashes away, and count kills taken after that point.
   - said by dopai, woohoojin (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=ocClvZm6LWg&t=40s)
   - ⚠ Coaches disagree: stay in the fight when winning versus dash away after the first kill
 - **D1895** [Agent usage] Role matters little below Diamond; pick an agent you enjoy, or for the fastest climb play Reyna every game and focus on mechanics.
@@ -141,6 +142,7 @@
   - When: Waylay with an ultimate active and a dash available
   - Why: With ult and dash, Waylay is insane; running gives the speed boost and you win the fight.
   - VOD check: Look at whether the player uses the ult and dash combo or wastes the dash early.
+  - Look for on screen: Look for the glowing-hands ultimate effect on screen and a dash right after it toward the enemy; flag a dash used before the ult glow or while walking
   - Exception: Do not slow down while the ult is running; the only reason the round was lost was wall banging.
   - said by bonkar (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=G8F8xBkzxqU&t=222s)
 - **B0089** [Agent usage] Click the teleport or dash instantly and swing with the intention that you already have one kill and will teleport out if you miss the first bullet.
@@ -152,6 +154,7 @@
   - When: Waylay uses the ultimate while standing too close to the enemy push
   - Why: Close positions let enemies hide and escape the ult; playing back catches them in a committed path.
   - VOD check: Check the player's distance when using the ult and whether enemies escape.
+  - Look for on screen: Check how far the Waylay stands from the enemy push when the glow starts and whether she waits in a corner; flag an ult started with enemies within a few meters
   - Exception: Use the ult close if you have a stun from a Breach or Raze to get a kill.
   - said by bonkar (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=G8F8xBkzxqU&t=500s)
 - **B0096** [Agent usage] Run with the knife out and if you see anyone, instantly dash; a knife out run is slightly slower but lets you escape.
@@ -163,6 +166,7 @@
   - When: Phoenix is in a fight and cannot use abilities in a given spot
   - Why: Phoenix has a wall that acts like a smoke, an initiator flash and a damaging molotov, so you can continue the play no matter where you are on the map.
   - VOD check: Check whether Phoenix chains utility in sequence on a gun round or uses only one ability.
+  - Look for on screen: Look for Phoenix chaining abilities one after another in one fight (wall, then fire, then flash) and count how many are used in a single fight rather than just one.
   - Exception: Only two flashes left on a low round limits the chain.
   - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=72s)
 - **B0103** [Agent usage] Flash around the corner and keep flashing the next corner; show the enemy you are in this space so they must use utility and bodies to clear you, which makes the post plant easier.
@@ -274,6 +278,7 @@
   - When: Playing Jett against an enemy Cipher
   - Why: A Cipher on the site makes updraft scouting costly
   - VOD check: Check updraft use versus Cipher
+  - Look for on screen: Look for Jett using updraft only to move onto a specific position during an execute and using dash into the site, and not updrafting to look around; count updrafts per round
   - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=520s)
 - **C0428** [Agent usage] Peek in a way that you can still dash properly and do not overextend beyond the line shown
   - When: Peeking enemies around the rubble mound as Jett
@@ -406,6 +411,7 @@
   - When: Playing Omen in the first round on attack
   - Why: Without Paranoia you are overexposed from elbow; applying pressure early is what wins the first round with Omen
   - VOD check: Check whether the Omen teleports blind into an exposed corner with no info
+  - Look for on screen: Check the minimap for the Omen icon staying in the lower lane (red-boxed area) at round start, then appearing in the yellow-circled upper area only after teammates have taken contact or thrown utility; flag a teleport that lands in the upper area before any duelist or utility contact
   - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=372s)
 - **C0853** [Agent usage] Jett is a better long-term option than Raina because it is more versatile and can solo carry more; Raina is best when you are mechanically better than others
   - When: Asked whether to switch from Raina to Jett
@@ -1297,6 +1303,7 @@
   - When: Taking space as Neon without enough teammate utility.
   - Why: Jiggling lets you take space safely instead of running down and dying to a player who dodges the util.
   - VOD check: Look at how many layers of space the Neon takes by jiggling and jump spotting versus running straight in.
+  - Look for on screen: Using the round timer, count the separate stops the player makes (jiggle or jump) at each new section of the lane before moving up, and note whether a stun is thrown to the flank before moving.
   - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=323s)
 - **D0216** [Agent usage] Do not play Neon solo; stay in tune with teammates and call everything.
   - When: Playing Neon in a team.
@@ -1328,6 +1335,7 @@
   - When: Phoenix throwing a wall to heal
   - Why: If you stand too close, the wall starts in front of you and you do not get the heal.
   - VOD check: Check whether the player positions so the wall passes through him for the heal.
+  - Look for on screen: Look for Phoenix standing a few steps back from where the wall starts (not at the start point), throwing the wall from a corner, and then walking through it so the health bar rises; check the distance between player and wall start at throw time
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=984s)
 - **D0358** [Agent usage] Coordinate with your team: an entry needs specific utility like a smoke or a dog; if you will not coordinate, lurk or play another agent such as Clove.
   - When: Playing entry duelist without coordination
@@ -1383,6 +1391,7 @@
   - When: Using Neon stun (the wall) during fights
   - Why: The player in the VOD uses floor stuns on nearly every stun and it works well; Dopai calls this the pattern across rounds.
   - VOD check: Check where the stun lands and whether it is a floor bounce.
+  - Look for on screen: Look for the cyan energy cast in a corridor and check whether the stun lands on the floor in front of the enemies (floor bounce) or hits the back wall.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=T2F8VHnU6K8&t=183s)
 - **D0424** [Agent usage] Wait for the enemy to be close enough, then commit to the jump slide. You do not need a stun every time; the jump slide alone can be enough.
   - When: Neon in close range without enough angle for a long run
@@ -1404,11 +1413,13 @@
   - When: Choosing where to dash after smoking as Jett entry
   - Why: Staying close to cover reduces the angles that can see you.
   - VOD check: Check the landing spot of the dash and how many angles can see it.
+  - Look for on screen: Find the moment the smoke lands (screen goes white) then the dash: note the dash end point against nearby walls and boxes, and count on the minimap how many lanes can still see that spot.
   - said by dopai (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=YczrbYeeQHg&t=150s)
 - **D0435** [Agent usage] Dash right so that you can take back space, then clear the space; re-smoke if needed and then make your way right.
   - When: Jett dash direction on attack
   - Why: Most Jetts go to the right side so they get back-side space; going left leaves no space.
   - VOD check: Check which direction the Jett dashes and whether the team gets space.
+  - Look for on screen: Watch from round clock 1:24: smoke goes down, dash direction after smoke (left or right on the minimap), then check whether the player clears the close corner on arrival and whether a second smoke is thrown.
   - Exception: The exact side depends on the map position in this clip.
   - said by dopai (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=YczrbYeeQHg&t=187s)
 - **D0585** [Agent usage] Choose a role that fits how you want to play: Dopai's client wanted to play more solo and independent so he moved from duelist to Chamber, a sentinel that fits the 20 percent playstyle.
@@ -1443,11 +1454,13 @@
   - When: Playing Yoru (flash character) near teammates
   - Why: Flashes that blind teammates or leave you stationary lose the fight
   - VOD check: Check where the flash lands relative to teammates and whether the player jumps while pulling out the gun
+  - Look for on screen: Check where the flash lands relative to teammates (flash behind them rather than between them) and whether the player jumps around the corner while drawing the gun.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=520s)
 - **D0713** [Agent usage] Use the time while the TP travels to throw the clone and flash, or hold an angle, and time your entry from the mini map info once the TP is far enough
   - When: Yoru entering a site on attack
   - Why: Yoru's TP travels so you get to stack three abilities with your execute while other agents must prioritize spacing and pull the gun
   - VOD check: Check whether the Yoru uses the TP travel downtime to throw util or hold space
+  - Look for on screen: Look for a Yoru with a glowing blue ability in hand during the teleport travel and a clone or flash thrown during that time.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=35s)
 - **D0724** [Agent usage] Use the Yoru clone as a bodyguard: block one side with the clone while fighting the other, then flick back
   - When: Fighting two sides and need to block one
@@ -1458,6 +1471,7 @@
   - When: Yoru using the clone with ult to isolate a solo duelist
   - Why: If you cancel too far you cannot close the distance, if too close they run past the clone
   - VOD check: Check the distance at which the ult is cancelled
+  - Look for on screen: Look for the blue-tinted ult view with the timer bar and the clone in front of the player; note how far from the enemy the player is when the tint ends (ult cancelled) and whether he strafes behind the clone.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=650s)
 - **D0726** [Agent usage] Ult off rip to see enemies, isolate a duel you can win, kill and TP back to spawn
   - When: Yoru has a Bucky and ult and early in defense
@@ -1509,6 +1523,7 @@
   - When: After taking a shot and dashing back as Jett
   - Why: The smoke makes the enemy think you will fight again so your teammate is not alone on site, and creates pressure and another timing
   - VOD check: Check if the Jett uses smoke after the dash back
+  - Look for on screen: Look for a smoke dome and a dash-back after a shot, then another smoke thrown on the opposite side or a re-dash through the first smoke.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=kAPXKMw_jq0&t=465s)
 - **D1031** [Agent usage] Learn the habits and best practice for each agent separately, and treat the smoke as Jett's main tool aside from the dash, becoming skilled and comfortable at it: get a kill, dash away, updraft, smoke again, go for another kill
   - When: Learning Jett as a player who also plays Raze
@@ -1738,6 +1753,7 @@
   - When: Player in ranked chooses between initiator and duelist or sentinel mains
   - Why: Initiators dictate where map control happens, so you do not need teammates to help.
   - VOD check: Look for solo duelists taking contested areas with no utility.
+  - Look for on screen: Look for Haven rounds where a solo duelist or Chamber enters A Long or garage with no initiator flash or recon, and compare with rounds where an initiator clears first.
   - Exception: If you have very good mechanics and teammates are poor, a self-sufficient agent like Fade lets you carry.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TCphGrvROT8&t=316s)
 - **D1896** [Agent usage] Ask teammates for utility, because you can only carry without utility up to a point; you will be Operatored over and over or killed by a Judge and take dry duels.
@@ -2392,6 +2408,7 @@
   - When: Attacking Lotus as a Raze going C
   - Why: The right side of the back pillar corner grenade is forgiving and lands back pillar which is strong in the execute
   - VOD check: Check whether the Raze clears C entrance early and keeps the grenade for the backside during the execute
+  - Look for on screen: On force rounds look for a shotgun in hand and a grenade thrown at the C entrance early in the round; on rifle rounds check that the grenade is still available when the backside corner is cleared.
   - Exception: On the forced Bucky rounds the player died pushing the smoke, so Dopai says it should have been a round win with better play.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=715s)
 - **D0969** [Attack] Do not only go A short, and add variety such as hookah, B long and showers
@@ -2456,6 +2473,7 @@
   - When: Raze takes B and fails to take space, then falls back before using her utility
   - Why: Wasting the grenade or boombot and running away gives no benefit and loses the round.
   - VOD check: Check whether grenade and boombot are used before the Raze falls back.
+  - Look for on screen: Look for a Raze at B using her grenade and boombot before backing out, with ally icons staying near B on the minimap, rather than falling back with utility still available.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=125s)
 - **D1812** [Attack] Never start lower; go top pipes, which gives a bigger vantage point, and with Raze you can use the grenade to kill an enemy; lower is not bad sometimes.
   - When: Choosing the route as a duelist (especially Raze) when starting on attack
@@ -2666,6 +2684,7 @@
   - When: Astra on attack against an Operator or an enemy who likes to OP
   - Why: A good duelist will pro you out and sit and hold; retake with an Operator is annoying for them.
   - VOD check: Check whether the team uses utility to force the Operator into a retake.
+  - Look for on screen: Look for star charges still unspent at round start, the team splitting into lanes, and later all-in utility with double smoke on the site; check the Operator player gets pushed into retake
   - Exception: The enemy can pop dash in the open.
   - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=794s)
 - **B0338** [Attack execution] Skip the alarm bot, buy a Sheriff, and swing with your team like a duelist instead of catching a timing.
@@ -2687,6 +2706,7 @@
   - When: Faking a site as Veto with a Yoru and Sova.
   - Why: Fakes with bodies that actually fight are the most powerful in ranked; people see two people insta swing and rotate.
   - VOD check: Check whether fakes are only utility or include actual bodies.
+  - Look for on screen: Look for blue glowing figure or clone footsteps in an alley doorway (appears to be teleport or decoy utility) used to make noise at one site before the real execute; check whether teammates swing the other site shortly after.
   - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=i4OskUOAS7w&t=185s)
 - **C0247** [Attack execution] Teleport toward the rubble to unlock two additional angles for your team and fight with your most aggressive teammates (with Raze or Jet in the comp); use a close Paranoia to blind enemy Veil or Jet and take the refrag
   - When: Enemies fight for aim in area control on Lotus
@@ -2710,6 +2730,7 @@
   - When: First round B site execute as Omen
   - Why: An open angle lets enemies scale out from city and make a crossfire
   - VOD check: Check that the smoke setup closes the right angles
+  - Look for on screen: Look at where the Omen smoke domes land at the CT side and where the teleport ends, and check whether any side angle remains open to the defenders.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=531s)
 - **C0720** [Attack execution] Separate from teammates by moving to the elbow or another spot to create distance so you fight from multiple angles instead of clustering at one choke; reach two key spots (the same as Jett) before teammates and scale up from there
   - When: Neon or any movement agent entering Split A site
@@ -2784,12 +2805,14 @@
   - When: Pathing onto B main with enemy pop flash agents
   - Why: Pop flash characters easily flash, kill and leave.
   - VOD check: Check pathing choice.
+  - Look for on screen: Look at the first attack through B main: is there a drone in the air before entering, and does the player hold until it clears or throw a smoke to contest instead of walking in where flashes can hit.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1520s)
 - **C1752** [Attack execution] Do not updraft onto a box; if enemies hear an updraft, teleport or call they pre-aim the position. Focus on a clean execute: smoke, dash from that position, engage enemies on site and take space for your teammates.
   - When: Jett pushing as five fast
   - Why: Pressure from there makes you a valuable asset.
   - VOD check: Check updraft use.
+  - Look for on screen: Check whether the player dashes from the smoke into the site instead of updrafting onto a box, and whether teammates have a position to trade.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1791s)
   - ⚠ Coaches disagree: every execute should use updraft versus do not updraft because noise gives it away
@@ -2809,6 +2832,7 @@
   - When: Teammates already executing a site and you hold information that nobody is on the elbow or a specific box
   - Why: Crossing the choke risks spam through the smoke and Cypher trips or Neon molotov damage; the Shrouded Step is a safe relocation
   - VOD check: Check the Omen's relocation method
+  - Look for on screen: Look at the lane left of A: check that the Omen does not cross the choke with a smoke at his feet but uses Shrouded Step (teleport) to a spot near the screens beside the Raze, not directly on top of the site.
   - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1034s)
 - **C1847** [Attack execution] Do a five-man push onto A, buy classic, light shield and two satchels; use the nade on the back site and the double satchel under the tower to create space and pressure; path through A long the same way as with every agent
   - When: First round on attack on Haven as Raze when the enemies have two Sentinels
@@ -2838,6 +2862,7 @@
   - When: Playing Jett with a close range weapon on Haven
   - Why: A dive duelist's timing depends on initiator flashes
   - VOD check: Check communication with initiators on executes
+  - Look for on screen: Look for an instant smoke thrown to cover a teammate peek, then the player holding a shotgun behind it; check for callouts to initiators before the execute.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=POLsXpgnQ18&t=977s)
 - **C2002** [Attack execution] Be unpredictable. Change your play or execute slightly if a play fails twice in a row, and apply small micro-changes even when something works
   - When: The enemy team has run the same execute that already failed two times (same Jett updraft, Viper wall, plant spot and Chamber lurk)
@@ -3039,6 +3064,7 @@
   - When: Attacking A on Split as Neon against a Clove.
   - Why: It was his most successful play, three out of three on sliding through the mail smoke.
   - VOD check: Look for slides through mail smoke and the pivot to ramp.
+  - Look for on screen: Look for the large smoke sphere in front of the player and check whether the player slides through it (fast low movement) and then fires, or pivots to the ramp area if no site entry is possible.
   - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=2421s)
 - **D0231** [Attack execution] Throw a second smoke so you create a 50/50 on which side of the smoke you swing from.
   - When: Entering with Jet where the enemy Neon is pre-aiming around a smoke.
@@ -3075,11 +3101,13 @@
   - When: Jett pushing a site behind teammates with utility
   - Why: Too many Jetts dash in and die; a patient player sitting on top sight waits for utility to open the space.
   - VOD check: Check whether the Jett waits for utility and a teammate before dashing and swinging.
+  - Look for on screen: Look for the Jett walking (not dashing or updrafting) behind a line of teammate smokes at the entry, letting a teammate go first; check that no dash or updraft is used until the smokes are cleared
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=407s)
 - **D0313** [Attack execution] You can insta peek out of your smoke on one side to look at one angle while the smoke covers the other side, then flick back to look at the first angle after the smoke fades. Works better with a drone tag, dart or flash to peek off.
   - When: Jett entering a site with a smoke and dash
   - Why: The smoke gives cover from the right while you look left. Coach does not normally advise instant swings out of smoke because you do not buy time.
   - VOD check: Check whether the swing out of smoke is covered on the other side and whether recon or a flash supports it.
+  - Look for on screen: Look for the coach drawing a Jett entry route on the Haven planner or a Haven clip where Jett peeks out of her smoke on one side then flicks back to the other side after the smoke fades, ideally with a dart, drone or flash thrown first
   - Exception: Patch dependent (2026): the coach does not like doing it after the Jett smoke nerf.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=606s)
 - **D0314** [Attack execution] Prefer entering via the floor instead of top because you control the mid site smoke before enemies get into it.
@@ -3111,6 +3139,7 @@
   - When: Entering Ascent with a Jett flooding into the market smoke
   - Why: It cancels one of the fast floods and separates the site hold.
   - VOD check: Check whether the entry goes into the market smoke and whether the defenders lose their flood.
+  - Look for on screen: Look for Jett on an Ascent mid or market approach dashing twice in a row into the market smoke dome and ending inside or at the edge of it, rather than stopping outside; check the dash cooldown and the defenders' position after the dash
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=2540s)
 - **D0331** [Attack execution] Do not waste the dash: double smoke and scale with the Neon, and dash forward to get better spacing with the Neon while the dash is active. A solo Jett might smoke dash to pull the crosshair of the market player instead.
   - When: Jett on Ascent attack with a Neon teammate
@@ -3151,6 +3180,7 @@
   - When: Executing B on Summit attack with Phoenix, Fade, and Clove or Omen-style smokes
   - Why: Dopai calls the Phoenix B execute really strong; the wall and flash clear anyone close so you can scale out.
   - VOD check: Check the order of utility in the B execute: prowler, wall, molly, smoke, flash, jump out.
+  - Look for on screen: Look for the orange fire wall appearing at the B entrance, then check that molly, smoke and high flash follow in that order and the player jumps out after the wall rather than walking in blind
   - Exception: Patch/meta dependent (video date, Phoenix recently returning to the meta; Summit is new).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=496s)
 - **D0443** [Attack execution] Use the wall to clear close, flash to clear anyone close, and then scale out.
@@ -3181,6 +3211,7 @@
   - When: Attacking B main with Neon and Tejo on Fracture
   - Why: Tejo missiles clear box and tower and Neon stun hits tower and slant, so a five-man B main hit becomes viable.
   - VOD check: Check the missile and stun order on the B main hit.
+  - Look for on screen: Look for a player running up the tower stairs with Neon speed effects while an orange missile explosion lands nearby, and check the order of missile, stun and entry on the B main hit.
   - Exception: Patch/meta dependent (2026 guide, Neon and Tejo comp).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1077s)
 - **D0599** [Attack execution] Use one flash to take space and one flash for the execute, instead of flashing twice without a reason; double flash is fine against many holders
@@ -3212,6 +3243,7 @@
   - When: Duelist moves through the smoke to take contact
   - Why: Prepared crosshair at the smoke edge lets you win the first shot
   - VOD check: Check where the crosshair is at the smoke exit
+  - Look for on screen: Look at the smoke edge as the player leaves it: check where the crosshair sits (the edge of the smoke) and whether the player holds the angle before moving out.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=79lUKMUr5iM&t=529s)
 - **D0666** [Attack execution] Instead of an off barrier fight, go for a late reclear of A main so you contact into the duel and dodge utility
   - When: Duelist wants to take A main with a barrier
@@ -3319,6 +3351,7 @@
   - When: Duelist gets a kill on contact and then falls back to hold the angle just left
   - Why: Falling back gives up the space, makes the enemy re-clear it, and produced about 40 seconds of dead time with no info on where they were going.
   - VOD check: Look for a duelist who gets a kill then retreats to hold the angle he just left, with a long gap before the next contact.
+  - Look for on screen: Look for the red-circled clip and a duelist who just got a kill, then check if he steps back to the exact angle he came from while having a numbers advantage; compare with pushing forward or jiggling for info.
   - Exception: Falling back is smart when you gain a numbers advantage, but it is better to go forward into spawn.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=mnUp90kWAmw&t=0s)
 - **D1200** [Attack execution] Keep tree control; do not close or break the door and give up tree; set a crossfire from tree to the other angle or from late cat; fight the Killjoy to trade your Reyna and play for a trade rather than playing awkwardly open to Heaven and tree.
@@ -3331,6 +3364,7 @@
   - When: Duelist attacking on Breeze with a Viper wall that is meant as an aggressive wall
   - Why: The point of an aggressive wall is to take space, and the duelist who only holds gives up the benefit; the coach says he lacks the concept of taking space.
   - VOD check: Look for the duelist standing still behind the wall instead of pushing the space it covers.
+  - Look for on screen: Look for the coach's annotated clip of the Viper wall: check that the duelist moves up with the wall (up to the yellow area, along the pillar and wide left) instead of standing still holding the site behind it.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qBwy3Mjm51A&t=0s)
 - **D1217** [Attack execution] Take space on the execute and in the post plant; if you have a smoke, use it to control the space rather than just holding.
   - When: Duelist on the execute or post-plant is passive and holding a spot
@@ -3451,6 +3485,7 @@
   - When: Attackers are executing a site with limited utility from their duelist and support
   - Why: Using utility to make a safe fighting lane and giving each player a job keeps the group together.
   - VOD check: Look for attackers who enter a site without walls or utility cover and split up with no assigned job.
+  - Look for on screen: Look for the expanded map or ping use while the team is grouped at a mid-site container area, and whether each attacker has a visible job (wall up, drone or recon out, spike carrier moving to plant on the safer side).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8Maxc5y4mnU&t=390s)
 - **D2011** [Attack execution] Split up to take your own fights and use your ultimate, for example a Raze ult kill at Sand to create space, rather than running it down together.
   - When: Player is having a hot game and the team is stuck behind a hole on attack
@@ -3756,6 +3791,7 @@
   - When: Fixing recurring crosshair placement mistakes
   - Why: Picture memory with mindful repetition fixes crosshair placement better than relying on feeling or mindlessly playing hundreds of deathmatches
   - VOD check: Check whether the player has specific recurring angles where the crosshair is too low or too high
+  - Look for on screen: Look for the player reviewing recorded deathmatch clips and pausing or screenshotting fights; also look for a custom or practice map with a Yoru clone being peeked repeatedly (five or more times) and a daily practice session of about 15 minutes.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zVoAmdKQayM&t=891s)
 - **C2579** [Crosshair placement] Put your crosshair on the most dangerous angle (the window) to support your ally rather than watching behind where flank chances are below 10 percent because enemies were passive in the previous seven rounds, and do not switch between bottom mid and window
   - When: Teammate has been killed at a window and enemies are stuck or revealed (Silver student scenario with Reyna and Jett in teleporter)
@@ -3779,6 +3815,7 @@
   - When: Duelist is in the open with a duel and the crosshair is slightly off the target
   - Why: Micro adjustments look seamless at full speed and work better than over complicating movement
   - VOD check: Check whether movement is minimal and the shot is made by mouse adjustment
+  - Look for on screen: Look for the player crouched in the open with the enemy in view: check that strafing stops and the crosshair moves by small mouse adjustments before the shot.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=79lUKMUr5iM&t=293s)
 - **W2027** [Crosshair placement] Keep your crosshair on the likely peek spot and do not look at the mini map while first in line; ask a teammate for information (are we pushing B, do we have a Yoru) or back up behind the Arena.
   - When: You are first in line when pushing, with enemies likely to peek the tube tightly
@@ -3948,6 +3985,7 @@
   - When: Defending a Lotus bomb site alone after you lost the timing on enemies
   - Why: Dying alone in the main area leaves the team a four versus five.
   - VOD check: Check whether the player dies alone in main area instead of using site off angles.
+  - Look for on screen: Look for the Omen casting smoke or teleport from the site and check whether the player ends up in a site off-angle rather than main.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=2s)
 - **C1706** [Defense] Put the clone in front of yourself behind a box, send the teleport toward A before the round for fast rotation, and when enemies push back site use the clone with one flash to make enemies think you are pushing and destroy the clone; once flashed by it, peek behind or on top of the back site boxes to take an easy kill and reposition with the teleport.
@@ -3961,6 +3999,7 @@
   - When: Aggressive play toward A main as Jett
   - Why: Pre-fire cleans out the camera.
   - VOD check: Check pre-fire call.
+  - Look for on screen: Check Jett early in the round: is the dash held until the peek, are teammates pre-firing the A main position, and is there an enemy camera or figure at the spot looked at.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1060s)
 - **C2066** [Defense] Throw one smoke and also stand on one more smoke between the platform and default, to stop or delay the execute. It supports teammates at the back of the site, dodges utility such as Jett ultimate and lets them stay alive longer while you rotate. At the start of the round use a smoke on top of A main choke to support teammates who are being aggressive and want to take aim control
@@ -3973,11 +4012,13 @@
   - When: You hold a pixel angle in hookah and hear many enemies on long (Ascent)
   - Why: Picking first counters the peeker's advantage; changing positions keeps enemies from knowing where you are
   - VOD check: Defender holds the same spot for all fights and dies to a peeker's advantage
+  - Look for on screen: Look for dark smoke thrown at the corridor ahead and for the player moving off the pixel angle to a deeper site position after the smoke.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=435s)
 - **C2082** [Defense] Abuse as many off angles as possible to surprise enemies, like the elevated position on B site. Be unpredictable: use one position three different ways, such as holding the narrow off angle to kill pushers from B long, then in the next round hide from that angle while only holding the right-side push (enemies will rarely have a crossfire for you), and in a later round hide from enemies pushing B long and peek them aggressively. After a kill, drop down or teleport and reposition
   - When: You play Omen on defense on Pearl B site, like Jett
   - Why: Using one spot differently each round makes you unpredictable
   - VOD check: Defender holds the same off angle every round
+  - Look for on screen: On Pearl B site look for the player standing on the raised box or elevated corner next to the blue wall rather than the standard defender spot, and compare the position across rounds (long off angle, elevated spot, different timing).
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=195s)
 - **C2674** [Defense] Avoid the pipes area and do not commit to gunfights there; instead have an ally hold from the rafters or tower and sit on the generator yourself watching the off angle for people coming up the ropes or onto the pipes
   - When: Playing off the screens or pipes area with a Vandal on Icebox as Jett
@@ -4034,6 +4075,7 @@
   - When: Defending against a flood on Corrode with a Phoenix or any molly agent
   - Why: The enemy floods in when your site utility is away, and a molly denies the flood space.
   - VOD check: Check whether the defender has a molly or utility ready when the enemy flood happens.
+  - Look for on screen: Look for a molly thrown into the lane the enemy floods through, and a Viper orb or ultimate arriving at the same time; check whether the molly lands before the enemies are in the lane.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=857s)
 - **D0130** [Defense] Play market to break the Fade utility, use the TP to get info with the jump spot and rotate with the TP based on pressure, and stay aware of the lurker.
   - When: Playing Yoru on defense on Sunset
@@ -4093,6 +4135,7 @@
   - When: Retaking B on Sunset with a Raze when you rotate through spawn side
   - Why: The grenade clears the right side and the boom bot moves where you are looking, so you can keep your eyes on one angle and clear the site almost fully, and most enemies are in B main
   - VOD check: Watch a B retake: check that the player does not have to swing the crosshair away because the grenade and bot cover the clearing path
+  - Look for on screen: On a B retake look for a Raze explosion landing at the close-right spot first, then a boom bot moving along the pillar side while the crosshair stays fixed on pillar and main instead of swinging toward close right.
   - Exception: Dopai normally throws the grenade at pillar for bomb denial, but notes Jing keeps his crosshair fixed by using close right plus boom bot.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=125s)
 - **D0860** [Defense] Start Rafters so you can jiggle the crack, throw the grenade if you see something, and if you see nothing rotate to ropes early
@@ -4106,11 +4149,13 @@
   - When: Fighting A ramp on Split as a duelist after a grenade
   - Why: The angle is far, so you win the duel often and a duelist should be comfortable taking fights without direct utility help
   - VOD check: Check that the player takes the far angle duel confidently and does not over-expose on a close angle
+  - Look for on screen: Look for a grenade thrown into the ramp area first, then a delayed peek of the far angle with a wide swing; check the player is not stepping out on the close angle after the grenade.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=325s)
 - **D0864** [Defense] Rotate from A to ropes and push through the smoke on timing when you think they are going up B heaven
   - When: Playing mid on Split as a Raze, after A fight settles
   - Why: Aggressive timing pushes pay off over many games even though you die a lot doing it
   - VOD check: Check whether the duelist uses early rotations to catch enemy timings rather than waiting
+  - Look for on screen: Look for the player at the A to ropes route with a purple smoke already in the doorway, and check whether the player walks through the smoke on the timing right after the A fight settles instead of holding.
   - Exception: Dopai notes it is a risk and the player will die often.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=415s)
 - **D0865** [Defense] Hold the grenade out and throw it when you hear the Skye dog, then push up with a boom bot to fight the space
@@ -4135,6 +4180,7 @@
   - When: Holding Ascent A site as Omen
   - Why: It buys time for your teammates to rotate and lets you isolate the Jett after the engagement
   - VOD check: Check whether the Omen smoke is deeper than the entrance and the flash timed on exit
+  - Look for on screen: On Ascent A look for the Omen smoke landing deeper inside A main beyond the arched entrance, and a flash timed to when enemies walk out of it (such as a Jett dash).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=50s)
 - **D1154** [Defense] Play U-Haul or back tank at round start, peek short and nade the push if they come short; if they go B, quick rotate and flood; the coach notes Jinggg does not hold B.
   - When: Raze defending on Bind, deciding where to stand at round start
@@ -4444,6 +4490,7 @@
   - When: Enemy Jett has her ultimate on defense
   - Why: Jett players on this map commonly updraft to a certain position to kill players in a lane
   - VOD check: Check that the player considers enemy ultimate status when picking pre-aim positions
+  - Look for on screen: When the enemy Jett has an ultimate check the player pre-aims the spot where she updrafts and goes back to the other area if she does not use it.
   - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=639s)
 - **C0402** [Defense setup] Use a passive off angle that no one properly clears, to bait the enemy Iso ultimate and take kills
   - When: Enemies are pushing B on Sunset
@@ -4455,11 +4502,13 @@
   - When: Jett first round on Split defense with a controller teammate, shorty strategy
   - Why: The smoke dodges enemy spam and the drone and isolates fights
   - VOD check: Check whether the Jett coordinates with the controller and plays the cubby
+  - Look for on screen: Look for a smoke at the cubby and a shorty or ghost player near the boxes; check whether a second smoke covers the dash landing near close-left boxes.
   - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=1686s)
 - **C0701** [Defense setup] Always start on A; options: classic shorty strategy, asking the controller for an instant smoke and baiting enemies then backing off with a Classic into the site; or Ghost and relay bolt; or Sheriff abusing off angles then slowly repositioning to the back site
   - When: First round on Split defense as Neon on A site
   - Why: Starting in the common elbow position tells enemies you are there
   - VOD check: None noted.
+  - Look for on screen: Look at the end of the buy phase on Split A site: check the pistol out (Classic, Ghost or Sheriff) and where Neon stands before the round starts.
   - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=43s)
 - **C0706** [Defense setup] Be ready for two Yoru plays: teleport toward elbow, flash the elbow and teleport in; and teleport toward the back site; start closer to the choke point on A and hold angles that can kill the teleport
   - When: Playing against Yoru's default executes on Split defense
@@ -4470,6 +4519,7 @@
   - When: Full buy fourth round with enemy ultimates (Astra and Yoru)
   - Why: Passivity against big ultimates cedes site and main control
   - VOD check: Check whether the player applies pressure
+  - Look for on screen: Look at the buy menu: note the team credit totals and what Neon buys, then check whether the player takes early dead zone peeks in A main or B main after the round starts.
   - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=680s)
   - ⚠ Coaches disagree: Do not get aggressive on defense versus semi-aggressive dead zone peeks.
 - **C0711** [Defense setup] Put yourself in their shoes: if Yoru has the ultimate and enemies pushed A before, expect Yoru to take the main area to clear the site; start directly on site rather than the ramp, and hold angles closer with jiggle peeks to react to Phoenix flashes
@@ -4693,6 +4743,7 @@
   - When: Pro level Yoru defending with an anchor on the other site
   - Why: Anchor teammates let you rotate freely; comboing util disorients attackers
   - VOD check: None observable
+  - Look for on screen: Check the broadcast scoreboard and minimap: see which site the Yoru player defends, where the teammate anchors the other site, and whether the Yoru uses util (ult, flash, TP) alongside a teammate's util on the same enemy before teleporting back.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=882s)
 - **D0746** [Defense setup] Call the fight in pre-round comms, ask for the utility you need (for example the one way), and fight neutral space early off the barrier; counter a Neon wall by stunning or walling yourself and take the early 1v1
   - When: Duelist defending on Lotus who wants to contest an early extremity (A rubble or C mound)
@@ -4711,6 +4762,7 @@
   - When: Defending as Raze and deciding whether to take early duels
   - Why: Zekken prefers the fast rotate play style and values staying alive
   - VOD check: Check how the Raze defends early, with early duels versus rotating
+  - Look for on screen: Look at the first seconds of a Raze defense round: check whether the Raze stands behind the barrier or tank and holds without taking an early duel, versus pushing short and jump-peeking; note where the Raze goes after the first contact (rotate to B or top B).
   - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=pmkYrCQLuAo&t=358s)
 - **D1091** [Defense setup] Play fairly passive and anti-rush, avoid hard peeking the Chamber, and prefer a position like U-Haul where you can nade the push; also consider holding B to stop a B split instead of A.
   - When: Defending a round where the enemy has money for an op, Chamber and Phoenix ult
@@ -4751,6 +4803,7 @@
   - When: Playing Jett on Pearl defense
   - Why: Everyone goes B on this map, and a retake on B is trash because they plant and spam you from one spot. A retake on A is easier since the corridor can be pushed even through a smoke. Jett is one of the few agents that can contest B Long.
   - VOD check: Check which site the Jett defends each round and whether he dies in a B retake.
+  - Look for on screen: Look for Jett positions on or near B site and B long (not mid or A) in the footage, and check that she plays that area each round.
   - Exception: Art with knives, occasional mid door peek and flank.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6QmdXcRYGbg&t=0s)
 - **D1484** [Defense setup] If you hold A short, sit on a box and crouch, then spray their feet for an easy kill, or play close and take a fight with Satchel. Standing up lets you see less from the box, so crouch. If you hold A long, either use the grenade first or push up to surprise them by being close.
@@ -4831,6 +4884,7 @@
   - When: Duelist entering through a window or a choke where several enemies hold angles
   - Why: Good routing lets you focus on gunfights rather than outplaying with utility
   - VOD check: Check whether the route takes one fight at a time
+  - Look for on screen: Look for a duelist at a window or choke: check whether the route goes to the left side first to fight one player, then wraps in, rather than dashing through the middle.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=79lUKMUr5iM&t=120s)
 - **D0669** [Duelist play] Do not panic use dash or smoke; use the right tool such as pulling out the knives when the enemy cannot run you down immediately
   - When: Duelist blinded or Omen blind
@@ -5133,6 +5187,7 @@
   - When: Jett dashes out of a choke point after smoking
   - Why: Left side is more common and easier to clear as you dash without having to worry about mouse movement.
   - VOD check: Look for dashes where the player does not check any corner.
+  - Look for on screen: Find the Jett dash out of the smoke at the choke point and check which close corner the crosshair points at during the dash (left side or right side), and whether the teammate takes the other corner.
   - Exception: Right side is harder angle but less common.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=t4W-8A-68ho&t=205s)
 - **D1938** [Entry] Take space with Dash up and updraft to see over the smoke, then dash backwards; do not pop dash and waste it fully; either get into the dart or smoke and look to peek.
@@ -5272,6 +5327,7 @@
   - When: Rotating to a site with a controller while a duelist teammate has backed off and the player holds back or off-angles slowly
   - Why: Hesitation gives the enemy time to settle and wastes the timing your teammates created.
   - VOD check: Look for rounds where the player walks slowly or holds a smoke while teammates retreat, and a faster rotation would have found a fight.
+  - Look for on screen: Look for a controller rotating to B while the duelist backs off: check the path taken and compare the timing to the drawn route on the map.
   - said by bonkar (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=DtY30EGUBho&t=185s)
 - **B0084** [Gunfight technique] Stand closer to the corner before you jump instead of starting wide away from it.
   - When: Waylay about to jump a corner and swing
@@ -5283,6 +5339,7 @@
   - When: Phoenix takes contact and then peeks without an instant flash
   - Why: A tiny delay lets a fast enemy path and kill you.
   - VOD check: Measure the time between contact and the flash in the footage.
+  - Look for on screen: Measure the time from first contact to the flash going out in the follow-up peek; flag any pause between contact and the flash.
   - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=409s)
 - **B0107** [Gunfight technique] Flash before you peek, even out in the open, then dodge and peek; path left, flash right and then shoot instead of moving forward into the enemies.
   - When: Phoenix peeks two enemies without the gun out and moves forward into them
@@ -5344,11 +5401,13 @@
   - When: You hold a Vandal or Phantom and want a quick peek-kill like Jett or Chamber players do, with any agent
   - Why: The play is not exclusive to Jett or Chamber; with one-tap weapons and good mechanics any agent can do it
   - VOD check: Player peeks and shoots while moving instead of stopping to burst, or never uses jiggle peeks
+  - Look for on screen: Look for a caption or keystroke overlay of the D-release moment: player taps D to peek, fires a burst right as D is released, taps A to return, with the rifle out and crosshair already at head height on the angle
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=150s)
 - **C2061** [Gunfight technique] Listen to the footsteps from both sides, realize that Omen is a bit faster than Jett and use the one-way smoke to kill Omen before Jett peeks
   - When: You listen to footsteps in a retake and you know the enemy composition
   - Why: Using sound to get timing advantage
   - VOD check: Player peeks without listening
+  - Look for on screen: Look for Omen standing inside or behind a one-way smoke aiming at a peek point, killing Omen before Jett peeks, followed by a Clutch banner; check the order of the two kills and the health on the HUD
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=958s)
 - **C2107** [Gunfight technique] Jump when entering the smoke to mess up their aim, and jump when facing Jett shorty too, especially with a Judge that is precise in the air
   - When: You expect an enemy Omen to play inside the smoke with a shorty on an eco round, or an enemy Jett with a shorty
@@ -5394,6 +5453,7 @@
   - When: Phoenix swinging out of a wall to catch defenders off guard
   - Why: The defender cannot pre-aim the swing when the flash comes with the movement.
   - VOD check: Check whether the player flashes and then moves in two steps or does both together.
+  - Look for on screen: Look for the flash thrown during the movement (walking through the wall or mid-jump) rather than thrown while standing before moving; check order of flash pop and character movement.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=671s)
 - **D0099** [Gunfight technique] Commit your spray when you slide, because you probably hit body shots during the slide, and reposition when you can.
   - When: Neon sliding into a fight
@@ -5428,6 +5488,7 @@
   - When: Duelist has a flash and needs to peek an angle held by an enemy
   - Why: You must pull out your gun anyways while flashing, and overswinging lets you regain angle advantage once you are past the angle
   - VOD check: Check whether the player swings wide with flash to get past the angle
+  - Look for on screen: Look for the flash thrown from near the wall, then the player swinging past the held angle on a wide path rather than shoulder peeking.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=680s)
 - **D0662** [Gunfight technique] Do not panic escape; if you can work out who can shoot you (one enemy dashing or in the air cannot), stay and finish the duel with your shots and double dash after
   - When: Duelist caught off guard by a second player appears while fighting
@@ -5449,6 +5510,7 @@
   - When: Taking small peeks off a teammate's contact
   - Why: Small peeks isolate fights and give time to convert the next one
   - VOD check: Check whether the player peeks small and then fights the next player
+  - Look for on screen: Look for the 'Deliberate Peeks' caption segment: a player shoulder-peeks a corner so only a sliver of body shows, kills one enemy, and a second enemy is visible but not yet shooting; check that the player pulls back or fights the second duel after.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=XDWupzsOk3w&t=156s)
 - **D0992** [Gunfight technique] Do not always contest early space, but also do not only play the rotate style, so find a medium. Early barrier duels are useful and should still be done in your games
   - When: Defending as a duelist
@@ -5467,6 +5529,7 @@
   - When: Watching a Raze (the player) crouch spray and then die instead of continuing a multi-kill
   - Why: Dopai says that without the crouch the player would have instantly killed the target, moved, killed the Killjoy, lined up and won the 1v1 against Astra
   - VOD check: Look for crouch sprays after a first kill that stop the chain
+  - Look for on screen: Look for the moment after the first kill (skull at crosshair, explosion effect) and check whether the player crouches and sprays in place or moves and lines up the next target; note if he dies right after.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tIBfQHYeboM&t=8s)
 - **D1102** [Gunfight technique] Jump peek with the boombot in hand to get info, then send it to the side that threatens you to zone that angle, peek the cleared angle and then execute with nade into cubby or tube.
   - When: Raze jump peeking B site against a possible op with boombot in hand
@@ -5510,6 +5573,7 @@
   - When: Jett swings after being smoked off or after a flash
   - Why: Dash makes your swing quick and unpredictable; waiting in smoke wastes the ability.
   - VOD check: Check if Dash is used or wasted and whether the swing is delayed.
+  - Look for on screen: Look for a Jett after a smoke or flash and whether the dash/updraft icon is consumed as they swing (dash popped on exit or updraft over the smoke), versus the player sitting in the smoke with the dash charge unused.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8A7RXJuZGEM&t=79s)
 - **D1789** [Gunfight technique] Tuck back, get close to the wall, flash high, wide swing, and use Dismiss to fall back if you feel you are losing; with the flash and wide swing you almost guarantee the second kill if they are in the open.
   - When: You get a kill with Reyna and are in a fight with a possible second enemy while having a flash and an escape ability
@@ -5520,6 +5584,7 @@
   - When: Swinging out with a flash that blinds only yourself (Phoenix-like flash or Reyna's flash)
   - Why: A close swing exposes you to all angles at once and the flash is maximally useful there.
   - VOD check: Check how close to the wall the player is when he flashes and swings.
+  - Look for on screen: Look for Reyna (Empress active) before a swing: check whether she stands right at the wall edge and flashes from there, or swings from several steps back.
   - Exception: If you left-click a thrown flash like Kayo, back up on the wall instead of overexposing.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5YadCiGL8a0&t=355s)
 - **D2006** [Gunfight technique] Do not throw a grenade because it is too slow to detonate; instead throw a satchel at the rusher, swing dry, or pop your ult and finesse with the satchel.
@@ -5731,6 +5796,7 @@
   - When: Lurking on attack with a plan
   - Why: The pressure from teammates creates the timing; lurk success comes from waiting for it
   - VOD check: Check whether the lurker times the flank with teammates pressure
+  - Look for on screen: Look for the lurker position when the ALLY PLANTING banner appears (about 1:19), and whether the lurker walks the flank through smoke while teammates are fighting
   - Exception: It is not always effective (a Killjoy can wait at window); it is a risk you must take
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=706s)
 - **D1342** [Lurking] Do not follow late; go late-lurk instead: rotate late through garage, lurk front B, or flank through the enemy spawn. Late lurking is not only for controllers; it is for anyone who is going to be late for the execute.
@@ -5757,6 +5823,7 @@
   - When: Raze defending against an enemy rush on a choke point
   - Why: Same pattern works on Ascent A main, Sunset B main, Split ramp and other chokepoints.
   - VOD check: Look for Raze not using the nade on chokepoint rushes and giving up space easily.
+  - Look for on screen: Cross-check against gameplay or a drawn line on this Ascent board: Raze nade bouncing off a wall onto a choke point, followed by a satchel jump into the space
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=960s)
 
 ## Mindset
@@ -5877,6 +5944,7 @@
   - When: Jett player is in a round with low HP or a bad start and hesitates to go forward.
   - Why: The coach says the player needs more fights, overheat and confidence; the round was winnable by going forward step by step.
   - VOD check: Check whether the player backs off when a forward sequence with his kit would have won the round.
+  - Look for on screen: Look for a Jett going forward early in a round with the ability row visible; check the chain of kill, smoke, pick up a gun, play behind a corner, peek, dash, updraft, rather than the Jett holding back at low HP.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=ocClvZm6LWg&t=1s)
 - **D1491** [Mindset] Homework: on every offense pop Dash and swing, take way more aggressive offense, and run it down. It is always better to overheat when you play duelist; get the kills before your teammates die.
   - When: Player is a baiting Jett in Platinum with strong mechanics but plays scared
@@ -6010,11 +6078,13 @@
   - When: You spot a defender who is off site and need to decide your entry
   - Why: It tells you how the defenders play the round.
   - VOD check: Check whether the entry player uses the spotted defender position to choose the route.
+  - Look for on screen: Look at the minimap for a spotted defender off-site and then the entry route the player takes around the B-site corner.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=1792s)
 - **D0714** [Mini-map] Take the TP only after it has crossed the choke point and after checking the mini map and the dog info to be sure the angle is safe; use the open door and dog info to know which defenders have fallen back
   - When: Taking a Yoru TP into a position during an execute
   - Why: If you take it too early you have to worry about both left and right angles; reading info while it travels is what gives safe timing
   - VOD check: Check whether the TP is taken after crossing the choke and whether mini map info is used
+  - Look for on screen: Look at the minimap icon (arrow target) before the teleport is taken and the cyan burst effect that may be a flash, timed after the teleport crosses the choke.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=116s)
 - **D0956** [Mini-map] Use the animation time as the moment to look at the mini map
   - When: After using an ability with a long animation such as a Raze satchel throw
@@ -6087,6 +6157,7 @@
   - When: Reyna on Fracture needs to peek Arcade by walking up rather than swinging right away
   - Why: Walking up already costs timing and enemies can just run up and kill you.
   - VOD check: Look for walk-up peeks at Arcade that stop in the open.
+  - Look for on screen: Check from round clock 1:28: whether the player walks up a lane edge near a wall corner and then peeks or insta-swings; cue is a walk-up that stops short and goes wide before peeking.
   - said by dopai (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=Z0sMZ6KTAJc&t=0s)
 
 ## Planning
@@ -6178,6 +6249,7 @@
   - When: Post-plant on Split A site after taking site control
   - Why: The screens area is spammable by enemy utility and gets you stuck; staying close lets you trade for teammates
   - VOD check: Check position after site take and whether the Jett is behind the screens
+  - Look for on screen: Look for where the player stands after taking site: near the elbow with the Raze or behind the screens; the red line on the strategy board marks the Raze contact lane.
   - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=677s)
 - **C1874** [Post-plant] Have a plan; play on refrag potential; use teleports as fakes (for example teleport into the drop and play the opposite direction) to keep your location secret and outplay Cypher
   - When: Numbers advantage on attack as Yoru after the plant
@@ -6217,11 +6289,13 @@
   - When: Duelist got multiple kills in a smoke and the retake is hard
   - Why: Walking out of the smoke gets you traded for nothing
   - VOD check: Check whether the duelist leaves the smoke after a kill
+  - Look for on screen: Look for a duelist who has just killed several enemies while standing inside a smoke, and check whether the duelist stays in it after the third kill instead of leaving.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F45TP9dwn6M&t=985s)
 - **D0850** [Post-plant] Move to a forward position while teammates take the site, use dash to take one more kill if it makes numbers even, hold the smoke and secure the round
   - When: Duelist after taking site
   - Why: Forward position gets trades and keeps tempo
   - VOD check: Check whether the player takes forward position
+  - Look for on screen: Look for a pro-match POV where, after the site is taken and the timer is in the 0:40s, the duelist moves forward of the teammates on site toward the corridor and then dashes to trade or take one more kill; check the minimap for the duelist dot ahead of the other dots
   - Exception: Back off when out of dash and numbers
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_e_cAjYf-e0&t=520s)
 - **D0987** [Post-plant] Be disciplined: if your team plays on site, hover around instead of going all the way back, recommit if needed, and do not push smokes into spawn for hero plays or clip plays. Bait teammates and play off their contact and utility
@@ -6477,6 +6551,7 @@
   - When: Raze holding A short on defense, with several teammates already on A so you can be proactive
   - Why: The boombot clears your right side for you and the nade gives you time; this is one of the coach's favorite Raze plays on this map.
   - VOD check: Look for Raze playing passive on A short when a boombot plus short peek was available; note whether the boombot clears the right and a nade is ready as backup.
+  - Look for on screen: Look at the first seconds of the round for Raze throwing the boombot off the barrier toward the right of A short and walking behind it, versus holding the corridor with the rifle and no gadget out
   - Exception: The boombot no longer travels the full length of short after a patch, so it is a partial clear only.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=121s)
 - **D1085** [Raze defense] Pick close positions for the nade spots, not just for the boombot; use the boombot as an extra option and the nade to stop the push, including against Sky Dog.
@@ -6562,6 +6637,7 @@
   - When: Forced to retake a site on Haven as Raze
   - Why: Retake is hard on Haven, so use the nade and Satchel to create space.
   - VOD check: Check retake utility usage.
+  - Look for on screen: Look for the retake with the spike planted: check if the Raze throws the grenade at the peek angle first and then uses the satchel to leave or reposition; also check retakes from Heaven (jump up to the ledge).
   - Exception: Dopai would rather flank through Link than retake.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=272s)
 - **D1505** [Retake] Do not rotate through B link unless you are the B link player, you get stuck in the choke point. If late, go spawn and take fights from there. Hold the firewall for the bomb and wall off the bomb directly; do not place the wall so they can spam the bomb. If retaking A late, go Secret instead of Flower, and Molly through the window.
@@ -6604,6 +6680,7 @@
   - When: Retaking a site with an Operator, enemies have planted and you have Raze or Killjoy ultimates to use
   - Why: Hidden position adds pressure and lets you use the Operator to snipe from city or tower
   - VOD check: None noted.
+  - Look for on screen: Look for the Operator scope overlay during a post-plant retake (spike already planted) and whether the sniper stands deep and back from the choke instead of at a common peek; check the ability bar and minimap for a teleport or ultimate used just before the scoped position.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=745s)
 - **C2016** [Retakes] Cancel the ultimate teleport if it is not helping and play a proper 2v2 retake together with Cipher. Use the information from the Cipher ultimate to read where Killjoy planted and where Reyna will reposition, and smoke so that Cipher can cross safely and you can pick Reyna before she enters the smoke
   - When: You are in a 3v2 retake after an A-side loss, you own only an Operator and a shorty, and your Cipher is weak
@@ -6684,6 +6761,7 @@
   - When: Rotating to help a site as a duelist
   - Why: Dopai says Zekken sometimes repositioned to elbow after throwing his grenade and got Mollied, when he could have tanked the damage and helped his teammate
   - VOD check: Check whether the rotating duelist actually joins the fight
+  - Look for on screen: Look for a duelist crossing or rotating through a teammate's smoke toward the site while teammates fight (figures in teal outline visible beyond), and check that he runs through the smoke instead of throwing util and holding back.
   - Exception: Zekken avoids high-risk plays and takes the opening when he sees a high-percentage one.
   - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=pmkYrCQLuAo&t=395s)
 - **D1465** [Rotations] If you rotate to A and see nothing, walk through and push the A smoke to confirm 100 percent that they are not there, so your teammates can rotate from B. As Jett with smoke up, wait in the corner for the smoke to fade and then push short; with no smoke, instantly push short. An initiator gets info with util, and the anchor on the other side pushes to contain.
@@ -6773,6 +6851,7 @@
   - When: Default A execute smokes as Omen
   - Why: Giving enemies an option leaves an unexpected angle for teammates; the cubby enemy cannot see you with this smoke
   - VOD check: Check the left smoke position against the box
+  - Look for on screen: Look at the Omen smoke map view: check that the first dome sits in the middle of the site and the second is on the left side of the box so no one can stand on top of it, then see the teleport behind the smokes.
   - Exception: The coach says the midair option below is for more aggression.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=374s)
 - **C2332** [Smokes] Avoid default choke smokes against many pop flash agents and rely on one-way setups
@@ -7010,6 +7089,7 @@
   - When: A teammate such as Jett is in a fight and you are behind him
   - Why: Swinging after the fight lets you trade, but the close right player can come in unexpectedly.
   - VOD check: Check whether the player swings with the teammate fight and whether he checks the close right player.
+  - Look for on screen: Look at the minimap for the Jett position and who swings after him; check the timing of the player's swing just after Jett's fight and the close-right corner.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=jAlyI5eTqFw&t=841s)
 - **W086** [Trading] Use Jett’s reveal to pre-aim the correct site angle before swinging.
   - When: Following Jett up C Long with the flank watched
@@ -7132,6 +7212,7 @@
   - When: Support player (Fade) is ready to swing while a controller can place a smoke on the outside
   - Why: The immediate take creates a crossfire and free kills when the enemy pushes out; not overthinking makes it work.
   - VOD check: Check if smokes are followed by an instant take of the space, or if the player waits and loses the timing.
+  - Look for on screen: Look for a smoke placed on the outside and the player moving into the space behind it immediately, with a duelist crossfire set up from the opposite side.
   - said by bonkar (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=DtY30EGUBho&t=223s)
 - **B0166** [Utility] Do not tether too early: wait for Reyna and Chamber to get into position, then tether, Prowler and scale out with the Phoenix; tether to get them low and then spam; use Prowler to do something if the tether is wasted.
   - When: Fade throws a tether early with Reyna and Chamber not yet in position
@@ -7150,6 +7231,7 @@
   - When: Fade guides Prowler while the enemy might kill the teammate (Reyna)
   - Why: Sending Prowler and scaling keeps the eye for later, and the enemy breaking things should not slow you down.
   - VOD check: Check Fade's use of eye and Prowler on timing.
+  - Look for on screen: Look for a teal reveal outline on an enemy just after the eye or dog goes out, and see where the teammate runs relative to the eye.
   - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=1004s)
 - **B0198** [Utility] Use a reveal instead of a shot dart that lands for nothing; scanning gives spam kills for teammates so your teammates (Jett) get free kills; get the reveal down with the team ready.
   - When: Sova running mid on a low buy and not using a reveal dart
@@ -7360,6 +7442,7 @@
   - When: Playing Phoenix with a flash while your teammate or yourself is about to swing
   - Why: The flash is strongest when it catches enemies off guard.
   - VOD check: Check whether the player pops the flash at the first sight of an enemy instead of timing it with the swing.
+  - Look for on screen: Look at when the flash is thrown relative to the swing: flash thrown immediately on each fight versus held and thrown off timing, and whether the enemy gets time to react to the fire wall before the flash pops.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=402s)
   - ⚠ Coaches disagree: hold the flash and use it off timing versus use flashes early
 - **D0075** [Utility] Take mid in sections: use smokes and a wall to secure the space, wait for the smokes to fade, and then continue. Keep a flash to punish a fast rotation from top mid to the link.
@@ -7379,6 +7462,7 @@
   - When: Fighting a Phoenix after he throws a molly
   - Why: The molly tells you where he is, and an ult user cannot dodge when he recovers.
   - VOD check: Check whether the player uses the enemy molly position to place the fight.
+  - Look for on screen: Look for an enemy-thrown area ability or ring on the floor showing where the enemy is, and whether the player holds an off-angle to dodge a flash and shoot while the enemy recovers.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=j2Gijc_i_E0&t=1545s)
 - **D0316** [Utility] Use a low flash at close range because a high flash pops above an enemy's head, and time the flash off a noise or teammate.
   - When: Phoenix flashing at close range
@@ -7412,12 +7496,14 @@
   - When: Holding a site with Cypher against a Phoenix flash
   - Why: One cage forces the flash and the other acts as anti-flash.
   - VOD check: Check whether the Cypher places a second cage as anti-flash.
+  - Look for on screen: Look for a gray cage panel placed in the doorway and a second cage the Cypher stands in when a flash is thrown.
   - Exception: Works if you have a spare cage and stay on site.
   - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=617s)
 - **D0945** [Utility] Swing right after you throw your own utility, such as a Deadlock net or Raze grenade, for example swinging after a grenade on short on Bind
   - When: Taking a duel after using your own utility
   - Why: It is a sure way to get kills after utility
   - VOD check: Check whether the player swings immediately after their own utility lands
+  - Look for on screen: Look for the player's own ability or grenade landing, then the player stepping out within about a second to shoot; a kill or KO banner right after the swing confirms the pattern.
   - Exception: Flash and swing is the obvious example but there is an exception covered later (see flash agent rule).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=155s)
 - **D0951** [Utility] Use flashes mainly to get info and clear space, not to win duels, and trust your crosshair placement and peeking to win duels
@@ -7429,6 +7515,7 @@
   - When: After killing someone in a cage when you hold Raze utility
   - Why: Boombot gives info and timings after a kill, and it was not used in this round
   - VOD check: Check whether the player uses the boombot after a kill
+  - Look for on screen: Look for the dome in view at round clock 1:16 after the plant: check what the player throws after the kill (boombot or satchel) and whether the player sprays into the dome when the bot rolls.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=240s)
 - **D0971** [Utility] Look down at your utility and use your entire kit, even if it is bad, until you get a feel for it
   - When: Still using too little utility as Raze
@@ -7533,6 +7620,7 @@
   - When: You come out of a smoke on Jett and need to keep covering your position
   - Why: It keeps cover while you peek and prevents the enemy from pre-aiming the exit.
   - VOD check: Check the smoke cover at the exit.
+  - Look for on screen: Look for a Jett leaving a smoke, then throwing another smoke at their feet or in front of themselves so the smoke continues to cover them, rather than stepping fully out into the open.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Cagm2HwctlE&t=430s)
 - **D1814** [Utility] Use the grenade on mid site and push, using your gun advantage; fight the enemy at snowman; do not let a scout scale up on you.
   - When: Raze with a grenade and Satchel and an enemy at mid site and snowman

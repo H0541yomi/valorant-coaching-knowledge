@@ -44,6 +44,7 @@
   - When: Cypher on Split facing an enemy rush to his site after an early camera
   - Why: Playing close to the choke lets you hold the site by instinct
   - VOD check: Check whether the Cypher falls back or uses cages for the choke
+  - Look for on screen: Look for the cage thrown at the choke and the player stepping into it, a trip placed high, and a knife-out run into smoke; check Cypher stays close to the cages
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=453s)
 - **W1362** [Agent usage] Place the Sonic Sensor near ramps and in the ropes area to punish noisy pushes, and play Deadlock more like a duelist than a sentinel on this map
   - When: Defending Split with a Deadlock when the enemy likes to double Satchel into ramps
@@ -401,6 +402,7 @@
   - When: First round on Split attack when enemies have no Sage
   - Why: Without a Sage wall, mid and B are weak points for the enemy
   - VOD check: Check round one choice vs. the enemy composition
+  - Look for on screen: Look for the tactics-board diagram with red loops at B and mid; then in the match footage check for one player alone in the B main lane and four players moving through mid together with the spike carrier, with the Omen holding smokes.
   - Exception: Enemy Sage or two Sentinels changes this
   - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=436s)
 - **C1789** [Attack execution] Do a five-man push to A tower with two smokes; do not risk teleport into the smoke; take tower control; with two or more kills on tower finish on A, with one or fewer go through W to B
@@ -419,6 +421,7 @@
   - When: Teammates already executing a site and you hold information that nobody is on the elbow or a specific box
   - Why: Crossing the choke risks spam through the smoke and Cypher trips or Neon molotov damage; the Shrouded Step is a safe relocation
   - VOD check: Check the Omen's relocation method
+  - Look for on screen: Look at the lane left of A: check that the Omen does not cross the choke with a smoke at his feet but uses Shrouded Step (teleport) to a spot near the screens beside the Raze, not directly on top of the site.
   - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1034s)
 - **C1800** [Attack execution] Throw a smoke, the one-way or the regular default, for W so both angles are not open and the enemy is isolated; the controller needs to cover one angle
   - When: Two or more teammates contest mid on Split
@@ -549,6 +552,7 @@
   - When: Attacking A on Split as Neon against a Clove.
   - Why: It was his most successful play, three out of three on sliding through the mail smoke.
   - VOD check: Look for slides through mail smoke and the pivot to ramp.
+  - Look for on screen: Look for the large smoke sphere in front of the player and check whether the player slides through it (fast low movement) and then fires, or pivots to the ramp area if no site entry is possible.
   - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=2421s)
 - **D0291** [Attack execution] Jump through the grenade before the barrier drops for max timing, land at rafters with a nade and double satchel. The nade pushes the rafters player into heaven where he cannot fight, or into the open for your rocket.
   - When: Attacking Split with Raze and Jett
@@ -560,6 +564,7 @@
   - When: Attacking Split when you hear the bomb drop and rotates begin
   - Why: Hearing the bomb drop means rotates are happening, so speed beats them.
   - VOD check: Check whether the team speeds up when rotates are heard and whether the route matches available smokes.
+  - Look for on screen: At the point rotates are heard (round timer around 1:30), check whether the player uses two satchel or blast pack ability charges in quick succession to speed in, and where the smoke dome lands to see if the route matches the smokes available.
   - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=zjxVsaszQUg&t=3316s)
 - **D0454** [Attack execution] Do not be shy about using your utility. Run mid solo and throw utility to apply pressure; initiator utility takes space and may slow mid rotators.
   - When: Playing initiator on Split attack and holding mid
@@ -767,17 +772,20 @@
   - When: Fighting A ramp on Split as a duelist after a grenade
   - Why: The angle is far, so you win the duel often and a duelist should be comfortable taking fights without direct utility help
   - VOD check: Check that the player takes the far angle duel confidently and does not over-expose on a close angle
+  - Look for on screen: Look for a grenade thrown into the ramp area first, then a delayed peek of the far angle with a wide swing; check the player is not stepping out on the close angle after the grenade.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=325s)
 - **D0863** [Defense] Expect the Skye flash and quick turn away around the corner before the flash pops, then take the first kill
   - When: Playing A ramp on Split against a Skye flash
   - Why: If you turn before the flash hits you, you are not blinded, and Jing dodges it almost every time and wins the first kill
   - VOD check: Look at A ramp fights: does the player quick turn when the bird curves and avoid blindness, or get caught looking
+  - Look for on screen: Look for a bird visible at the corner edge in the player's view and check whether the player turns the crosshair away from it before it pops, then swings back for the first kill.
   - Exception: You can practice this dodge in a custom game.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=375s)
 - **D0864** [Defense] Rotate from A to ropes and push through the smoke on timing when you think they are going up B heaven
   - When: Playing mid on Split as a Raze, after A fight settles
   - Why: Aggressive timing pushes pay off over many games even though you die a lot doing it
   - VOD check: Check whether the duelist uses early rotations to catch enemy timings rather than waiting
+  - Look for on screen: Look for the player at the A to ropes route with a purple smoke already in the doorway, and check whether the player walks through the smoke on the timing right after the A fight settles instead of holding.
   - Exception: Dopai notes it is a risk and the player will die often.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=415s)
 - **D0865** [Defense] Hold the grenade out and throw it when you hear the Skye dog, then push up with a boom bot to fight the space
@@ -994,6 +1002,7 @@
   - When: Jett first round on Split defense with a controller teammate, shorty strategy
   - Why: The smoke dodges enemy spam and the drone and isolates fights
   - VOD check: Check whether the Jett coordinates with the controller and plays the cubby
+  - Look for on screen: Look for a smoke at the cubby and a shorty or ghost player near the boxes; check whether a second smoke covers the dash landing near close-left boxes.
   - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=1686s)
 - **C0584** [Defense setup] Immediately dash with the Classic toward CT and help your teammates on A tower and ramp; pick up the Classic when enemies are not pushing the main choke
   - When: Killing an enemy in A main with a shorty, enemies reset and focus on A tower
@@ -1011,16 +1020,19 @@
   - When: First round on Split defense as Neon on A site
   - Why: Starting in the common elbow position tells enemies you are there
   - VOD check: None noted.
+  - Look for on screen: Look at the end of the buy phase on Split A site: check the pistol out (Classic, Ghost or Sheriff) and where Neon stands before the round starts.
   - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=43s)
 - **C0702** [Defense setup] Start somewhere not obvious, such as near the choke, rather than the passive elbow so that enemies lack info; from there destroy a Sky dog with a pistol, then scoot back into the elbow
   - When: First round Split defense starting position on A site
   - Why: The elbow start reveals you immediately; a less predictable start gives enemies zero info and many follow-up options
   - VOD check: Check whether the Neon starts at the predictable elbow position
+  - Look for on screen: Look at the first seconds of round one on Split A: check where Neon stands (near the choke versus the elbow) and whether the pistol is out before the first shot.
   - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=84s)
 - **C0705** [Defense setup] Start on B tower or around mid rather than A site; leave A to a retake (A retake is easy because enemies lack claustrophobic positions)
   - When: Second round on Split defense (eco or anti-eco) in ranked solo queue after winning round one
   - Why: Statistically in the second round enemies move mid and B about 80 percent of the time, and teammates often make mistakes
   - VOD check: Check start position in round two
+  - Look for on screen: In round two after a round one win, check where the player starts: B tower or mid rather than A site, and whether the enemies change site from round one.
   - Exception: The coach notes rule of three might send enemies elsewhere but the statistics favor mid or B.
   - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=346s)
   - ⚠ Coaches disagree: Play A site first on defense versus start mid or B tower and leave A to retake.
@@ -1038,6 +1050,7 @@
   - When: Full buy fourth round with enemy ultimates (Astra and Yoru)
   - Why: Passivity against big ultimates cedes site and main control
   - VOD check: Check whether the player applies pressure
+  - Look for on screen: Look at the buy menu: note the team credit totals and what Neon buys, then check whether the player takes early dead zone peeks in A main or B main after the round starts.
   - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=680s)
   - ⚠ Coaches disagree: Do not get aggressive on defense versus semi-aggressive dead zone peeks.
 - **C0711** [Defense setup] Put yourself in their shoes: if Yoru has the ultimate and enemies pushed A before, expect Yoru to take the main area to clear the site; start directly on site rather than the ramp, and hold angles closer with jiggle peeks to react to Phoenix flashes
@@ -1056,6 +1069,7 @@
   - When: Defending A on Split against a rush of aim main (A main) peek when teammates push B
   - Why: This is the only counter to the peek if teammates do not use utility to push enemies back
   - VOD check: Check whether the player holds a tight angle or wide peeks the enemy
+  - Look for on screen: Look for the defender on A holding the lane toward A main from a tight off angle; check that he is not standing in the open of the lane, holds for two to three seconds, and connects with teammates once they reach position.
   - Exception: Not needed if teammates use flash or utility to pressure enemies
   - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=791s)
 - **C1794** [Defense setup] Easiest kills are on mid with Omen smokes, paranoia and teleport; trade yourself for at least one kill even with a Shorty; otherwise call a five-man push onto A
@@ -1067,6 +1081,7 @@
   - When: Defending Split overall
   - Why: Early information matters more than fights; Split favors defenders so even three attack rounds are winnable
   - VOD check: Check whether defenders get early info and rotate at first contact
+  - Look for on screen: Look for the defense setup that favours A first: where the defenders stand at round start, whether they hold mid, nose and tower, and how fast they rotate on first contact.
   - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=2059s)
 - **C1814** [Defense setup] Learn the one-way smoke from every angle fast; use the one-way smoke when teammates are not fighting mid, because it beats a Sage wall use 90 percent of the time versus an Omen smoke at the usual spot
   - When: Omen on Split defense in every round
@@ -1235,6 +1250,7 @@
   - When: Scaling up and clearing angles first in front of teammates on Split A main
   - Why: Enemy Chamber or others may hold off angles and two enemies may be looking at you; the jump spot info tells you whether the smoke is needed
   - VOD check: Look for the Jett swinging directly instead of jump spotting
+  - Look for on screen: Look for the player at A main with a pistol equipped and whether the player jump-peeks to get info or swings the angle directly.
   - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=465s)
 - **C2195** [Gunfight technique] Use the dead zone accuracy. When you release the D key and press the A key, start shooting. It is the most powerful peek you can do on Split on both A and B mid and it is easy to get kills
   - When: You are peeking mid or B mid on Split
@@ -1335,11 +1351,13 @@
   - When: Post-plant on Split A site after taking site control
   - Why: The screens area is spammable by enemy utility and gets you stuck; staying close lets you trade for teammates
   - VOD check: Check position after site take and whether the Jett is behind the screens
+  - Look for on screen: Look for where the player stands after taking site: near the elbow with the Raze or behind the screens; the red line on the strategy board marks the Raze contact lane.
   - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=677s)
 - **C1798** [Post-plant] Best four plant positions are around the pillar, or towards the enemy, around the screens, or in the corner inside; pair with the one-way smoke to mess up enemies
   - When: Planting on A site on Split
   - Why: Each position works with a one-way smoke you can use after the plant
   - VOD check: Check plant position and whether a smoke or one-way follows
+  - Look for on screen: Look at where the spike is planted on A: near the pillar, toward the enemy around the screens, or in the inside corner; check if a one-way smoke is thrown with the plant.
   - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1075s)
 - **C3190** [Post-plant] Plant from the unexpected position the coach uses; do not hold B long as Jett because the enemy can wall and smoke it
   - When: Jett post-plant on Split
@@ -1370,6 +1388,7 @@
   - When: Planting on A site on Split
   - Why: A standard plant on A makes everyone bunch into a small area with no space and lose to utility, and they panic and overswing
   - VOD check: Check whether the A plant was heaven, second best (line up with a small line so it is visible from main, rafters and elbow), third best corner
+  - Look for on screen: Look at where the spike is planted on A site: heaven plant, second-best spot visible from main, rafters and elbow, or the third-best corner.
   - Exception: You can step to the side and lose the one-way if a defender is spamming you, but the plant is still worth it
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=lSxYHTNABuo&t=518s)
   - ⚠ Coaches disagree: Plant safe away from heaven versus greed the open or heaven plant.

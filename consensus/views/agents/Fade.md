@@ -211,6 +211,7 @@
   - When: Executing B on Summit attack with Phoenix, Fade, and Clove or Omen-style smokes
   - Why: Dopai calls the Phoenix B execute really strong; the wall and flash clear anyone close so you can scale out.
   - VOD check: Check the order of utility in the B execute: prowler, wall, molly, smoke, flash, jump out.
+  - Look for on screen: Look for the orange fire wall appearing at the B entrance, then check that molly, smoke and high flash follow in that order and the player jumps out after the wall rather than walking in blind
   - Exception: Patch/meta dependent (video date, Phoenix recently returning to the meta; Summit is new).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=496s)
 - **D0795** [Attack execution] Match your pacing to your partner's utility and follow their util on rounds, dodging blinds and running through smokes with the technique
@@ -527,6 +528,7 @@
   - When: Support player (Fade) is ready to swing while a controller can place a smoke on the outside
   - Why: The immediate take creates a crossfire and free kills when the enemy pushes out; not overthinking makes it work.
   - VOD check: Check if smokes are followed by an instant take of the space, or if the player waits and loses the timing.
+  - Look for on screen: Look for a smoke placed on the outside and the player moving into the space behind it immediately, with a duelist crossfire set up from the opposite side.
   - said by bonkar (agreement 1); coached rank: Immortal; [source](https://www.youtube.com/watch?v=DtY30EGUBho&t=223s)
 - **B0166** [Utility] Do not tether too early: wait for Reyna and Chamber to get into position, then tether, Prowler and scale out with the Phoenix; tether to get them low and then spam; use Prowler to do something if the tether is wasted.
   - When: Fade throws a tether early with Reyna and Chamber not yet in position
@@ -538,6 +540,7 @@
   - When: Fade clears a side with a tether while holding an angle
   - Why: Fewer angles to check gives you faster and cleaner peeks.
   - VOD check: Look at how many angles the player checks and whether the tether is used to remove them.
+  - Look for on screen: Look for Fade holding the dark orb at the pillar corner and count how many angles the player shoulder-peeks after the throw.
   - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=190s)
 - **B0170** [Utility] Learn insta high eyes: a high lineup that scans behind the box or area and make sure the box is paper thin so it is easy to kill; do not jiggle a box like this because a good player will kill you.
   - When: Fade has a high lineup for her eye (Haunt) in a site position
@@ -561,6 +564,7 @@
   - When: Fade throws Prowler without scaling after it
   - Why: Prowler gives space only if you follow it up to help your teammates.
   - VOD check: Check whether the Fade scales with the Prowler or stays back.
+  - Look for on screen: Look for the Prowler throw at round start and check whether Fade walks forward behind the dog and the teammate or stays at the starting position.
   - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=693s)
 - **B0183** [Utility] Spam the right side of the tether since it latches on the enemy's left knee; spamming on the tether line misses almost every bullet.
   - When: Fade tether latches on an enemy and the player spams the tether line
@@ -571,11 +575,13 @@
   - When: Fade has one lineup for each position but the enemy breaks it
   - Why: The enemy will instantly break a predictable eye.
   - VOD check: Check whether the player uses the same eye each time.
+  - Look for on screen: Look for the player standing still and aiming up at the walkway edge before throwing an eye, and see if the same aim is reused every round.
   - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=966s)
 - **B0186** [Utility] Send the Prowler left and scale instead of waiting, and keep the eye for the site; use landmarks that work, and scale to the eye so it scans everyone; use the eye right outside the enemy smoke to insta ping; do not instantly use all of it.
   - When: Fade guides Prowler while the enemy might kill the teammate (Reyna)
   - Why: Sending Prowler and scaling keeps the eye for later, and the enemy breaking things should not slow you down.
   - VOD check: Check Fade's use of eye and Prowler on timing.
+  - Look for on screen: Look for a teal reveal outline on an enemy just after the eye or dog goes out, and see where the teammate runs relative to the eye.
   - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=1004s)
 - **C0065** [Utility] Focus on destroying the enemy recon yourself
   - When: Ranked solo queue with enemy recon abilities like Fade eye
@@ -611,6 +617,7 @@
   - When: Using Fade Prowler along a straight lane
   - Why: A straight line makes the Prowler easy to follow and min-max.
   - VOD check: Check if the player follows the Prowler on straight lines.
+  - Look for on screen: Look for a straight lane or corridor: check whether the player throws the Prowler and moves right behind it or walks with it, instead of waiting.
   - said by dopai (agreement 1); coached rank: Silver 3; [source](https://www.youtube.com/watch?v=6mqdNudZV1E&t=46s)
 - **D1695** [Utility] Put a trip in the heaven area if the enemy starts B early, which is more common when they have Raze; without Raze, Skye or Fade they are less likely to default B and break it.
   - When: Deciding whether to put a tripwire in a spot the camera already covers
@@ -671,5 +678,6 @@
   - When: Viper on Breeze deciding where to throw the wall on defense
   - Why: The wall that keeps the enemy inside the checkpoint area gives you more control, and the retake wall closes distance later.
   - VOD check: Look at where the Viper wall is thrown and whether it helps the defenders.
+  - Look for on screen: Look for where the Viper wall lands on the Breeze defense: check whether the wall keeps enemies in the checkpoint area and whether the Viper holds the cubby instead.
   - Exception: The enemy might walk out of the checkpoint, which is a very small chance.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=0s)

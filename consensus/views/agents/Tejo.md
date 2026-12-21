@@ -178,6 +178,7 @@
   - When: Attacking B main with Neon and Tejo on Fracture
   - Why: Tejo missiles clear box and tower and Neon stun hits tower and slant, so a five-man B main hit becomes viable.
   - VOD check: Check the missile and stun order on the B main hit.
+  - Look for on screen: Look for a player running up the tower stairs with Neon speed effects while an orange missile explosion lands nearby, and check the order of missile, stun and entry on the B main hit.
   - Exception: Patch/meta dependent (2026 guide, Neon and Tejo comp).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1077s)
 

@@ -29,6 +29,7 @@
   - When: Playing Jett against an enemy Cipher
   - Why: A Cipher on the site makes updraft scouting costly
   - VOD check: Check updraft use versus Cipher
+  - Look for on screen: Look for Jett using updraft only to move onto a specific position during an execute and using dash into the site, and not updrafting to look around; count updrafts per round
   - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=520s)
 - **C0445** [Agent usage] Use him both aggressively with cages and cameras to take space on attack, and passively with lurk and flank play on defense
   - When: Playing Cipher in ranked
@@ -139,6 +140,7 @@
   - When: Low health 1 versus 2 against enemies, you have Cypher with a close-range weapon
   - Why: A camera distracts the enemy so you get an easy kill.
   - VOD check: Look for utility pressure before engagement.
+  - Look for on screen: Look for the player using aimed utility such as a camera or cage on two enemies in a narrow cobblestone alley before peeking; check that the player peeks after the utility has landed.
   - said by charlatan (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=iqWLauBQB6s&t=1044s)
 - **C1473** [Agent usage] Leave the comfort zone for two to three months, drop the static agents and play Omen. Invest about 400 to 500 hours on Omen.
   - When: Player is stuck and plays passive agents like Killjoy, Cypher and Viper
@@ -259,6 +261,7 @@
   - When: Playing a Sentinel such as Cypher with teammates on attack or defense
   - Why: A sentinel who holds the gaps gets free kills and covers the team. The coach says this is exactly how to play Sentinel.
   - VOD check: Check whether the Sentinel stays on an angle that covers his teammates and punishes enemies who swing past, rather than first-peeking.
+  - Look for on screen: Check that the sentinel stays behind or beside the teal-outlined players near the archway, holding the gap, rather than being the first figure through it.
   - Exception: Works better in the current meta with double duelist teams who scale; with double initiator comps you need more scalers because util is being used.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=NcrC6_HyDsI&t=382s)
 - **D0300** [Agent usage] Throw two cages on the site to make space for teammates, or go lurk on mid, instead of sitting on a camera watching teammates. Use your cage to make map control rather than staying passive.
@@ -282,6 +285,7 @@
   - When: Cypher on Split facing an enemy rush to his site after an early camera
   - Why: Playing close to the choke lets you hold the site by instinct
   - VOD check: Check whether the Cypher falls back or uses cages for the choke
+  - Look for on screen: Look for the cage thrown at the choke and the player stepping into it, a trip placed high, and a knife-out run into smoke; check Cypher stays close to the cages
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=453s)
 - **D1166** [Agent usage] Prefer Cipher over Killjoy on Breeze.
   - When: Picking Killjoy on Breeze
@@ -567,6 +571,7 @@
   - When: Pre-round when the enemy Cypher plays double trips in B main
   - Why: The Cypher cannot cover market well if both trips are in B main
   - VOD check: Check whether attacks exploit enemy utility placement
+  - Look for on screen: Look at the round start (MATCH POINT banner, knife out) for the team heading toward market or mid with the player rather than into B main, and for a blind plus split-style utility call before they enter; note whether the group avoids the B main entry lane.
   - Exception: Specific to that round, the call came from a teammate (Fade) and not Dopai.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=3Z0zMM5HPlU&t=295s)
 - **D1047** [Attack execution] Turn it into a fake: walk toward A, call a smoke on top mid so teammates do not die, and double walk up
@@ -578,6 +583,7 @@
   - When: Taking Hookah on Bind by jumping up to the ledge
   - Why: Jumping up in the open exposes you to the angle and gives info for free; higher rank players punish this.
   - VOD check: Look for jumps up to the ledge that are seen by an enemy, versus hugging the left wall.
+  - Look for on screen: Use the key overlay to see jump and strafe presses; look for the jump up to the ledge happening along the left wall, and whether an enemy marker or fire hits the player in the air
   - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=JkY2CGD158s&t=396s)
 - **D1229** [Attack execution] Use double Satchel from the box up the ramp so that you are close to break the trip.
   - When: Raze entry up the A ramp with trips (Cypher) on the enemy side
@@ -603,6 +609,7 @@
   - When: One versus one with low HP against a Cypher with plenty of time on the spike
   - Why: Enemies tend to make a bad decision, such as pushing out of showers into your smoke before the defuse starts
   - VOD check: Check whether the player hurries the defuse
+  - Look for on screen: Look for the spike planted banner then the 1v1: check whether the player rushes the spike or plays slowly with a smoke on a pillar and one on the spike, and the time on the spike when the fight starts.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_WCe2oeW8jE&t=81s)
 
 ## Clutch situations
@@ -676,6 +683,7 @@
   - When: Improving decision making
   - Why: Decision making improves with analysis and knowledge of how enemy agents play
   - VOD check: Check pre-aim against known agent habits
+  - Look for on screen: The slide lists decision making as one of five pillars; no in-game cue is shown, so for a footage check look for pre-aim at an angle that matches the agent habit named in the rule.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=702s)
 
 ## Defense
@@ -712,17 +720,20 @@
   - When: Aggressive play toward A main as Jett
   - Why: Pre-fire cleans out the camera.
   - VOD check: Check pre-fire call.
+  - Look for on screen: Check Jett early in the round: is the dash held until the peek, are teammates pre-firing the A main position, and is there an enemy camera or figure at the spot looked at.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1060s)
 - **C2072** [Defense] Smoke it off, fall back into the site to support Cipher, flash to delay the push after the tripwire broke, then pick off the enemy Raze instead of waiting for her to peek you. Change positions between fights, and hold a close angle with a shorty
   - When: You hold a pixel angle in hookah and hear many enemies on long (Ascent)
   - Why: Picking first counters the peeker's advantage; changing positions keeps enemies from knowing where you are
   - VOD check: Defender holds the same spot for all fights and dies to a peeker's advantage
+  - Look for on screen: Look for dark smoke thrown at the corridor ahead and for the player moving off the pixel angle to a deeper site position after the smoke.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=435s)
 - **C2169** [Defense] Do not start the round passively at the back of the B site. Jump spot or jiggle peek the B long and window angles for information, take one tap kill if possible and go back onto the site, play an off angle. Even as Cipher do not sell the info to your team
   - When: You defend B site on Bind at the start of a round (common mistake in Diamond)
   - Why: Starting far back gives up map control to enemies, who can crawl up, and gives your teammates on A no info to rotate, so enemies can execute the site aggressively
   - VOD check: Defender stands at the back of the site at round start and takes no information
+  - Look for on screen: In footage look at the defender at round start: is he behind the red X back-of-site spots or does he jump spot or jiggle the two boxed lanes (B long and window sides) for info and then return to an off angle; check minimap for early information taken.
   - Exception: On an equal-economy half buy with shorty or Judge, a more passive start in the first round is acceptable.
   - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tw-FMyHXdfw&t=2s)
 - **C2199** [Defense] Always track mentally where enemies were last seen and where the rest of the enemies could be, so you do not get flanked. Use utility to control flanks: ask Chamber to set a trip, Killjoy an alarm bot, Cipher a tripwire
@@ -760,6 +771,7 @@
   - When: Cypher playing B on Haven
   - Why: Cam on C gives you info on the lane you do not hold; B can be scouted by playing it.
   - VOD check: Check the cam and trip placement against the site the Cypher is holding.
+  - Look for on screen: Look for the Cypher holding the camera or trip device and note which site the first trip lands on versus the site the player is holding.
   - Exception: The caption is unclear on exact lane callouts; verify on footage.
   - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=225s)
 - **D0532** [Defense] Dodge the util: go into the garage smoke, come back, dodge the dart, then pop the cage and go through after to get a kill; you do not always have to be on site. With two cages, cage the choke and run back and cage midsite.
@@ -772,6 +784,7 @@
   - When: Cypher anchoring a site and your teammates rotate into the same back box area
   - Why: If everyone is in the same spot there is no info and no ping pong; separate angles let you juggle attention.
   - VOD check: Check whether the anchor stands where teammates will rotate in.
+  - Look for on screen: Look at the Cypher position at the start of round and check whether teammates rotate into the same box area.
   - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=485s)
 - **D1278** [Defense] Do not post long against a Cipher because of the cage; take the short peek instead.
   - When: Defender holds A long against a Cipher.
@@ -903,6 +916,7 @@
   - When: Playing the right side on defense against Cipher camera and Omen blind
   - Why: If you fall back while your teammates fight up, you are mismatched. Syncing the timing with teammates is the goal.
   - VOD check: Check whether the player fights in sync with the team or falls back alone.
+  - Look for on screen: Look for the gun out at the very start of the round while the teammate runs up, then whether the player shoots the camera and darts after the blind.
   - Exception: Coach says it is high risk to drop down alone, which is why he does not like the right side.
   - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=986s)
 - **D0299** [Defense setup] Use the main cage instantly and then fight heaven; a late cage on main costs the player the fight.
@@ -1044,6 +1058,7 @@
   - When: Playing Cypher on Pearl attack
   - Why: The lurk away from the team makes pressure and gets kills when the team splits; Dopai notes the pro lurks most rounds and still wins.
   - VOD check: Count how many rounds the Cypher lurks versus plays with the team.
+  - Look for on screen: Look at the Cypher on attack: check if he goes to A main alone or with one teammate while the rest go mid, where the camera and cage are placed along the way, and whether he lurks with the knife out.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qK9bRN1pgzE&t=159s)
 - **D0573** [Lurking] Lurk most rounds with the cage and camera, make pressure rather than staying silent, mix up occasionally by going with the team, and when you go with the team avoid using your utility so the enemy still thinks you are lurking.
   - When: Cypher lurking on attack and sometimes joining the team
@@ -1130,6 +1145,7 @@
   - When: Two enemies seen on mid on the mini-map
   - Why: Information from the mini-map tells you where to move
   - VOD check: Check reaction to mini-map info
+  - Look for on screen: Look at the minimap for two enemy icons at mid and check whether the player smokes bottom mid and rotates, and whether they walk and clear angles when lurking.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=2074s)
 - **C1782** [Mini-map] Check the mini map for where teammates are and what utility they used, take callouts into account and hold a safer angle where the enemy actually is; after a kill, reposition (reload, then move to a spot that supports the Cypher or the other site)
   - When: Player dies because he ignores callouts and teammates' positions, for example a teammate says enemies are in vents or a teammate passively plays mid
@@ -1386,6 +1402,7 @@
   - When: Holding a site with Cypher against a Phoenix flash
   - Why: One cage forces the flash and the other acts as anti-flash.
   - VOD check: Check whether the Cypher places a second cage as anti-flash.
+  - Look for on screen: Look for a gray cage panel placed in the doorway and a second cage the Cypher stands in when a flash is thrown.
   - Exception: Works if you have a spare cage and stay on site.
   - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=617s)
 - **D0574** [Utility] Place the camera so it sees all of mid, ideally also able to see the A walk, to go for a mid lurk.

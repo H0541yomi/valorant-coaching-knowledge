@@ -112,6 +112,7 @@
   - When: Playing Chamber on attack or defense
   - Why: The setup gives a safe trading position with teammates and a safe reset
   - VOD check: Check where the teleport is placed and whether it is covered
+  - Look for on screen: Look for the pink ring marker on the floor and see whether the player stays within its range after the teleport is placed.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=50s)
 - **C0378** [Agent usage] Chamber and the Operator work well because you can abuse the peeker's advantage and one body shot is one kill, rather than gambling on headshots
   - When: Choosing a weapon or agent on high ping
@@ -494,6 +495,7 @@
   - When: Attacking Haven with a Chamber and OP
   - Why: You get kills or at least hold space, and your teammates can fall back to you if mid does not work.
   - VOD check: Check whether the player holds A and the teammates go mid.
+  - Look for on screen: Look for the player holding A with an operator scope view and then falling back with a teleport, with teammates going mid; the slide credits KD and a safe fallback.
   - said by dopai (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=lugr4HvDJyo&t=473s)
 - **D0615** [Attack execution] Use the rope smoke to counter the Operator because the line is deeper
   - When: Defenders have an Operator or Chamber money and open the round holding in line with rope
@@ -534,6 +536,7 @@
   - When: Chamber setup on Fracture defense
   - Why: A tucked alarm bot catches nobody off guard because the enemy can walk up and crouch beside it, while out in the open it gives them less time.
   - VOD check: Look at where the teleports and alarm bot are placed.
+  - Look for on screen: Check the first seconds after the buy phase for where the Chamber places the two teleports and the alarm bot; note whether the alarm bot is on open floor and the second teleport is tucked into a corner.
   - Exception: Tucking the first TP into a corner is OK but risky against a quick Sand split.
   - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=0s)
 
@@ -602,6 +605,7 @@
   - When: First round Chamber defense on Corrode as the solo sentinel
   - Why: The Teleport lets you scale to an off angle and hold a tight angle wide for a pick
   - VOD check: Check the buy and the first round position of the Chamber
+  - Look for on screen: Look at the buy phase of the first defense round: check the weapon and shield bought (Classic, light shield, abilities) and where the Chamber teleport is placed at round start.
   - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=302s)
 - **C0821** [Defense] Play top mid and contest mid aggressively: buy an Outlaw with the best shield available and a Trademark, place the Teleport at start, put the Trademark for the beam, Teleport top mid, reset the Teleport, then use a one-way smoke from the controller; check the left side deep as enemies have better timing to push into the corner
   - When: Second round on Corrode defense after winning pistol round with Chamber
@@ -621,6 +625,7 @@
   - When: Chamber on Haven defense picking a first position with the Teleport
   - Why: Using several positions surprises the enemy and each spot is only used briefly
   - VOD check: Check how many different positions the Chamber uses and when
+  - Look for on screen: Look for Chamber on Haven defense: count how many positions he uses (first shot, reload, second peek, reload, teleport up) and whether he leaves the first angle after one or two shots.
   - Exception: Double tower setup with a teammate is the exception.
   - said by charlatan (agreement 1); coached rank: Platinum 3; [source](https://www.youtube.com/watch?v=6nLdwjK5r5Q&t=0s)
 - **C1161** [Defense] Always have information about whether enemies are in tube mid or lurking through A kitchen, with a setup for kitchen, tube or mid. Do not allocate too many resources to mid, but have information. Chamber places a trademark in kitchen almost every round, Killjoy places setups for tube and mid. Keep at least one teammate guarding mid with utility.
@@ -750,6 +755,7 @@
   - When: You start a Chamber round with no plan
   - Why: Plan one can fail as an enemy Jet can pass on the other side; a clear plan decides where you are and what you do
   - VOD check: Ask the player what the plan was before the round and check whether he switched mid-round
+  - Look for on screen: At round start note which of the three plans the player picks: tight angle with the scoped rifle at an archway, off angle drop, or cover with a teleport timing, and check for a plan switch mid-round.
   - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=675s)
 - **C0232** [Defense setup] Use the Chamber teleport as a fast rotation tool: after taking a kill from the vents, teleport to B tower; defending B tower matters more than vents and you never want to get stuck in the vents; enemies do not expect you to be on B tower so quickly. After using the teleport, reset it so you have it again for the retake
   - When: You defend the mid area of Split as Chamber and need to gamble or rotate fast
@@ -966,6 +972,7 @@
   - When: You hold a Vandal or Phantom and want a quick peek-kill like Jett or Chamber players do, with any agent
   - Why: The play is not exclusive to Jett or Chamber; with one-tap weapons and good mechanics any agent can do it
   - VOD check: Player peeks and shoots while moving instead of stopping to burst, or never uses jiggle peeks
+  - Look for on screen: Look for a caption or keystroke overlay of the D-release moment: player taps D to peek, fires a burst right as D is released, taps A to return, with the rifle out and crosshair already at head height on the angle
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-XBrv95oi_Q&t=150s)
 - **D1954** [Gunfight technique] Do not go wide; tuck back and play the cover, since enemies know you pushed and will re-fight, and take first-kill then information.
   - When: Chamber with no teleport ready who just killed the first enemy
@@ -1319,6 +1326,7 @@
   - When: An enemy recon ability (drone or dart) is flying toward you and you play Chamber with a teleport
   - Why: Diamond and Ascendant players misuse recon: enemies swing together with the recon instead of waiting for it to clear angles, so about 80 percent of the time you get a free pick on that timing
   - VOD check: Look for the player standing in the recon path and getting tagged, instead of swinging early or hiding until it passes
+  - Look for on screen: Look for a Chamber holding a corner with a scoped rifle and check whether he either peeks before a recon reveals him or sits behind cover until the dart or drone passes.
   - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=PjPBraszoqk&t=0s)
 - **C0089** [Utility] Place it diagonally on the open side where enemies can peek without being spotted from the garden, not behind the cover in front of garage
   - When: You place the Chamber Trademark to cover garage on Haven
@@ -1391,6 +1399,7 @@
   - When: A teammate (such as Chamber) is entering a site and could die to a corner
   - Why: The Chamber should not die there because the dog can clear the way.
   - VOD check: Check for teammates dying to a corner that the dog could have cleared.
+  - Look for on screen: Look for a teammate about to enter through the marked doorway or arch while the player has the dog-type gadget available: check whether the gadget is sent ahead of the teammate or the teammate swings in with nothing cleared first.
   - said by dopai (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=LB3uoln3LaM&t=650s)
 - **D1970** [Utility] Punish the enemy who breaks the trip, as it is common for someone to peek a head through the door and break it; use it as a distraction.
   - When: Chamber has a trip near a door and an enemy is likely to break it

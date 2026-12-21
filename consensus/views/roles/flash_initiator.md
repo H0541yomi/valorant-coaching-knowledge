@@ -282,6 +282,7 @@
   - When: Cypher on Split facing an enemy rush to his site after an early camera
   - Why: Playing close to the choke lets you hold the site by instinct
   - VOD check: Check whether the Cypher falls back or uses cages for the choke
+  - Look for on screen: Look for the cage thrown at the choke and the player stepping into it, a trip placed high, and a knife-out run into smoke; check Cypher stays close to the cages
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=453s)
 - **D0908** [Agent usage] Know that after a util is thrown it takes about one second to pick up and can be used again about ten seconds later (all of the kit except the Molly)
   - When: Playing Gekko on attack or defense
@@ -639,6 +640,7 @@
   - When: Enemy has Breach or Gecko on Sunset
   - Why: Enemies use utility to win that control
   - VOD check: Check awareness of enemy utility
+  - Look for on screen: Look for blue swirling enemy utility landing ahead at the choke while the player peeks, and two enemies peeking from left and right; check the player does not walk into the effect
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1571s)
 - **C0541** [Attack execution] Scale through areas with cover for your eyes, and expect that about 90 percent of ranked Ciphers play C by default so be careful going C early
   - When: Enemy has pop flashes or a Cipher on Haven
@@ -689,6 +691,7 @@
   - When: Pathing onto B main with enemy pop flash agents
   - Why: Pop flash characters easily flash, kill and leave.
   - VOD check: Check pathing choice.
+  - Look for on screen: Look at the first attack through B main: is there a drone in the air before entering, and does the player hold until it clears or throw a smoke to contest instead of walking in where flashes can hit.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1520s)
 - **C1790** [Attack execution] Avoid pushing B in round one when the enemy has Sage and Breach; if you do, use an aggressive Omen execute (smoke to cover going out, smoke tower, teleport to a position with six different follow-ups) and do not overuse it: two or three times a match, fake it other times
@@ -821,6 +824,7 @@
   - When: Chamber setup on Fracture defense
   - Why: A tucked alarm bot catches nobody off guard because the enemy can walk up and crouch beside it, while out in the open it gives them less time.
   - VOD check: Look at where the teleports and alarm bot are placed.
+  - Look for on screen: Check the first seconds after the buy phase for where the Chamber places the two teleports and the alarm bot; note whether the alarm bot is on open floor and the second teleport is tucked into a corner.
   - Exception: Tucking the first TP into a corner is OK but risky against a quick Sand split.
   - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=0s)
 
@@ -962,6 +966,7 @@
   - When: Playing A ramp on Split against a Skye flash
   - Why: If you turn before the flash hits you, you are not blinded, and Jing dodges it almost every time and wins the first kill
   - VOD check: Look at A ramp fights: does the player quick turn when the bird curves and avoid blindness, or get caught looking
+  - Look for on screen: Look for a bird visible at the corner edge in the player's view and check whether the player turns the crosshair away from it before it pops, then swings back for the first kill.
   - Exception: You can practice this dodge in a custom game.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=375s)
 - **D0865** [Defense] Hold the grenade out and throw it when you hear the Skye dog, then push up with a boom bot to fight the space
@@ -997,6 +1002,7 @@
   - When: Choosing the jump spot or position from which you fall back
   - Why: The far spot makes the fall-back route too long.
   - VOD check: Check the length of the fall-back route in the clip.
+  - Look for on screen: Look for the red telestrator lines on Icebox: the drawn route is the fall-back path; measure its length from the jump spot to cover and note whether the route stays short and hidden behind containers.
   - Exception: If you have an Operator, the farther line is excusable.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XK3oUsySayM&t=450s)
 - **D1828** [Defense] Ask Raze or Neon to stun or throw the grenade behind the box, because Breach's stun usually comes from the middle area and does not hit the player deeper in the lane.
@@ -1458,6 +1464,7 @@
   - When: Post-planting a standard round where enemies are likely to come from waterfall and CT holes
   - Why: Nothing in the round suggests the enemy will not come from there, so the off angle makes more sense
   - VOD check: Check whether post-plant positions fit where the enemy is expected
+  - Look for on screen: Look for the player holding the boombot at a corner post-plant: check whether they stand off-angle from the planted spike and whether the bot is thrown to the left side while the player tucks away.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YnePM6xAmuo&t=215s)
 - **D1489** [Post-plant] Play close in a corner angle where you are not exposed to garage. Contest the smoke if there is one, play next to it, or Satchel the smoke and take it. If they have Omen and Breach, you can get utility from the line, so play close.
   - When: Post plant on C site on Haven

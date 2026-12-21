@@ -407,6 +407,7 @@
   - When: Teammate Killjoy has a poor setup on Haven defense
   - Why: The setup left nothing for the site
   - VOD check: Check turret placement
+  - Look for on screen: Check the position of the defender's turret on Haven and whether it faces both garage and C long; the A Sewer callout and minimap identify the area.
   - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=317s)
 - **C1519** [Communication] Give macro and micro info: what you see, what you want to do, and a plan. Be most active in the first rounds on both sides, in eco and half-buy rounds, in anti-eco rounds and bonus rounds. Later keep comms short and useful, such as asking a Cipher to put a camera at a spot or a Killjoy to shock a position.
   - When: Player asks whether comms matter on Valorant
@@ -506,6 +507,7 @@
   - When: Playing defense where you will not fight A and your Killjoy starts the round
   - Why: Not fighting A without info on C leaves you open to a front B or front C lurk.
   - VOD check: Check whether someone on defense jump-spots C early to get info.
+  - Look for on screen: Check the first seconds of the round: does any defender (especially the Killjoy) jump spot or step out toward C to get info, and what the minimap shows of enemy dots near C.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=vnO2qwPUPqA&t=286s)
 - **D1042** [Defense] Change lane assignments, such as when the Sentinel or smoke player usually plays C on Haven, switch your Killjoy to play A, or swap who plays retake, move the Operator, and shift which side is strong
   - When: On defense wanting to be unpredictable
@@ -603,6 +605,7 @@
   - When: Important defense round as Killjoy where the team plays a full retake of a site.
   - Why: The enemy does not know whether you are on the site.
   - VOD check: Check whether the turret and alarm bot are spread or both in one spot.
+  - Look for on screen: Look for the turret and alarm bot placed far apart across the site (not in one spot) and the ult kept for a corner retake; check placement at the start of the round after buy phase
   - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=764s)
 - **C1955** [Defense setup] Play more aggressively and contest enemies instead of waiting on site; on Fracture when attackers have an AOE ultimate about 90 percent of the time they call a B push; reposition off the tower if enemies have Breach and Brimstone ultimates
   - When: Defending Fracture when the enemy has Brimstone, Breach or Killjoy ultimates
@@ -774,6 +777,7 @@
   - When: Using Killjoy ult and Molotov in post-plant.
   - Why: It adds about 5 seconds on the bomb and lets a teammate (Reyna) lurk and play; using utility too early wastes it.
   - VOD check: Check whether utility is used before the enemy commits to the bomb.
+  - Look for on screen: Look for the Killjoy bot placed in a corner before the plant, then the ult and molotov zones landing a few seconds after the enemy starts the defuse, not before
   - said by bonkar (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=J91uTyAFZps&t=417s)
 - **C0942** [Post-plant] With high-pen weapons or utility (Sova ultimate, Killjoy nanoswarms, shock dart through the window), plant at the best default spot and spam it from long; if unsure how the post-plant will go, make an open plant visible from elbow, CT and the third area, planting in the corner nearest the teammates (site corner if the team plays from site, the elbow position if the team plays from elbow)
   - When: A site post-plant on Corrode
@@ -845,6 +849,7 @@
   - When: Retaking a site with an Operator, enemies have planted and you have Raze or Killjoy ultimates to use
   - Why: Hidden position adds pressure and lets you use the Operator to snipe from city or tower
   - VOD check: None noted.
+  - Look for on screen: Look for the Operator scope overlay during a post-plant retake (spike already planted) and whether the sniper stands deep and back from the choke instead of at a common peek; check the ability bar and minimap for a teleport or ultimate used just before the scoped position.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=745s)
 - **C2016** [Retakes] Cancel the ultimate teleport if it is not helping and play a proper 2v2 retake together with Cipher. Use the information from the Cipher ultimate to read where Killjoy planted and where Reyna will reposition, and smoke so that Cipher can cross safely and you can pick Reyna before she enters the smoke
   - When: You are in a 3v2 retake after an A-side loss, you own only an Operator and a shorty, and your Cipher is weak
@@ -871,6 +876,7 @@
   - When: Taking a risky off angle against enemies leaving a smoke
   - Why: Surprising enemies for easy frags is worth a risk when you can survive a failure
   - VOD check: Check that each risky play has a clear fallback or reset route
+  - Look for on screen: At each risky off angle check where the escape route is (a nearby smoke or cover) and whether it is used before the enemy ultimate goes off.
   - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=RSCIWg9-I-Y&t=383s)
 
 ## Rotations
@@ -978,6 +984,7 @@
   - When: Attacking Breeze with a Killjoy on your team
   - Why: Flanks and lurks must be covered while the team executes
   - VOD check: Check sentinel utility placement during executes
+  - Look for on screen: Look for the Killjoy placing an alarm bot or turret in the stone flank corridor during the execute, and check whether allies are covering that flank when the push starts.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=250s)
 - **C0917** [Utility] Hide it because enemies close to it can see and hear it, and they can sidestep it; use it like Killjoy Alarmbot and combine it with Raze utility, Odin or Phantom to finish enemies who are tethered and decayed
   - When: Placing Veto Chokehold

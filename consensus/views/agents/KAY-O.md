@@ -199,6 +199,7 @@
   - When: Choosing the jump spot or position from which you fall back
   - Why: The far spot makes the fall-back route too long.
   - VOD check: Check the length of the fall-back route in the clip.
+  - Look for on screen: Look for the red telestrator lines on Icebox: the drawn route is the fall-back path; measure its length from the jump spot to cover and note whether the route stays short and hidden behind containers.
   - Exception: If you have an Operator, the farther line is excusable.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XK3oUsySayM&t=450s)
 - **W1215** [Defense] Hold with a player who takes an off angle controlling the drop onto site, such as Brimstone crouched, and make sure someone covers stairs; at Immortal level assume you can dodge a KAY/O flash and fear Phoenix flashes

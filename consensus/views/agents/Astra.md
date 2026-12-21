@@ -181,6 +181,7 @@
   - When: Astra on attack against an Operator or an enemy who likes to OP
   - Why: A good duelist will pro you out and sit and hold; retake with an Operator is annoying for them.
   - VOD check: Check whether the team uses utility to force the Operator into a retake.
+  - Look for on screen: Look for star charges still unspent at round start, the team splitting into lanes, and later all-in utility with double smoke on the site; check the Operator player gets pushed into retake
   - Exception: The enemy can pop dash in the open.
   - said by bonkar (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KGkdfsYGM7g&t=794s)
 
@@ -228,6 +229,7 @@
   - When: Full buy fourth round with enemy ultimates (Astra and Yoru)
   - Why: Passivity against big ultimates cedes site and main control
   - VOD check: Check whether the player applies pressure
+  - Look for on screen: Look at the buy menu: note the team credit totals and what Neon buys, then check whether the player takes early dead zone peeks in A main or B main after the round starts.
   - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=680s)
   - ⚠ Coaches disagree: Do not get aggressive on defense versus semi-aggressive dead zone peeks.
 

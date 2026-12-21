@@ -132,6 +132,7 @@
   - When: Using Clove ult in a fight
   - Why: Even without the kill the ult timer is used; the slow inching gains space and the final commit kills.
   - VOD check: Check whether the player inches out with pre-fires and commits only when space runs out.
+  - Look for on screen: Look for the Clove player staying far back while the ult timer bar runs, small peeks with pre-fire at the crate corner, and the final commit when the bar nearly runs out.
   - said by dopai (agreement 1); coached rank: Radiant (rank 1 last act); [source](https://www.youtube.com/watch?v=CVMo2n6aVjI&t=1615s)
 - **D0383** [Agent usage] You can take a faster timing because you can make space with your ult even if you die.
   - When: Clove attacking with the ult available
@@ -200,6 +201,7 @@
   - When: Attacking A on Split as Neon against a Clove.
   - Why: It was his most successful play, three out of three on sliding through the mail smoke.
   - VOD check: Look for slides through mail smoke and the pivot to ramp.
+  - Look for on screen: Look for the large smoke sphere in front of the player and check whether the player slides through it (fast low movement) and then fires, or pivots to the ramp area if no site entry is possible.
   - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=2421s)
 - **D0326** [Attack execution] Dash and insta one-way smoke so the Clove cannot trade after you get the kill.
   - When: Jett entering Ascent when you know the enemy is scaling lane
@@ -211,6 +213,7 @@
   - When: Executing B on Summit attack with Phoenix, Fade, and Clove or Omen-style smokes
   - Why: Dopai calls the Phoenix B execute really strong; the wall and flash clear anyone close so you can scale out.
   - VOD check: Check the order of utility in the B execute: prowler, wall, molly, smoke, flash, jump out.
+  - Look for on screen: Look for the orange fire wall appearing at the B entrance, then check that molly, smoke and high flash follow in that order and the player jumps out after the wall rather than walking in blind
   - Exception: Patch/meta dependent (video date, Phoenix recently returning to the meta; Summit is new).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=496s)
 - **D0467** [Attack execution] Plan in steps. Step one is to peek off the drone and take space. Step two is to scale to back site and drop smokes. Then pick one route (for example the right side), plan where to go for the post plant, and set up a crossfire there, such as holding the walk up and then peeking out.
@@ -224,6 +227,7 @@
   - When: Using the drone to decide where to scale
   - Why: Using drone info avoids random decisions; when ahead, you do not need risky plays.
   - VOD check: Check whether the player's route matches where the drone cleared.
+  - Look for on screen: Check the player's route against the location where the drone or recon cleared: after a close-left clear, does Clove go left with the drone or scout right; look for Clove ability use near wooden stairs around 1:30 to 1:40 on the round timer.
   - said by dopai (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=ze8hjbrOI-U&t=587s)
 - **D0622** [Attack execution] Cross the barrier instantly after smoking, which the ramp player and lower player cannot punish; go fast, as Clove can instant smoke and run across
   - When: Executing onto A site with smokes on Split

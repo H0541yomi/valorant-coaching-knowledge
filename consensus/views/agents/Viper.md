@@ -224,6 +224,7 @@
   - When: Throwing a Viper Molly from one corner at a fixed spot
   - Why: The landings differ: one lands back in the area behind, another on top of the wall to deny the line of sight toward tunnel and hit the player there, and which to use depends on the situation
   - VOD check: Look for the Viper Molly throw from this corner and where it lands
+  - Look for on screen: Look for the player standing still while aiming up at the building edge before the throw, and see where the projectile lands.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=WFTYlL0pdLQ&t=150s)
 - **D1080** [Agent usage] Prefer Astra or Viper as the controller in solo queue over Omen and Brimstone.
   - When: Solo queue player choosing a controller agent
@@ -564,6 +565,7 @@
   - When: Duelist attacking on Breeze with a Viper wall that is meant as an aggressive wall
   - Why: The point of an aggressive wall is to take space, and the duelist who only holds gives up the benefit; the coach says he lacks the concept of taking space.
   - VOD check: Look for the duelist standing still behind the wall instead of pushing the space it covers.
+  - Look for on screen: Look for the coach's annotated clip of the Viper wall: check that the duelist moves up with the wall (up to the yellow area, along the pillar and wide left) instead of standing still holding the site behind it.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qBwy3Mjm51A&t=0s)
 - **D1679** [Attack execution] Do not push into the other side alone; wait for the Viper wall and go together with the team.
   - When: Your team's Viper wall and teammates are going toward one site while you are on the other side
@@ -622,6 +624,7 @@
   - When: Defending against a flood on Corrode with a Phoenix or any molly agent
   - Why: The enemy floods in when your site utility is away, and a molly denies the flood space.
   - VOD check: Check whether the defender has a molly or utility ready when the enemy flood happens.
+  - Look for on screen: Look for a molly thrown into the lane the enemy floods through, and a Viper orb or ultimate arriving at the same time; check whether the molly lands before the enemies are in the lane.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=857s)
 - **D0178** [Defense] Place the poison orb on C long rather than mid site.
   - When: Viper holds C on defense on Haven.
@@ -634,6 +637,7 @@
   - When: Viper holding B site on Pearl and deciding when to place the wall
   - Why: The wall's value comes from testing the entrance space and when you are not walling early it is stronger held
   - VOD check: Check whether the Viper uses the wall at round start or holds it for the rotation
+  - Look for on screen: Look for a Viper with the fuel bar visible who throws the wall together with the molly at the site entrance while contesting space, and holds the wall instead of using it early; check the fuel bar and whether the player only jump peeks
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=fWa_xoA7CpQ&t=0s)
 - **D1649** [Defense] React with the molly immediately on the sound, peek out for a jiggle molly on the left side or right side; do not wait for the wall to come up before countering; your first instinct to counter should be molly
   - When: Viper hears an enemy execute on Pearl B (grenade and smokes drop)
@@ -652,6 +656,7 @@
   - When: Playing defense on Icebox in solo queue and choosing between Omen and Viper
   - Why: Omen gives easy flashes and fast repositioning without the risk of dying to a peek; coach believes Omen is better than Viper on this map in solo queue.
   - VOD check: Check the agent choice, smoke spots and teleport usage on Icebox defense.
+  - Look for on screen: Look for a defender Omen smoke dropped at bottom mid at the start of the round, then a teleport toward top tube or mid, and see whether the player teleports into their own smoke.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=485s)
 - **W094** [Defense] Set B orb promptly before rotating to the A wall and prepare to stall the stairs.
   - When: Viper intends to anchor A while helping B
@@ -716,12 +721,14 @@
   - When: Viper on Icebox defense in the first round
   - Why: Because of map design, retaking is harder on the default site, so defending it with the Viper wall is stronger
   - VOD check: Check where Viper plays in round one on Icebox
+  - Look for on screen: Check which site Viper plays in round one by minimap position and whether the yellow Viper wall is dropped there with the player standing next to it
   - Exception: The coach says it is a first round plan only.
   - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=40s)
 - **C2283** [Defense setup] Buy Frenzy or Classic and Shorty with Snake Bite, drop the wall, jiggle weapons into a corner created by the Viper wall, and wait there; when you hear enemies around corners or the pipes, activate the wall, let them pass, and peek or trade, then reposition at the back of the site
   - When: Viper first round on Icebox with a Classic and Shorty strategy
   - Why: Players rarely check the corner that Viper's wall creates, so you trade yourself or take two or more kills about 90 percent of the time, and it beats a default
   - VOD check: Check whether the Viper activates the wall late and waits for enemies to pass instead of holding the corner passively
+  - Look for on screen: Look for the Viper wall line on the floor with the player waiting in the created corner, then the wall activated late as enemies pass, followed by a peek or trade and a fall back to the back of the site
   - Exception: Do not stay in place if enemies spam the corner.
   - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=81s)
 - **C2290** [Defense setup] Keep the toxin (Toxic Screen) in the middle, keep it activated at the start of the round to apply pressure, and in some eco rounds use it to lurk or flank behind the enemies
@@ -860,6 +867,7 @@
   - When: Controller (Brimstone-style or Viper-type molotov user) with a molotov on Fracture after the plant
   - Why: The molotov is super win-condition on Fracture and lineups on the spike deny the defuse.
   - VOD check: Check whether the player saves the molotov for the spike and uses lineups.
+  - Look for on screen: Look for a controller holding the molotov after the plant and throwing it onto the spike from a fixed spot (lobby, sand or outside) late in the round, not early; check the molotov charge is still available when the timer is low
   - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=41s)
 - **C0937** [Post-plant] If you will play post-plant from B main, plant at the default spot so a controller smoke or Viper cloud supports it, or plant closer to the wall if you do not want to overextend; another good plant uses the spammable wall, and the spike should be planted facing the direction that makes the plant circle small so you know where to spam
   - When: Choosing the B site spike plant spot on Corrode
@@ -1156,6 +1164,7 @@
   - When: Viper on Breeze deciding where to throw the wall on defense
   - Why: The wall that keeps the enemy inside the checkpoint area gives you more control, and the retake wall closes distance later.
   - VOD check: Look at where the Viper wall is thrown and whether it helps the defenders.
+  - Look for on screen: Look for where the Viper wall lands on the Breeze defense: check whether the wall keeps enemies in the checkpoint area and whether the Viper holds the cubby instead.
   - Exception: The enemy might walk out of the checkpoint, which is a very small chance.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=0s)
 

@@ -16,6 +16,7 @@
   - When: Phoenix is in a fight and cannot use abilities in a given spot
   - Why: Phoenix has a wall that acts like a smoke, an initiator flash and a damaging molotov, so you can continue the play no matter where you are on the map.
   - VOD check: Check whether Phoenix chains utility in sequence on a gun round or uses only one ability.
+  - Look for on screen: Look for Phoenix chaining abilities one after another in one fight (wall, then fire, then flash) and count how many are used in a single fight rather than just one.
   - Exception: Only two flashes left on a low round limits the chain.
   - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=72s)
 - **B0103** [Agent usage] Flash around the corner and keep flashing the next corner; show the enemy you are in this space so they must use utility and bodies to clear you, which makes the post plant easier.
@@ -195,6 +196,7 @@
   - When: Phoenix throwing a wall to heal
   - Why: If you stand too close, the wall starts in front of you and you do not get the heal.
   - VOD check: Check whether the player positions so the wall passes through him for the heal.
+  - Look for on screen: Look for Phoenix standing a few steps back from where the wall starts (not at the start point), throwing the wall from a corner, and then walking through it so the health bar rises; check the distance between player and wall start at throw time
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=984s)
 - **D1267** [Agent usage] Play an agent with utility, for example Phoenix with his flash, so you do not have to take dry duels. Try Phoenix for a week.
   - When: Player on an entry agent such as Jett keeps taking dry 50-50 fights and is losing them.
@@ -354,6 +356,7 @@
   - When: Pathing onto B main with enemy pop flash agents
   - Why: Pop flash characters easily flash, kill and leave.
   - VOD check: Check pathing choice.
+  - Look for on screen: Look at the first attack through B main: is there a drone in the air before entering, and does the player hold until it clears or throw a smoke to contest instead of walking in where flashes can hit.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1520s)
 - **C3580** [Attack execution] Do not use or pull out abilities (such as a Phoenix flash) before checking corners and parts of the map that enemies could be using; clear the corner first, then flash and clear Mid. Keep the crosshair on the angle where the enemy might be, and remember an enemy can peek at any time.
@@ -379,6 +382,7 @@
   - When: Executing B on Summit attack with Phoenix, Fade, and Clove or Omen-style smokes
   - Why: Dopai calls the Phoenix B execute really strong; the wall and flash clear anyone close so you can scale out.
   - VOD check: Check the order of utility in the B execute: prowler, wall, molly, smoke, flash, jump out.
+  - Look for on screen: Look for the orange fire wall appearing at the B entrance, then check that molly, smoke and high flash follow in that order and the player jumps out after the wall rather than walking in blind
   - Exception: Patch/meta dependent (video date, Phoenix recently returning to the meta; Summit is new).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=-Xe4CZwQCB8&t=496s)
 - **D0443** [Attack execution] Use the wall to clear close, flash to clear anyone close, and then scale out.
@@ -459,6 +463,7 @@
   - When: Defending against a flood on Corrode with a Phoenix or any molly agent
   - Why: The enemy floods in when your site utility is away, and a molly denies the flood space.
   - VOD check: Check whether the defender has a molly or utility ready when the enemy flood happens.
+  - Look for on screen: Look for a molly thrown into the lane the enemy floods through, and a Viper orb or ultimate arriving at the same time; check whether the molly lands before the enemies are in the lane.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=857s)
 - **D0448** [Defense] Fight cat (the cat position), rotate based on pressure to look for fights, and do not contest the main for B.
   - When: Playing defense with Phoenix on Summit
@@ -597,6 +602,7 @@
   - When: Phoenix takes contact and then peeks without an instant flash
   - Why: A tiny delay lets a fast enemy path and kill you.
   - VOD check: Measure the time between contact and the flash in the footage.
+  - Look for on screen: Measure the time from first contact to the flash going out in the follow-up peek; flag any pause between contact and the flash.
   - said by bonkar (agreement 1); coached rank: Gold 3; [source](https://www.youtube.com/watch?v=RdOdbMg6bTU&t=409s)
 - **B0107** [Gunfight technique] Flash before you peek, even out in the open, then dodge and peek; path left, flash right and then shoot instead of moving forward into the enemies.
   - When: Phoenix peeks two enemies without the gun out and moves forward into them
@@ -613,6 +619,7 @@
   - When: Phoenix swinging out of a wall to catch defenders off guard
   - Why: The defender cannot pre-aim the swing when the flash comes with the movement.
   - VOD check: Check whether the player flashes and then moves in two steps or does both together.
+  - Look for on screen: Look for the flash thrown during the movement (walking through the wall or mid-jump) rather than thrown while standing before moving; check order of flash pop and character movement.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=671s)
 - **D0199** [Gunfight technique] Practice insta flick spraying right after the flash; flash, swing, flick and hold the trigger even if your crosshair placement is off.
   - When: Playing a flash agent such as Phoenix: your flash gives you the advantage in the fight.
@@ -648,6 +655,7 @@
   - When: Swinging out with a flash that blinds only yourself (Phoenix-like flash or Reyna's flash)
   - Why: A close swing exposes you to all angles at once and the flash is maximally useful there.
   - VOD check: Check how close to the wall the player is when he flashes and swings.
+  - Look for on screen: Look for Reyna (Empress active) before a swing: check whether she stands right at the wall edge and flashes from there, or swings from several steps back.
   - Exception: If you left-click a thrown flash like Kayo, back up on the wall instead of overexposing.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5YadCiGL8a0&t=355s)
 - **W1017** [Gunfight technique] Have cover ready to go, back up after taking your shot and live
@@ -911,6 +919,7 @@
   - When: Playing Phoenix with a flash while your teammate or yourself is about to swing
   - Why: The flash is strongest when it catches enemies off guard.
   - VOD check: Check whether the player pops the flash at the first sight of an enemy instead of timing it with the swing.
+  - Look for on screen: Look at when the flash is thrown relative to the swing: flash thrown immediately on each fight versus held and thrown off timing, and whether the enemy gets time to react to the fire wall before the flash pops.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=402s)
   - ⚠ Coaches disagree: hold the flash and use it off timing versus use flashes early
 - **D0075** [Utility] Take mid in sections: use smokes and a wall to secure the space, wait for the smokes to fade, and then continue. Keep a flash to punish a fast rotation from top mid to the link.
@@ -930,6 +939,7 @@
   - When: Fighting a Phoenix after he throws a molly
   - Why: The molly tells you where he is, and an ult user cannot dodge when he recovers.
   - VOD check: Check whether the player uses the enemy molly position to place the fight.
+  - Look for on screen: Look for an enemy-thrown area ability or ring on the floor showing where the enemy is, and whether the player holds an off-angle to dodge a flash and shoot while the enemy recovers.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=j2Gijc_i_E0&t=1545s)
 - **D0316** [Utility] Use a low flash at close range because a high flash pops above an enemy's head, and time the flash off a noise or teammate.
   - When: Phoenix flashing at close range
@@ -958,6 +968,7 @@
   - When: Holding a site with Cypher against a Phoenix flash
   - Why: One cage forces the flash and the other acts as anti-flash.
   - VOD check: Check whether the Cypher places a second cage as anti-flash.
+  - Look for on screen: Look for a gray cage panel placed in the doorway and a second cage the Cypher stands in when a flash is thrown.
   - Exception: Works if you have a spare cage and stay on site.
   - said by dopai (agreement 1); coached rank: Diamond; [source](https://www.youtube.com/watch?v=V0PlMhb_7xM&t=617s)
 - **D1295** [Utility] Flash toward where the enemy will be, not the wrong angle: peek the first angle and flash around the other one so the Chamber is blind. Do not flash the angle where nobody stands.

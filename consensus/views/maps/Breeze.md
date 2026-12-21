@@ -109,6 +109,7 @@
   - When: Attacking B site on Breeze
   - Why: About 99 percent of the time this gives you elbow and backside
   - VOD check: Look for the team's route to elbow
+  - Look for on screen: Check the attackers path: moving through a stone passage with steps on the left side toward elbow first rather than the right route, with teammates arriving at the same time
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=998s)
 - **C0333** [Attack execution] Be ready for a fight there, jiggle peek the angle, hold it for two to three seconds, then move in
   - When: Going to B on Breeze and approaching the elbow
@@ -173,11 +174,13 @@
   - When: First round Omen on Breeze A attack
   - Why: The box is spammable with medium and high penetration weapons
   - VOD check: Check pre-round utility requests
+  - Look for on screen: Look at the pre-round team setup on the A attack: check the Omen buy (Ghost, two smokes, Shrouded Step) and whether the Omen asks for a recon or flash to scout A main.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=333s)
 - **C0678** [Attack execution] Buy Ghost, two smokes, one Shrouded Step; smoke the CT as teammates move in and teleport around the Neon wall; avoid smokes that leave a side open
   - When: First round B site execute as Omen
   - Why: An open angle lets enemies scale out from city and make a crossfire
   - VOD check: Check that the smoke setup closes the right angles
+  - Look for on screen: Look at where the Omen smoke domes land at the CT side and where the teleport ends, and check whether any side angle remains open to the defenders.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=531s)
 - **C0682** [Attack execution] Your number one priority is clearing the back site; paranoia at the back site helps isolate one angle
   - When: Breeze attack, after clearing A main
@@ -189,6 +192,7 @@
   - When: Executing an A or B split on reworked Breeze
   - Why: The reworked site layouts make splits much easier because few smokes cut off the main angles
   - VOD check: Check whether attackers using a split use a small number of smokes to block key chokes before entering
+  - Look for on screen: Look for attackers on a split throwing only two or three smokes on the mid choke and top bridge before entering, rather than many scattered smokes.
   - Exception: Patch/meta dependent (Breeze rework, 2026)
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=640s)
 - **C1881** [Attack execution] Buy Ghost, flash and fake out, or fake out and two teleports; push B for three rounds in a row to create an unpredictable pattern, then fake in the fourth round
@@ -221,6 +225,7 @@
   - When: Duelist attacking on Breeze with a Viper wall that is meant as an aggressive wall
   - Why: The point of an aggressive wall is to take space, and the duelist who only holds gives up the benefit; the coach says he lacks the concept of taking space.
   - VOD check: Look for the duelist standing still behind the wall instead of pushing the space it covers.
+  - Look for on screen: Look for the coach's annotated clip of the Viper wall: check that the duelist moves up with the wall (up to the yellow area, along the pillar and wide left) instead of standing still holding the site behind it.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=qBwy3Mjm51A&t=0s)
 - **D2051** [Attack execution] Avoid going five players into A Main, especially against KO's knife.
   - When: Attacking Breeze A Main against a KO with all five players
@@ -294,6 +299,7 @@
   - When: Defending mid on reworked Breeze after smoking bottom mid
   - Why: Enemies have an extra choke point to take mid control, and one enemy can come through and kill you from behind the smoke
   - VOD check: Check whether the defender holding mid from the doors checks the flank after the smoke goes down
+  - Look for on screen: Look at the aerial overview for the mid choke area and the lines the coach draws, then in the gameplay footage check whether the player holding mid after a smoke stays ready for a lurker.
   - Exception: Patch/meta dependent (Breeze rework, 2026)
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=F44Hmze0JJM&t=617s)
 - **C1334** [Defense] Hold the peek from spawn at the best angle, which lets you dodge pop flashes with a few footsteps left and right and micro adjustments with the Marshall. Do not take the initial duel in the common spot.
@@ -357,11 +363,13 @@
   - When: Defending Breeze without information on the enemy
   - Why: It gives much info regardless of composition and is good for the first round
   - VOD check: Check early aggression
+  - Look for on screen: Look for knife out early, a jiggle at the corner, and a teammate right next to the player when they push elbow; flag a solo early push with no teammate
   - said by charlatan, dopai (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1382s)
 - **C0343** [Defense setup] Take the A-side main control (captions garble the name) with a one-way, paranoia and stun, push enemies back, and do not leave it for free if you have a controller
   - When: Having no read on enemies on Breeze defense
   - Why: Doing nothing leaves that space to the enemy
   - VOD check: Check main control use
+  - Look for on screen: Look for the player using a smoke or one-way on the main lane early, then pushing out behind it with a stun or paranoia; flag a main left uncontested
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1419s)
 - **C0689** [Defense setup] Priorities: B site, A site, then mid; start around top mid and doors with faster rotations; do not give enemies free space or play fully passive; play semi-aggressive to take A main, B main and mid control
   - When: Breeze defense default positioning
@@ -372,11 +380,13 @@
   - When: Classic and shorty strategy as Omen on Breeze defense
   - Why: Paranoia is better than a second Shrouded Step; visible classic tells enemies your plan
   - VOD check: Check buy and where the Classic is dropped
+  - Look for on screen: Look at the buy menu at round start: check that the Omen buys only two smokes, paranoia and teleport, and then drops the Classic immediately to a teammate while keeping it out of view.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1564s)
 - **C0695** [Defense setup] Expect B next; with two aggressive teammates start aggressively and take the full A main control with them: deep smoke, paranoia, then take control
   - When: After enemies pushed A twice in a row (rule of three executes)
   - Why: Chances are higher the third time that enemies change to B
   - VOD check: Check read of enemy patterns
+  - Look for on screen: Look at the first rounds of Breeze defense: check whether the Omen throws the deep smoke into A main, and whether two teammates take control of A main with the Omen after the smoke and paranoia.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=1816s)
 - **C1879** [Defense setup] Play Sheriff or Ghost with utility, start on B (default site) and use a fast rotation teleport; Shorty and close range weapons are not viable
   - When: First defender round on Breeze with Yoru
@@ -547,6 +557,7 @@
   - When: Default A execute smokes as Omen
   - Why: Giving enemies an option leaves an unexpected angle for teammates; the cubby enemy cannot see you with this smoke
   - VOD check: Check the left smoke position against the box
+  - Look for on screen: Look at the Omen smoke map view: check that the first dome sits in the middle of the site and the second is on the left side of the box so no one can stand on top of it, then see the teleport behind the smokes.
   - Exception: The coach says the midair option below is for more aggression.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=374s)
 - **C0677** [Smokes] Drop the second smoke in the air so it still covers teammates as it falls, teleport up into it, clear two angles and fire from above; this off angle sees the back site
@@ -591,6 +602,7 @@
   - When: Attacking Breeze with a Killjoy on your team
   - Why: Flanks and lurks must be covered while the team executes
   - VOD check: Check sentinel utility placement during executes
+  - Look for on screen: Look for the Killjoy placing an alarm bot or turret in the stone flank corridor during the execute, and check whether allies are covering that flank when the push starts.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=250s)
 - **W080** [Utility] Save Snake Bite for a confirmed rush or a known retake target such as a scanned player at Bricks.
   - When: Viper has support and the enemy has yet to commit
@@ -631,5 +643,6 @@
   - When: Viper on Breeze deciding where to throw the wall on defense
   - Why: The wall that keeps the enemy inside the checkpoint area gives you more control, and the retake wall closes distance later.
   - VOD check: Look at where the Viper wall is thrown and whether it helps the defenders.
+  - Look for on screen: Look for where the Viper wall lands on the Breeze defense: check whether the wall keeps enemies in the checkpoint area and whether the Viper holds the cubby instead.
   - Exception: The enemy might walk out of the checkpoint, which is a very small chance.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=0s)

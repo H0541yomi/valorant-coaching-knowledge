@@ -35,6 +35,7 @@
   - When: Opening a round on Sunset attack with mid utility
   - Why: The smoke and eye in mid are hard for defenders to break without leaving market.
   - VOD check: Check whether the attackers open mid with a top mid smoke and eye consistently.
+  - Look for on screen: Check at round clock 1:25 to 1:20: top mid smoke and eye thrown into mid; compare the scoreboard in B to see if defenders are on a buy where they play market, and repeat across several rounds.
   - said by charlatan, dopai (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=716s)
 - **C0345** [Attack execution] Close the doors behind you
   - When: Last player through market on Sunset
@@ -45,6 +46,7 @@
   - When: Enemy has Breach or Gecko on Sunset
   - Why: Enemies use utility to win that control
   - VOD check: Check awareness of enemy utility
+  - Look for on screen: Look for blue swirling enemy utility landing ahead at the choke while the player peeks, and two enemies peeking from left and right; check the player does not walk into the effect
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1571s)
 - **C0348** [Attack execution] Avoid the exposed suicide zone and path to one of the two positions shown instead
   - When: B site on Sunset
@@ -73,6 +75,7 @@
   - When: Attacking A on Sunset
   - Why: Enemies who hear the updraft are ready.
   - VOD check: Check elbow control.
+  - Look for on screen: Look for Jett's updraft followed by dropping back down instead of staying up; check that teammates on elbow are supported.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1701s)
 - **C1854** [Attack execution] Be aware enemies may lurk behind you; protect the team's back when executes are delayed
@@ -216,6 +219,7 @@
   - When: Aggressive play toward A main as Jett
   - Why: Pre-fire cleans out the camera.
   - VOD check: Check pre-fire call.
+  - Look for on screen: Check Jett early in the round: is the dash held until the peek, are teammates pre-firing the A main position, and is there an enemy camera or figure at the spot looked at.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1060s)
 - **D0126** [Defense] Do not close the door immediately, so attackers cannot default break it, and close it on the retake.
@@ -235,6 +239,7 @@
   - When: Defending the A line on Sunset with teammates rotating.
   - Why: This is the more correct way to play it in pro play and buys time for teammates to rotate.
   - VOD check: Look at whether the A player takes info and falls back or commits to the first fight when the team is far away.
+  - Look for on screen: Look for the player opening the map and scoreboard to check teammate positions, then check whether he plays the A line for information and falls back instead of committing to the first duel.
   - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=655s)
 - **D0237** [Defense] Once you have the A line for a couple of rounds and the enemy stops fighting it, leave teammates there and explore other parts of the map, such as contest B or walk mid to fight the lurker.
   - When: You play on defense and have established the A line for several rounds.
@@ -245,12 +250,14 @@
   - When: Retaking B on Sunset with a Raze when you rotate through spawn side
   - Why: The grenade clears the right side and the boom bot moves where you are looking, so you can keep your eyes on one angle and clear the site almost fully, and most enemies are in B main
   - VOD check: Watch a B retake: check that the player does not have to swing the crosshair away because the grenade and bot cover the clearing path
+  - Look for on screen: On a B retake look for a Raze explosion landing at the close-right spot first, then a boom bot moving along the pillar side while the crosshair stays fixed on pillar and main instead of swinging toward close right.
   - Exception: Dopai normally throws the grenade at pillar for bomb denial, but notes Jing keeps his crosshair fixed by using close right plus boom bot.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=125s)
 - **D1208** [Defense] Smoke the choke right away and have two players play the deep corners.
   - When: Defending A main on Sunset where deep corners create a crossfire
   - Why: The coach points out the deep corners on A main as the strength of the defense, and says the choke can simply be smoked instantly.
   - VOD check: Look for a defense that does not smoke the A main choke and does not use the deep corners.
+  - Look for on screen: At round start look for a smoke on the A main choke and two defenders in deep corners; flag a defender hugging the wall alone with no smoke thrown
   - Exception: The coach was venting about the map; this is his observation after his first game on it.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=K5B-UiKDRK8&t=44s)
 - **W1650** [Defense] Fight for A control on defense: take the orb on A and set up a crossfire between elbow and lane
@@ -379,4 +386,5 @@
   - When: Throwing the eye on a Sunset attack when the defenders are closing a door
   - Why: The eye should land after the door is shut so the defenders cannot react to it.
   - VOD check: Check whether the eye is thrown before the door closes and gives away the position.
+  - Look for on screen: Look for the grey swirling screen (eye or scan effect) as the player enters mid; check whether the door or market door is still open when it appears and whether enemies at that spot react.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=Zfy97B5NKaQ&t=590s)

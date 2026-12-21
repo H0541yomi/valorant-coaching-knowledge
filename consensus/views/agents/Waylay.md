@@ -20,6 +20,7 @@
   - When: Waylay with an ultimate active and a dash available
   - Why: With ult and dash, Waylay is insane; running gives the speed boost and you win the fight.
   - VOD check: Look at whether the player uses the ult and dash combo or wastes the dash early.
+  - Look for on screen: Look for the glowing-hands ultimate effect on screen and a dash right after it toward the enemy; flag a dash used before the ult glow or while walking
   - Exception: Do not slow down while the ult is running; the only reason the round was lost was wall banging.
   - said by bonkar (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=G8F8xBkzxqU&t=222s)
 - **B0089** [Agent usage] Click the teleport or dash instantly and swing with the intention that you already have one kill and will teleport out if you miss the first bullet.
@@ -31,6 +32,7 @@
   - When: Waylay uses the ultimate while standing too close to the enemy push
   - Why: Close positions let enemies hide and escape the ult; playing back catches them in a committed path.
   - VOD check: Check the player's distance when using the ult and whether enemies escape.
+  - Look for on screen: Check how far the Waylay stands from the enemy push when the glow starts and whether she waits in a corner; flag an ult started with enemies within a few meters
   - Exception: Use the ult close if you have a stun from a Breach or Raze to get a kill.
   - said by bonkar (agreement 1); coached rank: Platinum 2; [source](https://www.youtube.com/watch?v=G8F8xBkzxqU&t=500s)
 - **B0096** [Agent usage] Run with the knife out and if you see anyone, instantly dash; a knife out run is slightly slower but lets you escape.

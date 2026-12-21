@@ -221,6 +221,7 @@
   - When: Enemy has Breach or Gecko on Sunset
   - Why: Enemies use utility to win that control
   - VOD check: Check awareness of enemy utility
+  - Look for on screen: Look for blue swirling enemy utility landing ahead at the choke while the player peeks, and two enemies peeking from left and right; check the player does not walk into the effect
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1571s)
 - **C0931** [Attack execution] Be ready for enemy aggression (Kayo, Breach and other flash or stun agents) when you push B main, hide and wait a few seconds if needed, and delay the execute a bit because the wall is paper and can be spammed through
   - When: Executing B main on Corrode
@@ -312,6 +313,7 @@
   - When: Chamber setup on Fracture defense
   - Why: A tucked alarm bot catches nobody off guard because the enemy can walk up and crouch beside it, while out in the open it gives them less time.
   - VOD check: Look at where the teleports and alarm bot are placed.
+  - Look for on screen: Check the first seconds after the buy phase for where the Chamber places the two teleports and the alarm bot; note whether the alarm bot is on open floor and the second teleport is tucked into a corner.
   - Exception: Tucking the first TP into a corner is OK but risky against a quick Sand split.
   - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=0s)
 

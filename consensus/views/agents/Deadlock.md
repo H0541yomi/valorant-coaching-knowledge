@@ -154,6 +154,7 @@
   - When: Taking a duel after using your own utility
   - Why: It is a sure way to get kills after utility
   - VOD check: Check whether the player swings immediately after their own utility lands
+  - Look for on screen: Look for the player's own ability or grenade landing, then the player stepping out within about a second to shoot; a kill or KO banner right after the swing confirms the pattern.
   - Exception: Flash and swing is the obvious example but there is an exception covered later (see flash agent rule).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=155s)
 - **D1257** [Utility] Shoot through the wall (such as a Deadlock sound barrier) or scale up and enter; do not just hold a smoke. It is only a wall and dies to shots.

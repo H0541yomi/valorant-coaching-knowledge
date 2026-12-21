@@ -201,6 +201,7 @@
   - When: Attacking B main with Neon and Tejo on Fracture
   - Why: Tejo missiles clear box and tower and Neon stun hits tower and slant, so a five-man B main hit becomes viable.
   - VOD check: Check the missile and stun order on the B main hit.
+  - Look for on screen: Look for a player running up the tower stairs with Neon speed effects while an orange missile explosion lands nearby, and check the order of missile, stun and entry on the B main hit.
   - Exception: Patch/meta dependent (2026 guide, Neon and Tejo comp).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1077s)
 - **D0549** [Attack execution] If they dump early utility on A, do not go fast: wait out the utility and then go; if they are dumping A, consider B because they will have less utility for the B retake. If there is no smoke on A, contact A with no noise, walking in, since this dodges the stun, missile, and smoke and avoids timing off your noise.
@@ -249,6 +250,7 @@
   - When: Attacking after a smoke and the player looks and commits to the right side up the ramp
   - Why: Committing right while a left side enemy is alive loses the round; the coach said he knew the round was lost as soon as he saw it.
   - VOD check: Check which side the player commits to after the smoke, and whether the left side enemy is still alive.
+  - Look for on screen: Look at which side the player commits to after the smoke lands (up the ramp right side versus the smoke side), and check on the minimap whether the left-side enemy is still alive
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Je8MdcVy3R4&t=8s)
 - **D2010** [Attack execution] First stay alive and play reserved; when you notice one drop take space towards spawn or stay near Sand, clear Tower and Canteen and then pre-aim Top Gen.
   - When: Player going out Sand to split A when the enemy plays drop
@@ -274,6 +276,7 @@
   - When: Chamber setup on Fracture defense
   - Why: A tucked alarm bot catches nobody off guard because the enemy can walk up and crouch beside it, while out in the open it gives them less time.
   - VOD check: Look at where the teleports and alarm bot are placed.
+  - Look for on screen: Check the first seconds after the buy phase for where the Chamber places the two teleports and the alarm bot; note whether the alarm bot is on open floor and the second teleport is tucked into a corner.
   - Exception: Tucking the first TP into a corner is OK but risky against a quick Sand split.
   - said by dopai (agreement 1); coached rank: Gold 1; [source](https://www.youtube.com/watch?v=j22Yvw3tAIs&t=0s)
 
@@ -548,6 +551,7 @@
   - When: Reyna on Fracture needs to peek Arcade by walking up rather than swinging right away
   - Why: Walking up already costs timing and enemies can just run up and kill you.
   - VOD check: Look for walk-up peeks at Arcade that stop in the open.
+  - Look for on screen: Check from round clock 1:28: whether the player walks up a lane edge near a wall corner and then peeks or insta-swings; cue is a walk-up that stops short and goes wide before peeking.
   - said by dopai (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=Z0sMZ6KTAJc&t=0s)
 
 ## Positioning
@@ -569,6 +573,7 @@
   - When: Controller (Brimstone-style or Viper-type molotov user) with a molotov on Fracture after the plant
   - Why: The molotov is super win-condition on Fracture and lineups on the spike deny the defuse.
   - VOD check: Check whether the player saves the molotov for the spike and uses lineups.
+  - Look for on screen: Look for a controller holding the molotov after the plant and throwing it onto the spike from a fixed spot (lobby, sand or outside) late in the round, not early; check the molotov charge is still available when the timer is low
   - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=41s)
 - **C2026** [Post-plant] Avoid over-stacking the site because enemies can punish you with utility. Spread out on the map, take aim control if the spike is planted there, and play on retake potential. Watch the mini-map while your smoke recharges and choose the right moment to peek
   - When: You play a post-plant on A site of Fracture after planting

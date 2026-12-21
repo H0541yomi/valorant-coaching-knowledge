@@ -373,6 +373,7 @@
   - When: You hit a site on Ascent
   - Why: Planting wide open without clearing exposes you to many angles; in a 2v2 everything is better than dying alone or to luck and timings
   - VOD check: Look for plants in open positions without clearing the main
+  - Look for on screen: On Ascent attack check the minimap for the team clearing A main, garden and tower in order before the plant, and whether the plant happens with fewer than 50 seconds left or in an open spot
   - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=36x7j8-b3Xk&t=34s)
   - ⚠ Coaches disagree: C0165 and C1182 push or clear through main first, C2708 says do not push A or B main
 - **C1397** [Attack execution] Priority is A site first, mid second, B site last as a full five-man push, depending on the enemy team composition. Test enemies on A first.
@@ -581,6 +582,7 @@
   - When: Entering Ascent with a Jett flooding into the market smoke
   - Why: It cancels one of the fast floods and separates the site hold.
   - VOD check: Check whether the entry goes into the market smoke and whether the defenders lose their flood.
+  - Look for on screen: Look for Jett on an Ascent mid or market approach dashing twice in a row into the market smoke dome and ending inside or at the edge of it, rather than stopping outside; check the dash cooldown and the defenders' position after the dash
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=dL6SSjexLNA&t=2540s)
 - **D0331** [Attack execution] Do not waste the dash: double smoke and scale with the Neon, and dash forward to get better spacing with the Neon while the dash is active. A solo Jett might smoke dash to pull the crosshair of the market player instead.
   - When: Jett on Ascent attack with a Neon teammate
@@ -783,11 +785,13 @@
   - When: You hold a pixel angle in hookah and hear many enemies on long (Ascent)
   - Why: Picking first counters the peeker's advantage; changing positions keeps enemies from knowing where you are
   - VOD check: Defender holds the same spot for all fights and dies to a peeker's advantage
+  - Look for on screen: Look for dark smoke thrown at the corridor ahead and for the player moving off the pixel angle to a deeper site position after the smoke.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=435s)
 - **C2112** [Defense] Use the off angle shown to get easy kills onto enemies pushing from the top of the rafters
   - When: You defend on Ascent against enemies pushing over the rafters
   - Why: Enemies do not expect this angle
   - VOD check: None noted.
+  - Look for on screen: Look for a defender standing beside or under the rafters, aiming along the top edge or toward the roof line, and getting kills on attackers climbing onto the rafters from above.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=150s)
 - **C2199** [Defense] Always track mentally where enemies were last seen and where the rest of the enemies could be, so you do not get flanked. Use utility to control flanks: ask Chamber to set a trip, Killjoy an alarm bot, Cipher a tripwire
   - When: You defend on Ascent and enemies can flank through several routes
@@ -841,16 +845,19 @@
   - When: Defending B on Ascent as Sova against a B rush.
   - Why: It is the best cancel-B-rush utility you can have.
   - VOD check: Look at the Sova's B hold util sequence.
+  - Look for on screen: Look for the player throwing an early shock dart toward B, falling back to the lane and shocking again, then waiting at the site; check the dart aim screen and the round timer in the 1:09 range
   - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1820s)
 - **D0260** [Defense] Ult down catwalk, because it is a straight line, and teammates mid can kill any hit enemy.
   - When: Defending as Sova on Ascent with an Odin ult.
   - Why: It makes sense since it is a straight line.
   - VOD check: Look at where the ult is placed.
+  - Look for on screen: Look for the ult-aim map overlay with the line going straight down the catwalk, then teammates in mid taking the kill on a hit enemy; check the line direction on the overlay
   - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1903s)
 - **D1002** [Defense] Smoke A main a little deeper than the entrance so they must walk out of it and use your flash to keep them in the choke. Time the flash when they come out, such as when a Jett dashes, because she then has to refresh her smoke and it lasts only 2.5 seconds
   - When: Holding Ascent A site as Omen
   - Why: It buys time for your teammates to rotate and lets you isolate the Jett after the engagement
   - VOD check: Check whether the Omen smoke is deeper than the entrance and the flash timed on exit
+  - Look for on screen: On Ascent A look for the Omen smoke landing deeper inside A main beyond the arched entrance, and a flash timed to when enemies walk out of it (such as a Jett dash).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6B1Uy4_Jvlk&t=50s)
 - **D1003** [Defense] Try to get a kill but mostly stall as long as possible and stay alive, and do not over peek
   - When: Anchoring A site on Ascent as a controller
@@ -1293,6 +1300,7 @@
   - When: Defending an extremity (like B main on Ascent) after the molly was shot
   - Why: Contesting extremities pays off and the turret gives first contact
   - VOD check: None observable
+  - Look for on screen: Look for the player at a corner next to the extremity with a rifle held, and whether a recon or flash comes before the swing after the molly; flag a dry swing without utility
   - Exception: It is a risk, as one tap kills from two players
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=340s)
 - **D1859** [Defense setup] Stay on the Lane, shock dart and jiggle the angle looking at B main, take a few shots, then fall back after, instead of surrendering Lane immediately.
@@ -1352,6 +1360,7 @@
   - When: Lurking on attack with a plan
   - Why: The pressure from teammates creates the timing; lurk success comes from waiting for it
   - VOD check: Check whether the lurker times the flank with teammates pressure
+  - Look for on screen: Look for the lurker position when the ALLY PLANTING banner appears (about 1:19), and whether the lurker walks the flank through smoke while teammates are fighting
   - Exception: It is not always effective (a Killjoy can wait at window); it is a risk you must take
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=706s)
 - **W153** [Lurking] Speed up enough to catch the A rotator before they reach Market.
@@ -1367,6 +1376,7 @@
   - When: Closing a door on Ascent mid with a smoke on the other side
   - Why: An enemy can spam the smoke on your off angle position; a fully tucked player cannot be sprayed, though wallbangs from a good line are still possible.
   - VOD check: Check the position of the player after he closes the door and whether he dies to spam.
+  - Look for on screen: Find the moment the player closes the mid door at about 1:40 on the round clock; check whether he then stands in the line of the doorway or tucks into the side-corridor wall, and whether he is shot through the door right after closing.
   - said by dopai, woohoojin (agreement 2); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=rk_CeQ-3TJU&t=128s)
 
 ## Mid control
@@ -1381,6 +1391,7 @@
   - When: Spike down in mid and your Omen has mid control, with one enemy left
   - Why: The teammate with mid control makes the situation safer for you, and you are only forced to take the duel when they are far.
   - VOD check: Check whether the player takes an unnecessary 1v1 when a teammate is near and the area is clear.
+  - Look for on screen: Find the moment with spike down and one enemy left near mid; check whether the player swings the archway duel immediately or backs off to regroup or pick a corner while a teammate is near
   - Exception: If the teammate is far away, pick a corner and take the 1v1.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=0OFCMVi8uDc&t=372s)
 - **W390** [Mid control] Change how you challenge them with support or utility before abandoning Mid entirely.
@@ -1546,11 +1557,13 @@
   - When: Your team retakes a site on Ascent and most teammates come from one area such as tower
   - Why: Retaking through one area makes the retake easy to hold; common spots are hit by crosshair placement rather than raw aim; team play is the highest priority
   - VOD check: Look for all players retaking through the same entrance
+  - Look for on screen: Look for the retaking team splitting: one player breaking or opening the cream double doors and fighting from short while others come from a different route; subtitle confirms the principle of not retaking through one entrance.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=ibdzEGPZGi4&t=10s)
 - **C1988** [Retakes] Use the ultimate to reposition to a spot where you can snipe, ideally a deeper spot so enemies do not know where you teleported. Predict where enemies will be pushed by your teammates' ultimate, and then use paranoia to take sensor-tower control and a shallow smoke at the choke so you can play inside it
   - When: Retaking a site with an Operator, enemies have planted and you have Raze or Killjoy ultimates to use
   - Why: Hidden position adds pressure and lets you use the Operator to snipe from city or tower
   - VOD check: None noted.
+  - Look for on screen: Look for the Operator scope overlay during a post-plant retake (spike already planted) and whether the sniper stands deep and back from the choke instead of at a common peek; check the ability bar and minimap for a teleport or ultimate used just before the scoped position.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=745s)
 
 ## Rotations

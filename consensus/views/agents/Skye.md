@@ -67,6 +67,7 @@
   - When: Cypher on Split facing an enemy rush to his site after an early camera
   - Why: Playing close to the choke lets you hold the site by instinct
   - VOD check: Check whether the Cypher falls back or uses cages for the choke
+  - Look for on screen: Look for the cage thrown at the choke and the player stepping into it, a trip placed high, and a knife-out run into smoke; check Cypher stays close to the cages
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=453s)
 - **D1245** [Agent usage] Use the satchel to speed up the play: satchel into site to match the pacing of an Arena, up to hold the spawn smoke, or when Skye's dog goes to catch the enemy while he shoots the dog or is stunned.
   - When: Raze defender or attacker has a satchel after throwing the grenade on Bind A.
@@ -223,6 +224,7 @@
   - When: Pathing onto B main with enemy pop flash agents
   - Why: Pop flash characters easily flash, kill and leave.
   - VOD check: Check pathing choice.
+  - Look for on screen: Look at the first attack through B main: is there a drone in the air before entering, and does the player hold until it clears or throw a smoke to contest instead of walking in where flashes can hit.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1520s)
 - **C1915** [Attack execution] Make sure nobody dies in B main before your execute: clear every corner, use a double bait, pop flashes, Cypher camera, Skye flash, jump spots, and your own Boom Bot or nade; on A use Cypher camera, Omen flash on contact, Sova recon dart at elbow; take the elbow first about 90 percent of the time and then execute
@@ -337,6 +339,7 @@
   - When: Playing A ramp on Split against a Skye flash
   - Why: If you turn before the flash hits you, you are not blinded, and Jing dodges it almost every time and wins the first kill
   - VOD check: Look at A ramp fights: does the player quick turn when the bird curves and avoid blindness, or get caught looking
+  - Look for on screen: Look for a bird visible at the corner edge in the player's view and check whether the player turns the crosshair away from it before it pops, then swings back for the first kill.
   - Exception: You can practice this dodge in a custom game.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=375s)
 - **D0865** [Defense] Hold the grenade out and throw it when you hear the Skye dog, then push up with a boom bot to fight the space
@@ -516,6 +519,7 @@
   - When: Post-planting a standard round where enemies are likely to come from waterfall and CT holes
   - Why: Nothing in the round suggests the enemy will not come from there, so the off angle makes more sense
   - VOD check: Check whether post-plant positions fit where the enemy is expected
+  - Look for on screen: Look for the player holding the boombot at a corner post-plant: check whether they stand off-angle from the planted spike and whether the bot is thrown to the left side while the player tucks away.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YnePM6xAmuo&t=215s)
 - **W1093** [Post-plant] Push water or Mound with your Skye to win those fights rather than holding Bend, and consider carrying the bomb for the correct plant.
   - When: You planted on Lotus and are choosing where to hold after your Harbor dies

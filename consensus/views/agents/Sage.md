@@ -359,6 +359,7 @@
   - When: First round on Split attack when enemies have no Sage
   - Why: Without a Sage wall, mid and B are weak points for the enemy
   - VOD check: Check round one choice vs. the enemy composition
+  - Look for on screen: Look for the tactics-board diagram with red loops at B and mid; then in the match footage check for one player alone in the B main lane and four players moving through mid together with the spike carrier, with the Omen holding smokes.
   - Exception: Enemy Sage or two Sentinels changes this
   - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=436s)
 - **C1789** [Attack execution] Do a five-man push to A tower with two smokes; do not risk teleport into the smoke; take tower control; with two or more kills on tower finish on A, with one or fewer go through W to B
@@ -491,6 +492,7 @@
   - When: Improving decision making
   - Why: Decision making improves with analysis and knowledge of how enemy agents play
   - VOD check: Check pre-aim against known agent habits
+  - Look for on screen: The slide lists decision making as one of five pillars; no in-game cue is shown, so for a footage check look for pre-aim at an angle that matches the agent habit named in the rule.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=O-NAgcyvp-A&t=702s)
 
 ## Defense
@@ -765,6 +767,7 @@
   - When: Post-plant on Split A site after taking site control
   - Why: The screens area is spammable by enemy utility and gets you stuck; staying close lets you trade for teammates
   - VOD check: Check position after site take and whether the Jett is behind the screens
+  - Look for on screen: Look for where the player stands after taking site: near the elbow with the Raze or behind the screens; the red line on the strategy board marks the Raze contact lane.
   - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=677s)
 - **C1183** [Post-plant] Take the off angle against the tower peek; they cannot get proper crosshair placement, and it is easier to control spray and spam enemies above you. Notice that closed doors were not destroyed, which allows you to focus on only one angle.
   - When: Post-plant clutch on Ascent where the enemy Sage rotated from A main to short and enemy Astra is on tower.
@@ -818,6 +821,7 @@
   - When: You are in a 1v2 retake as Omen with only a Judge
   - Why: Fakes make enemies guess where you are
   - VOD check: Retaker walks in without using fakes
+  - Look for on screen: Look for an Omen with only a shotgun in a 1v2 retake who throws a smoke at one spot but teleports to a different spot (the Sage wall), and watch whether the enemies shoot into the smoke; check the Signature Ability Charged text and the teleport destination
   - Exception: The play was risky.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=866s)
 
@@ -840,6 +844,7 @@
   - When: Sage rotates from the site to cover with no one watching mid
   - Why: Walling off Maze slows the enemy completely.
   - VOD check: Check Sage's rotation routes.
+  - Look for on screen: Track Sage's route after leaving the site: toward Screens versus through rafters; look for the coach red X marking where Sage should wall and stand, and whether she walls off Maze.
   - Exception: Rafters is fine with a Deagle.
   - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=203s)
 
@@ -849,6 +854,7 @@
   - When: Sage on Icebox defense when the team is down 4v5
   - Why: The aggressive wall is how a down-numbers team makes plays.
   - VOD check: Look at where the wall is placed in relation to the numbers.
+  - Look for on screen: Check Sage's wall placement: look for the barrier wall on screen at about 0:59 and whether it sits toward the enemy side (aggressive) or on the site side (defensive) when the team is down 4v5; a coach red X marks a spot on the floor.
   - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=0s)
 - **D2041** [Sage] Throw your slows when delaying, and look only at the minimap and time your swing off your teammate's contact and callouts.
   - When: Sage delaying a hit on Icebox with slow orbs

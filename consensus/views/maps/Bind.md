@@ -81,6 +81,7 @@
   - When: Attacking Bind when the defense plays slowly and you are not taking map control
   - Why: Dry duels on Bind attack in B long, showers and short favor the defenders if they have an angle with a knife, so you must be more utility-centered
   - VOD check: Check whether attackers take map control or just look for duels
+  - Look for on screen: Check the lane in the frame: look for the player jump-peeking the lane then throwing grenade or boombot ahead before pushing, and whether the team takes space after.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=520s)
 - **D0968** [Attack] Take showers or hookah control as the focus points
   - When: Choosing where to default on Bind attack
@@ -257,6 +258,7 @@
   - When: You play Omen on Bind
   - Why: Enemies never expect this play and you shoot faster
   - VOD check: Omen enters B long without pre-aim
+  - Look for on screen: Look for the round-start buy phase on Bind with the player standing at the B long barrier. After the barrier drops, check whether the Omen has the teleport equipped and crosshair at head level before entering, or runs in with the knife.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=740s)
 - **C2125** [Attack execution] Think about prioritization and order of smokes. The most important single smoke is city on B, throw it as a one-way. The first smoke goes at the first angle where your most aggressive teammate will engage. If kale in the window is more aggressive than the Cipher in B long, throw city first and then the elbow smoke. These are the perfect default smokes for a B push
   - When: You are Omen pushing B site on Bind and setting default smokes
@@ -376,6 +378,7 @@
   - When: Choosing which B nade to throw into the site on Bind from Hookah (back site, cubby, or tube)
   - Why: Timing of the execute matters more than anything; the cubby nade clears the corner so the fight going top site is favorable.
   - VOD check: Check whether the nade spot is consistent with how soon teammates arrive from long.
+  - Look for on screen: Look for which nade spot is used from Hookah (back site, cubby or tube) and how soon teammates arrive from long after the throw
   - Exception: Not a hard rule; can use enemy tendencies.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=1283s)
 - **D1128** [Attack execution] Do not walk up holding W on an angle; zigzag between cover, jiggle first and tuck into wall cover, then come back out to clear left and close, so the enemy cannot time a flash or a swing; a flash and a swing can kill a player holding W.
@@ -388,6 +391,7 @@
   - When: Taking Hookah on Bind by jumping up to the ledge
   - Why: Jumping up in the open exposes you to the angle and gives info for free; higher rank players punish this.
   - VOD check: Look for jumps up to the ledge that are seen by an enemy, versus hugging the left wall.
+  - Look for on screen: Use the key overlay to see jump and strafe presses; look for the jump up to the ledge happening along the left wall, and whether an enemy marker or fire hits the player in the air
   - said by dopai (agreement 1); coached rank: Silver 2; [source](https://www.youtube.com/watch?v=JkY2CGD158s&t=396s)
 - **D1240** [Attack execution] Use a single satchel to land on site only when teammates hold or take A long with you, so your back is covered. If you do not have long control, use a double satchel so you reach the back of the site and avoid dying to the angle behind you.
   - When: Raze is attacking A site on Bind and has to choose between a single and a double satchel to enter the site.
@@ -457,6 +461,7 @@
   - When: Defending Bind and the enemy puts a smoke on the tower
   - Why: Attackers do not expect players on these off angles, and the position is safe because you can fall back quickly.
   - VOD check: Look for the defender holding a gap beside the tower smoke at the moment teammates trade with the site, and retreating after the first fight.
+  - Look for on screen: Look for the enemy smoke on the tower and enemies shooting from the left and right edges of the smoke; check if the defender fires from the side gaps, then drops down or steps back into the smoke after the kill.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=qwjZZwHkeFU&t=20s)
 - **C1363** [Defense] Use Stinger, Shorty and a few Head Hunters as combos, starting in B window holding a tight angle with the Head Hunter, then Shorty for the narrow choke, then Stinger for close to medium range.
   - When: Playing Chamber on defense on Bind with a half buy
@@ -490,6 +495,7 @@
   - When: You defend B site on Bind at the start of a round (common mistake in Diamond)
   - Why: Starting far back gives up map control to enemies, who can crawl up, and gives your teammates on A no info to rotate, so enemies can execute the site aggressively
   - VOD check: Defender stands at the back of the site at round start and takes no information
+  - Look for on screen: In footage look at the defender at round start: is he behind the red X back-of-site spots or does he jump spot or jiggle the two boxed lanes (B long and window sides) for info and then return to an off angle; check minimap for early information taken.
   - Exception: On an equal-economy half buy with shorty or Judge, a more passive start in the first round is acceptable.
   - said by charlatan (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=tw-FMyHXdfw&t=2s)
 - **C2251** [Defense] Put two players on A and three on B, and prefer defending B over A when you have no idea where enemies will go
@@ -527,6 +533,7 @@
   - When: Rotating on Bind with your Jet going for a teleporter attack
   - Why: The Prowler lets you safely reach your Jet, because players in rank often go for fights.
   - VOD check: Check whether the player gets to the Jet and joins the TP fight.
+  - Look for on screen: Look for the blue teleporter frame in view and whether the player is near the Jet at the moment of the teleporter fight.
   - said by dopai (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=UFioau6IF1E&t=2185s)
 - **D0060** [Defense] Use your utility off the hookah contact, such as the trap, so enemies in the tunnel have to look away. Then take the TP immediately, without waiting for the scan, because the utility opens the door for you.
   - When: Fighting enemies in the tunnel on Bind with a hookah trip contact
@@ -858,6 +865,7 @@
   - When: Raze holding A short on defense, with several teammates already on A so you can be proactive
   - Why: The boombot clears your right side for you and the nade gives you time; this is one of the coach's favorite Raze plays on this map.
   - VOD check: Look for Raze playing passive on A short when a boombot plus short peek was available; note whether the boombot clears the right and a nade is ready as backup.
+  - Look for on screen: Look at the first seconds of the round for Raze throwing the boombot off the barrier toward the right of A short and walking behind it, versus holding the corridor with the rifle and no gadget out
   - Exception: The boombot no longer travels the full length of short after a patch, so it is a partial clear only.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=121s)
 - **D1085** [Raze defense] Pick close positions for the nade spots, not just for the boombot; use the boombot as an extra option and the nade to stop the push, including against Sky Dog.
@@ -936,6 +944,7 @@
   - When: Rotating on Bind defense after two Hookah enemy players are seen dead or spotted (likely a B split) or when rotating generally
   - Why: Having the nade out lets you react instantly to contact during the rotate; aiming low and jumping sends the nade deep toward long, while a running throw aimed higher lands closer to front side.
   - VOD check: Look for Raze rotating with no nade ready and getting contacted before she can use it.
+  - Look for on screen: Look for the player rotating at speed with a grenade-type ability already equipped and the minimap showing a red enemy marker; check whether the nade is thrown on arrival at long or front site
   - Exception: The throw line depends on the aim point shown on screen.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=241s)
 - **W1833** [Rotations] Rotate quickly and lightly: leave for the other site as soon as the info shows they are not there, without waiting for the scan or for the utility to finish, and do not move heavier than the pro would
@@ -996,6 +1005,7 @@
   - When: You are on Bind against enemies stuck inside teleporters
   - Why: One-ways on Bind deal with enemies using the teleporters
   - VOD check: None noted.
+  - Look for on screen: On Bind look for the player holding a one-way view at the teleporter archway (purple portal visible at the end of an orange hallway) and shooting enemies as they come through; the exact one-way spot is not visible here.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=4_MxQM5pSnw&t=700s)
 - **C3468** [Utility] Throw the satchel first to open the teleporter doors, then send the grenade, Boom Bot or ultimate through
   - When: Using Raze abilities through the Bind teleporter

@@ -71,6 +71,7 @@
   - When: Executing onto B site on Corrode attack and you reach the site
   - Why: Teams that control city and elbow plus have sentinel utility on the back win about 80 percent more post-plants, because B site is a very up site for the retake and the post-plant becomes much easier
   - VOD check: Check whether attackers stop at the site entry or also take elbow and city, and whether post-plants are held from those positions
+  - Look for on screen: Look for the coach's annotated minimap or attackers on the minimap spread beyond the site entrance into the circled upper region and the red-boxed lower lane; check whether a sentinel wall (purple line) sits at the back and whether attackers hold those positions after the plant
   - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=0s)
 - **C0929** [Attack execution] If the enemy has no hardcore sentinel (Cipher, Killjoy or Vyse), execute B as five three rounds in a row and then fake B and hit A or fake A and hit B; if they have one of those sentinels, do five-man executes onto one site three times in a row
   - When: Deciding attack pattern across rounds on Corrode

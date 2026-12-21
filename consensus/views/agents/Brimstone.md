@@ -340,6 +340,7 @@
   - When: B player on Haven defense (the fast rotator) after flashing early and seeing nothing in mid
   - Why: The B player is the fast rotator; letting a teammate die alone to a smoke push is wasted
   - VOD check: Check how fast the B player rotates and whether they play with the nearest teammate
+  - Look for on screen: Look for the fast rotator running with the knife out near the smoke and check whether the player stays near the nearest teammate and pushes the smoke rather than watching it.
   - Exception: You can flank mid instead if you want.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=EOb8U5UykqM&t=29s)
 - **D1689** [Defense] Play at ramp with your team (double up on ramp) and retake A from two directions if they take the site, instead of playing for site.
@@ -560,6 +561,7 @@
   - When: Controller (Brimstone-style or Viper-type molotov user) with a molotov on Fracture after the plant
   - Why: The molotov is super win-condition on Fracture and lineups on the spike deny the defuse.
   - VOD check: Check whether the player saves the molotov for the spike and uses lineups.
+  - Look for on screen: Look for a controller holding the molotov after the plant and throwing it onto the spike from a fixed spot (lobby, sand or outside) late in the round, not early; check the molotov charge is still available when the timer is low
   - said by bonkar (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=HJla2bqQFFM&t=41s)
 - **C1309** [Post-plant] Use the drone suppress to shut off the enemy line-up utility and ultimate while defusing. Save the missiles for the defuse spot.
   - When: Defusing against a post-plant with Brimstone or Viper lineup utility

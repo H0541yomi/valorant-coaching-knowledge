@@ -258,11 +258,13 @@
   - When: Playing Yoru (flash character) near teammates
   - Why: Flashes that blind teammates or leave you stationary lose the fight
   - VOD check: Check where the flash lands relative to teammates and whether the player jumps while pulling out the gun
+  - Look for on screen: Check where the flash lands relative to teammates (flash behind them rather than between them) and whether the player jumps around the corner while drawing the gun.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=QvbCSsYPlmY&t=520s)
 - **D0713** [Agent usage] Use the time while the TP travels to throw the clone and flash, or hold an angle, and time your entry from the mini map info once the TP is far enough
   - When: Yoru entering a site on attack
   - Why: Yoru's TP travels so you get to stack three abilities with your execute while other agents must prioritize spacing and pull the gun
   - VOD check: Check whether the Yoru uses the TP travel downtime to throw util or hold space
+  - Look for on screen: Look for a Yoru with a glowing blue ability in hand during the teleport travel and a clone or flash thrown during that time.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=35s)
 - **D0724** [Agent usage] Use the Yoru clone as a bodyguard: block one side with the clone while fighting the other, then flick back
   - When: Fighting two sides and need to block one
@@ -273,6 +275,7 @@
   - When: Yoru using the clone with ult to isolate a solo duelist
   - Why: If you cancel too far you cannot close the distance, if too close they run past the clone
   - VOD check: Check the distance at which the ult is cancelled
+  - Look for on screen: Look for the blue-tinted ult view with the timer bar and the clone in front of the player; note how far from the enemy the player is when the tint ends (ult cancelled) and whether he strafes behind the clone.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=650s)
 - **D0726** [Agent usage] Ult off rip to see enemies, isolate a duel you can win, kill and TP back to spawn
   - When: Yoru has a Bucky and ult and early in defense
@@ -409,6 +412,7 @@
   - When: Faking a site as Veto with a Yoru and Sova.
   - Why: Fakes with bodies that actually fight are the most powerful in ranked; people see two people insta swing and rotate.
   - VOD check: Check whether fakes are only utility or include actual bodies.
+  - Look for on screen: Look for blue glowing figure or clone footsteps in an alley doorway (appears to be teleport or decoy utility) used to make noise at one site before the real execute; check whether teammates swing the other site shortly after.
   - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=i4OskUOAS7w&t=185s)
 - **C0800** [Attack execution] Stay close enough to the site that your Omen Paranoia can flash for the Yoru, drop the Paranoia, clear left and right angles, and pinch with Yoru's ultimate; play with the group rather than far behind
   - When: Playing a 4v3 post-plant style fight with Omen Paranoia and Yoru ultimate
@@ -494,6 +498,7 @@
   - When: Fixing recurring crosshair placement mistakes
   - Why: Picture memory with mindful repetition fixes crosshair placement better than relying on feeling or mindlessly playing hundreds of deathmatches
   - VOD check: Check whether the player has specific recurring angles where the crosshair is too low or too high
+  - Look for on screen: Look for the player reviewing recorded deathmatch clips and pausing or screenshotting fights; also look for a custom or practice map with a Yoru clone being peeked repeatedly (five or more times) and a daily practice session of about 15 minutes.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=zVoAmdKQayM&t=891s)
 - **W2027** [Crosshair placement] Keep your crosshair on the likely peek spot and do not look at the mini map while first in line; ask a teammate for information (are we pushing B, do we have a Yoru) or back up behind the Arena.
   - When: You are first in line when pushing, with enemies likely to peek the tube tightly
@@ -562,6 +567,7 @@
   - When: Full buy fourth round with enemy ultimates (Astra and Yoru)
   - Why: Passivity against big ultimates cedes site and main control
   - VOD check: Check whether the player applies pressure
+  - Look for on screen: Look at the buy menu: note the team credit totals and what Neon buys, then check whether the player takes early dead zone peeks in A main or B main after the round starts.
   - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=680s)
   - ⚠ Coaches disagree: Do not get aggressive on defense versus semi-aggressive dead zone peeks.
 - **C0711** [Defense setup] Put yourself in their shoes: if Yoru has the ultimate and enemies pushed A before, expect Yoru to take the main area to clear the site; start directly on site rather than the ramp, and hold angles closer with jiggle peeks to react to Phoenix flashes
@@ -617,6 +623,7 @@
   - When: Pro level Yoru defending with an anchor on the other site
   - Why: Anchor teammates let you rotate freely; comboing util disorients attackers
   - VOD check: None observable
+  - Look for on screen: Check the broadcast scoreboard and minimap: see which site the Yoru player defends, where the teammate anchors the other site, and whether the Yoru uses util (ult, flash, TP) alongside a teammate's util on the same enemy before teleporting back.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=882s)
 
 ## Economy
@@ -698,6 +705,7 @@
   - When: Taking a Yoru TP into a position during an execute
   - Why: If you take it too early you have to worry about both left and right angles; reading info while it travels is what gives safe timing
   - VOD check: Check whether the TP is taken after crossing the choke and whether mini map info is used
+  - Look for on screen: Look at the minimap icon (arrow target) before the teleport is taken and the cyan burst effect that may be a flash, timed after the teleport crosses the choke.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=mMG3-b_o9Uk&t=116s)
 - **W1065** [Mini-map] Score each enemy agent from one to five on how fast they rotate using the mini-map and sound, and use the results, for example that Yoru, Skye, and Gekko rotate fast, to plan your attack and calls.
   - When: Playing an initiator and trying to understand how the enemy defends or rotates

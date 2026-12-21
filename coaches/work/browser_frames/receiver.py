@@ -16,7 +16,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
         parsed = urllib.parse.urlparse(self.path); query = urllib.parse.parse_qs(parsed.query)
         video = query.get('id', [''])[0]
-        if parsed.path == '/d.js': body = open(str(Path(__file__).with_name('driver.js'))).read()
+        if parsed.path in ('/d.js', '/loop.js'): body = open(str(Path(__file__).with_name('driver.js' if parsed.path == '/d.js' else 'loop_driver.js'))).read()
         elif parsed.path == '/times':
             import os
             body = json.dumps([t for t in TIMES.get(video, []) if not os.path.exists('%s/%s_%d.jpg' % (OUT, video, t))][:12])

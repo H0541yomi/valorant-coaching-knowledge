@@ -38,6 +38,8 @@ def video_rank(video_number, rank_lines):
 
 
 HD_IDS = set(open('coaches/work/footage_hd_ids.txt').read().split()) if Path('coaches/work/footage_hd_ids.txt').exists() else set()
+# Rules rescued by the second-chance review (frames taken later in the passage: 9 and 16 seconds after the start for general rules, 16 and 24 for map rules).
+LATE_IDS = set(open('coaches/work/footage_late_ids.txt').read().split()) if Path('coaches/work/footage_late_ids.txt').exists() else set()
 
 
 def apply_footage(rule):
@@ -52,7 +54,11 @@ def apply_footage(rule):
         rule['frame_shows'] = result[2]
         rule['vod_check_visual'] = result[3]
         rule['frame_url'] = '%s&t=%ds' % (rule['source']['url'].split('&t=')[0], rule['source']['seconds'] + 4)
-        if rule['id'] in HD_IDS:
+        if rule['id'] in LATE_IDS:
+            offsets = (16, 24) if rule['map'] else (9, 16)
+            rule['frame_url'] = '%s&t=%ds' % (rule['source']['url'].split('&t=')[0], rule['source']['seconds'] + offsets[0])
+            rule['frame_basis'] = 'two 640x360 frames captured from the playing video %d and %d seconds after the passage start (second-chance review; the first frame at 3 seconds was unclear)' % offsets
+        elif rule['id'] in HD_IDS:
             rule['frame_url'] = '%s&t=%ds' % (rule['source']['url'].split('&t=')[0], rule['source']['seconds'] + 3)
             rule['frame_basis'] = 'one or two 640x360 frames captured from the playing video 3 (and 9) seconds after the passage start'
         else:

@@ -38,6 +38,7 @@
   - When: Sova using the ultimate (Hunter's Fury) with limited range
   - Why: The ult is all about range and the more range you have the more you can move it.
   - VOD check: Check how the player positions before and during ult.
+  - Look for on screen: Look for the player aiming the ult from a pulled-back position and moving backward while the beam sweeps; check whether the beam hits enemies.
   - said by bonkar (agreement 1); coached rank: Ascendant to Immortal; [source](https://www.youtube.com/watch?v=PXa79_nroHY&t=906s)
 - **B0404** [Agent usage] Activate yourself: put the TP off the barrier in a corner and TP across or into mid, and ask Sova for a dart or drone above the smoke before you TP into the smoke.
   - When: Veto running back and forth in the start of a round.
@@ -49,6 +50,7 @@
   - When: Playing Jet and dashing only on the floor toward your smoke.
   - Why: You get information through the drone and you are a hard target as you drop down when the smoke fades.
   - VOD check: Check whether the Jet stays on the floor.
+  - Look for on screen: Look for a Jett floating inside a smoke (updraft first, then dash) and teammates shooting through the smoke at a recon-tagged or drone-revealed silhouette.
   - said by bonkar (agreement 1); coached rank: Diamond 3; [source](https://www.youtube.com/watch?v=A7j5PtROtJw&t=256s)
 - **B0456** [Agent usage] Throw the smoke while the dart is in the air; it blocks line of sight to the reveal so you are not revealed; or smoke the floor and hide in it.
   - When: Jet being scanned by Sova recon dart in a 180 situation.
@@ -355,6 +357,7 @@
   - When: Faking a site as Veto with a Yoru and Sova.
   - Why: Fakes with bodies that actually fight are the most powerful in ranked; people see two people insta swing and rotate.
   - VOD check: Check whether fakes are only utility or include actual bodies.
+  - Look for on screen: Look for blue glowing figure or clone footsteps in an alley doorway (appears to be teleport or decoy utility) used to make noise at one site before the real execute; check whether teammates swing the other site shortly after.
   - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=i4OskUOAS7w&t=185s)
 - **B0461** [Attack execution] Trade space: take space on their weak side of the map, even without full information.
   - When: The enemy takes space on one side and your team's Sova falls back.
@@ -370,6 +373,7 @@
   - When: Pathing onto B main with enemy pop flash agents
   - Why: Pop flash characters easily flash, kill and leave.
   - VOD check: Check pathing choice.
+  - Look for on screen: Look at the first attack through B main: is there a drone in the air before entering, and does the player hold until it clears or throw a smoke to contest instead of walking in where flashes can hit.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Diamond 1; [source](https://www.youtube.com/watch?v=wbvXiAk3Elk&t=1520s)
 - **C1915** [Attack execution] Make sure nobody dies in B main before your execute: clear every corner, use a double bait, pop flashes, Cypher camera, Skye flash, jump spots, and your own Boom Bot or nade; on A use Cypher camera, Omen flash on contact, Sova recon dart at elbow; take the elbow first about 90 percent of the time and then execute
@@ -585,11 +589,13 @@
   - When: Defending B on Ascent as Sova against a B rush.
   - Why: It is the best cancel-B-rush utility you can have.
   - VOD check: Look at the Sova's B hold util sequence.
+  - Look for on screen: Look for the player throwing an early shock dart toward B, falling back to the lane and shocking again, then waiting at the site; check the dart aim screen and the round timer in the 1:09 range
   - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1820s)
 - **D0260** [Defense] Ult down catwalk, because it is a straight line, and teammates mid can kill any hit enemy.
   - When: Defending as Sova on Ascent with an Odin ult.
   - Why: It makes sense since it is a straight line.
   - VOD check: Look at where the ult is placed.
+  - Look for on screen: Look for the ult-aim map overlay with the line going straight down the catwalk, then teammates in mid taking the kill on a hit enemy; check the line direction on the overlay
   - said by dopai (agreement 1); coached rank: Radiant (rank 8 on the EU ladder); [source](https://www.youtube.com/watch?v=emPB5ajvdTU&t=1903s)
 - **W1170** [Defense] Play a fast-rotate position so you can dart for either site, with darts for the A flood and the B flood.
   - When: Playing Sova on Breeze defense
@@ -698,6 +704,7 @@
   - When: Defending an extremity (like B main on Ascent) after the molly was shot
   - Why: Contesting extremities pays off and the turret gives first contact
   - VOD check: None observable
+  - Look for on screen: Look for the player at a corner next to the extremity with a rifle held, and whether a recon or flash comes before the swing after the molly; flag a dry swing without utility
   - Exception: It is a risk, as one tap kills from two players
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=KZVpKlDWqSQ&t=340s)
 - **D1443** [Defense setup] Do not hold the common angle. Cross over, bait and peek out late. You also dodge the flash this way. Holding the tight angle never converts.
@@ -973,6 +980,7 @@
   - When: You are in a 1v2 retake as Omen with only a Judge
   - Why: Fakes make enemies guess where you are
   - VOD check: Retaker walks in without using fakes
+  - Look for on screen: Look for an Omen with only a shotgun in a 1v2 retake who throws a smoke at one spot but teleports to a different spot (the Sage wall), and watch whether the enemies shoot into the smoke; check the Signature Ability Charged text and the teleport destination
   - Exception: The play was risky.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=deubJqUmstA&t=866s)
 
@@ -1135,6 +1143,7 @@
   - When: Playing a close-range strategy with shotguns while the enemy has recon (Sky dog or Sova drone)
   - Why: Without a smoke the strategy is pointless, and running through your smoke is wrong
   - VOD check: Check how recon is dodged
+  - Look for on screen: Look for a dome smoke around a cubby and the player staying inside it when a recon reveal hits, then firing at the recon with one or two shots.
   - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=lnK0AK5lvhM&t=355s)
 - **C0903** [Utility] Do not waste a long cooldown recon ability on a random info shot; think two or three times before throwing it to scout
   - When: Using recon abilities such as Sova arrows or Kayo knife and similar when the recon cooldown is long (60 seconds)
@@ -1279,6 +1288,7 @@
   - When: Viper on Breeze deciding where to throw the wall on defense
   - Why: The wall that keeps the enemy inside the checkpoint area gives you more control, and the retake wall closes distance later.
   - VOD check: Look at where the Viper wall is thrown and whether it helps the defenders.
+  - Look for on screen: Look for where the Viper wall lands on the Breeze defense: check whether the wall keeps enemies in the checkpoint area and whether the Viper holds the cubby instead.
   - Exception: The enemy might walk out of the checkpoint, which is a very small chance.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=FX97HzcIK8M&t=0s)
 

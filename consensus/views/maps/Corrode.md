@@ -23,6 +23,7 @@
   - When: Executing onto B site on Corrode attack and you reach the site
   - Why: Teams that control city and elbow plus have sentinel utility on the back win about 80 percent more post-plants, because B site is a very up site for the retake and the post-plant becomes much easier
   - VOD check: Check whether attackers stop at the site entry or also take elbow and city, and whether post-plants are held from those positions
+  - Look for on screen: Look for the coach's annotated minimap or attackers on the minimap spread beyond the site entrance into the circled upper region and the red-boxed lower lane; check whether a sentinel wall (purple line) sits at the back and whether attackers hold those positions after the plant
   - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=_wYugHByEA8&t=0s)
 - **C0783** [Attack execution] Play together as five: B site is the default, A site is priority two and mid priority three; test enemies on B and A with five-man executes and fakes before touching mid; if executes fail, fight for mid and do splits like on Split
   - When: First four to six rounds on Corrode attack
@@ -124,6 +125,7 @@
   - When: Attacking Corrode after an A split with top mid kill and rotators
   - Why: If nobody rotates through A link or top mid the defenders are almost certainly in spawn, and your back is exposed only a little.
   - VOD check: Check whether the late player catches a rotator or leaves the team without info.
+  - Look for on screen: Look at the late-round window (round clock about 0:25 to 0:15) for the player standing back in mid facing the arched exit instead of entering the site; check whether teammates are already on site and the player holds an angle on the rotator lane.
   - Exception: Puts a lot of faith in the teammates.
   - said by dopai (agreement 1); coached rank: Radiant (ladder rank 7); [source](https://www.youtube.com/watch?v=XNQpuOoDRwc&t=475s)
 
@@ -157,6 +159,7 @@
   - When: First round Chamber defense on Corrode as the solo sentinel
   - Why: The Teleport lets you scale to an off angle and hold a tight angle wide for a pick
   - VOD check: Check the buy and the first round position of the Chamber
+  - Look for on screen: Look at the buy phase of the first defense round: check the weapon and shield bought (Classic, light shield, abilities) and where the Chamber teleport is placed at round start.
   - said by charlatan (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=vwFRLU9SYlc&t=302s)
 - **C0821** [Defense] Play top mid and contest mid aggressively: buy an Outlaw with the best shield available and a Trademark, place the Teleport at start, put the Trademark for the beam, Teleport top mid, reset the Teleport, then use a one-way smoke from the controller; check the left side deep as enemies have better timing to push into the corner
   - When: Second round on Corrode defense after winning pistol round with Chamber
@@ -186,12 +189,14 @@
   - When: Defending Corrode and wanting to contest mid without losing control
   - Why: Contesting mid from these spots lets you punish pushes with utility if the enemy does not smoke you off.
   - VOD check: Check whether the defender sits passively or uses flash and molly to contest mid when the enemy mid smokes are not thrown.
+  - Look for on screen: Look for a smoke already down in mid on the enemy side before the player peeks, and the player taking the fight from top mid or the A link side with a flash and a molly thrown before the swing rather than a dry peek.
   - Exception: If the enemy smokes the mid, do not push through it; wait for the smoke to fade before clearing.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=265s)
 - **D0079** [Defense] Throw a molly for anti flood, for example to deny the area the enemy floods into, and communicate with the Viper so the orb or ult comes down at the right time.
   - When: Defending against a flood on Corrode with a Phoenix or any molly agent
   - Why: The enemy floods in when your site utility is away, and a molly denies the flood space.
   - VOD check: Check whether the defender has a molly or utility ready when the enemy flood happens.
+  - Look for on screen: Look for a molly thrown into the lane the enemy floods through, and a Viper orb or ultimate arriving at the same time; check whether the molly lands before the enemies are in the lane.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=8NPtvXaYf0U&t=857s)
 - **D0108** [Defense] Put counter utility on mid from the A link side, such as a blind or an ult, because defenders struggle to hold mid when the attackers have an info scan and several players going through it. Several defenders must be in mid to trade out.
   - When: Defending mid on Corrode
@@ -245,6 +250,7 @@
   - When: Defending A site on Corrode
   - Why: If enemies smoke you off in short you are useless; elbow is the key
   - VOD check: Check whether the defender leaves the elbow and goes into short without info
+  - Look for on screen: Check the first seconds of a defense round: does the player head toward mid or into full A main, and does the minimap show them taking mid control or jiggle-peeking for info before holding the elbow first.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=7A6J_FbIjbE&t=1985s)
 - **C0954** [Defense setup] Use the angle from the back overlooking short; it is overlooked because attackers pre-aim the box and elbow, so take a free kill when the enemies do not smoke it
   - When: Defending A short with an Operator on Corrode
@@ -328,6 +334,7 @@
   - When: Dropping the bottom mid smoke on Corrode defense
   - Why: It conditions enemies to doubt whether to push mid
   - VOD check: Check smoke type
+  - Look for on screen: Look at the placement preview and whether it is a one-way or a regular smoke; compare with the number of teammates in mid and the enemy buy state on the scoreboard
   - Exception: Patch/meta dependent (video date); map out of active pool
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=IFsid15K8_M&t=1835s)
 - **C0933** [Smokes] Always put a smoke on the tower, sticking out a bit but pushed toward the enemy side so enemies cannot peek from certain spots, then put the second smoke on the B long angle (B main side) as the default setup; use Omen paranoia on back site or front site enemies

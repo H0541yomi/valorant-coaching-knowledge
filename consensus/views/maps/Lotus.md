@@ -42,6 +42,7 @@
   - When: Attacking Lotus as a Raze going C
   - Why: The right side of the back pillar corner grenade is forgiving and lands back pillar which is strong in the execute
   - VOD check: Check whether the Raze clears C entrance early and keeps the grenade for the backside during the execute
+  - Look for on screen: On force rounds look for a shotgun in hand and a grenade thrown at the C entrance early in the round; on rifle rounds check that the grenade is still available when the backside corner is cleared.
   - Exception: On the forced Bucky rounds the player died pushing the smoke, so Dopai says it should have been a round win with better play.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=715s)
 - **D1015** [Attack] Call out the plan before the round to cancel if the enemy uses certain utility: Dopai watches the enemy comp and if they use Omen or Skye flash A or the Raze A, they knife out and go C, and if they do not use that utility then fight A and take A
@@ -54,6 +55,7 @@
   - When: Contesting A on Lotus when the enemy has used their utility
   - Why: There are options to still contest A after they throw utility, and you need to know them before the round starts
   - VOD check: Check which option is chosen in a contested A fight
+  - Look for on screen: Look for the Lotus planner board and the three options shown in sequence (dash or satchel, grenade bounce off a wall, grenade rubble); in game footage check which of the three the attacker uses when the defense has no utility left.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=YnePM6xAmuo&t=60s)
 - **D1636** [Attack] Control the link up to a limited point and fight one direction the whole time instead of pushing all the way to the ceiling; if you get the kill you can wrap toward Heaven. The same one-direction idea applies on Haven garage link
   - When: Taking B link (the side corridor) on Lotus on attack
@@ -167,6 +169,7 @@
   - When: About to plant on Lotus
   - Why: Dropping silently and clearing avoids dying to enemies behind you
   - VOD check: Check angle clearing before plant
+  - Look for on screen: Check that the player peeks around the pillar and nearby corners before pressing plant, and uses a silent drop with shift.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=W7IhSxkFSIs&t=757s)
 - **C0408** [Attack execution] Avoid going A in the first round and use the C site early, checking how strong the enemy Cipher is there, and keep using C if it works
   - When: First round attacking on Lotus in ranked solo queue
@@ -177,6 +180,7 @@
   - When: Going to A site on Lotus
   - Why: You do not know how aggressively the enemies will fight, and not taking tree control is the only mistake you can make
   - VOD check: Check for tree control on A and early dash use
+  - Look for on screen: Look for attackers leaving A main, holding the circled middle structure (tree) first, and the Jett dashing into the rubble on the first A attack; check the minimap for one player in front of the group
   - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=100s)
 - **C0410** [Attack execution] Hit the switch, pull back from the doors, jiggle peek the angle, clear it and move through as the doors close, without standing close
   - When: Moving through the rotating doors on Lotus
@@ -188,12 +192,14 @@
   - When: An eco or buy round with defenders 2v2 on one side
   - Why: Defenders in 2v2 usually play alone, so doing things together gives a high chance of winning; the Cipher is likely set up on the A side
   - VOD check: Check rotation decisions in rounds where the enemy is split
+  - Look for on screen: Look for a pistol round (no rifles on the HUD) with a 2v2 split on the minimap and the group moving to the site with fewer defenders, for example C, instead of the stacked side; check the player counts on each side
   - Exception: Plan the spike with the time you have, and the weak side depends on their pattern.
   - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=395s)
 - **C0424** [Attack execution] Do not push in exposed to two angles at once, such as city and waterfall; check one angle, then take cover and take the other control
   - When: Entering the site exposed to two angles on Lotus
   - Why: Fighting without knowing whether an enemy is at one of the angles is a bad gamble
   - VOD check: Check exposure while entering
+  - Look for on screen: Look for the player peeking one angle from a wall and then stepping back into cover before taking the second angle, rather than standing in the open between two lines of sight; check the order of the two checks
   - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=830s)
 - **C0425** [Attack execution] Do not force the entrance if teammates cannot play with you, wait for them, then swing out with the refrag; your teammates should be the first contact now
   - When: Entering a site after taking the first space
@@ -204,6 +210,7 @@
   - When: Going to B on Lotus
   - Why: You have more safety
   - VOD check: Check dash positions
+  - Look for on screen: Look for Jett dashing from the sandy mound area to the covered position and then deciding between tower and alien; check dash cooldown and whether the position is used to aggress the city or avoided
   - said by charlatan (agreement 1); coached rank: Ascendant 2; [source](https://www.youtube.com/watch?v=dgaZJ484Udo&t=946s)
 - **C0438** [Attack execution] Use it only as part of an early plan, starting in B main, clearing it and being ready to open the doors
   - When: Using a doors flank play on Lotus
@@ -234,6 +241,7 @@
   - When: Teleporting to the rubble on Lotus
   - Why: Jump spotting reveals enemies for the whole team.
   - VOD check: Check jump spot after teleport.
+  - Look for on screen: Look for the player with Operator at the corner and see if they jump-spot before a teammate peeks.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=1830s)
 - **C1898** [Attack execution] Boom Bot for waterfall drop, grenade behind the pillar on the site, then one satchel to take space in front of the double boxes and fight together, or two satchels to immediately contest enemies at the back site; double satchel mostly when playing with a close-range weapon
@@ -252,6 +260,7 @@
   - When: Omen attack on C site of Lotus in the first round
   - Why: Safe teleport corner avoids exposure
   - VOD check: Omen on Lotus C throws aggressive smokes and dies
+  - Look for on screen: Look for the Omen map view with the smoke circles over the C site: check that smokes land on the default C spots rather than forward, then see where the Omen teleports (the corner behind the back of the site) while allies push the back.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=CA6KUWDrBmo&t=205s)
 - **D0389** [Attack execution] Land somewhere that gives you cover so you can scale normally after the entry, a checkpoint entry; for example go towards the box and smoke dash behind a box.
   - When: Entering Lotus A with a Jett
@@ -318,11 +327,13 @@
   - When: Defending a small bomb site without sentinel utility
   - Why: Passive site sits lose to a rush, and fighting the Mound first removes their utility before the site hit.
   - VOD check: Check where defenders sit and how much utility they take from the enemy before falling back.
+  - Look for on screen: Look for the defender fighting at the circled lower area (mound) early, making the enemy use utility, and then falling back off the small site; check the minimap for the red marker position
   - said by charlatan, dopai (agreement 2); coached rank: unknown; [source](https://www.youtube.com/watch?v=emZleioO_bk&t=715s)
 - **C1619** [Defense] Stay alive and abuse off angles on the actual site instead of contesting enemies alone in the main area; teleport up and use a fake one-way smoke (enemies see everything through it except one angle, and you see their feet), or go back to site, throw a one-way smoke and play around it more aggressively, using the smoke as cover when the Jett dashes in.
   - When: Defending a Lotus bomb site alone after you lost the timing on enemies
   - Why: Dying alone in the main area leaves the team a four versus five.
   - VOD check: Check whether the player dies alone in main area instead of using site off angles.
+  - Look for on screen: Look for the Omen casting smoke or teleport from the site and check whether the player ends up in a site off-angle rather than main.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=2s)
 - **C1620** [Defense] Start passive with one-way smokes and paranoia to split the enemies, use shotguns in setups, hold an elevated position, buy a high penetration weapon and spam walls for cheesy kills in equal half-buy rounds. It is almost always better to play a five versus five retake than die alone. When passive play is not working, go aggressive: ask teammates for flashes or aids, teleport behind the rubble and take rubble control, use paranoia.
@@ -343,6 +354,7 @@
   - When: First defense round on Lotus
   - Why: A main is not worth it in round one.
   - VOD check: Check the position in round one.
+  - Look for on screen: Look for the player in round one on the A site and see whether they fight in A main or hold off-angles inside the site.
   - Exception: Not stated.
   - said by charlatan (agreement 1); coached rank: Platinum 1; [source](https://www.youtube.com/watch?v=Wd57Uuf204Q&t=590s)
 - **C1979** [Defense] Do not play on site where you can be hit from many angles. Position on a spot (here the tower on Lotus) where you hold one angle only, which removes luck and timing from the round and still lets you surprise the enemy if he plants
@@ -411,11 +423,13 @@
   - When: Attackers show a fake, and you have info that two enemies are on C mount, and you consider rotating
   - Why: Rotating on a fake gets you out of position, and Dopai says he should have stayed on C instead of rotating.
   - VOD check: Compare the player's rotation against the info they had on the mini map.
+  - Look for on screen: Open the minimap at the moment the fake happens: check whether yellow enemy markers are still stacked on one area (C mount) and whether the defender rotates anyway; compare timing of rotation with those markers.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=vnO2qwPUPqA&t=219s)
 - **D0521** [Defense] Have the Killjoy start by jump-spotting C so he can take space, or at least get C information, if the enemy is not there. The enemy's Vice setup was better because it jump-spotted for C info while playing the A line.
   - When: Playing defense where you will not fight A and your Killjoy starts the round
   - Why: Not fighting A without info on C leaves you open to a front B or front C lurk.
   - VOD check: Check whether someone on defense jump-spots C early to get info.
+  - Look for on screen: Check the first seconds of the round: does any defender (especially the Killjoy) jump spot or step out toward C to get info, and what the minimap shows of enemy dots near C.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=vnO2qwPUPqA&t=286s)
 - **D0524** [Defense] Wait for the door to fully close before you swing rubble, and use your stun first; if a player from tree can swing you while the door is still open, it is not safe.
   - When: Swinging the rubble while a door is closing on Lotus
@@ -427,6 +441,7 @@
   - When: Choosing a defense plan when attackers go C
   - Why: If you lean to C but are not in position, you cannot hold consistently and the Killjoy is not delaying Neon.
   - VOD check: Check whether the player commits to one of the three setups on defense.
+  - Look for on screen: Look at the minimap during the C attack and see whether the defenders on screen are set on C site, C mount, or breakable, and whether the defender commits early rather than splitting between setups.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=vnO2qwPUPqA&t=828s)
 - **D0869** [Defense] Vary your A fight: grenade right side, grenade rubble side, or satchel up, then sometimes set back. Know when to use each
   - When: Fighting A as a Raze on Lotus defense
@@ -759,6 +774,7 @@
   - When: Attacking Lotus and the spike is planted on C Mound
   - Why: Several angles cover the retake, and a player holding Water with smoke up can be the only danger, so spread to cover Halls, Bend and Water.
   - VOD check: Check where each attacker stands after the plant. Look for everyone stacked in one spot or no one covering Water.
+  - Look for on screen: Look for the board or in-game post-plant positions on C: check that attackers are split between Halls, Bend and Mound (not stacked) and that someone covers the Water side retake lane.
   - Exception: If you get Halls control early, fighting from there is good; if the team cannot take Halls, use the fall back options in the other rule.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=_KkClw25al0&t=0s)
 - **D1408** [Post-plant] Take Halls control if possible. If you cannot, fall back and play Bend or Mound at once, instead of staying in the bad corner. If there is a gap in the smoke, push Water.

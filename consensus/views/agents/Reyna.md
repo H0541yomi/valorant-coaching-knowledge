@@ -477,6 +477,7 @@
   - When: Swinging out with a flash that blinds only yourself (Phoenix-like flash or Reyna's flash)
   - Why: A close swing exposes you to all angles at once and the flash is maximally useful there.
   - VOD check: Check how close to the wall the player is when he flashes and swings.
+  - Look for on screen: Look for Reyna (Empress active) before a swing: check whether she stands right at the wall edge and flashes from there, or swings from several steps back.
   - Exception: If you left-click a thrown flash like Kayo, back up on the wall instead of overexposing.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=5YadCiGL8a0&t=355s)
 - **W1017** [Gunfight technique] Have cover ready to go, back up after taking your shot and live
@@ -564,6 +565,7 @@
   - When: Reyna on Fracture needs to peek Arcade by walking up rather than swinging right away
   - Why: Walking up already costs timing and enemies can just run up and kill you.
   - VOD check: Look for walk-up peeks at Arcade that stop in the open.
+  - Look for on screen: Check from round clock 1:28: whether the player walks up a lane edge near a wall corner and then peeks or insta-swings; cue is a walk-up that stops short and goes wide before peeking.
   - said by dopai (agreement 1); coached rank: Ascendant 3; [source](https://www.youtube.com/watch?v=Z0sMZ6KTAJc&t=0s)
 
 ## Positioning
@@ -687,6 +689,7 @@
   - When: Fade guides Prowler while the enemy might kill the teammate (Reyna)
   - Why: Sending Prowler and scaling keeps the eye for later, and the enemy breaking things should not slow you down.
   - VOD check: Check Fade's use of eye and Prowler on timing.
+  - Look for on screen: Look for a teal reveal outline on an enemy just after the eye or dog goes out, and see where the teammate runs relative to the eye.
   - said by bonkar (agreement 1); coached rank: Immortal 2; [source](https://www.youtube.com/watch?v=TxtkVY_2Mcw&t=1004s)
 - **C2440** [Utility] Be creative and use teammate or enemy utility against them, for example teleport into a corner when you hear the enemy Reyna reloading by the neon wall; also destroy enemy Killjoy nanoswarms when you know she has them
   - When: You are playing Omen and teammates or enemies have utility on the map

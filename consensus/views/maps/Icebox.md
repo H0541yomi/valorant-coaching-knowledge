@@ -94,12 +94,14 @@
   - When: Attacking B site: zipline up to top Nest and then fight into screens
   - Why: It is a bad fight: you are untradable, and it favors defense because they can hold Rafters and crouch to finesse the angle.
   - VOD check: Look for lone zipline to Nest followed by a screens fight.
+  - Look for on screen: Look for a lone attacker riding the B zipline up to the Nest, then fighting toward screens, versus a team clearing the site and generator area and dropping down to hold the Rafters.
   - Exception: Only if you are down numbers and have a good timing.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=5s)
 - **D1811** [Attack] Take space on the site, use the grenade and boombot to fight before falling back, and do not fall back until your utility is used; play like a duelist and get in there.
   - When: Raze takes B and fails to take space, then falls back before using her utility
   - Why: Wasting the grenade or boombot and running away gives no benefit and loses the round.
   - VOD check: Check whether grenade and boombot are used before the Raze falls back.
+  - Look for on screen: Look for a Raze at B using her grenade and boombot before backing out, with ally icons staying near B on the minimap, rather than falling back with utility still available.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=125s)
 - **D1812** [Attack] Never start lower; go top pipes, which gives a bigger vantage point, and with Raze you can use the grenade to kill an enemy; lower is not bad sometimes.
   - When: Choosing the route as a duelist (especially Raze) when starting on attack
@@ -438,6 +440,7 @@
   - When: Omen on defense on Icebox who always plays far back (rafters) apart from the shorty round
   - Why: Playing close gives you teleports to many spots, but playing far back leaves you with few options
   - VOD check: Check Omen's defense position over several rounds: is it always the same back position
+  - Look for on screen: Check Omen's standing spot at the start of each defense round on Icebox: is it always the far back area (rafters) versus close to the site near belt, pipes, nest or jail teleport spots; the strategy-board frame marks where the coach plans these positions.
   - Exception: Dopai does not mind a back position on the shorty round.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=yv9wfYyxLuM&t=0s)
 - **D1802** [Defense] Do not fall back to a position that watches a cross nobody is using; push with them, or reposition to B main, clear the garage or hold the flank for the postplant.
@@ -451,17 +454,20 @@
   - When: Choosing the jump spot or position from which you fall back
   - Why: The far spot makes the fall-back route too long.
   - VOD check: Check the length of the fall-back route in the clip.
+  - Look for on screen: Look for the red telestrator lines on Icebox: the drawn route is the fall-back path; measure its length from the jump spot to cover and note whether the route stays short and hidden behind containers.
   - Exception: If you have an Operator, the farther line is excusable.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=XK3oUsySayM&t=450s)
 - **D1816** [Defense] Play Omen: smoke bottom mid every round, teleport to top tube or toward mid for a better timing, flash yellow, smoke Rafters, and TP into your smoke; take an early fight and fall back, TPing between spots.
   - When: Playing defense on Icebox in solo queue and choosing between Omen and Viper
   - Why: Omen gives easy flashes and fast repositioning without the risk of dying to a peek; coach believes Omen is better than Viper on this map in solo queue.
   - VOD check: Check the agent choice, smoke spots and teleport usage on Icebox defense.
+  - Look for on screen: Look for a defender Omen smoke dropped at bottom mid at the start of the round, then a teleport toward top tube or mid, and see whether the player teleports into their own smoke.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=485s)
 - **D1817** [Defense] Do not let attackers get out through Rafters; it is a pet peeve of the coach.
   - When: Defending B site and enemy attackers coming out of Rafters
   - Why: Letting them drop down through Rafters gives them an easy position and leads to the repeated screens fight.
   - VOD check: Check how often the enemy gets out of Rafters without a fight.
+  - Look for on screen: Look for attackers moving out of the Rafters area and count whether a defender fights them or lets them walk through; check the metal grate catwalk area for the drone and defender positions.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=612s)
 - **D1818** [Defense] Instead use a better start: look at the minimap, run through lower, boombot off a wall so it bounces to get aggro lower, break the dart if they use it, then fall back and use the grenade to fight.
   - When: Raze starts the round on defense going to Nest with the rope and a random grenade
@@ -560,12 +566,14 @@
   - When: Viper on Icebox defense in the first round
   - Why: Because of map design, retaking is harder on the default site, so defending it with the Viper wall is stronger
   - VOD check: Check where Viper plays in round one on Icebox
+  - Look for on screen: Check which site Viper plays in round one by minimap position and whether the yellow Viper wall is dropped there with the player standing next to it
   - Exception: The coach says it is a first round plan only.
   - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=40s)
 - **C2283** [Defense setup] Buy Frenzy or Classic and Shorty with Snake Bite, drop the wall, jiggle weapons into a corner created by the Viper wall, and wait there; when you hear enemies around corners or the pipes, activate the wall, let them pass, and peek or trade, then reposition at the back of the site
   - When: Viper first round on Icebox with a Classic and Shorty strategy
   - Why: Players rarely check the corner that Viper's wall creates, so you trade yourself or take two or more kills about 90 percent of the time, and it beats a default
   - VOD check: Check whether the Viper activates the wall late and waits for enemies to pass instead of holding the corner passively
+  - Look for on screen: Look for the Viper wall line on the floor with the player waiting in the created corner, then the wall activated late as enemies pass, followed by a peek or trade and a fall back to the back of the site
   - Exception: Do not stay in place if enemies spam the corner.
   - said by charlatan (agreement 1); coached rank: Ascendant; [source](https://www.youtube.com/watch?v=1p3KxySqe8g&t=81s)
 - **C2290** [Defense setup] Keep the toxin (Toxic Screen) in the middle, keep it activated at the start of the round to apply pressure, and in some eco rounds use it to lurk or flank behind the enemies
@@ -781,6 +789,7 @@
   - When: Sage rotates from the site to cover with no one watching mid
   - Why: Walling off Maze slows the enemy completely.
   - VOD check: Check Sage's rotation routes.
+  - Look for on screen: Track Sage's route after leaving the site: toward Screens versus through rafters; look for the coach red X marking where Sage should wall and stand, and whether she walls off Maze.
   - Exception: Rafters is fine with a Deagle.
   - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=203s)
 - **W087** [Rotations] Consider an immediate A rotation while the last defender likely covers the Mid gap.
@@ -796,6 +805,7 @@
   - When: Sage on Icebox defense when the team is down 4v5
   - Why: The aggressive wall is how a down-numbers team makes plays.
   - VOD check: Look at where the wall is placed in relation to the numbers.
+  - Look for on screen: Check Sage's wall placement: look for the barrier wall on screen at about 0:59 and whether it sits toward the enemy side (aggressive) or on the site side (defensive) when the team is down 4v5; a coach red X marks a spot on the floor.
   - said by dopai (agreement 1); coached rank: Diamond 2; [source](https://www.youtube.com/watch?v=z4W-C5_YzNc&t=0s)
 - **D2041** [Sage] Throw your slows when delaying, and look only at the minimap and time your swing off your teammate's contact and callouts.
   - When: Sage delaying a hit on Icebox with slow orbs

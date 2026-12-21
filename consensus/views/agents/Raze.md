@@ -651,6 +651,7 @@
   - When: Attacking Lotus as a Raze going C
   - Why: The right side of the back pillar corner grenade is forgiving and lands back pillar which is strong in the execute
   - VOD check: Check whether the Raze clears C entrance early and keeps the grenade for the backside during the execute
+  - Look for on screen: On force rounds look for a shotgun in hand and a grenade thrown at the C entrance early in the round; on rifle rounds check that the grenade is still available when the backside corner is cleared.
   - Exception: On the forced Bucky rounds the player died pushing the smoke, so Dopai says it should have been a round win with better play.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=715s)
 - **D0969** [Attack] Do not only go A short, and add variety such as hookah, B long and showers
@@ -715,6 +716,7 @@
   - When: Raze takes B and fails to take space, then falls back before using her utility
   - Why: Wasting the grenade or boombot and running away gives no benefit and loses the round.
   - VOD check: Check whether grenade and boombot are used before the Raze falls back.
+  - Look for on screen: Look for a Raze at B using her grenade and boombot before backing out, with ally icons staying near B on the minimap, rather than falling back with utility still available.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=CjHExk7pDhM&t=125s)
 - **D1812** [Attack] Never start lower; go top pipes, which gives a bigger vantage point, and with Raze you can use the grenade to kill an enemy; lower is not bad sometimes.
   - When: Choosing the route as a duelist (especially Raze) when starting on attack
@@ -758,6 +760,7 @@
   - When: Teammates already executing a site and you hold information that nobody is on the elbow or a specific box
   - Why: Crossing the choke risks spam through the smoke and Cypher trips or Neon molotov damage; the Shrouded Step is a safe relocation
   - VOD check: Check the Omen's relocation method
+  - Look for on screen: Look at the lane left of A: check that the Omen does not cross the choke with a smoke at his feet but uses Shrouded Step (teleport) to a spot near the screens beside the Raze, not directly on top of the site.
   - said by charlatan (agreement 1); coached rank: Ascendant 1; [source](https://www.youtube.com/watch?v=o6BPCueTD98&t=1034s)
 - **C1847** [Attack execution] Do a five-man push onto A, buy classic, light shield and two satchels; use the nade on the back site and the double satchel under the tower to create space and pressure; path through A long the same way as with every agent
   - When: First round on attack on Haven as Raze when the enemies have two Sentinels
@@ -1039,6 +1042,7 @@
   - When: You hold a pixel angle in hookah and hear many enemies on long (Ascent)
   - Why: Picking first counters the peeker's advantage; changing positions keeps enemies from knowing where you are
   - VOD check: Defender holds the same spot for all fights and dies to a peeker's advantage
+  - Look for on screen: Look for dark smoke thrown at the corridor ahead and for the player moving off the pixel angle to a deeper site position after the smoke.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=TxzDk5OOZY4&t=435s)
 - **C3131** [Defense] Buy the shorty, light shield and an ability (blast pack with Raze), have an ally bait, peek when the enemies cross the line for collateral damage, then switch to the pistol or use blast pack or grenade to escape; if the ally dies on A tower fall back to the site with classic or shorty and play around elbow; if B falls, retake with the classic pistol
   - When: First round on defense with a baiting teammate on Split
@@ -1058,6 +1062,7 @@
   - When: Retaking B on Sunset with a Raze when you rotate through spawn side
   - Why: The grenade clears the right side and the boom bot moves where you are looking, so you can keep your eyes on one angle and clear the site almost fully, and most enemies are in B main
   - VOD check: Watch a B retake: check that the player does not have to swing the crosshair away because the grenade and bot cover the clearing path
+  - Look for on screen: On a B retake look for a Raze explosion landing at the close-right spot first, then a boom bot moving along the pillar side while the crosshair stays fixed on pillar and main instead of swinging toward close right.
   - Exception: Dopai normally throws the grenade at pillar for bomb denial, but notes Jing keeps his crosshair fixed by using close right plus boom bot.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=125s)
 - **D0860** [Defense] Start Rafters so you can jiggle the crack, throw the grenade if you see something, and if you see nothing rotate to ropes early
@@ -1071,6 +1076,7 @@
   - When: Playing mid on Split as a Raze, after A fight settles
   - Why: Aggressive timing pushes pay off over many games even though you die a lot doing it
   - VOD check: Check whether the duelist uses early rotations to catch enemy timings rather than waiting
+  - Look for on screen: Look for the player at the A to ropes route with a purple smoke already in the doorway, and check whether the player walks through the smoke on the timing right after the A fight settles instead of holding.
   - Exception: Dopai notes it is a risk and the player will die often.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=PDqm8s_QVmk&t=415s)
 - **D0865** [Defense] Hold the grenade out and throw it when you hear the Skye dog, then push up with a boom bot to fight the space
@@ -1354,6 +1360,7 @@
   - When: Defending as Raze and deciding whether to take early duels
   - Why: Zekken prefers the fast rotate play style and values staying alive
   - VOD check: Check how the Raze defends early, with early duels versus rotating
+  - Look for on screen: Look at the first seconds of a Raze defense round: check whether the Raze stands behind the barrier or tank and holds without taking an early duel, versus pushing short and jump-peeking; note where the Raze goes after the first contact (rotate to B or top B).
   - said by dopai (agreement 1); coached rank: Radiant; [source](https://www.youtube.com/watch?v=pmkYrCQLuAo&t=358s)
 - **D1206** [Defense setup] Use the nade to hold the site down instead of giving them the site, so retake B happens less.
   - When: Raze defender gives up B site when the nade is planted at a spot and plays retake B often
@@ -1513,6 +1520,7 @@
   - When: Watching a Raze (the player) crouch spray and then die instead of continuing a multi-kill
   - Why: Dopai says that without the crouch the player would have instantly killed the target, moved, killed the Killjoy, lined up and won the 1v1 against Astra
   - VOD check: Look for crouch sprays after a first kill that stop the chain
+  - Look for on screen: Look for the moment after the first kill (skull at crosshair, explosion effect) and check whether the player crouches and sprays in place or moves and lines up the next target; note if he dies right after.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=tIBfQHYeboM&t=8s)
 - **D1102** [Gunfight technique] Jump peek with the boombot in hand to get info, then send it to the side that threatens you to zone that angle, peek the cleared angle and then execute with nade into cubby or tube.
   - When: Raze jump peeking B site against a possible op with boombot in hand
@@ -1574,6 +1582,7 @@
   - When: Raze defending against an enemy rush on a choke point
   - Why: Same pattern works on Ascent A main, Sunset B main, Split ramp and other chokepoints.
   - VOD check: Look for Raze not using the nade on chokepoint rushes and giving up space easily.
+  - Look for on screen: Cross-check against gameplay or a drawn line on this Ascent board: Raze nade bouncing off a wall onto a choke point, followed by a satchel jump into the space
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=960s)
 
 ## Mindset
@@ -1640,6 +1649,7 @@
   - When: Post-plant on Split A site after taking site control
   - Why: The screens area is spammable by enemy utility and gets you stuck; staying close lets you trade for teammates
   - VOD check: Check position after site take and whether the Jett is behind the screens
+  - Look for on screen: Look for where the player stands after taking site: near the elbow with the Raze or behind the screens; the red line on the strategy board marks the Raze contact lane.
   - said by charlatan (agreement 1); coached rank: Platinum 3 to Diamond 1; [source](https://www.youtube.com/watch?v=kwxOY6ZCymk&t=677s)
 - **C2114** [Post-plant] Pay attention to the mini-map and assume that your Raze will push alone into the city, so do not follow for a refrag. In ranked solo queue you need to babysit your allies and correct their mistakes
   - When: You are in a post-plant and your teammate pushes alone
@@ -1762,6 +1772,7 @@
   - When: Raze holding A short on defense, with several teammates already on A so you can be proactive
   - Why: The boombot clears your right side for you and the nade gives you time; this is one of the coach's favorite Raze plays on this map.
   - VOD check: Look for Raze playing passive on A short when a boombot plus short peek was available; note whether the boombot clears the right and a nade is ready as backup.
+  - Look for on screen: Look at the first seconds of the round for Raze throwing the boombot off the barrier toward the right of A short and walking behind it, versus holding the corridor with the rifle and no gadget out
   - Exception: The boombot no longer travels the full length of short after a patch, so it is a partial clear only.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=1nw1d6QyHlU&t=121s)
 - **D1085** [Raze defense] Pick close positions for the nade spots, not just for the boombot; use the boombot as an extra option and the nade to stop the push, including against Sky Dog.
@@ -1818,6 +1829,7 @@
   - When: Forced to retake a site on Haven as Raze
   - Why: Retake is hard on Haven, so use the nade and Satchel to create space.
   - VOD check: Check retake utility usage.
+  - Look for on screen: Look for the retake with the spike planted: check if the Raze throws the grenade at the peek angle first and then uses the satchel to leave or reposition; also check retakes from Heaven (jump up to the ledge).
   - Exception: Dopai would rather flank through Link than retake.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=pefnbebcs9k&t=272s)
 - **D1668** [Retake] Use the grenade backside or bounce it toward default or the pillar instead of always going up Heaven with no utility; start nading back before the retake
@@ -1832,6 +1844,7 @@
   - When: Retaking a site with an Operator, enemies have planted and you have Raze or Killjoy ultimates to use
   - Why: Hidden position adds pressure and lets you use the Operator to snipe from city or tower
   - VOD check: None noted.
+  - Look for on screen: Look for the Operator scope overlay during a post-plant retake (spike already planted) and whether the sniper stands deep and back from the choke instead of at a common peek; check the ability bar and minimap for a teleport or ultimate used just before the scoped position.
   - said by charlatan (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=86l_y3ClAEM&t=745s)
 - **C3455** [Retakes] Throw explosive utility (Raze grenade) at the plant spot or where you think the planter is to deny the plant
   - When: Enemies are planting the bomb and you hear it
@@ -2028,12 +2041,14 @@
   - When: Taking a duel after using your own utility
   - Why: It is a sure way to get kills after utility
   - VOD check: Check whether the player swings immediately after their own utility lands
+  - Look for on screen: Look for the player's own ability or grenade landing, then the player stepping out within about a second to shoot; a kill or KO banner right after the swing confirms the pattern.
   - Exception: Flash and swing is the obvious example but there is an exception covered later (see flash agent rule).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=gaZJVSsCRuE&t=155s)
 - **D0962** [Utility] Satchel inside the cage and after the kill throw the boombot to see what timings you can get, spam if there is one in the smoke, and satchel towards short to make chaos if the boombot goes straight
   - When: After killing someone in a cage when you hold Raze utility
   - Why: Boombot gives info and timings after a kill, and it was not used in this round
   - VOD check: Check whether the player uses the boombot after a kill
+  - Look for on screen: Look for the dome in view at round clock 1:16 after the plant: check what the player throws after the kill (boombot or satchel) and whether the player sprays into the dome when the bot rolls.
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=Zu-jzCQrHXM&t=240s)
 - **D0971** [Utility] Look down at your utility and use your entire kit, even if it is bad, until you get a feel for it
   - When: Still using too little utility as Raze

@@ -111,6 +111,7 @@
   - When: On defense on Abyss when an initiator can scan A main.
   - Why: It gets you the info you need.
   - VOD check: Check how often the team scans A main.
+  - Look for on screen: At round start (about 1:40 to 1:30) look for the bow-aim view with a yellow trajectory pointing toward the A main entrance, and count how many rounds a recon is thrown there.
   - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=1757s)
 
 ## Post-plant

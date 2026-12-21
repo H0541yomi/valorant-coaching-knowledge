@@ -79,6 +79,7 @@
   - When: Taking space as Neon without enough teammate utility.
   - Why: Jiggling lets you take space safely instead of running down and dying to a player who dodges the util.
   - VOD check: Look at how many layers of space the Neon takes by jiggling and jump spotting versus running straight in.
+  - Look for on screen: Using the round timer, count the separate stops the player makes (jiggle or jump) at each new section of the lane before moving up, and note whether a stun is thrown to the flank before moving.
   - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=323s)
 - **D0216** [Agent usage] Do not play Neon solo; stay in tune with teammates and call everything.
   - When: Playing Neon in a team.
@@ -120,6 +121,7 @@
   - When: Using Neon stun (the wall) during fights
   - Why: The player in the VOD uses floor stuns on nearly every stun and it works well; Dopai calls this the pattern across rounds.
   - VOD check: Check where the stun lands and whether it is a floor bounce.
+  - Look for on screen: Look for the cyan energy cast in a corridor and check whether the stun lands on the floor in front of the enemies (floor bounce) or hits the back wall.
   - said by dopai (agreement 1); coached rank: unknown; [source](https://www.youtube.com/watch?v=T2F8VHnU6K8&t=183s)
 - **D0424** [Agent usage] Wait for the enemy to be close enough, then commit to the jump slide. You do not need a stun every time; the jump slide alone can be enough.
   - When: Neon in close range without enough angle for a long run
@@ -198,6 +200,7 @@
   - When: First round B site execute as Omen
   - Why: An open angle lets enemies scale out from city and make a crossfire
   - VOD check: Check that the smoke setup closes the right angles
+  - Look for on screen: Look at where the Omen smoke domes land at the CT side and where the teleport ends, and check whether any side angle remains open to the defenders.
   - said by charlatan (agreement 1); coached rank: Platinum; [source](https://www.youtube.com/watch?v=DpLHLXRDiCs&t=531s)
 - **C0720** [Attack execution] Separate from teammates by moving to the elbow or another spot to create distance so you fight from multiple angles instead of clustering at one choke; reach two key spots (the same as Jett) before teammates and scale up from there
   - When: Neon or any movement agent entering Split A site
@@ -215,6 +218,7 @@
   - When: Attacking A on Split as Neon against a Clove.
   - Why: It was his most successful play, three out of three on sliding through the mail smoke.
   - VOD check: Look for slides through mail smoke and the pivot to ramp.
+  - Look for on screen: Look for the large smoke sphere in front of the player and check whether the player slides through it (fast low movement) and then fires, or pivots to the ramp area if no site entry is possible.
   - said by dopai (agreement 1); coached rank: APAC rank 1 and rank 2 (1200 RR on both accounts); [source](https://www.youtube.com/watch?v=Nslrbn8Bwuo&t=2421s)
 - **D0231** [Attack execution] Throw a second smoke so you create a 50/50 on which side of the smoke you swing from.
   - When: Entering with Jet where the enemy Neon is pre-aiming around a smoke.
@@ -244,6 +248,7 @@
   - When: Attacking B main with Neon and Tejo on Fracture
   - Why: Tejo missiles clear box and tower and Neon stun hits tower and slant, so a five-man B main hit becomes viable.
   - VOD check: Check the missile and stun order on the B main hit.
+  - Look for on screen: Look for a player running up the tower stairs with Neon speed effects while an orange missile explosion lands nearby, and check the order of missile, stun and entry on the B main hit.
   - Exception: Patch/meta dependent (2026 guide, Neon and Tejo comp).
   - said by dopai (agreement 1); coached rank: not_applicable; [source](https://www.youtube.com/watch?v=6PKBSSCDk3A&t=1077s)
 - **D0599** [Attack execution] Use one flash to take space and one flash for the execute, instead of flashing twice without a reason; double flash is fine against many holders
@@ -372,6 +377,7 @@
   - When: First round on Split defense as Neon on A site
   - Why: Starting in the common elbow position tells enemies you are there
   - VOD check: None noted.
+  - Look for on screen: Look at the end of the buy phase on Split A site: check the pistol out (Classic, Ghost or Sheriff) and where Neon stands before the round starts.
   - said by charlatan (agreement 1); coached rank: Immortal 1; [source](https://www.youtube.com/watch?v=6_XO2U1iSic&t=43s)
 - **D0378** [Defense setup] Do not use the one-way instantly: wait a second and listen for noises such as a Sova dart, Neon running or Neon wall. If you do not hear anything, one-way to block the lurker and rotate off to fight something else.
   - When: Defending Sunset with a one-way smoke on A main
